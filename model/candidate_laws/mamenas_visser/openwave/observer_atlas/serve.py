@@ -26,6 +26,8 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "ow08_full_packet": ("OW-08 full local submission packet", RER / "openwave/mamenas_visser/row_08_submission/README.md"),
+    "ow09_full_packet": ("OW-09 full local submission packet", RER / "openwave/mamenas_visser/row_09_submission/README.md"),
     "law": ("Law and clock specification", LAW / "SPEC.md"),
     "shapes": ("Protected shape records", DEFECTS / "catalogue.json"),
     "patterns": ("Sphere detector counts", FORMATION / "patterns.json"),
@@ -408,6 +410,7 @@ def observer_metrology(targets):
             evidence.append(source_key)
         study = {**card, "key": key, "sources": evidence}
         if key == "antimatter":
+            evidence.append("ow08_full_packet")
             sample = json.loads((folder / "results.json").read_bytes())
             study["pairRecords"] = {k: sample[k] for k in ("summary", "labs", "stops", "shots")}
             study["related"] = ["decay_products", "conserved_charge", "electron_identity"]
@@ -465,6 +468,7 @@ def observer_metrology(targets):
                 SOURCES[source_key]=("Same-pair matched-clock export · "+filename,location / filename)
                 evidence.append(source_key)
         if key == "decay_products":
+            evidence.append("ow09_full_packet")
             study["decayProducts"] = json.loads((folder / "results.json").read_bytes())["charts"]
             study["related"] = ["antimatter", "neutrino", "electron_roles"]
             closure = OPENWAVE / "row_09/product_intertwiner"

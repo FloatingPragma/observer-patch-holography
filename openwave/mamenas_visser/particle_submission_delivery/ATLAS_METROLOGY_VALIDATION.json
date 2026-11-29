@@ -1,0 +1,36 @@
+{
+  "scope": "Maintained Atlas/metrology/index integration in the shared checkout; outside the frozen two-packet publication delta. Physics components and leaf reviews unchanged.",
+  "source_hashes": {
+    "model/candidate_laws/mamenas_visser/openwave/README.md": "df35ee66db914975f792cdf64148bd72cc96c51e8d447ef36ea9bb00d081ee97",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/README.md": "b34df03cb5b598a051f4f166113621d12333448158fb47f172ce4c60ec5a4882",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/serve.py": "715a8709ba9ec638bf1ed4da568ae9d3fba3fc74ea4ffebd0c69dd79d1f00521",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/dist/atlas.js": "a77e96822b71f468c885aefff8691e3454d9ab810786da98ab2717a009d66a3b",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/particle_map.json": "ea5c3291462a235a0dee9b1b1c49983731b99ec3f5cb5349562eb32525e236da",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/README.md": "a21c5593cb7cbe6382c5d8c6f30a193d8b19ebf05fb0921b9806b9c40104a6a2",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md": "e496f3b6c0a6016d1b0c3949a4b97275ad5db1cd22c317575af68108f9355721",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/atlas.json": "7e0feaafc337323260b90b5733fdf27031e56816d06e314f9838d5056e9f2815",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/README.md": "55b8a27331312415ab7041142aed84dc66d708caa985a7c75f679660e906f85b",
+    "openwave/README.md": "69891bb82a1c1a5e5622ab04d6b18c3bf1e9790515e4e4218f1322842639625b",
+    "openwave/mamenas_visser/README.md": "c3da18cdd4c5e2c9e9b14304788d88d20e53cf0c88b45f317b4bbe6b9550d006"
+  },
+  "atlas_rechecked_by_root": {
+    "command": "node /tmp/check_mv_parallel_final.cjs",
+    "exit_code": 0,
+    "output": {
+      "dynamic_combinations": 52,
+      "source_links": 104,
+      "exact_inertia_intervals": 32,
+      "current_projections": 6,
+      "visual_browser_check": false
+    }
+  },
+  "agent_validation": {
+    "agent": "Codex /root/ow08_closure",
+    "atlas_and_decay_tests": "4 passed",
+    "decay_producer_replay": "--check passed",
+    "local_markdown_links_checked": 220,
+    "git_diff_whitespace": "passed",
+    "fresh_Atlas_server": "127.0.0.1:8769"
+  },
+  "preview_browser_validation": "The separate packet SIMULATOR_TESTS records actual fresh Chrome desktop/mobile checks of the two deployable previews."
+}

@@ -606,7 +606,7 @@ function updateMeter(r) {
       const sourceRows=[0,1].flatMap(b=>[["excess_from_signs_99","Excitation minus host · isotropic signs"],["excess_from_clock_99","Excitation minus host · native clock"],["standard_from_signs_99","Opposite-sector standard · signs"]].map(([key,label])=>[
         "Sector "+b+" · "+label,...r.nativeCoulomb.map(lab=>lab.sectors[b][key].map(x=>x.toFixed(6)).join(" to "))]));
       $("#meter-readings").innerHTML+=section("The same excitation as a native Coulomb source",dataTable(["Excess finite-cell source load","Station A","Station B"],sourceRows)+
-        para("The emitted specimen and its ground host agree in the measured finite Coulomb-source dictionary. This entails the same finite-cell Green response. Electromagnetic force normalization and light mass require their applicable physical interfaces."));
+        para("The emitted specimen and its ground host agree in the measured finite Coulomb-source dictionary. This entails the same finite-cell Green response. This earlier isotropic assay alone supplies a finite source-load dictionary. The actual-current and finite-inertia panels below give the joined native primary."));
     }
     if (r.nativeShell) {
       const shellRows=["4/1","10/1","10/2"].map(key=>[key.replace("/"," sites · winding "),...r.nativeShell.map(lab=>
@@ -623,7 +623,7 @@ function updateMeter(r) {
         ...[["mu_interval_99","Independent common phase"],["rest_half_split_interval_99","Independent resting half-split"]].map(([key,label])=>[
           label,...e.calibrations.map(lab=>lab["1.4142135623730951"][key].map(x=>x.toFixed(7)).join(" to "))])];
       $("#meter-readings").innerHTML+=section("The same emitted specimen with a measured phase reference",dataTable(["Guided envelope · radians per period","Station A","Station B"],rows)+
-        para("For the earlier e/g emitted source, an independent determinant reference and common admission-gain calibration close the finite lattice phase-shell implication. The laboratory lower branch and centered envelope are distinct observables. The wire member, source filters and scheduled periods retain their declared ancestry; intrinsic mass needs the physical-time and momentum attachment."));
+        para("For the earlier e/g emitted source, an independent determinant reference and common admission-gain calibration close the finite lattice phase-shell implication. The laboratory lower branch and centered envelope are distinct observables. The wire member, source filters and scheduled periods retain their declared ancestry; this earlier envelope receipt alone assigns no intrinsic mass. The actual-current and finite-inertia panels give the separate source/units join."));
     }
     if (r.actualCurrent) {
       const c=r.actualCurrent;
@@ -640,7 +640,7 @@ function updateMeter(r) {
           const values=Object.values(l[level].ratios);
           return Math.min(...values.map(x=>x[0])).toFixed(7)+" to "+Math.max(...values.map(x=>x[1])).toFixed(7);
         })]))+dataTable(["Same source, eight native turns","Station A lower bound","Station B lower bound"],[["Relative to fixed reference",...t.labs.map(l=>Math.min(...Object.values(l["2"].heavy).map(x=>x[0])).toFixed(6))]])+
-        para("Actual spatial SWAP fringes and two-lag flight records infer curvature inertia. The same physical rod and observed strong hand fix the comparison. Every weak/reference source, launch refusal and timeout is retained. The finest result is below one nineteenth of the fixed reference; this finite operational result makes no eV or universal Lorentz rest-mass assignment."));
+        para("Actual spatial SWAP fringes and two-lag flight records infer curvature inertia: m = ℏ T tan(γ) / ℓ². Within each board, the same rod cancels and the observed strong-hand duration ratio remains in the weak/reference comparison. Every source, launch refusal and timeout is retained. The finest result is below one nineteenth of the fixed reference; this finite operational result makes no eV or universal Lorentz rest-mass assignment."));
     }
     if (r.nativeBranch) {
       const b=r.nativeBranch;
@@ -651,7 +651,7 @@ function updateMeter(r) {
     if (r.guideEnergy) {
       $("#meter-readings").innerHTML+=section("Internal drift and complete-generator conservation",dataTable(["Logical sites","Internal change · operator norm","Complete generator conservation residual"],r.guideEnergy.audits.map(a=>[
         a.size,a.internal_dial_change_operator_norm.toFixed(9),a.residual_scientific.complete_generator_conservation]))+
-        para("The earlier e/g admitted guide conserves a complete spectral generator while its internal rung readings change. Internal drift alone does not establish apparatus work. Spectral conservation alone also does not identify physical energy; the same-source time or energy premise remains explicit."));
+        para("The earlier e/g admitted guide conserves a complete spectral generator while its internal rung readings change. Internal drift alone does not establish apparatus work. Spectral conservation alone also does not identify physical energy; this earlier receipt alone does not supply that identification. The registered source-time and finite-inertia studies retain their own exact domains."));
     }
     return;
   }

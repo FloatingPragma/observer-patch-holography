@@ -2,10 +2,12 @@
   "schema": "oph.mv.ow08.full_credit_preparation.v1",
   "row": "OW-08",
   "candidate": "mamenas_visser",
-  "scientific_primary": "PASS on the declared finite source/time/wire construction; full-packet audit pending",
+  "scientific_primary": "PASS: complete literal OW-08 primary on the declared finite source/time/wire construction",
   "requested_mark": "full credit",
-  "filing_status": "HOLD pending final exact-version audit and release gates",
+  "filing_status": "HOLD for public pre-run registration and any claimed confirmatory run, anonymous source and hosted simulator verification, and owner-authorized release/pin move. No PR or push.",
   "submittable": false,
   "owner_release": "No PR or push",
-  "platform_award_claimed": false
+  "platform_award_claimed": false,
+  "full_credit_expected": true,
+  "local_preparation": "Complete; exact final audit, validation and outgoing-version binding are recorded in REVIEW.md/json"
 }

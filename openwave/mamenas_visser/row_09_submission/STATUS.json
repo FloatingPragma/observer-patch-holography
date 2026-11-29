@@ -3,18 +3,18 @@
   "row": "OW-09",
   "literal_criterion": "Identify electrically neutral, light excitations among the products of a decay.",
   "requested_credit": "full",
-  "scientific_verdict": "PASS at finite source/current/operational-inertia scope per independent component reviews; final packet verdict in REVIEW.json",
+  "scientific_verdict": "PASS: complete literal OW-09 on declared finite native source/current/operational-inertia construction",
   "filing_verdict": "HOLD",
   "submittable": false,
   "platform_award_claimed": false,
   "full_packet_audit": "The final independent G6 record is REVIEW.md/json. Component reviews do not substitute for it.",
-  "local_obligations": [
-    "Bind the exact nominated local source version and verify clean extraction.",
-    "Complete the version-bound full-packet G6 audit."
-  ],
+  "local_obligations": [],
   "release_obligations": [
-    "Eligible public immutable source/pin and required upstream task/registration/release checks.",
-    "Owner release authorization; current instruction is no PR or push."
+    "Public pre-run/source/task timing and any claimed confirmatory execution; no backdated registration.",
+    "Anonymous public source and hosted simulator verification; eligible nominated pin transition.",
+    "Owner-authorized exact release; current instruction is no PR or push."
   ],
-  "scientific_scope": "Actual native internal ejectum; zero calibrated finite Coulomb-current excess; same-source finite transport inertia below6% of fixed reference on N32 with physical-port rod and independent strong-hand time; no SM/eV/Lorentz-continuum claim."
+  "scientific_scope": "Actual native internal ejectum; zero calibrated finite Coulomb-current excess; same-source finite transport inertia below6% of fixed reference on N32 with physical-port rod and independent strong-hand time; no SM/eV/Lorentz-continuum claim.",
+  "full_credit_expected": true,
+  "local_preparation": "Complete; final exact audit/validation/diff binding is recorded in REVIEW.md/json"
 }

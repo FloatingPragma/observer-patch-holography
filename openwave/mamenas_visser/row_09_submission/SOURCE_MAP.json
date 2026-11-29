@@ -9,11 +9,6 @@
     "evidence/current_attachment/REVIEW.md": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/REVIEW.md",
     "evidence/current_attachment/REVIEW.json": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/REVIEW.json",
     "evidence/current_attachment/__main__.py": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/__main__.py",
-    "evidence/current_attachment/pilots/unwired_donor/results.json": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/results.json",
-    "evidence/current_attachment/pilots/unwired_donor/README.md": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/README.md",
-    "evidence/current_attachment/pilots/unwired_donor/PILOT.json": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/PILOT.json",
-    "evidence/current_attachment/pilots/unwired_donor/DESIGN.md": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/DESIGN.md",
-    "evidence/current_attachment/pilots/unwired_donor/__main__.py": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/__main__.py",
     "evidence/observer_time/PROOF.md": "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md",
     "evidence/observer_time/ObserverTime.lean": "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean",
     "evidence/observer_time/test_time.py": "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/test_time.py",
@@ -58,8 +53,6 @@
     "Lean/Dynamics/StoneConverse.lean": "12894f7096df29168643cc6afb87aaafc1f2ccdee968e9de5738f09ab2305849",
     "Lean/Time/ClockReadout.lean": "bbe0b9d99047a4de4e2bbc5cf01ec026bfa26e6fb63212702a5be8080053266d",
     "Lean/Time/ObserverHistory.lean": "b475c006acb7c88a850f549cbe7c49adb6884e152ba6eb0fe19f9936d0f32374",
-    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
-    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/LocalCharge.lean": "85a6cf0e8b289e35894105244198741e0e2e526572076521ec0e8fe8fef96dac",
     "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/__main__.py": "add6289e8e46fc79b99c075becdd5e84a5c1035f84b9bc0c9994df6246da41ae",
     "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/DESIGN.md": "1b024f966b1d0846abad0b3d42d5efab497d382f87a14e75dec45819c656c1b5",
     "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
@@ -72,5 +65,47 @@
     "model/executable_model/carriers/FEDERATION_LEVEL0.npz": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
     "model/executable_model/carriers/FEDERATION_LEVEL1.npz": "c7d4ad87b09d9158a3d9be60c537d1aaecc69e951e6a9979e505e0162e134d4b",
     "model/executable_model/carriers/FEDERATION_LEVEL2.npz": "e7273bbd0e814abf49f3a333ecfe58a542262aee7d2399db677d15c19fcac673"
+  },
+  "historical_evidence": {
+    "evidence/current_attachment/pilots/unwired_donor/results.json": {
+      "original_workspace_path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/results.json",
+      "sha256": "112645d797e478340cdcdd4571434848e73c7ba9bf247e3ffe0adbfba76c0489",
+      "origin": "Unsealed invalid donor-omission development pilot preserved before the actual-source correction; packet-B-bound historical archive, absent from active sourceA.",
+      "active_source_A": false
+    },
+    "evidence/current_attachment/pilots/unwired_donor/README.md": {
+      "original_workspace_path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/README.md",
+      "sha256": "6a012f591913ff91f10d17ac9086512d0cfb0f6127a0eb48485d3433c3069ed8",
+      "origin": "Unsealed invalid donor-omission development pilot preserved before the actual-source correction; packet-B-bound historical archive, absent from active sourceA.",
+      "active_source_A": false
+    },
+    "evidence/current_attachment/pilots/unwired_donor/PILOT.json": {
+      "original_workspace_path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/PILOT.json",
+      "sha256": "c502c7b7eddd0f8bbd03a8c0e78b7752a8cfd7fb25b963b4cffe14e706fbe69b",
+      "origin": "Unsealed invalid donor-omission development pilot preserved before the actual-source correction; packet-B-bound historical archive, absent from active sourceA.",
+      "active_source_A": false
+    },
+    "evidence/current_attachment/pilots/unwired_donor/DESIGN.md": {
+      "original_workspace_path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/DESIGN.md",
+      "sha256": "6db08c7f049e165ae304162bd2128b475cadfda851b08aefde5684a2d2c019d5",
+      "origin": "Unsealed invalid donor-omission development pilot preserved before the actual-source correction; packet-B-bound historical archive, absent from active sourceA.",
+      "active_source_A": false
+    },
+    "evidence/current_attachment/pilots/unwired_donor/__main__.py": {
+      "original_workspace_path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/__main__.py",
+      "sha256": "8459fcf4ac2c247d089a6217ae2143a1a362695d64e4e4fc456b4d89c389bf27",
+      "origin": "Unsealed invalid donor-omission development pilot preserved before the actual-source correction; packet-B-bound historical archive, absent from active sourceA.",
+      "active_source_A": false
+    }
+  },
+  "active_source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "scope": "Active evidence/dependencies are byte-identical A blobs; historical pilot and prior-commit ancestry snapshots are packet-B-bound context, not active A inputs.",
+  "context_snapshots": {
+    "dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md": {
+      "original_workspace_path": "docs/OPENWAVE_SUBMISSION_GUIDELINES.md",
+      "sha256": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+      "active_source_A": false,
+      "origin": "Packet-bound submission policy snapshot, not a runtime dependency of sourceA."
+    }
   }
 }

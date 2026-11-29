@@ -1,0 +1,81 @@
+{
+  "schema": "oph.mv.ow09.filing_validation.v1",
+  "mode": "Complete local known-result reproduction; no fresh held-out draws",
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "active_source_files": 170,
+  "science_recount_seconds": 0.4488872500078287,
+  "charge": {
+    "complete_banks": 340,
+    "zero_current_interval_absolute_max": 0.00048125512813991614,
+    "zero_voltage_interval_absolute_max": 0.0026085225549550184,
+    "held_unit_standard_voltage_intervals": [
+      [
+        -0.052433165773,
+        -0.047656711885
+      ],
+      [
+        -0.052268746384,
+        -0.047492595299
+      ]
+    ],
+    "actual_donor_retained": true
+  },
+  "lightness": {
+    "recounted_banks": 404,
+    "all_weak_reference_ratio_upper": 0.21129333873380424,
+    "finest_weak_reference_ratio_upper": 0.0525065043207843,
+    "heavy_same_source_ratio_lower": 3.569849495286451,
+    "native_source_current_joins": 12,
+    "clock_and_rod_factors_retained": true
+  },
+  "scientific_regressions": {
+    "passed": 4,
+    "exit": 0,
+    "scope": [
+      "Complete source/reference census cannot be replaced by winning member",
+      "Changed actual rail detector rejects positive-inertia inverse",
+      "Lost source/preparation failure rejects denominator",
+      "Changed native clock effect rejects source-host zeroGreen response"
+    ]
+  },
+  "source_archive_check": {
+    "exit": 0,
+    "output": "Verified 170 exact nominated source files and preserved aliases",
+    "sha256": "d77cf79ecf459985b99472236003d1f1e736428d58ebdad4f6ca6fe6da44ac3b"
+  },
+  "fresh_execution_guard": {
+    "command": "python3 -I -B registered_run.py --source-root /tmp/not-used-without-registration --output /tmp/ow09-guard-must-not-exist",
+    "exit": 1,
+    "output_created": false,
+    "message": "No execution: supply the reviewed public registration receipt after owner release.",
+    "fresh_draws_executed": false
+  },
+  "component_native_replays": "CLEAN_SOURCE_REPLAY.json: seven byte-identical producers from exact selected clean source",
+  "clean_source_evaluation": "CLEAN_SOURCE_EVALUATION.json: model evaluate--check PASS",
+  "repository_checks": "REPOSITORY_CHECKS.json: four mandatory E5 checks PASS,578tests",
+  "simulator": "SIMULATOR_TESTS.json: archive-only112views and real local desktop/mobile, exact2^63integerclosure; not hosted",
+  "payload_binding_excludes": [
+    "MANIFEST.sha256",
+    "REVIEW.md",
+    "REVIEW.json"
+  ],
+  "release_status": "HOLD public timing/source/hosted-demo/owner release only. No PR/push.",
+  "isolated_packet_replay": {
+    "manifest": {
+      "exit": 0,
+      "seconds": 0.02763704099925235
+    },
+    "source": {
+      "exit": 0,
+      "seconds": 0.05400350000127219
+    },
+    "headline": {
+      "exit": 0,
+      "seconds": 0.49533033299667295
+    },
+    "full_release_gate": {
+      "exit": 1,
+      "seconds": 0.5071881249896251
+    }
+  }
+}

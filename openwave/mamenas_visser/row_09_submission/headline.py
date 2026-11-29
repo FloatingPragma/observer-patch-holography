@@ -49,6 +49,21 @@ def integrity():
         require(path.is_relative_to(HERE) and path.is_file(),'Invalid manifest path')
         require(hashlib.sha256(path.read_bytes()).hexdigest()==digest,'Manifest mismatch: '+name)
     require(len(names)==len(set(names)),'Duplicate manifest name')
+    version=json.loads((HERE/'SOURCE_VERSION.json').read_text())
+    mapping=json.loads((HERE/'SOURCE_MAP.json').read_text())
+    for local,original in mapping['evidence'].items():
+        require(original in version['files'],'Active evidence absent from nominated source: '+original)
+        require(hashlib.sha256((HERE/local).read_bytes()).hexdigest()==version['files'][original],'Evidence differs from nominated source: '+original)
+    for local,record in mapping.get('historical_evidence',{}).items():
+        require(not record['active_source_A'],'Historical pilot mislabeled as active source')
+        require(hashlib.sha256((HERE/local).read_bytes()).hexdigest()==record['sha256'],'Historical pilot custody mismatch')
+    for local,record in mapping.get('context_snapshots',{}).items():
+        require(not record['active_source_A'],'Policy context mislabeled as runtime source')
+        require(hashlib.sha256((HERE/local).read_bytes()).hexdigest()==record['sha256'],'Policy-context custody mismatch')
+    for original,digest in mapping['dependency_hashes'].items():
+        require(hashlib.sha256((HERE/'dependencies'/original).read_bytes()).hexdigest()==digest,'Dependency custody mismatch: '+original)
+        require(original in version['files'],'Active runtime dependency absent from nominated source: '+original)
+        require(digest==version['files'][original],'Dependency differs from nominated source: '+original)
     reviews=0
     for path in (HERE/'evidence').glob('*/REVIEW.json'):
         review=json.loads(path.read_text())
@@ -247,9 +262,10 @@ def inertia(q,v):
     return [sine_low*math.sqrt(1/v[1]-1),sine_high*math.sqrt(1/v[0]-1)]
 
 
-def weak_inertia():
+def weak_inertia(expected_stations=None):
     r=read('weak_inertia');ratios=[];finest=[];heavy=[];banks=0;source_join=[]
-    require(set(r['labs'])=={'959061','959073'},'Incomplete independently fixed laboratory census')
+    stations={'959061','959073'} if expected_stations is None else set(map(str,expected_stations))
+    require(set(r['labs'])==stations,'Incomplete independently fixed laboratory census')
     for seed,levels in r['labs'].items():
         require(set(levels)=={'0','1','2'},'Incomplete prior source-setting/board census')
         for level,data in levels.items():

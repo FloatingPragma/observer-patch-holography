@@ -1,0 +1,1737 @@
+{
+  "schema": "oph.mv.ow08_ow09.prospective_diff.v1",
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "review_payload_tree": "b7e98c65193375155861b8a0099d452fe1981afd",
+  "rer_diff": "PROPOSED_RER.diff",
+  "rer_diff_sha256": "32674da4654ec01f1a883862ecd973f361969c5c9eafaa7cff3ad98bf1510854",
+  "rer_diff_bytes": 51903076,
+  "changed_paths": [
+    "model/candidate_laws/mamenas_visser/EVALUATION.json",
+    "model/evaluation/EVIDENCE.md",
+    "model/evaluation/openwave_criteria.json",
+    "openwave/mamenas_visser/row_08_submission/CELL.md",
+    "openwave/mamenas_visser/row_08_submission/CHECKLIST.md",
+    "openwave/mamenas_visser/row_08_submission/CLAUSES.md",
+    "openwave/mamenas_visser/row_08_submission/CLEAN_SOURCE_EVALUATION.json",
+    "openwave/mamenas_visser/row_08_submission/CLEAN_SOURCE_REPLAY.json",
+    "openwave/mamenas_visser/row_08_submission/CONTROLS.md",
+    "openwave/mamenas_visser/row_08_submission/DESIGN.md",
+    "openwave/mamenas_visser/row_08_submission/ENVIRONMENT.json",
+    "openwave/mamenas_visser/row_08_submission/EVALUATION_OVERLAY.json",
+    "openwave/mamenas_visser/row_08_submission/MANIFEST.sha256",
+    "openwave/mamenas_visser/row_08_submission/METHOD_NOTE.md",
+    "openwave/mamenas_visser/row_08_submission/OUTGOING.json",
+    "openwave/mamenas_visser/row_08_submission/PIN.md",
+    "openwave/mamenas_visser/row_08_submission/PIN_TRANSITION.json",
+    "openwave/mamenas_visser/row_08_submission/PREREG.json",
+    "openwave/mamenas_visser/row_08_submission/PR_DRAFT.md",
+    "openwave/mamenas_visser/row_08_submission/README.md",
+    "openwave/mamenas_visser/row_08_submission/RECEIPT.json",
+    "openwave/mamenas_visser/row_08_submission/REGISTERED_TASK_DRAFT.md",
+    "openwave/mamenas_visser/row_08_submission/SIMULATOR.md",
+    "openwave/mamenas_visser/row_08_submission/SIMULATOR_TESTS.json",
+    "openwave/mamenas_visser/row_08_submission/SOURCE_ARCHIVE.json",
+    "openwave/mamenas_visser/row_08_submission/SOURCE_MAP.json",
+    "openwave/mamenas_visser/row_08_submission/SOURCE_REPLAY.md",
+    "openwave/mamenas_visser/row_08_submission/SOURCE_VERSION.json",
+    "openwave/mamenas_visser/row_08_submission/STATUS.json",
+    "openwave/mamenas_visser/row_08_submission/VALIDATION.json",
+    "openwave/mamenas_visser/row_08_submission/charge_reader.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Dynamics/StoneConverse.lean",
+    "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Time/ClockReadout.lean",
+    "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Time/ObserverHistory.lean",
+    "openwave/mamenas_visser/row_08_submission/dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/SPEC.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/candidate.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/DESIGN.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/REVIEW.json",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/attachment.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/PROTOCOL.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/executable_model/carrier.py",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/experiments/mamenas_visser_formation/reference.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/DESIGN.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/PrimaryControl.lean",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/README.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/REVIEW.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/REVIEW.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/__init__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/results.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/test_controls.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/MatchedWire.lean",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/PROTOCOL.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/README.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/REVIEW.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/REVIEW.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/__init__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/results.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/test_wire.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/DESIGN.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/ObserverTime.lean",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/PROOF.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/README.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/REVIEW.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/REVIEW.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/__init__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/results.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/test_time.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/PROOF.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/PROTOCOL.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/ParticleHole.lean",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/README.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/REVIEW.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/REVIEW.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/__init__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/attachment.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/phase.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/results.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/test_particle_hole.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/ClockContext.lean",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/PROTOCOL.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/README.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/REVIEW.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/REVIEW.md",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/__init__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/__main__.py",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/results.json",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/test_context.py",
+    "openwave/mamenas_visser/row_08_submission/freeze_manifest.py",
+    "openwave/mamenas_visser/row_08_submission/headline.py",
+    "openwave/mamenas_visser/row_08_submission/reader_lib.py",
+    "openwave/mamenas_visser/row_08_submission/registered_run.py",
+    "openwave/mamenas_visser/row_08_submission/simulator.html",
+    "openwave/mamenas_visser/row_08_submission/source.tar.gz",
+    "openwave/mamenas_visser/row_08_submission/test_ow08_filing.py",
+    "openwave/mamenas_visser/row_08_submission/verify_manifest.py",
+    "openwave/mamenas_visser/row_08_submission/verify_source.py",
+    "openwave/mamenas_visser/row_09_submission/ANCESTRY.json",
+    "openwave/mamenas_visser/row_09_submission/ANCESTRY.md",
+    "openwave/mamenas_visser/row_09_submission/BOUND_COMPONENTS.json",
+    "openwave/mamenas_visser/row_09_submission/CELL.md",
+    "openwave/mamenas_visser/row_09_submission/CENSUS.md",
+    "openwave/mamenas_visser/row_09_submission/CHECKLIST.md",
+    "openwave/mamenas_visser/row_09_submission/CHOICES.md",
+    "openwave/mamenas_visser/row_09_submission/CLAUSES.md",
+    "openwave/mamenas_visser/row_09_submission/CLEAN_SOURCE_EVALUATION.json",
+    "openwave/mamenas_visser/row_09_submission/CLEAN_SOURCE_REPLAY.json",
+    "openwave/mamenas_visser/row_09_submission/COMMANDS.json",
+    "openwave/mamenas_visser/row_09_submission/CONTROLS.md",
+    "openwave/mamenas_visser/row_09_submission/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/ENVIRONMENT.json",
+    "openwave/mamenas_visser/row_09_submission/EVALUATION_OVERLAY.json",
+    "openwave/mamenas_visser/row_09_submission/GATES.md",
+    "openwave/mamenas_visser/row_09_submission/MANIFEST.sha256",
+    "openwave/mamenas_visser/row_09_submission/METHOD_NOTE.md",
+    "openwave/mamenas_visser/row_09_submission/OUTGOING.json",
+    "openwave/mamenas_visser/row_09_submission/PIN.md",
+    "openwave/mamenas_visser/row_09_submission/PIN_TRANSITION.json",
+    "openwave/mamenas_visser/row_09_submission/PREREG.json",
+    "openwave/mamenas_visser/row_09_submission/PR_DRAFT.md",
+    "openwave/mamenas_visser/row_09_submission/README.md",
+    "openwave/mamenas_visser/row_09_submission/REGISTERED_TASK_DRAFT.md",
+    "openwave/mamenas_visser/row_09_submission/REGISTRATION_GUARD_TEST.json",
+    "openwave/mamenas_visser/row_09_submission/REPOSITORY_CHECKS.json",
+    "openwave/mamenas_visser/row_09_submission/SIMULATOR.md",
+    "openwave/mamenas_visser/row_09_submission/SIMULATOR_TESTS.json",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_JOIN.json",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_JOIN.md",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_MAP.json",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_REPLAY.md",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_VERSION.json",
+    "openwave/mamenas_visser/row_09_submission/STATUS.json",
+    "openwave/mamenas_visser/row_09_submission/UPSTREAM.json",
+    "openwave/mamenas_visser/row_09_submission/VALIDATION.json",
+    "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/CLOCK_FIELD.md",
+    "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/defect_field.py",
+    "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/field_clock.py",
+    "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/CLOCK_FIELD.md",
+    "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/defect_field.py",
+    "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/field_clock.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Dynamics/StoneConverse.lean",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Screen/DiscreteCoulombGreen.lean",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Screen/SeamCurrentCarrierQuotient.lean",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Time/ClockReadout.lean",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Time/ObserverHistory.lean",
+    "openwave/mamenas_visser/row_09_submission/dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/SPEC.md",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/candidate.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/REVIEW.json",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/ChargeTransfer.lean",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/ComparisonGreen.lean",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/instrument.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/receiver.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carrier.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL0.npz",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL1.npz",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL2.npz",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/experiments/mamenas_visser/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/experiments/mamenas_visser/defect_field.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/CurrentAttachment.lean",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/README.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/REVIEW.json",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/REVIEW.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/__init__.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/PILOT.json",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/README.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/results.json",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/results.json",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/test_attachment.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/ObserverTime.lean",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/PROOF.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/README.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/REVIEW.json",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/REVIEW.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/__init__.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/results.json",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/test_time.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/DESIGN.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/README.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/REVIEW.json",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/REVIEW.md",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/WeakInertia.lean",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/__init__.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/__main__.py",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/results.json",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/test_inertia.py",
+    "openwave/mamenas_visser/row_09_submission/headline.py",
+    "openwave/mamenas_visser/row_09_submission/preview/row09-1440.png",
+    "openwave/mamenas_visser/row_09_submission/preview/row09-430.png",
+    "openwave/mamenas_visser/row_09_submission/registered_recount.py",
+    "openwave/mamenas_visser/row_09_submission/registered_run.py",
+    "openwave/mamenas_visser/row_09_submission/simulator.html",
+    "openwave/mamenas_visser/row_09_submission/source.tar.gz",
+    "openwave/mamenas_visser/row_09_submission/test_ow09_filing.py",
+    "openwave/mamenas_visser/row_09_submission/verify_manifest.py",
+    "openwave/mamenas_visser/row_09_submission/verify_source.py",
+    "tools/openwave_previews/README.md",
+    "tools/openwave_previews/TEST_REPORT.json",
+    "tools/openwave_previews/build.py",
+    "tools/openwave_previews/row8.js",
+    "tools/openwave_previews/row9.js",
+    "tools/openwave_previews/test_browser.cjs",
+    "tools/openwave_previews/test_previews.cjs"
+  ],
+  "selected_file_sha256": {
+    "openwave/mamenas_visser/row_08_submission/CELL.md": "0ad2c607e91e577e0a5230138c634ffc881b4ed34c52f9d29ccb00d63460fd66",
+    "openwave/mamenas_visser/row_08_submission/CHECKLIST.md": "a7338018c4711dcc0fcd3b89b681d4d5882a1a13b8cc560c77af91a6764eb6c9",
+    "openwave/mamenas_visser/row_08_submission/CLAUSES.md": "064e246c4dfbc2ef2fcdd8a9b856d1b755bf17cb2ad9ca6e3eed5df978d1b4e5",
+    "openwave/mamenas_visser/row_08_submission/CLEAN_SOURCE_EVALUATION.json": "29a7868f994c6ae2f79802e0482a3cb203e64b1e4462dea334b009c52f6bbeb8",
+    "openwave/mamenas_visser/row_08_submission/CLEAN_SOURCE_REPLAY.json": "ff6f074b4c929da64726577703e628b637a0411c659800b7526d17dd01a44a04",
+    "openwave/mamenas_visser/row_08_submission/CONTROLS.md": "d8c77475cedd9ebf1fd2706c6b4c4a3114de6e77657f0943cafc27cd057ae967",
+    "openwave/mamenas_visser/row_08_submission/DESIGN.md": "2a04ea99ff0f9c3ef57e8f6e7ca8bd9e7606187d35db1167f8f98bd73d79f2ee",
+    "openwave/mamenas_visser/row_08_submission/ENVIRONMENT.json": "ef34c4e67dead433dc06984170d228dc075bd1219dc55d4d8166019a02fe2548",
+    "openwave/mamenas_visser/row_08_submission/EVALUATION_OVERLAY.json": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+    "openwave/mamenas_visser/row_08_submission/MANIFEST.sha256": "26733268cbf902088f03e48c24e329e29438589df60bd0c4597bc616fc090ff6",
+    "openwave/mamenas_visser/row_08_submission/METHOD_NOTE.md": "a76f08d8c45c0122f79fa7a93b74b62110587f97a157057e018e3eb109eec658",
+    "openwave/mamenas_visser/row_08_submission/OUTGOING.json": "932eba51709284a58e68f39748b211bf4d7fd1ff3c7f21f65664b4e0fee2c56a",
+    "openwave/mamenas_visser/row_08_submission/PIN.md": "04844d66cc14b44380f35d306d7ef434f970040bb8681246a9ff4ecc4a58276c",
+    "openwave/mamenas_visser/row_08_submission/PIN_TRANSITION.json": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
+    "openwave/mamenas_visser/row_08_submission/PREREG.json": "e3ecd78e099b705c7e6c244a21190c05dccb478d0a79d7981eee101793b41b66",
+    "openwave/mamenas_visser/row_08_submission/PR_DRAFT.md": "d028118bb850c8d5cf3ed0412bda2fa06a039aa6c325994fefcdacdfcd69e905",
+    "openwave/mamenas_visser/row_08_submission/README.md": "f6e13489a6d581749d42a6eceb142855fdc246ee3f6d8e821d742683faaf4c52",
+    "openwave/mamenas_visser/row_08_submission/RECEIPT.json": "c316569e2b3d74444f45093f03edfcf8b80a1f1966e8e93b16205563e700473a",
+    "openwave/mamenas_visser/row_08_submission/REGISTERED_TASK_DRAFT.md": "37c045d3926e9097fb65bfa1aac3e5d9b4a2da9af6961978309f540125a2f442",
+    "openwave/mamenas_visser/row_08_submission/SIMULATOR.md": "60f346b84745f74b3334c51ebb9fc974f65a222481130701e36d35acef2a9861",
+    "openwave/mamenas_visser/row_08_submission/SIMULATOR_TESTS.json": "899b6d92c419d9fcd3b6b4fef407e49babf5ff276a08d4bb87c24cd11dfee4a8",
+    "openwave/mamenas_visser/row_08_submission/SOURCE_ARCHIVE.json": "4dab67af7b2183e0bd89359a18a2412b2bb0aba2330967d9b294e0a8296423be",
+    "openwave/mamenas_visser/row_08_submission/SOURCE_MAP.json": "b978888b714237cfc7d962d1c38472e290b7ac295167d5286954acd960441bc2",
+    "openwave/mamenas_visser/row_08_submission/SOURCE_REPLAY.md": "55c122a4eeefa32e2d0cf482d8ef05145bc9637ff70a878e6cd67ee6db74d722",
+    "openwave/mamenas_visser/row_08_submission/SOURCE_VERSION.json": "89432c67cdef74503aaf68c600b203197863f5fff73352edbfceb34fcd0afd77",
+    "openwave/mamenas_visser/row_08_submission/STATUS.json": "bb2ea23d793c2772fe50cde71cc9e0dd5ace2b336a4cc9a118837d16bcc79916",
+    "openwave/mamenas_visser/row_08_submission/VALIDATION.json": "3dd36c1858807a0beabb5bafe5400b4afca7430182c08d16c1a234f9ac0b53ac",
+    "openwave/mamenas_visser/row_08_submission/charge_reader.py": "8df1ee31c24f54073b09574910f67a143be261c01ea52f5ddc72b27b3c09aaab",
+    "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Dynamics/StoneConverse.lean": "12894f7096df29168643cc6afb87aaafc1f2ccdee968e9de5738f09ab2305849",
+    "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Time/ClockReadout.lean": "bbe0b9d99047a4de4e2bbc5cf01ec026bfa26e6fb63212702a5be8080053266d",
+    "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Time/ObserverHistory.lean": "b475c006acb7c88a850f549cbe7c49adb6884e152ba6eb0fe19f9936d0f32374",
+    "openwave/mamenas_visser/row_08_submission/dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/DESIGN.md": "bfab72577fc57df892b20ee57a32d6b25340d60e1e0fe2294c1356c36bb377e4",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/__main__.py": "c132de6ff3e90bbf6e5f86161f1b2ac5502d9f0c078ffe717b7ba3963c1cac52",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json": "7dd0c88e05e948005459ea8fa0260bfd72bbcc956d81d4a6149edf703b3d8db0",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/REVIEW.json": "af05fce6ccc0513c334c6200726d9214c5b75a59aba163fcddaa3daaf8ebdab6",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/attachment.py": "e1bfba032ff0a64465d3f4ef3e158b3da688c27bd236397496cefa7ae605eafe",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/PROTOCOL.md": "eac10f4666d2944358b9d84bfaf2ee38251610334528f82228afddddc763e092",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/__main__.py": "0f30fb629b982a56d3c90b3dc4bd3f06ab2883a341abc21086d9fa5e55c084e5",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py": "2a4d527a4b4706e2086ae3bff9f2bd91006ea10af3ac6200fce9af45cf0303d2",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md": "78e87f420c94020d87b304151446357eb4420dc888f817d4eab6d3cb12d84ecb",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "openwave/mamenas_visser/row_08_submission/dependencies/model/experiments/mamenas_visser_formation/reference.py": "ec981d923a89ce56a1bea04d4a86fc155d2363a60ea85a5ee389bc8efc6954a6",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/DESIGN.md": "bfab72577fc57df892b20ee57a32d6b25340d60e1e0fe2294c1356c36bb377e4",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/PrimaryControl.lean": "742986fb48b3fc762dbccdd1661c006a7eee1d03eea7c6f2ee7638d19323259c",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/README.md": "f9818299b3d985242dca3da0301d01d0305463aaaf0bacdcc866aade3bc01076",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/REVIEW.json": "ad659b4552de03b89f09b0d0686cd142d632f293f9d3ab814a84942e5c3c02bc",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/REVIEW.md": "486c793c7e5a719cfe854bb3f193a69f37d5122e22f7d6d15983c9204417b805",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/__init__.py": "e0b12cdbc3ba0b28c8d869de1211ba6bbe24a15213890596063bc0e2c339d5fc",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/__main__.py": "c132de6ff3e90bbf6e5f86161f1b2ac5502d9f0c078ffe717b7ba3963c1cac52",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/results.json": "032f1ea65552fec706763da21f2c0cf7cd9ddbc4bfe98b24a6393ceb88982955",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/test_controls.py": "5d38850cd820ef6b009aa9dd5de9ccfa29b1f15a02b65c34b129b5a13a227685",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/MatchedWire.lean": "e15b088480984fd6e430462e6ee3f4bb8256c32026e12050a4cfd93f4a1b769c",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/PROTOCOL.md": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/README.md": "a2864f6af44ca0b90df606a47f058ea0342a32edc71009a6ed757dcd7e066e39",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/REVIEW.json": "7dd0c88e05e948005459ea8fa0260bfd72bbcc956d81d4a6149edf703b3d8db0",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/REVIEW.md": "56e95a14f46e3f68f196827102208b0d278461823a9d9d8cd4fdea1e0ac33956",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/__init__.py": "b47004c393bdaa2197da4b0de99fc001005dfc29b5f0fc41cf4af894d2792d19",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/__main__.py": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/results.json": "95b08a5e6aa6709e9e69650b4990f8bdc245ff94f14cd53a210fe0db46693dfe",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/test_wire.py": "5c57a50df194aa9d8cdccd1943cfc61f6ce5bc3e3180d0f7a415b6ce4c1bbb77",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/DESIGN.md": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/ObserverTime.lean": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/PROOF.md": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/README.md": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/REVIEW.json": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/REVIEW.md": "790a6545b4af7059ec1e25567d30d8c128898457b71b6a08e1f53830f2b15633",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/__init__.py": "44861b46637cc10ebd433773713b58dca4f2d5d5283365fb2cf6cd7146ddfd49",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/results.json": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/test_time.py": "8a6284f79b353b177aaabbccc4e594d70b6a68d18c6cca3ca32930c6fed34e34",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/PROOF.md": "9041bbe534b24e3d0b535fa9c59acd5ec160dfc39d62ada099be44994b27fe3f",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/PROTOCOL.md": "98bc0e6a0e10a34a51905e74097ab621adc4c341e4d5f68405aafec18d473171",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/ParticleHole.lean": "d85e18bd1f8d41f7e9674537d1d83fd4f3654ec48d787bd5ea900e3a3c5ac4df",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/README.md": "78014a4499c4ea97383038a7bd40e3295377a2cc1b5e9bb48e95bb3c0273883f",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/REVIEW.json": "af05fce6ccc0513c334c6200726d9214c5b75a59aba163fcddaa3daaf8ebdab6",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/REVIEW.md": "5312a7d1bc7476a49560bda4de118a2900f4aaecc9747f6aeb3b58c89d3366c8",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/__init__.py": "552b3b16a03853d4f989f341b37815319eea1edd71677e40a94729bcd65f1c49",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/__main__.py": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/attachment.py": "e1bfba032ff0a64465d3f4ef3e158b3da688c27bd236397496cefa7ae605eafe",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/phase.py": "546740b7190c32b33e38eaeef5133e3f0a9b5521cd43cee912aea46763f50c9d",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/results.json": "cc917197a1854cd402d22d440d017a7379cfb65622c7bf47bca5aba55332dabc",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/test_particle_hole.py": "c40f3aaef347ecea61e074504f00cc8aa3dd9c91ef3678ada7b4b85d0741ee56",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/ClockContext.lean": "218b03c787b028f7811631026873502dd7a740fc054572ba140744f4f88b00fe",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/PROTOCOL.md": "eac10f4666d2944358b9d84bfaf2ee38251610334528f82228afddddc763e092",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/README.md": "cb7d177d98ff53e3c2b02ae990bd572f1f5d69f72a54bcec23dcf19e862b2a0f",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/REVIEW.json": "a644912c0de461f0a6266fca1497e5a946cd3740152126711f1e16ac54b9516f",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/REVIEW.md": "ee3eed38b4034b8238333ac50573581a4f9979723674d61d6a2bd3e88bccee50",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/__init__.py": "2d2b7c2a9ff7659c3c36b81dce5d19803727eba052277c47d8ef64a64bde4b61",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/__main__.py": "0f30fb629b982a56d3c90b3dc4bd3f06ab2883a341abc21086d9fa5e55c084e5",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/results.json": "d003792f75bd996efeccfc3497627b575a071da45b5ef40da7c46590d1c5396a",
+    "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/test_context.py": "8a954fea94542af301d81ef25572d72f2658d7b670501caebb2edcde39737735",
+    "openwave/mamenas_visser/row_08_submission/freeze_manifest.py": "3cdd149e332f0e07f6af46d5ba9adb7d0c1638879e3f5077ee29e5e2f227fd06",
+    "openwave/mamenas_visser/row_08_submission/headline.py": "0790b425659f3675ffe56a1b4893a4daa38bb0c76c6406d20177110e569580e7",
+    "openwave/mamenas_visser/row_08_submission/reader_lib.py": "c84befcad9290f3eb21d84cd534136496f67c9f2e3aa88f50e0fc689acd5d63f",
+    "openwave/mamenas_visser/row_08_submission/registered_run.py": "f28a2e7fc6113802e51856a69594516f40f4519dafd4cfea7630653baee6f1eb",
+    "openwave/mamenas_visser/row_08_submission/simulator.html": "c730923cc2ba9222fb535db221268e2d318950bd933da1aed686658f04d06df0",
+    "openwave/mamenas_visser/row_08_submission/source.tar.gz": "3697375732a5f63da2cb4dba2aa5e2fe11d6edae7279235b8613f0bb7e31f490",
+    "openwave/mamenas_visser/row_08_submission/test_ow08_filing.py": "47af37417e2b267b497562b6dc6e61607730cfa04f5a773c8d4439c23468cc4d",
+    "openwave/mamenas_visser/row_08_submission/verify_manifest.py": "8aff09dae555aef4337fc3af569d1f15f3fc6bfc8fbcd56c709e579c59e68213",
+    "openwave/mamenas_visser/row_08_submission/verify_source.py": "05b424f6c33a770cc87913b91d9a6b41ab996fa1ee63f3461cbba14933a4bccf",
+    "openwave/mamenas_visser/row_09_submission/ANCESTRY.json": "4797bce107a61f7d9899238d4c2d66c19ac53c14cae5921b5c67d7b65be3a2ce",
+    "openwave/mamenas_visser/row_09_submission/ANCESTRY.md": "9f6e642ebda168610a6207d740332eb2a9dc241c605a472527a9c1a6677360a8",
+    "openwave/mamenas_visser/row_09_submission/BOUND_COMPONENTS.json": "172a48724304f13ab199268a6aa0011be1a4adee13be06488fe9f5f855b1ec0a",
+    "openwave/mamenas_visser/row_09_submission/CELL.md": "d275f743107a71943f90ec1a4c180212d62fe9cfb515ddc8b1c72fc9a5f8e6bc",
+    "openwave/mamenas_visser/row_09_submission/CENSUS.md": "546ec4636af398a3cf5cc980f529b4354ee0f65d6c44a40786cb9be28b38d505",
+    "openwave/mamenas_visser/row_09_submission/CHECKLIST.md": "8a5c2cc6b6d5b9864fd4e4df9cab0526dbfbe7a2e1a067122526471843beda8b",
+    "openwave/mamenas_visser/row_09_submission/CHOICES.md": "4d5afd75ae476f4de7e3d4054b5f9ae19d04205760a39c2bc7f707d3058fef51",
+    "openwave/mamenas_visser/row_09_submission/CLAUSES.md": "1a4d7e8f01bf0769db675e8ffed9466eaa640050adbe02cd4a0942f4f548c17a",
+    "openwave/mamenas_visser/row_09_submission/CLEAN_SOURCE_EVALUATION.json": "29a7868f994c6ae2f79802e0482a3cb203e64b1e4462dea334b009c52f6bbeb8",
+    "openwave/mamenas_visser/row_09_submission/CLEAN_SOURCE_REPLAY.json": "ff6f074b4c929da64726577703e628b637a0411c659800b7526d17dd01a44a04",
+    "openwave/mamenas_visser/row_09_submission/COMMANDS.json": "a094c768d1ce3ad5ba6db9faee62de54bdd0959122283abc7c5b9d8175266c72",
+    "openwave/mamenas_visser/row_09_submission/CONTROLS.md": "23157c9053a00f5412e5cedc38e04b9e736a1ebd6089dfac1e0b66ced3504276",
+    "openwave/mamenas_visser/row_09_submission/DESIGN.md": "eea1a1539cc7bb38301973a383bba859d0a67a3d464855d84c2d46503bb836b8",
+    "openwave/mamenas_visser/row_09_submission/ENVIRONMENT.json": "25a0ad93b21b6da038534404277d872b3497e5e6171365282a8fc4653abc0d55",
+    "openwave/mamenas_visser/row_09_submission/EVALUATION_OVERLAY.json": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+    "openwave/mamenas_visser/row_09_submission/GATES.md": "a4113b6761a2342ac8108a7f83636751c6ee24086c6671626141073c5c891a82",
+    "openwave/mamenas_visser/row_09_submission/MANIFEST.sha256": "9d2be5832591790aeac5a5caaf78d4f07f433e6eb59d9f768c7c59f4c97852f7",
+    "openwave/mamenas_visser/row_09_submission/METHOD_NOTE.md": "85814f3a1fff5c93f0d693bcec2cac71eb02604871d85493da1440883873a4a7",
+    "openwave/mamenas_visser/row_09_submission/OUTGOING.json": "b2724f4ac1c38fed8975784e49022c6c02d35b0fd27315b439373ef035ff8b9c",
+    "openwave/mamenas_visser/row_09_submission/PIN.md": "f6ee154d089683e48b276285910770e95874bd257db011bed3d57ca014d7cf4d",
+    "openwave/mamenas_visser/row_09_submission/PIN_TRANSITION.json": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
+    "openwave/mamenas_visser/row_09_submission/PREREG.json": "eff6f3f4a013930570d9b5dc8d8e8ffa537511bf8a21ab23c27a4d2323cb75ea",
+    "openwave/mamenas_visser/row_09_submission/PR_DRAFT.md": "ab8c3466f8f3c5999f30173a1105b4667d333139a5e10ebd4af1d6e006be4346",
+    "openwave/mamenas_visser/row_09_submission/README.md": "88b41641f96cd474a027d848a0ca544076a0c0ee267c63a156a62eeefcc7114f",
+    "openwave/mamenas_visser/row_09_submission/REGISTERED_TASK_DRAFT.md": "cbc997adfe87f05e41267a15fc8ac48c79d525f50aec292ec31a77162faa4104",
+    "openwave/mamenas_visser/row_09_submission/REGISTRATION_GUARD_TEST.json": "48303d094578d13bd642724a6a27da9685a1e2584e8e92fc70f48f416e6f0211",
+    "openwave/mamenas_visser/row_09_submission/REPOSITORY_CHECKS.json": "30de0abaf01a0be93999d4cd5090687d073b4b71f0976bc1b36a8d1021622714",
+    "openwave/mamenas_visser/row_09_submission/SIMULATOR.md": "33f3d8203aa61f3b377051d0b0a233658b1e135ee466a46115898dce97cff16e",
+    "openwave/mamenas_visser/row_09_submission/SIMULATOR_TESTS.json": "d80d287304a4db6c217f6918524c0ac55bcff16d3922bce1e3a36d2fae96566d",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_JOIN.json": "1a7d55de345301ab9b15a2b90719267f20d78c935ac55bbd1a2624bcbcf6dfb9",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_JOIN.md": "55fe7ffb513cf2ed96e89dc1db473f3216f7c1b1f242267d6a37e6c32224e6ad",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_MAP.json": "998a5f9ab712647e34290cf132e877e449d5336649181e96e7d85e9ec3d73853",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_REPLAY.md": "7bf484784442ff404570439c24f1b5775af59d63b33eb67a73e0257a5727d0a5",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_VERSION.json": "89432c67cdef74503aaf68c600b203197863f5fff73352edbfceb34fcd0afd77",
+    "openwave/mamenas_visser/row_09_submission/STATUS.json": "3fd0fffad0a5469d652c39d444ed83628c99575bea2d625cc7e947c7662784cd",
+    "openwave/mamenas_visser/row_09_submission/UPSTREAM.json": "49c1453f9d3f8e16f37cdf5a9044fc542c105700b87189b6c8682369ee0dd0e8",
+    "openwave/mamenas_visser/row_09_submission/VALIDATION.json": "e2bc0560f54fcf92e490aed5925fb0ad3918b91ab31b4e2e557bac90f46989b1",
+    "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/CLOCK_FIELD.md": "bc524e913fb81b67b5ba9789440ea385a86a1f7fb97a4c81c263665993125c9e",
+    "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/defect_field.py": "7b5dd895029e35a92104025374212ec39edbabb85404379c4353d256a564688a",
+    "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/field_clock.py": "858d8d5e88e1b4487d99f7ecf5874ee3c37d3825ae4fead0e5c00aba0f6299f4",
+    "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/CLOCK_FIELD.md": "4a915632c04338b1ed30778b563767301724325766f9016d8e211bb9bb741c40",
+    "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/defect_field.py": "35fa2337f556a204e339e6ef389fbe17585d1e41091f5ee78d7787bc6495a5d6",
+    "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/field_clock.py": "858d8d5e88e1b4487d99f7ecf5874ee3c37d3825ae4fead0e5c00aba0f6299f4",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Dynamics/StoneConverse.lean": "12894f7096df29168643cc6afb87aaafc1f2ccdee968e9de5738f09ab2305849",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Screen/DiscreteCoulombGreen.lean": "a58830d60688b7df505d2c8cbc1ff2290b057f9be055def25db7006fae7bd078",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Screen/SeamCurrentCarrierQuotient.lean": "e5f712cbccc5a1462945f0cb511a47064fe10818748498021d5c70ae169a933f",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Time/ClockReadout.lean": "bbe0b9d99047a4de4e2bbc5cf01ec026bfa26e6fb63212702a5be8080053266d",
+    "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Time/ObserverHistory.lean": "b475c006acb7c88a850f549cbe7c49adb6884e152ba6eb0fe19f9936d0f32374",
+    "openwave/mamenas_visser/row_09_submission/dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean": "09fc27cd904ed9a5e7e9a78d0065f23e5947460bd5c3285b446053a24a8599b8",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/DESIGN.md": "3e5080ea276b6332c2420d0121769008a069fd79903e00ea96b9201532830421",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/__main__.py": "1efa18aa1d3ab34d7424f5d11f9eadf03f39f123b836f1fb0ab8a3bd874f5e08",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/REVIEW.json": "f4fcc4fc84fd80f748e81df6301673d6209d189f84b1b287d3647078fbdbb021",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/DESIGN.md": "1b024f966b1d0846abad0b3d42d5efab497d382f87a14e75dec45819c656c1b5",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/__main__.py": "add6289e8e46fc79b99c075becdd5e84a5c1035f84b9bc0c9994df6246da41ae",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/ChargeTransfer.lean": "63d685ddca43658391dc2054199880101bc74b00e5cdc7fa2329a9ec887632c1",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/ComparisonGreen.lean": "154a05be38494f802f3ea4b7d0c334a5bcfcd95fbf94127bd696f14c484de373",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md": "ded904a97484bfdffe14348a5dec6b8feb4217816b76a049462e3cde34169e81",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/instrument.py": "f817113d9b31794251d6041cbb02934eac55dee2f175c2b54ca65f4727da8e77",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py": "2a4d527a4b4706e2086ae3bff9f2bd91006ea10af3ac6200fce9af45cf0303d2",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md": "78e87f420c94020d87b304151446357eb4420dc888f817d4eab6d3cb12d84ecb",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/receiver.py": "4411778dd58cdba3d40bdbd6ad38e92e9b9e09357a6aa11b6c648bfac67256a4",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL0.npz": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL1.npz": "c7d4ad87b09d9158a3d9be60c537d1aaecc69e951e6a9979e505e0162e134d4b",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL2.npz": "e7273bbd0e814abf49f3a333ecfe58a542262aee7d2399db677d15c19fcac673",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/experiments/mamenas_visser/__main__.py": "8cd7b63ca3c1c60e56ad960075ea071d7160bc39cac51e433556f75852d7b6d9",
+    "openwave/mamenas_visser/row_09_submission/dependencies/model/experiments/mamenas_visser/defect_field.py": "35fa2337f556a204e339e6ef389fbe17585d1e41091f5ee78d7787bc6495a5d6",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/CurrentAttachment.lean": "a899c1fce162ef853613699098a7e49d3f50cdf7d97a4e82622473b87a1c546b",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/DESIGN.md": "3e5080ea276b6332c2420d0121769008a069fd79903e00ea96b9201532830421",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/README.md": "aec90960a0597fff936575a7a966b174394e9dd9335b59f8e4a1b27338d098b3",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/REVIEW.json": "a3f5f049525e3bfaf63f0ff4563580a1b01e81b4159fdf4d88b3a457dcaaa826",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/REVIEW.md": "862b59c303fe93f576e0628ea8730f8cb98a9c6e334391e5695f07a99b88aa0d",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/__init__.py": "b3eb8f70c783234e3bc3b03e92fc0908fdd8e881ab190bb4a3aa12a64104b669",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/__main__.py": "1efa18aa1d3ab34d7424f5d11f9eadf03f39f123b836f1fb0ab8a3bd874f5e08",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/DESIGN.md": "6db08c7f049e165ae304162bd2128b475cadfda851b08aefde5684a2d2c019d5",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/PILOT.json": "c502c7b7eddd0f8bbd03a8c0e78b7752a8cfd7fb25b963b4cffe14e706fbe69b",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/README.md": "6a012f591913ff91f10d17ac9086512d0cfb0f6127a0eb48485d3433c3069ed8",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/__main__.py": "8459fcf4ac2c247d089a6217ae2143a1a362695d64e4e4fc456b4d89c389bf27",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/results.json": "112645d797e478340cdcdd4571434848e73c7ba9bf247e3ffe0adbfba76c0489",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/results.json": "1ec9a512be43482ec151867c6fe8a7225d8fc1c3527d81b8bd50b618a55de4c4",
+    "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/test_attachment.py": "cb4e04d50318fd90d825ccc332793004eb92a85ad41b0837a18a6191b0d4b675",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/DESIGN.md": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/ObserverTime.lean": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/PROOF.md": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/README.md": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/REVIEW.json": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/REVIEW.md": "790a6545b4af7059ec1e25567d30d8c128898457b71b6a08e1f53830f2b15633",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/__init__.py": "44861b46637cc10ebd433773713b58dca4f2d5d5283365fb2cf6cd7146ddfd49",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/results.json": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+    "openwave/mamenas_visser/row_09_submission/evidence/observer_time/test_time.py": "8a6284f79b353b177aaabbccc4e594d70b6a68d18c6cca3ca32930c6fed34e34",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/DESIGN.md": "1b024f966b1d0846abad0b3d42d5efab497d382f87a14e75dec45819c656c1b5",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/README.md": "20d366e595c5e7223b3e287f3994443368b2879b5b1c527c4a835ae32f11bc82",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/REVIEW.json": "8b5daf13cdaf059e6899d4d9ecfe3b8ca7877917c9333a0020aac3693ff90b1e",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/REVIEW.md": "9db5be96b094b62ea07910d4d36c75020ed5b7a8134f8549610e001f807dfb88",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/WeakInertia.lean": "32c63076e22cc333af89a79e6f906bf2c654e1a038ace6800e92a80ba539c8be",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/__init__.py": "f2c9bdcd52c969abc25099d88c3a49536302e2dea2e80a475d25959513b1c503",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/__main__.py": "add6289e8e46fc79b99c075becdd5e84a5c1035f84b9bc0c9994df6246da41ae",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/results.json": "2476a72b24a28aeb7f110cab8e5af907779007516653e0091ad39bef676875a8",
+    "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/test_inertia.py": "a3d80253b72328ab002792ff80c6edd74bf1ab208d70e752dbbea3c640392653",
+    "openwave/mamenas_visser/row_09_submission/headline.py": "d9459b9cb0b25da90472f547e2f245419446b61e74eaeaa9a2c1098d10754901",
+    "openwave/mamenas_visser/row_09_submission/preview/row09-1440.png": "82170971d0fb755421a165640e8a94d79c4f4475aaeaf1e679bc3c66d30bc894",
+    "openwave/mamenas_visser/row_09_submission/preview/row09-430.png": "692df958e1d628001269346309b7d23fdaccdfcb5acd911e8389123c19a86519",
+    "openwave/mamenas_visser/row_09_submission/registered_recount.py": "0eb2852859e864b3036bf9dc745ed9dabc1cc9f4cb9151e30ef2e08a994271b9",
+    "openwave/mamenas_visser/row_09_submission/registered_run.py": "d0903e5c423559c10dcb8122a341aad7dea688ed3e3339ab51641d10d4e18eaa",
+    "openwave/mamenas_visser/row_09_submission/simulator.html": "7f6fba99c31cd8c2d8bc2507696e45572afca94d49f1aa7f3c5846b91c4483ca",
+    "openwave/mamenas_visser/row_09_submission/source.tar.gz": "d77cf79ecf459985b99472236003d1f1e736428d58ebdad4f6ca6fe6da44ac3b",
+    "openwave/mamenas_visser/row_09_submission/test_ow09_filing.py": "08ad2b88de8a12ee0d48b5f08a90924d6562b691fc438dffeb79147dc513bd09",
+    "openwave/mamenas_visser/row_09_submission/verify_manifest.py": "688840d3c98c02544ca97c45d8bc962952aee56bebcce4673baedd79c57f0893",
+    "openwave/mamenas_visser/row_09_submission/verify_source.py": "0fe97aa8db1510f30b448538672f953c8b0cb9e8e8e8fc24f6621fbd3a0ef717",
+    "tools/openwave_previews/README.md": "9f457f8d72aeeac415b94ad874686bb4cb976f68af787d840f91ae1697baefa7",
+    "tools/openwave_previews/TEST_REPORT.json": "4c1cc72ae0de33be9a53bcb37839c22b313825307246071f88fb2d1463e32fee",
+    "tools/openwave_previews/build.py": "b9293a4ce2c381ad9d6a85e3510df756b8cb4beb67d7e33352965e11668b886f",
+    "tools/openwave_previews/row8.js": "df16a8ea126cc7585091f8737e6652d2be4155953ffac0e9d2675d745cd9bd3a",
+    "tools/openwave_previews/row9.js": "24b21560e3cf658f31e8dfbce191595312a23b7ceaacbe7e0eb976526cad195c",
+    "tools/openwave_previews/test_browser.cjs": "e355809960ddab93e640a6233232c9745c22303d11e805558e6821d5b96b48fc",
+    "tools/openwave_previews/test_previews.cjs": "d891d1ccbd5b19ff49b6ab0ab68b236fdda791d8c6a3ee4b3e70df1c0dba91ef"
+  },
+  "evaluation_overlay": {
+    "model/candidate_laws/mamenas_visser/EVALUATION.json": "6bb48c5d6895af42ae66c31cd2d0abcca094a2ca54b0411cb514824fc96f6855",
+    "model/evaluation/EVIDENCE.md": "81f437d222c9d71d9a4c0a9f314e28c16670b59270a8d23eed9eeab60091a4ab",
+    "model/evaluation/openwave_criteria.json": "91b9e447ff3233e7ea140df7a4e5e55e8cce6530c1ec176317b7b8f018843dad"
+  },
+  "evaluation_overlay_report_sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+  "packets": {
+    "row_08_submission": {
+      "manifest_sha256": "26733268cbf902088f03e48c24e329e29438589df60bd0c4597bc616fc090ff6",
+      "payload_files": 117,
+      "cell_sha256": "0ad2c607e91e577e0a5230138c634ffc881b4ed34c52f9d29ccb00d63460fd66",
+      "pr_draft_sha256": "d028118bb850c8d5cf3ed0412bda2fa06a039aa6c325994fefcdacdfcd69e905"
+    },
+    "row_09_submission": {
+      "manifest_sha256": "9d2be5832591790aeac5a5caaf78d4f07f433e6eb59d9f768c7c59f4c97852f7",
+      "payload_files": 121,
+      "cell_sha256": "d275f743107a71943f90ec1a4c180212d62fe9cfb515ddc8b1c72fc9a5f8e6bc",
+      "pr_draft_sha256": "ab8c3466f8f3c5999f30173a1105b4667d333139a5e10ebd4af1d6e006be4346"
+    }
+  },
+  "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "future_upstream_new_paths": {
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/CELL.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/CELL.md",
+      "sha256": "0ad2c607e91e577e0a5230138c634ffc881b4ed34c52f9d29ccb00d63460fd66",
+      "bytes": 435
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/CHECKLIST.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/CHECKLIST.md",
+      "sha256": "a7338018c4711dcc0fcd3b89b681d4d5882a1a13b8cc560c77af91a6764eb6c9",
+      "bytes": 7837
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/CLAUSES.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/CLAUSES.md",
+      "sha256": "064e246c4dfbc2ef2fcdd8a9b856d1b755bf17cb2ad9ca6e3eed5df978d1b4e5",
+      "bytes": 2683
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/CLEAN_SOURCE_EVALUATION.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/CLEAN_SOURCE_EVALUATION.json",
+      "sha256": "29a7868f994c6ae2f79802e0482a3cb203e64b1e4462dea334b009c52f6bbeb8",
+      "bytes": 172
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/CLEAN_SOURCE_REPLAY.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/CLEAN_SOURCE_REPLAY.json",
+      "sha256": "ff6f074b4c929da64726577703e628b637a0411c659800b7526d17dd01a44a04",
+      "bytes": 1463
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/CONTROLS.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/CONTROLS.md",
+      "sha256": "d8c77475cedd9ebf1fd2706c6b4c4a3114de6e77657f0943cafc27cd057ae967",
+      "bytes": 2463
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/DESIGN.md",
+      "sha256": "2a04ea99ff0f9c3ef57e8f6e7ca8bd9e7606187d35db1167f8f98bd73d79f2ee",
+      "bytes": 6786
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/ENVIRONMENT.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/ENVIRONMENT.json",
+      "sha256": "ef34c4e67dead433dc06984170d228dc075bd1219dc55d4d8166019a02fe2548",
+      "bytes": 696
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/EVALUATION_OVERLAY.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/EVALUATION_OVERLAY.json",
+      "sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+      "bytes": 2335
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/MANIFEST.sha256": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/MANIFEST.sha256",
+      "sha256": "26733268cbf902088f03e48c24e329e29438589df60bd0c4597bc616fc090ff6",
+      "bytes": 13152
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/METHOD_NOTE.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/METHOD_NOTE.md",
+      "sha256": "a76f08d8c45c0122f79fa7a93b74b62110587f97a157057e018e3eb109eec658",
+      "bytes": 3023
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/OUTGOING.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/OUTGOING.json",
+      "sha256": "932eba51709284a58e68f39748b211bf4d7fd1ff3c7f21f65664b4e0fee2c56a",
+      "bytes": 1504
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/PIN.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/PIN.md",
+      "sha256": "04844d66cc14b44380f35d306d7ef434f970040bb8681246a9ff4ecc4a58276c",
+      "bytes": 1830
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/PIN_TRANSITION.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/PIN_TRANSITION.json",
+      "sha256": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
+      "bytes": 9304
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/PREREG.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/PREREG.json",
+      "sha256": "e3ecd78e099b705c7e6c244a21190c05dccb478d0a79d7981eee101793b41b66",
+      "bytes": 754
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/PR_DRAFT.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/PR_DRAFT.md",
+      "sha256": "d028118bb850c8d5cf3ed0412bda2fa06a039aa6c325994fefcdacdfcd69e905",
+      "bytes": 2022
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/README.md",
+      "sha256": "f6e13489a6d581749d42a6eceb142855fdc246ee3f6d8e821d742683faaf4c52",
+      "bytes": 1885
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/RECEIPT.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/RECEIPT.json",
+      "sha256": "c316569e2b3d74444f45093f03edfcf8b80a1f1966e8e93b16205563e700473a",
+      "bytes": 1350
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/REGISTERED_TASK_DRAFT.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/REGISTERED_TASK_DRAFT.md",
+      "sha256": "37c045d3926e9097fb65bfa1aac3e5d9b4a2da9af6961978309f540125a2f442",
+      "bytes": 2814
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/SIMULATOR.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/SIMULATOR.md",
+      "sha256": "60f346b84745f74b3334c51ebb9fc974f65a222481130701e36d35acef2a9861",
+      "bytes": 696
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/SIMULATOR_TESTS.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/SIMULATOR_TESTS.json",
+      "sha256": "899b6d92c419d9fcd3b6b4fef407e49babf5ff276a08d4bb87c24cd11dfee4a8",
+      "bytes": 2722
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/SOURCE_ARCHIVE.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/SOURCE_ARCHIVE.json",
+      "sha256": "4dab67af7b2183e0bd89359a18a2412b2bb0aba2330967d9b294e0a8296423be",
+      "bytes": 458
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/SOURCE_MAP.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/SOURCE_MAP.json",
+      "sha256": "b978888b714237cfc7d962d1c38472e290b7ac295167d5286954acd960441bc2",
+      "bytes": 11398
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/SOURCE_REPLAY.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/SOURCE_REPLAY.md",
+      "sha256": "55c122a4eeefa32e2d0cf482d8ef05145bc9637ff70a878e6cd67ee6db74d722",
+      "bytes": 974
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/SOURCE_VERSION.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/SOURCE_VERSION.json",
+      "sha256": "89432c67cdef74503aaf68c600b203197863f5fff73352edbfceb34fcd0afd77",
+      "bytes": 24779
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/STATUS.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/STATUS.json",
+      "sha256": "bb2ea23d793c2772fe50cde71cc9e0dd5ace2b336a4cc9a118837d16bcc79916",
+      "bytes": 712
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/VALIDATION.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/VALIDATION.json",
+      "sha256": "3dd36c1858807a0beabb5bafe5400b4afca7430182c08d16c1a234f9ac0b53ac",
+      "bytes": 7093
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/charge_reader.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/charge_reader.py",
+      "sha256": "8df1ee31c24f54073b09574910f67a143be261c01ea52f5ddc72b27b3c09aaab",
+      "bytes": 2613
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/Lean/Dynamics/StoneConverse.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Dynamics/StoneConverse.lean",
+      "sha256": "12894f7096df29168643cc6afb87aaafc1f2ccdee968e9de5738f09ab2305849",
+      "bytes": 36803
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/Lean/Time/ClockReadout.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Time/ClockReadout.lean",
+      "sha256": "bbe0b9d99047a4de4e2bbc5cf01ec026bfa26e6fb63212702a5be8080053266d",
+      "bytes": 9382
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/Lean/Time/ObserverHistory.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/Lean/Time/ObserverHistory.lean",
+      "sha256": "b475c006acb7c88a850f549cbe7c49adb6884e152ba6eb0fe19f9936d0f32374",
+      "bytes": 3609
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md",
+      "sha256": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+      "bytes": 114555
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/SPEC.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/SPEC.md",
+      "sha256": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+      "bytes": 7954
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/candidate.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/candidate.py",
+      "sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+      "bytes": 6263
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py",
+      "sha256": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+      "bytes": 3082
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py",
+      "sha256": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+      "bytes": 5925
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/DESIGN.md",
+      "sha256": "bfab72577fc57df892b20ee57a32d6b25340d60e1e0fe2294c1356c36bb377e4",
+      "bytes": 2875
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/__main__.py",
+      "sha256": "c132de6ff3e90bbf6e5f86161f1b2ac5502d9f0c078ffe717b7ba3963c1cac52",
+      "bytes": 7633
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md",
+      "sha256": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+      "bytes": 7218
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json",
+      "sha256": "7dd0c88e05e948005459ea8fa0260bfd72bbcc956d81d4a6149edf703b3d8db0",
+      "bytes": 6763
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py",
+      "sha256": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+      "bytes": 16797
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md",
+      "sha256": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+      "bytes": 3310
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean",
+      "sha256": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+      "bytes": 2135
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md",
+      "sha256": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+      "bytes": 3312
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md",
+      "sha256": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+      "bytes": 4929
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json",
+      "sha256": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+      "bytes": 4578
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py",
+      "sha256": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+      "bytes": 7456
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json",
+      "sha256": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+      "bytes": 542695
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/REVIEW.json",
+      "sha256": "af05fce6ccc0513c334c6200726d9214c5b75a59aba163fcddaa3daaf8ebdab6",
+      "bytes": 6308
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py",
+      "sha256": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+      "bytes": 11859
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/attachment.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/attachment.py",
+      "sha256": "e1bfba032ff0a64465d3f4ef3e158b3da688c27bd236397496cefa7ae605eafe",
+      "bytes": 3384
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/PROTOCOL.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/PROTOCOL.md",
+      "sha256": "eac10f4666d2944358b9d84bfaf2ee38251610334528f82228afddddc763e092",
+      "bytes": 5314
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/__main__.py",
+      "sha256": "0f30fb629b982a56d3c90b3dc4bd3f06ab2883a341abc21086d9fa5e55c084e5",
+      "bytes": 13403
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py",
+      "sha256": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+      "bytes": 7057
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py",
+      "sha256": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+      "bytes": 7933
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py",
+      "sha256": "2a4d527a4b4706e2086ae3bff9f2bd91006ea10af3ac6200fce9af45cf0303d2",
+      "bytes": 7973
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md",
+      "sha256": "78e87f420c94020d87b304151446357eb4420dc888f817d4eab6d3cb12d84ecb",
+      "bytes": 4274
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py",
+      "sha256": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+      "bytes": 4299
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/executable_model/carrier.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/executable_model/carrier.py",
+      "sha256": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+      "bytes": 9483
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/dependencies/model/experiments/mamenas_visser_formation/reference.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/dependencies/model/experiments/mamenas_visser_formation/reference.py",
+      "sha256": "ec981d923a89ce56a1bea04d4a86fc155d2363a60ea85a5ee389bc8efc6954a6",
+      "bytes": 7158
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/DESIGN.md",
+      "sha256": "bfab72577fc57df892b20ee57a32d6b25340d60e1e0fe2294c1356c36bb377e4",
+      "bytes": 2875
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/PrimaryControl.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/PrimaryControl.lean",
+      "sha256": "742986fb48b3fc762dbccdd1661c006a7eee1d03eea7c6f2ee7638d19323259c",
+      "bytes": 2118
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/README.md",
+      "sha256": "f9818299b3d985242dca3da0301d01d0305463aaaf0bacdcc866aade3bc01076",
+      "bytes": 2295
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/REVIEW.json",
+      "sha256": "ad659b4552de03b89f09b0d0686cd142d632f293f9d3ab814a84942e5c3c02bc",
+      "bytes": 4474
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/REVIEW.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/REVIEW.md",
+      "sha256": "486c793c7e5a719cfe854bb3f193a69f37d5122e22f7d6d15983c9204417b805",
+      "bytes": 3848
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/__init__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/__init__.py",
+      "sha256": "e0b12cdbc3ba0b28c8d869de1211ba6bbe24a15213890596063bc0e2c339d5fc",
+      "bytes": 84
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/__main__.py",
+      "sha256": "c132de6ff3e90bbf6e5f86161f1b2ac5502d9f0c078ffe717b7ba3963c1cac52",
+      "bytes": 7633
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/results.json",
+      "sha256": "032f1ea65552fec706763da21f2c0cf7cd9ddbc4bfe98b24a6393ceb88982955",
+      "bytes": 4161867
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/acceptance_controls/test_controls.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/acceptance_controls/test_controls.py",
+      "sha256": "5d38850cd820ef6b009aa9dd5de9ccfa29b1f15a02b65c34b129b5a13a227685",
+      "bytes": 1098
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/MatchedWire.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/MatchedWire.lean",
+      "sha256": "e15b088480984fd6e430462e6ee3f4bb8256c32026e12050a4cfd93f4a1b769c",
+      "bytes": 2257
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/PROTOCOL.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/PROTOCOL.md",
+      "sha256": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+      "bytes": 7218
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/README.md",
+      "sha256": "a2864f6af44ca0b90df606a47f058ea0342a32edc71009a6ed757dcd7e066e39",
+      "bytes": 3545
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/REVIEW.json",
+      "sha256": "7dd0c88e05e948005459ea8fa0260bfd72bbcc956d81d4a6149edf703b3d8db0",
+      "bytes": 6763
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/REVIEW.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/REVIEW.md",
+      "sha256": "56e95a14f46e3f68f196827102208b0d278461823a9d9d8cd4fdea1e0ac33956",
+      "bytes": 8857
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/__init__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/__init__.py",
+      "sha256": "b47004c393bdaa2197da4b0de99fc001005dfc29b5f0fc41cf4af894d2792d19",
+      "bytes": 76
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/__main__.py",
+      "sha256": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+      "bytes": 16797
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/results.json",
+      "sha256": "95b08a5e6aa6709e9e69650b4990f8bdc245ff94f14cd53a210fe0db46693dfe",
+      "bytes": 5821728
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/matched_clock_wire/test_wire.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/matched_clock_wire/test_wire.py",
+      "sha256": "5c57a50df194aa9d8cdccd1943cfc61f6ce5bc3e3180d0f7a415b6ce4c1bbb77",
+      "bytes": 3992
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/DESIGN.md",
+      "sha256": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+      "bytes": 3310
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/ObserverTime.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/ObserverTime.lean",
+      "sha256": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+      "bytes": 2135
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/PROOF.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/PROOF.md",
+      "sha256": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+      "bytes": 3312
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/README.md",
+      "sha256": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+      "bytes": 4929
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/REVIEW.json",
+      "sha256": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+      "bytes": 4578
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/REVIEW.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/REVIEW.md",
+      "sha256": "790a6545b4af7059ec1e25567d30d8c128898457b71b6a08e1f53830f2b15633",
+      "bytes": 5476
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/__init__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/__init__.py",
+      "sha256": "44861b46637cc10ebd433773713b58dca4f2d5d5283365fb2cf6cd7146ddfd49",
+      "bytes": 80
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/__main__.py",
+      "sha256": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+      "bytes": 7456
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/results.json",
+      "sha256": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+      "bytes": 542695
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/observer_time/test_time.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/observer_time/test_time.py",
+      "sha256": "8a6284f79b353b177aaabbccc4e594d70b6a68d18c6cca3ca32930c6fed34e34",
+      "bytes": 1125
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/PROOF.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/PROOF.md",
+      "sha256": "9041bbe534b24e3d0b535fa9c59acd5ec160dfc39d62ada099be44994b27fe3f",
+      "bytes": 6742
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/PROTOCOL.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/PROTOCOL.md",
+      "sha256": "98bc0e6a0e10a34a51905e74097ab621adc4c341e4d5f68405aafec18d473171",
+      "bytes": 9075
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/ParticleHole.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/ParticleHole.lean",
+      "sha256": "d85e18bd1f8d41f7e9674537d1d83fd4f3654ec48d787bd5ea900e3a3c5ac4df",
+      "bytes": 1653
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/README.md",
+      "sha256": "78014a4499c4ea97383038a7bd40e3295377a2cc1b5e9bb48e95bb3c0273883f",
+      "bytes": 7021
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/REVIEW.json",
+      "sha256": "af05fce6ccc0513c334c6200726d9214c5b75a59aba163fcddaa3daaf8ebdab6",
+      "bytes": 6308
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/REVIEW.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/REVIEW.md",
+      "sha256": "5312a7d1bc7476a49560bda4de118a2900f4aaecc9747f6aeb3b58c89d3366c8",
+      "bytes": 8406
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/__init__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/__init__.py",
+      "sha256": "552b3b16a03853d4f989f341b37815319eea1edd71677e40a94729bcd65f1c49",
+      "bytes": 80
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/__main__.py",
+      "sha256": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+      "bytes": 11859
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/attachment.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/attachment.py",
+      "sha256": "e1bfba032ff0a64465d3f4ef3e158b3da688c27bd236397496cefa7ae605eafe",
+      "bytes": 3384
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/phase.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/phase.py",
+      "sha256": "546740b7190c32b33e38eaeef5133e3f0a9b5521cd43cee912aea46763f50c9d",
+      "bytes": 5304
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/results.json",
+      "sha256": "cc917197a1854cd402d22d440d017a7379cfb65622c7bf47bca5aba55332dabc",
+      "bytes": 5294098
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/particle_hole/test_particle_hole.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/particle_hole/test_particle_hole.py",
+      "sha256": "c40f3aaef347ecea61e074504f00cc8aa3dd9c91ef3678ada7b4b85d0741ee56",
+      "bytes": 2281
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/ClockContext.lean": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/ClockContext.lean",
+      "sha256": "218b03c787b028f7811631026873502dd7a740fc054572ba140744f4f88b00fe",
+      "bytes": 1220
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/PROTOCOL.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/PROTOCOL.md",
+      "sha256": "eac10f4666d2944358b9d84bfaf2ee38251610334528f82228afddddc763e092",
+      "bytes": 5314
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/README.md",
+      "sha256": "cb7d177d98ff53e3c2b02ae990bd572f1f5d69f72a54bcec23dcf19e862b2a0f",
+      "bytes": 6747
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/REVIEW.json",
+      "sha256": "a644912c0de461f0a6266fca1497e5a946cd3740152126711f1e16ac54b9516f",
+      "bytes": 3724
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/REVIEW.md": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/REVIEW.md",
+      "sha256": "ee3eed38b4034b8238333ac50573581a4f9979723674d61d6a2bd3e88bccee50",
+      "bytes": 4552
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/__init__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/__init__.py",
+      "sha256": "2d2b7c2a9ff7659c3c36b81dce5d19803727eba052277c47d8ef64a64bde4b61",
+      "bytes": 83
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/__main__.py",
+      "sha256": "0f30fb629b982a56d3c90b3dc4bd3f06ab2883a341abc21086d9fa5e55c084e5",
+      "bytes": 13403
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/results.json",
+      "sha256": "d003792f75bd996efeccfc3497627b575a071da45b5ef40da7c46590d1c5396a",
+      "bytes": 10970593
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/evidence/row_08/recipient_chronometry/test_context.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/evidence/row_08/recipient_chronometry/test_context.py",
+      "sha256": "8a954fea94542af301d81ef25572d72f2658d7b670501caebb2edcde39737735",
+      "bytes": 2042
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/freeze_manifest.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/freeze_manifest.py",
+      "sha256": "3cdd149e332f0e07f6af46d5ba9adb7d0c1638879e3f5077ee29e5e2f227fd06",
+      "bytes": 743
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/headline.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/headline.py",
+      "sha256": "0790b425659f3675ffe56a1b4893a4daa38bb0c76c6406d20177110e569580e7",
+      "bytes": 9850
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/reader_lib.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/reader_lib.py",
+      "sha256": "c84befcad9290f3eb21d84cd534136496f67c9f2e3aa88f50e0fc689acd5d63f",
+      "bytes": 11805
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/registered_run.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/registered_run.py",
+      "sha256": "f28a2e7fc6113802e51856a69594516f40f4519dafd4cfea7630653baee6f1eb",
+      "bytes": 3971
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/simulator.html": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/simulator.html",
+      "sha256": "c730923cc2ba9222fb535db221268e2d318950bd933da1aed686658f04d06df0",
+      "bytes": 893384
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/source.tar.gz": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/source.tar.gz",
+      "sha256": "3697375732a5f63da2cb4dba2aa5e2fe11d6edae7279235b8613f0bb7e31f490",
+      "bytes": 1661201
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/test_ow08_filing.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/test_ow08_filing.py",
+      "sha256": "47af37417e2b267b497562b6dc6e61607730cfa04f5a773c8d4439c23468cc4d",
+      "bytes": 2061
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/verify_manifest.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/verify_manifest.py",
+      "sha256": "8aff09dae555aef4337fc3af569d1f15f3fc6bfc8fbcd56c709e579c59e68213",
+      "bytes": 830
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/verify_source.py": {
+      "rer_path": "openwave/mamenas_visser/row_08_submission/verify_source.py",
+      "sha256": "05b424f6c33a770cc87913b91d9a6b41ab996fa1ee63f3461cbba14933a4bccf",
+      "bytes": 1270
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ANCESTRY.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ANCESTRY.json",
+      "sha256": "4797bce107a61f7d9899238d4c2d66c19ac53c14cae5921b5c67d7b65be3a2ce",
+      "bytes": 1862
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ANCESTRY.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ANCESTRY.md",
+      "sha256": "9f6e642ebda168610a6207d740332eb2a9dc241c605a472527a9c1a6677360a8",
+      "bytes": 3935
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/BOUND_COMPONENTS.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/BOUND_COMPONENTS.json",
+      "sha256": "172a48724304f13ab199268a6aa0011be1a4adee13be06488fe9f5f855b1ec0a",
+      "bytes": 1123
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/CELL.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/CELL.md",
+      "sha256": "d275f743107a71943f90ec1a4c180212d62fe9cfb515ddc8b1c72fc9a5f8e6bc",
+      "bytes": 677
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/CENSUS.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/CENSUS.md",
+      "sha256": "546ec4636af398a3cf5cc980f529b4354ee0f65d6c44a40786cb9be28b38d505",
+      "bytes": 4515
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/CHECKLIST.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/CHECKLIST.md",
+      "sha256": "8a5c2cc6b6d5b9864fd4e4df9cab0526dbfbe7a2e1a067122526471843beda8b",
+      "bytes": 7728
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/CHOICES.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/CHOICES.md",
+      "sha256": "4d5afd75ae476f4de7e3d4054b5f9ae19d04205760a39c2bc7f707d3058fef51",
+      "bytes": 6233
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/CLAUSES.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/CLAUSES.md",
+      "sha256": "1a4d7e8f01bf0769db675e8ffed9466eaa640050adbe02cd4a0942f4f548c17a",
+      "bytes": 2953
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/CLEAN_SOURCE_EVALUATION.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/CLEAN_SOURCE_EVALUATION.json",
+      "sha256": "29a7868f994c6ae2f79802e0482a3cb203e64b1e4462dea334b009c52f6bbeb8",
+      "bytes": 172
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/CLEAN_SOURCE_REPLAY.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/CLEAN_SOURCE_REPLAY.json",
+      "sha256": "ff6f074b4c929da64726577703e628b637a0411c659800b7526d17dd01a44a04",
+      "bytes": 1463
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/COMMANDS.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/COMMANDS.json",
+      "sha256": "a094c768d1ce3ad5ba6db9faee62de54bdd0959122283abc7c5b9d8175266c72",
+      "bytes": 1083
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/CONTROLS.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/CONTROLS.md",
+      "sha256": "23157c9053a00f5412e5cedc38e04b9e736a1ebd6089dfac1e0b66ced3504276",
+      "bytes": 3500
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/DESIGN.md",
+      "sha256": "eea1a1539cc7bb38301973a383bba859d0a67a3d464855d84c2d46503bb836b8",
+      "bytes": 5074
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ENVIRONMENT.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ENVIRONMENT.json",
+      "sha256": "25a0ad93b21b6da038534404277d872b3497e5e6171365282a8fc4653abc0d55",
+      "bytes": 509
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/EVALUATION_OVERLAY.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/EVALUATION_OVERLAY.json",
+      "sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+      "bytes": 2335
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/GATES.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/GATES.md",
+      "sha256": "a4113b6761a2342ac8108a7f83636751c6ee24086c6671626141073c5c891a82",
+      "bytes": 2029
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/MANIFEST.sha256": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/MANIFEST.sha256",
+      "sha256": "9d2be5832591790aeac5a5caaf78d4f07f433e6eb59d9f768c7c59f4c97852f7",
+      "bytes": 13444
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/METHOD_NOTE.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/METHOD_NOTE.md",
+      "sha256": "85814f3a1fff5c93f0d693bcec2cac71eb02604871d85493da1440883873a4a7",
+      "bytes": 4166
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/OUTGOING.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/OUTGOING.json",
+      "sha256": "b2724f4ac1c38fed8975784e49022c6c02d35b0fd27315b439373ef035ff8b9c",
+      "bytes": 2166
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/PIN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/PIN.md",
+      "sha256": "f6ee154d089683e48b276285910770e95874bd257db011bed3d57ca014d7cf4d",
+      "bytes": 3323
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/PIN_TRANSITION.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/PIN_TRANSITION.json",
+      "sha256": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
+      "bytes": 9304
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/PREREG.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/PREREG.json",
+      "sha256": "eff6f3f4a013930570d9b5dc8d8e8ffa537511bf8a21ab23c27a4d2323cb75ea",
+      "bytes": 897
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/PR_DRAFT.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/PR_DRAFT.md",
+      "sha256": "ab8c3466f8f3c5999f30173a1105b4667d333139a5e10ebd4af1d6e006be4346",
+      "bytes": 2357
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/README.md",
+      "sha256": "88b41641f96cd474a027d848a0ca544076a0c0ee267c63a156a62eeefcc7114f",
+      "bytes": 3366
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/REGISTERED_TASK_DRAFT.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/REGISTERED_TASK_DRAFT.md",
+      "sha256": "cbc997adfe87f05e41267a15fc8ac48c79d525f50aec292ec31a77162faa4104",
+      "bytes": 3424
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/REGISTRATION_GUARD_TEST.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/REGISTRATION_GUARD_TEST.json",
+      "sha256": "48303d094578d13bd642724a6a27da9685a1e2584e8e92fc70f48f416e6f0211",
+      "bytes": 312
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/REPOSITORY_CHECKS.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/REPOSITORY_CHECKS.json",
+      "sha256": "30de0abaf01a0be93999d4cd5090687d073b4b71f0976bc1b36a8d1021622714",
+      "bytes": 2101
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/SIMULATOR.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/SIMULATOR.md",
+      "sha256": "33f3d8203aa61f3b377051d0b0a233658b1e135ee466a46115898dce97cff16e",
+      "bytes": 707
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/SIMULATOR_TESTS.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/SIMULATOR_TESTS.json",
+      "sha256": "d80d287304a4db6c217f6918524c0ac55bcff16d3922bce1e3a36d2fae96566d",
+      "bytes": 1485
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/SOURCE_JOIN.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/SOURCE_JOIN.json",
+      "sha256": "1a7d55de345301ab9b15a2b90719267f20d78c935ac55bbd1a2624bcbcf6dfb9",
+      "bytes": 2426
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/SOURCE_JOIN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/SOURCE_JOIN.md",
+      "sha256": "55fe7ffb513cf2ed96e89dc1db473f3216f7c1b1f242267d6a37e6c32224e6ad",
+      "bytes": 4468
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/SOURCE_MAP.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/SOURCE_MAP.json",
+      "sha256": "998a5f9ab712647e34290cf132e877e449d5336649181e96e7d85e9ec3d73853",
+      "bytes": 11707
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/SOURCE_REPLAY.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/SOURCE_REPLAY.md",
+      "sha256": "7bf484784442ff404570439c24f1b5775af59d63b33eb67a73e0257a5727d0a5",
+      "bytes": 1174
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/SOURCE_VERSION.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/SOURCE_VERSION.json",
+      "sha256": "89432c67cdef74503aaf68c600b203197863f5fff73352edbfceb34fcd0afd77",
+      "bytes": 24779
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/STATUS.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/STATUS.json",
+      "sha256": "3fd0fffad0a5469d652c39d444ed83628c99575bea2d625cc7e947c7662784cd",
+      "bytes": 1294
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/UPSTREAM.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/UPSTREAM.json",
+      "sha256": "49c1453f9d3f8e16f37cdf5a9044fc542c105700b87189b6c8682369ee0dd0e8",
+      "bytes": 524
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/VALIDATION.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/VALIDATION.json",
+      "sha256": "e2bc0560f54fcf92e490aed5925fb0ad3918b91ab31b4e2e557bac90f46989b1",
+      "bytes": 2884
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/CLOCK_FIELD.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/CLOCK_FIELD.md",
+      "sha256": "bc524e913fb81b67b5ba9789440ea385a86a1f7fb97a4c81c263665993125c9e",
+      "bytes": 16056
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/defect_field.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/defect_field.py",
+      "sha256": "7b5dd895029e35a92104025374212ec39edbabb85404379c4353d256a564688a",
+      "bytes": 10677
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/field_clock.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ancestry/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/field_clock.py",
+      "sha256": "858d8d5e88e1b4487d99f7ecf5874ee3c37d3825ae4fead0e5c00aba0f6299f4",
+      "bytes": 7506
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/CLOCK_FIELD.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/CLOCK_FIELD.md",
+      "sha256": "4a915632c04338b1ed30778b563767301724325766f9016d8e211bb9bb741c40",
+      "bytes": 16067
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/defect_field.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/defect_field.py",
+      "sha256": "35fa2337f556a204e339e6ef389fbe17585d1e41091f5ee78d7787bc6495a5d6",
+      "bytes": 10713
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/field_clock.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/ancestry/53732ce987d06eac90fadf7c7e46b23693bc310c/model/experiments/mamenas_visser/field_clock.py",
+      "sha256": "858d8d5e88e1b4487d99f7ecf5874ee3c37d3825ae4fead0e5c00aba0f6299f4",
+      "bytes": 7506
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/Lean/Dynamics/StoneConverse.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Dynamics/StoneConverse.lean",
+      "sha256": "12894f7096df29168643cc6afb87aaafc1f2ccdee968e9de5738f09ab2305849",
+      "bytes": 36803
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/Lean/Screen/DiscreteCoulombGreen.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Screen/DiscreteCoulombGreen.lean",
+      "sha256": "a58830d60688b7df505d2c8cbc1ff2290b057f9be055def25db7006fae7bd078",
+      "bytes": 50954
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/Lean/Screen/SeamCurrentCarrierQuotient.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Screen/SeamCurrentCarrierQuotient.lean",
+      "sha256": "e5f712cbccc5a1462945f0cb511a47064fe10818748498021d5c70ae169a933f",
+      "bytes": 19162
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/Lean/Time/ClockReadout.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Time/ClockReadout.lean",
+      "sha256": "bbe0b9d99047a4de4e2bbc5cf01ec026bfa26e6fb63212702a5be8080053266d",
+      "bytes": 9382
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/Lean/Time/ObserverHistory.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/Lean/Time/ObserverHistory.lean",
+      "sha256": "b475c006acb7c88a850f549cbe7c49adb6884e152ba6eb0fe19f9936d0f32374",
+      "bytes": 3609
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md",
+      "sha256": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+      "bytes": 114555
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/SPEC.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/SPEC.md",
+      "sha256": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+      "bytes": 7954
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/candidate.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/candidate.py",
+      "sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+      "bytes": 6263
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py",
+      "sha256": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+      "bytes": 3082
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean",
+      "sha256": "09fc27cd904ed9a5e7e9a78d0065f23e5947460bd5c3285b446053a24a8599b8",
+      "bytes": 1743
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py",
+      "sha256": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+      "bytes": 5925
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md",
+      "sha256": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+      "bytes": 3310
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md",
+      "sha256": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+      "bytes": 3312
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py",
+      "sha256": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+      "bytes": 7456
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py",
+      "sha256": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+      "bytes": 11859
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py",
+      "sha256": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+      "bytes": 7057
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/DESIGN.md",
+      "sha256": "3e5080ea276b6332c2420d0121769008a069fd79903e00ea96b9201532830421",
+      "bytes": 8134
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/__main__.py",
+      "sha256": "1efa18aa1d3ab34d7424f5d11f9eadf03f39f123b836f1fb0ab8a3bd874f5e08",
+      "bytes": 15273
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py",
+      "sha256": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+      "bytes": 7933
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/REVIEW.json",
+      "sha256": "f4fcc4fc84fd80f748e81df6301673d6209d189f84b1b287d3647078fbdbb021",
+      "bytes": 4489
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/DESIGN.md",
+      "sha256": "1b024f966b1d0846abad0b3d42d5efab497d382f87a14e75dec45819c656c1b5",
+      "bytes": 9510
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/__main__.py",
+      "sha256": "add6289e8e46fc79b99c075becdd5e84a5c1035f84b9bc0c9994df6246da41ae",
+      "bytes": 23553
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/ChargeTransfer.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/ChargeTransfer.lean",
+      "sha256": "63d685ddca43658391dc2054199880101bc74b00e5cdc7fa2329a9ec887632c1",
+      "bytes": 1387
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/ComparisonGreen.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/ComparisonGreen.lean",
+      "sha256": "154a05be38494f802f3ea4b7d0c334a5bcfcd95fbf94127bd696f14c484de373",
+      "bytes": 3040
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md",
+      "sha256": "ded904a97484bfdffe14348a5dec6b8feb4217816b76a049462e3cde34169e81",
+      "bytes": 14129
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/instrument.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/instrument.py",
+      "sha256": "f817113d9b31794251d6041cbb02934eac55dee2f175c2b54ca65f4727da8e77",
+      "bytes": 5449
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py",
+      "sha256": "2a4d527a4b4706e2086ae3bff9f2bd91006ea10af3ac6200fce9af45cf0303d2",
+      "bytes": 7973
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md",
+      "sha256": "78e87f420c94020d87b304151446357eb4420dc888f817d4eab6d3cb12d84ecb",
+      "bytes": 4274
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/receiver.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/receiver.py",
+      "sha256": "4411778dd58cdba3d40bdbd6ad38e92e9b9e09357a6aa11b6c648bfac67256a4",
+      "bytes": 9609
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py",
+      "sha256": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+      "bytes": 4299
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/executable_model/carrier.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carrier.py",
+      "sha256": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+      "bytes": 9483
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL0.npz": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL0.npz",
+      "sha256": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+      "bytes": 6005
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL1.npz": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL1.npz",
+      "sha256": "c7d4ad87b09d9158a3d9be60c537d1aaecc69e951e6a9979e505e0162e134d4b",
+      "bytes": 15298
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL2.npz": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/executable_model/carriers/FEDERATION_LEVEL2.npz",
+      "sha256": "e7273bbd0e814abf49f3a333ecfe58a542262aee7d2399db677d15c19fcac673",
+      "bytes": 23860
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/experiments/mamenas_visser/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/experiments/mamenas_visser/__main__.py",
+      "sha256": "8cd7b63ca3c1c60e56ad960075ea071d7160bc39cac51e433556f75852d7b6d9",
+      "bytes": 14555
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/dependencies/model/experiments/mamenas_visser/defect_field.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/dependencies/model/experiments/mamenas_visser/defect_field.py",
+      "sha256": "35fa2337f556a204e339e6ef389fbe17585d1e41091f5ee78d7787bc6495a5d6",
+      "bytes": 10713
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/CurrentAttachment.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/CurrentAttachment.lean",
+      "sha256": "a899c1fce162ef853613699098a7e49d3f50cdf7d97a4e82622473b87a1c546b",
+      "bytes": 1753
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/DESIGN.md",
+      "sha256": "3e5080ea276b6332c2420d0121769008a069fd79903e00ea96b9201532830421",
+      "bytes": 8134
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/README.md",
+      "sha256": "aec90960a0597fff936575a7a966b174394e9dd9335b59f8e4a1b27338d098b3",
+      "bytes": 5379
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/REVIEW.json",
+      "sha256": "a3f5f049525e3bfaf63f0ff4563580a1b01e81b4159fdf4d88b3a457dcaaa826",
+      "bytes": 6358
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/REVIEW.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/REVIEW.md",
+      "sha256": "862b59c303fe93f576e0628ea8730f8cb98a9c6e334391e5695f07a99b88aa0d",
+      "bytes": 6260
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/__init__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/__init__.py",
+      "sha256": "b3eb8f70c783234e3bc3b03e92fc0908fdd8e881ab190bb4a3aa12a64104b669",
+      "bytes": 83
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/__main__.py",
+      "sha256": "1efa18aa1d3ab34d7424f5d11f9eadf03f39f123b836f1fb0ab8a3bd874f5e08",
+      "bytes": 15273
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/pilots/unwired_donor/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/DESIGN.md",
+      "sha256": "6db08c7f049e165ae304162bd2128b475cadfda851b08aefde5684a2d2c019d5",
+      "bytes": 7306
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/pilots/unwired_donor/PILOT.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/PILOT.json",
+      "sha256": "c502c7b7eddd0f8bbd03a8c0e78b7752a8cfd7fb25b963b4cffe14e706fbe69b",
+      "bytes": 643
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/pilots/unwired_donor/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/README.md",
+      "sha256": "6a012f591913ff91f10d17ac9086512d0cfb0f6127a0eb48485d3433c3069ed8",
+      "bytes": 5085
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/pilots/unwired_donor/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/__main__.py",
+      "sha256": "8459fcf4ac2c247d089a6217ae2143a1a362695d64e4e4fc456b4d89c389bf27",
+      "bytes": 13551
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/pilots/unwired_donor/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/pilots/unwired_donor/results.json",
+      "sha256": "112645d797e478340cdcdd4571434848e73c7ba9bf247e3ffe0adbfba76c0489",
+      "bytes": 1196285
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/results.json",
+      "sha256": "1ec9a512be43482ec151867c6fe8a7225d8fc1c3527d81b8bd50b618a55de4c4",
+      "bytes": 3737885
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/current_attachment/test_attachment.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/current_attachment/test_attachment.py",
+      "sha256": "cb4e04d50318fd90d825ccc332793004eb92a85ad41b0837a18a6191b0d4b675",
+      "bytes": 1690
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/DESIGN.md",
+      "sha256": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+      "bytes": 3310
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/ObserverTime.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/ObserverTime.lean",
+      "sha256": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+      "bytes": 2135
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/PROOF.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/PROOF.md",
+      "sha256": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+      "bytes": 3312
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/README.md",
+      "sha256": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+      "bytes": 4929
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/REVIEW.json",
+      "sha256": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+      "bytes": 4578
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/REVIEW.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/REVIEW.md",
+      "sha256": "790a6545b4af7059ec1e25567d30d8c128898457b71b6a08e1f53830f2b15633",
+      "bytes": 5476
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/__init__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/__init__.py",
+      "sha256": "44861b46637cc10ebd433773713b58dca4f2d5d5283365fb2cf6cd7146ddfd49",
+      "bytes": 80
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/__main__.py",
+      "sha256": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+      "bytes": 7456
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/results.json",
+      "sha256": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+      "bytes": 542695
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/observer_time/test_time.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/observer_time/test_time.py",
+      "sha256": "8a6284f79b353b177aaabbccc4e594d70b6a68d18c6cca3ca32930c6fed34e34",
+      "bytes": 1125
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/DESIGN.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/DESIGN.md",
+      "sha256": "1b024f966b1d0846abad0b3d42d5efab497d382f87a14e75dec45819c656c1b5",
+      "bytes": 9510
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/README.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/README.md",
+      "sha256": "20d366e595c5e7223b3e287f3994443368b2879b5b1c527c4a835ae32f11bc82",
+      "bytes": 3013
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/REVIEW.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/REVIEW.json",
+      "sha256": "8b5daf13cdaf059e6899d4d9ecfe3b8ca7877917c9333a0020aac3693ff90b1e",
+      "bytes": 6362
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/REVIEW.md": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/REVIEW.md",
+      "sha256": "9db5be96b094b62ea07910d4d36c75020ed5b7a8134f8549610e001f807dfb88",
+      "bytes": 7860
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/WeakInertia.lean": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/WeakInertia.lean",
+      "sha256": "32c63076e22cc333af89a79e6f906bf2c654e1a038ace6800e92a80ba539c8be",
+      "bytes": 2197
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/__init__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/__init__.py",
+      "sha256": "f2c9bdcd52c969abc25099d88c3a49536302e2dea2e80a475d25959513b1c503",
+      "bytes": 83
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/__main__.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/__main__.py",
+      "sha256": "add6289e8e46fc79b99c075becdd5e84a5c1035f84b9bc0c9994df6246da41ae",
+      "bytes": 23553
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/results.json": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/results.json",
+      "sha256": "2476a72b24a28aeb7f110cab8e5af907779007516653e0091ad39bef676875a8",
+      "bytes": 6959664
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/evidence/weak_inertia/test_inertia.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/evidence/weak_inertia/test_inertia.py",
+      "sha256": "a3d80253b72328ab002792ff80c6edd74bf1ab208d70e752dbbea3c640392653",
+      "bytes": 4857
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/headline.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/headline.py",
+      "sha256": "d9459b9cb0b25da90472f547e2f245419446b61e74eaeaa9a2c1098d10754901",
+      "bytes": 22246
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/preview/row09-1440.png": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/preview/row09-1440.png",
+      "sha256": "82170971d0fb755421a165640e8a94d79c4f4475aaeaf1e679bc3c66d30bc894",
+      "bytes": 195376
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/preview/row09-430.png": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/preview/row09-430.png",
+      "sha256": "692df958e1d628001269346309b7d23fdaccdfcb5acd911e8389123c19a86519",
+      "bytes": 93029
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/registered_recount.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/registered_recount.py",
+      "sha256": "0eb2852859e864b3036bf9dc745ed9dabc1cc9f4cb9151e30ef2e08a994271b9",
+      "bytes": 1509
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/registered_run.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/registered_run.py",
+      "sha256": "d0903e5c423559c10dcb8122a341aad7dea688ed3e3339ab51641d10d4e18eaa",
+      "bytes": 4361
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/simulator.html": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/simulator.html",
+      "sha256": "7f6fba99c31cd8c2d8bc2507696e45572afca94d49f1aa7f3c5846b91c4483ca",
+      "bytes": 3469578
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/source.tar.gz": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/source.tar.gz",
+      "sha256": "d77cf79ecf459985b99472236003d1f1e736428d58ebdad4f6ca6fe6da44ac3b",
+      "bytes": 1659714
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/test_ow09_filing.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/test_ow09_filing.py",
+      "sha256": "08ad2b88de8a12ee0d48b5f08a90924d6562b691fc438dffeb79147dc513bd09",
+      "bytes": 2889
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/verify_manifest.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/verify_manifest.py",
+      "sha256": "688840d3c98c02544ca97c45d8bc962952aee56bebcce4673baedd79c57f0893",
+      "bytes": 515
+    },
+    "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/verify_source.py": {
+      "rer_path": "openwave/mamenas_visser/row_09_submission/verify_source.py",
+      "sha256": "0fe97aa8db1510f30b448538672f953c8b0cb9e8e8e8fc24f6621fbd3a0ef717",
+      "bytes": 1277
+    }
+  },
+  "upstream_note": "Exact new-file path/blob proposal for a future restricted research addition. No upstream checkout was mutated, no PR/diff was posted, no official table or pin has changed. A future actual platform diff must bind its final cover/cells/source/simulator links and receive release verification.",
+  "root_reviews_excluded_from_payload_diff": true,
+  "root_manifests_included_in_diff": true,
+  "scope": "The two filing packets, preview build/test sources and minimal08/09 evaluation overlay derived on sourceA. Other29 criterion records stay unchanged; broader shared Atlas/register/evaluation edits remain outside this filing proposal.",
+  "owner_instruction": "No PR or push; this proposal and source object are local."
+}
