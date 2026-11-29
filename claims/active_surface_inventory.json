@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 2030,
+  "surface_count": 2029,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -914,11 +914,6 @@
       "path": "docs/policies/STYLE_GUIDE.md",
       "glob": "docs/**/*.md",
       "allowlisted": true
-    },
-    {
-      "path": "docs/registers/PARTICLE_RECORDS.md",
-      "glob": "docs/**/*.md",
-      "allowlisted": false
     },
     {
       "path": "docs/registers/README.md",
