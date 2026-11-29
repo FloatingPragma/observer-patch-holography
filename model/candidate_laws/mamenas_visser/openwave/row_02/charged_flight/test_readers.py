@@ -7,11 +7,18 @@ import math
 from model.candidate_laws.mamenas_visser.openwave.row_02.charged_flight.__main__ import (
     FAMILY, HERE, Q, STARTS, acquire, angle_read, signed_error,
 )
+from model.experiments.replay_comparison import check_replay
 
 
 def test_all_joint_readings_and_independent_standing_gap():
     receipt = acquire()
-    assert receipt == json.loads(gzip.decompress((HERE/"counts.json.gz").read_bytes()))
+    # Opposite rounding on another platform can move one synthetic event
+    # between adjacent sign words; every other field replays exactly.
+    check_replay(
+        receipt,
+        json.loads(gzip.decompress((HERE/"counts.json.gz").read_bytes())),
+        count_allowance=lambda path: int("native_sign_word_counts" in path),
+    )
     for station in receipt["stations"]:
         assert len({tuple(r["source"]) for r in station["sources"]}) == 18
         for row in station["sources"]:
