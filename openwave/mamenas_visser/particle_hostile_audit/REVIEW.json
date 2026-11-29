@@ -1,0 +1,117 @@
+{
+  "schema": "oph.mv.ow08_ow09.hostile_audit.v1",
+  "reviewed_at_utc": "2026-11-29T14:53:16Z",
+  "review_timezone": "Asia/Bangkok",
+  "reviewers": [
+    "Codex /root",
+    "Codex /root/hostile_particle_audit",
+    "Codex /root/particle_design_review (original reviewer correction)"
+  ],
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "publication_commit": "bcd3564c261ef2f91d6ae72d279a8872cbc87ab6",
+  "input_sha256": {
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "openwave/mamenas_visser/row_08_submission/MANIFEST.sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
+    "openwave/mamenas_visser/row_09_submission/MANIFEST.sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
+    "openwave/mamenas_visser/row_08_submission/REVIEW.json": "4c8988c7aab8b170de8714ad6d8a4cbfab6ecf63a1af3c8b05f28d147d6069b7",
+    "openwave/mamenas_visser/row_09_submission/REVIEW.json": "69b43680cc5e59541eb62fd5da0e3cc3b6863701cb848f6abaccdf7149b54467",
+    "openwave/mamenas_visser/row_09_submission/CHOICES.md": "4d5afd75ae476f4de7e3d4054b5f9ae19d04205760a39c2bc7f707d3058fef51",
+    "openwave/mamenas_visser/row_09_submission/CENSUS.md": "546ec4636af398a3cf5cc980f529b4354ee0f65d6c44a40786cb9be28b38d505",
+    "openwave/mamenas_visser/row_09_submission/ANCESTRY.md": "9f6e642ebda168610a6207d740332eb2a9dc241c605a472527a9c1a6677360a8",
+    "openwave/mamenas_visser/particle_submission_delivery/PROPOSED_DIFF.json": "cbe7ffb44fc4ff5d7f872ed910ada36bc080c0826ddbcccaeb00632283e2a289",
+    "openwave/mamenas_visser/particle_submission_delivery/DELIVERY.json": "8f9554f21a913f8860244ca418e76779acf9e0fa75f091d93a76481b29728a53"
+  },
+  "rows": {
+    "OW-08": {
+      "finite_observation": "PASS",
+      "full_credit_expected_at_declared_scope": true,
+      "filing": "HOLD for package/public/release gates",
+      "new_proven_scientific_blocker": false
+    },
+    "OW-09": {
+      "finite_observation": "PASS",
+      "A6": "OPEN",
+      "full_credit_expected": false,
+      "local_scorecard_status": "partial",
+      "filing": "HOLD for unsupported independent source-task/menu selection, package/public/release gates",
+      "prior_expectation": "withdrawn by original reviewer and independent hostile reviewer"
+    }
+  },
+  "findings": [
+    {
+      "id": "H1",
+      "priority": "high",
+      "status": "OPEN",
+      "row": "OW-09",
+      "items": [
+        "A6",
+        "G8",
+        "F3"
+      ],
+      "finding": "Prior task recipe ancestry does not establish independent selection of that task/menu for the lightness target. Complete outcome census does not discharge menu-selection ancestry.",
+      "evidence": [
+        "../row_09_submission/CHOICES.md:7",
+        "../row_09_submission/CENSUS.md:7",
+        "original_reviewer/RETRACTION.md",
+        "scientific/REPORT.md"
+      ]
+    },
+    {
+      "id": "H2",
+      "priority": "medium",
+      "status": "OPEN for successor publication",
+      "items": [
+        "E5",
+        "F2"
+      ],
+      "finding": "Sealed publication B scorecard leaves OW08/09 blank while its evaluation JSON has results; active working scorecard is regenerated with OW08 Demonstrated and OW09 Partial."
+    },
+    {
+      "id": "H3",
+      "priority": "medium",
+      "status": "OPEN for successor packet",
+      "row": "OW-09",
+      "items": [
+        "G4",
+        "E2"
+      ],
+      "finding": "Standalone verify_manifest accepts an unlisted payload file; complete delivery guard remains valid."
+    },
+    {
+      "id": "H4",
+      "priority": "medium",
+      "status": "OPEN for upstream proposal",
+      "items": [
+        "E1",
+        "F2"
+      ],
+      "finding": "Future upstream map copies240files/49,331,667bytes instead of the minimized registered task/method/script/input layout; full record belongs at immutable RER source."
+    }
+  ],
+  "combined_submission_status": "HOLD",
+  "submittable": false,
+  "owner_instruction": "No PRs or publication",
+  "upstream_refresh": {
+    "recorded_pinned_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+    "web_pages_read": [
+      "https://github.com/openwave-labs/openwave/pulls",
+      "https://github.com/openwave-labs/openwave/blob/main/MODELS.md",
+      "https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m10_oph/research/findings/m10_3_maintainer_review.md",
+      "https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md"
+    ],
+    "open_prs_seen": 0,
+    "exact_default_branch_SHA_refreshed": false,
+    "reason": "Direct unauthenticated repository API returned404; web rendered pages show retained IntervalEcho column and applicable rejection reasoning but do not establish exactHEAD. Refresh exactHEAD and any applicable threads before release."
+  },
+  "upstream_actions": [],
+  "frozen_artifacts_preserved": true,
+  "report_sha256": "0acd6e59dd6152cf09703e0078f127792479eb30a98f2628065f6f16ad67cca1",
+  "status_corrections": "The active candidate assessment and generated scorecard demote OW09 toPartial/HOLD forA6; finite same-source/current/inertia statements remain. Source receipts and sealed packets/reviews are unchanged.",
+  "final_validation_sha256": "8ee4ebe69a6dc59f1a884e900b4fabbcc94925c0781872fce54d187d4cba4e19",
+  "final_validation": {
+    "evaluation": "PASS",
+    "private_links": "PASS",
+    "docs_policy": "PASS",
+    "tests_passed": 636
+  }
+}

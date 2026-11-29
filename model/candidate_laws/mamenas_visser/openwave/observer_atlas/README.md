@@ -1,5 +1,7 @@
 # Mamenas–Visser observer atlas
 
+The [cross-row theorem review](THEOREM_REVIEW.md) explains the source comparisons and controls behind the [research order](http://127.0.0.1:8765/planning#priorities).
+
 The [Standard Model particle map](http://127.0.0.1:8765/#particles/map) groups 19 targets by their measured candidate and remaining identification premise. Open any group to compare the observed result with the source-specific control. Each particle and the three Standard Model interaction pages link the supporting comparisons. [Physical references](https://pdg.lbl.gov/2026/listings/particle_properties.html)
 
 The pair bench joins the native particle–hole source to independent observer-time calibration and a matched exterior clock. Opposite finite Coulomb-source defects disappear and neutral positive generator energy reaches the receiver on the same original-start events. The nearby unmatched-clock experiment remains a separate negative control; equal spectra did not identify its transfer map. The older conjugate-pair recurrence panel alone assigns no radiation species. [Pair bench](http://127.0.0.1:8765/#measurements/antimatter) · [Full OW-08 packet](../../../../../openwave/mamenas_visser/row_08_submission/README.md)

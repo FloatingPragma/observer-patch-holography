@@ -3024,6 +3024,54 @@
       ]
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/equilibrium_charge/README.md",
+      "heading": "# A measured overlap source requires a smaller boundary on the stationary cell",
+      "label_column": "Held change at source setting \\(a=-1/32\\)",
+      "comparison_column": "Independent measurement",
+      "rows": [
+        {
+          "label": "Modular energy from a randomly addressed SWAP comparison",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Modular energy from the twelve-tag word",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Entropy of that word",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Area from the seam clocks",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Enclosed volume from the same clocks",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        }
+      ]
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/full_credit/README.md",
       "heading": "## 5. Which spatial records actually occur in formation?",
       "label_column": "Formation run",
@@ -3080,6 +3128,94 @@
         {
           "label": "First sign forgotten, independent unlabelled source copies",
           "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md",
+      "heading": "## Independent measurements and controls",
+      "label_column": "Held comparison at 1/64",
+      "comparison_column": "99% interval for the priced change, nats",
+      "rows": [
+        {
+          "label": "Split, negative",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Split, positive",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Local, negative",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Local, positive",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/equal_area_control/README.md",
+      "heading": "## The same geometry, two physical receivers",
+      "label_column": "Receiver equilibrium",
+      "comparison_column": "Measured change, nats",
+      "rows": [
+        {
+          "label": "Original eleven tags, twenty-five constrained pairs",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "All twelve tags, thirty constrained pairs",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/equal_area_control/README.md",
+      "heading": "## How far an actual geometric correction works",
+      "label_column": "Equilibrium",
+      "comparison_column": "Observed",
+      "rows": [
+        {
+          "label": "Eleven tags",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Twelve tags",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
         }
       ]
     },

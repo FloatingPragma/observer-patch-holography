@@ -1,5 +1,7 @@
 # Gravity, overlap charge and the level-202 screen under Mamenas–Visser
 
+On the selected twelve-reader cell, the local entropy–area premise of gravity Theorem 2.1 holds across the full fixed-volume word domain. A source controlled by one pair comparison increases the measured regional modular energy and decreases the independent clock area. Applying Theorem 3.1 still requires conserved matter stress and proper-ball geometry on a common family. [Ceiling and controls](row26_stationarity/conditioned_equilibrium/README.md) · [Measured overlap-driven area deficit](row19_overlap/equilibrium_charge/README.md) · [Independent scientific review](row26_stationarity/equilibrium_review/REVIEW.md)
+
 The finite gravity paper derives Einstein and Newton dynamics from observable small-ball premises and demonstrates its spherical branch. These four studies test those premises and the separate screen construction on the Mamenas–Visser law. They identify a finite modular source, a three-dimensional volume, spatial and spectral rulers, and a microscopic information writer. Each row below gives the measured implication and the remaining physical identification. [Gravity paper](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L118) · [Flagship screen construction](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex) · [OpenWave criteria](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion)
 
 ## Measurements and finite implications

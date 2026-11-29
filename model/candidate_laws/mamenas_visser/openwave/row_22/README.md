@@ -1,5 +1,11 @@
 # Does separating the colour pair advance a clock?
 
+On the original distance-five enrollments, two observers measured an exchange signature that travels across a gateway with the actual visitor on the same trials that write one link work unit. The pin and a routing vacancy are distinguishable even when they receive identical postings and write identical work. The resulting three-stock comparison follows the measured material spectra. [Transported endpoint fusion and work](transported_fusion/README.md)
+
+Both observers resolved an installed ±120° twist on the actual enrolled endpoints with a coherent address reader. A routing vacancy produced the same signal; the ordinary sharp endpoint records are twist-blind. The measured binary fusion law admits only the trivial fusion-preserving centre assignment. [Endpoint colour source comparison](endpoint_colour/README.md)
+
+With a supplied mobile pair allowed to wander freely, the work recovered above the same mobile background at five gateways falls to 0.01951 and 0.02014 exchange units per gateway after 128 proposals. Both fixed pins are simultaneously screened on fewer than 0.846% of starts at the joint upper bounds; closed loops can still carry work. [Mobile screening and the same fixed pair](mobile_screening/README.md)
+
 **OW-22 is Partial.** Two co-polarized pins on a supported 20-cell cycle require strictly increasing measured exchange work with material separation. Independent stations resolve the first six increments and exact bounds settle all nine. The last is over 2,326 times smaller than the first. The physical rod gives three different works at the same eight-seam distance. [Rising screened interaction and finite proof](anchored_colour/README.md) · [Earlier mediated two-pin interaction](../observer_metrology/mediated_exchange/README.md)
 
 A physically installed centre twist is visible on a coherent material control. On two sharply located colour markers, each complete native history has identical probabilities with and without the twist. [Static-source test](native_twist/README.md)

@@ -7250,7 +7250,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "A dark-matter particle would be a stable, electrically neutral, massive excitation that emits no light.",
-   "why": "Observers weigh the spherical source correlation and resolve a native relay response, while an identified stable neutral particle, the proper stress and an independent astronomical distribution remain open.",
+   "why": "Observers weigh an overlap source and resolve an area deficit on a conditioned cell at fixed single-port marginals. Its ordinary-coupled stress and an independent astronomical distribution remain open.",
    "premises": [],
    "lean": [
     "model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/Charge.lean",
@@ -7262,7 +7262,8 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/FullRelayRange.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/PublishedSourcePopulation.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/PaidShells.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7372,7 +7373,10 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/results.json"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/equilibrium_charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/equilibrium_charge/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/certificate.json"
    ],
    "papers": [
     "openwave/interval_echo/row_19/DECISION.md",
@@ -7698,7 +7702,9 @@
     "model/experiments/interval_echo_shell_flux/product_address/green_response/material_recoil/energy_source/EnergySource.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/GravityCalibration.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/Boundary.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/Conditioned.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7735,7 +7741,12 @@
     "model/candidate_laws/interval_echo/openwave/row_26_newton/cubic_strength/results.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/RECEIPT.json"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/RECEIPT.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/certificate.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/held-results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/equal_area_control/RECEIPT.json"
    ],
    "papers": []
   },
@@ -9002,7 +9013,9 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/TileCapacity.lean",
     "code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/range_contraction/RangeContraction.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/TicketBath.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/Conditioned.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean"
    ],
    "model": [
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/README.md",
@@ -9083,7 +9096,12 @@
     "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.json",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/RECEIPT.json"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/RECEIPT.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/certificate.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/held-results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/equal_area_control/RECEIPT.json"
    ],
    "papers": [],
    "statement": "The first-order bulk entropy variation balances the fixed-volume area variation over 4G, and the declared MaxEnt family has zero normalization rate, unit constraint speed and the Gibbs differential equation.",

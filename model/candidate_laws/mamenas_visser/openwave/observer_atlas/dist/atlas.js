@@ -313,6 +313,14 @@ function renderParticle(r) {
     link("particles", "map", "Compare all assignments")) +
     section("What the finite theorem establishes", para(assignment.consequence) + para(assignment.premise));
   if (r.id === "e") {
+    body += section("How to identify the electron before weighing it",
+      dataTable(["Observable", "What the two stations need to establish on the same source"], [
+        ["Electric charge", "One negative unit relative to a positive reference, carried with the object and recovered by an independent electromagnetic probe."],
+        ["Spatial spin and exchange", "A spin-½ response under calibrated spatial rotations, and an exchange interference sign for independently prepared identical particles."],
+        ["Lepton interactions", "A colour-singlet response on a calibrated strong-current probe, and a left-handed weak charged current to the electron-neutrino channel."],
+        ["First generation", "The terminal, stable charged daughter under passive decays. The controlled family selects this role in both laboratories. A free sphere donor still needs the same identification."],
+      ]) + para("Magnetic precession with g near 2, and a positron with opposite electric charge and equal mass, supply independent checks.") +
+      link("masses", "reverse", "Weigh the terminal daughter against a neutral standard"));
     const items = db.electronRows.map((row) =>
       '<details class="electron-row"><summary>' + esc(row.id + " · " + row.title) +
       ' <strong>' + esc(row.grade) + '</strong></summary>' + para(row.criterion) + para(row.note) +
@@ -919,7 +927,31 @@ function updateRecurrence(r) {
 }
 function reversePanel(r) {
   const result = db.reverseMass;
-  const body = section("Four native sphere candidates", para(result.native) +
+  const study = db.terminalNeutralMass;
+  const recoil = db.freeRecoilPhase, work = db.singletonWork;
+  const chartNames = {L12: "Fixed level 12", L13: "Fixed level 13", independent_charts: "Reoriented addresses"};
+  const rows = Object.entries(study.charts).map(([chart, labs]) => {
+    const readings = ["A", "B"].map((lab) => labs[lab].neutral_settings.common);
+    return [chartNames[chart], ...readings.map((value) =>
+      value.mass_MeV_c2.toFixed(4) + " [" + value.mass_interval_MeV_c2.map((x) => x.toFixed(4)).join(", ") + "]"
+    )];
+  });
+  const body = section("Two mass tests on freely formed defects",
+    para("The same 18 naturally formed one-mark donors from the level-12 and level-13 windows supplied both experiments. The two stations used fresh copies for each instrument.") +
+    dataTable(["Route", "Observer result", "Remaining measurement"], [
+      ["Recoil", "The common phase for opposite momenta is smaller than " +
+        (Math.ceil(recoil.native_matched_max_even_phase_bound_rad * 1e5) / 1e5) +
+        " rad at 99% coverage after one ring offer. The quarter-turn control is visible.",
+        "An energy change and a calibrated linear momentum for the same travelling excitation."],
+      ["Formation work", "On " + num(work.raw_departures) + " departures, two stores and the residual account for about one internal energy rung. A cold mark of the same charge gives zero.",
+        "The energy to create or remove the mark relative to the surrounding material. Moving it preserves an arbitrary energy offset per mark."],
+    ]) + sourceLinks(["free_recoil_phase", "singleton_work"])) +
+    section("Electron-like daughter against a Z standard",
+    para("Each charged station supplies its own recoil gap from signed displacements. Both use the same measured neutral frequency. The conditional conversion assigns that mode the physical Z mass and gives the charged and neutral chart units equal duration.") +
+    dataTable(["Charged preparation", "Station A · MeV/c²", "Station B · MeV/c²"], rows) +
+    para("The brackets propagate the two experiments’ counting intervals at fixed Z mass (at least 98% simultaneous coverage). Every setting with a resolved positive reference misses the observed electron mass of 0.5110 MeV/c². The guide clocks share their first 99 opportunities. At the later 96-tick neutral stop, the charged replay counts 82 ticks at A and 90 at B.") +
+    sourceLinks(["terminal_neutral_standard", "terminal_neutral_data"])) +
+    section("Four native sphere candidates", para(result.native) +
     dataTable(["Level-13 port", "Conditional Z-calibrated energy (GeV)", "Counting interval (GeV)"], result.Z_rows)) +
     section("One muon standard, two held lines", para(result.calibration) +
     dataTable(["Sphere address preparation", "Light role A / B (MeV/c²)", "Middle role A / B", "Upper role A / B"], result.cyclic_rows)) +

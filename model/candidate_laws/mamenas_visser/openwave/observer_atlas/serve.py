@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 
 from model.candidate_laws.mamenas_visser.candidate import port_vectors
 from model.candidate_laws.mamenas_visser.openwave.observer_metrology import STUDIES
+from . import planning
 from model.executable_model import cell, rotations
 
 HERE = Path(__file__).resolve().parent
@@ -26,6 +27,21 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "boundary_arrival": ("Equal-range boundary-arrival and work records", OPENWAVE / "row_20/boundary_arrival/README.md"),
+    "transported_fusion": ("Material fusion at the receiving port", OPENWAVE / "row_22/transported_fusion/README.md"),
+    "ordinary_dispersion": ("Ordinary motion on formed donors", OPENWAVE / "row_02/ordinary_dispersion/README.md"),
+    "conditioned_transport": ("Conserved work on the conditioned cell", OPENWAVE / "gravity_geometry/row26_stationarity/conditioned_stress/TRANSPORT.md"),
+    "single_source_axes": ("One charge and three radar directions", OPENWAVE / "row_20/single_source_axes/README.md"),
+    "endpoint_colour": ("Colour on the actual endpoints", OPENWAVE / "row_22/endpoint_colour/README.md"),
+    "charged_flight": ("Motion of freely formed charged donors", OPENWAVE / "row_02/charged_flight/README.md"),
+    "conditioned_stress": ("Signed ordinary action on the conditioned cell", OPENWAVE / "gravity_geometry/row26_stationarity/conditioned_stress/README.md"),
+    "theorem_review": ("Cross-row theorem review", HERE / "THEOREM_REVIEW.md"),
+    "mobile_screening": ("OW-22 mobile screening", OPENWAVE / "row_22/mobile_screening/README.md"),
+    "polarized_ceiling": ("Twelve-tag stationary cell", OPENWAVE / "gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md"),
+    "switch_work": ("OW-02 switching work", OPENWAVE / "row_02/conversion_calibration/SWITCH_WORK.md"),
+    "held_transfer": ("OW-26 held strain comparison", OPENWAVE / "gravity_geometry/row26_stationarity/proper_ball/HELD_TRANSFER.md"),
+    "ow08_status": ("OW-08 local decision", RER / "openwave/mamenas_visser/row_08_submission/STATUS.json"),
+    "ow09_status": ("OW-09 local decision", RER / "openwave/mamenas_visser/row_09_submission/STATUS.json"),
     "ow08_full_packet": ("OW-08 full local submission packet", RER / "openwave/mamenas_visser/row_08_submission/README.md"),
     "ow09_full_packet": ("OW-09 full local submission packet", RER / "openwave/mamenas_visser/row_09_submission/README.md"),
     "law": ("Law and clock specification", LAW / "SPEC.md"),
@@ -129,6 +145,16 @@ for key, title in {"standard": "Independent Z clock and energy calibration", "id
     SOURCES["reverse_" + key] = (title, folder / "README.md")
     SOURCES["reverse_" + key + "_data"] = (title + " · detector counts", folder / "results.json")
 SOURCES["reverse_report"] = ("Reverse electron calibration", FAMILY / "electron_prediction/README.md")
+SOURCES["terminal_neutral_standard"] = (
+    "Charged daughter against the neutral clock", OPENWAVE / "row_02/neutral_standard/README.md"
+)
+SOURCES["terminal_neutral_data"] = (
+    "Signed-motion and clock comparisons", OPENWAVE / "row_02/neutral_standard/results.json"
+)
+SOURCES["free_recoil_phase"] = ("Opposite-winding interference", OPENWAVE / "row_02/recoil_interference/README.md")
+SOURCES["conversion_calibration"] = ("Matched phase and reference-energy comparison", OPENWAVE / "row_02/conversion_calibration/README.md")
+SOURCES["rest_phase_comparison"] = ("Occupied and clear phase comparison", OPENWAVE / "row_02/rest_reference/README.md")
+SOURCES["singleton_work"] = ("Two-store removal experiment", OPENWAVE / "row_02/singleton_removal/README.md")
 SOURCES["properties_index"] = ("Measured particle properties across families", FAMILY / "particle_properties/README.md")
 SOURCES["hypotheses_index"] = ("Family tests and conclusions", FAMILY / "family_hypotheses/README.md")
 SOURCES["discriminators_index"] = ("Particle identity and reference tests", FAMILY / "family_discriminators/README.md")
@@ -770,6 +796,9 @@ def catalogue():
         "hypotheses": particle_hypotheses(particle_rows),
         "metrology": observer_metrology(set(assignments)), "electronRows": electron_openwave(),
         "reverseMass": json.loads((FAMILY / "electron_prediction/atlas.json").read_bytes()),
+        "terminalNeutralMass": read("terminal_neutral_data"),
+        "freeRecoilPhase": json.loads((OPENWAVE / "row_02/recoil_interference/results.json").read_bytes())["summary"],
+        "singletonWork": json.loads((OPENWAVE / "row_02/singleton_removal/results.json").read_bytes()),
         "restMass": read("rest_mass_data"),
         "gravityMass": json.loads((FAMILY / "assignments/gravity_mass/atlas.json").read_bytes()),
         "mass": mass, "shapes": patterns["shapes"], "levels": {k: v["cells"] for k, v in patterns["levels"].items()},
@@ -800,6 +829,10 @@ class AtlasHandler(BaseHTTPRequestHandler):
         path = urlsplit(self.path).path.removeprefix("/")
         if path == "catalogue.json":
             content, kind = self.server.catalogue, "application/json"
+        elif path == "planning":
+            content, kind = planning.page(OPENWAVE).encode(), "text/html"
+        elif path == "planning.svg":
+            content, kind = planning.diagram().encode(), "image/svg+xml"
         elif path in STATIC:
             filename, kind = STATIC[path]
             content = (HERE / "dist" / filename).read_bytes()
@@ -836,6 +869,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8765)
     args = parser.parse_args()
+    for key, row in json.loads((OPENWAVE / "assessments.json").read_text()).items():
+        measurement = row["demonstrated_measurement"]
+        SOURCES["plan_" + key] = (measurement["label"], RER / measurement["source"].partition("#")[0])
     data = json.dumps(catalogue(), ensure_ascii=False, separators=(",", ":")).encode()
     with ThreadingHTTPServer(("127.0.0.1", args.port), AtlasHandler) as server:
         server.catalogue = data

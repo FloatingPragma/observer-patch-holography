@@ -1,0 +1,579 @@
+{
+  "clock_gain_interval": [
+    0.28124890041,
+    0.28125113091
+  ],
+  "design": "83c36ebc2733dab8a6860c55e4ce7de4116df721e513a45b8982b26ac7ba6663",
+  "individual_sweeps": 8192,
+  "measured_clock_gain": 0.2812500156624571,
+  "one_entropy_error_nats": 6.043203775449271e-06,
+  "orbit_clock_errors": [
+    4.552959749708897e-07,
+    2.2764776637225078e-07
+  ],
+  "panels": 47,
+  "preparations": {
+    "anticopy": {
+      "eta_from_independent_calibration": [
+        37.12429459975,
+        37.13524618883
+      ],
+      "exact": {
+        "constant_volume_area_second": [
+          0.19648664177,
+          0.19648664178
+        ],
+        "constant_volume_dA": [
+          -0.04936005616,
+          -0.04936005615
+        ],
+        "constant_volume_dS": [
+          1.83272724696,
+          1.83272724697
+        ],
+        "covariance_sums": [
+          [
+            "1330/243",
+            "0"
+          ],
+          [
+            "0",
+            "152/9"
+          ]
+        ],
+        "eta": [
+          37.1297642237,
+          37.12976422371
+        ],
+        "generalized_entropy_second": [
+          -2.2267833435,
+          -2.22678334349
+        ],
+        "squared_score": [
+          9.52228602589,
+          9.5222860259
+        ],
+        "volume_coefficient": [
+          71.28611168398,
+          71.28611168399
+        ]
+      },
+      "fixed_volume": [
+        {
+          "delta_A_tick2": 0.0007957021266769004,
+          "delta_S": -0.029813671360400917,
+          "delta_V_tick3": 2.860569123797063e-07,
+          "fixed_volume_generalized_entropy_change": -0.00028983088964196213,
+          "interval": [
+            -0.00030806513196021164,
+            -0.0002715966473237126
+          ],
+          "path": "ceiling_split",
+          "strain": -0.015625
+        },
+        {
+          "delta_A_tick2": -0.0007470899779562501,
+          "delta_S": 0.02748610214011471,
+          "delta_V_tick3": 4.842733059007287e-08,
+          "fixed_volume_generalized_entropy_change": -0.0002566247913762254,
+          "interval": [
+            -0.00027457513393894375,
+            -0.00023867444881350708
+          ],
+          "path": "ceiling_split",
+          "strain": 0.015625
+        },
+        {
+          "delta_A_tick2": 0.0003915686627777859,
+          "delta_S": -0.014610540558402718,
+          "delta_V_tick3": -2.2990660930588547e-08,
+          "fixed_volume_generalized_entropy_change": -7.00495172054616e-05,
+          "interval": [
+            -8.817786561783003e-05,
+            -5.192116879309317e-05
+          ],
+          "path": "ceiling_split",
+          "strain": -0.0078125
+        },
+        {
+          "delta_A_tick2": -0.0003794989662431192,
+          "delta_S": 0.014029200044957335,
+          "delta_V_tick3": 6.17996294138834e-08,
+          "fixed_volume_generalized_entropy_change": -6.591254998511431e-05,
+          "interval": [
+            -8.389870638153186e-05,
+            -4.7926393588696765e-05
+          ],
+          "path": "ceiling_split",
+          "strain": 0.0078125
+        }
+      ],
+      "rho_measured": -0.2962962990672562,
+      "signed_held_pairs": [
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": 1.8327170484893662,
+          "contrast_error_nats": 7.504832830346228e-06,
+          "entropy_slope": 1.8335927520165,
+          "half_width": 0.015625,
+          "path": "ceiling_split",
+          "word_minus_clock_nats": 2.6023019646798096e-07,
+          "word_modular_slope": 1.8327253758556532
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": 1.8327253963929306,
+          "contrast_error_nats": 7.365652380890276e-06,
+          "entropy_slope": 1.8329433986150434,
+          "half_width": 0.0078125,
+          "path": "ceiling_split",
+          "word_minus_clock_nats": 3.3597751681463395e-08,
+          "word_modular_slope": 1.8327275466490383
+        }
+      ]
+    },
+    "independent": {
+      "measured_dimer_sum": 1.3173840329727682e-07,
+      "ordinary_area_gradient_at_fixed_volume": 0,
+      "ordinary_entropy_gradient": 0
+    },
+    "opposite_source": {
+      "eta_from_independent_calibration": [
+        30.43372078516,
+        30.4388881488
+      ],
+      "exact": {
+        "constant_volume_area_second": [
+          0.28975227001,
+          0.28975227002
+        ],
+        "constant_volume_dA": [
+          0.09418142811,
+          0.09418142812
+        ],
+        "constant_volume_dS": [
+          -2.86653433509,
+          -2.86653433508
+        ],
+        "covariance_sums": [
+          [
+            "130/27",
+            "0"
+          ],
+          [
+            "0",
+            "104/3"
+          ]
+        ],
+        "eta": [
+          30.43630142999,
+          30.43630143
+        ],
+        "generalized_entropy_second": [
+          0.79341529089,
+          0.7934152909
+        ],
+        "squared_score": [
+          8.02557213917,
+          8.02557213918
+        ],
+        "volume_coefficient": [
+          55.62065258406,
+          55.62065258407
+        ]
+      },
+      "fixed_volume": [
+        {
+          "delta_A_tick2": -0.0014363591559458655,
+          "delta_S": 0.043812693620700394,
+          "delta_V_tick3": -1.8046272032279376e-08,
+          "fixed_volume_generalized_entropy_change": 9.623713404494083e-05,
+          "interval": [
+            7.496070460986739e-05,
+            0.00011751356348001427
+          ],
+          "path": "ceiling_split",
+          "strain": -0.015625
+        },
+        {
+          "delta_A_tick2": 0.0015067539291351295,
+          "delta_S": -0.045773788846010355,
+          "delta_V_tick3": -1.7335526347750374e-07,
+          "fixed_volume_generalized_entropy_change": 9.587005479261279e-05,
+          "interval": [
+            7.421520424223561e-05,
+            0.00011752490534298997
+          ],
+          "path": "ceiling_split",
+          "strain": 0.015625
+        },
+        {
+          "delta_A_tick2": -0.0007276063478869332,
+          "delta_S": 0.02215027602893027,
+          "delta_V_tick3": -3.458754074259218e-07,
+          "fixed_volume_generalized_entropy_change": 2.386771811302424e-05,
+          "interval": [
+            2.5452268940022e-06,
+            4.519020933204628e-05
+          ],
+          "path": "ceiling_split",
+          "strain": -0.0078125
+        },
+        {
+          "delta_A_tick2": 0.0007444651432102489,
+          "delta_S": -0.02264014535432679,
+          "delta_V_tick3": -1.0006031470055632e-07,
+          "fixed_volume_generalized_entropy_change": 2.4185568520351808e-05,
+          "interval": [
+            2.6742637499771656e-06,
+            4.569687329072645e-05
+          ],
+          "path": "ceiling_split",
+          "strain": 0.0078125
+        }
+      ],
+      "rho_measured": 0.4444444614415204,
+      "signed_held_pairs": [
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -2.8665188457469974,
+          "contrast_error_nats": 1.1716263489819994e-05,
+          "entropy_slope": -2.866767438934744,
+          "half_width": 0.015625,
+          "path": "ceiling_split",
+          "word_minus_clock_nats": -4.5513160341903447e-07,
+          "word_modular_slope": -2.866533409958307
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -2.8665484106924968,
+          "contrast_error_nats": 1.1509526932178593e-05,
+          "entropy_slope": -2.866586968528452,
+          "half_width": 0.0078125,
+          "path": "ceiling_split",
+          "word_minus_clock_nats": 3.054178199374258e-07,
+          "word_modular_slope": -2.866528863952021
+        }
+      ]
+    },
+    "ordinary": {
+      "eta_from_independent_calibration": [
+        30.70968186892,
+        30.71764769172
+      ],
+      "exact": {
+        "constant_volume_area_second": [
+          0.267240105,
+          0.26724010501
+        ],
+        "constant_volume_dA": [
+          0.05967138939,
+          0.0596713894
+        ],
+        "constant_volume_dS": [
+          -1.83272724697,
+          -1.83272724696
+        ],
+        "covariance_sums": [
+          [
+            "1330/243",
+            "0"
+          ],
+          [
+            "0",
+            "280/9"
+          ]
+        ],
+        "eta": [
+          30.71366806433,
+          30.71366806434
+        ],
+        "generalized_entropy_second": [
+          0.85345852542,
+          0.85345852543
+        ],
+        "squared_score": [
+          7.35446535331,
+          7.35446535332
+        ],
+        "volume_coefficient": [
+          56.6771499003,
+          56.67714990031
+        ]
+      },
+      "fixed_volume": [
+        {
+          "delta_A_tick2": 8.204184567262018e-07,
+          "delta_S": -0.00021200006449717534,
+          "delta_V_tick3": 4.360473724318581e-07,
+          "fixed_volume_generalized_entropy_change": -0.00021151592670776154,
+          "interval": [
+            -0.0002295376411225789,
+            -0.00019349421229294418
+          ],
+          "path": "parity",
+          "strain": -0.015625
+        },
+        {
+          "delta_A_tick2": 6.488767070322865e-07,
+          "delta_S": -0.00021187994930293996,
+          "delta_V_tick3": 3.524557294909414e-07,
+          "fixed_volume_generalized_entropy_change": -0.00021192675177417186,
+          "interval": [
+            -0.00022994846396338616,
+            -0.00019390503958495757
+          ],
+          "path": "parity",
+          "strain": 0.015625
+        },
+        {
+          "delta_A_tick2": 5.249172225774146e-07,
+          "delta_S": -5.2900397978561386e-05,
+          "delta_V_tick3": 2.8100908977535255e-07,
+          "fixed_volume_generalized_entropy_change": -5.270505900512035e-05,
+          "interval": [
+            -7.072677277658356e-05,
+            -3.468334523365714e-05
+          ],
+          "path": "parity",
+          "strain": -0.0078125
+        },
+        {
+          "delta_A_tick2": 9.076070384139712e-07,
+          "delta_S": -5.2922835195090556e-05,
+          "delta_V_tick3": 4.894162968227533e-07,
+          "fixed_volume_generalized_entropy_change": -5.278561479826749e-05,
+          "interval": [
+            -7.080732607613089e-05,
+            -3.476390352040409e-05
+          ],
+          "path": "parity",
+          "strain": 0.0078125
+        },
+        {
+          "delta_A_tick2": -0.0008991180502917473,
+          "delta_S": 0.027738389278276543,
+          "delta_V_tick3": 3.972074500424583e-07,
+          "fixed_volume_generalized_entropy_change": 0.00010066334473890493,
+          "interval": [
+            8.272664054648596e-05,
+            0.00011860004893132389
+          ],
+          "path": "ceiling_split",
+          "strain": -0.015625
+        },
+        {
+          "delta_A_tick2": 0.0009660102986543961,
+          "delta_S": -0.029535216148827814,
+          "delta_V_tick3": 4.940430979871735e-07,
+          "fixed_volume_generalized_entropy_change": 0.00010650255597965952,
+          "interval": [
+            8.822015177245291e-05,
+            0.00012478496018686612
+          ],
+          "path": "ceiling_split",
+          "strain": 0.015625
+        },
+        {
+          "delta_A_tick2": -0.0004572208844777492,
+          "delta_S": 0.014093757946442409,
+          "delta_V_tick3": 4.3822384920844115e-07,
+          "fixed_volume_generalized_entropy_change": 2.5990189755020765e-05,
+          "interval": [
+            8.011133025469334e-06,
+            4.39692464845722e-05
+          ],
+          "path": "ceiling_split",
+          "strain": -0.0078125
+        },
+        {
+          "delta_A_tick2": 0.00047517377559103124,
+          "delta_S": -0.014542716246644716,
+          "delta_V_tick3": 4.418382042459257e-07,
+          "fixed_volume_generalized_entropy_change": 2.6571239544637137e-05,
+          "interval": [
+            8.419680516890088e-06,
+            4.472279857238419e-05
+          ],
+          "path": "ceiling_split",
+          "strain": 0.0078125
+        }
+      ],
+      "rho_measured": 0.29629629867610063,
+      "signed_held_pairs": [
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.27862045989525386,
+          "contrast_error_nats": 7.268789009783222e-06,
+          "entropy_slope": -0.2785794244213662,
+          "half_width": 0.015625,
+          "path": "one_dimer",
+          "word_minus_clock_nats": -9.329306043318053e-08,
+          "word_modular_slope": -0.2786234452731877
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.2786417466190005,
+          "contrast_error_nats": 7.247631374188946e-06,
+          "entropy_slope": -0.27861705542318305,
+          "half_width": 0.0078125,
+          "path": "one_dimer",
+          "word_minus_clock_nats": 2.1513264527889958e-07,
+          "word_modular_slope": -0.27862797812970264
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -6.806960657603513e-06,
+          "contrast_error_nats": 7.2264716805812365e-06,
+          "entropy_slope": -1.5203903558358434e-07,
+          "half_width": 0.015625,
+          "path": "one_cross",
+          "word_minus_clock_nats": 2.0792352408464096e-07,
+          "word_modular_slope": -1.5340788689500188e-07
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -2.65409205856505e-05,
+          "contrast_error_nats": 7.226472599931048e-06,
+          "entropy_slope": 4.257601972312841e-06,
+          "half_width": 0.0078125,
+          "path": "one_cross",
+          "word_minus_clock_nats": 4.821297407060221e-07,
+          "word_modular_slope": 4.315382819534914e-06
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.09289308124886009,
+          "contrast_error_nats": 7.240579503178141e-06,
+          "entropy_slope": -0.0928610132982044,
+          "half_width": 0.015625,
+          "path": "mixed",
+          "word_minus_clock_nats": 6.453626182063681e-07,
+          "word_modular_slope": -0.09287242964507748
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.09288404463199477,
+          "contrast_error_nats": 7.233524528028499e-06,
+          "entropy_slope": -0.09287383422997664,
+          "half_width": 0.0078125,
+          "path": "mixed",
+          "word_minus_clock_nats": 1.1524239582820332e-07,
+          "word_modular_slope": -0.09287666911866177
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": 1.699008514429005e-05,
+          "contrast_error_nats": 7.226473104191934e-06,
+          "entropy_slope": 3.843686215532216e-06,
+          "half_width": 0.015625,
+          "path": "parity",
+          "word_minus_clock_nats": -5.789745328236057e-07,
+          "word_modular_slope": -1.5370999060653327e-06
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": 3.719591236542682e-06,
+          "contrast_error_nats": 7.226471015244138e-06,
+          "entropy_slope": -1.4359818578668637e-06,
+          "half_width": 0.0078125,
+          "path": "parity",
+          "word_minus_clock_nats": -1.0063628516730092e-07,
+          "word_modular_slope": -2.7211310141645774e-06
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.19413829390632104,
+          "contrast_error_nats": 7.255957334838166e-06,
+          "entropy_slope": -0.1941617439259744,
+          "half_width": 0.015625,
+          "path": "scale",
+          "word_minus_clock_nats": 1.600607697849546e-07,
+          "word_modular_slope": -0.19413317196168792
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.1941257646829345,
+          "contrast_error_nats": 7.241213170989519e-06,
+          "entropy_slope": -0.19413993370983462,
+          "half_width": 0.0078125,
+          "path": "scale",
+          "word_minus_clock_nats": -1.103534386886866e-07,
+          "word_modular_slope": -0.19413282730301057
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.3764885439089242,
+          "contrast_error_nats": 7.283653542421306e-06,
+          "entropy_slope": -0.3766123389306699,
+          "half_width": 0.015625,
+          "path": "fixed_split",
+          "word_minus_clock_nats": 2.355602623932418e-07,
+          "word_modular_slope": -0.37648100598052764
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.3764861032731491,
+          "contrast_error_nats": 7.255062017564864e-06,
+          "entropy_slope": -0.3765201515465151,
+          "half_width": 0.0078125,
+          "path": "fixed_split",
+          "word_minus_clock_nats": -2.0383345030079714e-08,
+          "word_modular_slope": -0.376487407807231
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.34026186113636064,
+          "contrast_error_nats": 7.2781514586055065e-06,
+          "entropy_slope": -0.3404134261069771,
+          "half_width": 0.015625,
+          "path": "fixed_local",
+          "word_minus_clock_nats": -2.128560704500737e-07,
+          "word_modular_slope": -0.34026867253061505
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -0.3402822056139305,
+          "contrast_error_nats": 7.252312480994036e-06,
+          "entropy_slope": -0.3403017822902257,
+          "half_width": 0.0078125,
+          "path": "fixed_local",
+          "word_minus_clock_nats": 2.5825765227749375e-07,
+          "word_modular_slope": -0.34026567712418476
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -1.8327228200592156,
+          "contrast_error_nats": 7.504833609436854e-06,
+          "entropy_slope": -1.8327553736673394,
+          "half_width": 0.015625,
+          "path": "ceiling_split",
+          "word_minus_clock_nats": -6.486582120740492e-08,
+          "word_modular_slope": -1.8327248957654942
+        },
+        {
+          "changed_comparator": false,
+          "clock_modular_slope": -1.832716059651058,
+          "contrast_error_nats": 7.365651720734435e-06,
+          "entropy_slope": -1.832734348357576,
+          "half_width": 0.0078125,
+          "path": "ceiling_split",
+          "word_minus_clock_nats": -1.6549190759440613e-07,
+          "word_modular_slope": -1.8327266511331441
+        },
+        {
+          "changed_comparator": true,
+          "clock_modular_slope": 0.9163658972539377,
+          "contrast_error_nats": 7.378467291461202e-06,
+          "entropy_slope": -1.832758614848558,
+          "half_width": 0.015625,
+          "path": "ceiling_split",
+          "word_minus_clock_nats": -0.08590917855942859,
+          "word_modular_slope": -1.832727816647777
+        }
+      ]
+    }
+  },
+  "simultaneous_coverage_at_least": 0.99,
+  "tail_probability_bound": 6.793642720554975e-22
+}

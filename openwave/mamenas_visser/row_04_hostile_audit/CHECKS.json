@@ -1,0 +1,263 @@
+{
+  "scope": "Historical source/packet replay only. Prospective future_histories held streams are not executed. Zip checks use disposable extractions. Source-manifest discrepancies are retained, not overwritten.",
+  "source_manifest": {
+    "path": "model/candidate_laws/mamenas_visser/openwave/release/row_04/SOURCE.sha256",
+    "sha256": "8d0b05591cdd169370c63960abcf21c4970e1db47702a456f2bae117dde44263",
+    "rows": [
+      {
+        "path": "model/__init__.py",
+        "declared": "eff7e4cc748c51d89ef0dd1626dbe42a9bd453a2d6933eb26eb96cbc36113078",
+        "actual": "eff7e4cc748c51d89ef0dd1626dbe42a9bd453a2d6933eb26eb96cbc36113078",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/__init__.py",
+        "declared": "bbd25238833740b44970f281287117808a3a54417dd2b98b229d5ffc6d2a7d21",
+        "actual": "bbd25238833740b44970f281287117808a3a54417dd2b98b229d5ffc6d2a7d21",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/SPEC.md",
+        "declared": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+        "actual": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/__init__.py",
+        "declared": "5f2e4a8266ca0fe24cfa831a3913a58a4e0fc36e0afa0545a045b3d6b060859d",
+        "actual": "5f2e4a8266ca0fe24cfa831a3913a58a4e0fc36e0afa0545a045b3d6b060859d",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/candidate.py",
+        "declared": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+        "actual": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/__init__.py",
+        "declared": "fd8f15659e714143f398b79b563529c2e26c93bfa9dcc9057c302be6e777e684",
+        "actual": "fd8f15659e714143f398b79b563529c2e26c93bfa9dcc9057c302be6e777e684",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/DESIGN.md",
+        "declared": "5917ecadf77423941e07e8e724bb78fa51c758a1034ea03c7ae3d7b1692a3fd4",
+        "actual": "5917ecadf77423941e07e8e724bb78fa51c758a1034ea03c7ae3d7b1692a3fd4",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/__init__.py",
+        "declared": "69f23d74f500ecfc70201d7de45f0f1091b79071a98ee84884db998fe3da6d63",
+        "actual": "69f23d74f500ecfc70201d7de45f0f1091b79071a98ee84884db998fe3da6d63",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/DESIGN.md",
+        "declared": "2e7f315cae10b1dfb677edeffed9c85c4d95fb9c8672b85e8fa18c47bd24ebd1",
+        "actual": "2e7f315cae10b1dfb677edeffed9c85c4d95fb9c8672b85e8fa18c47bd24ebd1",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+        "declared": "dc1cae50ca9bd8c1a2e3a65c5d5b7ce982d4575f7c10b845e270d54ddfdc0ae8",
+        "actual": "dc1cae50ca9bd8c1a2e3a65c5d5b7ce982d4575f7c10b845e270d54ddfdc0ae8",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/ReleaseBound.lean",
+        "declared": "1848f408451deae6a0205f8ee21cc7e62202c6721f0be7affa5f68d63d701d8c",
+        "actual": "1848f408451deae6a0205f8ee21cc7e62202c6721f0be7affa5f68d63d701d8c",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/__init__.py",
+        "declared": "7c582aff9d03b4e4a15b5217a98be72fc0df08110cf15220aba1102cf7716f16",
+        "actual": "7c582aff9d03b4e4a15b5217a98be72fc0df08110cf15220aba1102cf7716f16",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/__main__.py",
+        "declared": "3c8b7b746654355ec9e46247117480e744c19e6803ffeed0fe172fd0f907ca93",
+        "actual": "3c8b7b746654355ec9e46247117480e744c19e6803ffeed0fe172fd0f907ca93",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/channel.py",
+        "declared": "eea66eb704e869b1002ead3ded9256a1695f1ca40d0f44f92e5633e0ec7a6a60",
+        "actual": "eea66eb704e869b1002ead3ded9256a1695f1ca40d0f44f92e5633e0ec7a6a60",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/flight.py",
+        "declared": "c37f3759c4338c853ad98c9825b10029815d64dbdb8a51a1633010b3f77536f0",
+        "actual": "c37f3759c4338c853ad98c9825b10029815d64dbdb8a51a1633010b3f77536f0",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
+        "declared": "b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd",
+        "actual": "b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/test_independent_release.py",
+        "declared": "f2b1fc8893d941582d76e9e7cd953681796649309926a952d009a17fbb68331f",
+        "actual": "f2b1fc8893d941582d76e9e7cd953681796649309926a952d009a17fbb68331f",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/DESIGN.md",
+        "declared": "0773747fc1aa9b486b5b483fa86f914e66fb2b0ab93bc8ca059c77a6a795e4a7",
+        "actual": "0773747fc1aa9b486b5b483fa86f914e66fb2b0ab93bc8ca059c77a6a795e4a7",
+        "match": true
+      },
+      {
+        "path": "model/candidate_laws/mamenas_visser/openwave/row_22/ColourParity.lean",
+        "declared": "dd9f9b559e8a5222740e3b015027f9bcf9f19275214441a821b623f33ffee9c4",
+        "actual": "dd9f9b559e8a5222740e3b015027f9bcf9f19275214441a821b623f33ffee9c4",
+        "match": true
+      },
+      {
+        "path": "model/executable_model/__init__.py",
+        "declared": "566a91a5a889bf6aaae75d941861fe8294b39e44e123467690912036d64d4442",
+        "actual": "566a91a5a889bf6aaae75d941861fe8294b39e44e123467690912036d64d4442",
+        "match": true
+      },
+      {
+        "path": "model/executable_model/carrier.py",
+        "declared": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+        "actual": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+        "match": true
+      },
+      {
+        "path": "model/executable_model/symmetry.py",
+        "declared": "b3ae25ba62c4d60833a95ec7de5ad1cf0523fe0927634275cb41aca3bc5ce7ab",
+        "actual": "b3ae25ba62c4d60833a95ec7de5ad1cf0523fe0927634275cb41aca3bc5ce7ab",
+        "match": true
+      },
+      {
+        "path": "model/experiments/__init__.py",
+        "declared": "76c898880c3435bdc4e2a7c45987c9122f71f4a50569180d0c86cd9c2ece7017",
+        "actual": "76c898880c3435bdc4e2a7c45987c9122f71f4a50569180d0c86cd9c2ece7017",
+        "match": true
+      },
+      {
+        "path": "model/experiments/mamenas_visser/__init__.py",
+        "declared": "94580fdb104b2df0344f5d8038a5021a4bc1c28276126c494655d28249a689ba",
+        "actual": "94580fdb104b2df0344f5d8038a5021a4bc1c28276126c494655d28249a689ba",
+        "match": true
+      },
+      {
+        "path": "model/experiments/mamenas_visser/__main__.py",
+        "declared": "8cd7b63ca3c1c60e56ad960075ea071d7160bc39cac51e433556f75852d7b6d9",
+        "actual": "8cd7b63ca3c1c60e56ad960075ea071d7160bc39cac51e433556f75852d7b6d9",
+        "match": true
+      },
+      {
+        "path": "model/experiments/mamenas_visser/results.json",
+        "declared": "c369ddbaa9e4d749a8cfe183399a4de528a52608b8f3d4e0dc4b9746817943c0",
+        "actual": "c369ddbaa9e4d749a8cfe183399a4de528a52608b8f3d4e0dc4b9746817943c0",
+        "match": true
+      },
+      {
+        "path": "model/requirements.txt",
+        "declared": "7abaa47730e8e286d366dfe826151677735f20e92beeb7f197dd30e39bd648d2",
+        "actual": "7abaa47730e8e286d366dfe826151677735f20e92beeb7f197dd30e39bd648d2",
+        "match": true
+      }
+    ]
+  },
+  "archives": [
+    {
+      "path": "openwave/mamenas_visser/row_04/OW-04.zip",
+      "sha256": "26526001c12a459965c1fc9bcc94fe03a34ba2ebf4f1c369a114e11c6a44e908",
+      "bytes": 233179,
+      "files": 33
+    },
+    {
+      "path": "openwave/mamenas_visser/row_04/transport_01/OW-04.zip",
+      "sha256": "109d0b245604fd8d43199588598a0845591f336414bd94fd953594e05ba6bb3d",
+      "bytes": 2024060,
+      "files": 192
+    }
+  ],
+  "checks": [
+    {
+      "name": "historical_headline",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "model/candidate_laws/mamenas_visser/openwave/release/row_04/headline.py"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "seconds": 0.093,
+      "stdout": "[\n  {\n    \"agreements\": {\n      \"0\": {\n        \"native\": 60,\n        \"quarter_exchange\": 60,\n        \"sector_erasure\": 60\n      },\n      \"1\": {\n        \"native\": 60,\n        \"quarter_exchange\": 60,\n        \"sector_erasure\": 47\n      },\n      \"11\": {\n        \"native\": 60,\n        \"quarter_exchange\": 23,\n        \"sector_erasure\": 10\n      },\n      \"37\": {\n        \"native\": 60,\n        \"quarter_exchange\": 0,\n        \"sector_erasure\": 0\n      },\n      \"150\": {\n        \"native\": 60,\n        \"quarter_exchange\": 0,\n        \"sector_erasure\": 0\n      }\n    },\n    \"forecast_and_terminal_bounds\": [\n      0.9545613594562969,\n      0.7178629569499531,\n      0.9889335324440877,\n      0.6828804323996623\n    ]\n  },\n  {\n    \"agreements\": {\n      \"0\": {\n        \"native\": 60,\n        \"quarter_exchange\": 60,\n        \"sector_erasure\": 60\n      },\n      \"1\": {\n        \"native\": 60,\n        \"quarter_exchange\": 60,\n        \"sector_erasure\": 52\n      },\n      \"11\": {\n        \"native\": 60,\n        \"quarter_exchange\": 25,\n        \"sector_erasure\": 8\n      },\n      \"37\": {\n        \"native\": 60,\n        \"quarter_exchange\": 0,\n        \"sector_erasure\": 0\n      },\n      \"150\": {\n        \"native\": 60,\n        \"quarter_exchange\": 0,\n        \"sector_erasure\": 0\n      }\n    },\n    \"forecast_and_terminal_bounds\": [\n      0.9545613594562969,\n      0.7178934745280781,\n      0.9889335324440877,\n      0.6838569948996623\n    ]\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "independent_release",
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_04.independent_release",
+        "--check"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "seconds": 3.083,
+      "stdout": "OW-04 entangled-channel calibration and blind release reproduced\n",
+      "stderr": ""
+    },
+    {
+      "name": "row04_tests",
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "model/candidate_laws/mamenas_visser/openwave/row_04",
+        "model/candidate_laws/mamenas_visser/openwave/release/row_04"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "seconds": 1.771,
+      "stdout": "...................................                                      [100%]\n35 passed in 1.45s\n",
+      "stderr": ""
+    },
+    {
+      "name": "isolated_row_04",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "seconds": 0.148,
+      "stdout": "{\n  \"native_and_controls_at_150\": [\n    {\n      \"native\": 60,\n      \"quarter_exchange\": 0,\n      \"sector_erasure\": 0\n    },\n    {\n      \"native\": 60,\n      \"quarter_exchange\": 0,\n      \"sector_erasure\": 0\n    }\n  ],\n  \"six_local_pilots_per_setting\": 6,\n  \"finite_one_port_banks\": 2880,\n  \"smooth_active_local_return\": 0.7037037037037037,\n  \"deficient_peer_true_pair_return\": 0.25,\n  \"sharp_home_lower\": 0.9269645278618887,\n  \"sharp_host_upper\": 0.739702138804778,\n  \"full_credit\": \"HOLD\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "isolated_transport_01",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "seconds": 1.364,
+      "stdout": "{\n  \"native_and_controls_at_150\": [\n    {\n      \"native\": 60,\n      \"quarter_exchange\": 0,\n      \"sector_erasure\": 0\n    },\n    {\n      \"native\": 60,\n      \"quarter_exchange\": 0,\n      \"sector_erasure\": 0\n    }\n  ],\n  \"six_local_pilots_per_setting\": 6,\n  \"finite_one_port_banks\": 2880,\n  \"smooth_active_local_return\": 0.7037037037037037,\n  \"deficient_peer_true_pair_return\": 0.25,\n  \"sharp_home_lower\": 0.9269645278618887,\n  \"sharp_host_upper\": 0.739702138804778,\n  \"full_credit\": \"HOLD\"\n}\nSimultaneous 99% conditional calibration gives 0.9607977 joint correct complete per original single mark.\n440871 equalized_reader original single marks 357 agreed single 0 at launch 0 refused 6\n440871 native original single marks 357 agreed single 351 at launch 351 refused 6\n440871 quarter_exchange original single marks 357 agreed single 351 at launch 33 refused 6\n440871 sector_loss original single marks 357 agreed single 0 at launch 0 refused 6\n440872 equalized_reader original single marks 392 agreed single 0 at launch 0 refused 8\n440872 native original single marks 392 agreed single 384 at launch 384 refused 8\n440872 quarter_exchange original single marks 392 agreed single 384 at launch 26 refused 8\n440872 sector_loss original single marks 392 agreed single 0 at launch 0 refused 8\nReconstructed number-sector transfer and A5 conversion. 735 two-reader singles in 749 archived starts.\nL12/singletons/sector0 68 / 99\nL12/singletons/sector1 9 / 9\nL12/address_panel/sector0 88 / 89\nL12/address_panel/sector1 93 / 103\nL13/singletons/sector0 74 / 99\nL13/singletons/sector1 9 / 9\nL13/address_panel/sector0 73 / 74\nL13/address_panel/sector1 101 / 118\n{\"active_conversion_range\": [0.13774303769, 0.398433322019], \"number_of_sources\": 18, \"original_start_complete_active_two_range\": [0.06834220886230469, 0.1984844207763672], \"single_mean_family_radius\": 0.002674638525380394, \"starts\": {\"conversion\": 37748736, \"native\": 37748736, \"quarter_exchange\": 37748736, \"reset\": 37748736}}\n651521/free/local radial +0.083328 \u00b1 0.007999, meridional +0.083396 \u00b1 0.005527\n651521/free/receiver radial +0.041779 \u00b1 0.007997, meridional +0.041704 \u00b1 0.005527\n651521/dipole/local radial +0.083451 \u00b1 0.007999, meridional -0.041587 \u00b1 0.005527\n651521/dipole/receiver radial +0.041568 \u00b1 0.007999, meridional -0.020798 \u00b1 0.005527\n651533/free/local radial +0.083357 \u00b1 0.007998, meridional +0.083378 \u00b1 0.005527\n651533/free/receiver radial +0.041466 \u00b1 0.007999, meridional +0.041974 \u00b1 0.005527\n651533/dipole/local radial +0.083237 \u00b1 0.007999, meridional -0.041719 \u00b1 0.005527\n651533/dipole/receiver radial +0.042175 \u00b1 0.007998, meridional -0.020938 \u00b1 0.005527\nAll source, free-sign, surface, transducer, angular and face bins passed.\n{'sources': 22, 'natural_sources_resolved': 18, 'smallest_natural_peak': 0.2822303771972656, 'largest_measured_signed_polarization': 0.0027799606323242188, 'charged_survival_range_360': [2.1028876877255124e-17, 1.7490530944807502e-16], 'charged_address0_360': 2.1028876877255124e-17, 'charged_angle_survivors_360': 0}\n{\n  \"parity\": {\n    \"all_original_starts\": 964689920,\n    \"terminal_deadlines\": 8045400,\n    \"double_mark_ranges_all_22\": {\n      \"separate\": [\n        0.1372242755039742,\n        0.4017293692820637\n      ],\n      \"retained\": [\n        0.0,\n        0.0\n      ],\n      \"record_address\": [\n        0.13785512935222866,\n        0.40128241127167963\n      ],\n      \"erase_read\": [\n        0.13795533579028849,\n        0.40140302174510684\n      ],\n      \"erase_correct\": [\n        0.0,\n        0.0\n      ],\n      \"edge_late\": [\n        0.031039491532588104,\n        0.8282183070248245\n      ]\n    },\n    \"protected_complete_negative\": 45760498,\n    \"max_per_source_protected_zero_upper\": 2.892322940091789e-05,\n    \"character_multiplicities_alternating_symmetric\": [\n      0,\n      1,\n      0,\n      1\n    ]\n  },\n  \"purity\": {\n    \"all_original_starts\": 738197504,\n    \"enrolled\": {\n      \"seam\": 7433128,\n      \"seam_scrambled\": 7434166,\n      \"environment\": 46134625\n    },\n    \"opposite_signs\": {\n      \"seam\": 0,\n      \"seam_scrambled\": 2479225,\n      \"environment\": 15378391\n    },\n    \"min_enrolled_changed_arms\": 982,\n    \"opposite_rate_ranges\": {\n      \"seam\": [\n        0.0,\n        0.0\n      ],\n      \"seam_scrambled\": [\n        0.30495049504950494,\n        0.34623217922606925\n      ],\n      \"environment\": [\n        0.3324328649373609,\n        0.3343971604122672\n      ]\n    }\n  },\n  \"auxiliary\": {\n    \"all_original_starts\": 138412032,\n    \"active_double_negative_aux_swap_nontrivial_aux\": {\n      \"native\": [\n        23068196,\n        0,\n        0,\n        0\n      ],\n      \"three\": [\n        23069202,\n        23069202,\n        23069202,\n        23069202\n      ],\n      \"five\": [\n        23070661,\n        23070661,\n        0,\n        23070661\n      ]\n    }\n  }\n}\n",
+      "stderr": ""
+    }
+  ]
+}

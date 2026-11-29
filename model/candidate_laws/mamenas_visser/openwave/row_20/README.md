@@ -1,5 +1,9 @@
 # Does an electric source change a distant clock?
 
+Two independently observed electrode-arrival frequencies now predict the split between equal-range ports 25 and 50 using the original source and fixed gain. [Boundary arrival and work comparison](boundary_arrival/README.md)
+
+A single mechanically calibrated source on the intact federation gave different work at two receivers with identical measured source and reference ranges. [Three radar directions and held test-body work](single_source_axes/README.md)
+
 **Far-field correction.** The expected time from a receiver back to the emitter predicts the original voltage on every larger-board shell, with no fitted strength or zero. Centering on the actual emitter restores the antipodal cell result in both labs. The exterior angular readings favor a spherical surface field on 80 and 320 cells. The three-coordinate experiment has its own source and measured coefficient. [Corrected results and full-credit assessment](FAR_FIELD.md)
 
 **OW-20 earns local Partial.** Observers retaining the two sharp SWAP comparison outputs measure the OPH Green generator on the actual cell. Independent local clocks recover its exact inverse-distance potential through all three nonzero hop radii. The same construction misses the held far-field predictions on the 20-, 80- and 320-cell boards. Its source is one committed material tag. [Measured Green potential, theorem and far-field controls](comparison_green/README.md)
