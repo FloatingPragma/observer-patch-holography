@@ -34,7 +34,13 @@ def acceptance_control():
     rays=[[complex(i==j) for j in range(3)] for i in range(3)]
     rays += [[(rays[i][k]+f*rays[j][k])/math.sqrt(2) for k in range(3)] for i,j in ((0,1),(0,2),(1,2)) for f in (1,1j)]
     count=0;result={};probability=(1-2**-20)**12/324
+    require(record['exposures']==[.25,1.,2.] and record['shots_per_bank']==2**24 and record['collection_starts']==2**26,'Changed declared control inputs')
+    require(set(record['models'])=={'native','zero_generator'},'Missing declared changed-law model')
+    process_keys={f'{b}/{t}/{i}/{j}' for b in (0,1) for t in (.25,1.,2.) for i in range(9) for j in range(9)}
+    phase_keys={f'{b}/{t}' for b in (0,1) for t in (.25,1.,2.)}
     for name,model in record['models'].items():
+        require(model['theta']==(theta if name=='native' else 0.),'Changed declared native/null law')
+        require({lab['seed'] for lab in model['labs']}=={927101,927109} and len(model['labs'])==2,'Missing declared station')
         ratio=model['theta']/theta;actual=model['actual_host_relative_generator_gaps']
         for b in (0,1):
             for level in range(3):near(actual[b][level],ratio*gaps[b]*level,3e-10)
@@ -86,6 +92,8 @@ def acceptance_control():
             if q:complete_prob+=p
         near(complete_prob,probability,3e-10)
         for lab in model['labs']:
+            require(set(lab['complete_process_banks'])==process_keys,'Missing declared full-M3 process bank')
+            require(set(lab['source_phase_banks'])==phase_keys,'Missing declared source phase panel')
             count+=check_banks(lab['complete_process_banks'],record['shots_per_bank'])
             for key,bank in lab['complete_process_banks'].items():
                 b,t,i,j=key.split('/');v=rays[int(i)];w=rays[int(j)]
@@ -94,7 +102,15 @@ def acceptance_control():
                 n=sum(bank['draws']);bound=signed_error(n,32768)/2
                 require(all(abs(c/n-p)<=bound for c,p in zip(bank['draws'],(value,1-value,0.),strict=True)),'Process detector misses law')
                 require(bank['draws'][2]==0,'Wrong-sector leak')
-            for panel in lab['source_phase_banks'].values():
+            for key,panel in lab['source_phase_banks'].items():
+                require(set(panel['banks'])=={'X','Y'},'Missing source quadrature')
+                b,t=key.split('/');z=cmath.exp(-1j*ratio*gaps[int(b)]*float(t))
+                for axis,value in (('X',z.real),('Y',z.imag)):
+                    bank=panel['banks'][axis];prediction=((1+value)/2,(1-value)/2,0.)
+                    for observed,expected in zip(bank['probability'],prediction,strict=True):near(observed,expected)
+                    n=sum(bank['draws']);bound=signed_error(n,32768)/2
+                    require(all(abs(c/n-v)<=bound for c,v in zip(bank['draws'],prediction,strict=True)),'Source phase frequencies miss native law')
+                    require(bank['draws'][2]==0,'Source phase wrong-sector leak')
                 count+=check_banks(panel['banks'],record['shots_per_bank']);interval=phase(panel['banks'],32768)
                 for a,b in zip(interval,panel['phase_interval_99'],strict=True):near(a,b)
                 require(interval[1]<0 if expected_primary else interval[0]<=0<=interval[1],'Native/null phase distinction fails')
@@ -116,6 +132,10 @@ def main():
     files,reviews=integrity()
     result={'files_verified':files,'component_reviews':reviews,'charge_departure':particle_hole(),'source_time':source_clock(),
             'recipient_context':recipient_context(),'same_pair_export':matched_wire(),'primary_changed_law':acceptance_control()}
+    require(result['source_time']['original_start_banks']==2380,'Source time census incomplete')
+    require(result['recipient_context']['original_start_banks']==960,'Recipient context census incomplete')
+    require(result['same_pair_export']['original_start_banks']==38,'Source/export census incomplete')
+    require(result['primary_changed_law']['banks']==1996,'Changed-law census incomplete')
     status=json.loads((HERE/'STATUS.json').read_text());result['scientific_primary']=status['scientific_primary'];result['filing_status']=status['filing_status']
     print(json.dumps(result,indent=2))
     if args.require_full and not status['submittable']:raise SystemExit(1)

@@ -33,5 +33,12 @@ class ScientificReaderTests(unittest.TestCase):
             bank['probability'][0]+=.1;bank['probability'][1]-=.1
         self.mutate(change)
 
+    def test_missing_declared_process_bank_rejects_incomplete_census(self):
+        def change(r):r['models']['native']['labs'][0]['complete_process_banks'].pop(next(iter(r['models']['native']['labs'][0]['complete_process_banks'])))
+        self.mutate(change)
+
+    def test_null_model_must_have_exact_zero_generator(self):
+        self.mutate(lambda r:r['models']['zero_generator'].__setitem__('theta',1e-6))
+
 
 if __name__=='__main__':unittest.main()

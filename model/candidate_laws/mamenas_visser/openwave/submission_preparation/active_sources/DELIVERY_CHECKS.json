@@ -1,0 +1,96 @@
+{
+  "payload_sha256": "99ed20613a581a45f5cb411e09b99db89c45d5615d6309c4cf246ea6aaaf6b77",
+  "source_commit": "f3ab345f9e918d24bd7195aa3224c17e4d42fa83",
+  "source_tree": "e7978aa8e5e616c3dac5b680cbfb132353975057",
+  "scientific_verdicts": {
+    "19": "HOLD",
+    "26": "HOLD",
+    "27": "HOLD",
+    "28": "HOLD"
+  },
+  "archives": {
+    "19": {
+      "bytes": 84301536,
+      "sha256": "8c4aa11ced67c5be654728c8065dd870866528c57d69890fa7ea23d93d118018",
+      "members": 827,
+      "cross_check": "file SHA-256 and CRCs, science citations and five extracted entry points",
+      "strict_full_exit": 2,
+      "wall_seconds": 5.5
+    },
+    "26": {
+      "bytes": 84237809,
+      "sha256": "cca453b68408a8fa571a6478dc1d2bbb41a83217e4c0640434fa18b5dd70c0dc",
+      "members": 826,
+      "cross_check": "file SHA-256 and CRCs, science citations and five extracted entry points",
+      "strict_full_exit": 2,
+      "wall_seconds": 3.8
+    },
+    "27": {
+      "bytes": 84240676,
+      "sha256": "5a314cdb5b751dd2c3e9f8f24e4eb0e6aebbb69db88261cf6fe2fcaaa03b3a3a",
+      "members": 826,
+      "cross_check": "file SHA-256 and CRCs, science citations and five extracted entry points",
+      "strict_full_exit": 2,
+      "wall_seconds": 11.82
+    },
+    "28": {
+      "bytes": 84649777,
+      "sha256": "f34c78b12e57d02679fa22f1dfda2b641d08e72328c58cd6156abc3e6a7eb035",
+      "members": 827,
+      "cross_check": "file SHA-256 and CRCs, science citations and five extracted entry points",
+      "strict_full_exit": 2,
+      "wall_seconds": 11.21
+    }
+  },
+  "regeneration": "Two complete archive builds produced the same SHA-256 for every package.",
+  "clean_git_recovery": {
+    "public_prerequisite": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+    "initial_science_heads_present": 0,
+    "recovered_heads": {
+      "refs/heads/mv-gravity-science": "70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555",
+      "refs/heads/mv-gravity-premise-tests": "617bf4cd082e68980583d4e9e87a7b0b67f9a7dc",
+      "refs/heads/mv-gravity-observer-records": "aae30121de6306685c84b95a7e5ebb3dbc30a376",
+      "refs/heads/mv-gravity-physical-observables": "a9e2e2a8d01ac3a155884d3eed0aa1c680a3199e",
+      "refs/heads/mv-gravity-active-sources": "f3ab345f9e918d24bd7195aa3224c17e4d42fa83"
+    },
+    "latest_tree": "e7978aa8e5e616c3dac5b680cbfb132353975057",
+    "verified_blobs": 182
+  },
+  "independent_archive_verification": {
+    "path": "ARCHIVE_REVIEW.json",
+    "sha256": "ff06f55f936a23f6901742272ce1d6fddb955d712bec8f2d5e93eb653bc9d84a"
+  },
+  "native_paper_chain": "Verified seven numbered gravity statements and 44 bound files on the published constructions. Lake built the 5 cited modules and their dependencies.\nThe flagship executable independently reproduced all four level-202 quantities.",
+  "local_science": {
+    "OW-19": "Two native energy and impulse instruments, exact resampling and five failure controls.",
+    "OW-26": "Two regional modular-score readers, entropy optimization, independent strains, full acquisition, conventional ball test, and the common-price error floor.",
+    "OW-27": "2,189,312 original native histories, real branch topology, six-level independent geometric census, two clocks and original-start controls.",
+    "OW-28": {
+      "sdss_primary_chains": 16,
+      "sdss_posterior_rows": 177759,
+      "cmb_only_rows": 78090,
+      "original_desi_joint_likelihoods": 59891,
+      "working_clock_bound_and_full_sign_words": true,
+      "level202_exact_corner_and_32_precommitted_addresses": true
+    }
+  },
+  "local_navigation": {
+    "documents": 36,
+    "verified_relative_links": 447,
+    "verified_line_and_heading_references": "Checked 10 local line or named-heading anchors across 30 documents."
+  },
+  "repository_checks": {
+    "all_model_tests_before_the_index_update": "3700 passed, 582 subtests passed in 1501.92s (0:25:01)",
+    "candidate_tests": "561 passed in 30.76s",
+    "model_evaluation_after_the_index_update": "evaluation files are current",
+    "evaluator_current_regression": "1 passed in 1.72s",
+    "observable_register": "completion: 32.8%",
+    "private_links": "private links: 0 file(s)",
+    "repo_docs_policy": "docs policy OK: 19 files, 0 known violation(s) exempted"
+  },
+  "scientific_source_text_audit": {
+    "code_whitespace_errors": 0,
+    "preserved_whitespace": "Registered Markdown line breaks and verbatim survey/Matplotlib file bytes retain their original spacing."
+  },
+  "external_write": null
+}
