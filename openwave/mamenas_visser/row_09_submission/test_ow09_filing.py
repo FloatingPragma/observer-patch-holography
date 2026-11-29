@@ -1,9 +1,13 @@
 """Raw detector and census falsifiers, separate from payload checksum tests."""
 import copy
+import importlib.util
+from pathlib import Path
 import unittest
 from unittest.mock import patch
 
-import headline
+_spec=importlib.util.spec_from_file_location('_ow09_filing_headline',Path(__file__).with_name('headline.py'))
+headline=importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(headline)
 
 
 class RecountTests(unittest.TestCase):

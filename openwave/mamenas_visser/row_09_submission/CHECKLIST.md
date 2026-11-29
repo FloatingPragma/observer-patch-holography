@@ -262,7 +262,7 @@ after the maintainers decide.
 | A7 | PASS scoped: smallest object is actual emitted internal mode in its fixed native code and guide; source, host, spare, wire, grating, launchfilter, clock and rod roles are named. |
 | B1 | PASS: representable source/current, wrong unit/clock, lost q, altered motion, standing mismatch and ratio-order failures in DESIGN/CONTROLS. |
 | B2 | PASS: same-source eight-turn controller retains flight but makes material heavier than the fixed reference; ordinary output removes held current. |
-| B3 | PASS subject to final mutation replay: complete count/probability domains and scientific decoder mutations in test_headline/VALIDATION. |
+| B3 | PASS subject to final mutation replay: complete count/probability domains and scientific decoder mutations in test_ow09_filing/VALIDATION. |
 | B4 | PASS: q preparation/fringe and native coherent flight need coherence; position disclosure control loses q; current tag proof is separately polarization-independent. |
 | B5 | PASS: single-run detector outcomes and refusals saved; intervals and ensemble means identified; huge source/wire tapes are exact marginals, not invented acquisitions. |
 | B6 | PASS: all controls executed; zero-coin remains light and bypass removes motion, so neither is mislabeled as the sole lightness falsifier. Heavy coin supplies the material ordering control. |

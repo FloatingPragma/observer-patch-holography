@@ -1,6 +1,6 @@
 # Mamenas–Visser OpenWave experiments
 
-The latest three-row submission records actual decay arrivals and guided recoil, a rising screened colour interaction, and a native material-versus-public phase test. Rows 9, 22 and 30 are locally **Partial**. [Submission packet and exact remaining premises](submission_preparation/rows_09_22_30_measured_sources/README.md)
+The three-row measured-source packet records actual decay arrivals and guided recoil, a rising screened colour interaction, and a native material-versus-public phase test. Its independent reviews fix the scope of each result. The joined OW-09 current and transport-inertia chain has a separate local assessment. [Submission packet and exact remaining premises](submission_preparation/rows_09_22_30_measured_sources/README.md)
 
 The follow-up submission compares recoil on the actual neutral emission, static colour records under a centre twist, and the motion of matter and public signs during ordinary service. It includes the calibrated positive controls and the evidence governing each full-credit decision. [Three-row follow-up](submission_preparation/rows_09_22_30_followup/README.md)
 

@@ -114,7 +114,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
 
-**Mamenas-Visser law** · 3 demonstrated, 17 partial, 11 open of 31.
+**Mamenas-Visser law** · 4 demonstrated, 16 partial, 11 open of 31.
 
 ### PARTICLE - ELECTRON
 
@@ -133,7 +133,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 | Requirement | Assessment |
 | --- | --- |
 | [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) | **Demonstrated**. Records on supplied settings · [Same-pair charge cancellation and conserved neutral observer-time energy export](openwave/row_08/matched_clock_wire/README.md) |
-| [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) | **Partial**. Records on supplied settings · [Two-body recoil of the same neutral decay product](openwave/row_09/recoil_endpoint/README.md) |
+| [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) | **Demonstrated**. Records on supplied settings · [Same native neutral decay product with measured light transport inertia](openwave/row_09/weak_inertia/README.md) |
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) | **Partial**. Records on supplied settings · [Three-flavour flight and independent charged-endpoint angle reconstruction](openwave/row_24/README.md#ow-10) |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) | **Partial**. Records on supplied settings · [Exact number of charged-band minima, recoil ratios and an all-starts frequency test](openwave/row_11/README.md) |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. Records on supplied settings · [Fractional impulse and independent five-port holonomy at every native address](openwave/row_12/README.md) |

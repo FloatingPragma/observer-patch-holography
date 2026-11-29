@@ -3,7 +3,7 @@
     "python3 -I -B headline.py",
     "python3 -I -B verify_manifest.py"
   ],
-  "focused_tests": "python3 -B -m unittest -q test_headline.py",
+  "focused_tests": "python3 -B -m unittest -q test_ow09_filing.py",
   "full_source_replay": [
     "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_09.current_attachment --check",
     "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_09.weak_inertia --check"

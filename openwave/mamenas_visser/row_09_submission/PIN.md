@@ -1,6 +1,6 @@
 # One nominated native construction and its exact local source
 
-The proposed source is local commit **90ac4204bdada0145c3ace0bc8599ff4e0d5845b**, tree7c00861f525aac9cc90f48696ad71599fe6d5df3, preserved by `refs/heads/codex/mv-ow08-ow09-source`. [SOURCE_VERSION.json](SOURCE_VERSION.json) binds169 exact source/runtime/proof/input files. The workspace HEAD remains6bf94c39e82f255cdcab6e01a8593a3ba70c69d3. The branch is local; no public retrieval, push or upstream nomination is asserted.
+The proposed source is local commit **90ac4204bdada0145c3ace0bc8599ff4e0d5845b**, tree7c00861f525aac9cc90f48696ad71599fe6d5df3, preserved by `refs/heads/codex/mv-ow08-ow09-source`. [SOURCE_VERSION.json](SOURCE_VERSION.json) binds the exact selected source/runtime/proof/input closure. The workspace HEAD remains6bf94c39e82f255cdcab6e01a8593a3ba70c69d3. The branch is local; no public retrieval, push or upstream nomination is asserted.
 
 This construction is Mamenas-Visser at Qp=0 with the declared native observer process, actual retained comparisons, source preparations, fixed-booking controls, native source-time family and complete readouts. The weak source uses both-sign held service; it is distinct from the old0/sqrt2 feedback source. The finite guide uses retained unknown-register wires with ordinary product service on separate delivered tracial witnesses. The exact source/preparation/instrument domain is specified in the component designs and SOURCE_JOIN.
 

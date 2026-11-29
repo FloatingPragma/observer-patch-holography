@@ -4,7 +4,7 @@
 | --- | --- |
 | G0 | DESIGN, CLAUSES, SOURCE_JOIN, CHOICES, CENSUS and exact component designs. Target knowledge and source-interface changes are disclosed. |
 | G1 | PREREG identifies historical finite derivation/reproduction, not a backdated blind registration. Exact local source is immutable before final clean replay. Public-source/upstream registration gates remain release obligations under the no-PR/no-push instruction. |
-| G2 | Exact source receipts, source/runtime/proof169-file map, native operator/column identities and explicit source/wire marginal reductions. All acquired original starts and first failures remain. |
+| G2 | Exact source receipts, immutable selected source/runtime/proof map, native operator/column identities and explicit source/wire marginal reductions. All acquired original starts and first failures remain. |
 | G3 | CONTROLS and raw current/zero-coin/parked/position/heavy-controller data. Rebound detector/census mutations exercise actual decoders; checksum mutations are separate custody tests. |
 | G4 | Standalone standard-library headline and manifest verifier, isolated extraction and recorded runtimes/exits in VALIDATION. Full numerical and Lean replays in COMMANDS. |
 | G5 | METHOD_NOTE, SOURCE_JOIN, exact component proofs and CELL, whose prose stays below65words. |

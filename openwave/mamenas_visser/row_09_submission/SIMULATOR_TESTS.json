@@ -1,0 +1,45 @@
+{
+  "source_report_sha256": "a548238e258ddc47e41e04389858d0c8d70219cda10ab9c6562f51dd0342f679",
+  "physics_source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "artifact": {
+    "bytes": 3469578,
+    "sha256": "7f6fba99c31cd8c2d8bc2507696e45572afca94d49f1aa7f3c5846b91c4483ca"
+  },
+  "node_vm": {
+    "passed": true,
+    "exact_archived_direction_views": 112,
+    "original_starts_exact": "9223372036854775808",
+    "negative_count_corruption": "rejected",
+    "network_dependencies": 0
+  },
+  "local_browser": {
+    "passed": true,
+    "method": "Fresh isolated Chrome, local file URLs, real DOM clicks and desktop/mobile device metrics",
+    "views": [
+      {
+        "row": "09",
+        "viewport": [
+          1440,
+          1180
+        ],
+        "width": 1440,
+        "scrollWidth": 1440,
+        "status": "Exact integer conservation passed. Recounted 9,223,372,036,854,775,808 archived original starts; no fresh trials executed.",
+        "screenshot": "preview/row09-1440.png"
+      },
+      {
+        "row": "09",
+        "viewport": [
+          430,
+          1000
+        ],
+        "width": 430,
+        "scrollWidth": 430,
+        "status": "Exact integer conservation passed. Recounted 9,223,372,036,854,775,808 archived original starts; no fresh trials executed.",
+        "screenshot": "preview/row09-430.png"
+      }
+    ]
+  },
+  "public_url_verified": false,
+  "scope": "Row09 archive-only preview. No fresh trial sampler or hosting is claimed."
+}
