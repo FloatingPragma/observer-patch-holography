@@ -44,10 +44,10 @@ def paired_sector_records(joint, rng, shots):
     ]
 
 
-def overlap_records(left, right, rng, shots, alpha=0.05):
+def overlap_records(left, right, rng, shots, alpha=0.05, reader=read):
     """Read SWAP on independent a,a / b,b / a,b preparations."""
     readings = {
-        name: read(rng, shots, (1 + probability(a, b)) / 2)
+        name: reader(rng, shots, (1 + probability(a, b)) / 2)
         for name, a, b in (("aa", left, left), ("bb", right, right), ("ab", left, right))
     }
     aa, bb, ab = (2 * item["yes"] / shots - 1 for item in readings.values())

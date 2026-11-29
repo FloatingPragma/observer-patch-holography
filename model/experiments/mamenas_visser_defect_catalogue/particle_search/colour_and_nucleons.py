@@ -6,6 +6,7 @@ import numpy as np
 
 from model.candidate_laws.mamenas_visser import candidate as law
 from model.executable_model import cell, rotations
+from model.experiments.interval_echo_consensus.signed_effects.sequential import grid_counts
 from ..observer_catalogue import collective, local
 
 SHOTS = 32_768
@@ -70,7 +71,9 @@ def measure_tags(rho, bases, rng):
     if min(probabilities) < -1e-10 or abs(sum(probabilities) - 1) > 1e-10:
         raise ArithmeticError("incomplete terminal tag distribution")
     probabilities = np.maximum(probabilities, 0)
-    return rng.multinomial(SHOTS, probabilities / probabilities.sum()).tolist()
+    # Integer-only draws give the same counts on every platform; the tolerance is the
+    # completeness check above, since 27 grid roundings can exceed the default budget.
+    return grid_counts(rng, SHOTS, probabilities / probabilities.sum(), tolerance=1e-10).tolist()
 
 
 def pair_weights():
@@ -188,9 +191,9 @@ def nucleon_survey(rng, conjugate_reference_rng):
                 # Forget one port's coordinate tag in the frame reconstructed from its history.
                 released = released * (digits[:, 0, None] == digits[None, :, 0])
             counts = [measure_tags(released, [basis] * 3, rng) for basis in AXES]
-            reference = dict(zip(("100", "010", "001"), rng.multinomial(SHOTS, [1/3]*3).tolist(), strict=True))
+            reference = dict(zip(("100", "010", "001"), grid_counts(rng, SHOTS, [1/3]*3).tolist(), strict=True))
             conjugate_reference = dict(zip(("011", "101", "110"),
-                                            conjugate_reference_rng.multinomial(SHOTS, [1/3]*3).tolist(), strict=True))
+                                            grid_counts(conjugate_reference_rng, SHOTS, [1/3]*3).tolist(), strict=True))
             sharp = "".join(word[p] for p in face)
             labs[lot].append({"ports_in_lab_chart": face, "bookings": history, "joint_sector_word": sharp,
                               "local_tag_triples_by_basis": counts, "source_off_reference_count_by_word": reference,
