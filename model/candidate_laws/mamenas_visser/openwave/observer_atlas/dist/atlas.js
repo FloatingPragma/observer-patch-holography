@@ -625,6 +625,23 @@ function updateMeter(r) {
       $("#meter-readings").innerHTML+=section("The same emitted specimen with a measured phase reference",dataTable(["Guided envelope · radians per period","Station A","Station B"],rows)+
         para("For the earlier e/g emitted source, an independent determinant reference and common admission-gain calibration close the finite lattice phase-shell implication. The laboratory lower branch and centered envelope are distinct observables. The wire member, source filters and scheduled periods retain their declared ancestry; intrinsic mass needs the physical-time and momentum attachment."));
     }
+    if (r.actualCurrent) {
+      const c=r.actualCurrent;
+      $("#meter-readings").innerHTML+=section("The actual emitted material in the native current meter",dataTable(["Same-source current/clock comparison","Station A","Station B"],[
+        ["Emitted minus host · held edge 4–5 voltage",...c.labs.map(l=>l.voltage.emitted["4/5"].interval_99.map(x=>x.toFixed(7)).join(" to "))],
+        ["Opposite-sector standard · held edge voltage",...c.labs.map(l=>l.voltage.standard["4/5"].interval_99.map(x=>x.toFixed(7)).join(" to "))],
+        ["All 30 emitted-current bounds · largest absolute endpoint",...c.labs.map(l=>Math.max(...Object.values(l.current.emitted).flatMap(r=>r.interval_99.map(Math.abs))).toFixed(7))]])+
+        para("The actual cooled donor is retained. Emitted and host fields each contain two native holes; the standard contains one. Native current and clock records close literal neutrality on the same source, with nonzero raw currents and a resolved unit standard."));
+    }
+    if (r.transportInertia) {
+      const t=r.transportInertia;
+      $("#meter-readings").innerHTML+=section("The same ejectum has light finite transport inertia",dataTable(["Ring sites · all four winding probes","Station A interval envelope","Station B interval envelope"],["0","1","2"].map((level,i)=>[
+        [8,16,32][i],...t.labs.map(l=>{
+          const values=Object.values(l[level].ratios);
+          return Math.min(...values.map(x=>x[0])).toFixed(7)+" to "+Math.max(...values.map(x=>x[1])).toFixed(7);
+        })]))+dataTable(["Same source, eight native turns","Station A lower bound","Station B lower bound"],[["Relative to fixed reference",...t.labs.map(l=>Math.min(...Object.values(l["2"].heavy).map(x=>x[0])).toFixed(6))]])+
+        para("Actual spatial SWAP fringes and two-lag flight records infer curvature inertia. The same physical rod and observed strong hand fix the comparison. Every weak/reference source, launch refusal and timeout is retained. The finest result is below one nineteenth of the fixed reference; this finite operational result makes no eV or universal Lorentz rest-mass assignment."));
+    }
     if (r.nativeBranch) {
       const b=r.nativeBranch;
       $("#meter-readings").innerHTML+=section("Actual source and signed phase branch",dataTable(["Donor / host · owners","Station A · signed phase","Station B · signed phase"],Object.keys(b.labs[0].readings).map(key=>[

@@ -521,6 +521,18 @@ def observer_metrology(targets):
                 source_key="positive_branch_"+filename.replace(".","_").lower()
                 SOURCES[source_key]=("Actual source and signed branch · "+filename,location / filename)
                 evidence.append(source_key)
+            location=OPENWAVE / "row_09/current_attachment"
+            sample=json.loads((location / "results.json").read_bytes())
+            study["actualCurrent"]={"labs":[{"seed":lab["seed"],"current":lab["source_minus_host_current"],"voltage":lab["source_minus_host_voltage"],"ordinary":lab["ordinary_source_minus_host_voltage"]} for lab in sample["labs"]]}
+            location_inertia=OPENWAVE / "row_09/weak_inertia"
+            inertia=json.loads((location_inertia / "results.json").read_bytes())
+            study["transportInertia"]={"summary":inertia["summary"],"labs":[{level:{"ratios":row["same_rod_time_inertial_mass_ratio_intervals_99"],"heavy":{w:p["ratio_to_fixed_reference_interval_99"] for w,p in row["controls"].get("same_weak_source_eight_native_turns",{}).get("panels",{}).items()}} for level,row in lab.items()} for lab in inertia["labs"].values()]}
+            for subfolder,proof in (("current_attachment","CurrentAttachment.lean"),("weak_inertia","WeakInertia.lean")):
+                location=OPENWAVE / "row_09" / subfolder
+                for filename in ("README.md","DESIGN.md","results.json",proof,"REVIEW.md","REVIEW.json"):
+                    source_key=subfolder+"_"+filename.replace(".","_").lower()
+                    SOURCES[source_key]=(subfolder.replace("_"," ")+" · "+filename,location / filename)
+                    evidence.append(source_key)
         if key == "electron_roles":
             sample = json.loads((folder / "results.json").read_bytes())
             study["rolePanels"] = sample["panels"]
