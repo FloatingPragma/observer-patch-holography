@@ -1,0 +1,379 @@
+{
+  "source_law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "archive_manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "full_population_joint_layout": "Rows A=0,1; columns B=0,1; both are endpoint-copy readers.",
+  "screens": [
+    {
+      "level": 0,
+      "cut": 1,
+      "cells": 20,
+      "counts": [
+        [
+          144,
+          26
+        ],
+        [
+          28,
+          42
+        ]
+      ],
+      "raw_cells_read": 20,
+      "raw_counts": [
+        [
+          144,
+          26
+        ],
+        [
+          28,
+          42
+        ]
+      ],
+      "covariance": 0.0923611111111,
+      "mutual_information_nats": 0.0967701740687,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 0,
+      "cut": 2,
+      "cells": 20,
+      "counts": [
+        [
+          101,
+          32
+        ],
+        [
+          28,
+          79
+        ]
+      ],
+      "raw_cells_read": 20,
+      "raw_counts": [
+        [
+          101,
+          32
+        ],
+        [
+          28,
+          79
+        ]
+      ],
+      "covariance": 0.12296875,
+      "mutual_information_nats": 0.128289156138,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 1,
+      "cut": 1,
+      "cells": 80,
+      "counts": [
+        [
+          560,
+          94
+        ],
+        [
+          106,
+          200
+        ]
+      ],
+      "raw_cells_read": 80,
+      "raw_counts": [
+        [
+          560,
+          94
+        ],
+        [
+          106,
+          200
+        ]
+      ],
+      "covariance": 0.110716145833,
+      "mutual_information_nats": 0.129955893294,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 1,
+      "cut": 2,
+      "cells": 80,
+      "counts": [
+        [
+          384,
+          135
+        ],
+        [
+          100,
+          341
+        ]
+      ],
+      "raw_cells_read": 80,
+      "raw_counts": [
+        [
+          384,
+          135
+        ],
+        [
+          100,
+          341
+        ]
+      ],
+      "covariance": 0.127434895833,
+      "mutual_information_nats": 0.137321700853,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 2,
+      "cut": 1,
+      "cells": 320,
+      "counts": [
+        [
+          2240,
+          388
+        ],
+        [
+          374,
+          838
+        ]
+      ],
+      "raw_cells_read": 320,
+      "raw_counts": [
+        [
+          2240,
+          388
+        ],
+        [
+          374,
+          838
+        ]
+      ],
+      "covariance": 0.117459309896,
+      "mutual_information_nats": 0.144798965607,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 2,
+      "cut": 2,
+      "cells": 320,
+      "counts": [
+        [
+          1504,
+          559
+        ],
+        [
+          525,
+          1252
+        ]
+      ],
+      "raw_cells_read": 320,
+      "raw_counts": [
+        [
+          1504,
+          559
+        ],
+        [
+          525,
+          1252
+        ]
+      ],
+      "covariance": 0.107797105577,
+      "mutual_information_nats": 0.0967973484425,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 6,
+      "cut": 1,
+      "cells": 81920,
+      "counts": [
+        [
+          577663,
+          99269
+        ],
+        [
+          99166,
+          206942
+        ]
+      ],
+      "raw_cells_read": 81920,
+      "raw_counts": [
+        [
+          577663,
+          99269
+        ],
+        [
+          99166,
+          206942
+        ]
+      ],
+      "covariance": 0.113516452921,
+      "mutual_information_nats": 0.137128110392,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 6,
+      "cut": 2,
+      "cells": 81920,
+      "counts": [
+        [
+          398874,
+          132458
+        ],
+        [
+          133721,
+          317987
+        ]
+      ],
+      "raw_cells_read": 81920,
+      "raw_counts": [
+        [
+          398874,
+          132458
+        ],
+        [
+          133721,
+          317987
+        ]
+      ],
+      "covariance": 0.112922169289,
+      "mutual_information_nats": 0.106998103129,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 12,
+      "cut": 1,
+      "cells": 335544320,
+      "counts": [
+        [
+          2369628218,
+          404551610
+        ],
+        [
+          404587370,
+          847764642
+        ]
+      ],
+      "raw_cells_read": 5120,
+      "raw_counts": [
+        [
+          36280,
+          6135
+        ],
+        [
+          6118,
+          12907
+        ]
+      ],
+      "covariance": 0.113810846302,
+      "mutual_information_nats": 0.138026005971,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 12,
+      "cut": 2,
+      "cells": 335544320,
+      "counts": [
+        [
+          1637509850,
+          545008931
+        ],
+        [
+          544968374,
+          1299044685
+        ]
+      ],
+      "raw_cells_read": 5120,
+      "raw_counts": [
+        [
+          24834,
+          8375
+        ],
+        [
+          8484,
+          19747
+        ]
+      ],
+      "covariance": 0.11288413638,
+      "mutual_information_nats": 0.106975386768,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 13,
+      "cut": 1,
+      "cells": 1342177280,
+      "counts": [
+        [
+          9478626007,
+          1618282116
+        ],
+        [
+          1618255584,
+          3390963653
+        ]
+      ],
+      "raw_cells_read": 5120,
+      "raw_counts": [
+        [
+          36084,
+          6079
+        ],
+        [
+          6192,
+          13085
+        ]
+      ],
+      "covariance": 0.113808970733,
+      "mutual_information_nats": 0.138023788977,
+      "inconsistent_gateway_bookings": 0
+    },
+    {
+      "level": 13,
+      "cut": 2,
+      "cells": 1342177280,
+      "counts": [
+        [
+          6550158732,
+          2179948056
+        ],
+        [
+          2180008947,
+          5196011625
+        ]
+      ],
+      "raw_cells_read": 5120,
+      "raw_counts": [
+        [
+          24790,
+          8401
+        ],
+        [
+          8398,
+          19851
+        ]
+      ],
+      "covariance": 0.112881905409,
+      "mutual_information_nats": 0.106971528166,
+      "inconsistent_gateway_bookings": 0
+    }
+  ],
+  "reference": "Level 12 first internal cut",
+  "held_level": 13,
+  "computed_modular_score": [
+    [
+      -0.21491531035,
+      0.757420525431
+    ],
+    [
+      0.75737358007,
+      -0.777734962181
+    ]
+  ],
+  "first_to_second_nats": 0.00474341238921,
+  "first_to_second_99": [
+    0.003543199694,
+    0.00594532765945
+  ],
+  "independent_minus_common_nats": 0.285369663834,
+  "independent_minus_common_99": [
+    0.284186871558,
+    0.286554910947
+  ],
+  "product_reference_nats": 0,
+  "error_scope": "Intervals assume independent ideal per-cell random tapes. The archived seeded finite-population counts are exact. A second-cut cell depends on itself and its three neighbors."
+}

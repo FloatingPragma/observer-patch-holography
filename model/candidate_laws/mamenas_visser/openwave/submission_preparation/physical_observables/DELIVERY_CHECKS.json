@@ -1,0 +1,117 @@
+{
+  "payload_sha256": "ef8cbf7a1661d6ad47f10ec4c44c96952ea27279348da824b8460b12e0562bd1",
+  "review_sha256": "bf54d03651fbe27fc3e5aca773714aa81758f7fe8c34d29822369535d98e9423",
+  "scientific_verdict": "HOLD",
+  "scientific_source": "a9e2e2a8d01ac3a155884d3eed0aa1c680a3199e",
+  "archives": {
+    "OW-19.zip": {
+      "sha256": "216106e20476cdc5e311acc541404e33abb773a70965e339cae662808632c0dd",
+      "bytes": 52563231,
+      "files": 642,
+      "offline_headline_seconds": 0.854
+    },
+    "OW-26.zip": {
+      "sha256": "655d5d2f9c347e291769d19ae20bb802e9e4ddeb8b98f07b8ee2aa18c7a2be08",
+      "bytes": 52499504,
+      "files": 641,
+      "offline_headline_seconds": 0.264
+    },
+    "OW-27.zip": {
+      "sha256": "75146852f38b5af5de5eedce5270b21022ba040f7ced00cf29efc134caa5da8a",
+      "bytes": 52502382,
+      "files": 641,
+      "offline_headline_seconds": 1.006
+    },
+    "OW-28.zip": {
+      "sha256": "028206160b92cf8ef5bdfbb06ba8d97434c71d66dd01314de0b3cd50b0310f04",
+      "bytes": 52911459,
+      "files": 642,
+      "offline_headline_seconds": 13.294
+    }
+  },
+  "archive_checks": {
+    "normal_exit": 0,
+    "require_full_exit": 2,
+    "independently_rebuilt_byte_identical_archives": 4,
+    "zip_crc_passes": 4,
+    "entry_points_from_fresh_extractions": 16,
+    "current_offline_limit_seconds": 60,
+    "current_science_dossier_and_review_links_checked_within_each_download": true,
+    "proposed_cell_word_counts": {
+      "OW-19": 65,
+      "OW-26": 49,
+      "OW-27": 54,
+      "OW-28": 60
+    }
+  },
+  "source_checks": {
+    "received_four_git_increments_starting_with_public_prerequisite_only": true,
+    "public_prerequisite": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+    "source_tree": "4de5a2d85b13d7bcd713182f51b3d8e489180ee4",
+    "restored_source_files_checked": 128,
+    "independent_source_replay": 5,
+    "raw_source_mutations_rejected": [
+      "cross-only feedback",
+      "dimmed range",
+      "reversed signed host energy",
+      "aligned transport",
+      "mislabelled material turn"
+    ],
+    "lean_theorems_compiled_by_module": {
+      "row19_overlap/tagged_volume/TaggedVolume.lean": 10,
+      "row19_overlap/paid_shells/PaidShells.lean": 7,
+      "row26_stationarity/physical_boundary/Boundary.lean": 7,
+      "row27_metric/common_rulers/CommonClock.lean": 14,
+      "row28_level/distributed_records/Distributed.lean": 9
+    },
+    "lean_theorems_compiled": 47,
+    "original_paper_chain": [
+      "Verified seven numbered gravity statements and 44 bound files on the published constructions. Lake built the 5 cited modules and their dependencies.",
+      "The flagship executable independently reproduced all four level-202 quantities."
+    ]
+  },
+  "repository_checks": {
+    "published_law_openwave_pytest": "451 passed in 44.08s",
+    "canonical_metrology_pytest": "7 passed in 5.70s",
+    "generated_candidate_evaluation": "evaluation files are current",
+    "observable_register": [
+      "observables: 179 (Demonstrated 8, Conditional 52, Partial 75, Open 44)",
+      "premises: 177 (Demonstrated 46, Conditional 0, Partial 67, Open 64)",
+      "completion: 32.8%"
+    ],
+    "documentation_policy": [
+      "docs policy OK: 19 files, 0 known violation(s) exempted"
+    ],
+    "private_links": [
+      "private links: 0 file(s)"
+    ],
+    "original_upstream_patch_and_headline_checks": [
+      "OW-19: source, staging, isolated download and headline agree.",
+      "OW-26: source, staging, isolated download and headline agree.",
+      "OW-27: source, staging, isolated download and headline agree.",
+      "OW-28: source, staging, isolated download and headline agree.",
+      "Both patches reproduce the reviewed upstream tree."
+    ],
+    "prior_offline_packages": [
+      "OW-19 verified from clean extraction.",
+      "OW-26 verified from clean extraction.",
+      "OW-27 verified from clean extraction.",
+      "OW-28 verified from clean extraction."
+    ],
+    "official_comparison": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+    "register_tests": "7 passed in 1.20s",
+    "complete_candidate_and_family_tests": "613 passed in 72.71s (0:01:12)",
+    "full_model_test_command": "python -B -m pytest -q -W error model",
+    "full_model_tests": "1 failed, 3678 passed, 582 subtests passed in 1789.91s (0:29:49)",
+    "linked_dossier_and_navigation_documents": 29
+  },
+  "native_acquisition_checks": {
+    "OW-19": "Two held detector banks and their controls reproduced in the recovered scientific checkout. The original-author SPARC tables and journal lens table were reacquired and compared with the preserved release.",
+    "OW-26": "Full production acquisition reproduced using replay.py --full on the recovered checkout. Exterior-only paired observation and the commissioned internal relay were both checked.",
+    "OW-27": "The native channel, four-booking branch and Ramsey fringe acquisitions reproduced on the recovered checkout.",
+    "OW-28": "The distributed port and stopping-clock acquisitions reproduced. Checks include 16 inputs on the original USB and 12 published posterior chains with their three configurations."
+  },
+  "research_replay_command": "python3 -B release.py",
+  "scientific_decision_command": "python3 -B release.py --require-full",
+  "external_action": null
+}

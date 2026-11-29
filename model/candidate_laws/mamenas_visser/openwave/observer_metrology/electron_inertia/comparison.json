@@ -1,0 +1,319 @@
+{
+  "scope": "Post-acquisition comparison; within-chart ratio is a separate diagnostic.",
+  "motion_sha256": "5fbed8cef1191dfd0e3705c6e8037b78f0f5799d4a4306c926452e7f3b335d18",
+  "physical_electron_MeV_c2": [
+    0.51099895069,
+    1.6e-10
+  ],
+  "physical_electron_to_muon": 0.00483633169895,
+  "physical_ratio_input_band": [
+    0.00483633159216,
+    0.00483633180574
+  ],
+  "labs": {
+    "A": {
+      "L12/32/terminal/current": {
+        "terminal_to_middle": 0.00480817622249,
+        "ratio_interval": [
+          0.00480789033796,
+          0.00480846212514
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "L12/32/terminal/grating": {
+        "terminal_to_middle": 0.00480860362705,
+        "ratio_interval": [
+          0.0047988345875,
+          0.00481839029835
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "L12/64/terminal/current": {
+        "terminal_to_middle": 0.00480824971306,
+        "ratio_interval": [
+          0.00480796382963,
+          0.00480853561457
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.50736618808,
+          0.50855538265
+        ],
+        "overlap_with_recoil": true
+      },
+      "L12/64/terminal/grating": {
+        "terminal_to_middle": 0.00480820749313,
+        "ratio_interval": [
+          0.00480216990014,
+          0.00481425206589
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.50736618808,
+          0.50855538265
+        ],
+        "overlap_with_recoil": true
+      },
+      "L13/32/terminal/current": {
+        "terminal_to_middle": 0.00477347930092,
+        "ratio_interval": [
+          0.0047731958602,
+          0.00477376275952
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "L13/32/terminal/grating": {
+        "terminal_to_middle": 0.00477326068803,
+        "ratio_interval": [
+          0.00476355536794,
+          0.00478298351971
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "L13/64/terminal/current": {
+        "terminal_to_middle": 0.0047735194328,
+        "ratio_interval": [
+          0.00477323599593,
+          0.00477380288755
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.50412959029,
+          0.50531872952
+        ],
+        "overlap_with_recoil": true
+      },
+      "L13/64/terminal/grating": {
+        "terminal_to_middle": 0.0047734205723,
+        "ratio_interval": [
+          0.00476742398801,
+          0.00477942408097
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.50412959029,
+          0.50531872952
+        ],
+        "overlap_with_recoil": true
+      },
+      "independent_charts/32/terminal/current": {
+        "terminal_to_middle": 0.00483609855391,
+        "ratio_interval": [
+          0.00483581069536,
+          0.00483638643074
+        ],
+        "physical_ratio_comparison": "covers",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "independent_charts/32/terminal/grating": {
+        "terminal_to_middle": 0.00483644040464,
+        "ratio_interval": [
+          0.00482662127063,
+          0.00484627726277
+        ],
+        "physical_ratio_comparison": "covers",
+        "selected_physical_comparison": "covers",
+        "held_physical_comparison": "covers"
+      },
+      "independent_charts/64/terminal/current": {
+        "terminal_to_middle": 0.00483613488432,
+        "ratio_interval": [
+          0.00483584702957,
+          0.00483642275737
+        ],
+        "physical_ratio_comparison": "covers",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.51018369697,
+          0.51137294047
+        ],
+        "overlap_with_recoil": true
+      },
+      "independent_charts/64/terminal/grating": {
+        "terminal_to_middle": 0.0048364654898,
+        "ratio_interval": [
+          0.00483039453167,
+          0.0048425434729
+        ],
+        "physical_ratio_comparison": "covers",
+        "selected_physical_comparison": "covers",
+        "held_physical_comparison": "covers",
+        "recoil_counting_interval": [
+          0.51018369697,
+          0.51137294047
+        ],
+        "overlap_with_recoil": true
+      }
+    },
+    "B": {
+      "L12/32/terminal/current": {
+        "terminal_to_middle": 0.00480816713029,
+        "ratio_interval": [
+          0.00480788124617,
+          0.00480845303249
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "L12/32/terminal/grating": {
+        "terminal_to_middle": 0.00480910922511,
+        "ratio_interval": [
+          0.00479933928225,
+          0.00481889680234
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "L12/64/terminal/current": {
+        "terminal_to_middle": 0.00480821504475,
+        "ratio_interval": [
+          0.00480792916375,
+          0.00480850094383
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.50745950058,
+          0.50864869428
+        ],
+        "overlap_with_recoil": true
+      },
+      "L12/64/terminal/grating": {
+        "terminal_to_middle": 0.00480815339352,
+        "ratio_interval": [
+          0.00480211587632,
+          0.00481419789038
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.50745950058,
+          0.50864869428
+        ],
+        "overlap_with_recoil": true
+      },
+      "L13/32/terminal/current": {
+        "terminal_to_middle": 0.00477344334494,
+        "ratio_interval": [
+          0.00477315990656,
+          0.00477372680118
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "L13/32/terminal/grating": {
+        "terminal_to_middle": 0.00477325141141,
+        "ratio_interval": [
+          0.00476354607723,
+          0.00478297425704
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "L13/64/terminal/current": {
+        "terminal_to_middle": 0.00477350862897,
+        "ratio_interval": [
+          0.0047732251924,
+          0.00477379208343
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.50407635088,
+          0.50526548644
+        ],
+        "overlap_with_recoil": true
+      },
+      "L13/64/terminal/grating": {
+        "terminal_to_middle": 0.00477365142803,
+        "ratio_interval": [
+          0.00476765458224,
+          0.00477965519858
+        ],
+        "physical_ratio_comparison": "below",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.50407635088,
+          0.50526548644
+        ],
+        "overlap_with_recoil": true
+      },
+      "independent_charts/32/terminal/current": {
+        "terminal_to_middle": 0.00483613446575,
+        "ratio_interval": [
+          0.00483584660476,
+          0.00483642234499
+        ],
+        "physical_ratio_comparison": "covers",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below"
+      },
+      "independent_charts/32/terminal/grating": {
+        "terminal_to_middle": 0.00483671911184,
+        "ratio_interval": [
+          0.00482689938493,
+          0.00484655656514
+        ],
+        "physical_ratio_comparison": "covers",
+        "selected_physical_comparison": "covers",
+        "held_physical_comparison": "covers"
+      },
+      "independent_charts/64/terminal/current": {
+        "terminal_to_middle": 0.00483617062273,
+        "ratio_interval": [
+          0.00483588276538,
+          0.00483645849833
+        ],
+        "physical_ratio_comparison": "covers",
+        "selected_physical_comparison": "below",
+        "held_physical_comparison": "below",
+        "recoil_counting_interval": [
+          0.51026162751,
+          0.51145086831
+        ],
+        "overlap_with_recoil": true
+      },
+      "independent_charts/64/terminal/grating": {
+        "terminal_to_middle": 0.00483586721001,
+        "ratio_interval": [
+          0.00482979690847,
+          0.00484194453549
+        ],
+        "physical_ratio_comparison": "covers",
+        "selected_physical_comparison": "covers",
+        "held_physical_comparison": "covers",
+        "recoil_counting_interval": [
+          0.51026162751,
+          0.51145086831
+        ],
+        "overlap_with_recoil": true
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "entropy_word_clock_forecasts": [
+    {
+      "source": -0.03125,
+      "screens": 17179869184,
+      "sign_counts": [
+        7672118198,
+        3795476787,
+        3781138227,
+        1931135972
+      ],
+      "mean_ticks_per_cycle": 0.665830853279,
+      "tags": [
+        {
+          "exterior_word": "-+",
+          "sign_probability": 0.220925825823,
+          "forecast_ticks": 3.01382081882,
+          "forecast_99": [
+            3.01349483606,
+            3.01414684397
+          ],
+          "separately_stopped_ticks": 3.01368032582,
+          "stopped_99": [
+            3.01287071256,
+            3.01449020863
+          ]
+        },
+        {
+          "exterior_word": "--",
+          "sign_probability": 0.112406907836,
+          "forecast_ticks": 5.92339800193,
+          "forecast_99": [
+            5.92238557539,
+            5.92441068726
+          ],
+          "separately_stopped_ticks": 5.92320373654,
+          "stopped_99": [
+            5.92214517983,
+            5.92426260107
+          ]
+        }
+      ]
+    },
+    {
+      "source": 0.03125,
+      "screens": 17179869184,
+      "sign_counts": [
+        7625013279,
+        3813159188,
+        3828284332,
+        1913412385
+      ],
+      "mean_ticks_per_cycle": 0.667541071889,
+      "tags": [
+        {
+          "exterior_word": "-+",
+          "sign_probability": 0.221955077024,
+          "forecast_ticks": 3.00755036037,
+          "forecast_99": [
+            3.00722629495,
+            3.00787446773
+          ],
+          "separately_stopped_ticks": 3.00741445087,
+          "stopped_99": [
+            3.00660703202,
+            3.00822213863
+          ]
+        },
+        {
+          "exterior_word": "--",
+          "sign_probability": 0.111375259294,
+          "forecast_ticks": 5.9936208106,
+          "forecast_99": [
+            5.9925899514,
+            5.99465193575
+          ],
+          "separately_stopped_ticks": 5.99346379749,
+          "stopped_99": [
+            5.99239043422,
+            5.99453747252
+          ]
+        }
+      ]
+    }
+  ],
+  "forecast_source_ratios_99": [
+    [
+      0.997703977484,
+      0.998134933479
+    ],
+    [
+      1.01150819343,
+      1.01220223834
+    ]
+  ],
+  "minimum_uniform_ratio_error_99": 0.00668662997468
+}

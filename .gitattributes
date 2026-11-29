@@ -4,18 +4,15 @@
 # byte/hash check fails. Committed text blobs use LF in the index. This rule
 # stabilizes checkout without changing committed content.
 * text=auto eol=lf
-
 # Canonical book diagram renderings are byte-hashed build inputs.
 assets/book_pdf_renderings/*.pdf -text -eol
 assets/book_pdf_renderings/**/*.pdf -text -eol
 # Rendered figures of the papers are build inputs of the paper PDFs.
 paper/figures/*.pdf -text -eol
-
-
 # Frozen-prediction custody artifacts are byte-exact copies whose hashes and
 # OpenTimestamps proofs are verified; never normalize them.
 evidence/custody/** -text -eol -diff
-
 # Preserved simulation producers retain their original bytes.
 evidence/source_net_causal_poset/manifold_sampled/oph_exact/*.py -text -eol -diff
 evidence/source_net_causal_poset/manifold_sampled/tests/test_exact_source_net_manifold_sampled.py -text -eol -diff
+model/candidate_laws/mamenas_visser/openwave/electron_transport/BUNDLE.zip filter=lfs diff=lfs merge=lfs -text

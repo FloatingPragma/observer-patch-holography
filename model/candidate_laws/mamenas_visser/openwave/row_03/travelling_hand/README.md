@@ -1,0 +1,39 @@
+# What clock do observers see on a freely travelling register?
+
+**On the all-sign retained release, every fixed-frame internal hand fades when observers group trials by the number of public seam offers.** After 4,096 offers the two stations bound the terminal hand visibility below 0.0178 for each of four unfiltered level-13 clock stocks. When the terminal readers instead orient their detectors using each stock's public travel history, the measured launch coherence survives. All eight path-referenced lower bounds exceed 0.3890. The distinction applies to a clock that physically changes position in the cell under native operations. [Source, matched controls and stopping rule](PROTOCOL.md) · [Both labs’ complete quadrature counts](results.json)
+
+| Level-13 port | Launch visibility A / B | Fixed-frame visibility after 60 offers A / B | Fixed-frame visibility after 4,096 offers A / B | Path-referenced visibility after 4,096 offers A / B |
+| --- | --- | --- | --- | --- |
+| 1 | 0.6521 / 0.6529 | 0.3148 / 0.3143 | 0.0027 / 0.0002 | 0.6527 / 0.6521 |
+| 2 | 0.6582 / 0.6559 | 0.3520 / 0.3522 | 0.0022 / 0.0010 | 0.6572 / 0.6544 |
+| 4 | 0.6863 / 0.6824 | 0.3680 / 0.3674 | 0.0022 / 0.0030 | 0.6846 / 0.6867 |
+| 10 | 0.4035 / 0.4035 | 0.2342 / 0.2370 | 0.0023 / 0.0019 | 0.4046 / 0.4038 |
+
+The values are magnitudes of two measured signed means. Two cohorts of 262,144 simulated starts provide each estimate, measuring independent X and Y quadratures. A ternary detector records plus, minus or the orthogonal third level. The simultaneous 99% radius for each displayed magnitude is at most 0.014777, conditional on the specified preparations, native turns and receiver calibrations. Each cohort contains all original clock launches. The isolated cell, eleven opposite-sector blanks and uniform independent seam calendar are supplied. A previous on-site experiment held the four public words fixed and resolved all four angular frequencies. One of its two time standards is a radar round trip on a guide. Here a publicly announced cell offer is the unit of time. [Raw clocks under their original words](../weighed_return/README.md) · [Earlier fixed-site random seam test](../incident_order/README.md)
+
+## Why the unconditioned hands fade
+
+The release contains one marked triplet. On a seam touching the mark and an opposite-sector blank, the two native SWAP signs and the two departure/destination readings have joint probability 1/4 for each of the four combinations. Either sign transfers the original marked material to the observed endpoint. The positive sign requests contrast zero. The negative sign requests maximum contrast in this one-shot booking and applies its actual native qutrit rotation \(R_e\). The untouched sites keep their local stock. A complex material input, either endpoint as source, and the 30 full native two-register operators independently reproduce the following finite recurrence. [Full-branch transport](../../stock_transport/Transport.lean) · [Two-port tests with complex polarized material](test_travelling_hand.py)
+
+Write \(X_p\) for the unnormalized qutrit density reconstructed from joint site and polarization probabilities, so \(\mathrm{tr}\,X_p\) is the visible occupation of port \(p\). For seam \(e=(a,b)\), let \(Y=X_a+X_b\). Both output endpoints have block
+
+\[
+  X'_a=X'_b=\tfrac14(Y+R_eYR_e^\dagger).
+\]
+
+Taking traces reproduces the independently tested marked-site walk. For the full spin readout, equip the twelve blocks with the sum of their squared Hilbert–Schmidt norms. The map first averages the two endpoint blocks. It then averages each with its rotated copy. Equality of the input and output norm holds precisely when \(X_a=X_b\) and that common block commutes with \(R_e\). All other sites retain their blocks. Equality for the uniform average of the thirty contractions requires equality for each individual seam. Connectivity then forces the same block at all sites. The native cell has nonparallel rotation axes with rotation angles strictly between zero and π. Commuting with two of these spin-one rotations forces the common block to be scalar. The only norm-preserving direction is consequently the spatially uniform identity. On its orthogonal complement the norm of the finite operator is strictly less than one, so every traceless hand tends to zero. This argument covers **every fixed polarization analyzer at every site**, including joint site-and-polarization linear readouts on this marked material. [Two-axis scalar commutant and geometry](../../observer_metrology/conserved_charge/LocalCharge.lean) · [Native flight by position alone](../../row_02/native_flight/README.md)
+
+The calculated one-offer singular norm on the complement is 0.9971041842. Direct propagation gives a 4,096-offer norm of approximately \(1.11\times10^{-7}\). These are numerical estimates; the argument above establishes strict contraction without a numerical threshold. The changed-turn law uses \(R_e^{-1}\) at every crossed minus while preserving the same signs and motions. On source 1 it gives 60-offer visibilities 0.3688 and 0.3696 at the two stations, above the native 0.3148 and 0.3143. Parking the turns preserves the long-stop signal on all four sources with the same site motion. [Transfer and all controls](./__main__.py)
+
+## What the complete path lets the receiver recover
+
+Conditioned on the incident sign and location history, a single product of native qutrit rotations transports the raw material. A terminal analyzer in the independently calibrated product frame therefore measures exactly the same quadrature distribution as at launch, for every history. This frame uses only the public ordered seams and signs. The numerical examples reconstruct eight independent 512-offer paths from those fields, with maximum component error below \(4\times10^{-15}\). The tracked read recovers a transported reference; an observer seeking an elapsed phase in that frame still needs a second oscillation relative to it. This is compatible with accurate local clocks on specific repeated words and with more informative observables on the full joint history. [Source-specific clock handoff](../clock_handoff/README.md) · [Registered rotations and independent calibration](./__main__.py)
+
+**OW-03 remains locally Partial and on HOLD.** The four raw stocks already give phase forecasts on their original words. A calibrated cold-store experiment also measures same-sector principal-word work equal to one clock rung. The optical recoil of the upper mode leaves the cold-to-axial work ambiguous on the bare material. This free transport experiment tests a distinct candidate for frequency rigidity and finds no undamped line in the fixed-frame records. To establish the published clock relation, observers still need an independently weighed rest energy of the same full source and a self-starting phase at that energy on its calibrated time record. A native transition to a measured work store, including the cold-to-axial spacing, could fix the energy without a cross-sector creation experiment. A finite theorem relating an independently measured in-source quantity to that same work would also discharge the premise. [Two-work-assignment test](../weighed_return/passive_reference/TIME_BALANCE.md) · [Finite physical clock theorem](../../../../../../Lean/Geometry/InternalClockRestFrequency.lean) · [Published row](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion)
+
+Replay from the RER repository root.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_03.travelling_hand --check
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_03/travelling_hand
+~~~

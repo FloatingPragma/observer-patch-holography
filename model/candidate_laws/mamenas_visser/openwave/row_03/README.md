@@ -14,13 +14,20 @@ Keep the unpolarized defect and the original sector word fixed. Changing the sur
 
 **OW-03 is on HOLD.** The preparation supplies the standalone spin orientation. A start measurement or a supplied correlation enables the unpolarized two-reader clock. The rate also depends on the material and on how seams are booked. An independent rest energy and a calibrated proper-time record for this same excitation would decide the physical identification. Interval Echo's polar-ring experiment supplies an independent rest reference and finds the larger line on its empty host. Mamenas-Visser supplies a direct local polarization signal, with an unresolved relation to rest energy. [Interval Echo comparison](../../../interval_echo/openwave/row_03_clock/polar_island/README.md) · [RER internal-clock theorem and hypotheses](../../../../../Lean/Geometry/InternalClockRestFrequency.lean)
 
+Two tracial hands now have a held, cross-material timing standard. A calibration at one internal contact predicted both laboratories' readings on three previously unused sequences, including changes of rotation axis. Its exact ratio is 2.618034. An added energy offset against the other-sector host leaves all native readings invariant and becomes visible on a supplied coherent bypass. This closes the finite material-clock observation and identifies the remaining rest-energy ambiguity. [Clock standard, proof and counts](clock_standard/README.md)
+
+## A clock on the optically weighed source
+
+Four actual level-13 returns already contain a rotating coherence between the axial host and the optically weighed circular component. Both labs read its phase from fixed Cartesian detectors after release. The independent recoil masses predicted all sixteen held phases on the calibrated guide. At port 4 the guide gives a frequency near 0.32003 and a recoil mass near 0.32004. With translation parked, the same rest line survives while a nonzero momentum kick produces zero energy increment. The finite rest-clock conclusion holds on the guided construction. A native positive-mass shell for these immobile port records fails its measured momentum test. [Same-source experiment, clock and theorem](weighed_return/README.md)
+
 ## Replay
 
-From the RER root, both check commands reproduce their saved simulated draws without writing files. Replace `--check` with `--read` for the observer estimates and intervals.
+From the RER root, these commands reproduce the simulated draws without writing files. The archived joint-spin receipt and the present text of its design have different SHA-256 digests. The readings check prints both and compares every other field, including the law digest and every count. The original strict `measure --check` compares the design digest as well. The polarized release has a matching protocol and receipt.
 
 ```sh
-.venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_03.measure --check
+.venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_03.measure --check-readings
 .venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_03.polarized --check
 .venv/bin/python -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_03
 (cd Lean && lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_03/MaterialClock.lean)
 ```
+The [whole-clock handoff](clock_handoff/README.md) follows the unfiltered clock into a neighbouring port prepared with zero marked occupation. All four observed rates travel with their sources. The two-port energy balance and emission controls bound what those measurements establish about rest energy.

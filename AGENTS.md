@@ -107,6 +107,15 @@ new commits on main affect.
 
 ## OpenWave rows and submissions
 
+Keep the competing laws' results separate: Interval Echo evidence belongs in
+`model/candidate_laws/interval_echo/openwave/`, and Mamenas-Visser evidence in
+`model/candidate_laws/mamenas_visser/openwave/`. The Interval Echo
+`submission_preparation/` packet preserves the `oph-meta/openwave` workspace
+with its own source commitments and checksums. Its row numbers do not identify
+Mamenas-Visser results. Each assessment names the actual law, preparation and
+observer instrument; a result transfers only through an explicit proved
+connection on the claimed domain.
+
 Any work aimed at a row of the OpenWave comparison table follows the
 [OpenWave submission guidelines](docs/OPENWAVE_SUBMISSION_GUIDELINES.md):
 research toward a row, a row packet, an audit, and every pull request to

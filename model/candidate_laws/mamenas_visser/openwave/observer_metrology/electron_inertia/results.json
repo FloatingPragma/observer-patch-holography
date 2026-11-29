@@ -1,0 +1,3446 @@
+{
+  "schema": "oph.mv.electron_motion.v1",
+  "input_sha256": {
+    "sphere_census": "b26a640e67ec4ec53953fb6af729672935477c1b1468d1f12ab18841fd3087b7",
+    "matched_return_receipt": "440378f9c1b876845605450a370220c61eb48afe30c1e47c6a3c6c52131f460b",
+    "daughter_order": "84b0f2df846e648099a739a981e0f1ce3d3c3e4382d1e3f5d1ebe389196d30a6",
+    "protocol": "a8fb7e1d031e2469dcc6ddee88f103c397d86a9d62ee51dd512ddac005f62c21"
+  },
+  "daughter_selected_terminal_middle_tags": [
+    1,
+    2
+  ],
+  "seeds": [
+    41473491,
+    41473493
+  ],
+  "chart_circumference": 65536,
+  "chart_travel_time": 4096,
+  "physical_standard": {
+    "middle_role_mass_MeV_c2": 105.6583755,
+    "standard_uncertainty": 2.3e-06
+  },
+  "family_error_probability": 0.01,
+  "bank_budget": 65536,
+  "motion": {
+    "A": {
+      "L12/32/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.442935680337,
+            "speed_interval": [
+              0.442924760478,
+              0.442946600196
+            ],
+            "drift_bias_interval": [
+              -8.77119879739e-06,
+              1.30685188724e-05
+            ],
+            "rest_gap": 0.000194059732912,
+            "gap_interval": [
+              0.000194053781089,
+              0.000194065684994
+            ],
+            "inertial_curvature_mass": 0.000194059732922,
+            "curvature_mass_interval": [
+              0.000194053781098,
+              0.000194065685003
+            ],
+            "physical": {
+              "MeV_c2": 0.508047615614,
+              "counting_interval": [
+                0.508017408499,
+                0.508077824641
+              ],
+              "with_one_anchor_uncertainty": [
+                0.50801739744,
+                0.508077835701
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.702854272016,
+            "speed_interval": [
+              0.702843352157,
+              0.702865191874
+            ],
+            "drift_bias_interval": [
+              -9.26052985892e-06,
+              1.2579187829e-05
+            ],
+            "rest_gap": 0.000194060940375,
+            "gap_interval": [
+              0.000194054981841,
+              0.000194066899004
+            ],
+            "inertial_curvature_mass": 0.000194060940385,
+            "curvature_mass_interval": [
+              0.000194054981851,
+              0.000194066899014
+            ],
+            "physical": {
+              "MeV_c2": 0.508050776747,
+              "counting_interval": [
+                0.508020551974,
+                0.508081003007
+              ],
+              "with_one_anchor_uncertainty": [
+                0.508020540915,
+                0.508081014067
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.587870998598,
+            "speed_interval": [
+              0.587693219066,
+              0.58804877813
+            ],
+            "drift_bias_interval": [
+              -0.000184306341608,
+              0.000171252722669
+            ],
+            "rest_gap": 0.000194057654557,
+            "gap_interval": [
+              0.00019396565455,
+              0.00019414969591
+            ],
+            "inertial_curvature_mass": 0.000194057654566,
+            "curvature_mass_interval": [
+              0.00019396565456,
+              0.000194149695919
+            ],
+            "physical": {
+              "MeV_c2": 0.508042249813,
+              "counting_interval": [
+                0.507403770785,
+                0.508681467666
+              ],
+              "with_one_anchor_uncertainty": [
+                0.507403759739,
+                0.508681478739
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.773451337008,
+            "speed_interval": [
+              0.773274973583,
+              0.773627700433
+            ],
+            "drift_bias_interval": [
+              -0.000185198502939,
+              0.000167528347395
+            ],
+            "rest_gap": 0.000194060894511,
+            "gap_interval": [
+              0.000193949679705,
+              0.000194172123128
+            ],
+            "inertial_curvature_mass": 0.00019406089452,
+            "curvature_mass_interval": [
+              0.000193949679715,
+              0.000194172123138
+            ],
+            "physical": {
+              "MeV_c2": 0.508050732001,
+              "counting_interval": [
+                0.507361981445,
+                0.508740228049
+              ],
+              "with_one_anchor_uncertainty": [
+                0.5073619704,
+                0.508740239124
+              ]
+            }
+          }
+        }
+      },
+      "L12/32/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519583194034,
+            "speed_interval": [
+              0.519572273884,
+              0.519594114183
+            ],
+            "drift_bias_interval": [
+              -1.03593046317e-05,
+              1.14809943882e-05
+            ],
+            "rest_gap": 0.0403603620026,
+            "gap_interval": [
+              0.0403592000817,
+              0.0403615239634
+            ],
+            "inertial_curvature_mass": 0.0403604476088,
+            "curvature_mass_interval": [
+              0.0403592856804,
+              0.040361609577
+            ],
+            "physical": {
+              "MeV_c2": 105.663268587,
+              "counting_interval": [
+                105.657184929,
+                105.669352597
+              ],
+              "with_one_anchor_uncertainty": [
+                105.657182629,
+                105.669354897
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772426295995,
+            "speed_interval": [
+              0.772415375846,
+              0.772437216145
+            ],
+            "drift_bias_interval": [
+              -1.08717390956e-05,
+              1.09685596871e-05
+            ],
+            "rest_gap": 0.0403604851008,
+            "gap_interval": [
+              0.040359070499,
+              0.040361899713
+            ],
+            "inertial_curvature_mass": 0.0403605707078,
+            "curvature_mass_interval": [
+              0.040359156097,
+              0.040361985329
+            ],
+            "physical": {
+              "MeV_c2": 105.663590858,
+              "counting_interval": [
+                105.656845692,
+                105.670336336
+              ],
+              "with_one_anchor_uncertainty": [
+                105.656843392,
+                105.670338636
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.52036105115,
+            "speed_interval": [
+              0.519769389681,
+              0.520952712618
+            ],
+            "drift_bias_interval": [
+              -0.000559857508511,
+              0.000623465428419
+            ],
+            "rest_gap": 0.0403563424245,
+            "gap_interval": [
+              0.0402934764285,
+              0.0404193249451
+            ],
+            "inertial_curvature_mass": 0.0403564280051,
+            "curvature_mass_interval": [
+              0.0402935616098,
+              0.040419410927
+            ],
+            "physical": {
+              "MeV_c2": 105.652761013,
+              "counting_interval": [
+                105.405577731,
+                105.900560075
+              ],
+              "with_one_anchor_uncertainty": [
+                105.405575436,
+                105.90056238
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772778172432,
+            "speed_interval": [
+              0.77218651651,
+              0.773369828355
+            ],
+            "drift_bias_interval": [
+              -0.000595461324548,
+              0.000587850519916
+            ],
+            "rest_gap": 0.0403542663399,
+            "gap_interval": [
+              0.0402775810698,
+              0.0404309819954
+            ],
+            "inertial_curvature_mass": 0.0403543519073,
+            "curvature_mass_interval": [
+              0.0402776661503,
+              0.0404310680517
+            ],
+            "physical": {
+              "MeV_c2": 105.64732583,
+              "counting_interval": [
+                105.363996323,
+                105.931102103
+              ],
+              "with_one_anchor_uncertainty": [
+                105.36399403,
+                105.931104409
+              ]
+            }
+          }
+        }
+      },
+      "L12/64/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.442946726417,
+            "speed_interval": [
+              0.442935806559,
+              0.442957646274
+            ],
+            "drift_bias_interval": [
+              -1.15812033898e-05,
+              1.02585120643e-05
+            ],
+            "rest_gap": 0.000194053712302,
+            "gap_interval": [
+              0.000194047760739,
+              0.000194059664122
+            ],
+            "inertial_curvature_mass": 0.000194053712304,
+            "curvature_mass_interval": [
+              0.000194047760742,
+              0.000194059664125
+            ],
+            "physical": {
+              "MeV_c2": 0.50803185368,
+              "counting_interval": [
+                0.508001647702,
+                0.508062061569
+              ],
+              "with_one_anchor_uncertainty": [
+                0.508001636644,
+                0.508062072629
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.702868823885,
+            "speed_interval": [
+              0.702857904027,
+              0.702879743743
+            ],
+            "drift_bias_interval": [
+              -1.04260337153e-05,
+              1.14136817446e-05
+            ],
+            "rest_gap": 0.000194053000028,
+            "gap_interval": [
+              0.000194047041621,
+              0.000194058958531
+            ],
+            "inertial_curvature_mass": 0.000194053000031,
+            "curvature_mass_interval": [
+              0.000194047041623,
+              0.000194058958533
+            ],
+            "physical": {
+              "MeV_c2": 0.50802998895,
+              "counting_interval": [
+                0.507999765108,
+                0.50806021428
+              ],
+              "with_one_anchor_uncertainty": [
+                0.507999754049,
+                0.508060225339
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.587881962515,
+            "speed_interval": [
+              0.587704580841,
+              0.588059344189
+            ],
+            "drift_bias_interval": [
+              -0.000186604520667,
+              0.00016815882749
+            ],
+            "rest_gap": 0.000194051979598,
+            "gap_interval": [
+              0.000193960187978,
+              0.000194143812377
+            ],
+            "inertial_curvature_mass": 0.000194051979601,
+            "curvature_mass_interval": [
+              0.00019396018798,
+              0.00019414381238
+            ],
+            "physical": {
+              "MeV_c2": 0.508027392792,
+              "counting_interval": [
+                0.507389470524,
+                0.508666052531
+              ],
+              "with_one_anchor_uncertainty": [
+                0.507389459479,
+                0.508666063604
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.773467317052,
+            "speed_interval": [
+              0.773291348137,
+              0.773643285966
+            ],
+            "drift_bias_interval": [
+              -0.000185364368548,
+              0.000166573460206
+            ],
+            "rest_gap": 0.000194050816937,
+            "gap_interval": [
+              0.000193939852141,
+              0.000194161795479
+            ],
+            "inertial_curvature_mass": 0.000194050816939,
+            "curvature_mass_interval": [
+              0.000193939852143,
+              0.000194161795481
+            ],
+            "physical": {
+              "MeV_c2": 0.508024348948,
+              "counting_interval": [
+                0.507336273062,
+                0.508713169115
+              ],
+              "with_one_anchor_uncertainty": [
+                0.507336262018,
+                0.508713180188
+              ]
+            }
+          }
+        }
+      },
+      "L12/64/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519601474864,
+            "speed_interval": [
+              0.519590554933,
+              0.519612394794
+            ],
+            "drift_bias_interval": [
+              -1.09783651166e-05,
+              1.08614956473e-05
+            ],
+            "rest_gap": 0.0403584929824,
+            "gap_interval": [
+              0.0403573311455,
+              0.0403596548591
+            ],
+            "inertial_curvature_mass": 0.040358514381,
+            "curvature_mass_interval": [
+              0.0403573525422,
+              0.0403596762595
+            ],
+            "physical": {
+              "MeV_c2": 105.6583755,
+              "counting_interval": [
+                105.6583755,
+                105.6583755
+              ],
+              "with_one_anchor_uncertainty": [
+                105.6583732,
+                105.6583778
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772441900755,
+            "speed_interval": [
+              0.772430980825,
+              0.772452820686
+            ],
+            "drift_bias_interval": [
+              -8.93734647507e-06,
+              1.29025143432e-05
+            ],
+            "rest_gap": 0.0403585753346,
+            "gap_interval": [
+              0.0403571607676,
+              0.040359989912
+            ],
+            "inertial_curvature_mass": 0.0403585967333,
+            "curvature_mass_interval": [
+              0.040357182164,
+              0.0403600113129
+            ],
+            "physical": {
+              "MeV_c2": 105.658591098,
+              "counting_interval": [
+                105.651846166,
+                105.66533634
+              ],
+              "with_one_anchor_uncertainty": [
+                105.651843866,
+                105.665338641
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.52034160248,
+            "speed_interval": [
+              0.520044382502,
+              0.520638822459
+            ],
+            "drift_bias_interval": [
+              -0.000307520249648,
+              0.00028691970709
+            ],
+            "rest_gap": 0.0403584869986,
+            "gap_interval": [
+              0.0403268897681,
+              0.0403901136385
+            ],
+            "inertial_curvature_mass": 0.0403585083971,
+            "curvature_mass_interval": [
+              0.0403269111164,
+              0.0403901350874
+            ],
+            "physical": {
+              "MeV_c2": 105.6583755,
+              "counting_interval": [
+                105.6583755,
+                105.6583755
+              ],
+              "with_one_anchor_uncertainty": [
+                105.6583732,
+                105.6583778
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772726447012,
+            "speed_interval": [
+              0.772429227284,
+              0.77302366674
+            ],
+            "drift_bias_interval": [
+              -0.000311392624548,
+              0.000283046830855
+            ],
+            "rest_gap": 0.0403610837629,
+            "gap_interval": [
+              0.0403225554038,
+              0.0403996197984
+            ],
+            "inertial_curvature_mass": 0.0403611051655,
+            "curvature_mass_interval": [
+              0.0403225767452,
+              0.0403996412625
+            ],
+            "physical": {
+              "MeV_c2": 105.66517382,
+              "counting_interval": [
+                105.481646774,
+                105.84893165
+              ],
+              "with_one_anchor_uncertainty": [
+                105.481644478,
+                105.848933954
+              ]
+            }
+          }
+        }
+      },
+      "L13/32/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.445304100792,
+            "speed_interval": [
+              0.445293180933,
+              0.445315020651
+            ],
+            "drift_bias_interval": [
+              -1.01967577191e-05,
+              1.16429599511e-05
+            ],
+            "rest_gap": 0.000192774834176,
+            "gap_interval": [
+              0.000192768937773,
+              0.000192780730832
+            ],
+            "inertial_curvature_mass": 0.000192774834185,
+            "curvature_mass_interval": [
+              0.000192768937782,
+              0.000192780730841
+            ],
+            "physical": {
+              "MeV_c2": 0.504683755787,
+              "counting_interval": [
+                0.504653790599,
+                0.504713722866
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504653779614,
+                0.504713733853
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.705217841428,
+            "speed_interval": [
+              0.70520692157,
+              0.705228761287
+            ],
+            "drift_bias_interval": [
+              -1.09006165057e-05,
+              1.09391011694e-05
+            ],
+            "rest_gap": 0.000192773429484,
+            "gap_interval": [
+              0.000192767491261,
+              0.000192779367799
+            ],
+            "inertial_curvature_mass": 0.000192773429493,
+            "curvature_mass_interval": [
+              0.000192767491271,
+              0.000192779367808
+            ],
+            "physical": {
+              "MeV_c2": 0.504680078309,
+              "counting_interval": [
+                0.504650003747,
+                0.504710154348
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504649992762,
+                0.504710165335
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.590356020436,
+            "speed_interval": [
+              0.590178236588,
+              0.590533804285
+            ],
+            "drift_bias_interval": [
+              -0.000178691775314,
+              0.000176875921175
+            ],
+            "rest_gap": 0.000192775399005,
+            "gap_interval": [
+              0.000192683970187,
+              0.000192866868568
+            ],
+            "inertial_curvature_mass": 0.000192775399014,
+            "curvature_mass_interval": [
+              0.000192683970196,
+              0.000192866868577
+            ],
+            "physical": {
+              "MeV_c2": 0.504685309337,
+              "counting_interval": [
+                0.504050953088,
+                0.505320398817
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504050942116,
+                0.505320409816
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.775488599046,
+            "speed_interval": [
+              0.775312242684,
+              0.775664955408
+            ],
+            "drift_bias_interval": [
+              -0.000178470676662,
+              0.000174242046818
+            ],
+            "rest_gap": 0.000192777026537,
+            "gap_interval": [
+              0.000192665972335,
+              0.000192888094009
+            ],
+            "inertial_curvature_mass": 0.000192777026546,
+            "curvature_mass_interval": [
+              0.000192665972344,
+              0.000192888094018
+            ],
+            "physical": {
+              "MeV_c2": 0.504689570209,
+              "counting_interval": [
+                0.504003871671,
+                0.505376010486
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504003860699,
+                0.505376021487
+              ]
+            }
+          }
+        }
+      },
+      "L13/32/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519355910834,
+            "speed_interval": [
+              0.519344990685,
+              0.519366830984
+            ],
+            "drift_bias_interval": [
+              -1.24683663855e-05,
+              9.37193282425e-06
+            ],
+            "rest_gap": 0.040384554331,
+            "gap_interval": [
+              0.0403833915809,
+              0.040385717121
+            ],
+            "inertial_curvature_mass": 0.0403846400912,
+            "curvature_mass_interval": [
+              0.0403834773337,
+              0.0403858028886
+            ],
+            "physical": {
+              "MeV_c2": 105.726604008,
+              "counting_interval": [
+                105.720516355,
+                105.732692011
+              ],
+              "with_one_anchor_uncertainty": [
+                105.720514054,
+                105.732694313
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.77224143623,
+            "speed_interval": [
+              0.77223051608,
+              0.772252356379
+            ],
+            "drift_bias_interval": [
+              -1.01149513195e-05,
+              1.17253478446e-05
+            ],
+            "rest_gap": 0.0403844335126,
+            "gap_interval": [
+              0.0403830187342,
+              0.0403858483015
+            ],
+            "inertial_curvature_mass": 0.040384519272,
+            "curvature_mass_interval": [
+              0.0403831044846,
+              0.0403859340699
+            ],
+            "physical": {
+              "MeV_c2": 105.726287706,
+              "counting_interval": [
+                105.719540272,
+                105.733035451
+              ],
+              "with_one_anchor_uncertainty": [
+                105.719537971,
+                105.733037753
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.520077403219,
+            "speed_interval": [
+              0.519485254061,
+              0.520669552376
+            ],
+            "drift_bias_interval": [
+              -0.000604223898858,
+              0.000580074416272
+            ],
+            "rest_gap": 0.0403865222548,
+            "gap_interval": [
+              0.040323548633,
+              0.0404496128005
+            ],
+            "inertial_curvature_mass": 0.0403866080275,
+            "curvature_mass_interval": [
+              0.0403236340052,
+              0.0404496989759
+            ],
+            "physical": {
+              "MeV_c2": 105.731771701,
+              "counting_interval": [
+                105.484245008,
+                105.979915701
+              ],
+              "with_one_anchor_uncertainty": [
+                105.484242712,
+                105.979918008
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772526520604,
+            "speed_interval": [
+              0.771934372971,
+              0.773118668238
+            ],
+            "drift_bias_interval": [
+              -0.000626537481027,
+              0.000557757785985
+            ],
+            "rest_gap": 0.0403868924398,
+            "gap_interval": [
+              0.0403101305611,
+              0.0404636849104
+            ],
+            "inertial_curvature_mass": 0.0403869782149,
+            "curvature_mass_interval": [
+              0.0403102158481,
+              0.0404637711757
+            ],
+            "physical": {
+              "MeV_c2": 105.732740844,
+              "counting_interval": [
+                105.449144051,
+                106.016785301
+              ],
+              "with_one_anchor_uncertainty": [
+                105.449141755,
+                106.016787608
+              ]
+            }
+          }
+        }
+      },
+      "L13/64/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.445319279614,
+            "speed_interval": [
+              0.445308359756,
+              0.445330199471
+            ],
+            "drift_bias_interval": [
+              -1.12419499425e-05,
+              1.05977655057e-05
+            ],
+            "rest_gap": 0.000192766638135,
+            "gap_interval": [
+              0.000192760742085,
+              0.000192772534438
+            ],
+            "inertial_curvature_mass": 0.000192766638137,
+            "curvature_mass_interval": [
+              0.000192760742087,
+              0.00019277253444
+            ],
+            "physical": {
+              "MeV_c2": 0.504662298584,
+              "counting_interval": [
+                0.504632334937,
+                0.504692264121
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504632323952,
+                0.504692275107
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.705229868217,
+            "speed_interval": [
+              0.70521894836,
+              0.705240788075
+            ],
+            "drift_bias_interval": [
+              -9.26704483249e-06,
+              1.25726706187e-05
+            ],
+            "rest_gap": 0.000192766889328,
+            "gap_interval": [
+              0.000192760951209,
+              0.00019277282754
+            ],
+            "inertial_curvature_mass": 0.00019276688933,
+            "curvature_mass_interval": [
+              0.000192760951211,
+              0.000192772827543
+            ],
+            "physical": {
+              "MeV_c2": 0.504662956208,
+              "counting_interval": [
+                0.504632882408,
+                0.504693031484
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504632871423,
+                0.50469304247
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.590377240254,
+            "speed_interval": [
+              0.590199851193,
+              0.590554629315
+            ],
+            "drift_bias_interval": [
+              -0.00018231006639,
+              0.000172468055105
+            ],
+            "rest_gap": 0.000192764484168,
+            "gap_interval": [
+              0.000192673263181,
+              0.000192855745713
+            ],
+            "inertial_curvature_mass": 0.00019276448417,
+            "curvature_mass_interval": [
+              0.000192673263183,
+              0.000192855745715
+            ],
+            "physical": {
+              "MeV_c2": 0.504656734331,
+              "counting_interval": [
+                0.504022944134,
+                0.505291256406
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504022933162,
+                0.505291267406
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.775506446117,
+            "speed_interval": [
+              0.775330482105,
+              0.775682410129
+            ],
+            "drift_bias_interval": [
+              -0.000170346854102,
+              0.00018158116953
+            ],
+            "rest_gap": 0.000192765787383,
+            "gap_interval": [
+              0.000192654981572,
+              0.0001928766064
+            ],
+            "inertial_curvature_mass": 0.000192765787385,
+            "curvature_mass_interval": [
+              0.000192654981574,
+              0.000192876606402
+            ],
+            "physical": {
+              "MeV_c2": 0.504660146144,
+              "counting_interval": [
+                0.503975120423,
+                0.505345912402
+              ],
+              "with_one_anchor_uncertainty": [
+                0.503975109452,
+                0.505345923402
+              ]
+            }
+          }
+        }
+      },
+      "L13/64/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519375940605,
+            "speed_interval": [
+              0.519365020675,
+              0.519386860536
+            ],
+            "drift_bias_interval": [
+              -1.12558565509e-05,
+              1.05840042875e-05
+            ],
+            "rest_gap": 0.0403824978297,
+            "gap_interval": [
+              0.0403813351701,
+              0.0403836605291
+            ],
+            "inertial_curvature_mass": 0.0403825192664,
+            "curvature_mass_interval": [
+              0.040381356605,
+              0.0403836819676
+            ],
+            "physical": {
+              "MeV_c2": 105.721220095,
+              "counting_interval": [
+                105.715132835,
+                105.727307707
+              ],
+              "with_one_anchor_uncertainty": [
+                105.715130533,
+                105.727310008
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772254285065,
+            "speed_interval": [
+              0.772243365134,
+              0.772265204995
+            ],
+            "drift_bias_interval": [
+              -1.10395041138e-05,
+              1.08003567815e-05
+            ],
+            "rest_gap": 0.0403828806851,
+            "gap_interval": [
+              0.0403814659389,
+              0.0403842954417
+            ],
+            "inertial_curvature_mass": 0.0403829021224,
+            "curvature_mass_interval": [
+              0.040381487374,
+              0.0403843168813
+            ],
+            "physical": {
+              "MeV_c2": 105.722222409,
+              "counting_interval": [
+                105.715475177,
+                105.728969953
+              ],
+              "with_one_anchor_uncertainty": [
+                105.715472876,
+                105.728972255
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.520112310625,
+            "speed_interval": [
+              0.519814987414,
+              0.520409633836
+            ],
+            "drift_bias_interval": [
+              -0.00029605806391,
+              0.000298588358307
+            ],
+            "rest_gap": 0.0403828829344,
+            "gap_interval": [
+              0.0403512520433,
+              0.0404145432975
+            ],
+            "inertial_curvature_mass": 0.0403829043718,
+            "curvature_mass_interval": [
+              0.0403512734304,
+              0.0404145647853
+            ],
+            "physical": {
+              "MeV_c2": 105.722243973,
+              "counting_interval": [
+                105.556715647,
+                105.88803193
+              ],
+              "with_one_anchor_uncertainty": [
+                105.556713349,
+                105.888034235
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772571117073,
+            "speed_interval": [
+              0.772273794368,
+              0.772868439779
+            ],
+            "drift_bias_interval": [
+              -0.000281649888415,
+              0.000312995522993
+            ],
+            "rest_gap": 0.0403812221117,
+            "gap_interval": [
+              0.0403426763976,
+              0.0404197755318
+            ],
+            "inertial_curvature_mass": 0.0403812435464,
+            "curvature_mass_interval": [
+              0.0403426977709,
+              0.040419797028
+            ],
+            "physical": {
+              "MeV_c2": 105.717895945,
+              "counting_interval": [
+                105.534282217,
+                105.901740633
+              ],
+              "with_one_anchor_uncertainty": [
+                105.534279919,
+                105.901742939
+              ]
+            }
+          }
+        }
+      },
+      "independent_charts/32/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.441046599499,
+            "speed_interval": [
+              0.44103567964,
+              0.441057519358
+            ],
+            "drift_bias_interval": [
+              -1.26979076184e-05,
+              9.14181009515e-06
+            ],
+            "rest_gap": 0.000195093263445,
+            "gap_interval": [
+              0.000195087266753,
+              0.000195099260398
+            ],
+            "inertial_curvature_mass": 0.000195093263454,
+            "curvature_mass_interval": [
+              0.000195087266762,
+              0.000195099260407
+            ],
+            "physical": {
+              "MeV_c2": 0.510753394472,
+              "counting_interval": [
+                0.510722992002,
+                0.510783798872
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510722980884,
+                0.510783809991
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.700964298186,
+            "speed_interval": [
+              0.700953378328,
+              0.700975218045
+            ],
+            "drift_bias_interval": [
+              -1.06061433245e-05,
+              1.12335743774e-05
+            ],
+            "rest_gap": 0.000195093659208,
+            "gap_interval": [
+              0.000195087684144,
+              0.000195099634368
+            ],
+            "inertial_curvature_mass": 0.000195093659218,
+            "curvature_mass_interval": [
+              0.000195087684154,
+              0.000195099634378
+            ],
+            "physical": {
+              "MeV_c2": 0.510754430579,
+              "counting_interval": [
+                0.5107240847,
+                0.510784777953
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510724073582,
+                0.510784789072
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.585863219158,
+            "speed_interval": [
+              0.585685443275,
+              0.58604099504
+            ],
+            "drift_bias_interval": [
+              -0.000183982515311,
+              0.000171569249912
+            ],
+            "rest_gap": 0.000195099550887,
+            "gap_interval": [
+              0.00019500708329,
+              0.000195192060324
+            ],
+            "inertial_curvature_mass": 0.000195099550897,
+            "curvature_mass_interval": [
+              0.0001950070833,
+              0.000195192060333
+            ],
+            "physical": {
+              "MeV_c2": 0.510769930703,
+              "counting_interval": [
+                0.510128092629,
+                0.51141251217
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510128081524,
+                0.511412523302
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.771816119898,
+            "speed_interval": [
+              0.771639750645,
+              0.771992489151
+            ],
+            "drift_bias_interval": [
+              -0.000157175284751,
+              0.000195563222048
+            ],
+            "rest_gap": 0.000195092726524,
+            "gap_interval": [
+              0.000194981378193,
+              0.0001952040891
+            ],
+            "inertial_curvature_mass": 0.000195092726534,
+            "curvature_mass_interval": [
+              0.000194981378202,
+              0.00019520408911
+            ],
+            "physical": {
+              "MeV_c2": 0.510752064544,
+              "counting_interval": [
+                0.510060849469,
+                0.511444028138
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510060838366,
+                0.511444039271
+              ]
+            }
+          }
+        }
+      },
+      "independent_charts/32/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519764802304,
+            "speed_interval": [
+              0.519753882155,
+              0.519775722454
+            ],
+            "drift_bias_interval": [
+              -1.07573746197e-05,
+              1.10829241163e-05
+            ],
+            "rest_gap": 0.0403410437712,
+            "gap_interval": [
+              0.0403398825119,
+              0.0403422050702
+            ],
+            "inertial_curvature_mass": 0.0403411292545,
+            "curvature_mass_interval": [
+              0.0403399679878,
+              0.0403422905609
+            ],
+            "physical": {
+              "MeV_c2": 105.612693534,
+              "counting_interval": [
+                105.606613063,
+                105.618774354
+              ],
+              "with_one_anchor_uncertainty": [
+                105.606610764,
+                105.618776654
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772576573043,
+            "speed_interval": [
+              0.772565652893,
+              0.772587493192
+            ],
+            "drift_bias_interval": [
+              -1.00645182034e-05,
+              1.17757804163e-05
+            ],
+            "rest_gap": 0.040341019048,
+            "gap_interval": [
+              0.0403396045894,
+              0.0403424335171
+            ],
+            "inertial_curvature_mass": 0.0403411045312,
+            "curvature_mass_interval": [
+              0.0403396900635,
+              0.0403425190093
+            ],
+            "physical": {
+              "MeV_c2": 105.612628809,
+              "counting_interval": [
+                105.605885484,
+                105.619372445
+              ],
+              "with_one_anchor_uncertainty": [
+                105.605883185,
+                105.619374744
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.52051952741,
+            "speed_interval": [
+              0.519928275736,
+              0.521110779085
+            ],
+            "drift_bias_interval": [
+              -0.000559271846924,
+              0.000623231501502
+            ],
+            "rest_gap": 0.0403394923878,
+            "gap_interval": [
+              0.04027670101,
+              0.0404024000136
+            ],
+            "inertial_curvature_mass": 0.0403395778612,
+            "curvature_mass_interval": [
+              0.0402767860849,
+              0.0404024858875
+            ],
+            "physical": {
+              "MeV_c2": 105.608647676,
+              "counting_interval": [
+                105.361694134,
+                105.856215946
+              ],
+              "with_one_anchor_uncertainty": [
+                105.36169184,
+                105.856218251
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772785267373,
+            "speed_interval": [
+              0.772194011152,
+              0.773376523594
+            ],
+            "drift_bias_interval": [
+              -0.000536417338352,
+              0.000646095103738
+            ],
+            "rest_gap": 0.0403533465764,
+            "gap_interval": [
+              0.0402767134638,
+              0.0404300100289
+            ],
+            "inertial_curvature_mass": 0.0403534321379,
+            "curvature_mass_interval": [
+              0.0402767985388,
+              0.040430096079
+            ],
+            "physical": {
+              "MeV_c2": 105.644917893,
+              "counting_interval": [
+                105.361726713,
+                105.928555504
+              ],
+              "with_one_anchor_uncertainty": [
+                105.361724419,
+                105.92855781
+              ]
+            }
+          }
+        }
+      },
+      "independent_charts/64/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.441060044983,
+            "speed_interval": [
+              0.441049125126,
+              0.441070964841
+            ],
+            "drift_bias_interval": [
+              -1.0986155953e-05,
+              1.08535594997e-05
+            ],
+            "rest_gap": 0.000195085879839,
+            "gap_interval": [
+              0.000195079883469,
+              0.00019509187647
+            ],
+            "inertial_curvature_mass": 0.000195085879841,
+            "curvature_mass_interval": [
+              0.000195079883471,
+              0.000195091876472
+            ],
+            "physical": {
+              "MeV_c2": 0.510734064221,
+              "counting_interval": [
+                0.510703663151,
+                0.510764467222
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510703652034,
+                0.51076447834
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.700976753185,
+            "speed_interval": [
+              0.700965833327,
+              0.700987673042
+            ],
+            "drift_bias_interval": [
+              -1.08944493082e-05,
+              1.09452661467e-05
+            ],
+            "rest_gap": 0.000195086844174,
+            "gap_interval": [
+              0.000195080869221,
+              0.000195092819224
+            ],
+            "inertial_curvature_mass": 0.000195086844177,
+            "curvature_mass_interval": [
+              0.000195080869223,
+              0.000195092819226
+            ],
+            "physical": {
+              "MeV_c2": 0.510736588847,
+              "counting_interval": [
+                0.510706243771,
+                0.510766935419
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510706232654,
+                0.510766946538
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.585881078112,
+            "speed_interval": [
+              0.585703701956,
+              0.586058454269
+            ],
+            "drift_bias_interval": [
+              -0.000180181279044,
+              0.000174571034361
+            ],
+            "rest_gap": 0.000195090259926,
+            "gap_interval": [
+              0.000194998004385,
+              0.000195182557113
+            ],
+            "inertial_curvature_mass": 0.000195090259928,
+            "curvature_mass_interval": [
+              0.000194998004387,
+              0.000195182557116
+            ],
+            "physical": {
+              "MeV_c2": 0.510745606998,
+              "counting_interval": [
+                0.510104342697,
+                0.511387613306
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510104331593,
+                0.511387624438
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.771816789921,
+            "speed_interval": [
+              0.771640817412,
+              0.77199276243
+            ],
+            "drift_bias_interval": [
+              -0.000191849559269,
+              0.000160095458493
+            ],
+            "rest_gap": 0.0001950923035,
+            "gap_interval": [
+              0.000194981205686,
+              0.000195203415494
+            ],
+            "inertial_curvature_mass": 0.000195092303503,
+            "curvature_mass_interval": [
+              0.000194981205688,
+              0.000195203415497
+            ],
+            "physical": {
+              "MeV_c2": 0.510750957069,
+              "counting_interval": [
+                0.5100603982,
+                0.511442263259
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510060387097,
+                0.511442274392
+              ]
+            }
+          }
+        }
+      },
+      "independent_charts/64/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519782723906,
+            "speed_interval": [
+              0.519771803976,
+              0.519793643836
+            ],
+            "drift_bias_interval": [
+              -1.08589816398e-05,
+              1.09808790921e-05
+            ],
+            "rest_gap": 0.0403392139602,
+            "gap_interval": [
+              0.0403380527835,
+              0.0403403751765
+            ],
+            "inertial_curvature_mass": 0.040339235328,
+            "curvature_mass_interval": [
+              0.0403380741496,
+              0.0403403965462
+            ],
+            "physical": {
+              "MeV_c2": 105.607903096,
+              "counting_interval": [
+                105.601822979,
+                105.613983562
+              ],
+              "with_one_anchor_uncertainty": [
+                105.601820681,
+                105.613985861
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772589592061,
+            "speed_interval": [
+              0.77257867213,
+              0.772600511991
+            ],
+            "drift_bias_interval": [
+              -9.70539969936e-06,
+              1.21344608952e-05
+            ],
+            "rest_gap": 0.040339444295,
+            "gap_interval": [
+              0.0403380298687,
+              0.0403408587318
+            ],
+            "inertial_curvature_mass": 0.0403394656633,
+            "curvature_mass_interval": [
+              0.0403380512347,
+              0.0403408801023
+            ],
+            "physical": {
+              "MeV_c2": 105.608506112,
+              "counting_interval": [
+                105.60176299,
+                105.615249544
+              ],
+              "with_one_anchor_uncertainty": [
+                105.601760691,
+                105.615251843
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.520540283287,
+            "speed_interval": [
+              0.520243147492,
+              0.520837419082
+            ],
+            "drift_bias_interval": [
+              -0.000300018398264,
+              0.000294253191835
+            ],
+            "rest_gap": 0.0403373621372,
+            "gap_interval": [
+              0.0403057934751,
+              0.0403689601556
+            ],
+            "inertial_curvature_mass": 0.0403373835022,
+            "curvature_mass_interval": [
+              0.0403058147899,
+              0.0403689815708
+            ],
+            "physical": {
+              "MeV_c2": 105.603070688,
+              "counting_interval": [
+                105.437798466,
+                105.768601923
+              ],
+              "with_one_anchor_uncertainty": [
+                105.43779617,
+                105.768604225
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772904161123,
+            "speed_interval": [
+              0.772607023232,
+              0.773201299013
+            ],
+            "drift_bias_interval": [
+              -0.000288550825159,
+              0.000305724955361
+            ],
+            "rest_gap": 0.040338045903,
+            "gap_interval": [
+              0.0402995327179,
+              0.0403765667326
+            ],
+            "inertial_curvature_mass": 0.040338067269,
+            "curvature_mass_interval": [
+              0.0402995540227,
+              0.0403765881599
+            ],
+            "physical": {
+              "MeV_c2": 105.604860784,
+              "counting_interval": [
+                105.42142066,
+                105.788531518
+              ],
+              "with_one_anchor_uncertainty": [
+                105.421418365,
+                105.78853382
+              ]
+            }
+          }
+        }
+      }
+    },
+    "B": {
+      "L12/32/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.442935489959,
+            "speed_interval": [
+              0.4429245701,
+              0.442946409818
+            ],
+            "drift_bias_interval": [
+              -1.28270434391e-05,
+              9.01267423786e-06
+            ],
+            "rest_gap": 0.00019405983668,
+            "gap_interval": [
+              0.000194053884851,
+              0.000194065788766
+            ],
+            "inertial_curvature_mass": 0.000194059836689,
+            "curvature_mass_interval": [
+              0.000194053884861,
+              0.000194065788775
+            ],
+            "physical": {
+              "MeV_c2": 0.508047508986,
+              "counting_interval": [
+                0.508017301872,
+                0.508077718013
+              ],
+              "with_one_anchor_uncertainty": [
+                0.508017290814,
+                0.508077729073
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.702856227294,
+            "speed_interval": [
+              0.702845307435,
+              0.702867147152
+            ],
+            "drift_bias_interval": [
+              -1.19441924652e-05,
+              9.89552521837e-06
+            ],
+            "rest_gap": 0.000194059873451,
+            "gap_interval": [
+              0.000194053914933,
+              0.000194065832063
+            ],
+            "inertial_curvature_mass": 0.00019405987346,
+            "curvature_mass_interval": [
+              0.000194053914943,
+              0.000194065832072
+            ],
+            "physical": {
+              "MeV_c2": 0.508047605252,
+              "counting_interval": [
+                0.508017380625,
+                0.508077831367
+              ],
+              "with_one_anchor_uncertainty": [
+                0.508017369566,
+                0.508077842427
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.587862938457,
+            "speed_interval": [
+              0.587685159011,
+              0.588040717903
+            ],
+            "drift_bias_interval": [
+              -0.000190277415962,
+              0.000165281476345
+            ],
+            "rest_gap": 0.000194061826618,
+            "gap_interval": [
+              0.000193969824783,
+              0.000194153869802
+            ],
+            "inertial_curvature_mass": 0.000194061826628,
+            "curvature_mass_interval": [
+              0.000193969824792,
+              0.000194153869812
+            ],
+            "physical": {
+              "MeV_c2": 0.508060886965,
+              "counting_interval": [
+                0.507422385816,
+                0.50870012697
+              ],
+              "with_one_anchor_uncertainty": [
+                0.50742237477,
+                0.508700138043
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.773449267289,
+            "speed_interval": [
+              0.77327290381,
+              0.773625630768
+            ],
+            "drift_bias_interval": [
+              -0.000173930961575,
+              0.000178795995888
+            ],
+            "rest_gap": 0.000194062199758,
+            "gap_interval": [
+              0.000193950984757,
+              0.000194173428571
+            ],
+            "inertial_curvature_mass": 0.000194062199767,
+            "curvature_mass_interval": [
+              0.000193950984766,
+              0.000194173428581
+            ],
+            "physical": {
+              "MeV_c2": 0.508061863857,
+              "counting_interval": [
+                0.507373100568,
+                0.508751372657
+              ],
+              "with_one_anchor_uncertainty": [
+                0.507373089523,
+                0.508751383732
+              ]
+            }
+          }
+        }
+      },
+      "L12/32/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519582273926,
+            "speed_interval": [
+              0.519571353777,
+              0.519593194076
+            ],
+            "drift_bias_interval": [
+              -1.01305665933e-05,
+              1.17097324767e-05
+            ],
+            "rest_gap": 0.0403604599053,
+            "gap_interval": [
+              0.040359297981,
+              0.0403616218694
+            ],
+            "inertial_curvature_mass": 0.0403605455121,
+            "curvature_mass_interval": [
+              0.0403593835804,
+              0.0403617074836
+            ],
+            "physical": {
+              "MeV_c2": 105.66344622,
+              "counting_interval": [
+                105.657362549,
+                105.669530241
+              ],
+              "with_one_anchor_uncertainty": [
+                105.657360249,
+                105.669532541
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772427869965,
+            "speed_interval": [
+              0.772416949816,
+              0.772438790115
+            ],
+            "drift_bias_interval": [
+              -1.16775460421e-05,
+              1.01627529549e-05
+            ],
+            "rest_gap": 0.0403602812073,
+            "gap_interval": [
+              0.040358866607,
+              0.040361695818
+            ],
+            "inertial_curvature_mass": 0.040360366813,
+            "curvature_mass_interval": [
+              0.0403589522037,
+              0.0403617814327
+            ],
+            "physical": {
+              "MeV_c2": 105.66297839,
+              "counting_interval": [
+                105.656233247,
+                105.669723844
+              ],
+              "with_one_anchor_uncertainty": [
+                105.656230947,
+                105.669726144
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.520392789575,
+            "speed_interval": [
+              0.519801128273,
+              0.520984450876
+            ],
+            "drift_bias_interval": [
+              -0.000548495232745,
+              0.000634827370403
+            ],
+            "rest_gap": 0.0403529671576,
+            "gap_interval": [
+              0.0402901074179,
+              0.0404159433988
+            ],
+            "inertial_curvature_mass": 0.0403530527167,
+            "curvature_mass_interval": [
+              0.0402901925778,
+              0.0404160293591
+            ],
+            "physical": {
+              "MeV_c2": 105.645528763,
+              "counting_interval": [
+                105.398365203,
+                105.893308022
+              ],
+              "with_one_anchor_uncertainty": [
+                105.398362908,
+                105.893310327
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772722818221,
+            "speed_interval": [
+              0.772131162256,
+              0.773314474186
+            ],
+            "drift_bias_interval": [
+              -0.000556931052208,
+              0.000626380878253
+            ],
+            "rest_gap": 0.0403614424178,
+            "gap_interval": [
+              0.0402847543149,
+              0.0404381609404
+            ],
+            "inertial_curvature_mass": 0.0403615280308,
+            "curvature_mass_interval": [
+              0.0402848394408,
+              0.0404382470425
+            ],
+            "physical": {
+              "MeV_c2": 105.667717301,
+              "counting_interval": [
+                105.384361559,
+                105.951519925
+              ],
+              "with_one_anchor_uncertainty": [
+                105.384359265,
+                105.951522231
+              ]
+            }
+          }
+        }
+      },
+      "L12/64/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.442949028432,
+            "speed_interval": [
+              0.442938108574,
+              0.442959948289
+            ],
+            "drift_bias_interval": [
+              -9.4107833982e-06,
+              1.24289320583e-05
+            ],
+            "rest_gap": 0.000194052457632,
+            "gap_interval": [
+              0.000194046506123,
+              0.000194058409398
+            ],
+            "inertial_curvature_mass": 0.000194052457634,
+            "curvature_mass_interval": [
+              0.000194046506126,
+              0.0001940584094
+            ],
+            "physical": {
+              "MeV_c2": 0.508028190682,
+              "counting_interval": [
+                0.507997984962,
+                0.508058398315
+              ],
+              "with_one_anchor_uncertainty": [
+                0.507997973904,
+                0.508058409375
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.702867587258,
+            "speed_interval": [
+              0.7028566674,
+              0.702878507115
+            ],
+            "drift_bias_interval": [
+              -1.04617804762e-05,
+              1.13779349789e-05
+            ],
+            "rest_gap": 0.000194053674799,
+            "gap_interval": [
+              0.00019404771638,
+              0.000194059633311
+            ],
+            "inertial_curvature_mass": 0.000194053674801,
+            "curvature_mass_interval": [
+              0.000194047716383,
+              0.000194059633314
+            ],
+            "physical": {
+              "MeV_c2": 0.508031377218,
+              "counting_interval": [
+                0.508001153317,
+                0.508061602606
+              ],
+              "with_one_anchor_uncertainty": [
+                0.508001142258,
+                0.508061613666
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.587891873733,
+            "speed_interval": [
+              0.587714492247,
+              0.588069255219
+            ],
+            "drift_bias_interval": [
+              -0.000178293234776,
+              0.000176469736571
+            ],
+            "rest_gap": 0.000194046849648,
+            "gap_interval": [
+              0.000193955060423,
+              0.000194138680028
+            ],
+            "inertial_curvature_mass": 0.00019404684965,
+            "curvature_mass_interval": [
+              0.000193955060426,
+              0.000194138680031
+            ],
+            "physical": {
+              "MeV_c2": 0.508021676713,
+              "counting_interval": [
+                0.507383762456,
+                0.508660328434
+              ],
+              "with_one_anchor_uncertainty": [
+                0.507383751411,
+                0.508660339506
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.773468454704,
+            "speed_interval": [
+              0.773292485977,
+              0.773644423432
+            ],
+            "drift_bias_interval": [
+              -0.000166367559255,
+              0.000185569896331
+            ],
+            "rest_gap": 0.000194050099497,
+            "gap_interval": [
+              0.000193939134907,
+              0.000194161077832
+            ],
+            "inertial_curvature_mass": 0.000194050099499,
+            "curvature_mass_interval": [
+              0.000193939134909,
+              0.000194161077834
+            ],
+            "physical": {
+              "MeV_c2": 0.508030184935,
+              "counting_interval": [
+                0.507342101524,
+                0.508719012639
+              ],
+              "with_one_anchor_uncertainty": [
+                0.50734209048,
+                0.508719023713
+              ]
+            }
+          }
+        }
+      },
+      "L12/64/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519601192426,
+            "speed_interval": [
+              0.519590272496,
+              0.519612112356
+            ],
+            "drift_bias_interval": [
+              -1.31116937782e-05,
+              8.72816699475e-06
+            ],
+            "rest_gap": 0.0403585230332,
+            "gap_interval": [
+              0.0403573611953,
+              0.0403596849109
+            ],
+            "inertial_curvature_mass": 0.0403585444318,
+            "curvature_mass_interval": [
+              0.040357382592,
+              0.0403597063113
+            ],
+            "physical": {
+              "MeV_c2": 105.6583755,
+              "counting_interval": [
+                105.6583755,
+                105.6583755
+              ],
+              "with_one_anchor_uncertainty": [
+                105.6583732,
+                105.6583778
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.77244151317,
+            "speed_interval": [
+              0.77243059324,
+              0.7724524331
+            ],
+            "drift_bias_interval": [
+              -1.1660980354e-05,
+              1.01788804727e-05
+            ],
+            "rest_gap": 0.0403586255426,
+            "gap_interval": [
+              0.0403572109752,
+              0.0403600401203
+            ],
+            "inertial_curvature_mass": 0.0403586469413,
+            "curvature_mass_interval": [
+              0.0403572323717,
+              0.0403600615213
+            ],
+            "physical": {
+              "MeV_c2": 105.658643869,
+              "counting_interval": [
+                105.651898937,
+                105.665389112
+              ],
+              "with_one_anchor_uncertainty": [
+                105.651896638,
+                105.665391412
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.520347364432,
+            "speed_interval": [
+              0.520050144287,
+              0.520644584577
+            ],
+            "drift_bias_interval": [
+              -0.000296179036766,
+              0.000298261253059
+            ],
+            "rest_gap": 0.0403578741705,
+            "gap_interval": [
+              0.0403262774918,
+              0.0403895002575
+            ],
+            "inertial_curvature_mass": 0.040357895568,
+            "curvature_mass_interval": [
+              0.0403262988392,
+              0.0403895217053
+            ],
+            "physical": {
+              "MeV_c2": 105.6583755,
+              "counting_interval": [
+                105.6583755,
+                105.6583755
+              ],
+              "with_one_anchor_uncertainty": [
+                105.6583732,
+                105.6583778
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.77274311479,
+            "speed_interval": [
+              0.772445895597,
+              0.773040333984
+            ],
+            "drift_bias_interval": [
+              -0.00029182204255,
+              0.000302616343965
+            ],
+            "rest_gap": 0.0403589229292,
+            "gap_interval": [
+              0.0403203950685,
+              0.0403974584637
+            ],
+            "inertial_curvature_mass": 0.0403589443284,
+            "curvature_mass_interval": [
+              0.0403204164065,
+              0.0403974799243
+            ],
+            "physical": {
+              "MeV_c2": 105.661121188,
+              "counting_interval": [
+                105.477597279,
+                105.844875874
+              ],
+              "with_one_anchor_uncertainty": [
+                105.477594983,
+                105.844878179
+              ]
+            }
+          }
+        }
+      },
+      "L13/32/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.445305826189,
+            "speed_interval": [
+              0.44529490633,
+              0.445316746048
+            ],
+            "drift_bias_interval": [
+              -1.0447400416e-05,
+              1.13923172616e-05
+            ],
+            "rest_gap": 0.000192773902495,
+            "gap_interval": [
+              0.000192768006132,
+              0.000192779799111
+            ],
+            "inertial_curvature_mass": 0.000192773902504,
+            "curvature_mass_interval": [
+              0.000192768006142,
+              0.000192779799121
+            ],
+            "physical": {
+              "MeV_c2": 0.504680940868,
+              "counting_interval": [
+                0.504650975875,
+                0.504710907752
+              ],
+              "with_one_anchor_uncertainty": [
+                0.50465096489,
+                0.504710918738
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.705217720738,
+            "speed_interval": [
+              0.705206800879,
+              0.705228640596
+            ],
+            "drift_bias_interval": [
+              -1.26861631346e-05,
+              9.15355452141e-06
+            ],
+            "rest_gap": 0.000192773495116,
+            "gap_interval": [
+              0.000192767556893,
+              0.000192779433432
+            ],
+            "inertial_curvature_mass": 0.000192773495125,
+            "curvature_mass_interval": [
+              0.000192767556902,
+              0.000192779433441
+            ],
+            "physical": {
+              "MeV_c2": 0.504679874351,
+              "counting_interval": [
+                0.504649799802,
+                0.504709950378
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504649788817,
+                0.504709961364
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.590352215701,
+            "speed_interval": [
+              0.590174431809,
+              0.590529999593
+            ],
+            "drift_bias_interval": [
+              -0.000175582959115,
+              0.000179984824726
+            ],
+            "rest_gap": 0.00019277735611,
+            "gap_interval": [
+              0.000192685926397,
+              0.000192868826567
+            ],
+            "inertial_curvature_mass": 0.000192777356119,
+            "curvature_mass_interval": [
+              0.000192685926407,
+              0.000192868826577
+            ],
+            "physical": {
+              "MeV_c2": 0.504698096676,
+              "counting_interval": [
+                0.504063725352,
+                0.505333201256
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504063714379,
+                0.505333212256
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.775481956053,
+            "speed_interval": [
+              0.775305600027,
+              0.77565831208
+            ],
+            "drift_bias_interval": [
+              -0.00017846630479,
+              0.000174245747754
+            ],
+            "rest_gap": 0.000192781209986,
+            "gap_interval": [
+              0.000192670155496,
+              0.000192892277748
+            ],
+            "inertial_curvature_mass": 0.000192781209996,
+            "curvature_mass_interval": [
+              0.000192670155506,
+              0.000192892277757
+            ],
+            "physical": {
+              "MeV_c2": 0.504708186265,
+              "counting_interval": [
+                0.504022468892,
+                0.505394645401
+              ],
+              "with_one_anchor_uncertainty": [
+                0.50402245792,
+                0.505394656403
+              ]
+            }
+          }
+        }
+      },
+      "L13/32/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519354887005,
+            "speed_interval": [
+              0.519343966855,
+              0.519365807155
+            ],
+            "drift_bias_interval": [
+              -1.03124408803e-05,
+              1.15278582929e-05
+            ],
+            "rest_gap": 0.0403846633478,
+            "gap_interval": [
+              0.040383500594,
+              0.0403858261415
+            ],
+            "inertial_curvature_mass": 0.0403847491087,
+            "curvature_mass_interval": [
+              0.0403835863475,
+              0.0403859119098
+            ],
+            "physical": {
+              "MeV_c2": 105.72681069,
+              "counting_interval": [
+                105.720723023,
+                105.732898707
+              ],
+              "with_one_anchor_uncertainty": [
+                105.720720722,
+                105.732901009
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772240465007,
+            "speed_interval": [
+              0.772229544857,
+              0.772251385157
+            ],
+            "drift_bias_interval": [
+              -1.12677534704e-05,
+              1.05725458977e-05
+            ],
+            "rest_gap": 0.0403845593415,
+            "gap_interval": [
+              0.0403831445622,
+              0.0403859741314
+            ],
+            "inertial_curvature_mass": 0.0403846451018,
+            "curvature_mass_interval": [
+              0.0403832303134,
+              0.0403860599006
+            ],
+            "physical": {
+              "MeV_c2": 105.726538402,
+              "counting_interval": [
+                105.719790961,
+                105.733286155
+              ],
+              "with_one_anchor_uncertainty": [
+                105.719788659,
+                105.733288456
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.520072814034,
+            "speed_interval": [
+              0.519480663545,
+              0.520664964523
+            ],
+            "drift_bias_interval": [
+              -0.000642165382745,
+              0.000542135594723
+            ],
+            "rest_gap": 0.0403870107594,
+            "gap_interval": [
+              0.0403240360918,
+              0.0404501023551
+            ],
+            "inertial_curvature_mass": 0.0403870965353,
+            "curvature_mass_interval": [
+              0.040324121467,
+              0.0404501885335
+            ],
+            "physical": {
+              "MeV_c2": 105.734656145,
+              "counting_interval": [
+                105.487122146,
+                105.982807476
+              ],
+              "with_one_anchor_uncertainty": [
+                105.487119849,
+                105.982809783
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772536416966,
+            "speed_interval": [
+              0.771944255968,
+              0.773128577964
+            ],
+            "drift_bias_interval": [
+              -0.000592966157283,
+              0.000591355838986
+            ],
+            "rest_gap": 0.0403856092944,
+            "gap_interval": [
+              0.0403088461917,
+              0.0404624029842
+            ],
+            "inertial_curvature_mass": 0.0403856950613,
+            "curvature_mass_interval": [
+              0.0403089314705,
+              0.0404624892414
+            ],
+            "physical": {
+              "MeV_c2": 105.730987058,
+              "counting_interval": [
+                105.447385577,
+                106.015036201
+              ],
+              "with_one_anchor_uncertainty": [
+                105.447383281,
+                106.015038509
+              ]
+            }
+          }
+        }
+      },
+      "L13/64/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.445318041149,
+            "speed_interval": [
+              0.445307121291,
+              0.445328961007
+            ],
+            "drift_bias_interval": [
+              -1.17789461575e-05,
+              1.00607692905e-05
+            ],
+            "rest_gap": 0.000192767306845,
+            "gap_interval": [
+              0.000192761410767,
+              0.000192773203177
+            ],
+            "inertial_curvature_mass": 0.000192767306848,
+            "curvature_mass_interval": [
+              0.000192761410769,
+              0.00019277320318
+            ],
+            "physical": {
+              "MeV_c2": 0.504663673495,
+              "counting_interval": [
+                0.504633709744,
+                0.504693639138
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504633698759,
+                0.504693650125
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.705229076133,
+            "speed_interval": [
+              0.705218156275,
+              0.705239995991
+            ],
+            "drift_bias_interval": [
+              -1.22319800432e-05,
+              9.60773540713e-06
+            ],
+            "rest_gap": 0.00019276732006,
+            "gap_interval": [
+              0.000192761381934,
+              0.000192773258279
+            ],
+            "inertial_curvature_mass": 0.000192767320062,
+            "curvature_mass_interval": [
+              0.000192761381936,
+              0.000192773258281
+            ],
+            "physical": {
+              "MeV_c2": 0.504663708092,
+              "counting_interval": [
+                0.504633634263,
+                0.504693783398
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504633623278,
+                0.504693794384
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.59036077246,
+            "speed_interval": [
+              0.59018338386,
+              0.590538161061
+            ],
+            "drift_bias_interval": [
+              -0.000185538169173,
+              0.000169239031737
+            ],
+            "rest_gap": 0.000192772954663,
+            "gap_interval": [
+              0.00019268173015,
+              0.000192864219739
+            ],
+            "inertial_curvature_mass": 0.000192772954666,
+            "curvature_mass_interval": [
+              0.000192681730152,
+              0.000192864219741
+            ],
+            "physical": {
+              "MeV_c2": 0.50468657353,
+              "counting_interval": [
+                0.504052748025,
+                0.505321130963
+              ],
+              "with_one_anchor_uncertainty": [
+                0.504052737053,
+                0.505321141962
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.775501461212,
+            "speed_interval": [
+              0.775325496793,
+              0.775677425632
+            ],
+            "drift_bias_interval": [
+              -0.000173890497617,
+              0.000178038341242
+            ],
+            "rest_gap": 0.000192768926606,
+            "gap_interval": [
+              0.000192658120164,
+              0.000192879746254
+            ],
+            "inertial_curvature_mass": 0.000192768926608,
+            "curvature_mass_interval": [
+              0.000192658120167,
+              0.000192879746257
+            ],
+            "physical": {
+              "MeV_c2": 0.504676027929,
+              "counting_interval": [
+                0.503990984629,
+                0.505361811791
+              ],
+              "with_one_anchor_uncertainty": [
+                0.503990973658,
+                0.505361822792
+              ]
+            }
+          }
+        }
+      },
+      "L13/64/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519373766496,
+            "speed_interval": [
+              0.519362846566,
+              0.519384686426
+            ],
+            "drift_bias_interval": [
+              -1.01766434619e-05,
+              1.16632172768e-05
+            ],
+            "rest_gap": 0.0403827293147,
+            "gap_interval": [
+              0.0403815666472,
+              0.0403838920221
+            ],
+            "inertial_curvature_mass": 0.0403827507518,
+            "curvature_mass_interval": [
+              0.0403815880825,
+              0.040383913461
+            ],
+            "physical": {
+              "MeV_c2": 105.721747402,
+              "counting_interval": [
+                105.715660108,
+                105.727835048
+              ],
+              "with_one_anchor_uncertainty": [
+                105.715657806,
+                105.727837349
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772254904585,
+            "speed_interval": [
+              0.772243984655,
+              0.772265824515
+            ],
+            "drift_bias_interval": [
+              -1.06447031341e-05,
+              1.11951576952e-05
+            ],
+            "rest_gap": 0.040382800422,
+            "gap_interval": [
+              0.0403813856764,
+              0.040384215178
+            ],
+            "inertial_curvature_mass": 0.0403828218592,
+            "curvature_mass_interval": [
+              0.0403814071114,
+              0.0403842366175
+            ],
+            "physical": {
+              "MeV_c2": 105.721933561,
+              "counting_interval": [
+                105.715186341,
+                105.728681093
+              ],
+              "with_one_anchor_uncertainty": [
+                105.71518404,
+                105.728683394
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.520113987764,
+            "speed_interval": [
+              0.519816665623,
+              0.520411309905
+            ],
+            "drift_bias_interval": [
+              -0.000337678080104,
+              0.000256966201658
+            ],
+            "rest_gap": 0.0403827044285,
+            "gap_interval": [
+              0.0403510738173,
+              0.0404143645112
+            ],
+            "inertial_curvature_mass": 0.0403827258656,
+            "curvature_mass_interval": [
+              0.040351095204,
+              0.0404143859987
+            ],
+            "physical": {
+              "MeV_c2": 105.723382014,
+              "counting_interval": [
+                105.557852463,
+                105.889171198
+              ],
+              "with_one_anchor_uncertainty": [
+                105.557850165,
+                105.889173503
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772549046633,
+            "speed_interval": [
+              0.772251724651,
+              0.772846368614
+            ],
+            "drift_bias_interval": [
+              -0.00031502268796,
+              0.000279621275835
+            ],
+            "rest_gap": 0.0403840836895,
+            "gap_interval": [
+              0.0403455374988,
+              0.0404226375897
+            ],
+            "inertial_curvature_mass": 0.0403841051288,
+            "curvature_mass_interval": [
+              0.0403455588768,
+              0.0404226590905
+            ],
+            "physical": {
+              "MeV_c2": 105.72699297,
+              "counting_interval": [
+                105.54336953,
+                105.910847388
+              ],
+              "with_one_anchor_uncertainty": [
+                105.543367232,
+                105.910849693
+              ]
+            }
+          }
+        }
+      },
+      "independent_charts/32/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.441044610484,
+            "speed_interval": [
+              0.441033690625,
+              0.441055530343
+            ],
+            "drift_bias_interval": [
+              -1.03018988335e-05,
+              1.15378188746e-05
+            ],
+            "rest_gap": 0.00019509435575,
+            "gap_interval": [
+              0.00019508835901,
+              0.00019510035275
+            ],
+            "inertial_curvature_mass": 0.000195094355759,
+            "curvature_mass_interval": [
+              0.00019508835902,
+              0.00019510035276
+            ],
+            "physical": {
+              "MeV_c2": 0.510755873816,
+              "counting_interval": [
+                0.510725471159,
+                0.510786278402
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510725460042,
+                0.510786289521
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.700964943644,
+            "speed_interval": [
+              0.700954023785,
+              0.700975863503
+            ],
+            "drift_bias_interval": [
+              -1.06069838938e-05,
+              1.1232733802e-05
+            ],
+            "rest_gap": 0.000195093306027,
+            "gap_interval": [
+              0.000195087330969,
+              0.000195099281182
+            ],
+            "inertial_curvature_mass": 0.000195093306037,
+            "curvature_mass_interval": [
+              0.000195087330979,
+              0.000195099281191
+            ],
+            "physical": {
+              "MeV_c2": 0.510753125649,
+              "counting_interval": [
+                0.510722779832,
+                0.510783472962
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510722768715,
+                0.510783484081
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.585873257248,
+            "speed_interval": [
+              0.585695481386,
+              0.586051033109
+            ],
+            "drift_bias_interval": [
+              -0.000195080787036,
+              0.000160470936075
+            ],
+            "rest_gap": 0.000195094328603,
+            "gap_interval": [
+              0.000195001863379,
+              0.000195186835665
+            ],
+            "inertial_curvature_mass": 0.000195094328613,
+            "curvature_mass_interval": [
+              0.000195001863388,
+              0.000195186835675
+            ],
+            "physical": {
+              "MeV_c2": 0.510764014537,
+              "counting_interval": [
+                0.510122184546,
+                0.511406587913
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510122173441,
+                0.511406599046
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.771825888049,
+            "speed_interval": [
+              0.771649518948,
+              0.77200225715
+            ],
+            "drift_bias_interval": [
+              -0.000174251694381,
+              0.000178486507407
+            ],
+            "rest_gap": 0.000195086559163,
+            "gap_interval": [
+              0.000194975211715,
+              0.000195197920852
+            ],
+            "inertial_curvature_mass": 0.000195086559172,
+            "curvature_mass_interval": [
+              0.000194975211724,
+              0.000195197920861
+            ],
+            "physical": {
+              "MeV_c2": 0.51074367386,
+              "counting_interval": [
+                0.510052464161,
+                0.511435632073
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510052453058,
+                0.511435643206
+              ]
+            }
+          }
+        }
+      },
+      "independent_charts/32/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.519765495333,
+            "speed_interval": [
+              0.519754575184,
+              0.519776415482
+            ],
+            "drift_bias_interval": [
+              -1.03651520117e-05,
+              1.14751464733e-05
+            ],
+            "rest_gap": 0.0403409700726,
+            "gap_interval": [
+              0.0403398088159,
+              0.0403421313691
+            ],
+            "inertial_curvature_mass": 0.0403410555555,
+            "curvature_mass_interval": [
+              0.0403398942913,
+              0.0403422168594
+            ],
+            "physical": {
+              "MeV_c2": 105.612421953,
+              "counting_interval": [
+                105.606341498,
+                105.618502757
+              ],
+              "with_one_anchor_uncertainty": [
+                105.606339199,
+                105.618505056
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772575441988,
+            "speed_interval": [
+              0.772564521838,
+              0.772586362137
+            ],
+            "drift_bias_interval": [
+              -1.21329538013e-05,
+              9.70734479821e-06
+            ],
+            "rest_gap": 0.0403411655513,
+            "gap_interval": [
+              0.0403397510915,
+              0.0403425800214
+            ],
+            "inertial_curvature_mass": 0.0403412510354,
+            "curvature_mass_interval": [
+              0.0403398365666,
+              0.0403426655145
+            ],
+            "physical": {
+              "MeV_c2": 105.612933715,
+              "counting_interval": [
+                105.606190381,
+                105.61967736
+              ],
+              "with_one_anchor_uncertainty": [
+                105.606188082,
+                105.619679659
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.520551553853,
+            "speed_interval": [
+              0.519960290868,
+              0.521142816838
+            ],
+            "drift_bias_interval": [
+              -0.000622804329461,
+              0.00055972164031
+            ],
+            "rest_gap": 0.0403360881812,
+            "gap_interval": [
+              0.040273301888,
+              0.0403989907036
+            ],
+            "inertial_curvature_mass": 0.040336173633,
+            "curvature_mass_interval": [
+              0.0402733869414,
+              0.0403990765558
+            ],
+            "physical": {
+              "MeV_c2": 105.601338991,
+              "counting_interval": [
+                105.354402168,
+                105.848890477
+              ],
+              "with_one_anchor_uncertainty": [
+                105.354399875,
+                105.848892781
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772898019891,
+            "speed_interval": [
+              0.77230676667,
+              0.773489273113
+            ],
+            "drift_bias_interval": [
+              -0.000557360602815,
+              0.000625145840733
+            ],
+            "rest_gap": 0.0403387303174,
+            "gap_interval": [
+              0.0402621033378,
+              0.040415387567
+            ],
+            "inertial_curvature_mass": 0.040338815786,
+            "curvature_mass_interval": [
+              0.0402621883202,
+              0.0404154735238
+            ],
+            "physical": {
+              "MeV_c2": 105.6082562,
+              "counting_interval": [
+                105.325106916,
+                105.891851694
+              ],
+              "with_one_anchor_uncertainty": [
+                105.325104623,
+                105.891853999
+              ]
+            }
+          }
+        }
+      },
+      "independent_charts/64/terminal": {
+        "current": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.441057419469,
+            "speed_interval": [
+              0.441046499612,
+              0.441068339327
+            ],
+            "drift_bias_interval": [
+              -1.09453248872e-05,
+              1.08943905778e-05
+            ],
+            "rest_gap": 0.000195087321614,
+            "gap_interval": [
+              0.000195081325181,
+              0.000195093318307
+            ],
+            "inertial_curvature_mass": 0.000195087321616,
+            "curvature_mass_interval": [
+              0.000195081325184,
+              0.00019509331831
+            ],
+            "physical": {
+              "MeV_c2": 0.510737458489,
+              "counting_interval": [
+                0.510707057167,
+                0.510767861743
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510707046049,
+                0.510767872861
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.700975914403,
+            "speed_interval": [
+              0.700964994546,
+              0.700986834261
+            ],
+            "drift_bias_interval": [
+              -1.09244310693e-05,
+              1.09152843928e-05
+            ],
+            "rest_gap": 0.000195087303129,
+            "gap_interval": [
+              0.000195081328168,
+              0.000195093278186
+            ],
+            "inertial_curvature_mass": 0.000195087303132,
+            "curvature_mass_interval": [
+              0.000195081328171,
+              0.000195093278189
+            ],
+            "physical": {
+              "MeV_c2": 0.510737410097,
+              "counting_interval": [
+                0.510707064987,
+                0.510767756702
+              ],
+              "with_one_anchor_uncertainty": [
+                0.51070705387,
+                0.510767767821
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 1,
+            "speed": 0.585887928699,
+            "speed_interval": [
+              0.585710553078,
+              0.58606530432
+            ],
+            "drift_bias_interval": [
+              -0.000172971900952,
+              0.000181779340568
+            ],
+            "rest_gap": 0.000195086696078,
+            "gap_interval": [
+              0.000194994442423,
+              0.000195178991377
+            ],
+            "inertial_curvature_mass": 0.00019508669608,
+            "curvature_mass_interval": [
+              0.000194994442425,
+              0.000195178991379
+            ],
+            "physical": {
+              "MeV_c2": 0.510744032308,
+              "counting_interval": [
+                0.510102771428,
+                0.511386035193
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510102760324,
+                0.511386046325
+              ]
+            }
+          },
+          "held": {
+            "winding": 2,
+            "speed": 0.77184755934,
+            "speed_interval": [
+              0.771671587355,
+              0.772023531326
+            ],
+            "drift_bias_interval": [
+              -0.000182618006143,
+              0.000169325964257
+            ],
+            "rest_gap": 0.00019507287663,
+            "gap_interval": [
+              0.000194961781621,
+              0.000195183985811
+            ],
+            "inertial_curvature_mass": 0.000195072876633,
+            "curvature_mass_interval": [
+              0.000194961781624,
+              0.000195183985814
+            ],
+            "physical": {
+              "MeV_c2": 0.510707852495,
+              "counting_interval": [
+                0.510017331221,
+                0.511399121047
+              ],
+              "with_one_anchor_uncertainty": [
+                0.510017320119,
+                0.511399132179
+              ]
+            }
+          }
+        }
+      },
+      "independent_charts/64/middle": {
+        "current": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.51978272368,
+            "speed_interval": [
+              0.51977180375,
+              0.519793643611
+            ],
+            "drift_bias_interval": [
+              -9.19004208166e-06,
+              1.26498186231e-05
+            ],
+            "rest_gap": 0.0403392139841,
+            "gap_interval": [
+              0.0403380528075,
+              0.0403403752005
+            ],
+            "inertial_curvature_mass": 0.040339235352,
+            "curvature_mass_interval": [
+              0.0403380741736,
+              0.0403403965702
+            ],
+            "physical": {
+              "MeV_c2": 105.607824523,
+              "counting_interval": [
+                105.601744411,
+                105.613904986
+              ],
+              "with_one_anchor_uncertainty": [
+                105.601742112,
+                105.613907285
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.772591461425,
+            "speed_interval": [
+              0.772580541495,
+              0.772602381355
+            ],
+            "drift_bias_interval": [
+              -1.07740567837e-05,
+              1.10658038734e-05
+            ],
+            "rest_gap": 0.0403392021611,
+            "gap_interval": [
+              0.0403377877365,
+              0.040340616596
+            ],
+            "inertial_curvature_mass": 0.0403392235289,
+            "curvature_mass_interval": [
+              0.0403378091021,
+              0.0403406379661
+            ],
+            "physical": {
+              "MeV_c2": 105.607793571,
+              "counting_interval": [
+                105.601050477,
+                105.614536976
+              ],
+              "with_one_anchor_uncertainty": [
+                105.601048178,
+                105.614539275
+              ]
+            }
+          }
+        },
+        "grating": {
+          "selected": {
+            "winding": 256,
+            "speed": 0.52050026924,
+            "speed_interval": [
+              0.520203131515,
+              0.520797406964
+            ],
+            "drift_bias_interval": [
+              -0.000299110911725,
+              0.000295164536949
+            ],
+            "rest_gap": 0.0403416155998,
+            "gap_interval": [
+              0.0403100427827,
+              0.0403732177809
+            ],
+            "inertial_curvature_mass": 0.0403416369715,
+            "curvature_mass_interval": [
+              0.0403100641042,
+              0.0403732392029
+            ],
+            "physical": {
+              "MeV_c2": 105.615809974,
+              "counting_interval": [
+                105.450515842,
+                105.781363165
+              ],
+              "with_one_anchor_uncertainty": [
+                105.450513547,
+                105.781365467
+              ]
+            }
+          },
+          "held": {
+            "winding": 512,
+            "speed": 0.77289976131,
+            "speed_interval": [
+              0.772602624654,
+              0.773196897966
+            ],
+            "drift_bias_interval": [
+              -0.000277555512477,
+              0.000316717798923
+            ],
+            "rest_gap": 0.0403386162369,
+            "gap_interval": [
+              0.040300103099,
+              0.04037713702
+            ],
+            "inertial_curvature_mass": 0.0403386376039,
+            "curvature_mass_interval": [
+              0.0403001244047,
+              0.0403771584482
+            ],
+            "physical": {
+              "MeV_c2": 105.607957533,
+              "counting_interval": [
+                105.424513767,
+                105.791631914
+              ],
+              "with_one_anchor_uncertainty": [
+                105.424511472,
+                105.791634217
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "controls": {
+    "A": {
+      "free": {
+        "current": {
+          "speed": 1.0,
+          "interval": [
+            0.999989080143,
+            1.00001091986
+          ],
+          "bias_interval": [
+            -1.09198573564e-05,
+            1.09198573564e-05
+          ]
+        },
+        "grating": {
+          "speed": 1.00001469556,
+          "interval": [
+            0.999839977815,
+            1.00018941331
+          ],
+          "bias_interval": [
+            -0.000176610027773,
+            0.000172825466805
+          ]
+        }
+      },
+      "parked": {
+        "current": {
+          "speed": 0.0,
+          "interval": [
+            -1.09198577245e-05,
+            1.09198577245e-05
+          ],
+          "bias_interval": [
+            -1.09198577245e-05,
+            1.09198577245e-05
+          ]
+        },
+        "grating": {
+          "speed": 1.33216944967e-06,
+          "interval": [
+            -0.000176056595782,
+            0.000178720934681
+          ],
+          "bias_interval": [
+            -0.000169595125946,
+            0.000185182404517
+          ]
+        }
+      }
+    },
+    "B": {
+      "free": {
+        "current": {
+          "speed": 1.0,
+          "interval": [
+            0.999989080143,
+            1.00001091986
+          ],
+          "bias_interval": [
+            -1.09198573564e-05,
+            1.09198573564e-05
+          ]
+        },
+        "grating": {
+          "speed": 1.00000672535,
+          "interval": [
+            0.999832007928,
+            1.00018144277
+          ],
+          "bias_interval": [
+            -0.000175302495109,
+            0.000174132349285
+          ]
+        }
+      },
+      "parked": {
+        "current": {
+          "speed": 0.0,
+          "interval": [
+            -1.09198577282e-05,
+            1.09198577282e-05
+          ],
+          "bias_interval": [
+            -1.09198577282e-05,
+            1.09198577282e-05
+          ]
+        },
+        "grating": {
+          "speed": 3.02368791973e-06,
+          "interval": [
+            -0.000174365299441,
+            0.00018041267528
+          ],
+          "bias_interval": [
+            -0.000185798121535,
+            0.000168979853186
+          ]
+        }
+      }
+    }
+  },
+  "uncompressed_counts_sha256": "8e92254588fa5a682d7c9e4fcaee33c970db7998334baafc258fd3119c107bd8"
+}

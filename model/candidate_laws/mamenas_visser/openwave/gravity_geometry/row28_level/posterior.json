@@ -1,0 +1,96 @@
+{
+  "units": "Lambda times the squared Planck length in units of 1e-122",
+  "level202": 2.79728921168,
+  "combined": {
+    "rows": 59891,
+    "total_weight": 169444.0,
+    "mean": 2.96770360226,
+    "standard_deviation": 0.0397765841842,
+    "level202_offset_sd": -4.28428921379,
+    "rows_at_or_below": 9,
+    "weight_at_or_below": 20.0,
+    "minimum": 2.76893858034
+  },
+  "weighted_central_95": [
+    2.88997431615,
+    3.04530232966
+  ],
+  "integer_levels_inside_central_95": [],
+  "chains": [
+    {
+      "rows": 15051,
+      "total_weight": 42511.0,
+      "mean": 2.96711664277,
+      "standard_deviation": 0.0405144430506,
+      "level202_offset_sd": -4.19177503877,
+      "rows_at_or_below": 8,
+      "weight_at_or_below": 19.0,
+      "minimum": 2.76893858034
+    },
+    {
+      "rows": 15173,
+      "total_weight": 42781.0,
+      "mean": 2.96796033679,
+      "standard_deviation": 0.0396621676324,
+      "level202_offset_sd": -4.3031214706,
+      "rows_at_or_below": 0,
+      "weight_at_or_below": 0.0,
+      "minimum": 2.81166649132
+    },
+    {
+      "rows": 14880,
+      "total_weight": 41965.0,
+      "mean": 2.96784262369,
+      "standard_deviation": 0.0392619549879,
+      "level202_offset_sd": -4.34398674399,
+      "rows_at_or_below": 0,
+      "weight_at_or_below": 0.0,
+      "minimum": 2.81713856256
+    },
+    {
+      "rows": 14787,
+      "total_weight": 42187.0,
+      "mean": 2.96789643041,
+      "standard_deviation": 0.039644499868,
+      "level202_offset_sd": -4.30342719152,
+      "rows_at_or_below": 1,
+      "weight_at_or_below": 1.0,
+      "minimum": 2.77535716059
+    }
+  ],
+  "sensitivity_dropping_first_fraction_of_each_chain": {
+    "0.1": {
+      "rows": 53903,
+      "total_weight": 152285.0,
+      "mean": 2.96768021577,
+      "standard_deviation": 0.0397247833594,
+      "level202_offset_sd": -4.28928718244,
+      "rows_at_or_below": 0,
+      "weight_at_or_below": 0.0,
+      "minimum": 2.80215829246
+    },
+    "0.25": {
+      "rows": 44920,
+      "total_weight": 127248.0,
+      "mean": 2.96769247083,
+      "standard_deviation": 0.039779748294,
+      "level202_offset_sd": -4.28366861164,
+      "rows_at_or_below": 0,
+      "weight_at_or_below": 0.0,
+      "minimum": 2.81086073718
+    }
+  },
+  "columns_sha256": "11cc357085d992a91aa2b755e24295561ec211da3c9ec5695541d6540ef64623",
+  "source": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya",
+  "source_dataset": {
+    "slug": "lcdm",
+    "model": "base",
+    "directory": "desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing",
+    "sha256": [
+      "00f3766f7a7b6370d21323886cd72869087b2b1346a04d729c8f3bc9e65ef698",
+      "33b154eebdf4e9dca3b8f02ed2680120879d35c10b32fef42261a490104e1dc1",
+      "d4717e7e5a13de851c86f24c87213faccef2b5f8747900274ab509d9dfa40aa2",
+      "c827cd767a4864ca28aa15c902bda32004e803050d4be330e25aefddd78b5c36"
+    ]
+  }
+}

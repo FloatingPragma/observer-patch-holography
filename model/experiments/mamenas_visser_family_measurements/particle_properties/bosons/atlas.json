@@ -1,0 +1,111 @@
+{
+  "photon": {
+    "charge": "The routed reference vertex gives \u0394Q=0 and neutral/charged left-probe amplitudes +0.0000/-0.1555 (\u00b10.00095 per quadrature). The electromagnetic reference is supplied.",
+    "spin": "Both helicity assignments have m = \u00b11 modulo 5 on the installed vector polarimeter. Reversing momentum reverses both signs. The native local positive-circular seam tag distributes 75.4% and 1.7% into m=\u22121 and +1 about port 0, with remaining weight is axial.",
+    "colour": "The supplied weak fields preserve the colour-reference slots. Native colour-singlet attachment is open.",
+    "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined.",
+    "remaining": "Identify the same native propagating transverse pole, emission/absorption and a charge reference that responds to its source."
+  },
+  "W": {
+    "charge": "On a supplied weak doublet, the independently measured W+ and W\u2212 absorption matrices have only steps +1 and \u22121. Both vanish on the charged singlet.",
+    "spin": "Both helicity assignments have m = \u00b11 modulo 5 on the installed vector polarimeter. Reversing momentum reverses both signs. The previous field enrolled two polarizations. A separately added m=0 control carries the same transverse pole.",
+    "colour": "The supplied weak fields preserve the colour-reference slots. Native colour-singlet attachment is open.",
+    "mass": "The two routed gaps agree at about 0.43828 rad/tick. Their size depends on the supplied mass form.",
+    "remaining": "Measure charged-current conversion at the same pole on independently tagged native donor and daughter, together with its longitudinal member.",
+    "components": [
+      {
+        "label": "W+",
+        "charge": "Reference doublet +1 charge step with signed absorption 0.30494.",
+        "spin": "Attached \u00b11 modulo 5 with opposite momentum signs. A native massive spin triplet remains open.",
+        "colour": "The supplied weak fields preserve the colour-reference slots. Native colour-singlet attachment is open.",
+        "mass": "Routed rest gap 0.43829/0.43826 rad/tick. The single-endpoint Z calibration gives 85.192 GeV."
+      },
+      {
+        "label": "W-",
+        "charge": "Reference doublet \u22121 charge step with signed absorption 0.30496.",
+        "spin": "Attached \u00b11 modulo 5 with opposite momentum signs. A native massive spin triplet remains open.",
+        "colour": "The supplied weak fields preserve the colour-reference slots. Native colour-singlet attachment is open.",
+        "mass": "Routed rest gap 0.43828/0.43826 rad/tick. The single-endpoint Z calibration gives 85.192 GeV."
+      }
+    ]
+  },
+  "Z": {
+    "charge": "Reference current \u0394Q=0. Routed signed amplitudes are +0.2323 on neutral-L, -0.1741 on charged-L and +0.0597 on charged-R, each \u00b10.00095.",
+    "spin": "Both helicity assignments have m = \u00b11 modulo 5 on the installed vector polarimeter. Reversing momentum reverses both signs. Reattaching m=2 or m=0 to the same field leaves its pole and site probability unchanged.",
+    "colour": "The supplied weak fields preserve the colour-reference slots. Native colour-singlet attachment is open.",
+    "mass": "Routed rest gap 0.46912/0.46912 rad/tick. The imposed Z standard is 91.1879 \u00b1 0.0020 GeV.",
+    "remaining": "Establish this neutral-current pattern on native matter and a native longitudinal polarization on the same standard."
+  },
+  "gluon": {
+    "charge": "All eight routed absorption matrices give \u0394Q=0 on the supplied electrically neutral reference triplet. Its common charge is an input.",
+    "spin": "Both helicity assignments have m = \u00b11 modulo 5 on the installed vector polarimeter. Reversing momentum reverses both signs. Native local two-triplet labels have different geometric angular content for the same colour name.",
+    "colour": "All eight traceless currents on the supplied triplet are independent (smallest singular value above 0.341). The g1/g4 commutator is nonzero along g7. The native rotation retains a 3 and a 5.",
+    "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined.",
+    "remaining": "Resolve a native current joining the real 3+5 split, then follow its non-Abelian vertex into a colour-singlet receiver.",
+    "components": [
+      {
+        "label": "g1",
+        "charge": "\u0394Q=0 in the supplied equally charged colour triplet.",
+        "spin": "Native local tag measured 72.36% in |m|=2 about port 0. The separately attached transverse field gave \u00b11 modulo 5.",
+        "colour": "Supplied triplet real r\u2194g with representative signed quadrature +0.2476. Native proper-rotation filter returned the symmetric traceless 5 on every trial.",
+        "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined."
+      },
+      {
+        "label": "g2",
+        "charge": "\u0394Q=0 in the supplied equally charged colour triplet.",
+        "spin": "Native local tag measured 0.00% in |m|=2 about port 0. The separately attached transverse field gave \u00b11 modulo 5.",
+        "colour": "Supplied triplet imaginary r\u2194g with representative signed quadrature -0.2473. Native proper-rotation filter returned the antisymmetric 3 on every trial.",
+        "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined."
+      },
+      {
+        "label": "g3",
+        "charge": "\u0394Q=0 in the supplied equally charged colour triplet.",
+        "spin": "Native local tag measured 74.27% in |m|=2 about port 0. The separately attached transverse field gave \u00b11 modulo 5.",
+        "colour": "Supplied triplet opposed r/g diagonal with representative signed quadrature +0.2476. Native proper-rotation filter returned the symmetric traceless 5 on every trial.",
+        "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined."
+      },
+      {
+        "label": "g4",
+        "charge": "\u0394Q=0 in the supplied equally charged colour triplet.",
+        "spin": "Native local tag measured 27.64% in |m|=2 about port 0. The separately attached transverse field gave \u00b11 modulo 5.",
+        "colour": "Supplied triplet real r\u2194b with representative signed quadrature +0.2474. Native proper-rotation filter returned the symmetric traceless 5 on every trial.",
+        "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined."
+      },
+      {
+        "label": "g5",
+        "charge": "\u0394Q=0 in the supplied equally charged colour triplet.",
+        "spin": "Native local tag measured 0.00% in |m|=2 about port 0. The separately attached transverse field gave \u00b11 modulo 5.",
+        "colour": "Supplied triplet imaginary r\u2194b with representative signed quadrature -0.2473. Native proper-rotation filter returned the antisymmetric 3 on every trial.",
+        "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined."
+      },
+      {
+        "label": "g6",
+        "charge": "\u0394Q=0 in the supplied equally charged colour triplet.",
+        "spin": "Native local tag measured 20.00% in |m|=2 about port 0. The separately attached transverse field gave \u00b11 modulo 5.",
+        "colour": "Supplied triplet real g\u2194b with representative signed quadrature +0.2474. Native proper-rotation filter returned the symmetric traceless 5 on every trial.",
+        "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined."
+      },
+      {
+        "label": "g7",
+        "charge": "\u0394Q=0 in the supplied equally charged colour triplet.",
+        "spin": "Native local tag measured 0.00% in |m|=2 about port 0. The separately attached transverse field gave \u00b11 modulo 5.",
+        "colour": "Supplied triplet imaginary g\u2194b with representative signed quadrature -0.2473. Native proper-rotation filter returned the antisymmetric 3 on every trial.",
+        "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined."
+      },
+      {
+        "label": "g8",
+        "charge": "\u0394Q=0 in the supplied equally charged colour triplet.",
+        "spin": "Native local tag measured 5.72% in |m|=2 about port 0. The separately attached transverse field gave \u00b11 modulo 5.",
+        "colour": "Supplied triplet r/g versus b diagonal with representative signed quadrature -0.2848. Native proper-rotation filter returned the symmetric traceless 5 on every trial.",
+        "mass": "Routed branch below 0.000108 rad/tick at rest, or 0.02094 GeV with the physical Z anchor. Native mass undetermined."
+      }
+    ]
+  },
+  "H": {
+    "charge": "The native mismatch is invariant under simultaneous unitary rotations of both endpoints, including the supplied diagonal charge plate. This scalar effect and the gap-bearing Interval Echo packet are different preparations. Their shared electric-charge assignment remains open.",
+    "spin": "The protected order +1 scalar returned the trivial representation of all 24 proper cubic rotations at rest on all 33,554,432 trials per lab. In motion it had m=0 under a quarter-turn about its momentum. A circular control had m=+1. The native mismatch itself is a rotation scalar.",
+    "colour": "A common complex colour plate preserves the measured scalar mismatch. The group representation of the emitted gap-bearing excitation needs a colour-coupled source.",
+    "mass": "Native M\u2013V scalar records are constant or ring at 0.44962/0.44947 and 0.89930/0.89878 rad/tick at identical effort. These are local transitions without a native rest-mass determination. A separate supplied Interval Echo order +1 propagates at a rest frequency of 3.14308/3.14491 per chart time. Assigning 125.13 GeV calibrates that mode.",
+    "remaining": "Measure one propagating radial scalar, its neutral charge and colour response, and its modulation of W and Z vertices on their same source and clock."
+  }
+}

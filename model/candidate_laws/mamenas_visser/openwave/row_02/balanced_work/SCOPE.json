@@ -1,0 +1,47 @@
+{
+  "study": "balanced_work",
+  "candidate": "Mamenas–Visser, six-level zero quadrupole register",
+  "source_pin": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "implementation_git_blob": "431b490713c40f873d7d3041a211ae3030c5b2e7",
+  "experiment": "Retrospective observer measurements, two new simulated laboratories; no sealed seeds or public preregistration.",
+  "date": "2026-11-29",
+  "preparation": "Four actual level-13 unfiltered returns. Two occupied replica donors and a common cold optical receiver with eight-histories-per-contact native feedback.",
+  "headline": "python3 -I -B headline.py",
+  "full_replay": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_02.balanced_work.measure",
+  "reported_cells": {
+    "OW-02": {
+      "local_grade": "partial",
+      "filing": "HOLD",
+      "scope": "Partial. Mean drive work on the chosen three-rung material dials is accounted for. This angular dial gives one expected rung for every real and tracial input. A source-specific localized rest energy and independent prediction remain open."
+    },
+    "OW-03": {
+      "local_grade": "partial",
+      "filing": "HOLD",
+      "scope": "Partial. The same dial mean coexists with a rotating hand and a tracial null. A constant per occupied source cancels from every stopped turn-work operator. The absolute mass side of the rest-clock relation remains open."
+    }
+  },
+  "newly_closed": "The two preturn material work readings quantitatively account for the earlier endpoint material energy gain in the full 192 investigated settings. The fixed-posting finite sharp meter reads opposite work on independently calibrated stocks and measurably changes the live output.",
+  "remaining": "Independent total energy and cost of producing the actual resting excitation, including preparation resources and source-specific reference, and equality to its clock frequency.",
+  "prior_input_sha256": {
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/__main__.py": "26011c419f7e7bad054fa4d3faddccc36a3d3238165f37bce636348e61c17068",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/capacity.py": "fb2498005f84f68717bf99fc5d721252d61a0657a8d89d0cc12714a55536735a",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/capacity.json": "b3005044bc795abb304c6e3e87ddcd2537194f3a4e6252fdfe34d8c7668db824",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/capacity-counts.json.gz": "d60b9fc920d1a6720ab04a86aa6f87a08e7b521f6fe918185162109a5b494e52",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/instrument.py": "7eb5037ecbf16bca28b92780bb6605429ab753e4b45bc2523472b87cee4aca73",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/flight.py": "c37f3759c4338c853ad98c9825b10029815d64dbdb8a51a1633010b3f77536f0",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/optics.py": "96401f568dcea2efa3de91e634828aa4559795fe734aaf16ee7a5a148db3e58a",
+    "model/experiments/mamenas_visser_family_measurements/rest_mass/__main__.py": "60912ab6d65cee6e453f0eaa099b50ece3da7031e88eea24c5b67630cfe1d898",
+    "model/experiments/mamenas_visser_family_measurements/nucleons/sphere.py": "d15b12856f834ef7a46db148412e0a085f3c421c5b03b65b5764bdb530a03810",
+    "model/experiments/mamenas_visser_family_measurements/nucleons/archive_cell.json": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/results.json": "219bfc0bdb41fcf33e4b05c231b87b68049db8dd6e253feee771378d4a106845",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/scans.json.gz": "73d50be5e61684f8660f30d7e1e265270fc7f99ce9221a9d5feb7f3f2f17287e",
+    "model/experiments/mamenas_visser_family_measurements/rest_mass/results.json": "8c3847a614c6e7280f57ca41553880ffbe2c9237e6a8fecd30403e2db721111f"
+  },
+  "compact_inputs_sha256": {
+    "headline.py": "0c3dfbdc4802689f21e0da36fee996e988c9f8e305e3b814e9bcb25a63e7c3cb",
+    "records.json.gz": "c15a3a3bc03c218311643d0a1c3ec3a3aeca104bcf86e3941833b268df868274",
+    "results.json": "be62df5af1de275ff5ddf690c6a4fb07f49ec098859e9adfcb0059813c1e7bdc"
+  }
+}

@@ -1,0 +1,2961 @@
+{
+  "schema": "mv.ow05.face_current.v1",
+  "seeded_draws_from_born_laws": true,
+  "shots": 16777216,
+  "station_seeds": [
+    750541,
+    750583
+  ],
+  "alpha": 0.01,
+  "family_bound": 4096,
+  "source_tag": 1,
+  "tag_acceptance": 0.9999978350292427,
+  "clock_offers": [
+    163,
+    131
+  ],
+  "source_face": [
+    0,
+    5,
+    1
+  ],
+  "receiver_face": [
+    2,
+    4,
+    11
+  ],
+  "schedules": {
+    "launch": [],
+    "source_1": [
+      [
+        0,
+        5
+      ]
+    ],
+    "source_3": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "source_6": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "boundary_1": [
+      [
+        0,
+        11
+      ]
+    ],
+    "boundary_2": [
+      [
+        0,
+        11
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "boundary_then_source": [
+      [
+        0,
+        11
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "boundary_then_receiver": [
+      [
+        0,
+        11
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        2,
+        4
+      ]
+    ]
+  },
+  "launch_and_cyclic_outcomes": [
+    0,
+    1,
+    -1
+  ],
+  "raw_encoding": "key arm/schedule/station/meter. One source refusal then row-major [launch hand, sign word (+ before -), source outcome, far hand]. Meter 0 cycle, meter 1 strict launch return / miss.",
+  "uncompressed_counts_sha256": "e48b48be85ee563e65c09f0cdd36c6cee6e5c81cf0958ddf24bb147c1d829a27",
+  "runs": {
+    "native/launch": {
+      "calculated": [
+        {
+          "source_current": -0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 1.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": -1.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206761,
+              "receiver_current": 0.002206761,
+              "strict_source_return": 0.002207295,
+              "receiver_current_on_return": 0.002207295
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 1.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206707,
+              "receiver_current": 0.002206707,
+              "strict_source_return": 0.002206265,
+              "receiver_current_on_return": 0.002206265
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -1.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206615,
+              "receiver_current": 0.002206615,
+              "strict_source_return": 0.002206523,
+              "receiver_current_on_return": 0.002206523
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206573,
+              "receiver_current": 0.002206573,
+              "strict_source_return": 0.002207545,
+              "receiver_current_on_return": 0.002207545
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 1.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207137,
+              "receiver_current": 0.002207137,
+              "strict_source_return": 0.002206468,
+              "receiver_current_on_return": 0.002206468
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -1.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206374,
+              "receiver_current": 0.002206374,
+              "strict_source_return": 0.002206074,
+              "receiver_current_on_return": 0.002206074
+            }
+          }
+        ]
+      ]
+    },
+    "native/source_1": {
+      "calculated": [
+        {
+          "source_current": -0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.490657245,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.490657245,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206897,
+              "receiver_current": 0.002206897,
+              "strict_source_return": 0.002206846,
+              "receiver_current_on_return": 0.002206846
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -9.695e-05,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.490725994,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207069,
+              "receiver_current": 0.002207069,
+              "strict_source_return": 0.002206405,
+              "receiver_current_on_return": 0.003149675
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000295247,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.490841247,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206118,
+              "receiver_current": 0.002206118,
+              "strict_source_return": 0.002206831,
+              "receiver_current_on_return": 0.003149914
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206727,
+              "receiver_current": 0.002206727,
+              "strict_source_return": 0.002206257,
+              "receiver_current_on_return": 0.002206257
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.000714596,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.490486546,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206501,
+              "receiver_current": 0.002206501,
+              "strict_source_return": 0.002207493,
+              "receiver_current_on_return": 0.003151997
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000361795,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.490517366,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206857,
+              "receiver_current": 0.002206857,
+              "strict_source_return": 0.002206333,
+              "receiver_current_on_return": 0.003150242
+            }
+          }
+        ]
+      ]
+    },
+    "native/source_3": {
+      "calculated": [
+        {
+          "source_current": -0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.439834324,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.439834324,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207035,
+              "receiver_current": 0.002207035,
+              "strict_source_return": 0.002206975,
+              "receiver_current_on_return": 0.002206975
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.00026694,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.44017689,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206572,
+              "receiver_current": 0.002206572,
+              "strict_source_return": 0.002206066,
+              "receiver_current_on_return": 0.003325102
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000659159,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.44015493,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206478,
+              "receiver_current": 0.002206478,
+              "strict_source_return": 0.002207041,
+              "receiver_current_on_return": 0.003326655
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206964,
+              "receiver_current": 0.002206964,
+              "strict_source_return": 0.002206578,
+              "receiver_current_on_return": 0.002206578
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.000102992,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.439999907,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206642,
+              "receiver_current": 0.002206642,
+              "strict_source_return": 0.002207022,
+              "receiver_current_on_return": 0.003327212
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000613212,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.439867181,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206478,
+              "receiver_current": 0.002206478,
+              "strict_source_return": 0.002206483,
+              "receiver_current_on_return": 0.0033269
+            }
+          }
+        ]
+      ]
+    },
+    "native/source_6": {
+      "calculated": [
+        {
+          "source_current": -0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.372511763,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.372511763,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206791,
+              "receiver_current": 0.002206791,
+              "strict_source_return": 0.002206815,
+              "receiver_current_on_return": 0.002206815
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -1.788e-05,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.372574964,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206616,
+              "receiver_current": 0.002206616,
+              "strict_source_return": 0.002206939,
+              "receiver_current_on_return": 0.003615626
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000247296,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.372585847,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206678,
+              "receiver_current": 0.002206678,
+              "strict_source_return": 0.002206329,
+              "receiver_current_on_return": 0.003614573
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206832,
+              "receiver_current": 0.002206832,
+              "strict_source_return": 0.002206466,
+              "receiver_current_on_return": 0.002206466
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.00035189,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.372469176,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206642,
+              "receiver_current": 0.002206642,
+              "strict_source_return": 0.002206908,
+              "receiver_current_on_return": 0.003616089
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.000232977,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.37239549,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.00220661,
+              "receiver_current": 0.00220661,
+              "strict_source_return": 0.00220671,
+              "receiver_current_on_return": 0.003616121
+            }
+          }
+        ]
+      ]
+    },
+    "native/boundary_1": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.72181698,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.666666667,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.72181698,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": -0.666666667,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.72181698,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -5.3258e-05,
+              "receiver_current": -6.4517e-05,
+              "strict_source_return": 0.721932688,
+              "receiver_current_on_return": -3.716e-06
+            },
+            "radii": {
+              "source_current": 0.002206095,
+              "receiver_current": 0.002206095,
+              "strict_source_return": 0.002206898,
+              "receiver_current_on_return": 0.002597371
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.666323791,
+              "receiver_current": -0.000112841,
+              "strict_source_return": 0.721684602,
+              "receiver_current_on_return": -5.7709e-05
+            },
+            "radii": {
+              "source_current": 0.002206788,
+              "receiver_current": 0.002206788,
+              "strict_source_return": 0.002206277,
+              "receiver_current_on_return": 0.002597086
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.66680227,
+              "receiver_current": -7.299e-05,
+              "strict_source_return": 0.721731272,
+              "receiver_current_on_return": -4.857e-05
+            },
+            "radii": {
+              "source_current": 0.002207202,
+              "receiver_current": 0.002207202,
+              "strict_source_return": 0.002206908,
+              "receiver_current_on_return": 0.002597745
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -6.6693e-05,
+              "receiver_current": -4.2197e-05,
+              "strict_source_return": 0.722034018,
+              "receiver_current_on_return": 2.0069e-05
+            },
+            "radii": {
+              "source_current": 0.002206616,
+              "receiver_current": 0.002206616,
+              "strict_source_return": 0.002207171,
+              "receiver_current_on_return": 0.00259751
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.666610582,
+              "receiver_current": 1.79e-07,
+              "strict_source_return": 0.721761291,
+              "receiver_current_on_return": 8.176e-06
+            },
+            "radii": {
+              "source_current": 0.002206625,
+              "receiver_current": 0.002206625,
+              "strict_source_return": 0.002206712,
+              "receiver_current_on_return": 0.00259746
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.666605265,
+              "receiver_current": 0.000136812,
+              "strict_source_return": 0.72175646,
+              "receiver_current_on_return": -9.163e-06
+            },
+            "radii": {
+              "source_current": 0.002206845,
+              "receiver_current": 0.002206845,
+              "strict_source_return": 0.002206202,
+              "receiver_current_on_return": 0.002596869
+            }
+          }
+        ]
+      ]
+    },
+    "native/boundary_2": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.498678909,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.416666667,
+          "receiver_current": -0.083333333,
+          "strict_source_return": 0.498678909,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": -0.416666667,
+          "receiver_current": 0.083333333,
+          "strict_source_return": 0.498678909,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.00014586,
+              "receiver_current": 0.000242563,
+              "strict_source_return": 0.498844478,
+              "receiver_current_on_return": -5.9519e-05
+            },
+            "radii": {
+              "source_current": 0.002206296,
+              "receiver_current": 0.002206296,
+              "strict_source_return": 0.002206974,
+              "receiver_current_on_return": 0.003124745
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.416689317,
+              "receiver_current": -0.08320697,
+              "strict_source_return": 0.498435196,
+              "receiver_current_on_return": -8.6429e-05
+            },
+            "radii": {
+              "source_current": 0.002206704,
+              "receiver_current": 0.002206704,
+              "strict_source_return": 0.002206316,
+              "receiver_current_on_return": 0.003125096
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.416782102,
+              "receiver_current": 0.083304474,
+              "strict_source_return": 0.498565422,
+              "receiver_current_on_return": -9.039e-05
+            },
+            "radii": {
+              "source_current": 0.002207084,
+              "receiver_current": 0.002207084,
+              "strict_source_return": 0.002206794,
+              "receiver_current_on_return": 0.003125365
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.000283207,
+              "receiver_current": 2.5567e-05,
+              "strict_source_return": 0.498663738,
+              "receiver_current_on_return": 0.000104734
+            },
+            "radii": {
+              "source_current": 0.002206557,
+              "receiver_current": 0.002206557,
+              "strict_source_return": 0.002206976,
+              "receiver_current_on_return": 0.003125314
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.416432507,
+              "receiver_current": -0.08305094,
+              "strict_source_return": 0.498754038,
+              "receiver_current_on_return": 8.243e-06
+            },
+            "radii": {
+              "source_current": 0.002206988,
+              "receiver_current": 0.002206988,
+              "strict_source_return": 0.002206284,
+              "receiver_current_on_return": 0.003124052
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.416695928,
+              "receiver_current": 0.083308541,
+              "strict_source_return": 0.498777482,
+              "receiver_current_on_return": -0.000110074
+            },
+            "radii": {
+              "source_current": 0.002206536,
+              "receiver_current": 0.002206536,
+              "strict_source_return": 0.002206824,
+              "receiver_current_on_return": 0.003124743
+            }
+          }
+        ]
+      ]
+    },
+    "native/boundary_then_source": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.498678909,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.083333333,
+          "strict_source_return": 0.286484217,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.083333333,
+          "strict_source_return": 0.286484217,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 6.438e-06,
+              "receiver_current": -0.00038269,
+              "strict_source_return": 0.498546228,
+              "receiver_current_on_return": -6.673e-05
+            },
+            "radii": {
+              "source_current": 0.002206775,
+              "receiver_current": 0.002206775,
+              "strict_source_return": 0.002206975,
+              "receiver_current_on_return": 0.003125681
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -9.4775e-05,
+              "receiver_current": -0.083551927,
+              "strict_source_return": 0.286593621,
+              "receiver_current_on_return": 0.000229494
+            },
+            "radii": {
+              "source_current": 0.002206735,
+              "receiver_current": 0.002206735,
+              "strict_source_return": 0.002206154,
+              "receiver_current_on_return": 0.004120999
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000452351,
+              "receiver_current": 0.082728366,
+              "strict_source_return": 0.286164161,
+              "receiver_current_on_return": 0.000104377
+            },
+            "radii": {
+              "source_current": 0.002206574,
+              "receiver_current": 0.002206574,
+              "strict_source_return": 0.002206955,
+              "receiver_current_on_return": 0.004125588
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 9.456e-05,
+              "receiver_current": 6.9892e-05,
+              "strict_source_return": 0.498515118,
+              "receiver_current_on_return": -1.4351e-05
+            },
+            "radii": {
+              "source_current": 0.002206307,
+              "receiver_current": 0.002206307,
+              "strict_source_return": 0.002206966,
+              "receiver_current_on_return": 0.003125767
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 9.9285e-05,
+              "receiver_current": -0.083527237,
+              "strict_source_return": 0.286294721,
+              "receiver_current_on_return": -9.5566e-05
+            },
+            "radii": {
+              "source_current": 0.002207175,
+              "receiver_current": 0.002207175,
+              "strict_source_return": 0.002206751,
+              "receiver_current_on_return": 0.004124266
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000197931,
+              "receiver_current": 0.083210543,
+              "strict_source_return": 0.286304938,
+              "receiver_current_on_return": 0.000228521
+            },
+            "radii": {
+              "source_current": 0.002206602,
+              "receiver_current": 0.002206602,
+              "strict_source_return": 0.002206367,
+              "receiver_current_on_return": 0.004123475
+            }
+          }
+        ]
+      ]
+    },
+    "native/boundary_then_receiver": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.498678909,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.416666667,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.498678909,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": -0.416666667,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.498678909,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -6.1317e-05,
+              "receiver_current": 9.6534e-05,
+              "strict_source_return": 0.498687629,
+              "receiver_current_on_return": -8.0703e-05
+            },
+            "radii": {
+              "source_current": 0.0022064,
+              "receiver_current": 0.0022064,
+              "strict_source_return": 0.00220704,
+              "receiver_current_on_return": 0.00312533
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.416607839,
+              "receiver_current": -0.00040957,
+              "strict_source_return": 0.498409025,
+              "receiver_current_on_return": 9.6453e-05
+            },
+            "radii": {
+              "source_current": 0.002206925,
+              "receiver_current": 0.002206925,
+              "strict_source_return": 0.002206057,
+              "receiver_current_on_return": 0.003124811
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.416559625,
+              "receiver_current": 9.9069e-05,
+              "strict_source_return": 0.49872543,
+              "receiver_current_on_return": -4.304e-06
+            },
+            "radii": {
+              "source_current": 0.002206758,
+              "receiver_current": 0.002206758,
+              "strict_source_return": 0.002206988,
+              "receiver_current_on_return": 0.003125138
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.000103012,
+              "receiver_current": -9.4964e-05,
+              "strict_source_return": 0.4987108,
+              "receiver_current_on_return": -6.9925e-05
+            },
+            "radii": {
+              "source_current": 0.002206855,
+              "receiver_current": 0.002206855,
+              "strict_source_return": 0.002206803,
+              "receiver_current_on_return": 0.003124923
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.416323531,
+              "receiver_current": -0.000404699,
+              "strict_source_return": 0.498963508,
+              "receiver_current_on_return": 0.000106114
+            },
+            "radii": {
+              "source_current": 0.002206808,
+              "receiver_current": 0.002206808,
+              "strict_source_return": 0.00220707,
+              "receiver_current_on_return": 0.003124509
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.41718276,
+              "receiver_current": -0.000122278,
+              "strict_source_return": 0.498866187,
+              "receiver_current_on_return": 5.5176e-05
+            },
+            "radii": {
+              "source_current": 0.002206419,
+              "receiver_current": 0.002206419,
+              "strict_source_return": 0.002206213,
+              "receiver_current_on_return": 0.0031236
+            }
+          }
+        ]
+      ]
+    },
+    "weak/launch": {
+      "calculated": [
+        {
+          "source_current": -0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 1.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": -1.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 1.0,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207014,
+              "receiver_current": 0.002207014,
+              "strict_source_return": 0.002207552,
+              "receiver_current_on_return": 0.002207552
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 1.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206207,
+              "receiver_current": 0.002206207,
+              "strict_source_return": 0.002205992,
+              "receiver_current_on_return": 0.002205992
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -1.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206863,
+              "receiver_current": 0.002206863,
+              "strict_source_return": 0.002206542,
+              "receiver_current_on_return": 0.002206542
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207153,
+              "receiver_current": 0.002207153,
+              "strict_source_return": 0.002206724,
+              "receiver_current_on_return": 0.002206724
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 1.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206229,
+              "receiver_current": 0.002206229,
+              "strict_source_return": 0.002206431,
+              "receiver_current_on_return": 0.002206431
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -1.0,
+              "receiver_current": 0.0,
+              "strict_source_return": 1.0,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206703,
+              "receiver_current": 0.002206703,
+              "strict_source_return": 0.002206931,
+              "receiver_current_on_return": 0.002206931
+            }
+          }
+        ]
+      ]
+    },
+    "weak/source_1": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.927613734,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.743459273,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.843985753,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": -0.743459273,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.843985753,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 9.8723e-05,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.927717561,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206886,
+              "receiver_current": 0.002206886,
+              "strict_source_return": 0.002206782,
+              "receiver_current_on_return": 0.002291139
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.743686321,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.844268073,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206322,
+              "receiver_current": 0.002206322,
+              "strict_source_return": 0.002206476,
+              "receiver_current_on_return": 0.002401369
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.74381809,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.843904419,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206876,
+              "receiver_current": 0.002206876,
+              "strict_source_return": 0.002206829,
+              "receiver_current_on_return": 0.002402271
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 4.65e-06,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.927470072,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206964,
+              "receiver_current": 0.002206964,
+              "strict_source_return": 0.002206798,
+              "receiver_current_on_return": 0.002291462
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.743901656,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.843929876,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206536,
+              "receiver_current": 0.002206536,
+              "strict_source_return": 0.002206695,
+              "receiver_current_on_return": 0.00240209
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.743846857,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.844286912,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206584,
+              "receiver_current": 0.002206584,
+              "strict_source_return": 0.002206591,
+              "receiver_current_on_return": 0.002401468
+            }
+          }
+        ]
+      ]
+    },
+    "weak/source_3": {
+      "calculated": [
+        {
+          "source_current": 0.000596179,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.733605723,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.484837023,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.607336399,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": -0.476048249,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.603093159,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.000714944,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.733638904,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002205659,
+              "receiver_current": 0.002205659,
+              "strict_source_return": 0.002206094,
+              "receiver_current_on_return": 0.002575626
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.484712931,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.607405093,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207196,
+              "receiver_current": 0.002207196,
+              "strict_source_return": 0.002206929,
+              "receiver_current_on_return": 0.002831712
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.476080954,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.603526351,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207233,
+              "receiver_current": 0.002207233,
+              "strict_source_return": 0.002207061,
+              "receiver_current_on_return": 0.002840967
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0004843,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.733488433,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207672,
+              "receiver_current": 0.002207672,
+              "strict_source_return": 0.002206156,
+              "receiver_current_on_return": 0.002575963
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.485149764,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.60720323,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206135,
+              "receiver_current": 0.002206135,
+              "strict_source_return": 0.002206889,
+              "receiver_current_on_return": 0.002832132
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.475624028,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.603048698,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206278,
+              "receiver_current": 0.002206278,
+              "strict_source_return": 0.002207039,
+              "receiver_current_on_return": 0.002842064
+            }
+          }
+        ]
+      ]
+    },
+    "weak/source_6": {
+      "calculated": [
+        {
+          "source_current": -0.001177206,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.507179174,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.236347868,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.383015324,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": -0.206568349,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.373622262,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.001110387,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.506815651,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206822,
+              "receiver_current": 0.002206822,
+              "strict_source_return": 0.002207283,
+              "receiver_current_on_return": 0.003100508
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.235892487,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.382941186,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206838,
+              "receiver_current": 0.002206838,
+              "strict_source_return": 0.002206198,
+              "receiver_current_on_return": 0.003565154
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.206961883,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.373690223,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206422,
+              "receiver_current": 0.002206422,
+              "strict_source_return": 0.002206606,
+              "receiver_current_on_return": 0.003609682
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.000663352,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.507217611,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206316,
+              "receiver_current": 0.002206316,
+              "strict_source_return": 0.002206509,
+              "receiver_current_on_return": 0.003098194
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.236336223,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.382907351,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206802,
+              "receiver_current": 0.002206802,
+              "strict_source_return": 0.002206917,
+              "receiver_current_on_return": 0.003566474
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.206207849,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.373694474,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206966,
+              "receiver_current": 0.002206966,
+              "strict_source_return": 0.002206659,
+              "receiver_current_on_return": 0.003609748
+            }
+          }
+        ]
+      ]
+    },
+    "weak/boundary_1": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.840042825,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.805390172,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.840042825,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": -0.805390172,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.840042825,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -2.736e-05,
+              "receiver_current": -0.000110693,
+              "strict_source_return": 0.840094679,
+              "receiver_current_on_return": -0.000266437
+            },
+            "radii": {
+              "source_current": 0.002206768,
+              "receiver_current": 0.002206768,
+              "strict_source_return": 0.002207364,
+              "receiver_current_on_return": 0.002408296
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.805420489,
+              "receiver_current": -0.000185055,
+              "strict_source_return": 0.839788085,
+              "receiver_current_on_return": 4.896e-06
+            },
+            "radii": {
+              "source_current": 0.002206589,
+              "receiver_current": 0.002206589,
+              "strict_source_return": 0.002206501,
+              "receiver_current_on_return": 0.002407794
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.805133507,
+              "receiver_current": -2.0743e-05,
+              "strict_source_return": 0.840130628,
+              "receiver_current_on_return": -7.042e-05
+            },
+            "radii": {
+              "source_current": 0.002206725,
+              "receiver_current": 0.002206725,
+              "strict_source_return": 0.00220622,
+              "receiver_current_on_return": 0.002406996
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.000140014,
+              "receiver_current": -0.000130179,
+              "strict_source_return": 0.840223408,
+              "receiver_current_on_return": 0.000200142
+            },
+            "radii": {
+              "source_current": 0.002206712,
+              "receiver_current": 0.002206712,
+              "strict_source_return": 0.00220721,
+              "receiver_current_on_return": 0.002407944
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.805326766,
+              "receiver_current": 9.2056e-05,
+              "strict_source_return": 0.839821446,
+              "receiver_current_on_return": -9.6362e-05
+            },
+            "radii": {
+              "source_current": 0.002206294,
+              "receiver_current": 0.002206294,
+              "strict_source_return": 0.002205664,
+              "receiver_current_on_return": 0.002406832
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.80565436,
+              "receiver_current": -0.00022771,
+              "strict_source_return": 0.839826326,
+              "receiver_current_on_return": -2.13e-06
+            },
+            "radii": {
+              "source_current": 0.002207079,
+              "receiver_current": 0.002207079,
+              "strict_source_return": 0.002207212,
+              "receiver_current_on_return": 0.002408515
+            }
+          }
+        ]
+      ]
+    },
+    "weak/boundary_2": {
+      "calculated": [
+        {
+          "source_current": 0.011862456,
+          "receiver_current": -0.002407445,
+          "strict_source_return": 0.670945319,
+          "receiver_current_on_return": -0.001082908
+        },
+        {
+          "source_current": 0.648425005,
+          "receiver_current": -0.004293561,
+          "strict_source_return": 0.701159637,
+          "receiver_current_on_return": -0.004808221
+        },
+        {
+          "source_current": -0.603696814,
+          "receiver_current": 0.003387,
+          "strict_source_return": 0.670028006,
+          "receiver_current_on_return": 0.002045698
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.01180298,
+              "receiver_current": -0.002340946,
+              "strict_source_return": 0.671254747,
+              "receiver_current_on_return": -0.00100512
+            },
+            "radii": {
+              "source_current": 0.00220758,
+              "receiver_current": 0.00220758,
+              "strict_source_return": 0.002206151,
+              "receiver_current_on_return": 0.002692722
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.64819347,
+              "receiver_current": -0.004248579,
+              "strict_source_return": 0.701078941,
+              "receiver_current_on_return": -0.005139177
+            },
+            "radii": {
+              "source_current": 0.002205383,
+              "receiver_current": 0.002205383,
+              "strict_source_return": 0.002206761,
+              "receiver_current_on_return": 0.002635554
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.603869325,
+              "receiver_current": 0.003560321,
+              "strict_source_return": 0.67008731,
+              "receiver_current_on_return": 0.001953133
+            },
+            "radii": {
+              "source_current": 0.002207122,
+              "receiver_current": 0.002207122,
+              "strict_source_return": 0.002207171,
+              "receiver_current_on_return": 0.002696312
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.01191616,
+              "receiver_current": -0.002444927,
+              "strict_source_return": 0.670911646,
+              "receiver_current_on_return": -0.00107322
+            },
+            "radii": {
+              "source_current": 0.002206775,
+              "receiver_current": 0.002206775,
+              "strict_source_return": 0.002206893,
+              "receiver_current_on_return": 0.002694316
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.648551853,
+              "receiver_current": -0.003917076,
+              "strict_source_return": 0.701514645,
+              "receiver_current_on_return": -0.004793086
+            },
+            "radii": {
+              "source_current": 0.002206736,
+              "receiver_current": 0.002206736,
+              "strict_source_return": 0.002207045,
+              "receiver_current_on_return": 0.002635075
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.603497897,
+              "receiver_current": 0.003633459,
+              "strict_source_return": 0.670154254,
+              "receiver_current_on_return": 0.002230886
+            },
+            "radii": {
+              "source_current": 0.002206572,
+              "receiver_current": 0.002206572,
+              "strict_source_return": 0.002206146,
+              "receiver_current_on_return": 0.002694926
+            }
+          }
+        ]
+      ]
+    },
+    "weak/boundary_then_source": {
+      "calculated": [
+        {
+          "source_current": -0.001924069,
+          "receiver_current": -0.002407445,
+          "strict_source_return": 0.60874005,
+          "receiver_current_on_return": -0.000754221
+        },
+        {
+          "source_current": 0.474286986,
+          "receiver_current": -0.004293561,
+          "strict_source_return": 0.581692575,
+          "receiver_current_on_return": -0.00490677
+        },
+        {
+          "source_current": -0.414910565,
+          "receiver_current": 0.003387,
+          "strict_source_return": 0.549174511,
+          "receiver_current_on_return": 0.002515107
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.001798444,
+              "receiver_current": -0.002588916,
+              "strict_source_return": 0.608612047,
+              "receiver_current_on_return": -0.000416277
+            },
+            "radii": {
+              "source_current": 0.002206103,
+              "receiver_current": 0.002206103,
+              "strict_source_return": 0.00220657,
+              "receiver_current_on_return": 0.002828443
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.473916868,
+              "receiver_current": -0.00447146,
+              "strict_source_return": 0.581645901,
+              "receiver_current_on_return": -0.00481438
+            },
+            "radii": {
+              "source_current": 0.00220679,
+              "receiver_current": 0.00220679,
+              "strict_source_return": 0.002206144,
+              "receiver_current_on_return": 0.002892707
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.414710024,
+              "receiver_current": 0.003020275,
+              "strict_source_return": 0.549032227,
+              "receiver_current_on_return": 0.002669688
+            },
+            "radii": {
+              "source_current": 0.002207189,
+              "receiver_current": 0.002207189,
+              "strict_source_return": 0.002207371,
+              "receiver_current_on_return": 0.002979041
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.001926135,
+              "receiver_current": -0.002177743,
+              "strict_source_return": 0.608652378,
+              "receiver_current_on_return": -0.000713208
+            },
+            "radii": {
+              "source_current": 0.002206767,
+              "receiver_current": 0.002206767,
+              "strict_source_return": 0.002206528,
+              "receiver_current_on_return": 0.002828296
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.474590088,
+              "receiver_current": -0.004210611,
+              "strict_source_return": 0.581770604,
+              "receiver_current_on_return": -0.004827068
+            },
+            "radii": {
+              "source_current": 0.002207182,
+              "receiver_current": 0.002207182,
+              "strict_source_return": 0.002206471,
+              "receiver_current_on_return": 0.002892826
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.414820586,
+              "receiver_current": 0.003633273,
+              "strict_source_return": 0.549118608,
+              "receiver_current_on_return": 0.002380935
+            },
+            "radii": {
+              "source_current": 0.002206135,
+              "receiver_current": 0.002206135,
+              "strict_source_return": 0.002207085,
+              "receiver_current_on_return": 0.00297842
+            }
+          }
+        ]
+      ]
+    },
+    "weak/boundary_then_receiver": {
+      "calculated": [
+        {
+          "source_current": 0.011862456,
+          "receiver_current": -0.00056323,
+          "strict_source_return": 0.670945319,
+          "receiver_current_on_return": 0.000885009
+        },
+        {
+          "source_current": 0.648425005,
+          "receiver_current": -0.000863186,
+          "strict_source_return": 0.701159637,
+          "receiver_current_on_return": -0.000518236
+        },
+        {
+          "source_current": -0.603696814,
+          "receiver_current": 0.00340267,
+          "strict_source_return": 0.670028006,
+          "receiver_current_on_return": 0.002612467
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.011897601,
+              "receiver_current": -0.00039912,
+              "strict_source_return": 0.670742969,
+              "receiver_current_on_return": 0.00055531
+            },
+            "radii": {
+              "source_current": 0.002206712,
+              "receiver_current": 0.002206712,
+              "strict_source_return": 0.002207225,
+              "receiver_current_on_return": 0.002695061
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.64843419,
+              "receiver_current": -0.001092686,
+              "strict_source_return": 0.701050342,
+              "receiver_current_on_return": -0.000252504
+            },
+            "radii": {
+              "source_current": 0.002207007,
+              "receiver_current": 0.002207007,
+              "strict_source_return": 0.002206643,
+              "receiver_current_on_return": 0.002635467
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.603416906,
+              "receiver_current": 0.003487624,
+              "strict_source_return": 0.670148155,
+              "receiver_current_on_return": 0.002975971
+            },
+            "radii": {
+              "source_current": 0.002206365,
+              "receiver_current": 0.002206365,
+              "strict_source_return": 0.002206214,
+              "receiver_current_on_return": 0.002695022
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0119817,
+              "receiver_current": -0.000380931,
+              "strict_source_return": 0.67087528,
+              "receiver_current_on_return": 0.000363377
+            },
+            "radii": {
+              "source_current": 0.002207376,
+              "receiver_current": 0.002207376,
+              "strict_source_return": 0.002206143,
+              "receiver_current_on_return": 0.002693474
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.648666127,
+              "receiver_current": -0.000686553,
+              "strict_source_return": 0.701289307,
+              "receiver_current_on_return": -0.000148223
+            },
+            "radii": {
+              "source_current": 0.002205969,
+              "receiver_current": 0.002205969,
+              "strict_source_return": 0.002207294,
+              "receiver_current_on_return": 0.002635794
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.603590522,
+              "receiver_current": 0.003481835,
+              "strict_source_return": 0.670304431,
+              "receiver_current_on_return": 0.002943637
+            },
+            "radii": {
+              "source_current": 0.002206739,
+              "receiver_current": 0.002206739,
+              "strict_source_return": 0.002206648,
+              "receiver_current_on_return": 0.002695238
+            }
+          }
+        ]
+      ]
+    },
+    "phase_erased/launch": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.333333333,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.333333333,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.333333333,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.00026226,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333712575,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206438,
+              "receiver_current": 0.002206438,
+              "strict_source_return": 0.002207321,
+              "receiver_current_on_return": 0.003821019
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.000184652,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333315217,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207385,
+              "receiver_current": 0.002207385,
+              "strict_source_return": 0.002206482,
+              "receiver_current_on_return": 0.003821843
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -8.4367e-05,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333645664,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206263,
+              "receiver_current": 0.002206263,
+              "strict_source_return": 0.00220628,
+              "receiver_current_on_return": 0.0038196
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.000165423,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333054847,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.00220683,
+              "receiver_current": 0.00220683,
+              "strict_source_return": 0.002206509,
+              "receiver_current_on_return": 0.003823382
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.000128882,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333475333,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206327,
+              "receiver_current": 0.002206327,
+              "strict_source_return": 0.002206394,
+              "receiver_current_on_return": 0.003820773
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 5.3298e-05,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333645622,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206928,
+              "receiver_current": 0.002206928,
+              "strict_source_return": 0.002207183,
+              "receiver_current_on_return": 0.003821164
+            }
+          }
+        ]
+      ]
+    },
+    "phase_erased/source_1": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.333333333,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.32710483,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.32710483,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.0001112,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333469891,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206471,
+              "receiver_current": 0.002206471,
+              "strict_source_return": 0.002206236,
+              "receiver_current_on_return": 0.003820531
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.000105315,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.32715786,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206629,
+              "receiver_current": 0.002206629,
+              "strict_source_return": 0.0022071,
+              "receiver_current_on_return": 0.00385872
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -8.3886e-05,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.326936478,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206986,
+              "receiver_current": 0.002206986,
+              "strict_source_return": 0.002206748,
+              "receiver_current_on_return": 0.003859411
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.000145046,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333540677,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206907,
+              "receiver_current": 0.002206907,
+              "strict_source_return": 0.0022069,
+              "receiver_current_on_return": 0.003821275
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.000238886,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.326970716,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206648,
+              "receiver_current": 0.002206648,
+              "strict_source_return": 0.002206517,
+              "receiver_current_on_return": 0.003858804
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000153221,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.327088765,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206527,
+              "receiver_current": 0.002206527,
+              "strict_source_return": 0.002206666,
+              "receiver_current_on_return": 0.003858369
+            }
+          }
+        ]
+      ]
+    },
+    "phase_erased/source_3": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.333333333,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.293222883,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.293222883,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.000137238,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333672468,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.0022074,
+              "receiver_current": 0.0022074,
+              "strict_source_return": 0.002206641,
+              "receiver_current_on_return": 0.003820071
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.000277687,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.292963847,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206647,
+              "receiver_current": 0.002206647,
+              "strict_source_return": 0.002207153,
+              "receiver_current_on_return": 0.004077795
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 8.935e-06,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.2931413,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206035,
+              "receiver_current": 0.002206035,
+              "strict_source_return": 0.002206291,
+              "receiver_current_on_return": 0.004074968
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.000229828,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.33307776,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206084,
+              "receiver_current": 0.002206084,
+              "strict_source_return": 0.002206127,
+              "receiver_current_on_return": 0.003822589
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.00032576,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.293188343,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207167,
+              "receiver_current": 0.002207167,
+              "strict_source_return": 0.002207314,
+              "receiver_current_on_return": 0.004076531
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -3.684e-05,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.293092446,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206834,
+              "receiver_current": 0.002206834,
+              "strict_source_return": 0.002206645,
+              "receiver_current_on_return": 0.004075962
+            }
+          }
+        ]
+      ]
+    },
+    "phase_erased/source_6": {
+      "calculated": [
+        {
+          "source_current": -0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.333333333,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": -0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.248341175,
+          "receiver_current_on_return": -0.0
+        },
+        {
+          "source_current": -0.0,
+          "receiver_current": -0.0,
+          "strict_source_return": 0.248341175,
+          "receiver_current_on_return": -0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.000405686,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333383931,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206575,
+              "receiver_current": 0.002206575,
+              "strict_source_return": 0.002206557,
+              "receiver_current_on_return": 0.00382158
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.0001921,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.248236444,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002207,
+              "receiver_current": 0.002207,
+              "strict_source_return": 0.00220689,
+              "receiver_current_on_return": 0.004429431
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.000149642,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.248537735,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206508,
+              "receiver_current": 0.002206508,
+              "strict_source_return": 0.002206636,
+              "receiver_current_on_return": 0.004426235
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 2.5219e-05,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.333159047,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206965,
+              "receiver_current": 0.002206965,
+              "strict_source_return": 0.002206331,
+              "receiver_current_on_return": 0.003822478
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.00022094,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.247961274,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206323,
+              "receiver_current": 0.002206323,
+              "strict_source_return": 0.002206681,
+              "receiver_current_on_return": 0.004431468
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.000574404,
+              "receiver_current": 0.0,
+              "strict_source_return": 0.248240891,
+              "receiver_current_on_return": 0.0
+            },
+            "radii": {
+              "source_current": 0.002206796,
+              "receiver_current": 0.002206796,
+              "strict_source_return": 0.002207074,
+              "receiver_current_on_return": 0.00442976
+            }
+          }
+        ]
+      ]
+    },
+    "phase_erased/boundary_1": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.277372536,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.277372536,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.277372536,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 8.8725e-05,
+              "receiver_current": -0.000282095,
+              "strict_source_return": 0.277461386,
+              "receiver_current_on_return": 7.5369e-05
+            },
+            "radii": {
+              "source_current": 0.002207103,
+              "receiver_current": 0.002207103,
+              "strict_source_return": 0.002206207,
+              "receiver_current_on_return": 0.00418837
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.000714709,
+              "receiver_current": -9.8118e-05,
+              "strict_source_return": 0.277166898,
+              "receiver_current_on_return": 0.000140005
+            },
+            "radii": {
+              "source_current": 0.002206125,
+              "receiver_current": 0.002206125,
+              "strict_source_return": 0.002206749,
+              "receiver_current_on_return": 0.004191623
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.000337652,
+              "receiver_current": 0.000141642,
+              "strict_source_return": 0.277284245,
+              "receiver_current_on_return": -4.8385e-05
+            },
+            "radii": {
+              "source_current": 0.002206858,
+              "receiver_current": 0.002206858,
+              "strict_source_return": 0.002207129,
+              "receiver_current_on_return": 0.004191457
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.000201885,
+              "receiver_current": 6.6162e-05,
+              "strict_source_return": 0.277269027,
+              "receiver_current_on_return": 0.000203078
+            },
+            "radii": {
+              "source_current": 0.002206712,
+              "receiver_current": 0.002206712,
+              "strict_source_return": 0.002206316,
+              "receiver_current_on_return": 0.004190029
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -4.651e-06,
+              "receiver_current": -0.000151161,
+              "strict_source_return": 0.277592488,
+              "receiver_current_on_return": -6.8961e-05
+            },
+            "radii": {
+              "source_current": 0.002207156,
+              "receiver_current": 0.002207156,
+              "strict_source_return": 0.002207274,
+              "receiver_current_on_return": 0.004189406
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.000158182,
+              "receiver_current": 0.000226102,
+              "strict_source_return": 0.277313234,
+              "receiver_current_on_return": -8.381e-05
+            },
+            "radii": {
+              "source_current": 0.002206215,
+              "receiver_current": 0.002206215,
+              "strict_source_return": 0.002206493,
+              "receiver_current_on_return": 0.004190031
+            }
+          }
+        ]
+      ]
+    },
+    "phase_erased/boundary_2": {
+      "calculated": [
+        {
+          "source_current": -0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.220901131,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": -0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.220901131,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": -0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.220901131,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -9.1005e-05,
+              "receiver_current": 9.6547e-05,
+              "strict_source_return": 0.220966719,
+              "receiver_current_on_return": -0.000188565
+            },
+            "radii": {
+              "source_current": 0.002206552,
+              "receiver_current": 0.002206552,
+              "strict_source_return": 0.002206771,
+              "receiver_current_on_return": 0.004694549
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.000156958,
+              "receiver_current": 0.000411524,
+              "strict_source_return": 0.220735032,
+              "receiver_current_on_return": -1.4586e-05
+            },
+            "radii": {
+              "source_current": 0.002206409,
+              "receiver_current": 0.002206409,
+              "strict_source_return": 0.002207057,
+              "receiver_current_on_return": 0.00469762
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -6.3504e-05,
+              "receiver_current": -0.000394618,
+              "strict_source_return": 0.220622254,
+              "receiver_current_on_return": 9.6411e-05
+            },
+            "radii": {
+              "source_current": 0.002207123,
+              "receiver_current": 0.002207123,
+              "strict_source_return": 0.002206254,
+              "receiver_current_on_return": 0.004697112
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -8.316e-05,
+              "receiver_current": 0.000391476,
+              "strict_source_return": 0.220764267,
+              "receiver_current_on_return": 0.000159544
+            },
+            "radii": {
+              "source_current": 0.002206839,
+              "receiver_current": 0.002206839,
+              "strict_source_return": 0.002206546,
+              "receiver_current_on_return": 0.004696222
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": -0.000111558,
+              "receiver_current": 0.000105122,
+              "strict_source_return": 0.220867321,
+              "receiver_current_on_return": -0.000308477
+            },
+            "radii": {
+              "source_current": 0.002206473,
+              "receiver_current": 0.002206473,
+              "strict_source_return": 0.002206763,
+              "receiver_current_on_return": 0.004695589
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.000204399,
+              "receiver_current": 0.000268419,
+              "strict_source_return": 0.221139205,
+              "receiver_current_on_return": 0.000250686
+            },
+            "radii": {
+              "source_current": 0.002206771,
+              "receiver_current": 0.002206771,
+              "strict_source_return": 0.002206774,
+              "receiver_current_on_return": 0.004692725
+            }
+          }
+        ]
+      ]
+    },
+    "phase_erased/boundary_then_source": {
+      "calculated": [
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.220901131,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.217818335,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": 0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.217818335,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.000294627,
+              "receiver_current": -0.000431118,
+              "strict_source_return": 0.220490697,
+              "receiver_current_on_return": 0.000191454
+            },
+            "radii": {
+              "source_current": 0.002207145,
+              "receiver_current": 0.002207145,
+              "strict_source_return": 0.002207053,
+              "receiver_current_on_return": 0.004700215
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.000751531,
+              "receiver_current": 9.2444e-05,
+              "strict_source_return": 0.217818608,
+              "receiver_current_on_return": 2.7907e-05
+            },
+            "radii": {
+              "source_current": 0.002206657,
+              "receiver_current": 0.002206657,
+              "strict_source_return": 0.002206494,
+              "receiver_current_on_return": 0.004727758
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -9.9026e-05,
+              "receiver_current": -0.000190187,
+              "strict_source_return": 0.218011436,
+              "receiver_current_on_return": 0.000123013
+            },
+            "radii": {
+              "source_current": 0.002206282,
+              "receiver_current": 0.002206282,
+              "strict_source_return": 0.002206535,
+              "receiver_current_on_return": 0.004725755
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": -0.000271942,
+              "receiver_current": 0.000387263,
+              "strict_source_return": 0.220963225,
+              "receiver_current_on_return": -4.0454e-05
+            },
+            "radii": {
+              "source_current": 0.002206555,
+              "receiver_current": 0.002206555,
+              "strict_source_return": 0.002206456,
+              "receiver_current_on_return": 0.004693915
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 9.1371e-05,
+              "receiver_current": -0.000299683,
+              "strict_source_return": 0.217725782,
+              "receiver_current_on_return": -0.000101908
+            },
+            "radii": {
+              "source_current": 0.002206659,
+              "receiver_current": 0.002206659,
+              "strict_source_return": 0.002207445,
+              "receiver_current_on_return": 0.004730803
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": -0.000204954,
+              "receiver_current": -0.000229991,
+              "strict_source_return": 0.217967574,
+              "receiver_current_on_return": 5.5759e-05
+            },
+            "radii": {
+              "source_current": 0.002206869,
+              "receiver_current": 0.002206869,
+              "strict_source_return": 0.002206185,
+              "receiver_current_on_return": 0.00472548
+            }
+          }
+        ]
+      ]
+    },
+    "phase_erased/boundary_then_receiver": {
+      "calculated": [
+        {
+          "source_current": -0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.220901131,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": -0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.220901131,
+          "receiver_current_on_return": 0.0
+        },
+        {
+          "source_current": -0.0,
+          "receiver_current": 0.0,
+          "strict_source_return": 0.220901131,
+          "receiver_current_on_return": 0.0
+        }
+      ],
+      "stations": [
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 0.000228539,
+              "receiver_current": -8.5657e-05,
+              "strict_source_return": 0.221196633,
+              "receiver_current_on_return": 0.000134988
+            },
+            "radii": {
+              "source_current": 0.002206763,
+              "receiver_current": 0.002206763,
+              "strict_source_return": 0.002206577,
+              "receiver_current_on_return": 0.004691695
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.000196104,
+              "receiver_current": 0.000220237,
+              "strict_source_return": 0.221436815,
+              "receiver_current_on_return": -0.000364848
+            },
+            "radii": {
+              "source_current": 0.002206383,
+              "receiver_current": 0.002206383,
+              "strict_source_return": 0.002206241,
+              "receiver_current_on_return": 0.004688437
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 0.000340538,
+              "receiver_current": -4.2925e-05,
+              "strict_source_return": 0.221132322,
+              "receiver_current_on_return": -0.000221679
+            },
+            "radii": {
+              "source_current": 0.00220694,
+              "receiver_current": 0.00220694,
+              "strict_source_return": 0.002207265,
+              "receiver_current_on_return": 0.004693841
+            }
+          }
+        ],
+        [
+          {
+            "hand": 0,
+            "read": {
+              "source_current": 3.8973e-05,
+              "receiver_current": 1.43e-06,
+              "strict_source_return": 0.221202577,
+              "receiver_current_on_return": 0.000201428
+            },
+            "radii": {
+              "source_current": 0.002206467,
+              "receiver_current": 0.002206467,
+              "strict_source_return": 0.002207476,
+              "receiver_current_on_return": 0.004693545
+            }
+          },
+          {
+            "hand": 1,
+            "read": {
+              "source_current": 0.000233537,
+              "receiver_current": -5.5076e-05,
+              "strict_source_return": 0.220794289,
+              "receiver_current_on_return": 0.000303583
+            },
+            "radii": {
+              "source_current": 0.00220672,
+              "receiver_current": 0.00220672,
+              "strict_source_return": 0.002206266,
+              "receiver_current_on_return": 0.004695307
+            }
+          },
+          {
+            "hand": -1,
+            "read": {
+              "source_current": 9.3001e-05,
+              "receiver_current": 7.4937e-05,
+              "strict_source_return": 0.22087032,
+              "receiver_current_on_return": -0.00016996
+            },
+            "radii": {
+              "source_current": 0.002206897,
+              "receiver_current": 0.002206897,
+              "strict_source_return": 0.002206343,
+              "receiver_current_on_return": 0.004694663
+            }
+          }
+        ]
+      ]
+    }
+  }
+}

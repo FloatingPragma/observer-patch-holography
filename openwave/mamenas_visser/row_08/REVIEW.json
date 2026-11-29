@@ -1,0 +1,262 @@
+{
+  "schema": "oph.openwave.independent_local_packet_review.v1",
+  "reviewer": {
+    "identity": "/root/particle_design_review",
+    "role": "Codex independent design and scientific packet reviewer",
+    "independent_of_author_agent": true
+  },
+  "reviewed_at": "2026-11-29T15:00:15.800447+07:00",
+  "timezone": "Asia/Bangkok",
+  "packet": "ROW-08",
+  "core_manifest_sha256": "abfd85e243a750f501b7214277c63af4d44b1e9be82f643825bf67d224291359",
+  "review_markdown_sha256": "04b0892310a3be5f9972abc1ab8a27d4cf8d5ccf751b3f3431b1d4d984df75fa",
+  "scope": "Exact local author payload and all scoped claims; no outgoing upstream artifact or full-credit clearance.",
+  "verdict": "HOLD",
+  "expected_full_credit": false,
+  "submittable": false,
+  "ready_to_send": false,
+  "author_payload_correction_findings": [],
+  "binding_checks": {
+    "core_manifest_sha256": "abfd85e243a750f501b7214277c63af4d44b1e9be82f643825bf67d224291359",
+    "manifest_file_count": 28,
+    "source_snapshot_count": 8,
+    "manifest_verified": true,
+    "source_snapshots_match_working_sources": true,
+    "verification_preserved_author_payload": true,
+    "jobs": [
+      {
+        "command": "verify_manifest.py",
+        "exit_code": 0,
+        "wall_seconds": 0.03419,
+        "stdout": "Author payload manifest verified; full-criterion disposition is in CHECKLIST.md.",
+        "stderr": ""
+      },
+      {
+        "command": "headline.py --check",
+        "exit_code": 0,
+        "wall_seconds": 0.41228,
+        "stdout": "OW-08: finite source audit reproduced; full criterion HOLD",
+        "stderr": ""
+      },
+      {
+        "command": "headline.py --require-full",
+        "exit_code": 1,
+        "wall_seconds": 0.467111,
+        "stderr": "HOLD: the source-to-radiation implication is unestablished",
+        "stdout_sha256": "aabc895ae0504d198dc4f08950d96cb053461d9d3e2fd12e5e126117f3ac4e8d",
+        "stdout_summary": "Computed component result with verdict HOLD; scientific refusal is recorded in stderr."
+      },
+      {
+        "command": "headline.py --mutate erase",
+        "exit_code": 1,
+        "wall_seconds": 0.391749,
+        "stdout": "",
+        "stderr": "retained-pair witness changed"
+      }
+    ],
+    "isolated_copy": {
+      "exit_code": 0,
+      "stdout": "OW-08: finite source audit reproduced; full criterion HOLD",
+      "outside_repository": true
+    }
+  },
+  "independent_arithmetic": {
+    "independent_method": "Rodrigues rotations and spin-vector projection, no author executable imported",
+    "largest_signed_charge_drift": 0.3627389332818183,
+    "difference_from_packet": 1.8174350913113813e-13,
+    "singlet_fidelity_analytic": 0.6666666666666666,
+    "plus_admission_analytic": 0.5,
+    "radiation_countermodel": "rho_source tensor |vac><vac| preserves all source effects and has exactly zero radiation energy"
+  },
+  "independence": {
+    "executed_author_components": [
+      "verify_manifest.py",
+      "headline.py --check",
+      "headline.py --require-full",
+      "headline.py --mutate erase"
+    ],
+    "independent_computations_imported": [
+      "Python standard library",
+      "NumPy",
+      "SciPy"
+    ],
+    "independent_computations_imported_author_or_model_code": false,
+    "shared_inputs": [
+      "INPUT.json",
+      "headline_results.json",
+      "SOURCE_MAP.json"
+    ],
+    "limits": [
+      "This is a complete review of the listed local author payload at the bound core manifest, with a HOLD conclusion; it is not a full-credit scientific pass.",
+      "The isolated-directory replay consumes the local frozen input and installed dependencies. It is not reproduction from an immutable public Git commit.",
+      "No upstream task, pull request, pin change, award, publication or release was performed.",
+      "The public simulator destination and visual browser rendering were not independently verified.",
+      "Native source ancestry and physical interpretations retain the boundaries stated below; arithmetic agreement is not physical validation."
+    ]
+  },
+  "repository_checks": {
+    "pytest": {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+      "exit_code": 0,
+      "result": "253 passed in 18.56s"
+    },
+    "evaluation": {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model evaluate --check",
+      "exit_code": 0,
+      "result": "evaluation files are current"
+    },
+    "observables": {
+      "command": ".venv/bin/python tools/check_observables.py",
+      "exit_code": 0,
+      "result": "179 observables, 177 premises; completion 32.8%"
+    },
+    "private_links": {
+      "command": ".venv/bin/python tools/check_private_links.py",
+      "exit_code": 0,
+      "result": "0 files"
+    },
+    "docs_policy": {
+      "command": ".venv/bin/python tools/check_docs_policy.py",
+      "exit_code": 0,
+      "result": "docs policy OK"
+    },
+    "lean": {
+      "commands": [
+        "lake env lean -j1 ../openwave/mamenas_visser/row_08/ChargeClosure.lean",
+        "lake env lean -j1 ../openwave/mamenas_visser/row_09/RecordTransfer.lean"
+      ],
+      "exit_code": 0,
+      "result": "Both copied additional proof files compiled without diagnostics."
+    }
+  },
+  "cell_prose_words": 42,
+  "local_links_verified": true,
+  "claim_verdicts": [
+    {
+      "id": "08-C1",
+      "claim": "Retained comparison prepares the stated correlated qutrit source.",
+      "verdict": "PASS",
+      "scope": "Specified orthogonal same-triplet circular inputs and the retained-comparison member.",
+      "evidence": [
+        "headline.py",
+        "pair_records.json",
+        "Transport.lean"
+      ],
+      "result": "Plus-sign admission 1/2 and conditional singlet fidelity 2/3; the minus branch has zero singlet overlap."
+    },
+    {
+      "id": "08-C2",
+      "claim": "The proposed conserved additive one-port charge assigns equal readings to the two conjugates.",
+      "verdict": "PASS",
+      "scope": "Assumes full-menu, all-input additive one-port conservation and the measured two-projector commutant. Collective or field-carried charges are excluded from this statement.",
+      "evidence": [
+        "ChargeClosure.lean",
+        "LocalCharge.lean",
+        "ConservedCharge.source.txt",
+        "charge_closure.json"
+      ],
+      "result": "Both source preparations have the same sector weights; equal and opposite readings can only be zero."
+    },
+    {
+      "id": "08-C3",
+      "claim": "The fixed signed-polarization meter is not conserved under that menu.",
+      "verdict": "PASS",
+      "scope": "Nominated source and analyzer, incident services, declared contrasts.",
+      "evidence": [
+        "headline.py",
+        "charge_closure.json"
+      ],
+      "result": "Independent spin-vector calculation gives maximum drift 0.3627389332818183, differing from the packet by 1.82e-13."
+    },
+    {
+      "id": "08-C4",
+      "claim": "Retained sign/product-service branches preserve total sector inventory.",
+      "verdict": "PASS",
+      "scope": "The stated retained SWAP and sector-preserving service family. This does not preserve an individual address under a retained comparison.",
+      "evidence": [
+        "headline.py",
+        "ChargeClosure.lean",
+        "PairRecords.lean"
+      ],
+      "result": "All 1440 enumerated branch matrices commute with inventory; the symbolic commutation argument extends to finite words under its hypotheses."
+    },
+    {
+      "id": "08-C5",
+      "claim": "The source records imply pair conversion into an outgoing energy-carrying disturbance.",
+      "verdict": "OPEN",
+      "scope": "Complete official primary criterion.",
+      "evidence": [
+        "CLAUSES.md",
+        "METHOD_NOTE.md"
+      ],
+      "result": "The packet supplies no such measured antecedent. Tensoring the source process with a radiation vacuum preserves every original source effect and gives zero radiation energy."
+    }
+  ],
+  "findings": [
+    {
+      "id": "08-SCI-1",
+      "status": "OPEN",
+      "blocking_for_full_credit": true,
+      "author_payload_defect": false,
+      "finding": "A native same-pair removal/conversion and outgoing radiative-energy transfer implication is absent. Correlation and polarization return do not discharge it.",
+      "required_to_close": "Establish a same-source measured precursor and finite implication to the primary outgoing energy record, with the source, reference and energy accounting identified."
+    },
+    {
+      "id": "08-BOUNDARY-1",
+      "status": "PASS",
+      "blocking_for_full_credit": false,
+      "author_payload_defect": false,
+      "finding": "The rejected nonzero opposite-charge attachment is correctly restricted to the additive one-port meter family. It is not a universal charge or annihilation no-go. Positronium and identified photon species are not imposed on the primary row."
+    },
+    {
+      "id": "08-RELEASE-1",
+      "status": "OPEN",
+      "blocking_for_full_credit": true,
+      "author_payload_defect": false,
+      "finding": "Immutable public source, eligible same-candidate pin, prospective/task obligations where applicable, verified public simulator and exact-version release authorization are absent and explicitly disclosed."
+    }
+  ],
+  "checklist_review": {
+    "A1": "PASS",
+    "A2": "FAIL",
+    "A3": "OPEN",
+    "A4": "OPEN",
+    "A5": "PASS",
+    "A6": "OPEN",
+    "A7": "OPEN",
+    "B1": "OPEN",
+    "B2": "OPEN",
+    "B3": "OPEN",
+    "B4": "PASS",
+    "B5": "OPEN",
+    "B6": "OPEN",
+    "C1": "OPEN",
+    "C2": "N/A",
+    "C3": "N/A",
+    "C4": "N/A",
+    "C5": "OPEN",
+    "C6": "N/A",
+    "C7": "N/A",
+    "D1": "OPEN",
+    "D2": "OPEN",
+    "D3": "OPEN",
+    "D4": "PASS",
+    "D5": "PASS",
+    "D6": "N/A",
+    "E1": "PASS",
+    "E2": "OPEN",
+    "E3": "OPEN",
+    "E4": "OPEN",
+    "E5": "PASS",
+    "E6": "PASS",
+    "F1": "OPEN",
+    "F2": "OPEN",
+    "F3": "OPEN",
+    "F4": "OPEN"
+  },
+  "release_actions_performed": [],
+  "public_simulator_verified": false,
+  "immutable_public_packet_commit_verified": false,
+  "proof_scope": "Copied finite lemmas were read and the two added ChargeClosure/RecordTransfer files were independently compiled. Their premises and domains are retained; no missing physical interface is discharged by compilation.",
+  "checklist_review_scope": "Full item text and source-specific reasons are in the bound CHECKLIST.md. The independent review adopts its scientific HOLD classifications; E5 local technical checks independently pass. No scientific or release clearance follows."
+}

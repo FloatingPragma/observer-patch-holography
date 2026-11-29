@@ -1,0 +1,29 @@
+# Interval Echo OpenWave evidence
+
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+This directory owns Interval Echo evidence. Mamenas-Visser is a competing law
+whose OpenWave results belong in `../../mamenas_visser/openwave/`. Keep source
+commits, preparations, schedules, observer instruments and receipts attached to
+the law that generated them. A comparison construction retains its own domain;
+its inclusion here does not establish a result on the pinned Interval Echo law.
+No result transfers between the two laws without an explicit connection proof.
+
+`submission_preparation/` contains the frozen `oph-meta/openwave` research
+workspace, including all 31 row directories, local filing drafts and source
+bundles. `SUBMISSION_PREPARATION.json` records its paths, byte counts and SHA-256
+digests. Preserve its bytes and internal manifests. Its row 4 spectroscopy
+receipt differs from the pair receipt in `row_04/results.json`; its row 30
+prism packet differs from the guided experiment in `row_30/`.
+
+Use `python -m model.candidate_laws.interval_echo.openwave.preparation` to verify
+the complete packet. Add `--run SCRIPT -- ARGUMENTS` to replay a packet script
+with its original sibling checkout layout in a temporary workspace. Paths and
+commands inside frozen documents refer to that layout. The packet's recorded
+upstream revisions and HOLD decisions describe its bound review, not a fresh
+platform assessment. Importing evidence changes no scorecard or OpenWave mark.
+
+For theorem-backed claims, cite the observer measurement that closes the exact
+premise together with the finite implication and its remaining hypotheses.
+Credit the observable conclusion when the complete chain is established on the
+same construction and domain, carrying calibration and measurement uncertainty.

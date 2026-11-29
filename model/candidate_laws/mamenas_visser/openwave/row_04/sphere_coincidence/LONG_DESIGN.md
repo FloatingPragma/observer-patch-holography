@@ -1,0 +1,7 @@
+# Long exposure and source-identity comparison
+
+The 1,024-word development panel classified both ports 1 and 8 of level-13 cell 0 as compatible with the independently calibrated port-1 frequency band. The longer diagnostic uses every one of the original 600 ports, including dark returns and both levels. Keep the same native two-register comparison, launch partner, two optical receivers and refused starts. Use fresh streams 473063 and 473069 and 2²⁰ original attempts in each bank at 2,047, 2,048, 4,093, 4,096, 8,191, 8,192, 16,381 and 16,384 repeated words.
+
+Use a shared nuisance axial fraction for both sets of exposures and both observers. Test exclusion against the entire union envelope of the two calibrated ranges. To avoid excessive interval slack at long waits, divide each range into equal subintervals for the exclusion proof. An unresolved numerical search gives an unresolved verdict.
+
+Separately compare each measured series directly with the original-start SWAP-sign series of each of the four source ports. Require a common probability in the four simulated station intervals at every timing stop and the same two-register optical sector. This test compares rotational frequency and contrast together. Count every compatible port and retain the source identity. The measurement samples even overlaps at integer words and is insensitive to reversal of the phase sign. The study uses the same 2²⁰ prior error allocation for both acquisitions combined.

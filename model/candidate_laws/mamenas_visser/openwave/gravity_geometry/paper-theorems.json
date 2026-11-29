@@ -1,0 +1,203 @@
+{
+  "source_manifest": "model/candidate_laws/interval_echo/openwave/submission_preparation/GRAVITY_THEOREMS.json",
+  "source_manifest_sha256": "1b3de05b4105269a72ac29a06e2615e696f9ba8d656476d08aa93b3c117c3b63",
+  "scope": "Paper theorem statements, formal declarations, reachable local imports and published examples. The examples retain their original construction. Mamenas–Visser premises are tested in this packet.",
+  "theorems": [
+    {
+      "paper": "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
+      "label": "thm:record-stationarity",
+      "number": "2.1",
+      "kind": "Theorem",
+      "title": "A saturated regional bound implies stationarity",
+      "lean": [
+        {
+          "declaration": "saturated_ceiling_on_fixed_volume_path",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean"
+        }
+      ],
+      "source_premises": "The saturated bound is on the same differentiable record variations and measured proper volume and area.",
+      "published_examples": [
+        "code/matched_einstein_limit/PROOF.md",
+        "code/matched_einstein_limit/source_implication/README.md"
+      ]
+    },
+    {
+      "paper": "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
+      "label": "thm:record-area-response",
+      "number": "2.2",
+      "kind": "Theorem",
+      "title": "An entropy surplus requires an area deficit",
+      "lean": [
+        {
+          "declaration": "two_stock_area_interval",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
+        },
+        {
+          "declaration": "shared_area_error_floor",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
+        }
+      ],
+      "source_premises": "Positive ordinary area calibration and matched entropy and area contrasts with complete errors.",
+      "published_examples": [
+        "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.json",
+        "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md"
+      ]
+    },
+    {
+      "paper": "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
+      "label": "thm:regional-einstein-bound",
+      "number": "3.1",
+      "kind": "Theorem",
+      "title": "Ten regional comparisons bound every Einstein component",
+      "lean": [
+        {
+          "declaration": "small_ball_tensor_bound",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
+        }
+      ],
+      "source_premises": "Three regional estimates, common tetrad and vacuum, symmetric geometric and action-stress tensors on ten timelike directions.",
+      "published_examples": [
+        "code/matched_einstein_limit/frame.py",
+        "code/matched_einstein_limit/results.json"
+      ]
+    },
+    {
+      "paper": "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
+      "label": "thm:record-einstein-limit",
+      "number": "3.2",
+      "kind": "Corollary",
+      "title": "Controlled refinement gives the Einstein equation",
+      "lean": [
+        {
+          "declaration": "normalized_error_tendsto",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
+        },
+        {
+          "declaration": "tensor_tendsto_zero",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
+        },
+        {
+          "declaration": "lambda_constant",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
+        }
+      ],
+      "source_premises": "Same-family normalized errors tend to zero. Metric-curvature convergence and continuum Ward/Bianchi identifications are analytic inputs.",
+      "published_examples": [
+        "code/matched_einstein_limit/PROOF.md",
+        "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md"
+      ]
+    },
+    {
+      "paper": "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
+      "label": "thm:spherical-record-realization",
+      "number": "4.1",
+      "kind": "Theorem",
+      "title": "Einstein balance on the specified spherical record material",
+      "lean": [
+        {
+          "declaration": "RegularShell.curvature_entries",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/SphericalDust.lean"
+        }
+      ],
+      "source_premises": "The sphere declares its shell force, optical clock rule and mass-dependent pair law. The analytic quadrature proof supplies the regional entropy and refinement coverage.",
+      "published_examples": [
+        "model/candidate_laws/interval_echo_published_records/spherical_dust/PROOF.md",
+        "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md",
+        "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/channel.py",
+        "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.py",
+        "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.json"
+      ]
+    },
+    {
+      "paper": "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
+      "label": "thm:record-newton-attraction",
+      "number": "5.1",
+      "kind": "Proposition",
+      "title": "Additional cold stress forces additional attraction",
+      "lean": [
+        {
+          "declaration": "mass_flux",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean"
+        },
+        {
+          "declaration": "inward_acceleration_of_extra_mass",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean"
+        }
+      ],
+      "source_premises": "Static weak field, vacuum subtraction, conserved full stress, nonnegative enclosed active mass and regular radial boundary condition. Trace reversal and radial integration are analytic steps.",
+      "published_examples": [
+        "model/candidate_laws/interval_echo/openwave/row_26_newton/radial_release.py",
+        "model/candidate_laws/interval_echo/openwave/row_26_newton/radial_release.json"
+      ]
+    },
+    {
+      "paper": "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
+      "label": "thm:overlap-response",
+      "number": "6.1",
+      "kind": "Theorem",
+      "title": "A measured overlap stress enters at the ordinary coupling",
+      "lean": [
+        {
+          "declaration": "overlap_response_difference_bound",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean"
+        },
+        {
+          "declaration": "geometry_responds_to_all_charge",
+          "path": "Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean"
+        }
+      ],
+      "source_premises": "The modular overlap reading is independently identified with the action stress in the same Einstein equation and at the same ordinary coupling.",
+      "published_examples": [
+        "openwave/interval_echo/row_19/selected_collar/parked_energy_charge.py",
+        "openwave/interval_echo/row_19/selected_collar/parked_energy_charge.json",
+        "model/candidate_laws/interval_echo/openwave/row_27_metric/parked_signals/two_frequency/results.json"
+      ]
+    }
+  ],
+  "sha256": {
+    "Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean": "9f487804158fc917f2b86a40d484103f4ff1c2fa7476642eb5f1b5cb6ea30d4c",
+    "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean": "f02f3e81f8af8b79c3efc00b47d4c5c42aabd177ade000ad0f9168663b5f73ef",
+    "Lean/ObserverPatchHolography/EinsteinBranch/RegionalMoments.lean": "8e81d8a52987d186cb4ec22745c46be81606435e588421337d70d76a1619402d",
+    "Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean": "4cf17368329e6237e5b3f71b444d9b95dc6607a05b24ce24ae655b7da2478971",
+    "Lean/ObserverPatchHolography/EinsteinBranch/SphericalDust.lean": "6b370df3e6c136703769ce0d509e566f6468805797f39cfbac2f7b424e2b994d",
+    "Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean": "73c90f4f9e1cb6ad1f2ce43b66af22f8a24e6772fb977870b38bf41dd0b3a7a6",
+    "Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean": "c71bdea545e559ab627aa04c92dca9f0053ffb685f9597531c6ff1d8d8e14396",
+    "Lean/ObserverPatchHolography/EinsteinBranch/Tensor.lean": "203d765793cce7050a08baf7537e6e1a98fd26217f0bdcc886c9a084cc851c67",
+    "code/matched_einstein_limit/PROOF.md": "ffbe9282d146f1ab78b0eb43c57774abe09759f5027d5c94cdc713a84ec35135",
+    "code/matched_einstein_limit/frame.py": "85b1d80a5f2f72c3e430b700265dd701bf67d9c6acdf3f1b9512d95c738b35ea",
+    "code/matched_einstein_limit/results.json": "177ed990bf6184acd4cb29a9d46ec5f41da300d0a785ab3339dab0d9e51752bc",
+    "code/matched_einstein_limit/source_implication/README.md": "ce2d44f9e79ec91ad722dc7de97dff3ea612c419b7e0f5df1d0afc7bea98d19d",
+    "model/candidate_laws/interval_echo/openwave/row_26_newton/radial_release.json": "4c055287a921e7e608a038cbfec990f465ce04f7ba4d3107dd9269a973b0094d",
+    "model/candidate_laws/interval_echo/openwave/row_26_newton/radial_release.py": "fd56b3486cfb82b145ef65a052e75dacccd997fdf92e0cccf43068f38d1fc6dc",
+    "model/candidate_laws/interval_echo/openwave/row_27_metric/parked_signals/two_frequency/results.json": "904741000f84d7a74c07e8cd07f0a54dff9881e6c88547b64aab9ef7e258a05e",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/PROOF.md": "476228774543bfa6cb9ed736182d56ef29a258960af049ecaeefa6d992f45d73",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md": "5a610b50b0e33372061db7492b3213c4569a238935c8971e60105b565a2286b7",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/channel.py": "8a388047850228d877bd97532e549668fa43f08c00ca4fd9a0c10bc2289ad2b3",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.json": "c01b7a02f4480ef10c2d0233d77aac8e6157b70eb0e0d79c1a55c4072ec25a3d",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.py": "335e4e6bb712b6216f4643afe31057083ebd0d9b68a02bea0e9311385336ae1d",
+    "openwave/interval_echo/row_19/selected_collar/parked_energy_charge.json": "c55218e57890149d0c0cd0c612e109c13132bea756fcf14e39afe33e49366c0a",
+    "openwave/interval_echo/row_19/selected_collar/parked_energy_charge.py": "3717e29ce8a0b07d4cdd3d45247a1d01ba690e7c985e6efe55c5f1ddfaf8d44c",
+    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf": "04eb7a83dda393a37a5089caff826d4832340ffb02cb9c0bc531e2140c25d4fa",
+    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex": "3dfe39d79adcef1674cb49ab8c93a6ba09f3ccdfe67ec86b2a0348dff909e5b0",
+    "paper/release_info.tex": "646fce588fdd3fb223def0e6d578645e41cb0cdd364458a7744961b301991d6e",
+    "paper/tex_fragments/CLOCK_PAIR_EINSTEIN_REFINEMENT.tex": "cde8cb2e9dca66ddfa27bb7a877595275174fcc72bf4940878c5d6043f4e93a0",
+    "paper/tex_fragments/COMMON_MATTER_METRIC_AND_RESPONSE.tex": "f24d7c17812ed96eddd33b0c18fcdeb036fe4c780b27c25df13dc6bfc681a1ea",
+    "paper/tex_fragments/DERIVATION_PAPER_PREAMBLE.tex": "18c32f136c718b21695c5bf97ae91bbf10286a6829cc48c449cc262fe7033a02",
+    "paper/tex_fragments/FINITE_FIELD_STRESS_ENTROPY.tex": "e855955d655303cb9c98a286db1f4b34beaac4b5834c203f13703566bceef8f0",
+    "paper/tex_fragments/INTERPRETATION_CONVENTIONS.tex": "313e4290214a8d342ce064244ae9dd335f93acc3fe6635019296c6315cf5b9f5",
+    "paper/tex_fragments/INTERVAL_ECHO_REGIONAL_MODULAR_WARD.tex": "59acedb9c5d4ece0aa78fc2e23e1c9142c27c8a8618ddbcc7bc87845c4340470",
+    "paper/tex_fragments/NATIVE_COMMON_GEOMETRY.tex": "8484bf5f0e744d99ebb18b7bb779464d054738d05660b8547be3e45ec452bfc2",
+    "paper/tex_fragments/NATIVE_OVERLAP_STRESS.tex": "1b54c2ff86ef463fab1c866a3a33d3a85b0606841979b64aa58089f6b144c484",
+    "paper/tex_fragments/OPERATIONAL_CAUSAL_SELECTION.tex": "b28948cd48c5066b7a797e9f8af7a688b37a9ed49e31c0b3099f1c64caf30c26",
+    "paper/tex_fragments/PAIRED_SOURCE_GRAVITY.tex": "c80838c938f7ee5d4dc45307eda6d7c72135009e5b8ff0d82475ed341062ba19",
+    "paper/tex_fragments/SOURCE_ACTION_DENSITY_IDENTIFICATION.tex": "5a446fa38e1687634c8298245a50c442cef95f471fb7dbd7983542a949ed4575",
+    "paper/tex_fragments/SOURCE_COUNT_CLOCK.tex": "f61f8f53d9e8ae2f3c1395a8a028407bc5daa07ccc1f1e522b4028934cc7f4c0",
+    "paper/tex_fragments/SOURCE_METRIC_SCALAR_CONTINUUM.tex": "22d14e170fa56fd5f341c24a6e0b8256358b80e98f93020384dc613c08823e2a",
+    "paper/tex_fragments/SOURCE_NET_CAUSAL_LIMIT.tex": "b32df92f7208a3aa0675a29cabe4bda0b8c2c426b331fd59caf1d7a5dec31f9a",
+    "paper/tex_fragments/SOURCE_PARTICLE_EINSTEIN_JOIN.tex": "93198553be0c6dcfba33ed3dac69eb2a98577ef678573f1892b359a614bd827f",
+    "paper/tex_fragments/SOURCE_POPULATION_QUADRATURE.tex": "0531302ecb369a799476e81c7a88015b690ee513ada29e8ffff74b45931dbfd9",
+    "paper/tex_fragments/SOURCE_RECORD_GLUING.tex": "89447e65e21d886c2bfc3840ea7582ead77910a6b10d193761bd27782795e878",
+    "paper/tex_fragments/figures/FIGURE_STYLE.tex": "64605fbdbb1a4e0ccb7cf2f78ee03493c3edcb1223dcc5cab39fdac330953bf4",
+    "paper/tex_fragments/figures/FIG_EINSTEIN_CHAIN.tex": "3a200ed72a47358899c59b3412f7b08872447481e2f790514a8e332627997ac0"
+  }
+}

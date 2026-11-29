@@ -1,0 +1,431 @@
+{
+  "packet_disposition": "HOLD",
+  "openwave_official_mark": "not yet tested",
+  "openwave_repository": "https://github.com/openwave-labs/openwave",
+  "openwave_revision": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+  "openwave_pinned_source_documents_sha256": {
+    "MODELS.md": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f",
+    "openwave/xperiments/m10_oph/research/m10_theory_canonical.md": "7465aa203e9492a14766b91f791e51ef863c5cedd8bc43d5cca51f717a3ee89d",
+    "openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md": "5332d6a56520cc5b172928dfba31d839427cd43a530fc473f28769d900aecaad"
+  },
+  "official_row_text": "light charge-0 states released in decays",
+  "adopted_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "adopted_pin_review_pull_request": 749,
+  "author_repository": "https://github.com/FloatingPragma/observer-patch-holography",
+  "author_repository_head": "9ade2801a7d0b5ebe16a9fc01923b93926246833",
+  "independently_set_row20_schedule_protocol_commit": "44104ae607c93382f6115181337e26846ac868d9",
+  "row9_parent_protocol_commit": "280bb083d339b8fa82f217c6f4d123b0e79fa0a1",
+  "snapshot_files": {
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/bare_neutral_bound/PROTOCOL.md": {
+      "sha256": "52608d9d31cf027632b7bfe260462de4d9e1f06207b66b4b2c15d3773503543b",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/bare_neutral_bound/README.md": {
+      "sha256": "c76a1e92c49563b4ff325b85ccc856e418df4973ce2c9ea853eac985ba7d1a3b",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/bare_neutral_bound/bound.py": {
+      "sha256": "7d7739bd09a3d9f154cb6a6b640c77b44283f443572605201489bf8b220bfa29",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/bare_neutral_bound/results.json": {
+      "sha256": "188147d5f69e6d115cac53019ef5a1d5926d6fff0946c3efa38c907d1fd4db33",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/PROOF.md": {
+      "sha256": "baa1ff0c48fa42cbee5b9f12e58c2ab4581d5e5634cd93c4e35868314e67e7eb",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/PROTOCOL.md": {
+      "sha256": "3389c88bb5b5c991960d0a503ab61faf2aa10e8e9b024d9ff92153ad933a5327",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/README.md": {
+      "sha256": "9cbbdd4361bc5c3a18b33d42907a851c4ca4b2c3d8b51570ce5d05074080ce00",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/__init__.py": {
+      "sha256": "e36ee8c87fbef7bff0e1e6c465b2a2daacd45da537935f522abac9c8628921d5",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/apparatus.py": {
+      "sha256": "91c602f401af661514406d9fea4a09a22bf2bba716f259d4d344b675a3c6f427",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge.json": {
+      "sha256": "1a5780cf9700b0033de83094cbc10439cbc19efc308dfaa5188505209b921f7b",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge.py": {
+      "sha256": "fa72a8ff261637f480b0a4b9cc0d763600489fecc8d0453c3904ff63f35dc773",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/PROTOCOL.md": {
+      "sha256": "445958dcbd587504023b40862bc6d7818f8803577c9cb95dcb55793d774c9dd2",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/README.md": {
+      "sha256": "54e19daee6f2557f73e044c6d50ba07defc1dcb8f2bc7e7bc5d91353130122a7",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/PROTOCOL.md": {
+      "sha256": "540129dfba9f212ce112806b2cb43958470bec626498c69b6c971eb69afe0550",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/README.md": {
+      "sha256": "de1bbb54348a3cea4f886e153d5dcd3526f566808b95e331c507ec3952eacef2",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/measure.py": {
+      "sha256": "11aad59c85ada3dbb3117ee7e1480fb1b396b7e23c48a5790ab616ec4c37d056",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/results.json": {
+      "sha256": "1f0f7232b56309463980108e9738f3e3dc3db8258f6792fe7067fb9b846313f3",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/measure.py": {
+      "sha256": "114e54dffca67ee9fa858768d1549bc2bc7adcb2dedb1a0f7f004930931de333",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/results.json": {
+      "sha256": "e6610b5c22a5d28d01745f3a94c196d32d56b1eabe627dfe1653b81a8715c74a",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/emitter.json": {
+      "sha256": "57f3b0e8ce9cdbbd1c3fdbcd6b3d1787c5f37b3a4665308c122c50c409d56db9",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/emitter.py": {
+      "sha256": "9234e5f85db47afd14ab01ab97986c4255df7b37a2fcb0cb40e189f55241656b",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/measure.py": {
+      "sha256": "4667104e410c0f0d66b45f40a9afcf6ca51f13bdeaaa17051dba2e6023704c90",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/mode_reader.py": {
+      "sha256": "5f9796e538f54a5b9ac123547903ef3cfdf30b0a7f2a0a7f72e1ac897621292f",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/readback.py": {
+      "sha256": "feee575046aa570c12a95b1a55da5d14af91ea68d8279ba0e368d5a272d781f6",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/release.json": {
+      "sha256": "d9d86ea235ceb87e8a10105d7fb8270a43e69d85ea8773cea10e8f5dac7de1c9",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/release.py": {
+      "sha256": "c2439ab681955006e08eed7954a03583c124eb561019ce390267e78d42b014d1",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/results.json": {
+      "sha256": "1063378e33a65dfc06e110818de0dcd72b5f5880c328b843e1665ade18d15188",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/test_emission.py": {
+      "sha256": "a6f4e2b441fffbeb6a7fc55a6d80d556efb74275920a0baedaae83c99e8f2db7",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/test_release.py": {
+      "sha256": "4b07edb616203cc30e64cfa8f76810ddd3ea1cc1da2f1a4504fa725f75b70c9b",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/LARGER_TRANSITION.md": {
+      "sha256": "432c0c1b2a5b7062aaba8a2f3efeb0bbb32d1efecb0644b2f3dcc804829f8d80",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/WING_CAPTURE.md": {
+      "sha256": "4144b50f0feddd9d30af5ca15bee07e2da89e7d86c7d7db31c097141f146ff72",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/larger_transition.json": {
+      "sha256": "716b76a34bcc8b30e52836ab3eb59c55a24bf2720988040c9dcff2044030cf97",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/larger_transition.py": {
+      "sha256": "43025cfadbc9de06514db6a4a68398cffdf1b4277ac7fd4d556219865fd48d15",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/wing_capture.json": {
+      "sha256": "bdd30d19ddf6754934b316bb320ecbbb35f16a591cac0e61b13cd362f3c17301",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/wing_capture.py": {
+      "sha256": "e14e64d1efc50f7341735864c77e627ff9ded0fff66be5a116d8ba9dc5d420cd",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_decay/PROTOCOL.md": {
+      "sha256": "dd4896f06224cc42ed154480c8f58afecc57d820940f8f275f4c353238419214",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_decay/README.md": {
+      "sha256": "f6c627ffb3d2c8388f17eb9bd599e8f5368c64b12ab24bd4ea6c87cbb5c23dfa",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_decay/records.json": {
+      "sha256": "502a0f21f214718d6d15333c801611b8ebef871224bee5f458eeecc3f435d01e",
+      "author_repository_head_binding": "identical at stated author head"
+    },
+    "openwave/interval_echo/preparation/row_09/README.md": {
+      "sha256": "1c04e5574317070a4381eb3bb234bb47244f3fa278930835930c8003d63c5ac6",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "openwave/interval_echo/preparation/row_09/check.py": {
+      "sha256": "635721f8b7730c2217ae2761a3287014516b3c2e759cbd3e5421bd14f26e1924",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "openwave/interval_echo/preparation/row_09/science_gate/INTERFACE.md": {
+      "sha256": "6033679073ce4a861cef7e8d6187db89eac208cf991a0419a12b2293f93faa99",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "openwave/interval_echo/preparation/row_09/science_gate/README.md": {
+      "sha256": "d0b8923cb4b4332630a951aca86099ba459e783eb2edf6ebf686ae353e5ddee1",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "openwave/interval_echo/preparation/row_09/science_gate/check.py": {
+      "sha256": "af465d36a4b0f64c91b04f783d11597e2120da3cdb431257242624cb64192e82",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "openwave/interval_echo/preparation/row_09/science_gate/check_interface.py": {
+      "sha256": "26269c61f6ed89b6d900a6095a8176f7c1f46a940343b9c0971dd8bd4a610a89",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/pinned_aperture.py": {
+      "sha256": "6f8cc60a4162f943d37fce138fc6e40ede7217bf4a41e541ac0149d115536105",
+      "author_repository_head_binding": "workspace evidence built on public RER d1108910a"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/pinned_aperture.json": {
+      "sha256": "0fea1534a12c031ae0c7d5531f5189aac085e0d8add9b6db23fdb99b590b7f90",
+      "author_repository_head_binding": "workspace evidence built on public RER d1108910a"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/strand_exterior.json": {
+      "sha256": "b30fe869816b0cd7cabccb6559cccb228d5cc0bf2ac03c3e69a691125c8b6877",
+      "author_repository_head_binding": "identical at public RER d1108910a"
+    },
+    "Lean/SourceLaw/IntervalEchoHeadCharge.lean": {
+      "sha256": "543c387cca9eb402c46bf6a8fc324cde1fdf92e7f5e7c67aa0058810ebb75102",
+      "author_repository_head_binding": "working-tree revision of an author file"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/PROTOCOL.md": {
+      "sha256": "a17afd15ebe87ea2966034665972fc1f35450e6556d9081412eb9da9ce71d993",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/README.md": {
+      "sha256": "110c07bcc73706f4b6a50ae31ea835ef2c7fd36b21c9451c1b7061dede896656",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/__init__.py": {
+      "sha256": "d260d929c65827d9da851f3336b44c945b9e1665cf7f8718ac79667e9fa6a04d",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/measure.py": {
+      "sha256": "ccf0fa1209451106f5dac8842a69ffd3245b5bc06b776b2817f9f286ddba6d48",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/results.json": {
+      "sha256": "f63f2a4069bf56753d82773c3370222d68c98d8bd4f2cacd59a72122685cc964",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/test_measure.py": {
+      "sha256": "ecaa62c8a878b078c85cf0616b7357cc547056811dffe9796e6e43e774c98e71",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/README.md": {
+      "sha256": "b328b25b2259481745df3e60dcfe08d910cd118044192abfb278262be9066d80",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/audit.py": {
+      "sha256": "d5acf07187becd8cc0849bb105dc57069d222c17bbe7c2055b320b107972e7ea",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/receipt.json": {
+      "sha256": "ea74d11c35b1926e3cfa4d5d338cd19f6cff5e23cee88424993fa8980606d26e",
+      "author_repository_head_binding": "local charge-balance research on RER base d1108910a; no public candidate or draw"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/README.md": {
+      "sha256": "30c10adbbb9ba24bd6666e84fe3165287e3f35865697f59c946e2d70e3659de3",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/PROTOCOL.md": {
+      "sha256": "711c2e0c24aa2c2a054249cdc6dc9116f38062ceaffabb57586e564709be541b",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/__init__.py": {
+      "sha256": "5433dbe2dc39c1f27b4ab9fe063ff7b1b28227a5ffe2093f3f1b2febd844c662",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/verify.py": {
+      "sha256": "e8c087a0e4d6e4967c70fef7a94871d77338d0bfd7935a6bc6f6144a2aa362ac",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/receipt.json": {
+      "sha256": "8e377157a733f20574ec3b121d85b131da436e51d32e84c9e9aa9f02f5733a13",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/WAVE_PROTOCOL.md": {
+      "sha256": "95cbe97d509ceeb161b5e3adb9c0b0b91bb7538393ebbe17b0809897524b4ae9",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/recurrence.py": {
+      "sha256": "567ed3df5827faa6f17136a67d41793bdab00a938f9b0b26046cd0b4907f13e2",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/wave_receipt.json": {
+      "sha256": "dfa97584d38b972a46ec9966fe6e1ddfb119e15203f3a0637fc0003b6d599edb",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.py": {
+      "sha256": "8d1b67886e041e68a34bcdca672297160681f479b5cc8b57cf2525c802b8c844",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.json": {
+      "sha256": "bb063523c58e01c16c0002cddec146085eae214f6570417ec669e43198536be7",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.md": {
+      "sha256": "b71cef4ebce77ff9565c5186b9d78aa61a06832b48e3b464b4e7a6695bdf9f89",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/README.md": {
+      "sha256": "554bf8aabb71b6ec21d7c4cd19e78e96aa85091cab4cf9cca0c565fc4c5f40a9",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/PROTOCOL.md": {
+      "sha256": "f4736e6e8990e81da29f62f69cf304f3877efc1ea610b48ce1d5262553d4da1e",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/__init__.py": {
+      "sha256": "2e7cf2b0ae5255ca9a366152f3b06d17b17f4f7e6b58a0d091b3fef04f686e7a",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/measure.py": {
+      "sha256": "5f89a9ba8ba4cb841627d2df35860116563cc635f2d2502dba071cc8d50c6d51",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/results.json": {
+      "sha256": "402d0d92e77d6760ab13b3a8a351226d7fa2e7bc3f6c239fb9b4c06be6b62b41",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/test_measure.py": {
+      "sha256": "ed97d3be2fac8e7cfc656a8ab2e5c6056647212304c499682e17d8b0cc757152",
+      "author_repository_head_binding": "local development result based on d1108910a827557d95858d0decd79e579af49b34"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/measure.py": {
+      "sha256": "62eefeede1683244ac6330f01cd7e41890e1b27c7eb14c135f77e08269bc32e9",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/__init__.py": {
+      "sha256": "ebb9f956ae88bf47639613db0578ae8ea43d6b8a434895475d1b8ef4bc413738",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/README.md": {
+      "sha256": "27266943fff0ede95973955d23261ed8540fe1ca493aa1d9e87384eea09d76ca",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/PROTOCOL.md": {
+      "sha256": "5bc46c18a23b75103ce92e77a22797d60300a47c8d265f18c2046d30a89123bc",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/results.json": {
+      "sha256": "6009225f72304008801f1e245c0b41cc4acfeef6d0dbde9c6fabb0a2a70f5b7e",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/compact.py": {
+      "sha256": "58f0faea09b8fc8d62c498321941c863e10df46114e5a7e4881310aae6e1ce05",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/PROTOCOL.md": {
+      "sha256": "b5963866c320f59a85d8cb57694e708b6329c513997a2db8c56044c82d8d36a2",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/README.md": {
+      "sha256": "16ba32d6c0aa0a98c4a081dd9e1e8498261b82cfe5d07f5fc032879fe9f51d33",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/ReceiverBound.lean": {
+      "sha256": "9b071350cd495851fcdb433864153204664d402f0cc88f2aec65df7c5cd73f2b",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/__init__.py": {
+      "sha256": "26c36fc11fea29311515fcbe5eaa529965c510c9b7ec8b086dbc823df4a1d250",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/measure.py": {
+      "sha256": "7381d21a1348f616039fdb5363cd2418e3c048c2ebd94092a91413024c139498",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/results.json": {
+      "sha256": "e7d974186c55e184d0702f3415cc6b4d00baa84afc255e05eb4d0d797cee3d67",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/short_echo_audit.json": {
+      "sha256": "a9786010cb93b581e256d2fb952ec848dae7be8af4888e7c536b6f26f7213a4d",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/short_echo_audit.py": {
+      "sha256": "f44af7b3b9d2b1e96a1d2079a94952b815b05c2985b81d995c076bf004c68c46",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/test_measure.py": {
+      "sha256": "3399c8ec39fc4aae6e35ace26981fc1ccedb31dc281bf374e20b45f738682df2",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/PROTOCOL.md": {
+      "sha256": "27e0ec3aa77f497b44f239cde3feda597deaa65ff2f29c99873de75e500503d0",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/README.md": {
+      "sha256": "c8fa39b49313a2a242d2bebad422c386e1f06e8822b5003e320f5a20722e0334",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/__init__.py": {
+      "sha256": "c9df1d23cf5729d82dfaabebe92f577d8a0526a5183410553c3b0ac6d77492e8",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/calendar.py": {
+      "sha256": "a6b9e830ff9af4a572a4afd2797f8c1faf94ee5bd2ead13c243bd9984eb39ac1",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/measure.py": {
+      "sha256": "94c834f8d35b6158d63985be85730ae71b595f63b46cc20df1fe8241b4f1f378",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/mode_waves.json": {
+      "sha256": "8cde9298c114ca6e08bd3938a4ccd0e5f74ec8e7693b9d79cf84a2cf8faa1f0b",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/mode_waves.py": {
+      "sha256": "faaa6771fdb900e5e4c9098b76ec6f0debf9db906750f3af8fb0c2acde09f661",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parity.py": {
+      "sha256": "5fb75355727de7a109d65801866f4bd87fc42d0432b421e2728f69e288c7629f",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/results.json": {
+      "sha256": "6a9dc0b1343c0edb8befbf82d9f5e8c0f7375a7f427e53476a902136f64c6ba0",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/validate.py": {
+      "sha256": "e7dfcac35dfa693371a6aac0178f64e0723071a4e9f81a50eb4e8f4659f02ced",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/FAR_PROTOCOL.md": {
+      "sha256": "69c6cffaaa2a635761508f8d331b40711a13142d8034103b0c1115fa82b89dc2",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.json": {
+      "sha256": "d168dfd845855319cfc4273e14ccafd0b7b25cd2ba28ea2d1978de2e18a4f493",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    },
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.py": {
+      "sha256": "d319ea3dc95ef9b4e98a237bcc5244d2f9eb1f6a62d258093bbb3b479ba33e4d",
+      "author_repository_head_binding": "local working-tree addition outside stated author head"
+    }
+  },
+  "current_public_author_head": "d1108910a827557d95858d0decd79e579af49b34",
+  "native_regional_probe_ancestry": "b2bd43af41f32891ea73ba78768e9978608db9e0",
+  "maintainer_decision_pull_request": 754
+}

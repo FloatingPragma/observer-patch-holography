@@ -1,0 +1,1 @@
+🚧 Five spherical releases recover inverse-square attraction at a supplied coupling. The native written pair gives direct contact with a third load. Across every normalized profile of the separate cubic energy model, its calibrated electron gravitational coupling is at least 3.78 × 10⁴² times too large. A native long-range field with physical strength remains open.

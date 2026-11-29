@@ -1,0 +1,3284 @@
+{
+  "verdict": {
+    "all_long_hits": 6144,
+    "all_long_trials": 6144,
+    "simple_max_error": 0.3284522552,
+    "max_short_forecast_error": 0.02577707035,
+    "held_five_max_error": 0.02577707035,
+    "time_ratio_range": [
+      0.9806354891,
+      1.02577707
+    ],
+    "interval_union": [
+      0.9407237405,
+      1.065979857
+    ],
+    "short_forecast_within_ten_percent": 24,
+    "clock_forecast_within_ten_percent": 24,
+    "active_background_resolved": 0
+  },
+  "constant_speed_fit": [
+    0.3449669718,
+    -0.3299642814
+  ],
+  "paths": {
+    "0": {
+      "source": [
+        24664,
+        24825
+      ],
+      "material_path_links": 12
+    },
+    "1": {
+      "source": [
+        26788,
+        26874
+      ],
+      "material_path_links": 12
+    },
+    "2": {
+      "source": [
+        33956,
+        34042
+      ],
+      "material_path_links": 12
+    },
+    "3": {
+      "source": [
+        34904,
+        35065
+      ],
+      "material_path_links": 12
+    },
+    "4": {
+      "source": [
+        61528,
+        61689
+      ],
+      "material_path_links": 12
+    },
+    "5": {
+      "source": [
+        63652,
+        63738
+      ],
+      "material_path_links": 12
+    },
+    "6": {
+      "source": [
+        74916,
+        75002
+      ],
+      "material_path_links": 12
+    },
+    "7": {
+      "source": [
+        75864,
+        76025
+      ],
+      "material_path_links": 12
+    }
+  },
+  "readings": {
+    "0_0": {
+      "addresses": [
+        24664,
+        24825
+      ],
+      "age": 0,
+      "source_mean_local_clock": 1.073242188,
+      "receiver_local_clock": {
+        "mean": 36.77148438,
+        "variance_of_mean": 0.09372329712,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.005823272,
+        "mean_ratio_interval": [
+          0.9699343971,
+          1.042548717
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 35.69824219,
+        "variance_of_mean": 0.09322919285,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 36.78515625,
+        "variance_of_mean": 0.07765293495,
+        "runs": 256
+      },
+      "median_time": 37.0,
+      "exact_median_interval": [
+        36,
+        38
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        38.25390625,
+        38.1875
+      ],
+      "time_to_8_and_32_local_marks": [
+        38.1484375,
+        40.6953125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.35969968,
+      "short_forecast": {
+        "mean": 36.55859375,
+        "variance_of_mean": 0.04343639755
+      },
+      "increments": [
+        2.296875,
+        3.763671875,
+        2.54296875,
+        3.57421875,
+        2.54296875,
+        3.53125,
+        2.51171875,
+        3.515625,
+        2.5234375,
+        3.576171875,
+        2.587890625,
+        3.591796875
+      ],
+      "validation": {
+        "ratio": 1.006197243,
+        "mean_ratio_interval": [
+          0.9724885098,
+          1.040742858
+        ]
+      }
+    },
+    "0_9": {
+      "addresses": [
+        24664,
+        24825
+      ],
+      "age": 9,
+      "source_mean_local_clock": 1.017578125,
+      "receiver_local_clock": {
+        "mean": 36.56835938,
+        "variance_of_mean": 0.08662191653,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.009543837,
+        "mean_ratio_interval": [
+          0.9740347891,
+          1.045939582
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 35.55078125,
+        "variance_of_mean": 0.08775987812,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 36.4453125,
+        "variance_of_mean": 0.07333385991,
+        "runs": 256
+      },
+      "median_time": 36.0,
+      "exact_median_interval": [
+        35,
+        38
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        37.984375,
+        37.875
+      ],
+      "time_to_8_and_32_local_marks": [
+        37.78125,
+        40.39453125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.24246481,
+      "short_forecast": {
+        "mean": 36.22265625,
+        "variance_of_mean": 0.04502923895
+      },
+      "increments": [
+        2.228515625,
+        3.34765625,
+        2.646484375,
+        3.54296875,
+        2.39453125,
+        3.611328125,
+        2.576171875,
+        3.466796875,
+        2.6015625,
+        3.6171875,
+        2.611328125,
+        3.578125
+      ],
+      "validation": {
+        "ratio": 1.006146878,
+        "mean_ratio_interval": [
+          0.9725303746,
+          1.040647095
+        ]
+      }
+    },
+    "0_32": {
+      "addresses": [
+        24664,
+        24825
+      ],
+      "age": 32,
+      "source_mean_local_clock": 1.0234375,
+      "receiver_local_clock": {
+        "mean": 36.78222656,
+        "variance_of_mean": 0.1013813056,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.006117107,
+        "mean_ratio_interval": [
+          0.9692290243,
+          1.043842003
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 35.75878906,
+        "variance_of_mean": 0.1018599529,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 36.93359375,
+        "variance_of_mean": 0.08970390769,
+        "runs": 256
+      },
+      "median_time": 37.0,
+      "exact_median_interval": [
+        35,
+        38
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        38.2734375,
+        38.18359375
+      ],
+      "time_to_8_and_32_local_marks": [
+        38.29296875,
+        40.80078125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.41090571,
+      "short_forecast": {
+        "mean": 36.55859375,
+        "variance_of_mean": 0.04343639755
+      },
+      "increments": [
+        2.296875,
+        3.763671875,
+        2.54296875,
+        3.57421875,
+        2.54296875,
+        3.53125,
+        2.51171875,
+        3.515625,
+        2.5234375,
+        3.576171875,
+        2.587890625,
+        3.591796875
+      ],
+      "validation": {
+        "ratio": 1.010257506,
+        "mean_ratio_interval": [
+          0.9748524043,
+          1.046502866
+        ]
+      }
+    },
+    "1_0": {
+      "addresses": [
+        26788,
+        26874
+      ],
+      "age": 0,
+      "source_mean_local_clock": 1.009765625,
+      "receiver_local_clock": {
+        "mean": 36.57519531,
+        "variance_of_mean": 0.1261908699,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.019406641,
+        "mean_ratio_interval": [
+          0.9781351207,
+          1.061636468
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 35.56542969,
+        "variance_of_mean": 0.1258400973,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 36.62109375,
+        "variance_of_mean": 0.1080920051,
+        "runs": 256
+      },
+      "median_time": 37.0,
+      "exact_median_interval": [
+        35,
+        38
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        35.82421875,
+        35.83203125
+      ],
+      "time_to_8_and_32_local_marks": [
+        38.02734375,
+        40.59765625
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.30310353,
+      "short_forecast": {
+        "mean": 35.87890625,
+        "variance_of_mean": 0.04728310542
+      },
+      "increments": [
+        3.158203125,
+        3.37890625,
+        2.54296875,
+        3.216796875,
+        2.626953125,
+        3.2265625,
+        2.599609375,
+        3.302734375,
+        2.623046875,
+        3.369140625,
+        2.68359375,
+        3.150390625
+      ],
+      "validation": {
+        "ratio": 1.020685901,
+        "mean_ratio_interval": [
+          0.9816127923,
+          1.060718519
+        ]
+      }
+    },
+    "1_9": {
+      "addresses": [
+        26788,
+        26874
+      ],
+      "age": 9,
+      "source_mean_local_clock": 1.037109375,
+      "receiver_local_clock": {
+        "mean": 36.57128906,
+        "variance_of_mean": 0.1205750073,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.012025727,
+        "mean_ratio_interval": [
+          0.9719453882,
+          1.053017973
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 35.53417969,
+        "variance_of_mean": 0.1210116181,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 36.8203125,
+        "variance_of_mean": 0.09717730354,
+        "runs": 256
+      },
+      "median_time": 36.0,
+      "exact_median_interval": [
+        35,
+        38
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        36.0703125,
+        36.171875
+      ],
+      "time_to_8_and_32_local_marks": [
+        38.25,
+        40.703125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.37182742,
+      "short_forecast": {
+        "mean": 36.13671875,
+        "variance_of_mean": 0.04597646336
+      },
+      "increments": [
+        3.291015625,
+        3.244140625,
+        2.505859375,
+        3.38671875,
+        2.572265625,
+        3.3359375,
+        2.701171875,
+        3.388671875,
+        2.515625,
+        3.2421875,
+        2.630859375,
+        3.322265625
+      ],
+      "validation": {
+        "ratio": 1.018916874,
+        "mean_ratio_interval": [
+          0.9816901387,
+          1.057061725
+        ]
+      }
+    },
+    "1_32": {
+      "addresses": [
+        26788,
+        26874
+      ],
+      "age": 32,
+      "source_mean_local_clock": 1.025390625,
+      "receiver_local_clock": {
+        "mean": 36.29882812,
+        "variance_of_mean": 0.1133331748,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.011703865,
+        "mean_ratio_interval": [
+          0.9720801969,
+          1.052278598
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 35.2734375,
+        "variance_of_mean": 0.1151556277,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 36.359375,
+        "variance_of_mean": 0.0930290671,
+        "runs": 256
+      },
+      "median_time": 37.0,
+      "exact_median_interval": [
+        35,
+        38
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        35.75,
+        35.72265625
+      ],
+      "time_to_8_and_32_local_marks": [
+        37.78515625,
+        40.28125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.21281921,
+      "short_forecast": {
+        "mean": 35.87890625,
+        "variance_of_mean": 0.04728310542
+      },
+      "increments": [
+        3.158203125,
+        3.37890625,
+        2.54296875,
+        3.216796875,
+        2.626953125,
+        3.2265625,
+        2.599609375,
+        3.302734375,
+        2.623046875,
+        3.369140625,
+        2.68359375,
+        3.150390625
+      ],
+      "validation": {
+        "ratio": 1.013391399,
+        "mean_ratio_interval": [
+          0.9763482094,
+          1.05138724
+        ]
+      }
+    },
+    "2_0": {
+      "addresses": [
+        33956,
+        34042
+      ],
+      "age": 0,
+      "source_mean_local_clock": 1.05859375,
+      "receiver_local_clock": {
+        "mean": 42.54003906,
+        "variance_of_mean": 0.1472200842,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 0.9913746017,
+        "mean_ratio_interval": [
+          0.9533143701,
+          1.030364446
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 41.48144531,
+        "variance_of_mean": 0.1459171931,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 42.5625,
+        "variance_of_mean": 0.1348498775,
+        "runs": 256
+      },
+      "median_time": 41.5,
+      "exact_median_interval": [
+        41,
+        43
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        45.2421875,
+        45.17578125
+      ],
+      "time_to_8_and_32_local_marks": [
+        43.90234375,
+        46.453125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 14.35269245,
+      "short_forecast": {
+        "mean": 42.91015625,
+        "variance_of_mean": 0.06746146544
+      },
+      "increments": [
+        3.984375,
+        4.64453125,
+        2.525390625,
+        4.50390625,
+        2.49609375,
+        4.46484375,
+        2.45703125,
+        3.486328125,
+        2.544921875,
+        4.625,
+        2.490234375,
+        4.6875
+      ],
+      "validation": {
+        "ratio": 0.9918980428,
+        "mean_ratio_interval": [
+          0.9549639798,
+          1.02976221
+        ]
+      }
+    },
+    "2_9": {
+      "addresses": [
+        33956,
+        34042
+      ],
+      "age": 9,
+      "source_mean_local_clock": 1.020507812,
+      "receiver_local_clock": {
+        "mean": 43.546875,
+        "variance_of_mean": 0.1627000996,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.00378174,
+        "mean_ratio_interval": [
+          0.964293201,
+          1.044250114
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 42.52636719,
+        "variance_of_mean": 0.1646141164,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 43.1640625,
+        "variance_of_mean": 0.1331971412,
+        "runs": 256
+      },
+      "median_time": 43.0,
+      "exact_median_interval": [
+        42,
+        45
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        45.7578125,
+        45.78125
+      ],
+      "time_to_8_and_32_local_marks": [
+        44.625,
+        47.19921875
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 14.56021165,
+      "short_forecast": {
+        "mean": 43.3828125,
+        "variance_of_mean": 0.07178147945
+      },
+      "increments": [
+        4.65625,
+        4.43359375,
+        2.5234375,
+        4.701171875,
+        2.462890625,
+        4.734375,
+        2.435546875,
+        3.45703125,
+        2.349609375,
+        4.509765625,
+        2.5078125,
+        4.611328125
+      ],
+      "validation": {
+        "ratio": 0.9949576805,
+        "mean_ratio_interval": [
+          0.9581731739,
+          1.03271341
+        ]
+      }
+    },
+    "2_32": {
+      "addresses": [
+        33956,
+        34042
+      ],
+      "age": 32,
+      "source_mean_local_clock": 0.9736328125,
+      "receiver_local_clock": {
+        "mean": 42.50195312,
+        "variance_of_mean": 0.1718577516,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 0.9904870278,
+        "mean_ratio_interval": [
+          0.9502748547,
+          1.031627982
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 41.52832031,
+        "variance_of_mean": 0.1730523465,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 42.6875,
+        "variance_of_mean": 0.1453278186,
+        "runs": 256
+      },
+      "median_time": 42.0,
+      "exact_median_interval": [
+        41,
+        44
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        45.26953125,
+        45.43359375
+      ],
+      "time_to_8_and_32_local_marks": [
+        44.05859375,
+        46.5625
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 14.39581333,
+      "short_forecast": {
+        "mean": 42.91015625,
+        "variance_of_mean": 0.06746146544
+      },
+      "increments": [
+        3.984375,
+        4.64453125,
+        2.525390625,
+        4.50390625,
+        2.49609375,
+        4.46484375,
+        2.45703125,
+        3.486328125,
+        2.544921875,
+        4.625,
+        2.490234375,
+        4.6875
+      ],
+      "validation": {
+        "ratio": 0.9948111061,
+        "mean_ratio_interval": [
+          0.9568818318,
+          1.033673216
+        ]
+      }
+    },
+    "3_0": {
+      "addresses": [
+        34904,
+        35065
+      ],
+      "age": 0,
+      "source_mean_local_clock": 0.98828125,
+      "receiver_local_clock": {
+        "mean": 45.64941406,
+        "variance_of_mean": 0.1946093354,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.033404077,
+        "mean_ratio_interval": [
+          0.9912749404,
+          1.076583786
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 44.66113281,
+        "variance_of_mean": 0.1940378488,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 45.3125,
+        "variance_of_mean": 0.1585018382,
+        "runs": 256
+      },
+      "median_time": 45.0,
+      "exact_median_interval": [
+        43,
+        46
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        48.0625,
+        48.0703125
+      ],
+      "time_to_8_and_32_local_marks": [
+        47.0234375,
+        49.578125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 15.30135163,
+      "short_forecast": {
+        "mean": 44.17382812,
+        "variance_of_mean": 0.07750686227
+      },
+      "increments": [
+        4.16015625,
+        4.615234375,
+        2.5234375,
+        4.59375,
+        2.70703125,
+        4.83203125,
+        2.552734375,
+        3.580078125,
+        2.435546875,
+        4.673828125,
+        2.767578125,
+        4.732421875
+      ],
+      "validation": {
+        "ratio": 1.02577707,
+        "mean_ratio_interval": [
+          0.986617103,
+          1.065979857
+        ]
+      }
+    },
+    "3_9": {
+      "addresses": [
+        34904,
+        35065
+      ],
+      "age": 9,
+      "source_mean_local_clock": 1.0625,
+      "receiver_local_clock": {
+        "mean": 45.1171875,
+        "variance_of_mean": 0.1803497913,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.002517143,
+        "mean_ratio_interval": [
+          0.963014208,
+          1.042931812
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 44.0546875,
+        "variance_of_mean": 0.1821210076,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 45.125,
+        "variance_of_mean": 0.1541973039,
+        "runs": 256
+      },
+      "median_time": 44.0,
+      "exact_median_interval": [
+        43,
+        46
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        47.703125,
+        47.68359375
+      ],
+      "time_to_8_and_32_local_marks": [
+        46.73828125,
+        49.2890625
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 15.23667032,
+      "short_forecast": {
+        "mean": 45.00390625,
+        "variance_of_mean": 0.07197046746
+      },
+      "increments": [
+        4.712890625,
+        4.58984375,
+        2.6484375,
+        4.7265625,
+        2.80078125,
+        4.6875,
+        2.67578125,
+        3.6171875,
+        2.49609375,
+        4.765625,
+        2.603515625,
+        4.6796875
+      ],
+      "validation": {
+        "ratio": 1.002690739,
+        "mean_ratio_interval": [
+          0.965309825,
+          1.040983545
+        ]
+      }
+    },
+    "3_32": {
+      "addresses": [
+        34904,
+        35065
+      ],
+      "age": 32,
+      "source_mean_local_clock": 1.0078125,
+      "receiver_local_clock": {
+        "mean": 44.265625,
+        "variance_of_mean": 0.1806841682,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.002078083,
+        "mean_ratio_interval": [
+          0.9614092047,
+          1.043765688
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 43.2578125,
+        "variance_of_mean": 0.1798442766,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 44.15625,
+        "variance_of_mean": 0.1482498468,
+        "runs": 256
+      },
+      "median_time": 44.0,
+      "exact_median_interval": [
+        42,
+        46
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        46.83984375,
+        46.73046875
+      ],
+      "time_to_8_and_32_local_marks": [
+        45.84765625,
+        48.33984375
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 14.90248356,
+      "short_forecast": {
+        "mean": 44.17382812,
+        "variance_of_mean": 0.07750686227
+      },
+      "increments": [
+        4.16015625,
+        4.615234375,
+        2.5234375,
+        4.59375,
+        2.70703125,
+        4.83203125,
+        2.552734375,
+        3.580078125,
+        2.435546875,
+        4.673828125,
+        2.767578125,
+        4.732421875
+      ],
+      "validation": {
+        "ratio": 0.9996020692,
+        "mean_ratio_interval": [
+          0.9616340042,
+          1.038586344
+        ]
+      }
+    },
+    "4_0": {
+      "addresses": [
+        61528,
+        61689
+      ],
+      "age": 0,
+      "source_mean_local_clock": 1.0546875,
+      "receiver_local_clock": {
+        "mean": 38.21289062,
+        "variance_of_mean": 0.1521085702,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.021884467,
+        "mean_ratio_interval": [
+          0.9789263646,
+          1.065811406
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 37.15820312,
+        "variance_of_mean": 0.1521843256,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 38.03125,
+        "variance_of_mean": 0.1232192096,
+        "runs": 256
+      },
+      "median_time": 38.0,
+      "exact_median_interval": [
+        36,
+        40
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        39.625,
+        39.51953125
+      ],
+      "time_to_8_and_32_local_marks": [
+        39.453125,
+        41.98046875
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.78956086,
+      "short_forecast": {
+        "mean": 37.39453125,
+        "variance_of_mean": 0.05180052815
+      },
+      "increments": [
+        2.337890625,
+        3.517578125,
+        2.498046875,
+        3.40625,
+        2.53515625,
+        3.34375,
+        2.5859375,
+        4.51171875,
+        3.318359375,
+        3.375,
+        2.611328125,
+        3.353515625
+      ],
+      "validation": {
+        "ratio": 1.017027055,
+        "mean_ratio_interval": [
+          0.9772825753,
+          1.057735767
+        ]
+      }
+    },
+    "4_9": {
+      "addresses": [
+        61528,
+        61689
+      ],
+      "age": 9,
+      "source_mean_local_clock": 1.048828125,
+      "receiver_local_clock": {
+        "mean": 36.77050781,
+        "variance_of_mean": 0.113081416,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 0.9888386995,
+        "mean_ratio_interval": [
+          0.9503426017,
+          1.028289846
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 35.72167969,
+        "variance_of_mean": 0.1137807472,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 36.96484375,
+        "variance_of_mean": 0.10773106,
+        "runs": 256
+      },
+      "median_time": 37.0,
+      "exact_median_interval": [
+        35,
+        38
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        38.4765625,
+        38.375
+      ],
+      "time_to_8_and_32_local_marks": [
+        38.32421875,
+        40.875
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.42168593,
+      "short_forecast": {
+        "mean": 37.18554688,
+        "variance_of_mean": 0.05218110952
+      },
+      "increments": [
+        2.37890625,
+        3.306640625,
+        2.505859375,
+        3.494140625,
+        2.71484375,
+        3.296875,
+        2.48046875,
+        4.669921875,
+        2.908203125,
+        3.33984375,
+        2.6875,
+        3.40234375
+      ],
+      "validation": {
+        "ratio": 0.9940648143,
+        "mean_ratio_interval": [
+          0.9561464935,
+          1.032943231
+        ]
+      }
+    },
+    "4_32": {
+      "addresses": [
+        61528,
+        61689
+      ],
+      "age": 32,
+      "source_mean_local_clock": 1.009765625,
+      "receiver_local_clock": {
+        "mean": 37.29296875,
+        "variance_of_mean": 0.1102504955,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 0.997284028,
+        "mean_ratio_interval": [
+          0.9592777409,
+          1.036235829
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 36.28320312,
+        "variance_of_mean": 0.1118886761,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 37.19921875,
+        "variance_of_mean": 0.08956556133,
+        "runs": 256
+      },
+      "median_time": 37.0,
+      "exact_median_interval": [
+        36,
+        38
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        38.7421875,
+        38.68359375
+      ],
+      "time_to_8_and_32_local_marks": [
+        38.51953125,
+        41.10546875
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 12.50253756,
+      "short_forecast": {
+        "mean": 37.39453125,
+        "variance_of_mean": 0.05180052815
+      },
+      "increments": [
+        2.337890625,
+        3.517578125,
+        2.498046875,
+        3.40625,
+        2.53515625,
+        3.34375,
+        2.5859375,
+        4.51171875,
+        3.318359375,
+        3.375,
+        2.611328125,
+        3.353515625
+      ],
+      "validation": {
+        "ratio": 0.9947769769,
+        "mean_ratio_interval": [
+          0.9593462716,
+          1.031150819
+        ]
+      }
+    },
+    "5_0": {
+      "addresses": [
+        63652,
+        63738
+      ],
+      "age": 0,
+      "source_mean_local_clock": 1.0078125,
+      "receiver_local_clock": {
+        "mean": 39.16308594,
+        "variance_of_mean": 0.1286669525,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 0.9905399397,
+        "mean_ratio_interval": [
+          0.9525606026,
+          1.029370293
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 38.15527344,
+        "variance_of_mean": 0.1267503888,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 39.08984375,
+        "variance_of_mean": 0.1061723896,
+        "runs": 256
+      },
+      "median_time": 39.0,
+      "exact_median_interval": [
+        37,
+        40
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        38.3125,
+        38.4375
+      ],
+      "time_to_8_and_32_local_marks": [
+        40.48046875,
+        43.05859375
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 13.15474074,
+      "short_forecast": {
+        "mean": 39.53710938,
+        "variance_of_mean": 0.0524763865
+      },
+      "increments": [
+        3.220703125,
+        3.591796875,
+        2.6171875,
+        3.611328125,
+        2.71484375,
+        3.671875,
+        2.70703125,
+        4.763671875,
+        2.724609375,
+        3.609375,
+        2.705078125,
+        3.599609375
+      ],
+      "validation": {
+        "ratio": 0.9886874475,
+        "mean_ratio_interval": [
+          0.9532065079,
+          1.025017812
+        ]
+      }
+    },
+    "5_9": {
+      "addresses": [
+        63652,
+        63738
+      ],
+      "age": 9,
+      "source_mean_local_clock": 1.056640625,
+      "receiver_local_clock": {
+        "mean": 40.17675781,
+        "variance_of_mean": 0.1141209284,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.018139972,
+        "mean_ratio_interval": [
+          0.9813312572,
+          1.055831828
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 39.12011719,
+        "variance_of_mean": 0.1161936105,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 40.07421875,
+        "variance_of_mean": 0.08783072677,
+        "runs": 256
+      },
+      "median_time": 40.0,
+      "exact_median_interval": [
+        38,
+        42
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        39.29296875,
+        39.359375
+      ],
+      "time_to_8_and_32_local_marks": [
+        41.4765625,
+        44.03125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 13.49431761,
+      "short_forecast": {
+        "mean": 39.4609375,
+        "variance_of_mean": 0.0527768667
+      },
+      "increments": [
+        3.32421875,
+        3.427734375,
+        2.64453125,
+        3.529296875,
+        2.84765625,
+        3.630859375,
+        2.658203125,
+        4.8203125,
+        2.775390625,
+        3.623046875,
+        2.626953125,
+        3.552734375
+      ],
+      "validation": {
+        "ratio": 1.015541477,
+        "mean_ratio_interval": [
+          0.9817876722,
+          1.050176168
+        ]
+      }
+    },
+    "5_32": {
+      "addresses": [
+        63652,
+        63738
+      ],
+      "age": 32,
+      "source_mean_local_clock": 1.071289062,
+      "receiver_local_clock": {
+        "mean": 39.69238281,
+        "variance_of_mean": 0.1209323322,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.003927284,
+        "mean_ratio_interval": [
+          0.9666346606,
+          1.042082424
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 38.62109375,
+        "variance_of_mean": 0.1208562514,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 39.5546875,
+        "variance_of_mean": 0.09330935011,
+        "runs": 256
+      },
+      "median_time": 39.0,
+      "exact_median_interval": [
+        38,
+        41
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        38.66796875,
+        38.8671875
+      ],
+      "time_to_8_and_32_local_marks": [
+        40.88671875,
+        43.3984375
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 13.31509648,
+      "short_forecast": {
+        "mean": 39.53710938,
+        "variance_of_mean": 0.0524763865
+      },
+      "increments": [
+        3.220703125,
+        3.591796875,
+        2.6171875,
+        3.611328125,
+        2.71484375,
+        3.671875,
+        2.70703125,
+        4.763671875,
+        2.724609375,
+        3.609375,
+        2.705078125,
+        3.599609375
+      ],
+      "validation": {
+        "ratio": 1.000444598,
+        "mean_ratio_interval": [
+          0.966320498,
+          1.035428224
+        ]
+      }
+    },
+    "6_0": {
+      "addresses": [
+        74916,
+        75002
+      ],
+      "age": 0,
+      "source_mean_local_clock": 1.040039062,
+      "receiver_local_clock": {
+        "mean": 45.09375,
+        "variance_of_mean": 0.1825788909,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.00143136,
+        "mean_ratio_interval": [
+          0.9617993566,
+          1.041970858
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 44.05371094,
+        "variance_of_mean": 0.1847839916,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 45.0390625,
+        "variance_of_mean": 0.1479719573,
+        "runs": 256
+      },
+      "median_time": 45.0,
+      "exact_median_interval": [
+        43,
+        46
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        47.5,
+        47.55859375
+      ],
+      "time_to_8_and_32_local_marks": [
+        46.2734375,
+        48.875
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 15.20702472,
+      "short_forecast": {
+        "mean": 45.02929688,
+        "variance_of_mean": 0.07179450616
+      },
+      "increments": [
+        5.3203125,
+        3.58984375,
+        3.451171875,
+        3.71484375,
+        3.71875,
+        3.66796875,
+        3.642578125,
+        3.53515625,
+        3.455078125,
+        3.578125,
+        3.599609375,
+        3.755859375
+      ],
+      "validation": {
+        "ratio": 1.000216873,
+        "mean_ratio_interval": [
+          0.9634227974,
+          1.037917342
+        ]
+      }
+    },
+    "6_9": {
+      "addresses": [
+        74916,
+        75002
+      ],
+      "age": 9,
+      "source_mean_local_clock": 1.05078125,
+      "receiver_local_clock": {
+        "mean": 46.03515625,
+        "variance_of_mean": 0.1757859772,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.01358906,
+        "mean_ratio_interval": [
+          0.9750364692,
+          1.052987055
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 44.984375,
+        "variance_of_mean": 0.1770096124,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 45.71484375,
+        "variance_of_mean": 0.1532809987,
+        "runs": 256
+      },
+      "median_time": 45.0,
+      "exact_median_interval": [
+        44,
+        47
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        48.15625,
+        48.171875
+      ],
+      "time_to_8_and_32_local_marks": [
+        46.953125,
+        49.4921875
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 15.44014693,
+      "short_forecast": {
+        "mean": 45.41796875,
+        "variance_of_mean": 0.06722820902
+      },
+      "increments": [
+        5.90625,
+        3.576171875,
+        3.521484375,
+        3.474609375,
+        3.5625,
+        3.736328125,
+        3.4765625,
+        3.634765625,
+        3.59375,
+        3.724609375,
+        3.484375,
+        3.7265625
+      ],
+      "validation": {
+        "ratio": 1.00653651,
+        "mean_ratio_interval": [
+          0.9698951737,
+          1.044017368
+        ]
+      }
+    },
+    "6_32": {
+      "addresses": [
+        74916,
+        75002
+      ],
+      "age": 32,
+      "source_mean_local_clock": 1.043945312,
+      "receiver_local_clock": {
+        "mean": 44.82226562,
+        "variance_of_mean": 0.1802338095,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 0.9954022989,
+        "mean_ratio_interval": [
+          0.9560210395,
+          1.035685589
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 43.77832031,
+        "variance_of_mean": 0.1799878551,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 44.89453125,
+        "variance_of_mean": 0.1512278239,
+        "runs": 256
+      },
+      "median_time": 45.0,
+      "exact_median_interval": [
+        43,
+        47
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        47.33984375,
+        47.421875
+      ],
+      "time_to_8_and_32_local_marks": [
+        46.16796875,
+        48.76171875
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 15.15716621,
+      "short_forecast": {
+        "mean": 45.02929688,
+        "variance_of_mean": 0.07179450616
+      },
+      "increments": [
+        5.3203125,
+        3.58984375,
+        3.451171875,
+        3.71484375,
+        3.71875,
+        3.66796875,
+        3.642578125,
+        3.53515625,
+        3.455078125,
+        3.578125,
+        3.599609375,
+        3.755859375
+      ],
+      "validation": {
+        "ratio": 0.9970071568,
+        "mean_ratio_interval": [
+          0.9599755522,
+          1.034942247
+        ]
+      }
+    },
+    "7_0": {
+      "addresses": [
+        75864,
+        76025
+      ],
+      "age": 0,
+      "source_mean_local_clock": 1.025390625,
+      "receiver_local_clock": {
+        "mean": 46.07617188,
+        "variance_of_mean": 0.1897329143,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 0.9824261858,
+        "mean_ratio_interval": [
+          0.9426200356,
+          1.023297126
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 45.05078125,
+        "variance_of_mean": 0.1893472709,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 46.07421875,
+        "variance_of_mean": 0.173676315,
+        "runs": 256
+      },
+      "median_time": 45.0,
+      "exact_median_interval": [
+        43,
+        48
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        48.6171875,
+        48.609375
+      ],
+      "time_to_8_and_32_local_marks": [
+        47.57421875,
+        50.09765625
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 15.56411944,
+      "short_forecast": {
+        "mean": 46.90039062,
+        "variance_of_mean": 0.09314429923
+      },
+      "increments": [
+        5.431640625,
+        3.98046875,
+        3.64453125,
+        3.9921875,
+        3.443359375,
+        3.88671875,
+        3.603515625,
+        3.76171875,
+        3.794921875,
+        3.89453125,
+        3.544921875,
+        3.921875
+      ],
+      "validation": {
+        "ratio": 0.9823845417,
+        "mean_ratio_interval": [
+          0.943753976,
+          1.022079852
+        ]
+      }
+    },
+    "7_9": {
+      "addresses": [
+        75864,
+        76025
+      ],
+      "age": 9,
+      "source_mean_local_clock": 1.076171875,
+      "receiver_local_clock": {
+        "mean": 47.07226562,
+        "variance_of_mean": 0.2066584419,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 1.0067672,
+        "mean_ratio_interval": [
+          0.9658253721,
+          1.048717778
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 45.99609375,
+        "variance_of_mean": 0.2094362147,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 47.16796875,
+        "variance_of_mean": 0.1855358049,
+        "runs": 256
+      },
+      "median_time": 46.0,
+      "exact_median_interval": [
+        45,
+        48
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        49.60546875,
+        49.625
+      ],
+      "time_to_8_and_32_local_marks": [
+        48.57421875,
+        51.15625
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 15.94142706,
+      "short_forecast": {
+        "mean": 46.75585938,
+        "variance_of_mean": 0.08558227031
+      },
+      "increments": [
+        5.9609375,
+        3.814453125,
+        3.662109375,
+        3.806640625,
+        3.73046875,
+        3.796875,
+        3.462890625,
+        3.85546875,
+        3.623046875,
+        3.76171875,
+        3.50390625,
+        3.77734375
+      ],
+      "validation": {
+        "ratio": 1.008814069,
+        "mean_ratio_interval": [
+          0.9693669083,
+          1.049272031
+        ]
+      }
+    },
+    "7_32": {
+      "addresses": [
+        75864,
+        76025
+      ],
+      "age": 32,
+      "source_mean_local_clock": 1.004882812,
+      "receiver_local_clock": {
+        "mean": 45.92285156,
+        "variance_of_mean": 0.2145628649,
+        "runs": 256
+      },
+      "clock_ratio_to_short_forecast": {
+        "ratio": 0.9791571232,
+        "mean_ratio_interval": [
+          0.9376379757,
+          1.021737517
+        ]
+      },
+      "source_to_receiver_local_difference": {
+        "mean": 44.91796875,
+        "variance_of_mean": 0.2151428821,
+        "runs": 256
+      },
+      "native_time": {
+        "mean": 45.9921875,
+        "variance_of_mean": 0.191513241,
+        "runs": 256
+      },
+      "median_time": 46.0,
+      "exact_median_interval": [
+        44,
+        47
+      ],
+      "arrival": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9674313381,
+          1.0
+        ]
+      },
+      "polarimeter_means": [
+        48.56640625,
+        48.42578125
+      ],
+      "time_to_8_and_32_local_marks": [
+        47.36328125,
+        49.92578125
+      ],
+      "hits_by_each_end_meter": [
+        256,
+        256
+      ],
+      "constant_speed_distance": 15.53582136,
+      "short_forecast": {
+        "mean": 46.90039062,
+        "variance_of_mean": 0.09314429923
+      },
+      "increments": [
+        5.431640625,
+        3.98046875,
+        3.64453125,
+        3.9921875,
+        3.443359375,
+        3.88671875,
+        3.603515625,
+        3.76171875,
+        3.794921875,
+        3.89453125,
+        3.544921875,
+        3.921875
+      ],
+      "validation": {
+        "ratio": 0.9806354891,
+        "mean_ratio_interval": [
+          0.9407237405,
+          1.021610087
+        ]
+      }
+    }
+  },
+  "l6_controls": {
+    "0": {
+      "blank": {
+        "count": 0,
+        "trials": 32,
+        "fraction": 0.0,
+        "interval": [
+          0.0,
+          0.2159055159
+        ]
+      },
+      "no_repair": {
+        "count": 0,
+        "trials": 96,
+        "fraction": 0.0,
+        "interval": [
+          0.0,
+          0.07787570118
+        ]
+      },
+      "polar": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9700543105,
+          1.0
+        ]
+      },
+      "opposite_host": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9700543105,
+          1.0
+        ]
+      }
+    },
+    "1": {
+      "blank": {
+        "count": 0,
+        "trials": 32,
+        "fraction": 0.0,
+        "interval": [
+          0.0,
+          0.2159055159
+        ]
+      },
+      "no_repair": {
+        "count": 0,
+        "trials": 96,
+        "fraction": 0.0,
+        "interval": [
+          0.0,
+          0.07787570118
+        ]
+      },
+      "polar": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9700543105,
+          1.0
+        ]
+      },
+      "opposite_host": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9700543105,
+          1.0
+        ]
+      }
+    },
+    "2": {
+      "blank": {
+        "count": 0,
+        "trials": 32,
+        "fraction": 0.0,
+        "interval": [
+          0.0,
+          0.2159055159
+        ]
+      },
+      "no_repair": {
+        "count": 0,
+        "trials": 96,
+        "fraction": 0.0,
+        "interval": [
+          0.0,
+          0.07787570118
+        ]
+      },
+      "polar": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9700543105,
+          1.0
+        ]
+      },
+      "opposite_host": {
+        "count": 256,
+        "trials": 256,
+        "fraction": 1.0,
+        "interval": [
+          0.9700543105,
+          1.0
+        ]
+      }
+    }
+  },
+  "contrasts_on_evolving_material": [
+    {
+      "location": 0,
+      "env": "incumbent",
+      "age": 0,
+      "blank_mean": 213.46875,
+      "release_mean": 211.7382812,
+      "difference": -1.73046875,
+      "approx_simultaneous_interval": [
+        -12.78358675,
+        9.322649247
+      ]
+    },
+    {
+      "location": 0,
+      "env": "incumbent",
+      "age": 9,
+      "blank_mean": 283.0546875,
+      "release_mean": 279.9414062,
+      "difference": -3.11328125,
+      "approx_simultaneous_interval": [
+        -9.485681571,
+        3.259119071
+      ]
+    },
+    {
+      "location": 0,
+      "env": "incumbent",
+      "age": 32,
+      "blank_mean": 291.3125,
+      "release_mean": 290.3710938,
+      "difference": -0.94140625,
+      "approx_simultaneous_interval": [
+        -5.243625118,
+        3.360812618
+      ]
+    },
+    {
+      "location": 0,
+      "env": "archived",
+      "age": 0,
+      "blank_mean": 352.1015625,
+      "release_mean": 352.2695312,
+      "difference": 0.16796875,
+      "approx_simultaneous_interval": [
+        -4.303974806,
+        4.639912306
+      ]
+    },
+    {
+      "location": 0,
+      "env": "archived",
+      "age": 9,
+      "blank_mean": 351.7539062,
+      "release_mean": 352.9296875,
+      "difference": 1.17578125,
+      "approx_simultaneous_interval": [
+        -3.238547713,
+        5.590110213
+      ]
+    },
+    {
+      "location": 0,
+      "env": "archived",
+      "age": 32,
+      "blank_mean": 352.4882812,
+      "release_mean": 354.1484375,
+      "difference": 1.66015625,
+      "approx_simultaneous_interval": [
+        -3.127504731,
+        6.447817231
+      ]
+    },
+    {
+      "location": 1,
+      "env": "incumbent",
+      "age": 0,
+      "blank_mean": 211.6953125,
+      "release_mean": 213.0976562,
+      "difference": 1.40234375,
+      "approx_simultaneous_interval": [
+        -10.21770145,
+        13.02238895
+      ]
+    },
+    {
+      "location": 1,
+      "env": "incumbent",
+      "age": 9,
+      "blank_mean": 280.8476562,
+      "release_mean": 280.0273438,
+      "difference": -0.8203125,
+      "approx_simultaneous_interval": [
+        -8.154391329,
+        6.513766329
+      ]
+    },
+    {
+      "location": 1,
+      "env": "incumbent",
+      "age": 32,
+      "blank_mean": 291.2226562,
+      "release_mean": 289.9609375,
+      "difference": -1.26171875,
+      "approx_simultaneous_interval": [
+        -5.543059344,
+        3.019621844
+      ]
+    },
+    {
+      "location": 1,
+      "env": "archived",
+      "age": 0,
+      "blank_mean": 366.6796875,
+      "release_mean": 366.5742188,
+      "difference": -0.10546875,
+      "approx_simultaneous_interval": [
+        -4.787112914,
+        4.576175414
+      ]
+    },
+    {
+      "location": 1,
+      "env": "archived",
+      "age": 9,
+      "blank_mean": 368.03125,
+      "release_mean": 366.8632812,
+      "difference": -1.16796875,
+      "approx_simultaneous_interval": [
+        -5.639120724,
+        3.303183224
+      ]
+    },
+    {
+      "location": 1,
+      "env": "archived",
+      "age": 32,
+      "blank_mean": 367.7421875,
+      "release_mean": 368.3476562,
+      "difference": 0.60546875,
+      "approx_simultaneous_interval": [
+        -3.736494322,
+        4.947431822
+      ]
+    },
+    {
+      "location": 2,
+      "env": "incumbent",
+      "age": 0,
+      "blank_mean": 187.6328125,
+      "release_mean": 183.3359375,
+      "difference": -4.296875,
+      "approx_simultaneous_interval": [
+        -18.00477472,
+        9.411024722
+      ]
+    },
+    {
+      "location": 2,
+      "env": "incumbent",
+      "age": 9,
+      "blank_mean": 263.3828125,
+      "release_mean": 263.234375,
+      "difference": -0.1484375,
+      "approx_simultaneous_interval": [
+        -10.95228904,
+        10.65541404
+      ]
+    },
+    {
+      "location": 2,
+      "env": "incumbent",
+      "age": 32,
+      "blank_mean": 290.765625,
+      "release_mean": 290.0546875,
+      "difference": -0.7109375,
+      "approx_simultaneous_interval": [
+        -5.188393786,
+        3.766518786
+      ]
+    },
+    {
+      "location": 2,
+      "env": "archived",
+      "age": 0,
+      "blank_mean": 360.765625,
+      "release_mean": 363.3085938,
+      "difference": 2.54296875,
+      "approx_simultaneous_interval": [
+        -2.001447191,
+        7.087384691
+      ]
+    },
+    {
+      "location": 2,
+      "env": "archived",
+      "age": 9,
+      "blank_mean": 362.1796875,
+      "release_mean": 362.296875,
+      "difference": 0.1171875,
+      "approx_simultaneous_interval": [
+        -4.493768703,
+        4.728143703
+      ]
+    },
+    {
+      "location": 2,
+      "env": "archived",
+      "age": 32,
+      "blank_mean": 362.8125,
+      "release_mean": 361.3945312,
+      "difference": -1.41796875,
+      "approx_simultaneous_interval": [
+        -5.839503115,
+        3.003565615
+      ]
+    }
+  ],
+  "primary_320": [
+    {
+      "job": "uniform_0_0",
+      "replicates": 192,
+      "receivers": 21,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "uniform_0_9",
+      "replicates": 192,
+      "receivers": 21,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "uniform_0_32",
+      "replicates": 192,
+      "receivers": 21,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "uniform_53_0",
+      "replicates": 192,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "uniform_53_9",
+      "replicates": 192,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "uniform_53_32",
+      "replicates": 192,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "uniform_191_0",
+      "replicates": 192,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "uniform_191_9",
+      "replicates": 192,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "uniform_191_32",
+      "replicates": 192,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "blank",
+      "replicates": 8,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "no_repair",
+      "replicates": 128,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "polar",
+      "replicates": 128,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "opposite_host",
+      "replicates": 128,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "incumbent_0_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "incumbent_0_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "incumbent_9_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "incumbent_9_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "incumbent_32_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "incumbent_32_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "archive_aligned_0_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_aligned_0_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_aligned_9_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_aligned_9_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_aligned_32_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_aligned_32_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_complex_0_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_complex_0_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_complex_9_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_complex_9_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_complex_32_0",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "archive_complex_32_1",
+      "replicates": 64,
+      "receivers": 24,
+      "all_hits": 1536,
+      "runs_with_any_hit": 64
+    },
+    {
+      "job": "cap_0",
+      "replicates": 128,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "cap_1",
+      "replicates": 128,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "cap_2",
+      "replicates": 128,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "cap_3",
+      "replicates": 128,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "mixture_8",
+      "replicates": 384,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    },
+    {
+      "job": "mixture_9",
+      "replicates": 384,
+      "receivers": 23,
+      "all_hits": 0,
+      "runs_with_any_hit": 0
+    }
+  ],
+  "ordinary_seam": {
+    "arms": {
+      "c0_cap_0": {
+        "receiver": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "local": {
+          "count": 256,
+          "trials": 256,
+          "fraction": 1.0,
+          "interval": [
+            0.9726843946,
+            1.0
+          ]
+        },
+        "first_polarimeter": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "second_polarimeter": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "source_lines": [
+          256,
+          0,
+          0,
+          0
+        ],
+        "first_minus_by_line": [
+          129,
+          0,
+          0,
+          0
+        ]
+      },
+      "c0_cap_1": {
+        "receiver": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "local": {
+          "count": 256,
+          "trials": 256,
+          "fraction": 1.0,
+          "interval": [
+            0.9726843946,
+            1.0
+          ]
+        },
+        "first_polarimeter": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "second_polarimeter": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "source_lines": [
+          0,
+          256,
+          0,
+          0
+        ],
+        "first_minus_by_line": [
+          0,
+          133,
+          0,
+          0
+        ]
+      },
+      "c0_cap_2": {
+        "receiver": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "local": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "first_polarimeter": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "second_polarimeter": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "source_lines": [
+          0,
+          0,
+          256,
+          0
+        ],
+        "first_minus_by_line": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "c0_cap_3": {
+        "receiver": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "local": {
+          "count": 256,
+          "trials": 256,
+          "fraction": 1.0,
+          "interval": [
+            0.9726843946,
+            1.0
+          ]
+        },
+        "first_polarimeter": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "second_polarimeter": {
+          "count": 0,
+          "trials": 256,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.02731560542
+          ]
+        },
+        "source_lines": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "first_minus_by_line": [
+          0,
+          0,
+          0,
+          129
+        ]
+      },
+      "c0_mixture_8": {
+        "receiver": {
+          "count": 0,
+          "trials": 2048,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.003455965935
+          ]
+        },
+        "local": {
+          "count": 1523,
+          "trials": 2048,
+          "fraction": 0.7436523438,
+          "interval": [
+            0.7122786399,
+            0.7733628013
+          ]
+        },
+        "first_polarimeter": {
+          "count": 0,
+          "trials": 2048,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.003455965935
+          ]
+        },
+        "second_polarimeter": {
+          "count": 0,
+          "trials": 2048,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.003455965935
+          ]
+        },
+        "source_lines": [
+          814,
+          561,
+          525,
+          148
+        ],
+        "first_minus_by_line": [
+          424,
+          295,
+          0,
+          69
+        ]
+      },
+      "c0_mixture_9": {
+        "receiver": {
+          "count": 0,
+          "trials": 2048,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.003455965935
+          ]
+        },
+        "local": {
+          "count": 1679,
+          "trials": 2048,
+          "fraction": 0.8198242188,
+          "interval": [
+            0.7918104932,
+            0.8456515597
+          ]
+        },
+        "first_polarimeter": {
+          "count": 0,
+          "trials": 2048,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.003455965935
+          ]
+        },
+        "second_polarimeter": {
+          "count": 0,
+          "trials": 2048,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.003455965935
+          ]
+        },
+        "source_lines": [
+          982,
+          382,
+          369,
+          315
+        ],
+        "first_minus_by_line": [
+          507,
+          214,
+          0,
+          142
+        ]
+      }
+    },
+    "predicted_12_link_change": 0.0,
+    "conditional_prediction_interval": [
+      -0.004552600903,
+      0.004552600903
+    ],
+    "observed_12_link_change": 0.0,
+    "observed_interval": [
+      -0.003455965935,
+      0.003455965935
+    ],
+    "exact_collar_change": 0.05776226505,
+    "ordinary_mean_energy_change": 0
+  },
+  "new_seam": [
+    0,
+    5
+  ],
+  "spectrally_matched_source": {
+    "arms": {
+      "calibrated_cap_4": {
+        "receiver": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "local": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "first_polarimeter": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "second_polarimeter": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "source_lines": [
+          512,
+          0,
+          0,
+          0
+        ],
+        "first_minus_by_line": [
+          253,
+          0,
+          0,
+          0
+        ]
+      },
+      "calibrated_cap_5": {
+        "receiver": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "local": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "first_polarimeter": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "second_polarimeter": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "source_lines": [
+          0,
+          512,
+          0,
+          0
+        ],
+        "first_minus_by_line": [
+          0,
+          246,
+          0,
+          0
+        ]
+      },
+      "calibrated_cap_6": {
+        "receiver": {
+          "count": 0,
+          "trials": 512,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.0137523665
+          ]
+        },
+        "local": {
+          "count": 0,
+          "trials": 512,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.0137523665
+          ]
+        },
+        "first_polarimeter": {
+          "count": 0,
+          "trials": 512,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.0137523665
+          ]
+        },
+        "second_polarimeter": {
+          "count": 0,
+          "trials": 512,
+          "fraction": 0.0,
+          "interval": [
+            0.0,
+            0.0137523665
+          ]
+        },
+        "source_lines": [
+          0,
+          0,
+          512,
+          0
+        ],
+        "first_minus_by_line": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calibrated_cap_7": {
+        "receiver": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "local": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "first_polarimeter": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "second_polarimeter": {
+          "count": 512,
+          "trials": 512,
+          "fraction": 1.0,
+          "interval": [
+            0.9862476335,
+            1.0
+          ]
+        },
+        "source_lines": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "first_minus_by_line": [
+          0,
+          0,
+          0,
+          251
+        ]
+      },
+      "calibrated_cap_8": {
+        "receiver": {
+          "count": 3029,
+          "trials": 4096,
+          "fraction": 0.7395019531,
+          "interval": [
+            0.717423479,
+            0.7607649942
+          ]
+        },
+        "local": {
+          "count": 3029,
+          "trials": 4096,
+          "fraction": 0.7395019531,
+          "interval": [
+            0.717423479,
+            0.7607649942
+          ]
+        },
+        "first_polarimeter": {
+          "count": 3029,
+          "trials": 4096,
+          "fraction": 0.7395019531,
+          "interval": [
+            0.717423479,
+            0.7607649942
+          ]
+        },
+        "second_polarimeter": {
+          "count": 3029,
+          "trials": 4096,
+          "fraction": 0.7395019531,
+          "interval": [
+            0.717423479,
+            0.7607649942
+          ]
+        },
+        "source_lines": [
+          1676,
+          1059,
+          1067,
+          294
+        ],
+        "first_minus_by_line": [
+          815,
+          513,
+          0,
+          149
+        ]
+      },
+      "calibrated_cap_9": {
+        "receiver": {
+          "count": 3331,
+          "trials": 4096,
+          "fraction": 0.8132324219,
+          "interval": [
+            0.793440424,
+            0.8319569231
+          ]
+        },
+        "local": {
+          "count": 3331,
+          "trials": 4096,
+          "fraction": 0.8132324219,
+          "interval": [
+            0.793440424,
+            0.8319569231
+          ]
+        },
+        "first_polarimeter": {
+          "count": 3331,
+          "trials": 4096,
+          "fraction": 0.8132324219,
+          "interval": [
+            0.793440424,
+            0.8319569231
+          ]
+        },
+        "second_polarimeter": {
+          "count": 3331,
+          "trials": 4096,
+          "fraction": 0.8132324219,
+          "interval": [
+            0.793440424,
+            0.8319569231
+          ]
+        },
+        "source_lines": [
+          1960,
+          719,
+          765,
+          652
+        ],
+        "first_minus_by_line": [
+          974,
+          372,
+          0,
+          329
+        ]
+      }
+    },
+    "predicted_12_link_change": 0.08333333333,
+    "conditional_prediction_interval": [
+      0.07989524171,
+      0.08447936388
+    ],
+    "observed_12_link_change": 0.07373046875,
+    "observed_interval": [
+      0.03267542988,
+      0.1145334441
+    ],
+    "exact_collar_change": 0.05776226505,
+    "ordinary_mean_energy_change": 0
+  },
+  "finite_room_selection": 8
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "oph.openwave.local-transfer-verification.v1",
+  "verified_at": "2026-11-29T17:39:39+07:00",
+  "tag": "mamenas-visser-openwave-09-22-30-premises-r2-20261129",
+  "commit": "8d1df138756d47900d6cc66e2c1111ff4b66c3f2",
+  "tree": "26c75c174bd5adb07094a66468dd2ca3fcfa8726",
+  "bundle": {
+    "file": "followup.bundle",
+    "sha256": "4f06a7126e87cb87be18068e8786fdb7b4e7eb000b4fd613c0b9a1b58ef3967f",
+    "bytes": 1584270,
+    "sole_prerequisite": "2cc51dde88f51960dc82a6c23d30d1f15ad85aa8",
+    "independent_import": "Public source and preceding bundle only"
+  },
+  "openwave_research_patch": {
+    "file": "platform.patch",
+    "sha256": "dc969ef30a8100ef3aaadaa9927a9e63d5683ba09b70845e8c1c68e4aa1ff9de",
+    "bytes": 14593,
+    "paths_changed": 5,
+    "review": "PATCH_REVIEW.md"
+  },
+  "scope": {
+    "09": "partial",
+    "22": "open",
+    "30": "partial",
+    "filing": "Local research preparation. All three full-credit filings are on hold."
+  },
+  "checks": {
+    "release_source_hashes": 108,
+    "integrated_index_hashes": 8,
+    "local_links": {
+      "checked": 236,
+      "unresolved": 0
+    },
+    "exact_primary_receipts": 8,
+    "native_sampler_comparisons": 2,
+    "four_formal_files_compiled_with_warnings_as_errors": [
+      "Recoil.lean",
+      "CentreTwist.lean",
+      "AutonomousModes.lean",
+      "FrontRecords.lean"
+    ],
+    "python": "3.12.6",
+    "scipy": "1.18.1",
+    "numpy_2_3_5": {
+      "pytest": "9.0.2",
+      "candidate_and_release_suite": {
+        "passed": 341,
+        "pytest_seconds": 37.51
+      },
+      "supplement_suite_on_exact_tag": {
+        "passed": 21,
+        "pytest_seconds": 4.79
+      }
+    },
+    "numpy_2_5_3": {
+      "pytest": "9.1.1",
+      "candidate_and_release_suite_on_exact_tag": {
+        "passed": 341,
+        "pytest_seconds": 33.82
+      }
+    }
+  },
+  "independent_review": {
+    "reviewer": "Separate Codex reviewer of the three-row release",
+    "decision": "Pass for the local historical research release on this exact tag",
+    "verified": "Bundle/tag and base, 108 source and eight integration hashes, scientific holds, research-only patch, and both historical and installed sampling paths for rows 9 and 30."
+  }
+}

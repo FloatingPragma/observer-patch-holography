@@ -1,0 +1,163 @@
+{
+  "sky": {
+    "Sloan_configurations": {
+      "BAOonly_BBN": {
+        "Omega_k": 0.0,
+        "likelihoods": [
+          "Cooke17",
+          "DR12LRGbao",
+          "DR16LRGbao",
+          "DR16QSObao",
+          "DR16ELGbao",
+          "DR16LYAUTO",
+          "DR16LYxQSO",
+          "MGS"
+        ],
+        "sum_mnu_eV": 0.06,
+        "w": -1.0
+      },
+      "CMB": {
+        "Omega_k": 0.0,
+        "likelihoods": [
+          "plik",
+          "lowl",
+          "simall"
+        ],
+        "sum_mnu_eV": 0.06,
+        "w": -1.0
+      },
+      "CMB_BAO": {
+        "Omega_k": 0.0,
+        "likelihoods": [
+          "plik",
+          "lowl",
+          "simall",
+          "DR12LRGbao",
+          "DR16LRGbao",
+          "DR16QSObao",
+          "DR16ELGbao",
+          "DR16LYAUTO",
+          "DR16LYxQSO",
+          "MGS"
+        ],
+        "sum_mnu_eV": 0.06,
+        "w": -1.0
+      },
+      "CMB_BAOnoLya": {
+        "Omega_k": 0.0,
+        "likelihoods": [
+          "plik",
+          "lowl",
+          "simall",
+          "DR12LRGbao",
+          "DR16LRGbao",
+          "DR16QSObao",
+          "DR16ELGbao",
+          "MGS"
+        ],
+        "sum_mnu_eV": 0.06,
+        "w": -1.0
+      }
+    },
+    "matching_Sloan_originals": {
+      "BAOonly_BBN": [
+        4447,
+        4305,
+        4298,
+        4315
+      ],
+      "CMB": [
+        10545,
+        10433,
+        10610,
+        10593
+      ],
+      "CMB_BAO": [
+        9953,
+        10011,
+        10005,
+        10151
+      ],
+      "CMB_BAOnoLya": [
+        19512,
+        19175,
+        19688,
+        19718
+      ]
+    },
+    "primary_Cobaya_files": {
+      "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt": [
+        15051,
+        "00f3766f7a7b6370d21323886cd72869087b2b1346a04d729c8f3bc9e65ef698"
+      ],
+      "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt": [
+        15173,
+        "33b154eebdf4e9dca3b8f02ed2680120879d35c10b32fef42261a490104e1dc1"
+      ],
+      "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt": [
+        14880,
+        "d4717e7e5a13de851c86f24c87213faccef2b5f8747900274ab509d9dfa40aa2"
+      ],
+      "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt": [
+        14787,
+        "c827cd767a4864ca28aa15c902bda32004e803050d4be330e25aefddd78b5c36"
+      ],
+      "cobaya/base/planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt": [
+        19473,
+        "1e36e72482f4d94bbbc0f737bd5df3019aee9e749e3b13f87d44ca3b53ccec50"
+      ],
+      "cobaya/base/planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt": [
+        19440,
+        "fe4965b09dfff6f0ad170af2a59b726446157ac6c42d466a0540136f24a3518d"
+      ],
+      "cobaya/base/planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt": [
+        19681,
+        "b0bf4ea50e3b117a2dbccbbcf26ebff2292f6034cb3dbe7c161caed50fdc8b7b"
+      ],
+      "cobaya/base/planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt": [
+        19496,
+        "c92596987cd6afb0d107cb77d840bdf21d1c4cf4eeae643680d93adc21d9ea22"
+      ]
+    },
+    "published_forest": [
+      39.32,
+      0.33,
+      8.6,
+      0.066,
+      0.225
+    ],
+    "source_code_sha256": {
+      "oph-model-sim/oph_model_sim/bigboard.py": "4d2dda5c3b30721d0dcf3e9b5f4cd69c7298411274ff4ce616793b7924c5ea90",
+      "oph-model-sim/oph_model_sim/boards.py": "14186325d771bd8c76a0d15497277a421a4aa117ea9494a63fb15600e2c29728",
+      "reverse-engineering-reality/model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+      "reverse-engineering-reality/model/experiments/mamenas_visser_formation/geometry.py": "aed3b50ec3f1841b5fbf8adc9dee5cf768a4fc74ef6440dbd6f898692d92f79b",
+      "reverse-engineering-reality/model/experiments/mamenas_visser_formation/reader.py": "f0deb49f4054cce7e52bf80423b88c13c730f3685da5f6c2b3933274c4efc94f"
+    }
+  },
+  "upstream": {
+    "commit": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+    "models_sha256": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f",
+    "official_rows": {
+      "19": {
+        "comparison": "| Dark matter candidate | \ud83d\udea7 | \ud83d\udea7 | \ud83d\udea7 | \u26a0\ufe0f | \ud83d\udea7 | \ud83d\udea7 | \ud83d\udea7 | static |",
+        "criterion": "a stable neutral massive state",
+        "public_detail_sha256": "ac6c47e68ab1c4a5127cb9df6fb77f4f3eee1c3cffefe7eb83156895074b6842"
+      },
+      "26": {
+        "comparison": "| Gravity: Newton limit (GEM) | \u26a0\ufe0f | \ud83d\udea7 | \u26a0\ufe0f | \ud83d\udea7 | \ud83d\udea7 | \ud83d\udea7 | \ud83d\udea7 | both |",
+        "criterion": "attractive 1/r\u00b2 between masses, via the GEM route; the strength (G) credited only when it follows from the model's own mechanism, never fitted",
+        "public_detail_sha256": "8c9a0ffea298a614a566096103ec20dd32beecae78a7b1100c0ed7535be29217"
+      },
+      "27": {
+        "comparison": "| Gravity: local metric phenomena | \ud83d\udea7 | \ud83d\udea7 | \u26a0\ufe0f | \ud83d\udea7 | \ud83d\udea7 | \u26a0\ufe0f | \ud83d\udea7 | both |",
+        "criterion": "light bending, gravitational time dilation / Shapiro delay",
+        "public_detail_sha256": "1c9167e0a6794fae572ab4bb7786983e9de7ca87212ea6374dec1e54da67a219"
+      },
+      "28": {
+        "comparison": "| Cosmology: \u039b / cosmic acceleration | \ud83d\udea7 | \ud83d\udea7 | \ud83d\udea7 | \ud83d\udea7 | \u26a0\ufe0f | \ud83d\udea7 | \ud83d\udea7 | static |",
+        "criterion": "\u039b from the model's own mechanism, never fitted; every remaining gap and a falsification named",
+        "public_detail_sha256": "309919638acd7b1d5fa987bf7c5c35914e139495c7a09bf85f1ab8eb5c59c6fa"
+      }
+    }
+  }
+}

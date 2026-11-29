@@ -52,7 +52,7 @@ Sources · [executable_observer_construction.tex](../../../paper/executable_obse
 | [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient |  |
 | [FT-STRICT-WEDGE](../../evaluation/EVIDENCE.md#ft-strict-wedge) Strict repair with an order-independent endpoint and a retained phase on an intercell wedge |  |
 | [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity |  |
-| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector |  |
+| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | **Counterexample**. Observer records · [Two readers resolve six native current directions](../../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md) |
 | [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment |  |
 | [FT-MATTER](../../evaluation/EVIDENCE.md#ft-matter) Matter-sector and fermion premises |  |
 
@@ -64,12 +64,12 @@ Sources · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_con
 
 | Requirement | Assessment |
 | --- | --- |
-| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames |  |
-| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress |  |
-| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress |  |
-| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume |  |
-| [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control |  |
-| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant |  |
+| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Open |
+| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Open |
+| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Open |
+| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Open |
+| [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control | Open |
+| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant | Open |
 
 ## Clock dilation, three-dimensional fields, signal timing and bound-pair dynamics
 
@@ -79,7 +79,7 @@ Sources · [README.md](https://github.com/FloatingPragma/observer-patch-holograp
 
 | Requirement | Assessment |
 | --- | --- |
-| [OBS-01](../../evaluation/EVIDENCE.md#obs-01) Time dilation of a moving clock |  |
+| [OBS-01](../../evaluation/EVIDENCE.md#obs-01) Time dilation of a moving clock | **Partial**. Records on supplied settings · [Two returning material hands on a common pulse clock at independently ranged speeds](openwave/row_21/pulse_clock/README.md) |
 | [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers |  |
 | [OBS-03](../../evaluation/EVIDENCE.md#obs-03) Earliest decodable message in observer time |  |
 | [OBS-04](../../evaluation/EVIDENCE.md#obs-04) Formation of an enduring pair in an ordinary encounter |  |
@@ -97,16 +97,16 @@ Sources · [SPEC.md](../interval_echo/SPEC.md) · [recovering_observer_spacetime
 
 | Requirement | Assessment |
 | --- | --- |
-| [PATCH-01](../../evaluation/EVIDENCE.md#patch-01) A fixed observer reads a material timing record |  |
-| [PATCH-02](../../evaluation/EVIDENCE.md#patch-02) Own-history clock transport and fixed-home reunion |  |
-| [PATCH-03](../../evaluation/EVIDENCE.md#patch-03) A prepared excitation persists and is locally detectable |  |
-| [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation |  |
+| [PATCH-01](../../evaluation/EVIDENCE.md#patch-01) A fixed observer reads a material timing record | **Demonstrated**. Observer records · [Two local material clocks predict each other's held readings on changing seams](openwave/row_03/clock_standard/README.md) |
+| [PATCH-02](../../evaluation/EVIDENCE.md#patch-02) Own-history clock transport and fixed-home reunion | **Demonstrated**. Observer records · [Two owners read both hands and the full moving history through one local reunion register](openwave/row_21/pulse_clock/README.md) |
+| [PATCH-03](../../evaluation/EVIDENCE.md#patch-03) A prepared excitation persists and is locally detectable | **Demonstrated**. Observer records · [Terminal purity census identifies a protected local excitation through 150 free bookings](openwave/row_04/independent_release/README.md) |
+| [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation | **Demonstrated**. Observer records · [Reference-entangled marked material detected after four serviced hops](openwave/stock_transport/README.md) |
 | [PATCH-05](../../evaluation/EVIDENCE.md#patch-05) Smooth 3+1D description of a finite observer menu |  |
 | [PATCH-06](../../evaluation/EVIDENCE.md#patch-06) Three independent spatial response components in local patch records |  |
 | [PATCH-07](../../evaluation/EVIDENCE.md#patch-07) Three spatial response components reach neighbouring patches |  |
 | [PATCH-08](../../evaluation/EVIDENCE.md#patch-08) Two kinds of material hand agree on the same accepted repair events |  |
 | [PATCH-09](../../evaluation/EVIDENCE.md#patch-09) Optically ranged reunion on held native links and motion schedules |  |
-| [PATCH-10](../../evaluation/EVIDENCE.md#patch-10) Excess gravity predicted from retained patch records |  |
+| [PATCH-10](../../evaluation/EVIDENCE.md#patch-10) Excess gravity predicted from retained patch records | Open |
 
 ## OpenWave empirical criteria
 
@@ -114,58 +114,58 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
 
-**Mamenas-Visser law** · 3 of 31 assessed · 3 partial.
+**Mamenas-Visser law** · 3 demonstrated, 17 partial, 11 open of 31.
 
 ### PARTICLE - ELECTRON
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) |  |
-| [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | **Partial**. Records on supplied settings · [One-anchor test of opposite material signs and separated internal transitions](openwave/row_02/README.md) |
-| [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) | **Partial**. Records on supplied settings · [Directed internal turns on repeated contact and a test of their frequency against host material](openwave/row_03/README.md) |
-| [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Partial**. Records on supplied settings · [Discovery and all-time return of a sharp mark on uniformly prepared ports](openwave/row_04/uniform_release/README.md) |
-| [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) |  |
-| [OW-06](../../evaluation/EVIDENCE.md#ow-06) Angular momentum J (spin ℏ/2) (dynamic) |  |
-| [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) |  |
+| [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) | **Partial**. Records on supplied settings · [Face-order transport and a scalar-flux test on a measured one-mark sphere donor](openwave/row_01/gauge_flux/README.md) |
+| [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | **Partial**. Records on supplied settings · [Opposite cyclic recoil and free density spectra on the 18 naturally formed singletons](openwave/row_02/charged_recoil/README.md) |
+| [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) | **Partial**. Records on supplied settings · [Orbital flight histories under the all-encounter and negative-sign clocks](openwave/row_03/free_carried_clock/README.md) |
+| [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Demonstrated**. Observer records · [Blinded polarization localization on matched free histories and a homogeneous-material channel test](openwave/row_04/independent_release/README.md) |
+| [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) | **Open**. Records on supplied settings · [Coincident charge and polarization at a separate clear receiver](openwave/row_05/charged_receiver/README.md) |
+| [OW-06](../../evaluation/EVIDENCE.md#ow-06) Angular momentum J (spin ℏ/2) (dynamic) | **Open**. Records on supplied settings · [Calibrated pair angular-momentum projector on charged ejecta](openwave/row_07/charged_exchange/README.md) |
+| [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) | **Open**. Records on supplied settings · [Independent-host and matched-marginal controls through a physical exchange](openwave/row_07/charged_exchange/README.md) |
 
 ### PARTICLE - FULL SPECTRUM
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) |  |
-| [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) |  |
-| [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
-| [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
-| [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) |  |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) |  |
-| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) |  |
-| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) |  |
-| [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
-| [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
-| [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) |  |
+| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) | **Demonstrated**. Records on supplied settings · [Same-pair charge cancellation and conserved neutral observer-time energy export](openwave/row_08/matched_clock_wire/README.md) |
+| [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) | **Partial**. Records on supplied settings · [Two-body recoil of the same neutral decay product](openwave/row_09/recoil_endpoint/README.md) |
+| [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) | **Partial**. Records on supplied settings · [Three-flavour flight and independent charged-endpoint angle reconstruction](openwave/row_24/README.md#ow-10) |
+| [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) | **Partial**. Records on supplied settings · [Exact number of charged-band minima, recoil ratios and an all-starts frequency test](openwave/row_11/README.md) |
+| [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. Records on supplied settings · [Fractional impulse and independent five-port holonomy at every native address](openwave/row_12/README.md) |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Records on supplied settings · [Measured three-colour correlations and the separated-fragment control](openwave/row_16/README.md#row-13) |
+| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. Records on supplied settings · [Nominated proton and neutron ordering and held signed charge-radius profiles](openwave/row_16/README.md#row-14) |
+| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. Records on supplied settings · [Two neutron forecasts from an independently fixed proton anchor](openwave/row_16/README.md#row-15) |
+| [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) | **Partial**. Records on supplied settings · [Six-site quadrupole and compound return compared with separately timed fragments](openwave/row_16/README.md#row-16) |
+| [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) | **Partial**. Records on supplied settings · [An exterior-triggered daughter with a changed nuclear charge count, preserved internal colour and two exterior material polarizations](openwave/row_17/material_daughters/README.md). OpenWave · [🚧 M10 Interval Echo](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L452). Mamenas–Visser full-credit submission · [HOLD](../../../openwave/mamenas_visser/row_17_source_review/README.md) |
+| [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) | **Open**. Records on supplied settings · [Colour-pair production work and a failed held heavy–light splitting](openwave/observer_metrology/mesons/README.md) |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Records on supplied settings · [Transported modular charge, balanced impulse and ordinary pointer work](openwave/row_19/README.md) |
 
 ### FORCES
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
-| [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
-| [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) |  |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) |  |
-| [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) |  |
-| [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) |  |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) |  |
-| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) |  |
+| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | **Partial**. Records on supplied settings · [Electric potential from a marker’s directed return time, local clocks and link currents](openwave/row_20/FAR_FIELD.md) |
+| [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) | **Partial**. Records on supplied settings · [Speed-independent pulse clock, contraction and a physical home reunion in five collinear frames](openwave/row_21/pulse_clock/README.md) |
+| [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Partial**. Records on supplied settings · [Measured charge transport writes stored link parity whose minimum work rises linearly at fixed charges](openwave/row_22/flux_work/README.md). OpenWave · [🚧 M10 Interval Echo](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L458). Mamenas–Visser full-credit submission · [HOLD](../../../openwave/mamenas_visser/row_22_source_review/README.md) |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Partial**. Records on supplied settings · [Core-radius cutoff response and fixed-aperture momentum test](openwave/row_23/README.md) |
+| [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Partial**. Records on supplied settings · [A charged daughter and sequential recapture of its emitted energy on the same socket](openwave/row_09/recapture/README.md) |
+| [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) | **Open**. Records on supplied settings · [Mirrored source, spin detector and same-event charge-transfer census](openwave/row_25/README.md) |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Records on supplied settings · [Constrained entropy saturation, conserved pair scores and independent material geometry](openwave/row_26/README.md) |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Records on supplied settings · [Source-dependent receiver times and normalized material-pulse directions](openwave/row_27/README.md) |
+| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. Records on supplied settings · [Material-clock stopping times, complete shared sign histories and observed acoustic distances](openwave/row_28/README.md) |
 
 ### WAVES + QUANTUM EMERGENCE
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) |  |
-| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) |  |
-| [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) |  |
+| [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) | **Open**. Records on supplied settings · [Zero-winding Maxwell test on the pentagons transmitting two source contrasts](openwave/row_29/maxwell_modes/README.md) |
+| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. Records on supplied settings · [Dispersion of ordinary matter and the range of its public booking signal](openwave/row_30/autonomous_modes/README.md) |
+| [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) | **Demonstrated**. Records on supplied settings · [Four hydrogen-like bound standing modes on the supplied radial probe, with all three higher bindings within 5%](openwave/row_31/coulomb_spectrum/README.md). OpenWave · [🚧 M10 Interval Echo](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L468). Mamenas–Visser full-credit submission · [HOLD](../../../openwave/mamenas_visser/row_31_source_review/README.md) |
 
 ## Hypothetical gravitational particle
 
@@ -234,7 +234,7 @@ These requirements demand that the same physical system supply the quantities us
 | Joint requirement | Assessment |
 | --- | --- |
 | [Every premise assigned to the law is fulfilled by one unchanged law on one process.](../../evaluation/EVIDENCE.md#joint-one-law) |  |
-| [The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.](../../evaluation/EVIDENCE.md#joint-einstein-together) |  |
+| [The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.](../../evaluation/EVIDENCE.md#joint-einstein-together) | Open |
 | [Gauge currents act on those excitations through the law's operations; detector, generator, clock and currents refer to the same object.](../../evaluation/EVIDENCE.md#joint-matter-together) |  |
 | [Finite patches measure both the current response and the stress of one bound excitation with their own clocks and records.](../../evaluation/EVIDENCE.md#joint-patch-measurement) |  |
 | [The rest energy and the inertia of every bound excitation follow one dictionary.](../../evaluation/EVIDENCE.md#joint-relativistic-matter) |  |

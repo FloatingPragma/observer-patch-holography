@@ -1,0 +1,39 @@
+{
+  "schema": "oph.mv.parallel_particle_research.v1",
+  "local_assessments": {
+    "OW-08": "Partial",
+    "OW-09": "Partial"
+  },
+  "full_credit_verdict": "HOLD",
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "component_bindings": {
+    "row_08/particle_hole": {
+      "source_manifest_sha256": "1f98ce7967c0308962064e6210106435908848d8c362848bc57f37ce20c8d2c6",
+      "submittable": false
+    },
+    "row_08/modal_attachment": {
+      "source_manifest_sha256": "69cc1a401a7f8102308eb24b9ec0fa178f556f2f2d25d6d398e586a25878b31c",
+      "submittable": false
+    },
+    "row_09/phase_transport": {
+      "source_manifest_sha256": "b09839bad7cc0d6f470a30e4ea2dfe3245d331adf46a0e117ee4fb11ef3f9a33",
+      "submittable": false
+    },
+    "row_09/coulomb_source": {
+      "source_manifest_sha256": "5c3b8567e7b262d42fb1669dfd4f953fbffac33d70f0964a5e4172d4909ba09b",
+      "submittable": false
+    },
+    "row_09/full_sign_shell": {
+      "source_manifest_sha256": "be824b5b5955ab9603760d46444eed1a45febda0a4c590a1d4a5b17b1b9ecbaf",
+      "submittable": false
+    },
+    "row_09/native_energy_transfer": {
+      "source_manifest_sha256": "e1be6276a82f1c9c1cc6e7f491dccf2fbed2d8b4d7bd188065eaec3704d2d600",
+      "submittable": false
+    }
+  },
+  "openwave_head": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "rer_head": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "upstream_actions": []
+}

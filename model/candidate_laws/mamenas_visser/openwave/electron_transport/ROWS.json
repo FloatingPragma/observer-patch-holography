@@ -1,0 +1,292 @@
+{
+  "studies": {
+    "row_01/gauge_flux": {
+      "commands": [
+        [
+          "row_01.gauge_flux.measure"
+        ]
+      ],
+      "replays": [
+        "headline.py"
+      ],
+      "designs": [
+        "DESIGN.md"
+      ],
+      "terms": [
+        [
+          "measure.py",
+          "route_counts",
+          "first sign, complete transport refusals, returned mark and orbital comparison"
+        ],
+        [
+          "measure.py",
+          "flux_probabilities",
+          "closed-face phase on a resolved or coherent material route"
+        ],
+        [
+          "measure.py",
+          "rail_probabilities",
+          "separately recorded scalar reference"
+        ]
+      ]
+    },
+    "row_02/charged_recoil": {
+      "commands": [
+        [
+          "row_02.charged_recoil"
+        ],
+        [
+          "row_02.charged_recoil.spectrum"
+        ]
+      ],
+      "replays": [
+        "headline.py",
+        "structure_read.py"
+      ],
+      "designs": [
+        "DESIGN.md",
+        "STRUCTURE.md"
+      ],
+      "terms": [
+        [
+          "__main__.py",
+          "sign_readings",
+          "native interference after a probe delivers a cyclic momentum"
+        ],
+        [
+          "__main__.py",
+          "acquire",
+          "joint recoil, terminal density grating and dispersive calibration"
+        ],
+        [
+          "spectrum.py",
+          "sign_words",
+          "two time-ordered sign and final-address distributions"
+        ]
+      ]
+    },
+    "row_03/free_carried_clock": {
+      "commands": [
+        [
+          "row_03.free_carried_clock.measure"
+        ]
+      ],
+      "replays": [
+        "headline.py"
+      ],
+      "designs": [
+        "DESIGN.md"
+      ],
+      "terms": [
+        [
+          "measure.py",
+          "matrices",
+          "spatial and orbital transfers at all encounters and at negative signs"
+        ],
+        [
+          "measure.py",
+          "trajectory",
+          "publicly resolved rotation and moved or stayed address on each free flight"
+        ],
+        [
+          "measure.py",
+          "rotating_controls",
+          "fixed active movement of a polarized calibration"
+        ]
+      ]
+    },
+    "row_04/retained_parity": {
+      "commands": [
+        [
+          "row_04.retained_parity.measure"
+        ],
+        [
+          "row_04.retained_parity.purity"
+        ],
+        [
+          "row_04.retained_parity.environment"
+        ]
+      ],
+      "replays": [
+        "headline.py"
+      ],
+      "designs": [
+        "DESIGN.md",
+        "PURITY_DESIGN.md",
+        "ENVIRONMENT_DESIGN.md"
+      ],
+      "terms": [
+        [
+          "measure.py",
+          "outcome",
+          "comparison sign, pointer basis and delivered material counts"
+        ],
+        [
+          "purity.py",
+          "source_law",
+          "two-replica conditional orbital purity from two local SWAPs"
+        ],
+        [
+          "environment.py",
+          "joint_read",
+          "endpoint number together with auxiliary SWAP and singlet outcomes"
+        ]
+      ]
+    },
+    "row_05/charged_receiver": {
+      "commands": [
+        [
+          "row_05.charged_receiver.measure"
+        ]
+      ],
+      "replays": [
+        "headline.py"
+      ],
+      "designs": [
+        "DESIGN.md"
+      ],
+      "terms": [
+        [
+          "measure.py",
+          "dials",
+          "three material spin-one outcomes along the known axis"
+        ],
+        [
+          "measure.py",
+          "contact",
+          "charge, booked cross sign and both terminal polarimeters in the same trial"
+        ],
+        [
+          "headline.py",
+          "read",
+          "charge- and address-resolved angular signals on original starts"
+        ]
+      ]
+    },
+    "row_07/charged_exchange": {
+      "commands": [
+        [
+          "row_07.charged_exchange.measure"
+        ],
+        [
+          "row_07.charged_exchange.route"
+        ]
+      ],
+      "replays": [
+        "headline.py",
+        "route_headline.py"
+      ],
+      "designs": [
+        "DESIGN.md",
+        "ROUTE_DESIGN.md"
+      ],
+      "terms": [
+        [
+          "measure.py",
+          "preparation",
+          "negative-sign preparation of the three-orbital filled reference"
+        ],
+        [
+          "route.py",
+          "native_route",
+          "actual crossing words, arrival and transported pair parity"
+        ],
+        [
+          "route.py",
+          "ramsey",
+          "exchange versus park fringe at the registered which-path memory"
+        ]
+      ]
+    }
+  },
+  "rows": {
+    "OW-01": {
+      "grade": "partial",
+      "study": "row_01/gauge_flux",
+      "support": [],
+      "draft_mark": "⚠️",
+      "cell": "On one sphere donor carrying a calibrated material unit, observers distinguish the order of two closed routes on all ten face pairs. A separately monitored scalar flux leaves every sharply resolved marked history invariant. Removing intermediate sector measurements restores charge-dependent interference. A static split into half-units of the calibrated material is excluded. Its primitive electromagnetic coupling remains open.",
+      "measured": "The level-12 cell-4029 port-3 donor retains its charge and detects noncommuting rotations around its five incident faces. The independent rail resolves a scalar phase through the same loop. With sharp intermediate sector endpoints the marked material has identical complete histories for every scalar weight.",
+      "control": "Remove both intermediate sector measurements and their dephasing and the same material distinguishes a calibrated flux. The developed flux grid also aliases distinct integer weights, and the ordinarily resolved material is blind to a change to a half-weight lift. The native orbital holonomy and the scalar reference have different measured actions.",
+      "remaining": "One native unsplittable sector unit has been selected on actual material. Full OW-01 requires identifying the effective primitive electromagnetic character and applicable daughter sectors, or an equivalent topological implication on that source.",
+      "choice": "The archived mark and native rotations are measured. The electromagnetic phase rail, the timing of address records and its phase weight have independent declared roles. Compactness by itself allows different integer weights on matter.",
+      "equation": "P_{\\rm sharp}(\\Phi)=5/64,\\qquad P_{\\rm delayed}(\\Phi)=5/64+\\cos(q\\Phi)/16\\quad\\text{(three positive signs and the mark at launch)}."
+    },
+    "OW-02": {
+      "grade": "partial",
+      "study": "row_02/charged_recoil",
+      "support": [],
+      "draft_mark": "🚧",
+      "cell": "On 18 naturally formed charged donors the probe recorded 19,323,236 nonzero opposite cyclic-momentum transfers. The freely repaired density grating broadened without a recoil-dependent shift. A calibrated dispersive guide moved the same grating in opposite directions. The measured density modes give decay rates. A source-matched kinetic or rest energy and a second prediction on one physical scale remain open.",
+      "measured": "Both stations measure the opposite probe and material angular-momentum transfers on 18 archived marked donors. Ten donor rings also change their first native sign under the real kick. On the free pentagon the spatial charge grating has zero sine drift. The density structure factors of the two wavelengths are centered at zero frequency.",
+      "control": "The imposed coherent guide moves the identical admitted grating, and a complex clear-orbital calibration can distinguish conjugate kicks in a native sign. Neither calibration fixes a kinetic energy of that free density mode. All source refusals count in the denominators.",
+      "remaining": "The cyclic impulse and matter transfer are measured in the five-site chart. The relation to linear momentum, the physical kinetic energy of the same resting excitation and the independently checked second observable on one scale are open. The mass-shell identity requires those measured inputs.",
+      "choice": "The momentum aperture and contact kick prepare the grating. Uniform pentagon offers supply the free-flight schedule. The guide has a separately supplied dispersion. The native relaxation widths depend on the return probabilities.",
+      "equation": "C_m(t)=\\left[\\tfrac45+\\tfrac15\\cos(2\\pi m/5)\\right]^{|t|},\\qquad E^2=m^2c^4+c^2|\\mathbf p|^2."
+    },
+    "OW-03": {
+      "grade": "partial",
+      "study": "row_03/free_carried_clock",
+      "support": [
+        "row_02/charged_recoil"
+      ],
+      "draft_mark": "🚧",
+      "cell": "Both observers follow the orbital hand of a freely moving single mark using either all encounters or only negative comparison signs. The measured orbital ensemble has no persistent nonzero frequency on either counter. Its logged path retains a recoverable rotation. A supplied repeated rotation oscillates. An independently weighed object with a self-starting Compton clock remains open.",
+      "measured": "Fresh uniformly chosen oriented encounters of each actual singleton carry its orbital ray and allow its address to change. The active counter includes intervening positive moves. The two stations can reverse the measured rotations or replay the same path against a reference. The separate two-time density measurements resolve the two decaying spatial modes. After one negative tick the exact probability of traveling at least two seams is 1/11. The observers counted 858,036 of 9,437,184 such arrivals.",
+      "control": "A native rotation repeated on a chosen seam supplies an observable rotating control. Ignoring moves on positive signs changes the active-counter transfer law. Comparing histories at the same tick count retains path-dependent rotations.",
+      "remaining": "The reported free encounter condition supplies no nonconstant unit-modulus frequency of its one-mark spatial-orbital readings. A free self-starting rigid frequency, matched to an independent rest energy of the same excitation, is open. The result concerns these finite clocks, stochastic offers and observer instruments.",
+      "choice": "Uniform choices of neighbor and seam orientation define this autonomous release test. A replay of the full recorded word or a known repeating drive is a comparison frame. The local encounter and negative-sign counters use physical records.",
+      "equation": "T_{\\rm neg}=\\tfrac12 G_-(I-\\tfrac12G_+)^{-1},\\qquad T_{\\rm all}=\\tfrac12(G_++G_-),\\qquad\\omega_{\\rm C}=mc^2/\\hbar."
+    },
+    "OW-04": {
+      "grade": "demonstrated",
+      "study": "row_04/retained_parity",
+      "support": [],
+      "draft_mark": "⚠️",
+      "cell": "A retained negative comparison protects one material unit against every common coherent cell-symmetric two-register repair preserving endpoint exchange. Recording the occupied address before a competing gate restores measurable doubling. Reversible coupling to clear auxiliary qutrits can also double it, with the changed auxiliary symmetry directly recorded. The registered finite persistence result holds. Independent provenance of the mixed-endpoint rule remains open.",
+      "measured": "The simulated optical readers recorded zero doubles on 45,760,498 completed negative tests of the common gate in the coherent and corrected orderings. Distinct irreducible representations force count preservation throughout that coherent class. Complete auxiliary symmetry readings distinguish the reversible material conversions. The candidate preserves the single mark under the registered free dynamics.",
+      "control": "The early address record, a seam-dependent covariant gate, and a scalar or exchange-carrying environment test the hypotheses independently. The symmetric-five environment returns positive auxiliary SWAP and two marks. Its scalar projector resolves the change. A two-copy test distinguishes two channels with exactly the same sector counts.",
+      "remaining": "Local finite free persistence is demonstrated for the registered law. Specifying one-port turns and proper rotational covariance leaves measurable alternatives on mixed pairs. The historical record has no independent pre-pilot criterion deciding the full endpoint rule. A single mark surviving the free schedule makes a persistence claim; two-body binding is a separate test.",
+      "choice": "The retained and sacrificial comparisons use different specimens. Recording which endpoint holds the mark changes the first nonnative correction. The full symmetry argument assumes a seam-independent coherent correction or monitors its entire symmetry-carrying environment.",
+      "equation": "P_{\\rm other}V P_{\\rm mixed,-}=0,\\qquad P(\\text{number changes}\\mid-)\\leq P(\\text{nonscalar environment}\\mid-)\\quad\\text{with material parity preserved}."
+    },
+    "OW-05": {
+      "grade": "open",
+      "study": "row_05/charged_receiver",
+      "support": [],
+      "draft_mark": "🚧",
+      "cell": "At the geographical neighbor of a circularly prepared charged donor, observers see half the signed polarization on average. Sorting by delivered charge shows the full signal travels with the mark. The separate clear receiver reads zero. A calibrated orbital-transfer contact sends half to the clear receiver at unchanged charge positions. Intrinsic exterior dipole and Larmor response remain open.",
+      "measured": "Both simulated stations read both terminal charges and orbital polarimeters on the same trials. All 22 source preparations return the signed hand on the surviving charged material. A fixed neighboring port can register this arrival. A physically distinct clear recipient has a hand-independent output. The conditional native proof covers an arbitrary correlated clear environment initially independent of the pure hand in a singleton cell.",
+      "control": "A changed contact transfers only the orbitals across their physical seam frames on a fair coin and leaves the charge locations unchanged. A complete-stock exchange moves the angular signal together with charge. The clear recipient identifies the planted orbital transmission. The unfiltered real donors have zero signed mean on each tested axis.",
+      "remaining": "The tested native unlike contacts supply no hand-dependent signal to clear material on this single-mark preparation. The electron criterion requires intrinsic stationary exterior magnetostatics, internal circulation, calibrated strength giving g near two, and Larmor response. Possible charged or coherent collective sources lie outside the no-transfer theorem.",
+      "choice": "The angular analyzer prepares circular hands on measured charge-one matter. The original clear material is an independent receiver. The changed orbital transfer is a calibrated control. Magnetic response in physical units requires its own field coupling.",
+      "equation": "\\mathbb E[sL_{\\rm marked}]=1,\\quad \\mathbb E[sL_{\\rm clear}]=0,\\quad \\mathbb E[sL_{\\rm neighbor}]=\\tfrac12\\quad\\text{(native prepared axial panel)}."
+    },
+    "OW-06": {
+      "grade": "open",
+      "study": "row_07/charged_exchange",
+      "support": [
+        "row_05/charged_receiver"
+      ],
+      "draft_mark": "🚧",
+      "cell": "Two charge-one orbitals extracted from the same filled reference have a measured antisymmetric exchange sector. In the calibrated vector chart this is precisely the pair’s spin-one subspace. Independently extracted partners with matching single-core records give a different pair result. Single-donor polarimeters track a prepared orbital hand. Field-carried angular momentum ℏ/2 for an independently identified electron remains open.",
+      "measured": "For two vector qutrits the exchange-negative projector equals the total chart spin-one projector. The signed signal and the two local charge records follow actual transferred material. Independent preparation with identical one-core marginals changes the measured pair Casimir bin. The single-donor receiver measures a prepared vector hand with a physical local axis.",
+      "control": "Same-host, separate-host and matched symmetric pairs have the same single-core polarimeter calibration but yield near-one, one-third and zero negative returns. The changed orbital-transfer contact tests whether a separate material receives the single-donor angular signal.",
+      "remaining": "This identifies pair angular momentum in the chart and the transport of prepared orbital polarization. A physical half-unit of angular momentum carried by the freely identified single-electron field is open.",
+      "choice": "The reference determinant, material-frame compensation and common angular chart are supplied. The total of two calibrated vector representations and the independent single-field angular momentum are distinct observables.",
+      "equation": "C=(J_D+J_E)^2/\\hbar^2,\\qquad P_-=C(6I-C)/8,\\qquad \\operatorname{spec}(C)=\\{0,2,6\\}."
+    },
+    "OW-07": {
+      "grade": "open",
+      "study": "row_07/charged_exchange",
+      "support": [],
+      "draft_mark": "🚧",
+      "cell": "Through a physical exchange, 334,096,431 of 334,096,432 common-host ejecta pairs gave a negative calibrated comparison. Individually matched ejecta from separate hosts gave about one third, and identical independent clocks gave zero. The comparison certifies entanglement of the common-host pair. Intrinsic exchange or full-turn minus for an independently identified electron, or a dynamically selected half-turn, remains open.",
+      "measured": "Observers record a real three-hop crossing through a vacancy, followed by orbital comparison in transported frames. The common-host ejecta are nearly antisymmetric. Matched one-core records are compatible with separable and symmetric pairs that have a different exchange result. Independently determined crossed-reference readings verify material transport.",
+      "control": "Across 176 single-core clock comparisons, separate-host, common-host and matched symmetric preparations admit the same single-core records. Equal independent clocks and two identical holes yield zero compensated negative comparisons. The true park and exchange branch records distinguish the paths, erasing their Ramsey coherence unless a matching pointer is provided.",
+      "remaining": "A robust exchange or spatial full-turn minus of independently identified whole excitations would establish the fermionic criterion. Here the near-unit minus measures an entangled pair selected by preparing a common reference. Its constituent spin doublet and independent occupation-statistics premises are open.",
+      "choice": "The three initial matter copies at distinct clock waits are prepared; successive native negative projections herald the exterior reference. Both true routing directions, uncompensated rotations, failures and the two reference preparations are part of the recorded experiment.",
+      "equation": "P(-)=\\tfrac12(1-\\mathrm{Tr}(\\rho F)),\\qquad {\\cal N}(\\rho)\\geq[2P(-)-1]/3\\quad\\text{for two orbital qutrits}."
+    }
+  }
+}

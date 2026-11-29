@@ -1,0 +1,123 @@
+{
+  "source": "first measured level-2 isolated central child, spoke zero, then reset its endpoint polarizations",
+  "parent": 12,
+  "ports": [
+    2,
+    1
+  ],
+  "measured_sectors": [
+    0,
+    1
+  ],
+  "polarizations": [
+    "first axis",
+    "second axis"
+  ],
+  "trials_per_arm": 4096,
+  "visits": 4,
+  "shared_tape_seed": 19280371,
+  "native_predicted_first_negative": [
+    0.5,
+    0.5
+  ],
+  "changed_predicted_first_negative": [
+    0,
+    0.5
+  ],
+  "one_way_gate_settings_checked": 288,
+  "max_projector_generator_commutator": 0.0,
+  "max_projector_unitary_commutator": 0.0,
+  "paired_counted_draws": {
+    "native": {
+      "word_histograms_by_letter": [
+        [
+          270,
+          240,
+          269,
+          244,
+          271,
+          260,
+          240,
+          274,
+          265,
+          250,
+          257,
+          256,
+          244,
+          254,
+          252,
+          250
+        ],
+        [
+          270,
+          240,
+          269,
+          244,
+          271,
+          260,
+          240,
+          274,
+          265,
+          250,
+          257,
+          256,
+          244,
+          254,
+          252,
+          250
+        ]
+      ],
+      "number_of_different_paired_words": 0,
+      "first_receipt_negative_counts": [
+        2028,
+        2028
+      ]
+    },
+    "sector_exchange_before_first_contact": {
+      "word_histograms_by_letter": [
+        [
+          4096,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          270,
+          240,
+          269,
+          244,
+          271,
+          260,
+          240,
+          274,
+          265,
+          250,
+          257,
+          256,
+          244,
+          254,
+          252,
+          250
+        ]
+      ],
+      "number_of_different_paired_words": 3826,
+      "first_receipt_negative_counts": [
+        0,
+        2028
+      ]
+    }
+  },
+  "candidate_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9"
+}

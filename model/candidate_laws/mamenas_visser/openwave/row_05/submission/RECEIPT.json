@@ -1,0 +1,218 @@
+{
+  "schema": "mv.openwave.local.research.packet.v1",
+  "row": "OW-05",
+  "date": "2026-11-29",
+  "official_OpenWave_head": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "official_M10_pin_Interval_Echo": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "public_RER_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "historical_MV_seam_source": "2b09a4b32adf80fc0da71e1bde102c001009fdea",
+  "local_prepared_source_ancestor": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "source_overlay": "Current law-local research; the new study is absent from the prepared registration pin.",
+  "requested_award": null,
+  "expected_full_credit": false,
+  "verdict": "HOLD",
+  "release_authorization": null,
+  "filing_url": null,
+  "inputs": {
+    "counts.json.gz": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_05/face_current/counts.json.gz",
+      "source_sha256": "96450827fa0c0ad5aa86bfeb4fdc55052e2a6279f8dc127aebdb1d3267bbe5be",
+      "packaged_sha256": "96450827fa0c0ad5aa86bfeb4fdc55052e2a6279f8dc127aebdb1d3267bbe5be"
+    }
+  },
+  "raw_sha256": "e48b48be85ee563e65c09f0cdd36c6cee6e5c81cf0958ddf24bb147c1d829a27",
+  "schedules": {
+    "launch": [],
+    "source_1": [
+      [
+        0,
+        5
+      ]
+    ],
+    "source_3": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "source_6": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "boundary_1": [
+      [
+        0,
+        11
+      ]
+    ],
+    "boundary_2": [
+      [
+        0,
+        11
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "boundary_then_source": [
+      [
+        0,
+        11
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "boundary_then_receiver": [
+      [
+        0,
+        11
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        2,
+        4
+      ]
+    ]
+  },
+  "source_face": [
+    0,
+    5,
+    1
+  ],
+  "receiver_face": [
+    2,
+    4,
+    11
+  ],
+  "queue": "An independently calibrated stationary charged doublet with physical momentum commutator and field coupling, or direct stationary dipole/moment/Larmor records, are open.",
+  "headline": {
+    "two_wire_receiver_contrast": -0.16666666666666666,
+    "conditioned_on_exact_source_return": 0,
+    "single_source_face_contact_contrast": 0,
+    "complete_terminal_banks": 96,
+    "two_labs": {
+      "native/boundary_2/remote": [
+        {
+          "estimate": -0.166511,
+          "radius": 0.004414
+        },
+        {
+          "estimate": -0.166359,
+          "radius": 0.004414
+        }
+      ],
+      "native/boundary_2/return": [
+        {
+          "estimate": 4e-06,
+          "radius": 0.00625
+        },
+        {
+          "estimate": 0.000118,
+          "radius": 0.006249
+        }
+      ],
+      "native/boundary_then_receiver/remote": [
+        {
+          "estimate": -0.000509,
+          "radius": 0.004414
+        },
+        {
+          "estimate": -0.000282,
+          "radius": 0.004413
+        }
+      ],
+      "native/boundary_then_source/remote": [
+        {
+          "estimate": -0.16628,
+          "radius": 0.004413
+        },
+        {
+          "estimate": -0.166738,
+          "radius": 0.004414
+        }
+      ],
+      "native/source_1/sender": [
+        {
+          "estimate": -0.000392,
+          "radius": 0.004413
+        },
+        {
+          "estimate": -0.001076,
+          "radius": 0.004413
+        }
+      ],
+      "native/source_6/sender": [
+        {
+          "estimate": -0.000265,
+          "radius": 0.004413
+        },
+        {
+          "estimate": -0.000119,
+          "radius": 0.004413
+        }
+      ],
+      "phase_erased/boundary_2/remote": [
+        {
+          "estimate": 0.000806,
+          "radius": 0.004414
+        },
+        {
+          "estimate": -0.000163,
+          "radius": 0.004413
+        }
+      ],
+      "weak/source_1/sender": [
+        {
+          "estimate": 1.487504,
+          "radius": 0.004413
+        },
+        {
+          "estimate": 1.487749,
+          "radius": 0.004413
+        }
+      ]
+    },
+    "full_credit": "HOLD"
+  },
+  "science_source_manifest_sha256": "57e5a249a6a1ee969d106d5576c29ca348065e1401d7ce1fdef44f9234c9eb8c"
+}

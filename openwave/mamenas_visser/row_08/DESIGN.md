@@ -1,0 +1,16 @@
+# Row 8 source and conversion design
+
+The official primary observation is pair annihilation to radiation. Positronium 2γ/3γ is explicitly a follow-on. UPSTREAM.json pins the criterion, M10 source rules and relevant maintainer reviews. The accepted M5 primary cell leaves the outgoing radiation species unidentified, so this packet does not impose a photon species, spin-½ or electron-mass requirement on a narrower pair claim.
+
+Two simulated source owners prepare the fixed same-triplet circular conjugates. Retaining the cross-SWAP output produces the sign-conditioned pair, followed by the actual registered native service. Independent local-basis detector banks read its internal correlation. The full-menu additive charge hypothesis is tested on that very source with the fixed sector and polarization readers. Ordinary host returns are retained as a separate member. No original pair record measures outgoing energy.
+
+| Outcome-deciding piece | Source and alternatives | Measured or proved dependence | A6 finding |
+| --- | --- | --- | --- |
+| Qp=0 law, π/5 exposure, six-level port | candidate_snapshot.py and INPUT.json; a Hermitian quadrupole is a separate source | Real registered rotations fix conjugation covariance and sector support; no radiative coupling follows | OPEN for a full radiation claim; no claim of target-independent selection of a radiation source |
+| Same-triplet circular inputs and fixed contact (0,1) | Pre-existing phase-frame instrument, recorded in SOURCE_MAP.json | Retained plus sign has Φ fidelity 2/3; both inputs have equal sector charge | Source-specific prepared pair; no physical antiparticle selection inferred |
+| Retain the cross-comparison outputs | Stock-transport instrument versus independent sacrificial comparison stocks | Retention generates pair entanglement. Servicing separate delivered registers has a different complete instrument | Explicit member choice, not inherited validation of conversion |
+| Four complete local-basis readers | Four-basis identity and complete joint outcomes | Their correlation witness changes under isotropic erasure with routing and rotations preserved | PASS for the scoped correlation discriminator only |
+| Proposed signed-polarization charge | Fixed source/analyzer across the full native service menu | Drift 0.362738933282; conserved sector-meter family gives equal conjugate charges | Rejected charge attachment, without a universal charge no-go |
+| Source-to-radiation map | Unspecified on this pair; an untouched radiation vacuum preserves all original source records | Pair entanglement does not force outgoing energy transfer | OPEN, blocks full criterion |
+
+The compact check reproduces exact finite laws with a 2×10⁻¹² numerical allowance, known target results and no prospective prediction claim. Erasure must break the source correlation gate. The source-only vacuum completion is a logical counterexample, not an experimental detector control. A source-native pair-removal/energy-transfer experiment with a measured antecedent and finite radiation implication is the first scientific obligation for closure. The small cell is the domain claimed here; no unsupported extrapolation to every federation is made.

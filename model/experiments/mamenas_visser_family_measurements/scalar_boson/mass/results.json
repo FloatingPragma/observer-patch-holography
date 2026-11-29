@@ -1,0 +1,4369 @@
+{
+  "schema": "oph.mv.supplied_scalar_dispersion_mass.v1",
+  "source_and_clock": "Interval Echo periodic equal-coin packet and accepted bit tape, two field words per positive bit, one phase radian per chart time unit",
+  "mesh_sizes": [
+    64,
+    128
+  ],
+  "clock_edge": [
+    0,
+    1
+  ],
+  "fit_spatial_momenta": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ]
+  ],
+  "held_momenta": [
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "field_shots_per_bank": 16777216,
+  "conditional_denominator": "successfully prepared specified plane wave and an enrolled source transcript reaching ten ticks",
+  "phase_band_per_period": [
+    0.0,
+    0.7853981633974483
+  ],
+  "independent_binomial_or_swap_banks": 348,
+  "familywise_alpha": 0.01,
+  "max_banks": 1024,
+  "compiler_check": {
+    "shape": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "fourier_blocks": 24,
+    "slots": 192,
+    "full_word_error_norm": 1.0246387685019098e-14,
+    "largest_fourier_column_error": 1.7711450232597923e-15
+  },
+  "conditional_physical_input": {
+    "edition": "PDG 2026",
+    "H_mass_GeV": 125.13,
+    "H_reported_error_GeV": 0.11,
+    "listing": "https://pdg.lbl.gov/2026/listings/rpp2026-list-higgs-boson.pdf",
+    "gauge_representation_reference": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf",
+    "anchor": "Lot A moving-mode rest intercept assigned H for this comparison only",
+    "held_comparisons": "Separate zero-momentum counts, divided by the anchor phase on the same chart",
+    "gauge_readout": "Private cyclic translations only. Electroweak doublet action and couplings unmeasured."
+  },
+  "labs": [
+    {
+      "seed": 473321,
+      "clock_tape": {
+        "interval_echo_seed": 31,
+        "bits": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "opportunities_at_accepted_ticks_1_to_10": [
+          4,
+          8,
+          10,
+          17,
+          18,
+          21,
+          22,
+          25,
+          26,
+          27
+        ]
+      },
+      "meshes": {
+        "64": {
+          "clocks": {
+            "one": {
+              "services_per_accepted_tick": 1,
+              "stock_plus_banks": {
+                "aa": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "bb": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "ab": {
+                  "yes": 134090563,
+                  "trials": 134217728
+                }
+              },
+              "stock_pure_minus_relation": "Phi = 4 p_AB_minus",
+              "nominal_phi_per_service": 0.0037758545168975833,
+              "frozen_phi_per_service": 0.0037898123264312744,
+              "measured_booked_phi_per_tick": 0.0037898123264312744,
+              "stock_phi_per_tick_interval": [
+                0.0037430201528442755,
+                0.003837002420059968
+              ],
+              "phase_quadratures_after_8_accepted_ticks": [
+                {
+                  "yes": 15750226,
+                  "trials": 16000000
+                },
+                {
+                  "yes": 9982374,
+                  "trials": 16000000
+                }
+              ],
+              "chart_time_per_tick": 0.031301723500357884,
+              "chart_time_per_tick_interval": [
+                0.031163457889049704,
+                0.03143998911166607
+              ]
+            },
+            "two": {
+              "services_per_accepted_tick": 2,
+              "stock_plus_banks": {
+                "aa": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "bb": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "ab": {
+                  "yes": 134185941,
+                  "trials": 134217728
+                }
+              },
+              "stock_pure_minus_relation": "Phi = 4 p_AB_minus",
+              "nominal_phi_per_service": 0.0009446316143359937,
+              "frozen_phi_per_service": 0.0009473264217376709,
+              "measured_booked_phi_per_tick": 0.0018946528434753418,
+              "stock_phi_per_tick_interval": [
+                0.0018480312511264332,
+                0.0019420717740945982
+              ],
+              "phase_quadratures_after_8_accepted_ticks": [
+                {
+                  "yes": 15751572,
+                  "trials": 16000000
+                },
+                {
+                  "yes": 9983452,
+                  "trials": 16000000
+                }
+              ],
+              "chart_time_per_tick": 0.031312828429781975,
+              "chart_time_per_tick_interval": [
+                0.031174617152983444,
+                0.0314510397065805
+              ]
+            }
+          },
+          "lots": {
+            "A": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16455998,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 15516341,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 12114975,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 15982483,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 13750167,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 6852909,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.25010418265116385,
+                "slope_interval": [
+                  0.2492661306503094,
+                  0.25094213169471263
+                ],
+                "signed_intercept": 0.0024066158152069974,
+                "signed_intercept_interval": [
+                  0.002389191432285938,
+                  0.0024240521165513292
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 3.134791689662082,
+                  "omega0_interval": [
+                    3.1096844816208637,
+                    3.1600882103603127
+                  ],
+                  "speed": 0.4992777911590896,
+                  "speed_interval": [
+                    0.4962485728773137,
+                    0.502332378693575
+                  ],
+                  "mass_hbar_1": 12.575468981421603,
+                  "mass_interval": [
+                    12.432850971952893,
+                    12.719320709346485
+                  ],
+                  "held_zero_momentum_omega0": 3.1342545688701704,
+                  "held_zero_momentum_interval": [
+                    3.117277588614049,
+                    3.1516257923219166
+                  ]
+                },
+                "two": {
+                  "omega0": 3.133679952325706,
+                  "omega0_interval": [
+                    3.1085918670733417,
+                    3.158957025389532
+                  ],
+                  "speed": 0.499100724924199,
+                  "speed_interval": [
+                    0.4960742116477043,
+                    0.5021525638278849
+                  ],
+                  "mass_hbar_1": 12.579930387373,
+                  "mass_interval": [
+                    12.43730302813802,
+                    12.723791323513895
+                  ],
+                  "held_zero_momentum_omega0": 3.1331430220208496,
+                  "held_zero_momentum_interval": [
+                    3.1161823061626897,
+                    3.1504976365577475
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 4,
+                  "yes": 16616400,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 8,
+                  "yes": 16139053,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 17,
+                  "yes": 14321799,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 13053755,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 7303007,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.43343062107202873,
+                  0.4373508948768474
+                ],
+                "held_probability_interval": [
+                  0.43475786817071727,
+                  0.4358285110325231
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 2183347,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12845512371710233,
+                  0.13169309216625244
+                ],
+                "held_probability_interval": [
+                  0.1297746296958032,
+                  0.13050120463547066
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 14317007,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 14318465,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 0.7855211157095465,
+                "angle_interval": [
+                  0.784439656249828,
+                  0.786602575169265
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  1
+                ]
+              }
+            },
+            "B": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16616419,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 16138404,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 14321816,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16140194,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 14327329,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 8402465,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.2501085825715497,
+                "slope_interval": [
+                  0.24941978071627774,
+                  0.2507972923404967
+                ],
+                "signed_intercept": -1.2144190530393478e-06,
+                "signed_intercept_interval": [
+                  -1.446156864993488e-05,
+                  1.2045342078858067e-05
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 0.0,
+                  "omega0_interval": [
+                    0.0,
+                    0.22273791080652286
+                  ],
+                  "speed": 0.49928218287466725,
+                  "speed_interval": [
+                    0.4964014955372874,
+                    0.5021873890928732
+                  ],
+                  "mass_hbar_1": 0.0,
+                  "mass_interval": [
+                    0.0,
+                    0.8959653889625795
+                  ],
+                  "held_zero_momentum_omega0": 0.0,
+                  "held_zero_momentum_interval": [
+                    0.0,
+                    0.005479410853329552
+                  ]
+                },
+                "two": {
+                  "omega0": 0.0,
+                  "omega0_interval": [
+                    0.0,
+                    0.22265817955841988
+                  ],
+                  "speed": 0.4991051150822779,
+                  "speed_interval": [
+                    0.49622708057697834,
+                    0.5020076261276512
+                  ],
+                  "mass_hbar_1": 0.0,
+                  "mass_interval": [
+                    0.0,
+                    0.8962803048022643
+                  ],
+                  "held_zero_momentum_omega0": 0.0,
+                  "held_zero_momentum_interval": [
+                    0.0,
+                    0.0054774494437759514
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 4,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 8,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 17,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 16777216,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 9915832,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.5888893164124266,
+                  0.5926494440282144
+                ],
+                "held_probability_interval": [
+                  0.5904987323146742,
+                  0.591560410600273
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 3494545,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.20657693386408596,
+                  0.2100162022960751
+                ],
+                "held_probability_interval": [
+                  0.20785288012147246,
+                  0.2087298116516811
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 16777216,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 8387821,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": -9.381771060121109e-05,
+                "angle_interval": [
+                  -0.0011735410501911158,
+                  0.0009859056289886936
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  0
+                ]
+              }
+            },
+            "C": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 15983581,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 13748006,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 6854188,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 15517476,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 12116150,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 3317361,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.2501682316004838,
+                "slope_interval": [
+                  0.24900703889589226,
+                  0.25132926590731836
+                ],
+                "signed_intercept": 0.009606600543792143,
+                "signed_intercept_interval": [
+                  0.009580650882569302,
+                  0.009632559693349805
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 6.264993165940531,
+                  "omega0_interval": [
+                    6.229004379710655,
+                    6.301292946610076
+                  ],
+                  "speed": 0.4993417168610663,
+                  "speed_interval": [
+                    0.49599060092394426,
+                    0.5027197092367177
+                  ],
+                  "mass_hbar_1": 25.126089435627563,
+                  "mass_interval": [
+                    24.865864226859294,
+                    25.38902545588445
+                  ],
+                  "held_zero_momentum_omega0": 6.265341082781423,
+                  "held_zero_momentum_interval": [
+                    6.234353071440484,
+                    6.296603502991633
+                  ]
+                },
+                "two": {
+                  "omega0": 6.262771319162741,
+                  "omega0_interval": [
+                    6.226815765128669,
+                    6.299037336195681
+                  ],
+                  "speed": 0.4991646279552627,
+                  "speed_interval": [
+                    0.4958163303350126,
+                    0.5025397557222114
+                  ],
+                  "mass_hbar_1": 25.135003432004883,
+                  "mass_interval": [
+                    24.874768397341143,
+                    25.397949245094072
+                  ],
+                  "held_zero_momentum_omega0": 6.263119112616762,
+                  "held_zero_momentum_interval": [
+                    6.232162577549382,
+                    6.294349571210173
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 4,
+                  "yes": 16140247,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 8,
+                  "yes": 14326119,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 17,
+                  "yes": 8404785,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 5196537,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 2185188,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12875867910167185,
+                  0.13147049023074658
+                ],
+                "held_probability_interval": [
+                  0.12988423156480974,
+                  0.13061106689360227
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 163684,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.009183874721799318,
+                  0.010277810796036516
+                ],
+                "held_probability_interval": [
+                  0.009650566157060402,
+                  0.009862868944842179
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 8387739,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 16777216,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 1.5708999196671456,
+                "angle_interval": [
+                  1.5698201963218519,
+                  1.5719796430124393
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  2
+                ]
+              }
+            },
+            "D": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16455674,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 15517696,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 12115006,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 15982256,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 13751034,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 6854179,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.2500322619370398,
+                "slope_interval": [
+                  0.24919425599525843,
+                  0.2508701649571369
+                ],
+                "signed_intercept": 0.0024072726940187897,
+                "signed_intercept_interval": [
+                  0.0023898487890442474,
+                  0.002424708517085972
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 3.1352195624751045,
+                  "omega0_interval": [
+                    3.1101123332200062,
+                    3.1605161224565586
+                  ],
+                  "speed": 0.49920599908276353,
+                  "speed_interval": [
+                    0.49617702230920485,
+                    0.5022603425342448
+                  ],
+                  "mass_hbar_1": 12.580803201388026,
+                  "mass_interval": [
+                    12.438128651894868,
+                    12.724712158655246
+                  ],
+                  "held_zero_momentum_omega0": 3.13437508380856,
+                  "held_zero_momentum_interval": [
+                    3.1172226113761194,
+                    3.1517468419160797
+                  ]
+                },
+                "two": {
+                  "omega0": 3.1341076733958926,
+                  "omega0_interval": [
+                    3.109019568343123,
+                    3.159384784310391
+                  ],
+                  "speed": 0.49902895830855404,
+                  "speed_interval": [
+                    0.4960026862195066,
+                    0.5020805534546137
+                  ],
+                  "mass_hbar_1": 12.585266499763534,
+                  "mass_interval": [
+                    12.442582597954463,
+                    12.729184667820839
+                  ],
+                  "held_zero_momentum_omega0": 3.133263494219252,
+                  "held_zero_momentum_interval": [
+                    3.116127348241488,
+                    3.150618642821006
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 4,
+                  "yes": 16616114,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 8,
+                  "yes": 16137721,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 17,
+                  "yes": 14321881,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 13053492,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 7305744,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.4334731104113615,
+                  0.43739346592804457
+                ],
+                "held_probability_interval": [
+                  0.4349209829954611,
+                  0.4359916717732246
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 18,
+                  "yes": 2184465,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12853318829911303,
+                  0.131772150332739
+                ],
+                "held_probability_interval": [
+                  0.12984118856099436,
+                  0.13056792164976608
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 14320314,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 2458054,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": -0.7853010486826825,
+                "angle_interval": [
+                  -0.7863817791357892,
+                  -0.7842203182295757
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  -1
+                ]
+              }
+            }
+          },
+          "higgs_scale_scenario": {
+            "B": {
+              "held_rest_energy_ratio": 0.0,
+              "counting_ratio_interval": [
+                0.0,
+                0.0017465490753564906
+              ],
+              "conditional_GeV": 0.0,
+              "counting_interval_GeV_at_central_anchor": [
+                0.0,
+                0.21854568579935765
+              ],
+              "one_anchor_sigma_scale_GeV": 0.0,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                0.0,
+                0.21873780619764688
+              ]
+            },
+            "C": {
+              "held_rest_energy_ratio": 1.998646705439238,
+              "counting_ratio_interval": [
+                1.9903476234392352,
+                2.0070272736263197
+              ],
+              "conditional_GeV": 250.09066225161186,
+              "counting_interval_GeV_at_central_anchor": [
+                249.0521981209515,
+                251.1393227488614
+              ],
+              "one_anchor_sigma_scale_GeV": 0.21985113759831618,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                248.83325988237317,
+                251.36009574896028
+              ]
+            },
+            "D": {
+              "held_rest_energy_ratio": 0.9998671025398924,
+              "counting_ratio_interval": [
+                0.9951885215974707,
+                1.0046117511267405
+              ],
+              "conditional_GeV": 125.11337054081673,
+              "counting_interval_GeV_at_central_anchor": [
+                124.52793970749151,
+                125.70706841848903
+              ],
+              "one_anchor_sigma_scale_GeV": 0.10998538127938817,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                124.41846897011578,
+                125.81757571111298
+              ]
+            }
+          }
+        },
+        "128": {
+          "clocks": {
+            "one": {
+              "services_per_accepted_tick": 1,
+              "stock_plus_banks": {
+                "aa": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "bb": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "ab": {
+                  "yes": 134186024,
+                  "trials": 134217728
+                }
+              },
+              "stock_pure_minus_relation": "Phi = 4 p_AB_minus",
+              "nominal_phi_per_service": 0.0009446316143359937,
+              "frozen_phi_per_service": 0.0009448528289794922,
+              "measured_booked_phi_per_tick": 0.0009448528289794922,
+              "stock_phi_per_tick_interval": [
+                0.0009215727194786913,
+                0.0009685316085842781
+              ],
+              "phase_quadratures_after_8_accepted_ticks": [
+                {
+                  "yes": 15937922,
+                  "trials": 16000000
+                },
+                {
+                  "yes": 8996956,
+                  "trials": 16000000
+                }
+              ],
+              "chart_time_per_tick": 0.015617486336780102,
+              "chart_time_per_tick_interval": [
+                0.015479264688878905,
+                0.0157557079846813
+              ]
+            },
+            "two": {
+              "services_per_accepted_tick": 2,
+              "stock_plus_banks": {
+                "aa": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "bb": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "ab": {
+                  "yes": 134209812,
+                  "trials": 134217728
+                }
+              },
+              "stock_pure_minus_relation": "Phi = 4 p_AB_minus",
+              "nominal_phi_per_service": 0.00023619972656169845,
+              "frozen_phi_per_service": 0.0002359151840209961,
+              "measured_booked_phi_per_tick": 0.0004718303680419922,
+              "stock_phi_per_tick_interval": [
+                0.00044874659285438156,
+                0.0004957124894064501
+              ],
+              "phase_quadratures_after_8_accepted_ticks": [
+                {
+                  "yes": 15938062,
+                  "trials": 16000000
+                },
+                {
+                  "yes": 8999044,
+                  "trials": 16000000
+                }
+              ],
+              "chart_time_per_tick": 0.015649581697623316,
+              "chart_time_per_tick_interval": [
+                0.015511373835743027,
+                0.015787789559503603
+              ]
+            }
+          },
+          "lots": {
+            "A": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16696664,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 16455903,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 15516213,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 25,
+                    "yes": 12113080,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16576203,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 15982110,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 13747805,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 25,
+                    "yes": 6844174,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.2500411276143373,
+                "slope_interval": [
+                  0.2492042506118292,
+                  0.25087790250526776
+                ],
+                "signed_intercept": 0.0006023522914959585,
+                "signed_intercept_interval": [
+                  0.0005979958696092043,
+                  0.0006067116953009724
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 3.143077176074643,
+                  "omega0_interval": [
+                    3.1042163818463147,
+                    3.1825983397876336
+                  ],
+                  "speed": 0.5002816986076944,
+                  "speed_interval": [
+                    0.49506226655119645,
+                    0.5055928277379811
+                  ],
+                  "mass_hbar_1": 12.558154259853326,
+                  "mass_interval": [
+                    12.360549381148216,
+                    12.757764577750732
+                  ],
+                  "held_zero_momentum_omega0": 3.1431366363434754,
+                  "held_zero_momentum_interval": [
+                    3.1121365004886967,
+                    3.174691326204406
+                  ]
+                },
+                "two": {
+                  "omega0": 3.1366311126543343,
+                  "omega0_interval": [
+                    3.0979084595280266,
+                    3.176010237496767
+                  ],
+                  "speed": 0.4992556825805371,
+                  "speed_interval": [
+                    0.4940562753650205,
+                    0.5045462309290074
+                  ],
+                  "mass_hbar_1": 12.583962413854751,
+                  "mass_interval": [
+                    12.38618927447504,
+                    12.783741777840017
+                  ],
+                  "held_zero_momentum_omega0": 3.136690450977493,
+                  "held_zero_momentum_interval": [
+                    3.1058124840948027,
+                    3.168119591739051
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 4,
+                  "yes": 16736495,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 8,
+                  "yes": 16615746,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 17,
+                  "yes": 16138037,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 8,
+                  "public_opportunity": 25,
+                  "yes": 14319665,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 13048998,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 7307595,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.43336229528871256,
+                  0.4372772716134229
+                ],
+                "held_probability_interval": [
+                  0.4350312956122227,
+                  0.436102015375557
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 2177346,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12814129805988225,
+                  0.1313703145196779
+                ],
+                "held_probability_interval": [
+                  0.12941736748813537,
+                  0.13014309246676833
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 14319493,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 14319024,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 0.7853586230468784,
+                "angle_interval": [
+                  0.7842777180015094,
+                  0.7864395280922475
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  1
+                ]
+              }
+            },
+            "B": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16736911,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 16615555,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 16137610,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 25,
+                    "yes": 14319149,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16616197,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 16138194,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 14324835,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 25,
+                    "yes": 8393246,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.24991419133963386,
+                "slope_interval": [
+                  0.24922639166102184,
+                  0.25060189986320786
+                ],
+                "signed_intercept": 5.820357529585049e-07,
+                "signed_intercept_interval": [
+                  -2.7297839982698065e-06,
+                  3.897008315741247e-06
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 0.09769980638389793,
+                  "omega0_interval": [
+                    0.0,
+                    0.2550617915789281
+                  ],
+                  "speed": 0.5001546955874354,
+                  "speed_interval": [
+                    0.495084258460471,
+                    0.5053146379173636
+                  ],
+                  "mass_hbar_1": 0.39055751805156463,
+                  "mass_interval": [
+                    0.0,
+                    1.022349934956892
+                  ],
+                  "held_zero_momentum_omega0": 0.0,
+                  "held_zero_momentum_interval": [
+                    0.0,
+                    0.005515681552600436
+                  ]
+                },
+                "two": {
+                  "omega0": 0.09749943613753669,
+                  "omega0_interval": [
+                    0.0,
+                    0.25453380375451234
+                  ],
+                  "speed": 0.4991289400277999,
+                  "speed_interval": [
+                    0.4940782225856399,
+                    0.5042686169721337
+                  ],
+                  "mass_hbar_1": 0.3913601494226819,
+                  "mass_interval": [
+                    0.0,
+                    1.0244316310612362
+                  ],
+                  "held_zero_momentum_omega0": 0.0,
+                  "held_zero_momentum_interval": [
+                    0.0,
+                    0.005504263877357507
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 4,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 8,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 17,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 8,
+                  "public_opportunity": 25,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 16777216,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 9912207,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.5888029572221709,
+                  0.5925588741628125
+                ],
+                "held_probability_interval": [
+                  0.5902826225100897,
+                  0.591344387074649
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 3485273,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.20621823559923488,
+                  0.20965019831060527
+                ],
+                "held_probability_interval": [
+                  0.20730065553224394,
+                  0.20817672858924433
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 16777216,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 8389970,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 0.00016236305094143876,
+                "angle_interval": [
+                  -0.0009173603243146972,
+                  0.0012420864261975747
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  0
+                ]
+              }
+            },
+            "C": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16575865,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 15981936,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 13745018,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 25,
+                    "yes": 6846257,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16455132,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 15517272,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 12114574,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 25,
+                    "yes": 3309718,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.2501339698625432,
+                "slope_interval": [
+                  0.24897333041278394,
+                  0.25129445148882035
+                ],
+                "signed_intercept": 0.0024069244824009733,
+                "signed_intercept_interval": [
+                  0.002400429133470163,
+                  0.0024134222104946947
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 6.2833848068352145,
+                  "omega0_interval": [
+                    6.219850755035149,
+                    6.348045101983154
+                  ],
+                  "speed": 0.5003745692632502,
+                  "speed_interval": [
+                    0.49483284355340956,
+                    0.5060123880677494
+                  ],
+                  "mass_hbar_1": 25.09592449549847,
+                  "mass_interval": [
+                    24.72551020337325,
+                    25.470376958834972
+                  ],
+                  "held_zero_momentum_omega0": 6.284144081455931,
+                  "held_zero_momentum_interval": [
+                    6.22558780857654,
+                    6.342568061805605
+                  ]
+                },
+                "two": {
+                  "omega0": 6.270498359990263,
+                  "omega0_interval": [
+                    6.207211708471401,
+                    6.334904401833825
+                  ],
+                  "speed": 0.49934836276983885,
+                  "speed_interval": [
+                    0.49382731856619333,
+                    0.5049649227525822
+                  ],
+                  "mass_hbar_1": 25.147498912469793,
+                  "mass_interval": [
+                    24.776799140823933,
+                    25.522239420677476
+                  ],
+                  "held_zero_momentum_omega0": 6.27125607743243,
+                  "held_zero_momentum_interval": [
+                    6.212937104034215,
+                    6.32943869934237
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 4,
+                  "yes": 16616448,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 8,
+                  "yes": 16139138,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 17,
+                  "yes": 14319280,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 8,
+                  "public_opportunity": 25,
+                  "yes": 8397193,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 5183424,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 2176479,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12847324687390405,
+                  0.13117857771015232
+                ],
+                "held_probability_interval": [
+                  0.12936575177691229,
+                  0.13009135380634235
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 162107,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.009089101277688734,
+                  0.010175814247518919
+                ],
+                "held_probability_interval": [
+                  0.009557077139101047,
+                  0.0097683650645978
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 8387992,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 16777216,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 1.570869759717128,
+                "angle_interval": [
+                  1.5697900363901114,
+                  1.5719494830441445
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  2
+                ]
+              }
+            },
+            "D": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16696344,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 16456291,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 15516153,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 25,
+                    "yes": 12113412,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 4,
+                    "yes": 16576144,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 8,
+                    "yes": 15981637,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 17,
+                    "yes": 13747701,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 25,
+                    "yes": 6848036,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.24983209567305936,
+                "slope_interval": [
+                  0.24899536818577273,
+                  0.2506687211531486
+                ],
+                "signed_intercept": 0.0006027600646507867,
+                "signed_intercept_interval": [
+                  0.0005984040958132529,
+                  0.0006071190151880064
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 3.1441409306577977,
+                  "omega0_interval": [
+                    3.1052758117827124,
+                    3.1836665437422864
+                  ],
+                  "speed": 0.500072539577191,
+                  "speed_interval": [
+                    0.4948547430326691,
+                    0.5053820027805122
+                  ],
+                  "mass_hbar_1": 12.572915322150848,
+                  "mass_interval": [
+                    12.375086196056145,
+                    12.772752672142392
+                  ],
+                  "held_zero_momentum_omega0": 3.1426652126045593,
+                  "held_zero_momentum_interval": [
+                    3.111669212577575,
+                    3.1742156930708822
+                  ]
+                },
+                "two": {
+                  "omega0": 3.1376926856081098,
+                  "omega0_interval": [
+                    3.0989657366500203,
+                    3.1770762302277054
+                  ],
+                  "speed": 0.49904695250939424,
+                  "speed_interval": [
+                    0.4938491735446201,
+                    0.5043358423873966
+                  ],
+                  "mass_hbar_1": 12.598753811483492,
+                  "mass_interval": [
+                    12.400756243575314,
+                    12.798760390801338
+                  ],
+                  "held_zero_momentum_omega0": 3.1362199940704896,
+                  "held_zero_momentum_interval": [
+                    3.1053461457359934,
+                    3.1676449431846048
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 4,
+                  "yes": 16736699,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 8,
+                  "yes": 16615362,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 17,
+                  "yes": 16137270,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 8,
+                  "public_opportunity": 25,
+                  "yes": 14321061,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 13050025,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 7301566,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.43350203042184454,
+                  0.43741725221119426
+                ],
+                "held_probability_interval": [
+                  0.4346719900568553,
+                  0.4357426086970575
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 27,
+                  "yes": 2180808,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.1283758615968979,
+                  0.13160781360423543
+                ],
+                "held_probability_interval": [
+                  0.12962347332012056,
+                  0.1303496888662352
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 14322882,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 2458456,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": -0.7850507382599698,
+                "angle_interval": [
+                  -0.7861310743293038,
+                  -0.7839704021906359
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  -1
+                ]
+              }
+            }
+          },
+          "higgs_scale_scenario": {
+            "B": {
+              "held_rest_energy_ratio": 0.0,
+              "counting_ratio_interval": [
+                0.0,
+                0.0017456597616777399
+              ],
+              "conditional_GeV": 0.0,
+              "counting_interval_GeV_at_central_anchor": [
+                0.0,
+                0.2184344059787356
+              ],
+              "one_anchor_sigma_scale_GeV": 0.0,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                0.0,
+                0.21862642855252012
+              ]
+            },
+            "C": {
+              "held_rest_energy_ratio": 1.9993604131935871,
+              "counting_ratio_interval": [
+                1.99106816061783,
+                2.007361328896227
+              ],
+              "conditional_GeV": 250.17996850291354,
+              "counting_interval_GeV_at_central_anchor": [
+                249.14235893810906,
+                251.1811230847849
+              ],
+              "one_anchor_sigma_scale_GeV": 0.2199296454512946,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                248.9233414404411,
+                251.40193283096346
+              ]
+            },
+            "D": {
+              "held_rest_energy_ratio": 0.9998689298903571,
+              "counting_ratio_interval": [
+                0.9951743812853802,
+                1.0046085071150341
+              ],
+              "conditional_GeV": 125.11359919718038,
+              "counting_interval_GeV_at_central_anchor": [
+                124.52617033023961,
+                125.70666249530422
+              ],
+              "one_anchor_sigma_scale_GeV": 0.10998558228793928,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                124.41670114829823,
+                125.81716943108687
+              ]
+            }
+          }
+        }
+      },
+      "native_null": {
+        "isotropic_off": [
+          {
+            "tick": 0,
+            "plus_banks": {
+              "aa": {
+                "yes": 11183936,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11185408,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11183076,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.00038051605224609375,
+            "phi_interval": [
+              0.0,
+              0.003338120973699471
+            ],
+            "next_booking_plus": {
+              "aa": {
+                "yes": 11186466,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11184748,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11185462,
+                "trials": 16777216
+              }
+            },
+            "next_frozen_phi": 3.457069396972656e-05
+          },
+          {
+            "tick": 1,
+            "plus_banks": {
+              "aa": {
+                "yes": 11183964,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11181499,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11182496,
+                "trials": 16777216
+              }
+            },
+            "phi": 5.614757537841797e-05,
+            "phi_interval": [
+              0.0,
+              0.003013752496831795
+            ],
+            "next_booking_plus": {
+              "aa": {
+                "yes": 11185440,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11186980,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11185501,
+                "trials": 16777216
+              }
+            },
+            "next_frozen_phi": 0.0001690387725830078
+          },
+          {
+            "tick": 2,
+            "plus_banks": {
+              "aa": {
+                "yes": 11182435,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11186785,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11185048,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.0,
+            "phi_interval": [
+              0.0,
+              0.002957604921453377
+            ]
+          }
+        ],
+        "isotropic_pure": [
+          {
+            "tick": 0,
+            "plus_banks": {
+              "aa": {
+                "yes": 11182666,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11185270,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11187609,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.0,
+            "phi_interval": [
+              0.0,
+              0.002957604921453377
+            ],
+            "next_booking_plus": {
+              "aa": {
+                "yes": 16777216,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11183750,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11184183,
+                "trials": 16777216
+              }
+            },
+            "next_frozen_phi": 0.6666898727416992
+          },
+          {
+            "tick": 1,
+            "plus_banks": {
+              "aa": {
+                "yes": 11185806,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11186496,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11185145,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.00023984909057617188,
+            "phi_interval": [
+              0.0,
+              0.003197454012029549
+            ],
+            "next_booking_plus": {
+              "aa": {
+                "yes": 11183717,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11186790,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11186822,
+                "trials": 16777216
+              }
+            },
+            "next_frozen_phi": 0.0
+          },
+          {
+            "tick": 2,
+            "plus_banks": {
+              "aa": {
+                "yes": 11184902,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11183620,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11183851,
+                "trials": 16777216
+              }
+            },
+            "phi": 9.775161743164062e-05,
+            "phi_interval": [
+              0.0,
+              0.0030553565388850177
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 473323,
+      "clock_tape": {
+        "interval_echo_seed": 2026112301,
+        "bits": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "opportunities_at_accepted_ticks_1_to_10": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          10,
+          12,
+          13,
+          17,
+          23
+        ]
+      },
+      "meshes": {
+        "64": {
+          "clocks": {
+            "one": {
+              "services_per_accepted_tick": 1,
+              "stock_plus_banks": {
+                "aa": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "bb": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "ab": {
+                  "yes": 134091333,
+                  "trials": 134217728
+                }
+              },
+              "stock_pure_minus_relation": "Phi = 4 p_AB_minus",
+              "nominal_phi_per_service": 0.0037758545168975833,
+              "frozen_phi_per_service": 0.003766864538192749,
+              "measured_booked_phi_per_tick": 0.003766864538192749,
+              "stock_phi_per_tick_interval": [
+                0.0037202146707935794,
+                0.0038139123307641817
+              ],
+              "phase_quadratures_after_8_accepted_ticks": [
+                {
+                  "yes": 15751280,
+                  "trials": 16000000
+                },
+                {
+                  "yes": 9978113,
+                  "trials": 16000000
+                }
+              ],
+              "chart_time_per_tick": 0.031233138376527348,
+              "chart_time_per_tick_interval": [
+                0.031094871707543693,
+                0.031371405045511
+              ]
+            },
+            "two": {
+              "services_per_accepted_tick": 2,
+              "stock_plus_banks": {
+                "aa": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "bb": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "ab": {
+                  "yes": 134186024,
+                  "trials": 134217728
+                }
+              },
+              "stock_pure_minus_relation": "Phi = 4 p_AB_minus",
+              "nominal_phi_per_service": 0.0009446316143359937,
+              "frozen_phi_per_service": 0.0009448528289794922,
+              "measured_booked_phi_per_tick": 0.0018897056579589844,
+              "stock_phi_per_tick_interval": [
+                0.0018431454389573826,
+                0.0019370632171685563
+              ],
+              "phase_quadratures_after_8_accepted_ticks": [
+                {
+                  "yes": 15749638,
+                  "trials": 16000000
+                },
+                {
+                  "yes": 9979370,
+                  "trials": 16000000
+                }
+              ],
+              "chart_time_per_tick": 0.03125851818022835,
+              "chart_time_per_tick_interval": [
+                0.031120207185658083,
+                0.03139682917479862
+              ]
+            }
+          },
+          "lots": {
+            "A": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16456330,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 15515738,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 12114550,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 15983738,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 13749880,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 6856854,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.24985992408054858,
+                "slope_interval": [
+                  0.2490219948856364,
+                  0.2506977504360751
+                ],
+                "signed_intercept": 0.00240945838144035,
+                "signed_intercept_interval": [
+                  0.002392034704139868,
+                  0.002426893975858213
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 3.1435306210053895,
+                  "omega0_interval": [
+                    3.118337076907826,
+                    3.168914735922508
+                  ],
+                  "speed": 0.5001297604444451,
+                  "speed_interval": [
+                    0.4970898615636156,
+                    0.5031951781388504
+                  ],
+                  "mass_hbar_1": 12.567598528897205,
+                  "mass_interval": [
+                    12.4249691064282,
+                    12.71146313283337
+                  ],
+                  "held_zero_momentum_omega0": 3.1422084018272223,
+                  "held_zero_momentum_interval": [
+                    3.1249180763160083,
+                    3.159653414904056
+                  ]
+                },
+                "two": {
+                  "omega0": 3.140978286642346,
+                  "omega0_interval": [
+                    3.1158119491452645,
+                    3.166334869745546
+                  ],
+                  "speed": 0.4997236888875043,
+                  "speed_interval": [
+                    0.4966873343900085,
+                    0.502785518577558
+                  ],
+                  "mass_hbar_1": 12.577810861062204,
+                  "mass_interval": [
+                    12.43509272217515,
+                    12.721764803467984
+                  ],
+                  "held_zero_momentum_omega0": 3.1396571410167704,
+                  "held_zero_momentum_interval": [
+                    3.1223876194745497,
+                    3.157081088522526
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 2,
+                  "yes": 16616111,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 3,
+                  "yes": 16139294,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 6,
+                  "yes": 14322490,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 13051422,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 7305309,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.43353922500232617,
+                  0.43745975659894837
+                ],
+                "held_probability_interval": [
+                  0.43489505864049416,
+                  0.4359657401285662
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 2182732,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12870323447716586,
+                  0.1319444697321694
+                ],
+                "held_probability_interval": [
+                  0.1297380163799731,
+                  0.13046450429666087
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 14320685,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 14321130,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 0.7854356699326284,
+                "angle_interval": [
+                  0.784355365221288,
+                  0.7865159746439687
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  1
+                ]
+              }
+            },
+            "B": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16616710,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 16138899,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 14319519,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16140056,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 14326736,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 8405258,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.24988462337598838,
+                "slope_interval": [
+                  0.24919580532607816,
+                  0.25057334942682397
+                ],
+                "signed_intercept": 3.3175378214302418e-06,
+                "signed_intercept_interval": [
+                  -9.933031665832204e-06,
+                  1.6580717251731397e-05
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 0.1166332484625435,
+                  "omega0_interval": [
+                    0.0,
+                    0.2619046342519853
+                  ],
+                  "speed": 0.5001544793894583,
+                  "speed_interval": [
+                    0.4972633087665005,
+                    0.5030703151207173
+                  ],
+                  "mass_hbar_1": 0.4662448484664094,
+                  "mass_interval": [
+                    0.0,
+                    1.0498449209287481
+                  ],
+                  "held_zero_momentum_omega0": 0.0,
+                  "held_zero_momentum_interval": [
+                    0.0,
+                    0.005491496829141483
+                  ]
+                },
+                "two": {
+                  "omega0": 0.11653855014914545,
+                  "omega0_interval": [
+                    0.0,
+                    0.2616914133344778
+                  ],
+                  "speed": 0.49974838776240516,
+                  "speed_interval": [
+                    0.49686064114099976,
+                    0.5026607572124842
+                  ],
+                  "mass_hbar_1": 0.46662371537975084,
+                  "mass_interval": [
+                    0.0,
+                    1.0506957401050945
+                  ],
+                  "held_zero_momentum_omega0": 0.0,
+                  "held_zero_momentum_interval": [
+                    0.0,
+                    0.005487026110264197
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 2,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 3,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 6,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 16777216,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 9915421,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.5888736111236873,
+                  0.5926342046044302
+                ],
+                "held_probability_interval": [
+                  0.5904742299287353,
+                  0.5915359180072359
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 3498312,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.2068068796401157,
+                  0.21024875548273803
+                ],
+                "held_probability_interval": [
+                  0.20807723660231123,
+                  0.20895451620664174
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 16777216,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 8386021,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": -0.00030839442229103567,
+                "angle_interval": [
+                  -0.0013881178396984036,
+                  0.0007713289951163322
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  0
+                ]
+              }
+            },
+            "C": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 15982576,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 13750507,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 6852131,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 15517692,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 12119922,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 3321446,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.24968288031485394,
+                "slope_interval": [
+                  0.24852179249292392,
+                  0.250843810099944
+                ],
+                "signed_intercept": 0.009614687528423056,
+                "signed_intercept_interval": [
+                  0.009588736781560076,
+                  0.009640647758462347
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 6.281394858556898,
+                  "omega0_interval": [
+                    6.245258092602138,
+                    6.317844633923289
+                  ],
+                  "speed": 0.499952540053633,
+                  "speed_interval": [
+                    0.4965903664780994,
+                    0.5033417407158376
+                  ],
+                  "mass_hbar_1": 25.130349948051393,
+                  "mass_interval": [
+                    24.869651421296556,
+                    25.39376875247457
+                  ],
+                  "held_zero_momentum_omega0": 6.279108693155428,
+                  "held_zero_momentum_interval": [
+                    6.247992045171643,
+                    6.310161026554508
+                  ]
+                },
+                "two": {
+                  "omega0": 6.276294790551131,
+                  "omega0_interval": [
+                    6.24020088608307,
+                    6.312701171558211
+                  ],
+                  "speed": 0.4995466123876694,
+                  "speed_interval": [
+                    0.49618824377933785,
+                    0.5029319618355144
+                  ],
+                  "mass_hbar_1": 25.150770673657963,
+                  "mass_interval": [
+                    24.88991471471751,
+                    25.414348463804878
+                  ],
+                  "held_zero_momentum_omega0": 6.274010481361423,
+                  "held_zero_momentum_interval": [
+                    6.242932624786862,
+                    6.305023819541946
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 2,
+                  "yes": 16140002,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 3,
+                  "yes": 14327078,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 6,
+                  "yes": 8406785,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 5196514,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 2182691,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12879388953990292,
+                  0.13150608012106121
+                ],
+                "held_probability_interval": [
+                  0.1297355754925891,
+                  0.13046205760707125
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 162699,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.009283106092272382,
+                  0.010383053746358027
+                ],
+                "held_probability_interval": [
+                  0.009592172275880965,
+                  0.009803841770386918
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 8390979,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 16777216,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 1.5705136815768983,
+                "angle_interval": [
+                  1.5694339581635675,
+                  1.5715934049902291
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  2
+                ]
+              }
+            },
+            "D": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16456357,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 15517184,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 12115181,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 15983423,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 13752726,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 6858034,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.24981724363927788,
+                "slope_interval": [
+                  0.24897938064398908,
+                  0.2506550038198869
+                ],
+                "signed_intercept": 0.0024091415849572073,
+                "signed_intercept_interval": [
+                  0.0023917192515814176,
+                  0.002426575835465203
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 3.14332391641542,
+                  "omega0_interval": [
+                    3.118131411831493,
+                    3.1687069813192394
+                  ],
+                  "speed": 0.5000870431687917,
+                  "speed_interval": [
+                    0.4970473271404702,
+                    0.5031522762617806
+                  ],
+                  "mass_hbar_1": 12.568919130549714,
+                  "mass_interval": [
+                    12.42626844700702,
+                    12.712805263901554
+                  ],
+                  "held_zero_momentum_omega0": 3.1415168855998283,
+                  "held_zero_momentum_interval": [
+                    3.1242296080650727,
+                    3.1586454345532715
+                  ]
+                },
+                "two": {
+                  "omega0": 3.1407717498825307,
+                  "omega0_interval": [
+                    3.1156064506098096,
+                    3.1661272842787542
+                  ],
+                  "speed": 0.499681006295391,
+                  "speed_interval": [
+                    0.496644834409853,
+                    0.5027426516276197
+                  ],
+                  "mass_hbar_1": 12.579132535825275,
+                  "mass_interval": [
+                    12.436393121430626,
+                    12.723108022230958
+                  ],
+                  "held_zero_momentum_omega0": 3.1389661862538065,
+                  "held_zero_momentum_interval": [
+                    3.1216997087227716,
+                    3.156073928785305
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 2,
+                  "yes": 16616335,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 3,
+                  "yes": 16138425,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 6,
+                  "yes": 14324618,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 13052928,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 7301190,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.43360569848036434,
+                  0.43752630117741614
+                ],
+                "held_probability_interval": [
+                  0.4346495818910517,
+                  0.4357201942057266
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 5,
+                  "public_opportunity": 7,
+                  "yes": 2183309,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12876939952212266,
+                  0.13201134897413308
+                ],
+                "held_probability_interval": [
+                  0.12977236740934248,
+                  0.13049893697253667
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 14318156,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 2457508,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": -0.7855290162809621,
+                "angle_interval": [
+                  -0.7866100401947685,
+                  -0.7844479923671556
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  -1
+                ]
+              }
+            }
+          },
+          "higgs_scale_scenario": {
+            "B": {
+              "held_rest_energy_ratio": 0.0,
+              "counting_ratio_interval": [
+                0.0,
+                0.0017455105494310079
+              ],
+              "conditional_GeV": 0.0,
+              "counting_interval_GeV_at_central_anchor": [
+                0.0,
+                0.218415735050302
+              ],
+              "one_anchor_sigma_scale_GeV": 0.0,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                0.0,
+                0.21860774121073942
+              ]
+            },
+            "C": {
+              "held_rest_energy_ratio": 1.9974701856561503,
+              "counting_ratio_interval": [
+                1.9891847205440178,
+                2.0057286716454765
+              ],
+              "conditional_GeV": 249.94344433115407,
+              "counting_interval_GeV_at_central_anchor": [
+                248.90668408167295,
+                250.97682868299847
+              ],
+              "one_anchor_sigma_scale_GeV": 0.21972172042217653,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                248.6878737624131,
+                251.19745883687946
+              ]
+            },
+            "D": {
+              "held_rest_energy_ratio": 0.9993594032798329,
+              "counting_ratio_interval": [
+                0.9946667273107164,
+                1.0039974709020774
+              ],
+              "conditional_GeV": 125.04984213240549,
+              "counting_interval_GeV_at_central_anchor": [
+                124.46264758838994,
+                125.63020353397694
+              ],
+              "one_anchor_sigma_scale_GeV": 0.10992953436078161,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                124.35323424838576,
+                125.74064325577616
+              ]
+            }
+          }
+        },
+        "128": {
+          "clocks": {
+            "one": {
+              "services_per_accepted_tick": 1,
+              "stock_plus_banks": {
+                "aa": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "bb": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "ab": {
+                  "yes": 134186029,
+                  "trials": 134217728
+                }
+              },
+              "stock_pure_minus_relation": "Phi = 4 p_AB_minus",
+              "nominal_phi_per_service": 0.0009446316143359937,
+              "frozen_phi_per_service": 0.0009447038173675537,
+              "measured_booked_phi_per_tick": 0.0009447038173675537,
+              "stock_phi_per_tick_interval": [
+                0.0009214255577444568,
+                0.000968380747153056
+              ],
+              "phase_quadratures_after_8_accepted_ticks": [
+                {
+                  "yes": 15937557,
+                  "trials": 16000000
+                },
+                {
+                  "yes": 8996545,
+                  "trials": 16000000
+                }
+              ],
+              "chart_time_per_tick": 0.015611825122418365,
+              "chart_time_per_tick_interval": [
+                0.015473589158542272,
+                0.015750061086294457
+              ]
+            },
+            "two": {
+              "services_per_accepted_tick": 2,
+              "stock_plus_banks": {
+                "aa": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "bb": {
+                  "yes": 134217728,
+                  "trials": 134217728
+                },
+                "ab": {
+                  "yes": 134209956,
+                  "trials": 134217728
+                }
+              },
+              "stock_pure_minus_relation": "Phi = 4 p_AB_minus",
+              "nominal_phi_per_service": 0.00023619972656169845,
+              "frozen_phi_per_service": 0.00023162364959716797,
+              "measured_booked_phi_per_tick": 0.00046324729919433594,
+              "stock_phi_per_tick_interval": [
+                0.00044037778363436594,
+                0.0004869151758624111
+              ],
+              "phase_quadratures_after_8_accepted_ticks": [
+                {
+                  "yes": 15938940,
+                  "trials": 16000000
+                },
+                {
+                  "yes": 8988872,
+                  "trials": 16000000
+                }
+              ],
+              "chart_time_per_tick": 0.015490180852652902,
+              "chart_time_per_tick_interval": [
+                0.01535195965465941,
+                0.015628402050646393
+              ]
+            }
+          },
+          "lots": {
+            "A": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16696806,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 16455995,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 15516331,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 13,
+                    "yes": 12112794,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16575735,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 15981859,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 13746100,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 13,
+                    "yes": 6845283,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.24996585652353767,
+                "slope_interval": [
+                  0.24912900765323054,
+                  0.25080260331747173
+                ],
+                "signed_intercept": 0.0006026161566959331,
+                "signed_intercept_interval": [
+                  0.00059825972229365,
+                  0.000606975572903355
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 3.1449055634214176,
+                  "omega0_interval": [
+                    3.106014380407368,
+                    3.184457998017076
+                  ],
+                  "speed": 0.5003877784120122,
+                  "speed_interval": [
+                    0.49516499190705554,
+                    0.5057023646935319
+                  ],
+                  "mass_hbar_1": 12.560132505960524,
+                  "mass_interval": [
+                    12.362453587833496,
+                    12.759817977766309
+                  ],
+                  "held_zero_momentum_omega0": 3.144202943119799,
+                  "held_zero_momentum_interval": [
+                    3.113179476985618,
+                    3.1757816409220214
+                  ]
+                },
+                "two": {
+                  "omega0": 3.1696024823523685,
+                  "omega0_interval": [
+                    3.1301930976559267,
+                    3.2096876139845123
+                  ],
+                  "speed": 0.50431731974426,
+                  "speed_interval": [
+                    0.4990195955451544,
+                    0.5097089103797953
+                  ],
+                  "mass_hbar_1": 12.462266424649442,
+                  "mass_interval": [
+                    12.265279035681644,
+                    12.661256636212483
+                  ],
+                  "held_zero_momentum_omega0": 3.1688943443789857,
+                  "held_zero_momentum_interval": [
+                    3.137413970809236,
+                    3.200942516413797
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 2,
+                  "yes": 16737160,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 3,
+                  "yes": 16616240,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 6,
+                  "yes": 16139321,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 8,
+                  "public_opportunity": 13,
+                  "yes": 14320698,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 13049158,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 7304376,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.4333853114521504,
+                  0.4373003611059003
+                ],
+                "held_probability_interval": [
+                  0.43483945537382523,
+                  0.4359101212167321
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 2175499,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12821267971068054,
+                  0.13144267089984948
+                ],
+                "held_probability_interval": [
+                  0.12930740878133812,
+                  0.13003287179128495
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 14320364,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 14318412,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 0.7852335981984038,
+                "angle_interval": [
+                  0.7841527403323791,
+                  0.7863144560644284
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  1
+                ]
+              }
+            },
+            "B": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16736730,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 16616705,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 16138470,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 13,
+                    "yes": 14319103,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16616727,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 16139917,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 14320242,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 13,
+                    "yes": 8394202,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.24986416585676374,
+                "slope_interval": [
+                  0.24917639716543685,
+                  0.25055184341433945
+                ],
+                "signed_intercept": 7.144469955975511e-07,
+                "signed_intercept_interval": [
+                  -2.5973145030863214e-06,
+                  4.029361250835347e-06
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 0.108283263896169,
+                  "omega0_interval": [
+                    0.0,
+                    0.2594520519209885
+                  ],
+                  "speed": 0.5002859846234412,
+                  "speed_interval": [
+                    0.49521208500119746,
+                    0.5054494933372665
+                  ],
+                  "mass_hbar_1": 0.4326380027824158,
+                  "mass_interval": [
+                    0.0,
+                    1.0394017885730455
+                  ],
+                  "held_zero_momentum_omega0": 0.0,
+                  "held_zero_momentum_interval": [
+                    0.0,
+                    0.005517704639659181
+                  ]
+                },
+                "two": {
+                  "omega0": 0.10913361152540373,
+                  "omega0_interval": [
+                    0.0,
+                    0.26150762170272407
+                  ],
+                  "speed": 0.504214726569859,
+                  "speed_interval": [
+                    0.4990670552347039,
+                    0.5094540355908541
+                  ],
+                  "mass_hbar_1": 0.42926697258520446,
+                  "mass_interval": [
+                    0.0,
+                    1.0313730819822686
+                  ],
+                  "held_zero_momentum_omega0": 0.0,
+                  "held_zero_momentum_interval": [
+                    0.0,
+                    0.005561419949820918
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 2,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 3,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 6,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 8,
+                  "public_opportunity": 13,
+                  "yes": 16777216,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 16777216,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 9914615,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.5888337337578115,
+                  0.5925896589892635
+                ],
+                "held_probability_interval": [
+                  0.5904261790249964,
+                  0.5914878863001786
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 3484813,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.20628750726888306,
+                  0.20972003332755246
+                ],
+                "held_probability_interval": [
+                  0.2072732587447971,
+                  0.20814928914720482
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 16777216,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 8390180,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 0.00018739700098018155,
+                "angle_interval": [
+                  -0.0008923263847954563,
+                  0.0012671203867558195
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  0
+                ]
+              }
+            },
+            "C": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16575343,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 15982983,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 13748877,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 13,
+                    "yes": 6848149,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16456901,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 15515791,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 12118484,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 13,
+                    "yes": 3311353,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.2500958878999376,
+                "slope_interval": [
+                  0.24893538673470278,
+                  0.25125623130935454
+                ],
+                "signed_intercept": 0.0024062298561489718,
+                "signed_intercept_interval": [
+                  0.0023997353235419108,
+                  0.002412726768141234
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 6.284756056929469,
+                  "omega0_interval": [
+                    6.221181322650651,
+                    6.349458290745142
+                  ],
+                  "speed": 0.5005179114887329,
+                  "speed_interval": [
+                    0.4949725355229685,
+                    0.5061594913526448
+                  ],
+                  "mass_hbar_1": 25.08702587543813,
+                  "mass_interval": [
+                    24.716630792802587,
+                    25.46145922215909
+                  ],
+                  "held_zero_momentum_omega0": 6.286648849470238,
+                  "held_zero_momentum_interval": [
+                    6.228043886305359,
+                    6.346300355303729
+                  ]
+                },
+                "two": {
+                  "omega0": 6.334110197366655,
+                  "omega0_interval": [
+                    6.269610005113048,
+                    6.399763364442614
+                  ],
+                  "speed": 0.5044484747550201,
+                  "speed_interval": [
+                    0.4988256409875486,
+                    0.5101696587321649
+                  ],
+                  "mass_hbar_1": 24.891552705627717,
+                  "mass_interval": [
+                    24.52234674466209,
+                    25.26478591669135
+                  ],
+                  "held_zero_momentum_omega0": 6.3360178539925265,
+                  "held_zero_momentum_interval": [
+                    6.276525990280308,
+                    6.396580409516413
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 2,
+                  "yes": 16615849,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 3,
+                  "yes": 16140032,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 6,
+                  "yes": 14323034,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 8,
+                  "public_opportunity": 13,
+                  "yes": 8392768,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 5182877,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 2178026,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.12857109359893043,
+                  0.1312772922454709
+                ],
+                "held_probability_interval": [
+                  0.1294578504121933,
+                  0.13018367179499268
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 161850,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.009118888466696872,
+                  0.010207296456930588
+                ],
+                "held_probability_interval": [
+                  0.009541841693060266,
+                  0.009752963747902802
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 8391750,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 16777216,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": 1.5704217712246438,
+                "angle_interval": [
+                  1.5693420478032571,
+                  1.5715014946460304
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  2
+                ]
+              }
+            },
+            "D": {
+              "training_banks_by_momentum": [
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16696418,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 16456176,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 15515777,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 13,
+                    "yes": 12114679,
+                    "trials": 16777216
+                  }
+                ],
+                [
+                  {
+                    "ticks": 1,
+                    "public_opportunity": 2,
+                    "yes": 16575242,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 2,
+                    "public_opportunity": 3,
+                    "yes": 15983003,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 4,
+                    "public_opportunity": 6,
+                    "yes": 13748644,
+                    "trials": 16777216
+                  },
+                  {
+                    "ticks": 8,
+                    "public_opportunity": 13,
+                    "yes": 6842741,
+                    "trials": 16777216
+                  }
+                ]
+              ],
+              "dispersion_fit": {
+                "slope": 0.2501875242872647,
+                "slope_interval": [
+                  0.24935065866234285,
+                  0.25102428773821867
+                ],
+                "signed_intercept": 0.0006015382116875873,
+                "signed_intercept_interval": [
+                  0.0005971822658000519,
+                  0.0006058971398022292
+                ]
+              },
+              "by_hand": {
+                "one": {
+                  "omega0": 3.142091398314988,
+                  "omega0_interval": [
+                    3.1032160387331875,
+                    3.1816276326603186
+                  ],
+                  "speed": 0.5006095992269933,
+                  "speed_interval": [
+                    0.49538521800582397,
+                    0.5059258104882519
+                  ],
+                  "mass_hbar_1": 12.53777488503625,
+                  "mass_interval": [
+                    12.34040803611783,
+                    12.737144689833732
+                  ],
+                  "held_zero_momentum_omega0": 3.145925480163253,
+                  "held_zero_momentum_interval": [
+                    3.114886895128127,
+                    3.176178467899645
+                  ]
+                },
+                "two": {
+                  "omega0": 3.1667662176292444,
+                  "omega0_interval": [
+                    3.1273729723375587,
+                    3.206834824393853
+                  ],
+                  "speed": 0.504540882516376,
+                  "speed_interval": [
+                    0.49924153599032334,
+                    0.5099341264762727
+                  ],
+                  "mass_hbar_1": 12.4400830099086,
+                  "mass_interval": [
+                    12.24340677210815,
+                    12.638758484765393
+                  ],
+                  "held_zero_momentum_omega0": 3.1706304084924453,
+                  "held_zero_momentum_interval": [
+                    3.139134680319858,
+                    3.201342487346297
+                  ]
+                }
+              },
+              "held_rest_banks": [
+                {
+                  "ticks": 1,
+                  "public_opportunity": 2,
+                  "yes": 16736907,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 2,
+                  "public_opportunity": 3,
+                  "yes": 16615796,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 4,
+                  "public_opportunity": 6,
+                  "yes": 16138699,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 8,
+                  "public_opportunity": 13,
+                  "yes": 14321009,
+                  "trials": 16777216
+                },
+                {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 13045406,
+                  "trials": 16777216
+                }
+              ],
+              "rest_phase_intervals_agree": true,
+              "held_off_axis": {
+                "mode": [
+                  1,
+                  -1,
+                  0
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 7306388,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.433387712229762,
+                  0.4373025846917314
+                ],
+                "held_probability_interval": [
+                  0.43495936296279747,
+                  0.43603006252716864
+                ],
+                "compatible": true
+              },
+              "held_out_of_plane": {
+                "mode": [
+                  0,
+                  1,
+                  2
+                ],
+                "bank": {
+                  "ticks": 10,
+                  "public_opportunity": 23,
+                  "yes": 2179119,
+                  "trials": 16777216
+                },
+                "predicted_probability_interval": [
+                  0.1280360647026572,
+                  0.1312633973231256
+                ],
+                "held_probability_interval": [
+                  0.12952292078370792,
+                  0.1302488970730918
+                ],
+                "compatible": true
+              },
+              "held_private_translation": {
+                "quadratures": [
+                  {
+                    "yes": 14321236,
+                    "trials": 16777216
+                  },
+                  {
+                    "yes": 2459317,
+                    "trials": 16777216
+                  }
+                ],
+                "angle": -0.7851168429878275,
+                "angle_interval": [
+                  -0.7861976354422044,
+                  -0.7840360505334505
+                ],
+                "admitted_in_enrolled_range_minus3_to3": [
+                  -1
+                ]
+              }
+            }
+          },
+          "higgs_scale_scenario": {
+            "B": {
+              "held_rest_energy_ratio": 0.0,
+              "counting_ratio_interval": [
+                0.0,
+                0.0017452747526645236
+              ],
+              "conditional_GeV": 0.0,
+              "counting_interval_GeV_at_central_anchor": [
+                0.0,
+                0.21838622980091182
+              ],
+              "one_anchor_sigma_scale_GeV": 0.0,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                0.0,
+                0.21857821002370492
+              ]
+            },
+            "C": {
+              "held_rest_energy_ratio": 1.9989944762064153,
+              "counting_ratio_interval": [
+                1.9907068919488486,
+                2.007363298014741
+              ],
+              "conditional_GeV": 250.13417880770874,
+              "counting_interval_GeV_at_central_anchor": [
+                249.09715338955942,
+                251.18136948058455
+              ],
+              "one_anchor_sigma_scale_GeV": 0.2198893923827057,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                248.87817563144506,
+                251.40217944336618
+              ]
+            },
+            "D": {
+              "held_rest_energy_ratio": 1.0003243075892956,
+              "counting_ratio_interval": [
+                0.9956299157440921,
+                1.0046395108101216
+              ],
+              "conditional_GeV": 125.17058060864855,
+              "counting_interval_GeV_at_central_anchor": [
+                124.58317135705823,
+                125.71054198767051
+              ],
+              "one_anchor_sigma_scale_GeV": 0.11003567383482252,
+              "envelope_GeV_for_one_sigma_anchor_range": [
+                124.4736520663264,
+                125.82105233385963
+              ]
+            }
+          }
+        }
+      },
+      "native_null": {
+        "isotropic_off": [
+          {
+            "tick": 0,
+            "plus_banks": {
+              "aa": {
+                "yes": 11187195,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11184760,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11183890,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.0004976987838745117,
+            "phi_interval": [
+              0.0,
+              0.003455303705327889
+            ],
+            "next_booking_plus": {
+              "aa": {
+                "yes": 11182672,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11186926,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11188329,
+                "trials": 16777216
+              }
+            },
+            "next_frozen_phi": 0.0
+          },
+          {
+            "tick": 1,
+            "plus_banks": {
+              "aa": {
+                "yes": 11184526,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11184244,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11181983,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.0005726814270019531,
+            "phi_interval": [
+              0.0,
+              0.0035302863484553302
+            ],
+            "next_booking_plus": {
+              "aa": {
+                "yes": 11183630,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11183305,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11186587,
+                "trials": 16777216
+              }
+            },
+            "next_frozen_phi": 0.0
+          },
+          {
+            "tick": 2,
+            "plus_banks": {
+              "aa": {
+                "yes": 11183165,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11185426,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11184176,
+                "trials": 16777216
+              }
+            },
+            "phi": 2.849102020263672e-05,
+            "phi_interval": [
+              0.0,
+              0.002986095941656014
+            ]
+          }
+        ],
+        "isotropic_pure": [
+          {
+            "tick": 0,
+            "plus_banks": {
+              "aa": {
+                "yes": 11183669,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11187655,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11183674,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.00047397613525390625,
+            "phi_interval": [
+              0.0,
+              0.0034315810567072834
+            ],
+            "next_booking_plus": {
+              "aa": {
+                "yes": 16777216,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11185859,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11189625,
+                "trials": 16777216
+              }
+            },
+            "next_frozen_phi": 0.6656438112258911
+          },
+          {
+            "tick": 1,
+            "plus_banks": {
+              "aa": {
+                "yes": 11182527,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11183676,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11186586,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.0,
+            "phi_interval": [
+              0.0,
+              0.002957604921453377
+            ],
+            "next_booking_plus": {
+              "aa": {
+                "yes": 11186293,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11183073,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11184562,
+                "trials": 16777216
+              }
+            },
+            "next_frozen_phi": 2.8848648071289062e-05
+          },
+          {
+            "tick": 2,
+            "plus_banks": {
+              "aa": {
+                "yes": 11186688,
+                "trials": 16777216
+              },
+              "bb": {
+                "yes": 11184667,
+                "trials": 16777216
+              },
+              "ab": {
+                "yes": 11185068,
+                "trials": 16777216
+              }
+            },
+            "phi": 0.00014531612396240234,
+            "phi_interval": [
+              0.0,
+              0.0031029210454157794
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "source_orders_opened_after_fit": {
+    "A": 1,
+    "B": 0,
+    "C": 2,
+    "D": -1
+  }
+}

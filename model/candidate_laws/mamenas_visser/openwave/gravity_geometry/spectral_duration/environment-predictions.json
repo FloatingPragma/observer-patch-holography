@@ -1,0 +1,222 @@
+{
+  "followup_sha256": "02dd6e5c3ffec130af81e938a41f3a64a3185ec6bf335e4ebbb377f2bcba11af",
+  "reference_tick_probability": 0.5,
+  "quantile_order": [
+    0,
+    0.025,
+    0.25,
+    0.5,
+    0.75,
+    0.975,
+    1
+  ],
+  "populations": [
+    {
+      "level": 0,
+      "raw_files": {
+        "L0.gates": "42284d16dc7cc35fd549ed71c90cd22f6f49c46cf093483fc258035131cf5a7f",
+        "L0.internal": "d386b209bc9c59aa25efe00c763eccc73c15a346d46ed4e180fdaa6b8fb1bf19"
+      },
+      "counts": [
+        {
+          "sector": 0,
+          "total": 60,
+          "complete_clocks": 40,
+          "all_clocks_and_visible": 30,
+          "red": 5,
+          "blue": 5,
+          "near_one": 0,
+          "near_one_Q_quantiles": null,
+          "near_one_duration_stretch_quantiles": null,
+          "near_one_fraction_Q_below_one": null
+        },
+        {
+          "sector": 1,
+          "total": 60,
+          "complete_clocks": 40,
+          "all_clocks_and_visible": 30,
+          "red": 5,
+          "blue": 5,
+          "near_one": 0,
+          "near_one_Q_quantiles": null,
+          "near_one_duration_stretch_quantiles": null,
+          "near_one_fraction_Q_below_one": null
+        }
+      ],
+      "held_panels": []
+    },
+    {
+      "level": 1,
+      "raw_files": {
+        "L1.gates": "edb022b22f5bbd6f357d5206515b45055816069a4ffc4df89af8e7b63c692c15",
+        "L1.internal": "9bf3642f802aa527c9424e67356f7ba9502b157082f8f01e06897ab8eade9d09"
+      },
+      "counts": [
+        {
+          "sector": 0,
+          "total": 240,
+          "complete_clocks": 210,
+          "all_clocks_and_visible": 100,
+          "red": 38,
+          "blue": 38,
+          "near_one": 0,
+          "near_one_Q_quantiles": null,
+          "near_one_duration_stretch_quantiles": null,
+          "near_one_fraction_Q_below_one": null
+        },
+        {
+          "sector": 1,
+          "total": 240,
+          "complete_clocks": 210,
+          "all_clocks_and_visible": 100,
+          "red": 38,
+          "blue": 38,
+          "near_one": 0,
+          "near_one_Q_quantiles": null,
+          "near_one_duration_stretch_quantiles": null,
+          "near_one_fraction_Q_below_one": null
+        }
+      ],
+      "held_panels": []
+    },
+    {
+      "level": 2,
+      "raw_files": {
+        "L2.gates": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+        "L2.internal": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e"
+      },
+      "counts": [
+        {
+          "sector": 0,
+          "total": 960,
+          "complete_clocks": 830,
+          "all_clocks_and_visible": 292,
+          "red": 109,
+          "blue": 109,
+          "near_one": 2,
+          "near_one_Q_quantiles": [
+            0.48478536936,
+            0.48524381511,
+            0.48936982689,
+            0.49395428442,
+            0.49853874195,
+            0.50266475373,
+            0.50312319949
+          ],
+          "near_one_duration_stretch_quantiles": [
+            0.97291525696,
+            0.97359237553,
+            0.97968644272,
+            0.98645762848,
+            0.99322881424,
+            0.99932288142,
+            1.0
+          ],
+          "near_one_fraction_Q_below_one": 1.0
+        },
+        {
+          "sector": 1,
+          "total": 960,
+          "complete_clocks": 830,
+          "all_clocks_and_visible": 292,
+          "red": 109,
+          "blue": 109,
+          "near_one": 0,
+          "near_one_Q_quantiles": null,
+          "near_one_duration_stretch_quantiles": null,
+          "near_one_fraction_Q_below_one": null
+        }
+      ],
+      "held_panels": [
+        {
+          "level": 2,
+          "sector": 0,
+          "cell": 104,
+          "peer": 240,
+          "slot": 0,
+          "source_port": 0,
+          "receiver_port": 2,
+          "forward": true,
+          "local_drive": [
+            0.2864246926,
+            0.48529211097
+          ],
+          "source_drive": [
+            0.12480148196,
+            0.5
+          ],
+          "matched": true,
+          "two_step": false,
+          "expected_s": 1.006898967,
+          "expected_Q": 0.48478536936
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "raw_files": {
+        "L6.gates": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+        "L6.internal": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56"
+      },
+      "counts": [
+        {
+          "sector": 0,
+          "total": 245760,
+          "complete_clocks": 202090,
+          "all_clocks_and_visible": 43264,
+          "red": 15569,
+          "blue": 15569,
+          "near_one": 230,
+          "near_one_Q_quantiles": [
+            0.00098118047551,
+            0.032864419111,
+            0.23081021626,
+            0.49796454525,
+            0.87384147708,
+            16.74914528,
+            351.91335567
+          ],
+          "near_one_duration_stretch_quantiles": [
+            0.00197382834,
+            0.066750144697,
+            0.46709274485,
+            1.0,
+            1.7436244225,
+            34.022230998,
+            708.60228938
+          ],
+          "near_one_fraction_Q_below_one": 0.76086956522
+        },
+        {
+          "sector": 1,
+          "total": 245760,
+          "complete_clocks": 202090,
+          "all_clocks_and_visible": 43264,
+          "red": 15569,
+          "blue": 15569,
+          "near_one": 360,
+          "near_one_Q_quantiles": [
+            0.00056834511682,
+            0.027469411735,
+            0.29365067748,
+            0.50253174174,
+            1.4714172432,
+            269.42286643,
+            1100.1846262
+          ],
+          "near_one_duration_stretch_quantiles": [
+            0.0011618599585,
+            0.055326427927,
+            0.58167319971,
+            1.0,
+            2.9855484527,
+            536.13104219,
+            2189.2838499
+          ],
+          "near_one_fraction_Q_below_one": 0.71944444444
+        }
+      ],
+      "held_panels": []
+    }
+  ]
+}

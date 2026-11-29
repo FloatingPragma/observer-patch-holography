@@ -1,0 +1,46 @@
+{
+  "headline": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/headline.py"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py"
+    ]
+  ],
+  "full": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_17.isotope_response"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_17.isotope_response.partitions"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.mediated_exchange"
+    ]
+  ],
+  "mutations": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_17.isotope_response",
+      "--mutate"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.mediated_exchange",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py",
+      "--mutate"
+    ]
+  ],
+  "cross_review": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/review/audit_check.py",
+      "."
+    ]
+  ]
+}

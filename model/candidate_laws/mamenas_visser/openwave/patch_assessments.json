@@ -1,0 +1,126 @@
+{
+  "PATCH-01": {
+    "status": "demonstrated",
+    "demonstrated_measurement": {
+      "kind": "record",
+      "label": "Two local material clocks predict each other's held readings on changing seams",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/README.md",
+      "observer": "Two separate simulated laboratories with their own enrollment and count banks.",
+      "instrument": "Tracial triplets with retained references, opposite sector hand and terminal signed spin quadratures.",
+      "clock": "One calibrated return angle per completed internal service, summed through the compared words.",
+      "outcomes": "One independent relative-rate calibration predicted the three held cumulative-angle intervals for each lab. Halving one rate failed all six."
+    },
+    "note": "At the registered zero-quadrupole setting, two unpolarized sector hands and independent retained references measure a common duration at multiple settings. One rate calibration, (3+√5)/2, predicts all six held words across two labs. Induction over the measured composition law establishes a common cumulative time for every finite internal word on this apparatus. An independent sector energy offset leaves its readings unchanged.",
+    "full_credit": {
+      "kind": "record",
+      "scope": "Two simulated finite-patch observers at zero quadrupole on the twelve native ports, using a retained spin reference and recorded service appointments.",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/results.json",
+      "observer": "Two separate simulated laboratories with their own enrollment and count banks.",
+      "clock": "One calibrated return angle per completed internal service, summed through the compared words.",
+      "instrument": "Tracial triplets with retained references, opposite sector hand and terminal signed spin quadratures.",
+      "outcomes": "One independent relative-rate calibration predicted the three held cumulative-angle intervals for each lab. Halving one rate failed all six."
+    },
+    "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/ClockRatio.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/results.json"
+    ]
+  },
+  "PATCH-03": {
+    "status": "demonstrated",
+    "demonstrated_measurement": {
+      "label": "Terminal purity census identifies a protected local excitation through 150 free bookings",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+      "kind": "record",
+      "observer": "Two independently seeded simulated laboratories blind to source address until they commit their localization decisions.",
+      "instrument": "Homogeneous-material Choi comparison, then a terminal two-copy SWAP purity receiver on every port with a fixed threshold and independent sector census.",
+      "clock": "0, 1, 11, 37 and 150 free service bookings, including idle offers.",
+      "outcomes": "Each lab recovered all 60 hidden addresses at all stops. Neither quarter-exchange nor internal erasure returned a single correct address at 150 bookings."
+    },
+    "note": "A finite patch detects the spectroscopy-selected polarization excess after 0, 1, 11, 37 and 150 bookings in every oriented embedding. Both matched exchange and erasure controls lose all 60 addresses by 150 in both labs. This proves protected local support on that release.",
+    "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/ReleaseBound.lean"
+    ],
+    "full_credit": {
+      "kind": "record",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
+      "scope": "Protected local support of the spectroscopy-selected polarization on all twelve possible addresses under the registered freely booked release, through 150 service opportunities.",
+      "observer": "Two independently seeded simulated laboratories blind to source address until they commit their localization decisions.",
+      "instrument": "Homogeneous-material Choi comparison, then a terminal two-copy SWAP purity receiver on every port with a fixed threshold and independent sector census.",
+      "clock": "0, 1, 11, 37 and 150 free service bookings, including idle offers.",
+      "outcomes": "Each lab recovered all 60 hidden addresses at all stops. Neither quarter-exchange nor internal erasure returned a single correct address at 150 bookings."
+    }
+  },
+  "PATCH-02": {
+    "status": "demonstrated",
+    "demonstrated_measurement": {
+      "label": "Two owners read both hands and the full moving history through one local reunion register",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "kind": "record",
+      "observer": "Each of two simulated laboratories hosts a stationary and a returning patch owner.",
+      "instrument": "An adjacent-port whole-register exchange carries the hand, count, owner token and complete segment records. Both owners have access to the retained local reunion memory.",
+      "clock": "A local counter reads two passed serial trains per inertial segment. Two material triplet hands turn when its reading crosses a whole tick.",
+      "outcomes": "All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Both owners obtained identical full local records in 1,523 of 1,536 reunion starts. The other 13 were recorded erasures."
+    },
+    "note": "Fixed-home and returning travellers on the stated adjacent-port exchange, independent pulse trains, moving registers and gated material hands. All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Of 1,536 reunion starts, 1,523 gave identical complete records and 13 gave erasures.",
+    "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/custody.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/PulseMetric.lean"
+    ],
+    "full_credit": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
+      "scope": "Fixed-home and returning travellers on the stated adjacent-port exchange, independent pulse trains, moving registers and gated material hands.",
+      "kind": "record",
+      "observer": "Each of two simulated laboratories hosts a stationary and a returning patch owner.",
+      "instrument": "An adjacent-port whole-register exchange carries the hand, count, owner token and complete segment records. Both owners have access to the retained local reunion memory.",
+      "clock": "A local counter reads two passed serial trains per inertial segment. Two material triplet hands turn when its reading crosses a whole tick.",
+      "outcomes": "All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Both owners obtained identical full local records in 1,523 of 1,536 reunion starts. The other 13 were recorded erasures."
+    }
+  },
+  "PATCH-04": {
+    "status": "demonstrated",
+    "demonstrated_measurement": {
+      "label": "Reference-entangled marked material detected after four serviced hops",
+      "source": "model/candidate_laws/mamenas_visser/openwave/stock_transport/README.md",
+      "kind": "record",
+      "observer": "Two simulated laboratories read the initial stock and reference, all stalled trials and a local terminal sector and spin census.",
+      "instrument": "Retained full-register SWAP-sign and sector readings, recorded local frame compensation, and four mutually unbiased qutrit bases measured jointly with the untouched reference.",
+      "clock": "One attempted service per successive enrolled seam, with all first failures and terminal counts accounted for.",
+      "outcomes": "The two labs recovered the mark four hops away on 4,194,025 and 4,193,873 of 67,108,864 starts. Conditional fidelity to the reference exceeded 0.99998 for each. Resetting the arriving spin preserves the marker counts and reduces fidelity to approximately 1/9. The ordinary discarded-stock service yields zero arrivals."
+    },
+    "note": "A marked three-level stock entangled with a separate reference crosses one to four native graph links when the physical comparison outputs are retained and measured, including one inter-cell gateway. The two labs recovered the mark four hops away on 4,194,025 and 4,193,873 of 67,108,864 starts. Conditional fidelity to the reference exceeded 0.99998 for each. Resetting the arriving spin preserves the marker counts and reduces fidelity to approximately 1/9. The ordinary discarded-stock service yields zero arrivals.",
+    "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/Transport.lean"
+    ],
+    "full_credit": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/stock_transport/results.json",
+      "scope": "A marked three-level stock entangled with a separate reference crosses one to four native graph links when the physical comparison outputs are retained and measured, including one inter-cell gateway.",
+      "kind": "record",
+      "observer": "Two simulated laboratories read the initial stock and reference, all stalled trials and a local terminal sector and spin census.",
+      "instrument": "Retained full-register SWAP-sign and sector readings, recorded local frame compensation, and four mutually unbiased qutrit bases measured jointly with the untouched reference.",
+      "clock": "One attempted service per successive enrolled seam, with all first failures and terminal counts accounted for.",
+      "outcomes": "The two labs recovered the mark four hops away on 4,194,025 and 4,193,873 of 67,108,864 starts. Conditional fidelity to the reference exceeded 0.99998 for each. Resetting the arriving spin preserves the marker counts and reduces fidelity to approximately 1/9. The ordinary discarded-stock service yields zero arrivals."
+    }
+  },
+  "OBS-01": {
+    "status": "partial",
+    "demonstrated_measurement": {
+      "kind": "mixed",
+      "label": "Two returning material hands on a common pulse clock at independently ranged speeds",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md"
+    },
+    "note": "Four held out-and-back journeys at speeds 1/3 and 3/5 have two separately counted material hands on a common pulse trigger. Independent home radar events measure the speed, and the holders reunite at the stationary patch. All 16 phase forecasts pass. An ungated hand on identical proper durations resolves a different rate. Common time dilation across independent native clock mechanisms remains open.",
+    "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/PulseMetric.lean"
+    ]
+  }
+}

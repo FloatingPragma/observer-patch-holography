@@ -1,0 +1,1088 @@
+{
+ "schema": "oph.mv.live-polarization-aperture.v1",
+ "seeds": [
+  225071,
+  225079
+ ],
+ "starts_per_setting": 274877906944,
+ "simultaneous_coverage": 0.99,
+ "budget": 131072,
+ "bounded_function_upper": 53088,
+ "indicator_radius": 5.5741948788582665e-06,
+ "amplitudes": [
+  0.125,
+  0.25
+ ],
+ "levels": [
+  {
+   "level": 12,
+   "root": 0,
+   "cell": 1354180,
+   "centre": 9,
+   "ordered_ports": [
+    1,
+    5,
+    4,
+    3,
+    8
+   ],
+   "ordered_native_edges": [
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     8
+    ]
+   ],
+   "source_firings": 4,
+   "labs": [
+    {
+     "early_and_late_opportunities": [
+      8,
+      17
+     ],
+     "biased": {
+      "far_by_drive": [
+       [
+        -0.06518207361037298,
+        -1.740505837233286e-07
+       ],
+       [
+        0.009009656158156076,
+        -0.0559174324003493
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       0.003635744436229827,
+       0.00365389683598853
+      ],
+      "diagonal_drive_measured": [
+       -0.039104948158495745,
+       -0.03932609028380322
+      ],
+      "diagonal_drive_predicted": [
+       -0.03910938340669076,
+       -0.03932815222538579
+      ],
+      "held_residual": [
+       4.435248195017172e-06,
+       2.0619415825734455e-06
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 5.647432774757988e-07,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "homogeneous": {
+      "far_by_drive": [
+       [
+        -6.679170923007405e-07,
+        3.171131008154286e-07
+       ],
+       [
+        -2.2488738219787288e-07,
+        3.6784063676501927e-07
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       -9.800849815384151e-09,
+       9.780567387498857e-09
+      ],
+      "diagonal_drive_measured": [
+       -1.9932470725810467e-07,
+       -2.8329405665772356e-07
+      ],
+      "diagonal_drive_predicted": [
+       -1.470597747281014e-07,
+       1.5934008009329173e-07
+      ],
+      "held_residual": [
+       -5.2264932530003275e-08,
+       -4.4263413675101526e-07
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 1.4275018307089576e-07,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "pinch": {
+      "far_by_drive": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       -9.722031326730227e-09,
+       9.722031326730227e-09
+      ],
+      "diagonal_drive_measured": [
+       0.0,
+       0.0
+      ],
+      "diagonal_drive_predicted": [
+       0.0,
+       0.0
+      ],
+      "held_residual": [
+       0.0,
+       0.0
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 0.0,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "phase": {
+      "signed_mean_radius": 1.1148389757716533e-05,
+      "contrasts": {
+       "near": {
+        "cosine_contrast": 1.0,
+        "sine_contrast": -1.0,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": -1.30282569443807e-06
+       },
+       "native_far": {
+        "cosine_contrast": -1.1064148566219956e-06,
+        "sine_contrast": 7.16467184247449e-07,
+        "ZZ_at_zero": 1.0,
+        "dephased_XX": 1.8523496692068875e-06
+       },
+       "coherent_far": {
+        "cosine_contrast": 1.0,
+        "sine_contrast": -1.0,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": 1.7083730199374259e-06
+       },
+       "measured_then_exchanged": {
+        "cosine_contrast": 4.71165549242869e-07,
+        "sine_contrast": -5.871734174434096e-07,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": 3.778084646910429e-06
+       }
+      },
+      "all_signed_reads": {
+       "0": {
+        "near": {
+         "XX": 1.0,
+         "XY": -8.287315722554922e-07,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -9.325594874098897e-08,
+         "XY": -3.547138476278633e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 1.0,
+         "XY": -9.571158443577588e-07,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": 1.0809089872054756e-06,
+         "XY": 1.557804353069514e-06,
+         "ZZ": -1.0
+        }
+       },
+       "90": {
+        "near": {
+         "XX": 7.536000339314342e-07,
+         "XY": -1.0,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -3.1796007533557713e-06,
+         "XY": 7.535782060585916e-07,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -3.20438266498968e-06,
+         "XY": -1.0,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -1.3943790690973401e-06,
+         "XY": -1.9817380234599113e-06,
+         "ZZ": -1.0
+        }
+       },
+       "180": {
+        "near": {
+         "XX": -1.0,
+         "XY": -1.0366056812927127e-06,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 2.119573764503002e-06,
+         "XY": -6.267582648433745e-07,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -1.0,
+         "XY": 1.7812999431043863e-06,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": 1.3857788871973753e-07,
+         "XY": 5.783076630905271e-07,
+         "ZZ": -1.0
+        }
+       },
+       "270": {
+        "near": {
+         "XX": -2.220091118942946e-06,
+         "XY": 1.0,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -4.0700906538404524e-06,
+         "XY": -6.793561624363065e-07,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -1.563435944262892e-06,
+         "XY": 1.0,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": 3.1359450076706707e-06,
+         "XY": -8.073911885730922e-07,
+         "ZZ": -1.0
+        }
+       },
+       "dephased": {
+        "near": {
+         "XX": -1.30282569443807e-06,
+         "XY": -5.205802153795958e-07,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 1.8523496692068875e-06,
+         "XY": 1.6242192941717803e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 1.7083730199374259e-06,
+         "XY": -8.800489013083279e-07,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": 3.778084646910429e-06,
+         "XY": -6.464761099778116e-07,
+         "ZZ": -1.0
+        }
+       }
+      }
+     }
+    },
+    {
+     "early_and_late_opportunities": [
+      3,
+      6
+     ],
+     "biased": {
+      "far_by_drive": [
+       [
+        -0.06517848489420904,
+        1.9140299940545447e-06
+       ],
+       [
+        0.009009039521136705,
+        -0.05591629476581753
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       0.003635451030368733,
+       0.003653602685090715
+      ],
+      "diagonal_drive_measured": [
+       -0.03911145232000498,
+       -0.039329620260318165
+      ],
+      "diagonal_drive_predicted": [
+       -0.03910555971253017,
+       -0.03932761209997201
+      ],
+      "held_residual": [
+       -5.892607474806966e-06,
+       -2.00816034615775e-06
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 6.847522214109558e-07,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "homogeneous": {
+      "far_by_drive": [
+       [
+        -8.46514704259486e-08,
+        6.558632511162917e-08
+       ],
+       [
+        5.2237917695189635e-09,
+        5.640743931204876e-08
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       -9.736808161408436e-09,
+       9.72820394604496e-09
+      ],
+      "diagonal_drive_measured": [
+       3.0517878712998936e-07,
+       -2.977510386396413e-08
+      ],
+      "diagonal_drive_predicted": [
+       1.6781778337341763e-09,
+       4.8260226511350385e-08
+      ],
+      "held_residual": [
+       3.035006092962552e-07,
+       -7.803533037531452e-08
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 1.0938929761593504e-07,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "pinch": {
+      "far_by_drive": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       -9.722031326730227e-09,
+       9.722031326730227e-09
+      ],
+      "diagonal_drive_measured": [
+       0.0,
+       0.0
+      ],
+      "diagonal_drive_predicted": [
+       0.0,
+       0.0
+      ],
+      "held_residual": [
+       0.0,
+       0.0
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 0.0,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "phase": {
+      "signed_mean_radius": 1.1148389757716533e-05,
+      "contrasts": {
+       "near": {
+        "cosine_contrast": 1.0,
+        "sine_contrast": -1.0,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": -4.058187187183648e-06
+       },
+       "native_far": {
+        "cosine_contrast": -4.1320163290947676e-08,
+        "sine_contrast": 1.287517079617828e-07,
+        "ZZ_at_zero": 1.0,
+        "dephased_XX": 1.060579961631447e-06
+       },
+       "coherent_far": {
+        "cosine_contrast": 1.0,
+        "sine_contrast": -1.0,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": 1.3548560673370957e-07
+       },
+       "measured_then_exchanged": {
+        "cosine_contrast": 3.6667552194558084e-07,
+        "sine_contrast": -1.4167926565278322e-06,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": 2.9497387004084885e-06
+       }
+      },
+      "all_signed_reads": {
+       "0": {
+        "near": {
+         "XX": 1.0,
+         "XY": 1.8462014850229025e-06,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 1.2442615116015077e-06,
+         "XY": -1.089771103579551e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 1.0,
+         "XY": 3.455243131611496e-06,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -6.916088750585914e-07,
+         "XY": -4.276807885617018e-07,
+         "ZZ": -1.0
+        }
+       },
+       "90": {
+        "near": {
+         "XX": 1.5527766663581133e-06,
+         "XY": -1.0,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -2.3570682969875634e-06,
+         "XY": 1.2777672964148223e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -2.6714405976235867e-07,
+         "XY": -1.0,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -2.140746801160276e-06,
+         "XY": -3.6117853596806526e-06,
+         "ZZ": -1.0
+        }
+       },
+       "180": {
+        "near": {
+         "XX": -1.0,
+         "XY": 3.808345354627818e-06,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 1.326901838183403e-06,
+         "XY": 1.8292266759090126e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -1.0,
+         "XY": 4.958565114066005e-07,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -1.424959918949753e-06,
+         "XY": 3.346423909533769e-06,
+         "ZZ": -1.0
+        }
+       },
+       "270": {
+        "near": {
+         "XX": 1.0696094250306487e-06,
+         "XY": 1.0,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -2.5500921765342355e-06,
+         "XY": 1.0202638804912567e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 1.1557713150978088e-06,
+         "XY": 1.0,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -1.561493263579905e-06,
+         "XY": -7.782000466249883e-07,
+         "ZZ": -1.0
+        }
+       },
+       "dephased": {
+        "near": {
+         "XX": -4.058187187183648e-06,
+         "XY": 2.3179745767265558e-07,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 1.060579961631447e-06,
+         "XY": -6.351619958877563e-07,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 1.3548560673370957e-07,
+         "XY": 4.254252417013049e-08,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": 2.9497387004084885e-06,
+         "XY": -5.698893801309168e-07,
+         "ZZ": -1.0
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 0,
+   "cell": 7651098,
+   "centre": 6,
+   "ordered_ports": [
+    2,
+    3,
+    8,
+    7,
+    10
+   ],
+   "ordered_native_edges": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     7,
+     10
+    ]
+   ],
+   "source_firings": 6,
+   "labs": [
+    {
+     "early_and_late_opportunities": [
+      8,
+      17
+     ],
+     "biased": {
+      "far_by_drive": [
+       [
+        -0.04697104444608632,
+        -2.2916849691985894e-06
+       ],
+       [
+        -0.0007971120875917374,
+        -0.0021001569657765153
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       9.516771176821168e-05,
+       0.00010213116961296426
+      ],
+      "diagonal_drive_measured": [
+       -0.028184016358352437,
+       -0.0021592235854844453
+      ],
+      "diagonal_drive_predicted": [
+       -0.02818446001562715,
+       -0.002158392825176255
+      ],
+      "held_residual": [
+       4.4365727471309957e-07,
+       -8.307603081903793e-07
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 4.314262930134316e-07,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "homogeneous": {
+      "far_by_drive": [
+       [
+        1.1594442147118874e-08,
+        1.7222762475436562e-07
+       ],
+       [
+        7.281597618202795e-07,
+        -5.539493012444533e-07
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       -9.824369320108851e-09,
+       9.798473145278705e-09
+      ],
+      "diagonal_drive_measured": [
+       1.4194709763160063e-07,
+       5.915082823548801e-07
+      ],
+      "diagonal_drive_predicted": [
+       1.4473876509176385e-07,
+       -6.263583903394975e-09
+      ],
+      "held_residual": [
+       -2.791667460163221e-09,
+       5.97771866258275e-07
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 1.519820617074466e-07,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "pinch": {
+      "far_by_drive": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       -9.722031326730227e-09,
+       9.722031326730227e-09
+      ],
+      "diagonal_drive_measured": [
+       0.0,
+       0.0
+      ],
+      "diagonal_drive_predicted": [
+       0.0,
+       0.0
+      ],
+      "held_residual": [
+       0.0,
+       0.0
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 0.0,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "phase": {
+      "signed_mean_radius": 1.1148389757716533e-05,
+      "contrasts": {
+       "near": {
+        "cosine_contrast": 1.0,
+        "sine_contrast": -1.0,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": 9.89413820207119e-07
+       },
+       "native_far": {
+        "cosine_contrast": 2.885852154577151e-06,
+        "sine_contrast": 4.437715688254684e-07,
+        "ZZ_at_zero": 1.0,
+        "dephased_XX": 1.4273828128352761e-06
+       },
+       "coherent_far": {
+        "cosine_contrast": 1.0,
+        "sine_contrast": -1.0,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": 6.082191248424351e-07
+       },
+       "measured_then_exchanged": {
+        "cosine_contrast": -3.4108779800590128e-06,
+        "sine_contrast": 2.1810628823004663e-06,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": -2.386004780419171e-07
+       }
+      },
+      "all_signed_reads": {
+       "0": {
+        "near": {
+         "XX": 1.0,
+         "XY": 4.91245009470731e-06,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 2.3562461137771606e-06,
+         "XY": 1.3360113371163607e-07,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 1.0,
+         "XY": 3.0060691642574966e-06,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -1.3302851584739983e-06,
+         "XY": 2.7809146558865905e-06,
+         "ZZ": -1.0
+        }
+       },
+       "90": {
+        "near": {
+         "XX": -9.708164725452662e-07,
+         "XY": -1.0,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 1.492313458584249e-06,
+         "XY": 1.9583094399422407e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 2.6794441509991884e-07,
+         "XY": -1.0,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -5.46177034266293e-07,
+         "XY": 5.701273039449006e-06,
+         "ZZ": -1.0
+        }
+       },
+       "180": {
+        "near": {
+         "XX": -1.0,
+         "XY": 3.050154191441834e-07,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -3.4154581953771412e-06,
+         "XY": -3.752662451006472e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -1.0,
+         "XY": 4.917237674817443e-07,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": 5.491470801644027e-06,
+         "XY": 2.690176188480109e-06,
+         "ZZ": -1.0
+        }
+       },
+       "270": {
+        "near": {
+         "XX": -5.42488123755902e-07,
+         "XY": 1.0,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 1.6776684788055718e-06,
+         "XY": 1.0707663022913039e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 1.033447915688157e-06,
+         "XY": 1.0,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -9.434370440430939e-07,
+         "XY": 1.3391472748480737e-06,
+         "ZZ": -1.0
+        }
+       },
+       "dephased": {
+        "near": {
+         "XX": 9.89413820207119e-07,
+         "XY": -2.6617199182510376e-06,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 1.4273828128352761e-06,
+         "XY": -1.684740709606558e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 6.082191248424351e-07,
+         "XY": -1.4219258446246386e-06,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -2.386004780419171e-07,
+         "XY": 9.39908204600215e-08,
+         "ZZ": -1.0
+        }
+       }
+      }
+     }
+    },
+    {
+     "early_and_late_opportunities": [
+      3,
+      6
+     ],
+     "biased": {
+      "far_by_drive": [
+       [
+        -0.046969730099689855,
+        -5.809913782665413e-07
+       ],
+       [
+        -0.0007975296024180049,
+        -0.002100194748185421
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       9.516826860098174e-05,
+       0.00010213160665822813
+      ],
+      "diagonal_drive_measured": [
+       -0.028183831804597048,
+       -0.002158654804446769
+      ],
+      "diagonal_drive_predicted": [
+       -0.028182302852916525,
+       -0.00215867355999914
+      ],
+      "held_residual": [
+       -1.5289516805232217e-06,
+       1.875555237073473e-08
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 4.019858821091571e-07,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "homogeneous": {
+      "far_by_drive": [
+       [
+        3.0943544023405895e-07,
+        5.2572403319572913e-08
+       ],
+       [
+        2.6889617762056634e-07,
+        -3.8515366895808256e-08
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       -9.768729959969519e-09,
+       9.75597639288453e-09
+      ],
+      "diagonal_drive_measured": [
+       -3.996306598234393e-07,
+       8.360397411403634e-09
+      ],
+      "diagonal_drive_predicted": [
+       2.277191867960937e-07,
+       1.3052541305569319e-07
+      ],
+      "held_residual": [
+       -6.27349846619533e-07,
+       -1.2216501564428956e-07
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 1.3418072824546157e-07,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "pinch": {
+      "far_by_drive": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "entry_radius": 6.97209843832194e-05,
+      "determinant_interval": [
+       -9.722031326730227e-09,
+       9.722031326730227e-09
+      ],
+      "diagonal_drive_measured": [
+       0.0,
+       0.0
+      ],
+      "diagonal_drive_predicted": [
+       0.0,
+       0.0
+      ],
+      "held_residual": [
+       0.0,
+       0.0
+      ],
+      "held_residual_radius": 0.00016733036251972657,
+      "max_abs_clamp_forecast_error": 0.0,
+      "clamp_error_radius": 3.34451692731496e-05,
+      "largest_early_rate": 0.0,
+      "early_rate_upper": 5.5741948788582665e-06
+     },
+     "phase": {
+      "signed_mean_radius": 1.1148389757716533e-05,
+      "contrasts": {
+       "near": {
+        "cosine_contrast": 1.0,
+        "sine_contrast": -1.0,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": 7.954004104249179e-07
+       },
+       "native_far": {
+        "cosine_contrast": 1.7908350855577737e-06,
+        "sine_contrast": 5.103756848257035e-07,
+        "ZZ_at_zero": 1.0,
+        "dephased_XX": -4.968598659615964e-06
+       },
+       "coherent_far": {
+        "cosine_contrast": 1.0,
+        "sine_contrast": -1.0,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": -2.3009051801636815e-06
+       },
+       "measured_then_exchanged": {
+        "cosine_contrast": -1.058477209880948e-06,
+        "sine_contrast": -2.602788299554959e-06,
+        "ZZ_at_zero": -1.0,
+        "dephased_XX": 2.4232722353190184e-06
+       }
+      },
+      "all_signed_reads": {
+       "0": {
+        "near": {
+         "XX": 1.0,
+         "XY": 2.4883338483050466e-06,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 1.0560470400378108e-06,
+         "XY": 1.8724531400948763e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": 1.0,
+         "XY": -1.5432597137987614e-06,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -3.515684511512518e-06,
+         "XY": -3.102715709246695e-06,
+         "ZZ": -1.0
+        }
+       },
+       "90": {
+        "near": {
+         "XX": -2.1786108845844865e-06,
+         "XY": -1.0,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": 7.264898158609867e-07,
+         "XY": 1.431464625056833e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -3.1617528293281794e-06,
+         "XY": -1.0,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -4.729299689643085e-07,
+         "XY": -3.634406311903149e-06,
+         "ZZ": -1.0
+        }
+       },
+       "180": {
+        "near": {
+         "XX": -1.0,
+         "XY": 1.6397098079323769e-07,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -2.5256231310777366e-06,
+         "XY": 1.4644392649643123e-06,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -1.0,
+         "XY": -2.451270120218396e-07,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": -1.3987300917506218e-06,
+         "XY": -2.5333647499792278e-06,
+         "ZZ": -1.0
+        }
+       },
+       "270": {
+        "near": {
+         "XX": -2.4780092644505203e-06,
+         "XY": 1.0,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -7.972048479132354e-07,
+         "XY": 4.10713255405426e-07,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -1.7207421478815377e-06,
+         "XY": 1.0,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": 7.331327651627362e-07,
+         "XY": 1.571170287206769e-06,
+         "ZZ": -1.0
+        }
+       },
+       "dephased": {
+        "near": {
+         "XX": 7.954004104249179e-07,
+         "XY": -1.2600867194123566e-06,
+         "ZZ": -1.0
+        },
+        "native_far": {
+         "XX": -4.968598659615964e-06,
+         "XY": 4.3015461415052414e-07,
+         "ZZ": 1.0
+        },
+        "coherent_far": {
+         "XX": -2.3009051801636815e-06,
+         "XY": 1.5375990187749267e-06,
+         "ZZ": -1.0
+        },
+        "measured_then_exchanged": {
+         "XX": 2.4232722353190184e-06,
+         "XY": 1.8898645066656172e-06,
+         "ZZ": -1.0
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "eligible_groups": 36,
+ "offered_groups": 40,
+ "source_sha256": "f8fc6c8a22493af129b3805c505429ea1d6b670887b93fbf2a8879802154caf0",
+ "clock_sha256": "8c3847a614c6e7280f57ca41553880ffbe2c9237e6a8fecd30403e2db721111f",
+ "protocol_sha256": "8a730f0c6e8dc28c8fd218462ce3c39022ee46dc9f23938f2e9f2ebc82009ff7",
+ "histograms_sha256": "8817be8ea3820f38ea7875bd7aa4fef2095a8e355dd95a74071c975fe682eadc"
+}

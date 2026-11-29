@@ -1,0 +1,831 @@
+"""Serve the observer atlas and its cited research records on loopback."""
+import argparse
+import hashlib
+import json
+from collections import Counter
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from model.candidate_laws.mamenas_visser.candidate import port_vectors
+from model.candidate_laws.mamenas_visser.openwave.observer_metrology import STUDIES
+from model.executable_model import cell, rotations
+
+HERE = Path(__file__).resolve().parent
+OPENWAVE = HERE.parent
+LAW = OPENWAVE.parent
+MODEL = LAW.parents[1]
+RER = MODEL.parent
+EXPERIMENTS = MODEL / "experiments"
+DEFECTS = EXPERIMENTS / "mamenas_visser_defect_catalogue"
+FORMATION = EXPERIMENTS / "mamenas_visser_formation"
+FAMILY = EXPERIMENTS / "mamenas_visser_family_measurements"
+FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson",
+                  "Charged leptons": "charged_leptons", "Active neutrinos": "neutrinos",
+                  "Quarks": "quarks", "Composite nucleons": "nucleons"}
+PARTICLE = DEFECTS / "particle_search"
+OBSERVER = DEFECTS / "observer_catalogue"
+SOURCES = {
+    "law": ("Law and clock specification", LAW / "SPEC.md"),
+    "shapes": ("Protected shape records", DEFECTS / "catalogue.json"),
+    "patterns": ("Sphere detector counts", FORMATION / "patterns.json"),
+    "formation": ("Sphere preparation and detectors", FORMATION / "README.md"),
+    "activation": ("Interior counts by gateway activity", FORMATION / "activation.json"),
+    "intervention": ("Paired boundary replays", FORMATION / "boundary_control.json"),
+    "map": ("Sphere measurement map", FORMATION / "RECORD_MAP.png"),
+    "activity": ("First-sweep repair census", FAMILY / "sphere_effort/bookings.json"),
+    "effort": ("Matched repair histories and counts", FAMILY / "sphere_effort/results.json"),
+    "angular_cost": ("Seam contrast and angular-frequency banks", FAMILY / "sphere_effort/seam_spectrum.json"),
+    "effort_plot": ("Measured activity and coincidences", FAMILY / "sphere_effort/coincidences.png"),
+    "symmetry": ("Gauge response on the Mamenas–Visser cell", FAMILY / "gauge_symmetry/README.md"),
+    "symmetry_data": ("Carrier and polarization readings", FAMILY / "gauge_symmetry/results.json"),
+    "gauge_lines": ("Five-seam spectra for both current settings", FAMILY / "gauge_symmetry/lines.json"),
+    "tangent": ("Independent weak-current response counts", FAMILY / "gauge_symmetry/tangent.json"),
+    "phase_reference": ("Coherent central-phase counts", FAMILY / "gauge_symmetry/reference.json"),
+    "mass_catalogue": ("Particle mass comparisons", FAMILY / "mass_catalogue.json"),
+    "kinetic": ("Repair and measured inertia", FAMILY / "repair_inertia/README.md"),
+    "kinetic_plot": ("Repair phase and measured packet response", FAMILY / "repair_inertia/response.png"),
+    "kinetic_positions": ("Complete packet position histograms, gzip", FAMILY / "repair_inertia/positions.json.gz"),
+    "kinetic_data": ("Position-based inertia measurements", FAMILY / "repair_inertia/results.json"),
+    "family_band": ("Finite rank-three icosahedral band", RER / "Lean/Screen/A5FamilyBand.lean"),
+    "branch_phase": ("Branch phase invariance", LAW / "openwave/row_02/BranchPhase.lean"),
+    "gauge_theorem": ("OPH gauge-structure paper", RER / "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex"),
+    "particle_theorem": ("OPH particle representation paper", RER / "paper/deriving_the_particle_zoo_from_observer_consistency.tex"),
+    "family_overview": ("Family measurements and mass calibration", FAMILY / "README.md"),
+    "survey": ("Blind observer catalogue", OBSERVER / "README.md"),
+    "observer": ("Blind survey records", OBSERVER / "records.json"),
+    "joint": ("Finite joint-phase witness", OBSERVER / "JointWitness.lean"),
+    "modes": ("Independent polarization histories", PARTICLE / "observer_histories.json"),
+    "polarization": ("Finite polarization identities", PARTICLE / "ObserverPolarization.lean"),
+    "particles": ("Particle detector counts", PARTICLE / "records.json"),
+    "assignments": ("Particle comparisons", PARTICLE / "FIELD_CANDIDATES.md"),
+    "colour": ("Colour and face witness identities", PARTICLE / "ColourReadout.lean"),
+    "spacing": ("Finite seam spacing bound", PARTICLE / "SeamSpectrum.lean"),
+    "energy": ("Rest-energy comparison", LAW / "openwave/row_02/README.md"),
+    "pairs": ("Stable-pair readout", LAW / "openwave/row_04/README.md"),
+    "electron_openwave": ("Electron experiments across the seven OpenWave rows", OPENWAVE / "ELECTRON_ROWS.md"),
+    "electron_release_review": ("Independent review of the seven OpenWave criteria", OPENWAVE / "electron_review/README.md"),
+    "electron_packets": ("Seven electron review packets and open premises", OPENWAVE / "electron_submission/README.md"),
+    "electron_packet_review": ("Independent decisions on the seven electron packets", OPENWAVE / "electron_submission/REVIEW.md"),
+    "electron_transport": ("Recoil, free clocks, stability and charged exchange", OPENWAVE / "electron_transport/README.md"),
+    "electron_transport_review": ("Independent reviews of the seven current electron rows", OPENWAVE / "electron_transport/REVIEW.md"),
+    "electron_transport_bundle_download": ("Download all current row packets and sources (.zip)", OPENWAVE / "electron_transport/BUNDLE.zip"),
+    "electron_transport_science_download": ("Download the six current experiments (.zip)", OPENWAVE / "electron_transport/SCIENCE.zip"),
+    "electron_observations": ("Source-matched electron measurements", OPENWAVE / "electron_observations/README.md"),
+    "electron_shell_charge": ("Why the tag-1 angular shell reads zero on the charge meter", OPENWAVE / "electron_observations/reviews/charge_field.md"),
+    "electron_observations_review": ("Independent source and filing reviews", OPENWAVE / "electron_observations/REVIEW.md"),
+    "electron_observations_bundle_download": ("Download preceding seven packets and source (.zip)", OPENWAVE / "electron_observations/BUNDLE.zip"),
+    "electron_observations_science_download": ("Download preceding acquisition kit (.zip)", OPENWAVE / "electron_observations/SCIENCE.zip"),
+    "electron_closure": ("Earlier electron closure measurements", OPENWAVE / "electron_closure/README.md"),
+    "electron_closure_review": ("Independent challenges to the electron measurements", OPENWAVE / "electron_closure/REVIEW.md"),
+    "electron_closure_bundle_download": ("Download preceding closure edition (.zip)", OPENWAVE / "electron_closure/BUNDLE.zip"),
+    "electron_closure_science_download": ("Download the new electron acquisitions (.zip)", OPENWAVE / "electron_closure/SCIENCE.zip"),
+    "electron_followup": ("New electron measurements and seven follow-up packets", OPENWAVE / "electron_followup/README.md"),
+    "electron_followup_review": ("Independent decisions on the follow-up packets", OPENWAVE / "electron_followup/REVIEW.md"),
+    "electron_followup_science_download": ("Download the follow-up scientific source (.zip)", OPENWAVE / "electron_followup/SCIENCE.zip"),
+    "field": ("Clocked field release", EXPERIMENTS / "mamenas_visser/CLOCK_FIELD.md"),
+    "flight": ("Field receiver counts", EXPERIMENTS / "mamenas_visser/defect_field.json"),
+    "times": ("Two clock-hand readings", EXPERIMENTS / "mamenas_visser/clock_comparison.json"),
+    "maxwell": ("Finite Maxwell limit", RER / "Lean/Screen/SeamMaxwellContinuum.lean"),
+    "charged": ("Charged-current theorem", RER / "Lean/Screen/ChargedCurrentDictionary.lean"),
+    "neutral": ("Neutral-current theorem", RER / "Lean/Screen/NeutralCurrentDictionary.lean"),
+    "scalar": ("Electroweak scalar theorem", RER / "Lean/Screen/ElectroweakBreakingComposition.lean"),
+    "matter": ("Matter representation table", RER / "code/defect_particle_classes/PROOF.md"),
+    "einstein": ("Einstein implication and premises", RER / "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"),
+}
+for family, folder in FAMILY_FOLDERS.items():
+    SOURCES[folder] = (family + " experiment", FAMILY / folder / "README.md")
+    SOURCES[folder + "_mass"] = (family + " mass experiment", FAMILY / folder / "mass/README.md")
+    SOURCES[folder + "_mass_data"] = (family + " mass records", FAMILY / folder / "mass/results.json")
+    receipt = "records.json" if folder == "nucleons" else "results.json"
+    SOURCES[folder + "_data"] = (family + " detector records", FAMILY / folder / receipt)
+ASSIGNMENT_GROUPS = {"leptons": "Lepton assignments", "bosons": "Boson assignments",
+                     "colour_matter": "Quark and nucleon assignments"}
+for folder, title in ASSIGNMENT_GROUPS.items():
+    base = FAMILY / "assignments" / folder
+    SOURCES["test_" + folder] = (title, base / "README.md")
+    SOURCES["data_" + folder] = (title + " · detector counts", base / "results.json")
+SOURCES.update({
+    "rest_mass": ("Measuring rest mass by recoil and standing phase", FAMILY / "rest_mass/README.md"),
+    "rest_mass_data": ("Rest-mass detector counts and clock records", FAMILY / "rest_mass/results.json"),
+    "rest_theorem": ("Finite recoil and relativistic mass-shell identities", FAMILY / "rest_mass/RestReadout.lean"),
+    "gravity_chain": ("Observer measurements and the finite Einstein premises", LAW / "GRAVITY.md"),
+    "gravity_mass": ("Active mass from volume and clock readings", FAMILY / "assignments/gravity_mass/README.md"),
+    "gravity_mass_data": ("Volume and clock mass reconstruction", FAMILY / "assignments/gravity_mass/results.json"),
+    "gravity_same": ("Two clock probes on the four weighed excitations", FAMILY / "assignments/gravity_mass/same_source.json"),
+    "wired_angular": ("Angular records from twelve wired ports", FAMILY / "assignments/angular/README.md"),
+    "wired_angular_data": ("Angular analyzer counts", FAMILY / "assignments/angular/results.json"),
+    "angular_multiplets": ("Exact angular branching under icosahedral rotations", RER / "Lean/Screen/A5AngularMultiplets.lean"),
+})
+for group, name in ASSIGNMENT_GROUPS.items():
+    folder = FAMILY / "particle_properties" / group
+    SOURCES["props_" + group] = (name.replace("assignments", "property measurements"), folder / "README.md")
+    SOURCES["props_" + group + "_data"] = (name + " · property counts", folder / "results.json")
+for key, title in {"standard": "Independent Z clock and energy calibration", "identity": "Mass-blind electron tag",
+                   "encoding": "Matched lepton charge and exchange tests", "cyclic_service": "Muon-anchored daughter and recoil experiment"}.items():
+    folder = FAMILY / "electron_prediction" / key
+    SOURCES["reverse_" + key] = (title, folder / "README.md")
+    SOURCES["reverse_" + key + "_data"] = (title + " · detector counts", folder / "results.json")
+SOURCES["reverse_report"] = ("Reverse electron calibration", FAMILY / "electron_prediction/README.md")
+SOURCES["properties_index"] = ("Measured particle properties across families", FAMILY / "particle_properties/README.md")
+SOURCES["hypotheses_index"] = ("Family tests and conclusions", FAMILY / "family_hypotheses/README.md")
+SOURCES["discriminators_index"] = ("Particle identity and reference tests", FAMILY / "family_discriminators/README.md")
+STATIC = {"": ("index.html", "text/html"), "atlas.css": ("atlas.css", "text/css"),
+          "atlas.js": ("atlas.js", "text/javascript"), "guide.js": ("guide.js", "text/javascript")}
+
+
+def read(name):
+    return json.loads(SOURCES[name][1].read_text())
+
+
+def measurements(records):
+    release = records["colour_and_nucleon_readings"]
+    pairs = release["two_triplet_modes"]
+    modes = []
+    for lot, setting in pairs["source_key"].items():
+        mode = setting["source"]
+        if setting["setting"] == "native" and mode in records["gluon_directions"]:
+            labs = pairs["archives"][lot]
+            modes.append({
+                "id": mode, "name": records["gluon_directions"][mode], "lot": lot,
+                "word": labs[0]["sector_word"],
+                "labs": [a["reader"]["matched_modes"] for a in labs],
+                "lower": [a["reader"]["fidelity_intervals"][mode][0] for a in labs],
+            })
+    faces = {}
+    for lot, setting in release["three_triplet_faces"]["source_key"].items():
+        if setting["internal_source_or_control"] == "determinant":
+            labs = release["three_triplet_faces"]["archives"][lot]
+            faces[setting["sector_source"]] = {
+                "lot": lot, "readings": [a["reader"]["signed_material_reading"] for a in labs],
+                "conjugate": [a["reading_with_two_mark_reference"] for a in labs],
+                "lower": [a["reader"]["determinant_fidelity_lower"] for a in labs],
+            }
+    return {
+        "modes": sorted(modes, key=lambda r: r["id"]), "faces": faces,
+        "confidence": release["joint_confidence_at_least"],
+        "circular": records["circular_transfer"], "flight": records["field_comparison"],
+        "transitions": [lab["accepted_tick_records"][0] for lab in records["clocked_internal_doublet"]],
+        "scalar": records["scalar_and_feedback"]["equal_scalar_sources"],
+    }
+
+
+def particle_assignments(targets):
+    assignments = {}
+    known = {p.resolve(): key for key, (_, p) in SOURCES.items()}
+    for group in ASSIGNMENT_GROUPS:
+        rows = json.loads((FAMILY / "assignments" / group / "atlas.json").read_bytes())
+        for target, row in rows.items():
+            if target in assignments or not all(isinstance(row[k], str) and row[k].strip()
+                    for k in ("observable", "premise", "consequence", "scope", "remaining")):
+                raise ValueError(f"Invalid particle assignment for {target}")
+            sources = ["test_" + group, "data_" + group]
+            for relative in row["theorems"]:
+                path = (RER / relative).resolve()
+                if not path.is_relative_to(RER) or path.suffix not in {".lean", ".tex", ".py"} or not path.is_file():
+                    raise ValueError(f"Invalid theorem source {relative}")
+                if path not in known:
+                    key = "theorem_" + hashlib.sha256(relative.encode()).hexdigest()[:16]
+                    SOURCES[key] = (path.name, path)
+                    known[path] = key
+                sources.append(known[path])
+            assignments[target] = {**row, "sources": sources}
+    if set(assignments) != targets:
+        raise ValueError("Assignment studies and particle catalogue cover different targets")
+    return assignments
+
+
+def particle_map(targets):
+    """Resolve the mapping claims and their source-specific evidence."""
+    groups = json.loads((HERE / "particle_map.json").read_bytes())
+    covered = set()
+    for group in groups:
+        members = group["targets"]
+        fields = ("name", "candidate", "measurement", "premise")
+        if (not members or len(set(members)) != len(members)
+                or covered.intersection(members)
+                or not all(isinstance(group.get(k), str) and group[k].strip() for k in fields)):
+            raise ValueError(f"Invalid particle map entry: {group}")
+        covered.update(members)
+        source_keys = []
+        for relative in group["sources"]:
+            path = (OPENWAVE / relative).resolve()
+            if not (path.is_relative_to(OPENWAVE) or path.is_relative_to(FAMILY)) or not path.is_file():
+                raise ValueError(f"Missing mapping evidence: {relative}")
+            key = "mapping_" + hashlib.sha256(relative.encode()).hexdigest()[:16]
+            title = path.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ")
+            SOURCES[key] = (title, path)
+            source_keys.append(key)
+        if not source_keys:
+            raise ValueError(f"No comparison sources for {group['name']}")
+        group["sources"] = source_keys
+    if covered != targets:
+        raise ValueError("Particle map and catalogue cover different targets")
+    return groups
+
+
+def particle_properties(targets):
+    findings = {}
+    fields = ("charge", "spin", "colour", "mass")
+    for folder in ASSIGNMENT_GROUPS:
+        path = FAMILY / "particle_properties" / folder / "atlas.json"
+        rows = json.loads(path.read_bytes())
+        for key, row in rows.items():
+            if key in findings or not all(isinstance(row.get(k), str) and row[k].strip() for k in (*fields, "remaining")):
+                raise ValueError(f"Incomplete property measurements for {key}")
+            for component in row.get("components", []):
+                if not all(isinstance(component.get(k), str) and component[k].strip() for k in ("label", *fields)):
+                    raise ValueError(f"Incomplete component readout for {key}")
+            if key in {"W", "gluon"} and len(row.get("components", [])) != {"W":2,"gluon":8}[key]:
+                raise ValueError(f"Missing signed or colour component for {key}")
+            findings[key] = {**row, "sources": ["props_"+folder, "props_"+folder+"_data"]}
+    if set(findings) != targets:
+        raise ValueError("Property measurements and target catalogue disagree")
+    return findings
+
+
+def recurrence_by_exposure(data):
+    cuts = {str(n): {level: Counter() for level in data["levels"]} for n in data["exposures"]}
+    threshold = (.99 + data["simultaneous_radius"]) * data["shots_per_match_detector"]
+    for cell_record in data["records"]:
+        for port in cell_record["ports"]:
+            group = "active" if port["fired"] else "idle"
+            for cut, exposure in enumerate(data["exposures"]):
+                row = cuts[str(exposure)][cell_record["level"]]
+                row[group] += 1
+                if all(min(lab[cut]) > threshold for lab in port["correct_by_lab_cut_basis"]):
+                    row[group + "_return"] += 1
+    for level in data["levels"]:
+        row = cuts["12"][level]
+        if row["active_return"] + row["idle_return"] != data["counts"][str(level)]["all"]["resolved_return"]:
+            raise ValueError("Atlas and recorded two-basis recurrence counts disagree")
+    return cuts
+
+
+def shared_frame_readouts(data):
+    rows = []
+    for lab in data["labs"]:
+        by_tag = {tag: lot for lot, tag in lab["source_key"].items()}
+        if set(by_tag) != {f"g{i}" for i in range(1, 9)}:
+            raise ValueError("Shared-frame trial key is incomplete")
+        rows.append({
+            "orbits": {arm: {tag: panel["held"][lot]["compatible_by_depth"] for tag, lot in by_tag.items()}
+                       for arm, panel in lab["orbit"].items()},
+            "beacons": {arm: {tag: panel[lot]["compatible"] for tag, lot in by_tag.items()}
+                        for arm, panel in lab["beacon_held"].items()},
+        })
+    return rows
+
+
+def particle_hypotheses(particles):
+    titles = {
+        "charged_leptons": ("Work and passive decay", "charged_spectrum", "Address measurements and charged spectral lines"),
+        "neutrinos": ("Local revival and distant detection", "neutral_relay", "Neutral relay with public comparison records"),
+        "quarks": ("Colour conjugation and service order", "quark_triality", "Colour centre and quark triality"),
+        "gauge_bosons": ("Face loops and local ordering", "live_feedback", "Local feedback and coherent transmission"),
+        "scalar_boson": ("Scalar echoes and constituent rotations", "scalar_response", "Scalar perturbation and vector response"),
+        "nucleons": ("Monitoring and possible binding", "nucleon_doublet", "Charge exchange and the nucleon doublet"),
+    }
+    first = FAMILY / "family_hypotheses"
+    second = FAMILY / "family_discriminators"
+    specs = []
+    for family, folder in FAMILY_FOLDERS.items():
+        targets = {p["id"] for p in particles if p["family"] == family}
+        old_title, new_key, new_title = titles[folder]
+        specs.extend([(family, new_key, new_title, second / folder, targets, False),
+                      (family, folder, old_title, first / folder, targets, False)])
+    all_targets = {p["id"] for p in particles}
+    specs.extend([
+        ("Independent checks", "shared_frames", "Polarizations without a shared frame", second / "shared_frames",
+         {"gluon","photon","e","mu","tau","u","d","c","s","t","b"}, True),
+        ("Independent checks", "momentum", "Momentum and colour", first / "momentum", all_targets, True),
+        ("Independent checks", "sphere_replication", "Held sphere addresses", first / "sphere_replication",
+         {"nu-e","nu-mu","nu-tau"}, True),
+    ])
+    studies = []
+    for family, key_name, title, base, expected, shared in specs:
+        row = json.loads((base / "atlas.json").read_bytes())
+        if set(row["targets"]) != expected or len(row["targets"]) != len(expected):
+            raise ValueError(f"Inconsistent targets for the {family} hypothesis test")
+        strings = ("question", "readout", "result", "implication", "scope", "remaining")
+        if not all(isinstance(row.get(k), str) and row[k].strip() for k in strings):
+            raise ValueError(f"Incomplete observer record in {key_name}")
+        if not isinstance(row["alternatives"], list) or len(row["alternatives"]) < 2 or not all(
+                isinstance(s, str) and s.strip() for s in row["alternatives"]):
+            raise ValueError(f"Competing predictions missing in {key_name}")
+        files = [(base / "README.md", "Report"), (base / "results.json", "Detector records")]
+        for path in sorted(base.iterdir()):
+            if path.suffix == ".lean":
+                files.append((path, path.name))
+            elif path.stem.lower() in {"protocol", "preregistration"}:
+                files.append((path, "Frozen protocol"))
+            elif path.stem.lower().endswith("_protocol"):
+                files.append((path, "Held test protocol"))
+            elif path.stem.lower() in {"bookings", "held_cells"}:
+                files.append((path, "Archived bookings"))
+            elif path.name in {"SPECIMEN_CONTROL.md", "pulses.json", "native_reference.json.gz"}:
+                extra = {"SPECIMEN_CONTROL.md": "Specimen control protocol", "pulses.json": "Forward seam pulse program",
+                         "native_reference.json.gz": "Complete held reference counts (gzip)"}
+                files.append((path, extra[path.name]))
+        keys = []
+        for path, label in files:
+            if not path.is_file():
+                raise ValueError(f"Missing hypothesis evidence {path}")
+            key = f"hyp_{key_name}_{path.stem.lower()}"
+            SOURCES[key] = (label + " · " + title, path)
+            keys.append(key)
+        study = {**row, "key": key_name, "title": title, "family": family, "shared": shared, "sources": keys}
+        if key_name == "sphere_replication":
+            study["recurrence"] = recurrence_by_exposure(json.loads((base / "results.json").read_bytes()))
+        if key_name == "shared_frames":
+            data = json.loads((base / "results.json").read_bytes())
+            study["frames"] = shared_frame_readouts(data)
+            study["referenceCells"] = data["native_reference"]["levels"]
+        studies.append(study)
+    return studies
+
+
+def observer_metrology(targets):
+    base = OPENWAVE / "observer_metrology"
+    standards = json.loads((base / "continuum.json").read_bytes())
+    if set(standards["targets"]) != targets:
+        raise ValueError("Continuum references and candidate inventory differ")
+    for tag, row in standards["targets"].items():
+        if row["source"] not in standards["sources"] or not all(row.get(k) for k in ("charge", "value", "quantity", "interpretation")):
+            raise ValueError(f"Incomplete continuum comparator for {tag}")
+    for source in standards["sources"].values():
+        if urlsplit(source["url"]).scheme != "https":
+            raise ValueError("Invalid reference link")
+    studies = []
+    for module in STUDIES:
+        folder = base.joinpath(*module.split("."))
+        key = folder.name
+        card = json.loads((folder / "atlas.json").read_bytes())
+        enrolled = card["targets"]
+        if not enrolled or len(set(enrolled)) != len(enrolled) or not set(enrolled) <= targets:
+            raise ValueError(f"Unknown or repeated measured particle in {key}")
+        if not all(isinstance(card.get(k), str) and card[k].strip() for k in ("title", "question", "readout", "result", "scope", "remaining")):
+            raise ValueError(f"Missing instrument description for {key}")
+        if not card["rows"] or not all(all(isinstance(row.get(k),str) and row[k].strip() for k in ("label", "measurement", "interpretation")) for row in card["rows"]):
+            raise ValueError(f"Incomplete measurement in {key}")
+        names = {"README.md":"Experiment", "PROTOCOL.md":"Protocol", "results.json":"Results", "__main__.py":"Replay"}
+        if key == "electron_spin":
+            names["angular.py"] = "Spatial rotations and higher-spin controls"
+        if key == "electron_inertia":
+            names.update({"detector.py": "Displacement and grating detectors",
+                          "comparison.json": "Holdout mass and ratio comparisons",
+                          "comparison.py": "Post-acquisition physical comparison",
+                          "UNPOLARIZED.md": "Mass from an unbiased incoming rail",
+                          "unpolarized.json": "Randomized-input masses and intervals",
+                          "unpolarized.py": "Two-lag sign detector",
+                          "rebooking/README.md": "Fresh bookings and reference orientation",
+                          "rebooking/PROTOCOL.md": "Fresh-booking protocol",
+                          "rebooking/results.json": "Calibration transfer results",
+                          "rebooking/counts.json.gz": "All fresh stock counts",
+                          "rebooking/__main__.py": "Repeat the calibration"})
+        if key == "electron_identity":
+            names.update({"instrument.py": "Two-endpoint coincidence meter", "holdout.py": "Held archive census",
+                          "holdout_results.json": "Counts and bounds across eligible bonds",
+                          "CellCharge.md": "Which joint charges can the complete cell conserve?",
+                          "algebra.json": "Isolated rotation checks", "universal.py": "Replay the cell charge checks"})
+        if key == "field":
+            names.update({"live.py": "Live comparison and phase detectors", "live_results.json": "Live receiver results"})
+        if key == "z_resonance":
+            names.update({"instrument.py": "Frequency-selective source and receiver",
+                          "sector.py": "Compensated sector control", "sector_results.json": "Compensated sector readings"})
+        for p in sorted(folder.iterdir()):
+            if p.suffix == ".lean" or p.suffixes[-2:] == [".json", ".gz"] or p.name.endswith("_PROTOCOL.md"):
+                names.setdefault(p.name, p.name)
+            elif p.name.endswith(".frozen.txt"):
+                names[p.name] = "Original acquisition text · " + p.name.split(".")[0]
+        evidence = []
+        for name, title in names.items():
+            path = folder / name
+            if not path.is_file():
+                raise ValueError(f"Missing measurement source {path}")
+            source_key = "meter_" + key + "_" + name.replace("/", "_").replace(".", "_").lower()
+            SOURCES[source_key] = (title + " · " + card["title"], path)
+            evidence.append(source_key)
+        study = {**card, "key": key, "sources": evidence}
+        if key == "antimatter":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["pairRecords"] = {k: sample[k] for k in ("summary", "labs", "stops", "shots")}
+            study["related"] = ["decay_products", "conserved_charge", "electron_identity"]
+            closure = OPENWAVE / "row_08/charge_closure"
+            study["pairChargeClosure"] = json.loads((closure / "results.json").read_bytes())["summary"]
+            for filename in ("README.md", "PROTOCOL.md", "results.json", "ChargeClosure.lean"):
+                source_key = "pair_charge_" + filename.replace(".", "_").lower()
+                SOURCES[source_key] = ("Pair charge attachment · " + filename, closure / filename)
+                evidence.append(source_key)
+            for filename in ("DESIGN.md", "PairRecords.lean"):
+                path = OPENWAVE / "row_08" / filename
+                source_key = "pair_" + path.stem.lower()
+                SOURCES[source_key] = ("Conjugate pair · " + filename, path)
+                evidence.append(source_key)
+            location=OPENWAVE / "row_08/particle_hole"
+            sample=json.loads((location / "results.json").read_bytes())
+            study["particleHole"]={"summary":sample["summary"],"labs":[{
+                "original_starts":lab["original_starts"],
+                "events":lab["sufficient_neutral_departure_events"]} for lab in sample["labs"]]}
+            for filename in ("README.md", "PROTOCOL.md", "PROOF.md", "results.json", "ParticleHole.lean", "attachment.py", "phase.py", "REVIEW.md"):
+                source_key="particle_hole_"+filename.replace(".","_").lower()
+                SOURCES[source_key]=("Native charged-defect removal · "+filename,location / filename)
+                evidence.append(source_key)
+            location=OPENWAVE / "row_08/modal_attachment"
+            sample=json.loads((location / "results.json").read_bytes())
+            study["modalAttachment"]={"profiles":sample["exact_profiles"],"labs":sample["labs"]}
+            for filename in ("README.md", "PROTOCOL.md", "results.json", "ModalAttachment.lean"):
+                source_key="modal_attachment_"+filename.replace(".","_").lower()
+                SOURCES[source_key]=("Canonical mode attachment · "+filename,location / filename)
+                evidence.append(source_key)
+            location=OPENWAVE / "row_08/recipient_chronometry"
+            sample=json.loads((location / "results.json").read_bytes())
+            study["recipientClocks"]={"summary":sample["summary"], "contexts":sample["operator_audit"],
+                "labs":[lab["readings"] for lab in sample["labs"]]}
+            for filename in ("README.md", "PROTOCOL.md", "results.json", "ClockContext.lean", "REVIEW.md", "REVIEW.json"):
+                source_key="recipient_clocks_"+filename.replace(".","_").lower()
+                SOURCES[source_key]=("Source/recipient native clock contexts · "+filename,location / filename)
+                evidence.append(source_key)
+            location=OPENWAVE / "row_08/observer_time"
+            sample=json.loads((location / "results.json").read_bytes())
+            study["sourceObserverTime"]={"audit":sample["structural_audit"],
+                "labs":[{"rates":lab["common_clock_gap_rates"], "clock":lab["shared_event_clock_calibration"]}
+                        for lab in sample["labs"]]}
+            for filename in ("README.md", "DESIGN.md", "PROOF.md", "results.json", "ObserverTime.lean", "REVIEW.md", "REVIEW.json"):
+                source_key="observer_time_"+filename.replace(".","_").lower()
+                SOURCES[source_key]=("Native source observer-time group · "+filename,location / filename)
+                evidence.append(source_key)
+            location=OPENWAVE / "row_08/matched_clock_wire"
+            sample=json.loads((location / "results.json").read_bytes())
+            study["matchedClockWire"]={"summary":sample["summary"], "timeAttachment":sample["same_source_time_attachment"],
+                "labs":[{level:{k:v for k,v in bank.items() if k not in ("draws","signed_retry_examples")}
+                         for level,bank in lab["all_start_collection"].items()} for lab in sample["labs"].values()]}
+            for filename in ("README.md", "PROTOCOL.md", "results.json", "MatchedWire.lean", "REVIEW.md", "REVIEW.json"):
+                source_key="matched_wire_"+filename.replace(".","_").lower()
+                SOURCES[source_key]=("Same-pair matched-clock export · "+filename,location / filename)
+                evidence.append(source_key)
+        if key == "decay_products":
+            study["decayProducts"] = json.loads((folder / "results.json").read_bytes())["charts"]
+            study["related"] = ["antimatter", "neutrino", "electron_roles"]
+            closure = OPENWAVE / "row_09/product_intertwiner"
+            study["productSourceTransfer"] = json.loads((closure / "results.json").read_bytes())["summary"]
+            for filename in ("README.md", "PROTOCOL.md", "results.json", "RecordTransfer.lean"):
+                source_key = "product_transfer_" + filename.replace(".", "_").lower()
+                SOURCES[source_key] = ("Same-source product maps · " + filename, closure / filename)
+                evidence.append(source_key)
+            contact = OPENWAVE / "row_09/native_energy_transfer"
+            sample = json.loads((contact / "results.json").read_bytes())
+            study["nativeContact"] = {k: sample[k] for k in ("summary", "labs", "transport_mechanism")}
+            for filename in ("README.md", "PROTOCOL.md", "PROOF.md", "results.json", "TransferLedger.lean", "INPUT.json", "verify.py"):
+                source_key = "native_contact_" + filename.replace(".", "_").lower()
+                SOURCES[source_key] = ("Retained-contact energy transfer · " + filename, contact / filename)
+                evidence.append(source_key)
+            for folder, field, proof in (("phase_transport", "nativePhase", "PhaseRecords.lean"),
+                                         ("coulomb_source", "nativeCoulomb", "SourceRecords.lean"),
+                                         ("full_sign_shell", "nativeShell", "FullSign.lean")):
+                location=OPENWAVE / "row_09" / folder
+                sample=json.loads((location / "results.json").read_bytes())
+                if folder in ("phase_transport", "full_sign_shell"):
+                    study[field]=[{"seed":lab["seed"],"summary":lab["summary"]} for lab in sample["labs"]]
+                else:
+                    study[field]=[{"seed":lab["seed"],"sectors":{
+                        sector:{k:v for k,v in row.items() if k.endswith("_99")}
+                        for sector,row in lab["sectors"].items()}} for lab in sample["labs"]]
+                for filename in ("README.md", "DESIGN.md", "results.json", proof, "REVIEW.md"):
+                    source_key=folder+"_"+filename.replace(".","_").lower()
+                    SOURCES[source_key]=(folder.replace("_"," ")+" · "+filename,location / filename)
+                    evidence.append(source_key)
+            for subfolder, field, proof in (("envelope_echo", "nativeEnvelope", "EchoRecords.lean"),
+                                             ("guide_energy", "guideEnergy", "GuideEnergy.lean")):
+                location=OPENWAVE / "row_09" / subfolder
+                sample=json.loads((location / "results.json").read_bytes())
+                if subfolder == "envelope_echo":
+                    study[field]={"summary":sample["summary"], "calibrations":[
+                        {key:{k:v for k,v in row.items() if k.endswith("_99")}
+                         for key,row in lab["local_calibrations"].items()} for lab in sample["labs"]]}
+                else:
+                    study[field]={"audits":sample["operator_audits"], "labs":[
+                        [{"size":p["size"], "summary":p["summary"]} for p in lab["panels"]]
+                        for lab in sample["labs"]]}
+                for filename in ("README.md", "DESIGN.md", "results.json", proof, "REVIEW.md", "REVIEW.json"):
+                    source_key=subfolder+"_"+filename.replace(".","_").lower()
+                    SOURCES[source_key]=(subfolder.replace("_"," ")+" · "+filename, location / filename)
+                    evidence.append(source_key)
+            location=OPENWAVE / "row_09/positive_branch"
+            sample=json.loads((location / "results.json").read_bytes())
+            study["nativeBranch"]={"commutator":sample["source_clock_generator_commutator_residual"],
+                "labs":[{"mu":lab["axial_blank_trace_calibration"]["mu_interval_99"],
+                         "readings":{key:panel["reading"] for key,panel in lab["panels"].items()}}
+                        for lab in sample["labs"]]}
+            for filename in ("README.md", "DESIGN.md", "results.json", "SourceBranch.lean", "REVIEW.md", "REVIEW.json"):
+                source_key="positive_branch_"+filename.replace(".","_").lower()
+                SOURCES[source_key]=("Actual source and signed branch · "+filename,location / filename)
+                evidence.append(source_key)
+        if key == "electron_roles":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["rolePanels"] = sample["panels"]
+            study["roleRecoil"] = sample["after_decoding"]
+            study["related"] = ["electron_inertia", "electron_spin", "electron_identity"]
+        if key == "electron_spin":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["spinReadings"] = [{
+                arm: {k: row[k] for k in ("doublet_weight", "full_turn", "mean_72_degrees", "held_36_degrees")}
+                for arm, row in lab["rotations"].items()} for lab in sample["labs"]]
+            study["spinField"] = [{arm: {k: row[k] for k in ("charge_in_loop_units", "local_spin_gain")}
+                                   for arm, row in lab["field"].items()} for lab in sample["labs"]]
+            study["related"] = ["electron_roles", "electron_identity", "electron_inertia"]
+        if key == "electron_inertia":
+            sample = json.loads((folder / "results.json").read_bytes())
+            randomized = json.loads((folder / "unpolarized.json").read_bytes())
+            comparison = json.loads((folder / "comparison.json").read_bytes())
+            bookings = json.loads((folder / "rebooking/results.json").read_bytes())
+            forward = json.loads((OPENWAVE / "row_02/one_anchor/results.json").read_bytes())
+            local = json.loads((OPENWAVE / "row_02/retained_stock/results.json").read_bytes())
+            study["motionLabs"] = sample["motion"]
+            study["randomMotion"] = randomized["motion"]
+            study["motionRatios"] = comparison["labs"]
+            study["referenceRatio"] = comparison["physical_electron_to_muon"]
+            study["rebookedMass"] = bookings["cases"]
+            study["forwardAnchor"] = forward["anchor_MeV"]
+            study["middleForecasts"] = forward["predictions"]
+            study["locatedDaughters"] = {
+                lab: {chart: {c["mode"]: c["middle_MeV_with_0p511_terminal"] for c in settings["cohorts"]
+                              if c["mode"] in {"common", "permuted_selector", "common_turn"}
+                              and c["sharp_kick_sign"] == 1 and not c["intermediate_position_read"]}
+                      for chart, settings in station["charts"].items()}
+                for lab, station in local["stations"].items()}
+            for directory, title in (("one_anchor", "OW-02 forward 511 keV anchor"),
+                                     ("charged_localization", "OW-02 same-source spatial localization"),
+                                     ("charged_localization/window_transfer", "OW-02 release of all compact packets"),
+                                     ("retained_stock", "OW-02 weighing a localized daughter after four ticks")):
+                for filename in ("README.md", "results.json"):
+                    path = OPENWAVE / "row_02" / directory / filename
+                    if not path.is_file():
+                        raise ValueError(f"Missing electron benchmark evidence {path}")
+                    label = f"electron_{directory.replace('/', '_')}_{path.stem.lower()}"
+                    SOURCES[label] = (title + (" · readings" if filename.endswith("json") else ""), path)
+                    evidence.append(label)
+            study["related"] = ["electron_roles", "electron_spin", "mass"]
+        if key == "electron_identity":
+            study["related"] = ["electron_roles", "conserved_charge"]
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["bondBench"] = {level["level"]: level["labs"] for level in sample["levels"]}
+            study["bondError"] = sample["odd_weight_error"]
+        if key == "weak":
+            study["related"] = ["w_resonance", "z_resonance", "conserved_charge"]
+        if key == "conserved_charge":
+            study["related"] = ["electron_identity", "w_resonance"]
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["chargeRanks"] = [
+                [{menu: {k: v for k, v in row.items() if k != "singular_values"} for menu, row in port.items()}
+                 for port in lab["ports"]] for lab in sample["labs"]
+            ]
+        if key == "w_resonance":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["wTransfer"] = []
+            for lab in sample["labs"]:
+                readings = {arm: values["seventh_stop"] for arm, values in lab.items()
+                            if isinstance(values, dict) and "seventh_stop" in values}
+                readings["stop_live"] = lab["stop_clock"]["source_dependent"]
+                readings["stop_independent"] = lab["stop_clock"]["independent_comparison_stocks"]
+                study["wTransfer"].append(readings)
+        if key == "z_resonance":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["zScans"] = sample["chart"]
+        if key == "field":
+            sample = json.loads((folder / "live_results.json").read_bytes())
+            study["liveField"] = {row["level"]: [
+                {arm: {k: lab[arm][k] for k in ("determinant_interval", "max_abs_clamp_forecast_error")}
+                 for arm in ("biased", "homogeneous", "pinch")} | {"phase": lab["phase"]["contrasts"]}
+                for lab in row["labs"]] for row in sample["levels"]}
+        if key == "mass":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["optics"] = []
+            for lab in sample["labs"]:
+                ports = {}
+                for port, row in lab["ports"].items():
+                    scans = {k.split("/")[1]: {f: scan[f] for f in ("brightest_reflected", "brightest_original_starts", "recoil_momentum", "energy_transfer", "finite_mass")}
+                             for k, scan in row["optical"].items() if k.startswith("moving/")}
+                    if scans:
+                        ports[port] = {"scans": scans, "bookings": len(row["booked_services"])}
+                study["optics"].append(ports)
+        if key == "charge":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["impulses"] = [{name: {contact: entry["calibrated"] for contact, entry in settings.items()}
+                                  for name, settings in lab["force"].items()} for lab in sample["labs"]]
+        if key == "charge_radius":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["radii"] = [{"levels": lab["levels"], "fm2": lab["level_13_physical"]} for lab in sample["labs"]]
+            study["points"] = sample["point_test"]
+        if key == "colour":
+            sample = json.loads((folder / "results.json").read_bytes())
+            study["colourRuns"] = [{s: {menu: result["ratios"] for menu, result in row["menus"].items()} for s, row in lab.items()} for lab in sample["labs"]]
+        studies.append(study)
+    if set().union(*(set(card["targets"]) for card in studies)) != targets:
+        raise ValueError("A particle lacks a linked measurement")
+    findings = json.loads((base / "candidate_records.json").read_bytes())
+    if set(findings) != targets or not all(row.get("assessment") and row.get("energy") for row in findings.values()):
+        raise ValueError("Incomplete particle energy or identification measurement")
+    return {"studies": studies, "continuum": standards, "findings": findings}
+
+
+def electron_openwave():
+    criteria = json.loads((MODEL / "evaluation/openwave_criteria.json").read_bytes())
+    group = next(g for g in criteria["groups"] if g["id"] == "openwave")
+    grades = json.loads((OPENWAVE / "assessments.json").read_bytes())
+    preparation = OPENWAVE / "electron_submission"
+    delivery = preparation / "DELIVERY.json"
+    packages = json.loads(delivery.read_bytes())["rows"] if delivery.is_file() else {}
+    followup = OPENWAVE / "electron_followup/DELIVERY.json"
+    revisions = json.loads(followup.read_bytes())["rows"] if followup.is_file() else {}
+    latest = OPENWAVE / "electron_closure/DELIVERY.json"
+    closures = json.loads(latest.read_bytes())["rows"] if latest.is_file() else {}
+    current = OPENWAVE / "electron_observations/DELIVERY.json"
+    observations = json.loads(current.read_bytes())["rows"] if current.is_file() else {}
+    transport = OPENWAVE / "electron_transport/DELIVERY.json"
+    transports = json.loads(transport.read_bytes())["rows"] if transport.is_file() else {}
+    rows = []
+    for criterion in group["criteria"]:
+        if criterion["domain"] != "PARTICLE - ELECTRON":
+            continue
+        row_id = criterion["id"]
+        assessment = grades[row_id]
+        measurement = assessment["demonstrated_measurement"]
+        path = RER / measurement["source"]
+        if not path.is_relative_to(OPENWAVE) or not path.is_file():
+            raise ValueError(f"Missing law-specific electron evidence for {row_id}")
+        key = "electron_" + row_id.lower()
+        SOURCES[key] = (row_id + " · " + measurement["label"], path)
+        sources = [key]
+        row_dir = OPENWAVE / ("row_" + row_id.removeprefix("OW-"))
+        if row_id in packages:
+            archive = RER / packages[row_id]["archive"]
+            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name or not archive.is_file():
+                raise ValueError(f"Missing staged review archive for {row_id}")
+            SOURCES[key + "_download"] = (f"Download {row_id} review packet (.zip)", archive)
+            SOURCES[key + "_checklist"] = (f"{row_id} submission checklist", row_dir / "submission/CHECKLIST.md")
+            sources.extend((key + "_download", key + "_checklist"))
+        if row_id in revisions:
+            archive = RER / revisions[row_id]["archive"]
+            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name / "followup_01" or not archive.is_file():
+                raise ValueError(f"Missing versioned follow-up archive for {row_id}")
+            SOURCES[key + "_followup_download"] = (f"Download {row_id} follow-up packet (.zip)", archive)
+            sources.insert(0, key + "_followup_download")
+        if row_id in closures:
+            archive = RER / closures[row_id]["archive"]
+            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name / "closure_01" or not archive.is_file():
+                raise ValueError(f"Missing latest full-credit review for {row_id}")
+            SOURCES[key + "_closure_download"] = (f"Download {row_id} preceding closure packet (.zip)", archive)
+            sources.insert(0, key + "_closure_download")
+        if row_id in observations:
+            archive = RER / observations[row_id]["archive"]
+            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name / "observations_01" or not archive.is_file():
+                raise ValueError(f"Missing source-matched packet for {row_id}")
+            SOURCES[key + "_observations_download"] = (f"Download preceding {row_id} source-matched packet (.zip)", archive)
+            sources.insert(0, key + "_observations_download")
+            if row_id in {"OW-05", "OW-06", "OW-07"}:
+                sources.insert(1, "electron_shell_charge")
+        if row_id in transports:
+            archive = RER / transports[row_id]["archive"]
+            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name / "transport_01" or not archive.is_file():
+                raise ValueError(f"Missing transport review for {row_id}")
+            SOURCES[key + "_transport_download"] = (f"Download current {row_id} packet (.zip)", archive)
+            sources.insert(0, key + "_transport_download")
+        for relative in assessment["evidence"]:
+            evidence = RER / relative
+            if (evidence.name in {"README.md", "PAIR_WORK.md"} and evidence.is_relative_to(row_dir)
+                    and evidence != path and evidence.parent != row_dir):
+                title = evidence.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ")
+                label = key + "_study_" + "_".join(evidence.relative_to(row_dir).with_suffix("").parts)
+                SOURCES[label] = (title, evidence)
+                sources.append(label)
+                continue
+            if evidence.parent != path.parent or evidence.suffix not in {".lean", ".gz", ".json"}:
+                continue
+            if not evidence.is_file():
+                raise ValueError(f"Missing {row_id} evidence {relative}")
+            label = key + "_" + evidence.name.replace(".", "_").lower()
+            kind = "Finite proof" if evidence.suffix == ".lean" else "Study data"
+            SOURCES[label] = (f"{kind} · {evidence.name}", evidence)
+            sources.append(label)
+        rows.append({"id": row_id, "title": criterion["title"], "criterion": criterion["requires"],
+                     "grade": assessment["status"].capitalize(), "note": assessment["note"],
+                     "source": key, "sources": sources})
+    if [row["id"] for row in rows] != [f"OW-{i:02d}" for i in range(1, 8)]:
+        raise ValueError("Incomplete electron benchmark")
+    return rows
+
+
+def catalogue():
+    patterns = read("patterns")
+    census = read("activity")
+    word_index = {w:i for i,w in enumerate(census["shapes"])}
+    shapes = {r["word"]: r for r in read("shapes")["shapes"]}
+    carrier = cell()
+    faces = carrier.faces()
+    lookup = {}
+    for entry in patterns["shapes"]:
+        word = entry["word"]
+        for level, cut in entry["levels"].items():
+            count, active, *_ = census["levels"][level]["shape_counts"][word_index[word]]
+            if count != cut["cells"]:
+                raise ValueError("Repair counts and sphere exposures have different populations")
+            cut["active_seams"] = active
+        geometry = shapes[word]
+        entry["unlike"] = geometry["unlike_seams"]
+        entry["aperture"] = geometry["ports_resolving_hidden_orientation"]
+        entry["face_marks"] = [sum(word[port] == "1" for port in face) for face in faces]
+        marked = [p for p, bit in enumerate(word) if bit == "1"]
+        for turn in rotations():
+            rotated = sum(1 << turn[p] for p in marked)
+            lookup[rotated] = word
+    if len(lookup) != 4096 or Counter(lookup.values()) != {w: v["orientations"] for w, v in shapes.items()}:
+        raise ValueError("Rotated addresses disagree with the protected shape catalogue")
+    records = read("particles")
+    mass = read("mass_catalogue")
+    particle_rows = records["species"] + records["composite_candidates"]
+    if set(mass["targets"]) != {r["id"] for r in particle_rows} or set(mass["families"]) != {r["family"] for r in particle_rows}:
+        raise ValueError("Particle and mass catalogues cover different targets")
+    assignments = particle_assignments({r["id"] for r in particle_rows})
+    mass["symmetries"].append(json.loads((FAMILY / "assignments/angular/symmetry.json").read_bytes()))
+    return {
+        "assignments": assignments, "particleMap": particle_map(set(assignments)),
+        "properties": particle_properties(set(assignments)),
+        "hypotheses": particle_hypotheses(particle_rows),
+        "metrology": observer_metrology(set(assignments)), "electronRows": electron_openwave(),
+        "reverseMass": json.loads((FAMILY / "electron_prediction/atlas.json").read_bytes()),
+        "restMass": read("rest_mass_data"),
+        "gravityMass": json.loads((FAMILY / "assignments/gravity_mass/atlas.json").read_bytes()),
+        "mass": mass, "shapes": patterns["shapes"], "levels": {k: v["cells"] for k, v in patterns["levels"].items()},
+        "lookup": [lookup[n] for n in range(4096)], "vertices": port_vectors()[0].tolist(),
+        "edges": carrier.seams, "faces": faces, "roleColumns": patterns["port_orbit_columns"],
+        "particles": particle_rows,
+        "familyStudies": json.loads((FAMILY / "families.json").read_bytes()), "effort": read("effort"),
+        "conjugates": records["conjugate_and_signed_channels"], "measure": measurements(records),
+        "activation": read("activation")["levels"], "controls": read("intervention"),
+        "survey": read("observer")["catalogue"],
+        "sourceTitles": {
+            key: title for key, (title, path) in SOURCES.items()
+            if path.suffix != ".zip" or has_zip(path)
+        },
+    }
+
+
+def has_zip(path):
+    """A source checkout can contain the Git LFS pointer in place of its archive."""
+    if not path.is_file():
+        return False
+    with path.open("rb") as source:
+        return source.read(4) == b"PK\x03\x04"
+
+
+class AtlasHandler(BaseHTTPRequestHandler):
+    def serve(self, body):
+        path = urlsplit(self.path).path.removeprefix("/")
+        if path == "catalogue.json":
+            content, kind = self.server.catalogue, "application/json"
+        elif path in STATIC:
+            filename, kind = STATIC[path]
+            content = (HERE / "dist" / filename).read_bytes()
+        elif path.startswith("sources/") and path[8:] in SOURCES:
+            source = SOURCES[path[8:]][1]
+            if source.suffix == ".zip" and not has_zip(source):
+                self.send_error(404)
+                return
+            kind = {".json": "application/json", ".png": "image/png", ".gz": "application/gzip",
+                    ".zip": "application/zip"}.get(source.suffix, "text/plain")
+            content = source.read_bytes()
+        else:
+            self.send_error(404)
+            return
+        self.send_response(200)
+        self.send_header("Content-Type", kind + ("; charset=utf-8" if kind.startswith("text/") or kind == "application/json" else ""))
+        if kind == "application/zip":
+            self.send_header("Content-Disposition", f'attachment; filename="{source.name}"')
+        self.send_header("Content-Length", str(len(content)))
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Cache-Control", "no-cache")
+        self.end_headers()
+        if body:
+            self.wfile.write(content)
+
+    def do_GET(self):
+        self.serve(True)
+
+    def do_HEAD(self):
+        self.serve(False)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--port", type=int, default=8765)
+    args = parser.parse_args()
+    data = json.dumps(catalogue(), ensure_ascii=False, separators=(",", ":")).encode()
+    with ThreadingHTTPServer(("127.0.0.1", args.port), AtlasHandler) as server:
+        server.catalogue = data
+        print(f"Mamenas–Visser observer atlas at http://127.0.0.1:{server.server_port}/", flush=True)
+        server.serve_forever()
+
+
+if __name__ == "__main__":
+    main()

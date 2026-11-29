@@ -1,0 +1,73 @@
+{
+  "payload_sha256": "444407a7e1f47b6e333e5b524cb05acf24541abf698ef4cb8d127ce6c2076ff2",
+  "source_commit": "aae30121de6306685c84b95a7e5ebb3dbc30a376",
+  "source_tree": "7051c6a3b55e9d911fd62e430d96590f21d5b0d4",
+  "scientific_commits_over_prerequisite": 2,
+  "source_sha256": "c603e299b41d7651a5a7bb33d38b7b6342c2ca6a5481517ea62fe0608e126646",
+  "distinct_source_files": 88,
+  "reread_prior_blobs": 1,
+  "binaries": {
+    "00-gravity.bundle": "9d87f1e3f487b1704534697210c48cb831fc9c377e3a8abe1cdd259aeb3bc08c",
+    "01-premises.bundle": "b410ca90246bcdc1dc28ea214d438fb45ab150908f08036016a9de7676ae0365",
+    "02-observers.bundle": "c603e299b41d7651a5a7bb33d38b7b6342c2ca6a5481517ea62fe0608e126646"
+  },
+  "final_preparation_read": [
+    "README.md",
+    "CLAUSES.md",
+    "PR_DRAFT.md",
+    "SOURCE.md"
+  ],
+  "row_file_counts": {
+    "19": 15,
+    "26": 18,
+    "27": 24,
+    "28": 17
+  },
+  "shared": 7,
+  "previous_owner_archives": 4,
+  "clean_producer_replay": {
+    "19": {
+      "command": "headline.py",
+      "exit": 0,
+      "stdout_sha256": "986052a13fa4efe918fbef54cb9a587c90036c21c23eef7eeb276046c32c4ee2"
+    },
+    "26": {
+      "command": "replay.py",
+      "exit": 0,
+      "stdout_sha256": "9dae80a8c51b4e7b010fb8cefa6822d0daf36527f55641adb54ec32d14d5f03a"
+    },
+    "27": {
+      "command": "check.py",
+      "exit": 0,
+      "stdout_sha256": "8cdfdd345d2b854b8b245c83c3574d517ccadada530a0f09fe54601c51a1b058"
+    },
+    "28": {
+      "command": "check.py",
+      "exit": 0,
+      "stdout_sha256": "59fd3cc1782bca6b1abce4d462db1d291effbc0b63d8dfd2393a901da191690f"
+    }
+  },
+  "row_archive_links": {
+    "19": {
+      "materialized_members": 517,
+      "documents": 21,
+      "existing_relative_links": 138
+    },
+    "26": {
+      "materialized_members": 516,
+      "documents": 21,
+      "existing_relative_links": 138
+    },
+    "27": {
+      "materialized_members": 516,
+      "documents": 21,
+      "existing_relative_links": 138
+    },
+    "28": {
+      "materialized_members": 517,
+      "documents": 21,
+      "existing_relative_links": 138
+    }
+  },
+  "clean_independent_from_Git_matches_original": true
+}

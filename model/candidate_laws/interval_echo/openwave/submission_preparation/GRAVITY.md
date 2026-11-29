@@ -1,0 +1,38 @@
+# OpenWave preparations for gravity, dark matter and cosmic acceleration
+
+Dark-sector Proposition 4.25 tests matched probes and the complete exterior field. The local arrival increase is shared by both signs. Ordinary return records predict the directional signal at 84 terminal addresses. Every enclosing shell has zero excess net transport. [Native experiments, proof and sky comparison](row_19/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/exterior_field/README.md)
+
+**Four scientific drafts. All four full-credit filings are on HOLD.** The finite Einstein construction gives a positive result on a specified pressureless sphere. The new tests determine what must change to extend it to the native OpenWave candidate and to astronomical observations. The four rows listed here are the dark-matter, Newtonian-gravity, local-metric and cosmic-acceleration criteria in the official table. The public M10.4 pin is `09f062f77f7f540f2783f128ae6314c5d8b818ea`. Its four published cells retain 🚧. [Official criteria and M10 evidence](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) · [Clause and filing audit](GRAVITY_CHECKLIST.md)
+
+| Row | What a reviewer can reproduce | What full credit requires |
+| --- | --- | --- |
+| [19 · Dark matter](row_19/README.md) | Coincident writing and ordinary delivery produce a full-ensemble inward current above the ordinary inventory bound. Localized vacancy and excess arrivals differ in sign along one edge. [Experiment and finite proof](row_19/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/README.md) | A common proper stress and an independently generated population consistent with orbits and lensing. |
+| [26 · Newtonian gravity](row_26/README.md) | Five spherical releases give a common enclosed mass. On a different historical cubic law, every grounded normalized profile overshoots the measured electron–gravity coupling by more than 3.78 × 10⁴². [Draft cover](row_26/PR_DRAFT.md) | A separated native source and probe with GEM attraction and strength following from the same mechanism at independent units. |
+| [27 · Local metric effects](row_27/README.md) | The held spherical geometry predicts 0.312920 rad bending, 0.787218 excess radar time and frequency ratio 0.960442. On an instrumented native board two independent clock frequencies also test stochastic retiming of a material pulse. [Draft cover](row_27/PR_DRAFT.md) | A common native optical geometry at independently fixed mass that predicts bent rays, differential clock rates and propagation delay. |
+| [28 · Cosmic acceleration](row_28/README.md) | One fixed conditional vacuum amplitude gives χ² = 17.27 with matter calibrated on all 13 DESI distances, or 31.34 with one noisy radial anchor. Repeating the latter calibration gives a tail probability of about 0.14 at the all-data matter estimate. [Draft cover](row_28/PR_DRAFT.md) | A source-selected physical horizon, its measured writable capacity and area calibration, giving Λ from the model itself. |
+
+The [numbered Einstein chain](EINSTEIN.md) gives Gravity Theorems 2.1, 2.2 and 3.1, Corollary 3.2, the spherical realization in Theorem 4.1, Proposition 5.1 and the overlap response in Theorem 6.1. Each row method maps its measured records to those results and states the first physical premise requiring evidence. The [source and compiled-reference map](GRAVITY_THEOREMS.json) is checked by `python3 openwave/check_theorem_links.py` from `oph-meta`.
+
+## Why perceived gravity follows where it does
+
+Observers compare the same proper volume, entropy, boundary area and calibration. If bulk entropy rises and the generalized entropy stays stationary, the boundary area must decrease within the measured error. Ten such directional comparisons, each with an independently measured stress and curvature, bound the full Einstein tensor. In the specified sphere the refinement discharges these premises. The separate native experiment measures a positive modular charge. It has yet to identify that charge with the same regional stress or predict where that stress occurs. A physical instrument could measure the exact precursor and use the theorem even if its direct gravitational pull were too small to register. [Finite implication, domain, and clock measurements](EINSTEIN.md)
+
+The galaxy-age test removes an external ruler from one important comparison. In a flat dust, radiation and constant-vacuum background, the radial DESI distances and three galaxy-age rates require at least **1.278 extra mass units per baryon** under the specified density bounds. The particular equal-ticket construction allows at most one. With both the acoustic scale and curvature free the lower ratio weakens to 0.188; keeping the unit ceiling then requires ω_k ≥ 0.03144972. The certificates give the precise dependence on calibration and background dynamics. [Observational data, derivation and exact certificates](ASTRONOMICAL_BUDGET.md)
+
+On row 19, observers on the pressureless sphere separately weigh the excess of simultaneous posts above independent pairing. Complete native relay paths also give a signed material release. The regional work comparison and the galaxy and lensing results specify the additional stress, spatial distribution and time evolution that a universal description must supply. [Numbered results, instruments and data](row_19/METHOD_NOTE.md)
+
+## Reproduce the results
+
+From this directory or the extracted four-row reviewer package, run the commands below. Python 3.12 with NumPy 2.3.5 and SciPy 1.18.1 was used for the complete replay. The shared headline, cross-survey budget, row 19 orbit certificates, row 26 and row 27 use the Python standard library. The separate [row 19 particle experiment](row_19/PARTICLE_ROUTE.md) uses NumPy. The spherical lens angles use model radii and mass. The galaxy and expansion comparisons use the named observational releases.
+
+~~~sh
+python3 -I -B gravity_replay.py --headline
+python3 -m pip install -r row_28/requirements.txt
+python3 -I -B gravity_replay.py
+~~~
+
+In the existing research workspace, `../reverse-engineering-reality/.venv/bin/python -I -B gravity_replay.py` uses the installed numerical stack. Add `--row 19`, `--row 26`, `--row 27` or `--row 28` to run the shared headline and just that row. Add `--verbose` to display the individual outputs. Dependency installation can require network access. Scientific replays read the bundled data offline.
+
+The [four-row reviewer ZIP](gravity-submissions.zip) contains the exact members of the [preparation manifest](GRAVITY_MANIFEST.sha256) plus the manifest itself. The [baseline record archive](gravity_review.zip) preserves the prior clock, force, optical, capacity and cosmology controls. The [Lean proof archive](finite_einstein.zip) ships the analytic matter and clock derivations, Lean source, dependency lock and focused build instructions. The archive includes the local formal dependency closure, both numbered papers and the analytic source protocols. Its focused inference modules are checked from a fresh extraction against cached locked Mathlib dependencies. The accompanying row method notes link to the larger research checkout for simulations and derivations beyond the portable replays.
+
+These files are the preparation area requested under `oph-meta/openwave`. The research repository retains its prescribed source layout for a future filing. There is no new upstream task, public pin, validation claim or cell award for this packet. [Submission rules](../reverse-engineering-reality/docs/OPENWAVE_SUBMISSION_GUIDELINES.md#11-the-packet)

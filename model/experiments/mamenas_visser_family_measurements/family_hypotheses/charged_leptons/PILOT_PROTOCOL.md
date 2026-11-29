@@ -1,0 +1,5 @@
+# Resolution of the neutral frequency grid
+
+The short neutral Ramsey pilot left one interval overlap among the 768 charged-beat versus grid-line comparisons at each level-12 and level-13 station. Keep the charged, neutral, battery and pulse records from that experiment. Add a separately seeded neutral frequency measurement with delay 8 chart units. Interrogate every positive line of each original grid and all three supplied beat modes in X and Y with 2²⁸ shots per quadrature. Use seeds 384811 and 384812 with the L12 source before L13.
+
+For each line unwrap the two-quadrature phase using only its measured short-pilot interval. Refuse if multiple long-baseline windings intersect that interval, or if they have empty intersection. Compare all 768 charged-beat/grid intervals, retaining every overlap. Compare the three clock-constructed beats as independent positive controls. Use the same 99% simultaneous allocation over 65,536 directional tests. In a station with unresolved or overlapping lines, report precisely which assignments the measurements permit. The light-tag cold selection rule uses the separate sign of the charged gap and neutral positivity.

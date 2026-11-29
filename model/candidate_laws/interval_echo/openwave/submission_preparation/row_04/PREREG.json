@@ -1,0 +1,171 @@
+{
+  "row": 4,
+  "draft_task": "M10.5",
+  "classification": "Locally frozen rehearsal terms for an already known historical reproduction",
+  "local_frozen_at_utc": "2026-11-28T16:04:47+00:00",
+  "effective_upstream_task_registration": null,
+  "local_task_patch_stage_must_precede_reproduction_patch_and_record": true,
+  "prior_knowledge": [
+    "21 November primary and staggered spectroscopy pilot and compiled 32-column bank",
+    "26 November count-only clock and actual archived 32 launch outcomes",
+    "Both exact signed-leaf identities, the 1/8 detector effect and author and independent controls",
+    "All-time conservation predicts the late-window check on those existing sources"
+  ],
+  "OpenWave_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+  "standing_RER_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "RER_source": "d1108910a827557d95858d0decd79e579af49b34",
+  "releases": {
+    "enrolled_source_words": [
+      14,
+      15
+    ],
+    "ordered_simulated_strengths": [
+      0.5,
+      -0.5,
+      1,
+      -1,
+      2,
+      -2,
+      4,
+      -4,
+      8,
+      -8,
+      16,
+      -16,
+      64,
+      -64,
+      128,
+      -128,
+      0
+    ],
+    "primary_overlap_squared_minimum": 0.9,
+    "original_arrow_orders": [
+      "ascending",
+      "reversed-local",
+      "descending"
+    ],
+    "source_ports": [
+      9,
+      11
+    ],
+    "all_original_starts_accounted": true,
+    "fair_operations": 631,
+    "attempt_cap_per_operation": 96,
+    "resolved_launches": 32,
+    "unresolved_strengths": [
+      0
+    ]
+  },
+  "immutable_seed_and_count_sources": {
+    "clock": {
+      "rng": "PCG64",
+      "seed_sequence": [
+        44130,
+        "clock_index"
+      ],
+      "shots_per_bin": 549755813888,
+      "appointments": [
+        0.00390625,
+        0.0078125,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ]
+    },
+    "launch_decoder_preview": {
+      "rng": "PCG64",
+      "seed_sequence": [
+        441304,
+        "clock_index",
+        "archive_column_number_14_or_15"
+      ],
+      "shots_per_bank": 16777216,
+      "simultaneous_confidence": 0.99,
+      "two_sided_raw_half_width": "sqrt(log(2*2*17/0.01)/(2*2**24))",
+      "raw_probability_allowance": 2e-11
+    },
+    "new_held_out_seeds_drawn": []
+  },
+  "gates": {
+    "native_generator_identities": "M b = L b = b on both integer signed leaf differences",
+    "native_record_effect": "E = P_b/8 on each prefix; full complement retained",
+    "all_start_launch_signed_weight_strict_floor": 0.98,
+    "archived_min_after_numerical_allowance_strict_floor": 0.9999994989,
+    "numeric_probability_allowance": 2e-09,
+    "signed_flight_appointments": [
+      1,
+      7,
+      37,
+      150
+    ],
+    "max_native_signed_weight_drift": 2e-10,
+    "changed_flight_gate_exposure": 37,
+    "all_changed_flight_signed_weights_below": 0.98,
+    "all_changed_flight_two_tip_addresses_below": 0.98,
+    "dephased_and_classical_diagonal_signed_upper": 0.5,
+    "independent_late_window_appointments": [
+      2000,
+      4096,
+      65536
+    ],
+    "first_read_on_a_fresh_source_copy_at_each_wait": true
+  },
+  "controls": [
+    "one degree-five port-9 blank reference removed in flight on all six affected histories",
+    "diagonal rate-matched swaps",
+    "sharp-dephased source",
+    "one-tip phase flip",
+    "wrong prefix and reversed-query refusals",
+    "three original arrow orders and separate stagger",
+    "commuting 4L control checked for extended same-rule mode",
+    "science falsifier: skip native source phase operations without changing the decoder",
+    "integrity: malformed clock count, source-byte mismatch; gates must exit nonzero"
+  ],
+  "recording_mode": "read immutable known records and calculate exact-case outcome laws; no new draws",
+  "packet_files_sha256": {
+    "01-row-04-registration.patch": "a6ba7c20c7a3c65bd36c3274eadc095d2b7df5445ce64be4793eb1de52c6714f",
+    "02-row-04-reproduction.patch": "8b52580f72d7dc76556940c0c690dac6a42919d6bdff7ef9479bdeac79baeaeb",
+    "DESIGN.md": "7aa229e540756bdb9fe3e0de4c35f706069b5255d2179bb4e8547523810ff657",
+    "CLAUSES.md": "fb29b05dff5eaecc9a88ecd473b838b63c05a679b3fd0f9de11e662588929e38",
+    "CONTROLS.md": "c81d0a3979cfa45573540f2ad8ad39715899aaa18bd9178aacf0fecc83cd784f",
+    "CELL.md": "4727127c1cc0ac70ab1265ea46ab2a10cbadc21b494bc3e64c175313b9c45843",
+    "METHOD_NOTE.md": "86959a5e4baf858e44ed87f5e17861f431bdbaa1f132fc55e32d3f6c4d2eea55",
+    "PUBLIC_REPLAY.json": "c4bd92e9970baa2babb83a62e0f1682a991cafb2ed51dabc96b3288b064ad66f",
+    "PUBLIC_SOURCE.sha256": "3dd44bc27ea01abeff26e18b00cea7e9e4eca3f0e6d3c86a80f5610feae23cc8",
+    "TASK_DRAFT.md": "4c3d8164b81c39fa7c208c040cdaaaf9df67f94522d07bfa0be753a8e9f47c87",
+    "headline.py": "7b5fd4e9ec1db00a984b4a6f826dbe27aec45ae35beaf21d09ae0afca91ae0a8",
+    "rehearse.py": "004db98115a920e68ec54397a93b4b61219b2c040faaa7be2d44dc4f48b10d78",
+    "audit_window.py": "16bbd2dbd761a1656072da3ff08da7b7f6b8c2a9f2dbd706b478ffb004467c5b",
+    "replay.py": "1f2c80b0d5d913b5d039a0b7cb55045c821e72d54f0003a169a8e20811b009e1"
+  },
+  "platform_added_files_sha256": {
+    "openwave/xperiments/m10_oph/research/data/m10_5_public_source.sha256": "3dd44bc27ea01abeff26e18b00cea7e9e4eca3f0e6d3c86a80f5610feae23cc8",
+    "openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md": "a34a69378e1bb3786e55579e120df94452294ee97b87502cf2ec3bf47739aa41",
+    "openwave/xperiments/m10_oph/research/data/m10_5_author_preflight.json": "0f049e3cd9cca0f47d0dcf451e01557d093504ddf8ddc9f4f87bb17f8552681a",
+    "openwave/xperiments/m10_oph/research/data/m10_5_reference_control.json": "1ea44d5734f24f4c66394cdcc682948b42896406df7d28990dcdcf3ff89af988",
+    "openwave/xperiments/m10_oph/research/findings/m10_5_method_note.md": "b6a5bf5c230e335e8bc30c49f17aeb8094e655ed783b19ff7a9ee66788b6a979",
+    "openwave/xperiments/m10_oph/research/scripts/m10_5_reference_control.py": "2c6e1c3bc3338ecbd0a7a430920bc890ecd9a96aae63b0a6db6c9b6132f29a5f",
+    "openwave/xperiments/m10_oph/research/scripts/m10_5_spectroscopy.py": "b39cc85d5198989dd45c5b05e516a5144b832caf5ee76d551200bf36b404415d"
+  },
+  "locally_rehearsed_amendments": [
+    {
+      "supersedes_PREREG_sha256": "64dd9384a020e5321cb4b57c78e5fe3f284f91de887f5b972940c2d8d73d99ec",
+      "reason": "Match the archived two-sided count correction; make the independent late receipt comparison cover every metadata field; verify every added upstream draft file.",
+      "changes_scientific_gate": false,
+      "prior_terms_and_receipt": "rehearsal_01/"
+    },
+    {
+      "supersedes_PREREG_sha256": "eecc95c7fe778919e94b4eef55550bec1e8e22bb0515b1e3abb27f1b3abcf2b6",
+      "reason": "The prose cell now explicitly lists the supplied board, addressed fuel and queries, pulse words and contact clock. Scientific code, gates, inputs and public draft patches retain their bytes.",
+      "changes_scientific_gate": false,
+      "prior_terms_cell_and_receipt": "rehearsal_02/"
+    }
+  ]
+}

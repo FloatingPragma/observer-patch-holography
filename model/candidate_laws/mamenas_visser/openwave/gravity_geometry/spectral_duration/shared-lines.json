@@ -1,0 +1,1183 @@
+{
+  "native_sha256": "abdeccf2563f47a6ac856b6f3caf1933bd134c2e864385227be8038149e64d35",
+  "panels": [
+    {
+      "sector": 0,
+      "source_seams": [
+        [
+          0,
+          10
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "local_transition": [
+        {
+          "start_line": 0,
+          "all_trials": 16777216,
+          "active_bookings": 8391150,
+          "active_readouts": [
+            3420453,
+            2485313,
+            2485384
+          ],
+          "idle_at_start_line": 8386066,
+          "switched_to_other_line": 0.14813619852,
+          "expected_unconditional": 0.1481476219,
+          "simultaneous_99": [
+            0.14768986126,
+            0.14858253579
+          ],
+          "reference_seam_control": [
+            16777216,
+            0,
+            0
+          ]
+        },
+        {
+          "start_line": 1,
+          "all_trials": 16777216,
+          "active_bookings": 8392488,
+          "active_readouts": [
+            2485490,
+            5633642,
+            273356
+          ],
+          "idle_at_start_line": 8384728,
+          "switched_to_other_line": 0.14814674854,
+          "expected_unconditional": 0.1481476219,
+          "simultaneous_99": [
+            0.14770041128,
+            0.14859308581
+          ],
+          "reference_seam_control": [
+            0,
+            16777216,
+            0
+          ]
+        }
+      ],
+      "detectors": {
+        "setup": {
+          "level": 2,
+          "cell": 53,
+          "peer": 55,
+          "slot": 1,
+          "source_port": 10,
+          "receiver_port": 3,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.20982142703,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "local": {
+          "cal": {
+            "0": [
+              [
+                {
+                  "terminal": 274877906944
+                },
+                {
+                  "terminal": 0
+                }
+              ],
+              [
+                {
+                  "terminal": 274877906944
+                },
+                {
+                  "terminal": 0
+                }
+              ]
+            ]
+          },
+          "line": {
+            "0": [
+              [
+                {
+                  "terminal": 242565504216
+                },
+                {
+                  "terminal": 32312570569
+                }
+              ],
+              [
+                {
+                  "terminal": 171737996194
+                },
+                {
+                  "terminal": 103140090914
+                }
+              ]
+            ],
+            "1": [
+              [
+                {
+                  "terminal": 156852041588
+                },
+                {
+                  "terminal": 118025579512
+                }
+              ],
+              [
+                {
+                  "terminal": 174945746795
+                },
+                {
+                  "terminal": 99932425768
+                }
+              ]
+            ],
+            "2": [
+              [
+                {
+                  "terminal": 132669760253
+                },
+                {
+                  "terminal": 142207805579
+                }
+              ],
+              [
+                {
+                  "terminal": 152847504218
+                },
+                {
+                  "terminal": 122030566486
+                }
+              ]
+            ],
+            "4": [
+              [
+                {
+                  "terminal": 135181073726
+                },
+                {
+                  "terminal": 139696732838
+                }
+              ],
+              [
+                {
+                  "terminal": 136777094362
+                },
+                {
+                  "terminal": 138100490162
+                }
+              ]
+            ]
+          },
+          "duration": {
+            "0": [
+              [
+                {
+                  "terminal": 51237435293
+                },
+                {
+                  "terminal": 55343057527
+                }
+              ],
+              [
+                {
+                  "terminal": 47331832619
+                },
+                {
+                  "terminal": 73487943014
+                }
+              ]
+            ],
+            "1": [
+              [
+                {
+                  "terminal": 71684508582
+                },
+                {
+                  "terminal": 74652831915
+                }
+              ],
+              [
+                {
+                  "terminal": 65780446033
+                },
+                {
+                  "terminal": 84687005282
+                }
+              ]
+            ],
+            "2": [
+              [
+                {
+                  "terminal": 81676409286
+                },
+                {
+                  "terminal": 83821332673
+                }
+              ],
+              [
+                {
+                  "terminal": 76244210712
+                },
+                {
+                  "terminal": 89909970506
+                }
+              ]
+            ],
+            "4": [
+              [
+                {
+                  "terminal": 88934912770
+                },
+                {
+                  "terminal": 90055930129
+                }
+              ],
+              [
+                {
+                  "terminal": 85856209945
+                },
+                {
+                  "terminal": 92996060737
+                }
+              ]
+            ]
+          }
+        },
+        "terminal": {
+          "cal": {
+            "0": [
+              [
+                {
+                  "negative": [
+                    0
+                  ],
+                  "terminal": 0
+                },
+                {
+                  "negative": [
+                    137438850617
+                  ],
+                  "terminal": 35054604292
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    0
+                  ],
+                  "terminal": 0
+                },
+                {
+                  "negative": [
+                    137438853677
+                  ],
+                  "terminal": 15307669243
+                }
+              ]
+            ]
+          },
+          "line": {
+            "0": [
+              [
+                {
+                  "negative": [
+                    16156307006
+                  ],
+                  "terminal": 4120782534
+                },
+                {
+                  "negative": [
+                    121282856733
+                  ],
+                  "terminal": 30933719807
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    51570001958
+                  ],
+                  "terminal": 5743645409
+                },
+                {
+                  "negative": [
+                    85868940540
+                  ],
+                  "terminal": 9563847879
+                }
+              ]
+            ],
+            "1": [
+              [
+                {
+                  "negative": [
+                    44897027764
+                  ],
+                  "terminal": 11451227185
+                },
+                {
+                  "negative": [
+                    92542290416
+                  ],
+                  "terminal": 23603478240
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    42664803500
+                  ],
+                  "terminal": 4751915362
+                },
+                {
+                  "negative": [
+                    94774484454
+                  ],
+                  "terminal": 10555764233
+                }
+              ]
+            ],
+            "2": [
+              [
+                {
+                  "negative": [
+                    63669090665
+                  ],
+                  "terminal": 16239188796
+                },
+                {
+                  "negative": [
+                    73769286320
+                  ],
+                  "terminal": 18815284779
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    46750203966
+                  ],
+                  "terminal": 5206902314
+                },
+                {
+                  "negative": [
+                    90689307792
+                  ],
+                  "terminal": 10100705430
+                }
+              ]
+            ],
+            "4": [
+              [
+                {
+                  "negative": [
+                    75335310170
+                  ],
+                  "terminal": 19214705199
+                },
+                {
+                  "negative": [
+                    62103889275
+                  ],
+                  "terminal": 15839932609
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    62339658193
+                  ],
+                  "terminal": 6943260698
+                },
+                {
+                  "negative": [
+                    75099084132
+                  ],
+                  "terminal": 8364319812
+                }
+              ]
+            ]
+          },
+          "duration": {
+            "0": [
+              [
+                {
+                  "negative": [
+                    111820716959
+                  ],
+                  "terminal": 28520374804
+                },
+                {
+                  "negative": [
+                    109767390635
+                  ],
+                  "terminal": 27996985584
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    113773492113
+                  ],
+                  "terminal": 12672032933
+                },
+                {
+                  "negative": [
+                    100695240011
+                  ],
+                  "terminal": 11215152495
+                }
+              ]
+            ],
+            "1": [
+              [
+                {
+                  "negative": [
+                    105736133682
+                  ],
+                  "terminal": 26968405545
+                },
+                {
+                  "negative": [
+                    103967887888
+                  ],
+                  "terminal": 26517624715
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    108568961583
+                  ],
+                  "terminal": 12092140511
+                },
+                {
+                  "negative": [
+                    97304111116
+                  ],
+                  "terminal": 10837506626
+                }
+              ]
+            ],
+            "2": [
+              [
+                {
+                  "negative": [
+                    101460316444
+                  ],
+                  "terminal": 25878146794
+                },
+                {
+                  "negative": [
+                    99937071574
+                  ],
+                  "terminal": 25489774676
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    104712425449
+                  ],
+                  "terminal": 11662652365
+                },
+                {
+                  "negative": [
+                    95008568091
+                  ],
+                  "terminal": 10581808897
+                }
+              ]
+            ],
+            "4": [
+              [
+                {
+                  "negative": [
+                    96475403540
+                  ],
+                  "terminal": 24606838272
+                },
+                {
+                  "negative": [
+                    95344710605
+                  ],
+                  "terminal": 24318429215
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    99525513946
+                  ],
+                  "terminal": 11084942446
+                },
+                {
+                  "negative": [
+                    92325346793
+                  ],
+                  "terminal": 10283013490
+                }
+              ]
+            ]
+          }
+        },
+        "local_rates": {
+          "visible": true,
+          "rad_per_tick": 0.77779814044,
+          "omega_99": [
+            0.7777133625,
+            0.77788291838
+          ],
+          "decay_per_tick": 0.32457391826,
+          "decay_99": [
+            0.32431657026,
+            0.32483127692
+          ],
+          "quadrature_for_duration": 1,
+          "calibration_contrasts": [
+            1.0,
+            1.0
+          ]
+        },
+        "distant_rates": {
+          "visible": true,
+          "rad_per_tick": 0.51473764426,
+          "omega_99": [
+            0.51386241475,
+            0.51561287377
+          ],
+          "decay_per_tick": 0.14945365852,
+          "decay_99": [
+            0.14526473632,
+            0.15364388994
+          ],
+          "quadrature_for_duration": 1,
+          "calibration_contrasts": [
+            -0.12752790751,
+            -0.055688976292
+          ]
+        },
+        "counts_inference": {
+          "visible": true,
+          "s": 0.51105742723,
+          "s_99": [
+            0.50832805397,
+            0.51379609803
+          ],
+          "Q": 1.4372294171,
+          "Q_99": [
+            1.3943970749,
+            1.4825243338
+          ]
+        },
+        "predicted": {
+          "s": 0.51104569966,
+          "Q": 1.4396519869,
+          "source_rad": 0.77779697204,
+          "receiver_rad": 0.51474086602,
+          "local_visibility_after_a_period": 0.0004198690137,
+          "distant_visibility_after_a_period": 0.0041865557085
+        },
+        "direct_trials": {}
+      }
+    },
+    {
+      "sector": 1,
+      "source_seams": [
+        [
+          0,
+          10
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "local_transition": [
+        {
+          "start_line": 0,
+          "all_trials": 16777216,
+          "active_bookings": 8386040,
+          "active_readouts": [
+            7643860,
+            371126,
+            371054
+          ],
+          "idle_at_start_line": 8391176,
+          "switched_to_other_line": 0.022120833397,
+          "expected_unconditional": 0.02216166392,
+          "simultaneous_99": [
+            0.021674496132,
+            0.022567170661
+          ],
+          "reference_seam_control": [
+            16777216,
+            0,
+            0
+          ]
+        },
+        {
+          "start_line": 1,
+          "all_trials": 16777216,
+          "active_bookings": 8385414,
+          "active_readouts": [
+            371374,
+            8009745,
+            4295
+          ],
+          "idle_at_start_line": 8391802,
+          "switched_to_other_line": 0.022135615349,
+          "expected_unconditional": 0.02216166392,
+          "simultaneous_99": [
+            0.021689278084,
+            0.022581952613
+          ],
+          "reference_seam_control": [
+            0,
+            16777216,
+            0
+          ]
+        }
+      ],
+      "detectors": {
+        "setup": {
+          "level": 2,
+          "cell": 53,
+          "peer": 55,
+          "slot": 1,
+          "source_port": 10,
+          "receiver_port": 3,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.20982142703,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "local": {
+          "cal": {
+            "0": [
+              [
+                {
+                  "terminal": 274877906944
+                },
+                {
+                  "terminal": 0
+                }
+              ],
+              [
+                {
+                  "terminal": 274877906944
+                },
+                {
+                  "terminal": 0
+                }
+              ]
+            ]
+          },
+          "line": {
+            "0": [
+              [
+                {
+                  "terminal": 267775763909
+                },
+                {
+                  "terminal": 7102229727
+                }
+              ],
+              [
+                {
+                  "terminal": 158358398580
+                },
+                {
+                  "terminal": 116520124555
+                }
+              ]
+            ],
+            "1": [
+              [
+                {
+                  "terminal": 206421147604
+                },
+                {
+                  "terminal": 68456790706
+                }
+              ],
+              [
+                {
+                  "terminal": 203751500148
+                },
+                {
+                  "terminal": 71125858792
+                }
+              ]
+            ],
+            "2": [
+              [
+                {
+                  "terminal": 151123495926
+                },
+                {
+                  "terminal": 123754663845
+                }
+              ],
+              [
+                {
+                  "terminal": 205436350585
+                },
+                {
+                  "terminal": 69441514681
+                }
+              ]
+            ],
+            "4": [
+              [
+                {
+                  "terminal": 106489774153
+                },
+                {
+                  "terminal": 168387658951
+                }
+              ],
+              [
+                {
+                  "terminal": 156685085984
+                },
+                {
+                  "terminal": 118192686218
+                }
+              ]
+            ]
+          },
+          "duration": {
+            "0": [
+              [
+                {
+                  "terminal": 80034831434
+                },
+                {
+                  "terminal": 40378261813
+                }
+              ],
+              [
+                {
+                  "terminal": 43475161876
+                },
+                {
+                  "terminal": 45955337336
+                }
+              ]
+            ],
+            "1": [
+              [
+                {
+                  "terminal": 84576867836
+                },
+                {
+                  "terminal": 48231919688
+                }
+              ],
+              [
+                {
+                  "terminal": 53970420420
+                },
+                {
+                  "terminal": 56243460623
+                }
+              ]
+            ],
+            "2": [
+              [
+                {
+                  "terminal": 87652795801
+                },
+                {
+                  "terminal": 54343144834
+                }
+              ],
+              [
+                {
+                  "terminal": 62148656937
+                },
+                {
+                  "terminal": 64231627614
+                }
+              ]
+            ],
+            "4": [
+              [
+                {
+                  "terminal": 91655327972
+                },
+                {
+                  "terminal": 63677195186
+                }
+              ],
+              [
+                {
+                  "terminal": 73338888692
+                },
+                {
+                  "terminal": 75089301926
+                }
+              ]
+            ]
+          }
+        },
+        "terminal": {
+          "cal": {
+            "0": [
+              [
+                {
+                  "negative": [
+                    0
+                  ],
+                  "terminal": 0
+                },
+                {
+                  "negative": [
+                    137438952359
+                  ],
+                  "terminal": 12413885157
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    0
+                  ],
+                  "terminal": 0
+                },
+                {
+                  "negative": [
+                    137438983279
+                  ],
+                  "terminal": 17498198229
+                }
+              ]
+            ]
+          },
+          "line": {
+            "0": [
+              [
+                {
+                  "negative": [
+                    3550993937
+                  ],
+                  "terminal": 320742040
+                },
+                {
+                  "negative": [
+                    133887869483
+                  ],
+                  "terminal": 12093058343
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    58259992434
+                  ],
+                  "terminal": 7417296432
+                },
+                {
+                  "negative": [
+                    79179217137
+                  ],
+                  "terminal": 10080661724
+                }
+              ]
+            ],
+            "1": [
+              [
+                {
+                  "negative": [
+                    15317789828
+                  ],
+                  "terminal": 1383582967
+                },
+                {
+                  "negative": [
+                    122121595871
+                  ],
+                  "terminal": 11030446652
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    42127472670
+                  ],
+                  "terminal": 5363577454
+                },
+                {
+                  "negative": [
+                    95312263139
+                  ],
+                  "terminal": 12134750415
+                }
+              ]
+            ],
+            "2": [
+              [
+                {
+                  "negative": [
+                    29818180886
+                  ],
+                  "terminal": 2693278726
+                },
+                {
+                  "negative": [
+                    107620531225
+                  ],
+                  "terminal": 9720747724
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    31381791141
+                  ],
+                  "terminal": 3995363687
+                },
+                {
+                  "negative": [
+                    106057370887
+                  ],
+                  "terminal": 13502607475
+                }
+              ]
+            ],
+            "4": [
+              [
+                {
+                  "negative": [
+                    59960930408
+                  ],
+                  "terminal": 5415859721
+                },
+                {
+                  "negative": [
+                    77477314584
+                  ],
+                  "terminal": 6998036475
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    25548529401
+                  ],
+                  "terminal": 3252725329
+                },
+                {
+                  "negative": [
+                    111890604843
+                  ],
+                  "terminal": 14245345306
+                }
+              ]
+            ]
+          },
+          "duration": {
+            "0": [
+              [
+                {
+                  "negative": [
+                    97421410711
+                  ],
+                  "terminal": 8799537851
+                },
+                {
+                  "negative": [
+                    117249601458
+                  ],
+                  "terminal": 10590374054
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    115701420993
+                  ],
+                  "terminal": 14730509705
+                },
+                {
+                  "negative": [
+                    114461079544
+                  ],
+                  "terminal": 14572528645
+                }
+              ]
+            ],
+            "1": [
+              [
+                {
+                  "negative": [
+                    96231872000
+                  ],
+                  "terminal": 8691919848
+                },
+                {
+                  "negative": [
+                    115329531680
+                  ],
+                  "terminal": 10417157141
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    113184576005
+                  ],
+                  "terminal": 14410082406
+                },
+                {
+                  "negative": [
+                    111989461639
+                  ],
+                  "terminal": 14258016201
+                }
+              ]
+            ],
+            "2": [
+              [
+                {
+                  "negative": [
+                    95266233158
+                  ],
+                  "terminal": 8604806308
+                },
+                {
+                  "negative": [
+                    113660721418
+                  ],
+                  "terminal": 10266289309
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    110918233695
+                  ],
+                  "terminal": 14121347097
+                },
+                {
+                  "negative": [
+                    109767577490
+                  ],
+                  "terminal": 13974875931
+                }
+              ]
+            ],
+            "4": [
+              [
+                {
+                  "negative": [
+                    93828912227
+                  ],
+                  "terminal": 8474950026
+                },
+                {
+                  "negative": [
+                    110892627731
+                  ],
+                  "terminal": 10016145376
+                }
+              ],
+              [
+                {
+                  "negative": [
+                    107075287964
+                  ],
+                  "terminal": 13632269288
+                },
+                {
+                  "negative": [
+                    106007451442
+                  ],
+                  "terminal": 13496407219
+                }
+              ]
+            ]
+          }
+        },
+        "local_rates": {
+          "visible": true,
+          "rad_per_tick": 0.60652742964,
+          "omega_99": [
+            0.60647207162,
+            0.60658278765
+          ],
+          "decay_per_tick": 0.087201408397,
+          "decay_99": [
+            0.08705248594,
+            0.08735033182
+          ],
+          "quadrature_for_duration": 0,
+          "calibration_contrasts": [
+            1.0,
+            1.0
+          ]
+        },
+        "distant_rates": {
+          "visible": true,
+          "rad_per_tick": 0.30286647675,
+          "omega_99": [
+            0.30183343846,
+            0.30389951504
+          ],
+          "decay_per_tick": 0.037318061103,
+          "decay_99": [
+            0.034104111014,
+            0.040532203919
+          ],
+          "quadrature_for_duration": 0,
+          "calibration_contrasts": [
+            -0.045161451115,
+            -0.063658074319
+          ]
+        },
+        "counts_inference": {
+          "visible": true,
+          "s": 1.0026231894,
+          "s_99": [
+            0.99563356175,
+            1.0096606617
+          ],
+          "Q": 1.1668235532,
+          "Q_99": [
+            1.0687059499,
+            1.2834443033
+          ]
+        },
+        "predicted": {
+          "s": 1.002562127,
+          "Q": 1.1604694684,
+          "source_rad": 0.60652577011,
+          "receiver_rad": 0.3028748831,
+          "local_visibility_after_a_period": 0.035678485463,
+          "distant_visibility_after_a_period": 0.12280960692
+        },
+        "direct_trials": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Does an electric source change a distant clock?
+
+**Far-field correction.** The expected time from a receiver back to the emitter predicts the original voltage on every larger-board shell, with no fitted strength or zero. Centering on the actual emitter restores the antipodal cell result in both labs. The exterior angular readings favor a spherical surface field on 80 and 320 cells. The three-coordinate experiment has its own source and measured coefficient. [Corrected results and full-credit assessment](FAR_FIELD.md)
+
+**OW-20 earns local Partial.** Observers retaining the two sharp SWAP comparison outputs measure the OPH Green generator on the actual cell. Independent local clocks recover its exact inverse-distance potential through all three nonzero hop radii. The same construction misses the held far-field predictions on the 20-, 80- and 320-cell boards. Its source is one committed material tag. [Measured Green potential, theorem and far-field controls](comparison_green/README.md)
+
+On the same cell, two laboratories independently weighed a mechanically charged source and used its charge to predict the signed response of a distant clock and work detector. A neutral source produced a field when the force-balance reference was disconnected from the emitter. [Fractional source charge and held remote work](charge_transfer/README.md)
+
+The earlier experiment here reads the ordinary delivered material. A receiver distinguishes the two native sector signs at contact. A polarized medium transmits that distinction for several seams. The held third-shell phase rejects an offset plus a Coulomb potential on both tested rods. An externally written inverse-distance phase passes the same test in both laboratories. [Counts and bookings](results.json) · [Source and protocol](DESIGN.md) · [Published row](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L124)
+
+A stationary source occupies either of the two tracial triplets. A separate detector measures that material sign. The third source is a balanced blank. A pure axial/circular clock at the far end reads \(X,Y\) after a completed contact. Its operator has three outcomes including the complement. The decoder compares opposite with like source signs at a fixed probe sector without seeing the upstream SWAP words. The three shells average all 60, 120 and 120 directed shortest paths, respectively. Both the first two shells and all calibration settings are independent of the held third-shell read. [Clock instrument](experiment.py) · [Interval decoder](__main__.py)
+
+| Far clock on the native cell | One seam | Two seams | Three seams |
+| --- | --- | --- | --- |
+| Tracial medium, first-sector probe | 0.15561 to 0.15588 | −0.00013 to 0.00013 | −0.00012 to 0.00014 |
+| Polarized medium, first-sector probe | 0.15559 to 0.15589 | 0.01539 to 0.01565 | 0.00240 to 0.00264 |
+| Polarized medium, second-sector probe | 0.05639 to 0.05664 | 0.00093 to 0.00117 | −0.00009 to 0.00015 |
+
+The entries enclose both laboratories' simultaneous 99% intervals in radians. A stationary tracial intermediate remains tracial under every conditional local turn, so the far clock receives the same distribution from either source. This remains true on the tested seven-visit releases at graph distances 14, 32 and 64. With polarized relays a previously turned intermediary changes the probability of the next booking. On a single pass the source difference is its initial difference multiplied by the measured local relay factors \(g_j=(1-|\langle h|U_j h\rangle|^2)/2\le 1/2\). All three longer routes encounter a zero factor under the registered gateway alignment. The finite implication and complete detector tables specify the source, material, order and records on which these conclusions hold. [Finite identities](SourceResponse.lean) · [Independent pair and path checks](test_response.py)
+
+At contact the pure receiver's self-SWAP always gives plus. A crossed minus activates a turn, with probabilities \(1/3\) and \(1/2\) for like and opposite tracial source sectors. The normalized sine difference is \(1/6\). In a changed service that swaps endpoints on idle bookings the normalized sine difference becomes \((5/9)^{r-1}/6\). The clock then loses coherence on exchanged launches and its signed phase difference includes zero. Conversely, an external source-sign driver that actually writes \(1/(8r)\) radians on the probe yields a nonzero held match on every metric, sector and laboratory. All negative and idle outcomes remain in these counts. [Raw release and control banks](results.json)
+
+The full row requires the far-field potential of an elementary electric source. The identified source label, finite graph length and Ramsey angle have no independently established electric unit, physical rod or energy conversion here. Interval Echo's separate dipole chain gives a static interaction whose sign alternates across adjacent guide lengths. Its programmed critical medium gives an inverse-length magnitude. [Interval Echo study](../../../interval_echo/openwave/row_20_electric/README.md)
+
+From the RER root run the following commands.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_20 --check
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_20
+(cd Lean && lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_20/SourceResponse.lean)
+~~~

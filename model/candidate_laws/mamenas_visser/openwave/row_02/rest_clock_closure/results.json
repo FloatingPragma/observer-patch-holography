@@ -1,0 +1,160 @@
+{
+  "count_means_reserved": 32768,
+  "count_means_used": 1552,
+  "finite_count_family": 0.99,
+  "labs": [
+    {
+      "sources": [
+        {
+          "coherent_phase_flip_difference_matched": 0.999718427658081,
+          "frequency_radians_per_round_trip": [
+            0.7688527943667007,
+            0.7708044290526224
+          ],
+          "matching_standard": 1,
+          "native_mean_received_rungs": [
+            0.49929165840148926,
+            0.5008735656738281
+          ],
+          "optical_interval": [
+            0.769392333302,
+            0.770271911745
+          ],
+          "port": 1
+        },
+        {
+          "coherent_phase_flip_difference_matched": 1.0001497268676758,
+          "frequency_radians_per_round_trip": [
+            0.45549064832536795,
+            0.45748046557203753
+          ],
+          "matching_standard": 2,
+          "native_mean_received_rungs": [
+            0.4992990493774414,
+            0.5007016658782959
+          ],
+          "optical_interval": [
+            0.456105007875,
+            0.456813193836
+          ],
+          "port": 2
+        },
+        {
+          "coherent_phase_flip_difference_matched": 0.999575138092041,
+          "frequency_radians_per_round_trip": [
+            0.31896063091515964,
+            0.32108880370189286
+          ],
+          "matching_standard": 4,
+          "native_mean_received_rungs": [
+            0.4991617202758789,
+            0.500464677810669
+          ],
+          "optical_interval": [
+            0.319721705554,
+            0.320335350128
+          ],
+          "port": 4
+        },
+        {
+          "coherent_phase_flip_difference_matched": 1.0000925064086914,
+          "frequency_radians_per_round_trip": [
+            0.47443842744108955,
+            0.47610980143449766
+          ],
+          "matching_standard": 10,
+          "native_mean_received_rungs": [
+            0.49889230728149414,
+            0.500999927520752
+          ],
+          "optical_interval": [
+            0.474986643122,
+            0.475602805613
+          ],
+          "port": 10
+        }
+      ],
+      "station": "A"
+    },
+    {
+      "sources": [
+        {
+          "coherent_phase_flip_difference_matched": 1.0000953674316406,
+          "frequency_radians_per_round_trip": [
+            0.7688320138801515,
+            0.7708332967283055
+          ],
+          "matching_standard": 1,
+          "native_mean_received_rungs": [
+            0.4991745948791504,
+            0.5009455680847168
+          ],
+          "optical_interval": [
+            0.76940582401,
+            0.770292771185
+          ],
+          "port": 1
+        },
+        {
+          "coherent_phase_flip_difference_matched": 1.0001866817474365,
+          "frequency_radians_per_round_trip": [
+            0.45543696550723983,
+            0.4574283644363396
+          ],
+          "matching_standard": 2,
+          "native_mean_received_rungs": [
+            0.4993257522583008,
+            0.5007426738739014
+          ],
+          "optical_interval": [
+            0.456118061431,
+            0.456845417529
+          ],
+          "port": 2
+        },
+        {
+          "coherent_phase_flip_difference_matched": 0.9996957778930664,
+          "frequency_radians_per_round_trip": [
+            0.31901634858249156,
+            0.3210420083043455
+          ],
+          "matching_standard": 4,
+          "native_mean_received_rungs": [
+            0.4994058609008789,
+            0.5009136199951172
+          ],
+          "optical_interval": [
+            0.319738045129,
+            0.320347355096
+          ],
+          "port": 4
+        },
+        {
+          "coherent_phase_flip_difference_matched": 1.0003249645233154,
+          "frequency_radians_per_round_trip": [
+            0.4744725931222008,
+            0.47612257486776893
+          ],
+          "matching_standard": 10,
+          "native_mean_received_rungs": [
+            0.4992830753326416,
+            0.5010039806365967
+          ],
+          "optical_interval": [
+            0.474980770597,
+            0.47561304219
+          ],
+          "port": 10
+        }
+      ],
+      "station": "B"
+    }
+  ],
+  "ledger_uncompressed_sha256": "9534a33d83407549cd1a35b089a22bf3e25b9bdb349e81b9fa6f538163aeb07f",
+  "native_mean_received_rungs_across_all_settings": [
+    0.49889230728149414,
+    0.5010039806365967
+  ],
+  "original_starts": 3288334336,
+  "radius_rungs_or_signed_mean": 0.0027357283441971575
+}

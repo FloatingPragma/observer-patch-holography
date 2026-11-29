@@ -1,0 +1,51 @@
+# Independent scientific audit of the historical OW-04 release
+
+**HOLD for an M10 full-credit request.** The finite persistence conclusion is demonstrated on the specified Mamenas–Visser cell. The source establishes a local model result. The release history leaves A6 open and fails D3/G1 for a prospective full-credit confirmation. OpenWave's decision of 25 November 2026 awards ⚠️ to the Interval Echo release. The owner has selected Mamenas–Visser as a proposed replacement. Its adoption and each award belong to the maintainers. [Official row and other columns](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion) · [Decision and scope](https://github.com/openwave-labs/openwave/pull/754)
+
+**Signed 29 November 2026, Asia/Bangkok, by Codex, independent scientific reviewer.** I authored the row 30 retained-cycle study. I did not author the row 4 source, counts, release headline or method note. My independent calculation read the historical JSON and the public source, used no row 4 producer or release-checker imports, and drew no additional historical trials. I separately ran the submitted programs. This review covers the files below. Registration text and a candidate-source commit require a separate version check.
+
+| Reviewed object | SHA-256 |
+| --- | --- |
+| [Release method](METHOD_NOTE.md) | `6931b55e4183f2b429c1c2087ff07c643eb77c9799b0bf39b7038f9fb50b28d0` |
+| [Draft cell](CELL.md) | `59f9734edfc397bbd1522da4581d64f61795f8e53f60490812419d1225212782` |
+| [Release headline](headline.py) | `5f708831cf92045e6ea4ed60865ed8ccb91ceed53ebebceb4fac12c24179ea27` |
+| [27-file source manifest](SOURCE.sha256) | `8d0b05591cdd169370c63960abcf21c4970e1db47702a456f2bae117dde44263` |
+| [Release instructions](README.md) | `b4937d4e9fd5c0b8924f3ed0ec85645fe9052506d5c412c827ffa57695f4446c` |
+| [Raw receipt](../../row_04/independent_release/records.json) | `b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd` |
+
+## Measurements and finite implication
+
+A terminal receiver compares two independent returned copies with the same posted settings and order. Conditional on any such history, the specified channel on the occupied triplet is a unitary at each addressed port. A pure donor remains pure and the tracial hosts remain tracial at their original ports. The two-copy SWAP-plus probabilities are exactly one and two thirds respectively. This conclusion holds for any finite history of this source. Shared histories, repeatable local preparations, the supplied receiver and stationary delivered endpoint operation are part of the construction. The conclusion measures localization of a released polarization. The experiment supplies no species identification or measured lifetime outside the simulated model.
+
+I independently derived the normalized Choi fidelity of full qutrit exchange as $|\operatorname{tr}S/9|^2=1/9$. Quarter-probability exchange therefore gives $7/9$, coherent half exchange gives $5/9$, and independent tracial replacement of both qutrits gives $1/81$. The deposited data resolve all three in the tested active-edge calibration. For the native calibration, all 240 settings pass all $2^{36}$ trials. The 120 independent launch lots have zero outside-sector records in $2^{32}$ trials each. These are seeded draws from calculated probabilities. The code does not measure an experimental quantum device.
+
+Applying the declared one-sided error allocations and summing trace-distance losses gave a single-contact bound of 0.000113878144 and a launch leakage bound of $2.723012\times10^{-9}$. For 150 contacts, $2n\delta+4\sqrt{\eta}=0.0343721730$. The joint terminal Hoeffding radius is 0.01106646756. The maximum over the received background counts and minimum over marked counts give the following. Each port was the source five times per lab.
+
+| Simulated lab | Predicted home lower / host upper | Terminal home lower / host upper | Native source orientations recovered at each of 0, 1, 11, 37, 150 |
+| --- | --- | --- | --- |
+| A | 0.954561359 / 0.717862957 | 0.988933532 / 0.682880433 | 60 / 60 |
+| B | 0.954561359 / 0.717893475 | 0.988933532 / 0.683856995 | 60 / 60 |
+
+The uniform 99% statement is conditional on the declared sampling assumptions. On the shared tapes, every quarter-exchange and erasure release gives an unresolved detector at 37 and 150. I checked the entire 12-port terminal census to distinguish absence of a resolved port from a wrong address. For homogeneous erasure, the chosen source site has five of 30 incident seams, so the exact one-copy probability to avoid erasure by $n$ uniform services is $(5/6)^n$. This verifies the method's matched-history home mean.
+
+## Independent change to the law and mutation
+
+I replaced the probabilistic exchange by a deterministic full exchange at each scheduled seam, after both local turns. It has the same endpoints, routing, symmetry, signs and retained native scheduling tape. The mark remains sharp somewhere in all 60 orientations in each lab at every exposure. At 150 it is still at the launch port in **3/60** orientations in lab A and **5/60** in lab B. This calculation distinguishes mobile survival from home retention. The quarter-exchange result depends on the unread independent exchange choices between the two comparison copies. The zero recovered home count alone would not decide whether a mobile excitation survived.
+
+The computation takes each recorded `slot`, looks up its pair $a,b$ in the receipt's orientation list, and transposes the marked address $a\leftrightarrow b$ if it is one of those endpoints. The full-swap point is an additional reviewer control on the same finite tapes. Comparing all terminal ports also verifies the older quarter-exchange and erasure outcomes.
+
+In a separate temporary copy, I exchanged the final native site-11 and site-0 plus counts of lab A's first release, retaining all census totals and the original launch. The submitted headline returned exit code 1 with `held address mismatch`. This checks the rejection path. The full-exchange control above supplies the scientific challenge to its interpretation.
+
+## Choice, timing and precedents
+
+- **A6, OPEN.** The original one-register spectroscopy task specifies a pure probe and a tracial neighbor. The stability experiment extends that source to a homogeneous cell and tests all orientations. The product endpoint requirement, a matched exchange alternative and a stability pilot occur in the first public candidate commit `2b09a4b32adf80fc0da71e1bde102c001009fdea`. Its parent tree lacks this candidate. Prescribed pure local marginals on all pure product inputs mathematically force the two-port product completion. The single polarized-probe task alone does not enforce those constraints on all two-port inputs. The later homogeneous Bell calibration tests the paired simulator and supports the finite implication. It supplies no historical evidence specifying the decisive two-endpoint requirement independently of the stability target. The historical motivation remains undetermined. [Original specification and contemporaneous pilot](https://github.com/FloatingPragma/observer-patch-holography/blob/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/candidate_laws/mamenas_visser/SPEC.md) · [Probe comparison and alternatives](https://github.com/FloatingPragma/observer-patch-holography/blob/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/__main__.py)
+- **D3/G1, unfulfilled for this historical result.** The source records that the stability pilot and algebraic prediction were known before the design. The exact full-release gates, inputs, implementation and seeds have neither a cited public pre-draw freeze nor a corresponding advance upstream task. A retrospective replay verifies the computation. An advance registration for a genuinely unexamined discriminating read could support a new claim with its own history. [Historical design](../../row_04/independent_release/DESIGN.md) · [Submission gates](../../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates)
+- The M10.3 decision traced the choice of coupling and the M10.4 decision traced the selected written pattern. The latter grants M5's chosen seed and box full standing because their task plans fixed them for other purposes. M7's real-time relaxation and M4's sensitivity to placement bound their partial claims on their own evidence. M6 lacks the required trajectory, M8 lacks a particle nomination for its evolved state and M9 installs matter. A laboratory preparation, terminal detector or 150-booking window alone would supply no ground for holding this row. Here the issue is the ancestry of a dynamically consequential property of the paired service. [M10.3 review](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/findings/m10_3_maintainer_review.md) · [M10.4 review and M5 comparison](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md)
+
+## Corrected findings and replay
+
+- ~~**REV4-01.** The draft summarized 60 orientations as 60 addresses.~~ **Verified.** The corrected method and 62-word cell refer to recovery of the launch port across 60 orientations. Only twelve addresses occur.
+- ~~**REV4-02.** The checksum program aborted on the inherited system locale.~~ **Verified.** The documented `LC_ALL=C` invocation validated all 27 files.
+- The standalone release headline passed. The complete author replay with Python warnings as errors reproduced the raw receipt. All five producer tests passed. The Lean file compiled from the repository's Lean environment. The Choi distance bound uses the stated normalized pure-target inequality and a nine-dimensional input amplification. The Lean file checks accumulation and the decision threshold given that bound. The channel characterization uses the paper-and-pencil argument in the method note. [Replay instructions](README.md) · [Lean statement](../../row_04/independent_release/ReleaseBound.lean)
+
+The historical science material is ready for local inspection on these hashes. A full-credit filing remains on HOLD for A6 and D3/G1.

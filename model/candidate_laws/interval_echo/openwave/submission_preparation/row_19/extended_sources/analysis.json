@@ -1,0 +1,3150 @@
+{
+ "native": {
+  "retention": {
+   "redraw": {
+    "quiet_pair_retention": [
+     0.0,
+     0.059281076083909
+    ],
+    "native_retention": [
+     0.0,
+     2.5970281077980495e-05
+    ]
+   },
+   "single": {
+    "quiet_pair_retention": [
+     0.6799212468512293,
+     0.8297100958680851
+    ],
+    "native_retention": [
+     0.7470966399838078,
+     0.7533361652443697
+    ]
+   },
+   "double": {
+    "quiet_pair_retention": [
+     0.9292165765437391,
+     1.0
+    ],
+    "native_retention": [
+     0.999974029718922,
+     1.0
+    ]
+   }
+  },
+  "stopped": {
+   "redraw": [
+    {
+     "paid": 42244,
+     "enrolled": 65536,
+     "observed": [
+      0.6347964141417973,
+      0.6543080564023576
+     ],
+     "predicted_from_contact": [
+      0.6376352454067543,
+      0.6479543408600037
+     ],
+     "predicted_from_quiet_pair": [
+      0.6371407587383667,
+      0.6479543408600037
+     ],
+     "energy_per_start": 5.478912353515625,
+     "energy_interval": [
+      5.391069677229032,
+      5.566212741762802
+     ]
+    },
+    {
+     "paid": 27636,
+     "enrolled": 65536,
+     "observed": [
+      0.41164812089109,
+      0.4317790485548058
+     ],
+     "predicted_from_contact": [
+      0.41465151435330505,
+      0.42459229125190673
+     ],
+     "predicted_from_quiet_pair": [
+      0.41367680904201815,
+      0.42459229125190673
+     ],
+     "energy_per_start": 3.5826416015625,
+     "energy_interval": [
+      3.4940828538217508,
+      3.671708537381821
+     ]
+    },
+    {
+     "paid": 334,
+     "enrolled": 65536,
+     "observed": [
+      0.003778779778441789,
+      0.006688009169509928
+     ],
+     "predicted_from_contact": [
+      0.004185718017184833,
+      0.005281995931740091
+     ],
+     "predicted_from_quiet_pair": [
+      0.004185677853971978,
+      0.005281995931740091
+     ],
+     "energy_per_start": 0.0433502197265625,
+     "energy_interval": [
+      0.03190820050304341,
+      0.057258650347444665
+     ]
+    },
+    {
+     "paid": 22687,
+     "enrolled": 65536,
+     "observed": [
+      0.3365217616391695,
+      0.3559157470402624
+     ],
+     "predicted_from_contact": [
+      0.340100244693558,
+      0.35051588733342215
+     ],
+     "predicted_from_quiet_pair": [
+      0.33900323633814783,
+      0.35051588733342215
+     ],
+     "energy_per_start": 2.9412078857421875,
+     "energy_interval": [
+      2.856375072433848,
+      3.0269042205011885
+     ]
+    },
+    {
+     "paid": 440,
+     "enrolled": 65536,
+     "observed": [
+      0.0051831188262408045,
+      0.008517697694267527
+     ],
+     "predicted_from_contact": [
+      0.00551267200518872,
+      0.006949848219637395
+     ],
+     "predicted_from_quiet_pair": [
+      0.005512632707641929,
+      0.006949848219637395
+     ],
+     "energy_per_start": 0.0569000244140625,
+     "energy_interval": [
+      0.04363812587853249,
+      0.07262140502606139
+     ]
+    },
+    {
+     "paid": 304,
+     "enrolled": 65536,
+     "observed": [
+      0.003387365112244554,
+      0.006164125387592652
+     ],
+     "predicted_from_contact": [
+      0.004254653198839937,
+      0.0052691659874488225
+     ],
+     "predicted_from_quiet_pair": [
+      0.004254605092229768,
+      0.0052691659874488225
+     ],
+     "energy_per_start": 0.0392913818359375,
+     "energy_interval": [
+      0.028462457080377476,
+      0.05258867927549184
+     ]
+    }
+   ],
+   "single": [
+    {
+     "paid": 41684,
+     "enrolled": 65536,
+     "observed": [
+      0.6262029373275937,
+      0.6458164230800236
+     ],
+     "predicted_from_contact": [
+      0.6277202191056716,
+      0.6383796165326666
+     ],
+     "predicted_from_quiet_pair": [
+      0.6256554982364173,
+      0.6397875403480984
+     ],
+     "energy_per_start": 5.4031982421875,
+     "energy_interval": [
+      5.315027560938165,
+      5.490868578576518
+     ]
+    },
+    {
+     "paid": 25926,
+     "enrolled": 65536,
+     "observed": [
+      0.3856616790711507,
+      0.4055948862516837
+     ],
+     "predicted_from_contact": [
+      0.3907073062303275,
+      0.40091619032864795
+     ],
+     "predicted_from_quiet_pair": [
+      0.3841568147222117,
+      0.40508580259731997
+     ],
+     "energy_per_start": 3.3616943359375,
+     "energy_interval": [
+      3.2741713926450045,
+      3.4498478651340574
+     ]
+    },
+    {
+     "paid": 317,
+     "enrolled": 65536,
+     "observed": [
+      0.0035565908491538116,
+      0.006391529551305028
+     ],
+     "predicted_from_contact": [
+      0.004183863612426071,
+      0.0052792749585333296
+     ],
+     "predicted_from_quiet_pair": [
+      0.004182821277986306,
+      0.005280016967238414
+     ],
+     "energy_per_start": 0.041290283203125,
+     "energy_interval": [
+      0.030142913032470724,
+      0.05490510146529892
+     ]
+    },
+    {
+     "paid": 20760,
+     "enrolled": 65536,
+     "observed": [
+      0.30734087214320244,
+      0.3263055521467308
+     ],
+     "predicted_from_contact": [
+      0.3119665236615289,
+      0.32248430620169943
+     ],
+     "predicted_from_quiet_pair": [
+      0.30390668157191636,
+      0.32757931064273194
+     ],
+     "energy_per_start": 2.692474365234375,
+     "energy_interval": [
+      2.6096760634228287,
+      2.7762739780712846
+     ]
+    },
+    {
+     "paid": 376,
+     "enrolled": 65536,
+     "observed": [
+      0.004331622140254728,
+      0.007416578022171844
+     ],
+     "predicted_from_contact": [
+      0.005510859160878918,
+      0.006947204637695223
+     ],
+     "predicted_from_quiet_pair": [
+      0.005509841186600333,
+      0.006947925063557261
+     ],
+     "energy_per_start": 0.0489349365234375,
+     "energy_interval": [
+      0.03670123585336988,
+      0.06363225287057891
+     ]
+    },
+    {
+     "paid": 279,
+     "enrolled": 65536,
+     "observed": [
+      0.0030637501144886573,
+      0.00572498762801372
+     ],
+     "predicted_from_contact": [
+      0.004252431899335759,
+      0.005265978956030641
+     ],
+     "predicted_from_quiet_pair": [
+      0.004251183185833698,
+      0.005266848146585046
+     ],
+     "energy_per_start": 0.0359649658203125,
+     "energy_interval": [
+      0.0256603056032825,
+      0.04873956060237907
+     ]
+    }
+   ],
+   "double": [
+    {
+     "paid": 40384,
+     "enrolled": 65536,
+     "observed": [
+      0.6062665919604437,
+      0.6260909056418674
+     ],
+     "predicted_from_contact": [
+      0.6087139884892052,
+      0.6200633194214904
+     ],
+     "predicted_from_quiet_pair": [
+      0.6087139884892052,
+      0.6322954640737969
+     ],
+     "energy_per_start": 5.237396240234375,
+     "energy_interval": [
+      5.148487245934783,
+      5.325896738753273
+     ]
+    },
+    {
+     "paid": 21111,
+     "enrolled": 65536,
+     "observed": [
+      0.3126529554726889,
+      0.33170217179007777
+     ],
+     "predicted_from_contact": [
+      0.3147246613351196,
+      0.32596860723020255
+     ],
+     "predicted_from_quiet_pair": [
+      0.3147246613351196,
+      0.37885425127446876
+     ],
+     "energy_per_start": 2.7364959716796875,
+     "energy_interval": [
+      2.653324988028311,
+      2.8206438799386073
+     ]
+    },
+    {
+     "paid": 311,
+     "enrolled": 65536,
+     "observed": [
+      0.0034784103910638696,
+      0.0062866501722210425
+     ],
+     "predicted_from_contact": [
+      0.0040772024191319855,
+      0.005121159659328107
+     ],
+     "predicted_from_quiet_pair": [
+      0.0040772024191319855,
+      0.005271005694484853
+     ],
+     "energy_per_start": 0.0403289794921875,
+     "energy_interval": [
+      0.02933508780959368,
+      0.05379076366192563
+     ]
+    },
+    {
+     "paid": 14563,
+     "enrolled": 65536,
+     "observed": [
+      0.2138168412375778,
+      0.23076453320077558
+     ],
+     "predicted_from_contact": [
+      0.2154062611897806,
+      0.2255810493582792
+     ],
+     "predicted_from_quiet_pair": [
+      0.2154062611897806,
+      0.2947486511067434
+     ],
+     "energy_per_start": 1.8890380859375,
+     "energy_interval": [
+      1.815559005957988,
+      1.9639635463454443
+     ]
+    },
+    {
+     "paid": 367,
+     "enrolled": 65536,
+     "observed": [
+      0.004212720299511656,
+      0.0072608922836514015
+     ],
+     "predicted_from_contact": [
+      0.005408065703082661,
+      0.006796319278570333
+     ],
+     "predicted_from_quiet_pair": [
+      0.005408065703082661,
+      0.00693919077699242
+     ],
+     "energy_per_start": 0.04766845703125,
+     "energy_interval": [
+      0.03561342770483103,
+      0.06218773547783015
+     ]
+    },
+    {
+     "paid": 309,
+     "enrolled": 65536,
+     "observed": [
+      0.0034523790621440397,
+      0.006251661511580492
+     ],
+     "predicted_from_contact": [
+      0.004123830669706284,
+      0.005079113395740357
+     ],
+     "predicted_from_quiet_pair": [
+      0.004123830669706284,
+      0.005256287758570767
+     ],
+     "energy_per_start": 0.0401611328125,
+     "energy_interval": [
+      0.02918739181016945,
+      0.05360286217362449
+     ]
+    }
+   ]
+  },
+  "aggregate_energy": {
+   "redraw": [
+    11.845536386946584,
+    12.447294234294809
+   ],
+   "single": [
+    11.291379471495121,
+    11.884267336720116
+   ],
+   "double": [
+    9.711507147245676,
+    10.280085526350705
+   ]
+  },
+  "joined": {
+   "paid": 6508,
+   "enrolled": 16384,
+   "observed": [
+    0.37738955485925424,
+    0.41727170856514045
+   ],
+   "predicted_from_contact": [
+    0.3907073062303275,
+    0.40091619032864795
+   ],
+   "predicted_from_quiet_pair": [
+    0.3841568147222117,
+    0.40508580259731997
+   ],
+   "energy_per_start": 3.37255859375,
+   "energy_interval": [
+    3.198136343424558,
+    3.5494781528712998
+   ]
+  },
+  "fresh_aperture": {
+   "first_lower": 0.8488958944818868,
+   "second_upper": 0.34658576828606474,
+   "lower_paid_cells": 1.203799430599704,
+   "lower_energy": 10.232295160097484
+  },
+  "trials_in_pair": 2097152
+ },
+ "astronomy": {
+  "held_counts": {
+   "fresh": 70,
+   "same_scale_fixed": 74,
+   "measured_lifetime": 72,
+   "calibrated_lifetime": 66,
+   "calibrated_fixed": 64
+  },
+  "finite_integer_certificates": {
+   "A1795": {
+    "centre_distance_upper_kpc": 16,
+    "cases": {
+     "fresh_smooth": {
+      "enclosed_lower_msun": 1897193447695960,
+      "lens_upper_msun": 1518000000000000,
+      "kernel_extent_kpc": 10,
+      "ratio_lower_1e4": 12497
+     },
+     "fresh_clumping169": {
+      "enclosed_lower_msun": 1383572729906412,
+      "lens_upper_msun": 1518000000000000,
+      "kernel_extent_kpc": 10,
+      "ratio_lower_1e4": 9114
+     },
+     "renewed_smooth": {
+      "enclosed_lower_msun": 1594820953659186,
+      "lens_upper_msun": 1518000000000000,
+      "kernel_extent_kpc": 10,
+      "ratio_lower_1e4": 10506
+     },
+     "renewed_clumping169": {
+      "enclosed_lower_msun": 1170232092532845,
+      "lens_upper_msun": 1518000000000000,
+      "kernel_extent_kpc": 10,
+      "ratio_lower_1e4": 7709
+     },
+     "fixed_smooth": {
+      "enclosed_lower_msun": 813174177022696,
+      "lens_upper_msun": 1518000000000000,
+      "kernel_extent_kpc": 80,
+      "ratio_lower_1e4": 5356
+     },
+     "fixed_clumping169": {
+      "enclosed_lower_msun": 608086525229891,
+      "lens_upper_msun": 1518000000000000,
+      "kernel_extent_kpc": 80,
+      "ratio_lower_1e4": 4005
+     }
+    }
+   },
+   "A2029": {
+    "centre_distance_upper_kpc": 4,
+    "cases": {
+     "fresh_smooth": {
+      "enclosed_lower_msun": 2849043411116584,
+      "lens_upper_msun": 1606000000000000,
+      "kernel_extent_kpc": 80,
+      "ratio_lower_1e4": 17739
+     },
+     "fresh_clumping169": {
+      "enclosed_lower_msun": 2059039804211063,
+      "lens_upper_msun": 1606000000000000,
+      "kernel_extent_kpc": 80,
+      "ratio_lower_1e4": 12820
+     },
+     "renewed_smooth": {
+      "enclosed_lower_msun": 2441537729382931,
+      "lens_upper_msun": 1606000000000000,
+      "kernel_extent_kpc": 80,
+      "ratio_lower_1e4": 15202
+     },
+     "renewed_clumping169": {
+      "enclosed_lower_msun": 1776843063166590,
+      "lens_upper_msun": 1606000000000000,
+      "kernel_extent_kpc": 80,
+      "ratio_lower_1e4": 11063
+     },
+     "fixed_smooth": {
+      "enclosed_lower_msun": 1369873108817086,
+      "lens_upper_msun": 1606000000000000,
+      "kernel_extent_kpc": 80,
+      "ratio_lower_1e4": 8529
+     },
+     "fixed_clumping169": {
+      "enclosed_lower_msun": 1024930175780054,
+      "lens_upper_msun": 1606000000000000,
+      "kernel_extent_kpc": 80,
+      "ratio_lower_1e4": 6381
+     }
+    }
+   },
+   "A2142": {
+    "centre_distance_upper_kpc": 31,
+    "cases": {
+     "fresh_smooth": {
+      "enclosed_lower_msun": 3529197336006046,
+      "lens_upper_msun": 1705000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 20699
+     },
+     "fresh_clumping169": {
+      "enclosed_lower_msun": 2551654628280366,
+      "lens_upper_msun": 1705000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 14965
+     },
+     "renewed_smooth": {
+      "enclosed_lower_msun": 3012158578998769,
+      "lens_upper_msun": 1705000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 17666
+     },
+     "renewed_clumping169": {
+      "enclosed_lower_msun": 2194268740574642,
+      "lens_upper_msun": 1705000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 12869
+     },
+     "fixed_smooth": {
+      "enclosed_lower_msun": 1634685672578275,
+      "lens_upper_msun": 1705000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 9587
+     },
+     "fixed_clumping169": {
+      "enclosed_lower_msun": 1227183610000807,
+      "lens_upper_msun": 1705000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 7197
+     }
+    }
+   },
+   "A85": {
+    "centre_distance_upper_kpc": 4,
+    "cases": {
+     "fresh_smooth": {
+      "enclosed_lower_msun": 1781491159792999,
+      "lens_upper_msun": 1320000000000000,
+      "kernel_extent_kpc": 40,
+      "ratio_lower_1e4": 13496
+     },
+     "fresh_clumping169": {
+      "enclosed_lower_msun": 1280697546343043,
+      "lens_upper_msun": 1320000000000000,
+      "kernel_extent_kpc": 40,
+      "ratio_lower_1e4": 9702
+     },
+     "renewed_smooth": {
+      "enclosed_lower_msun": 1528192231155927,
+      "lens_upper_msun": 1320000000000000,
+      "kernel_extent_kpc": 40,
+      "ratio_lower_1e4": 11577
+     },
+     "renewed_clumping169": {
+      "enclosed_lower_msun": 1107015709689180,
+      "lens_upper_msun": 1320000000000000,
+      "kernel_extent_kpc": 40,
+      "ratio_lower_1e4": 8386
+     },
+     "fixed_smooth": {
+      "enclosed_lower_msun": 850911028036284,
+      "lens_upper_msun": 1320000000000000,
+      "kernel_extent_kpc": 40,
+      "ratio_lower_1e4": 6446
+     },
+     "fixed_clumping169": {
+      "enclosed_lower_msun": 635514728489970,
+      "lens_upper_msun": 1320000000000000,
+      "kernel_extent_kpc": 40,
+      "ratio_lower_1e4": 4814
+     }
+    }
+   },
+   "ZW1215": {
+    "centre_distance_upper_kpc": 3,
+    "cases": {
+     "fresh_smooth": {
+      "enclosed_lower_msun": 2006772526425945,
+      "lens_upper_msun": 1298000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 15460
+     },
+     "fresh_clumping169": {
+      "enclosed_lower_msun": 1460347454747054,
+      "lens_upper_msun": 1298000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 11250
+     },
+     "renewed_smooth": {
+      "enclosed_lower_msun": 1699353050613585,
+      "lens_upper_msun": 1298000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 13092
+     },
+     "renewed_clumping169": {
+      "enclosed_lower_msun": 1245239496799726,
+      "lens_upper_msun": 1298000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 9593
+     },
+     "fixed_smooth": {
+      "enclosed_lower_msun": 890070142045260,
+      "lens_upper_msun": 1298000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 6857
+     },
+     "fixed_clumping169": {
+      "enclosed_lower_msun": 669993842304968,
+      "lens_upper_msun": 1298000000000000,
+      "kernel_extent_kpc": 20,
+      "ratio_lower_1e4": 5161
+     }
+    }
+   }
+  },
+  "apertures": {
+   "A1795": {
+    "centre_separation_kpc": 14.9899741057655,
+    "measured_shells": 65,
+    "cases": {
+     "nominal": {
+      "radius_lower_kpc": 1450.0,
+      "radius_upper_kpc": 1450.0,
+      "lens_mass_upper_msun": 919999999999999.9,
+      "fresh": {
+       "additional_msun": 3076423493194710.5,
+       "gas_msun": 75090466380508.77,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 3151513959575219.5,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 61,
+       "ratio_to_lens_upper": 3.4255586517121954,
+       "maximum_uniform_hot_efficiency": 0.2276284315812518,
+       "minimum_clumping": 7.4087134048039385,
+       "ratio_with_clumping_169": 2.5050416641498736
+      },
+      "renewed": {
+       "additional_msun": 2607638615724804.5,
+       "gas_msun": 75090466380508.77,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2682729082105313.5,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 61,
+       "ratio_to_lens_upper": 2.916009871853602,
+       "maximum_uniform_hot_efficiency": 0.2796051896366407,
+       "minimum_clumping": 5.975435023706546,
+       "ratio_with_clumping_169": 2.1460319728952633
+      },
+      "fixed": {
+       "additional_msun": 1372382960505753.2,
+       "gas_msun": 75090466380508.77,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 1447473426886262.0,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 61,
+       "ratio_to_lens_upper": 1.573340681398111,
+       "maximum_uniform_hot_efficiency": 0.5973648102517473,
+       "minimum_clumping": 2.3229355755168277,
+       "ratio_with_clumping_169": 1.187738930895147
+      }
+     },
+     "two_errors": {
+      "radius_lower_kpc": 1230.0,
+      "radius_upper_kpc": 1670.0,
+      "lens_mass_upper_msun": 1380000000000000.0,
+      "fresh": {
+       "additional_msun": 2355949614505871.0,
+       "gas_msun": 59975378473102.484,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2415924992978973.5,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 59,
+       "ratio_to_lens_upper": 1.750670284767372,
+       "maximum_uniform_hot_efficiency": 0.4945478976223967,
+       "minimum_clumping": 2.485927166756908,
+       "ratio_with_clumping_169": 1.2712405218251772
+      },
+      "renewed": {
+       "additional_msun": 2009621524529343.8,
+       "gas_msun": 59975378473102.484,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2069596903002446.2,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 59,
+       "ratio_to_lens_upper": 1.4997079007264102,
+       "maximum_uniform_hot_efficiency": 0.605342938528338,
+       "minimum_clumping": 1.9692402124720045,
+       "ratio_with_clumping_169": 1.0968302932314489
+      },
+      "fixed": {
+       "additional_msun": 1082450379515778.4,
+       "gas_msun": 59975378473102.484,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 1142425757988880.8,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 59,
+       "ratio_to_lens_upper": 0.8278447521658556,
+       "maximum_uniform_hot_efficiency": 1,
+       "minimum_clumping": 1.0,
+       "ratio_with_clumping_169": 0.6232418948655073
+      }
+     },
+     "widened": {
+      "radius_lower_kpc": 1230.0,
+      "radius_upper_kpc": 1670.0,
+      "lens_mass_upper_msun": 1518000000000000.0,
+      "fresh": {
+       "additional_msun": 1897293841346811.8,
+       "gas_msun": 47980302778481.99,
+       "background_allowance_msun": 19509135393555.04,
+       "total_lower_msun": 1925765008731738.8,
+       "kernel_extent_kpc": 10.0,
+       "protected_shells": 59,
+       "ratio_to_lens_upper": 1.268619900350289,
+       "maximum_uniform_hot_efficiency": 0.7469023027879302,
+       "minimum_clumping": 1.4852675120415735,
+       "ratio_with_clumping_169": 0.9243631356944289
+      },
+      "renewed": {
+       "additional_msun": 1594319831832080.5,
+       "gas_msun": 47980302778481.99,
+       "background_allowance_msun": 19509135393555.04,
+       "total_lower_msun": 1622790999217007.5,
+       "kernel_extent_kpc": 10.0,
+       "protected_shells": 59,
+       "ratio_to_lens_upper": 1.0690322787990827,
+       "maximum_uniform_hot_efficiency": 0.9225959836694528,
+       "minimum_clumping": 1.1206867926487711,
+       "ratio_with_clumping_169": 0.7838466916167538
+      },
+      "fixed": {
+       "additional_msun": 796729390991262.5,
+       "gas_msun": 47980302778481.99,
+       "background_allowance_msun": 19509135393555.04,
+       "total_lower_msun": 825200558376189.5,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 58,
+       "ratio_to_lens_upper": 0.5436103810119826,
+       "maximum_uniform_hot_efficiency": 1,
+       "minimum_clumping": 1.0,
+       "ratio_with_clumping_169": 0.406394510141483
+      }
+     }
+    }
+   },
+   "A2029": {
+    "centre_separation_kpc": 3.149124772145455,
+    "measured_shells": 63,
+    "cases": {
+     "nominal": {
+      "radius_lower_kpc": 1520.0,
+      "radius_upper_kpc": 1520.0,
+      "lens_mass_upper_msun": 1080000000000000.1,
+      "fresh": {
+       "additional_msun": 4776428203327063.0,
+       "gas_msun": 122758868559906.48,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 4899187071886969.0,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 54,
+       "ratio_to_lens_upper": 4.536284325821267,
+       "maximum_uniform_hot_efficiency": 0.15638620359095512,
+       "minimum_clumping": 10.786357794142969,
+       "ratio_with_clumping_169": 3.293457173838586
+      },
+      "renewed": {
+       "additional_msun": 4075357985835742.5,
+       "gas_msun": 122758868559906.48,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 4198116854395649.0,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 54,
+       "ratio_to_lens_upper": 3.8871452355515266,
+       "maximum_uniform_hot_efficiency": 0.19214769041718682,
+       "minimum_clumping": 9.000114693651744,
+       "ratio_with_clumping_169": 2.8425069647379924
+      },
+      "fixed": {
+       "additional_msun": 2199968088991989.5,
+       "gas_msun": 122758868559906.48,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2322726957551896.0,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 54,
+       "ratio_to_lens_upper": 2.150673108844348,
+       "maximum_uniform_hot_efficiency": 0.4118743610524689,
+       "minimum_clumping": 4.043589633901574,
+       "ratio_with_clumping_169": 1.61832158239521
+      }
+     },
+     "two_errors": {
+      "radius_lower_kpc": 1320.0,
+      "radius_upper_kpc": 1660.0000000000002,
+      "lens_mass_upper_msun": 1460000000000000.2,
+      "fresh": {
+       "additional_msun": 3751304090875671.0,
+       "gas_msun": 100111478811602.17,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 3851415569687273.0,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 52,
+       "ratio_to_lens_upper": 2.637955869648817,
+       "maximum_uniform_hot_efficiency": 0.29329710493038874,
+       "minimum_clumping": 4.615637393014504,
+       "ratio_with_clumping_169": 1.9051123961893839
+      },
+      "renewed": {
+       "additional_msun": 3216966947410527.5,
+       "gas_msun": 100111478811602.17,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 3317078426222129.5,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 52,
+       "ratio_to_lens_upper": 2.2719715248096772,
+       "maximum_uniform_hot_efficiency": 0.35950603531091474,
+       "minimum_clumping": 3.7878477696548027,
+       "ratio_with_clumping_169": 1.6533191009000123
+      },
+      "fixed": {
+       "additional_msun": 1771868783793944.5,
+       "gas_msun": 100111478811602.17,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 1871980262605546.8,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 52,
+       "ratio_to_lens_upper": 1.2821782620585935,
+       "maximum_uniform_hot_efficiency": 0.74926022557338,
+       "minimum_clumping": 1.5761685468918334,
+       "ratio_with_clumping_169": 0.9623688087804009
+      }
+     },
+     "widened": {
+      "radius_lower_kpc": 1320.0,
+      "radius_upper_kpc": 1660.0000000000002,
+      "lens_mass_upper_msun": 1606000000000000.2,
+      "fresh": {
+       "additional_msun": 2833683974013488.0,
+       "gas_msun": 73349593647868.27,
+       "background_allowance_msun": 19160766278593.574,
+       "total_lower_msun": 2887872801382763.0,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 51,
+       "ratio_to_lens_upper": 1.7981773358547712,
+       "maximum_uniform_hot_efficiency": 0.4771455679219798,
+       "minimum_clumping": 2.5487976023126544,
+       "ratio_with_clumping_169": 1.2982887487400145
+      },
+      "renewed": {
+       "additional_msun": 2427345891859928.0,
+       "gas_msun": 73349593647868.27,
+       "background_allowance_msun": 19160766278593.574,
+       "total_lower_msun": 2481534719229203.0,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 51,
+       "ratio_to_lens_upper": 1.5451648314004998,
+       "maximum_uniform_hot_efficiency": 0.5829074212815613,
+       "minimum_clumping": 2.0407649292080823,
+       "ratio_with_clumping_169": 1.123539326862282
+      },
+      "fixed": {
+       "additional_msun": 1335493726773579.5,
+       "gas_msun": 73349593647868.27,
+       "background_allowance_msun": 19160766278593.574,
+       "total_lower_msun": 1389682554142854.2,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 51,
+       "ratio_to_lens_upper": 0.8653066962284272,
+       "maximum_uniform_hot_efficiency": 1,
+       "minimum_clumping": 1.0,
+       "ratio_with_clumping_169": 0.6471903277174804
+      }
+     }
+    }
+   },
+   "A2142": {
+    "centre_separation_kpc": 29.107049897041847,
+    "measured_shells": 65,
+    "cases": {
+     "nominal": {
+      "radius_lower_kpc": 1540.0,
+      "radius_upper_kpc": 1540.0,
+      "lens_mass_upper_msun": 1130000000000000.0,
+      "fresh": {
+       "additional_msun": 5448497100917711.0,
+       "gas_msun": 142278984862396.0,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 5590776085780107.0,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 57,
+       "ratio_to_lens_upper": 4.947589456442572,
+       "maximum_uniform_hot_efficiency": 0.1393121405999409,
+       "minimum_clumping": 12.0351435085562,
+       "ratio_with_clumping_169": 3.5827935821388777
+      },
+      "renewed": {
+       "additional_msun": 4646620659471253.0,
+       "gas_msun": 142278984862396.0,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 4788899644333649.0,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 57,
+       "ratio_to_lens_upper": 4.237964287020929,
+       "maximum_uniform_hot_efficiency": 0.1717916418274399,
+       "minimum_clumping": 10.110980198317748,
+       "ratio_with_clumping_169": 3.092565871426771
+      },
+      "fixed": {
+       "additional_msun": 2471837814513402.0,
+       "gas_msun": 142278984862396.0,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2614116799375798.0,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 57,
+       "ratio_to_lens_upper": 2.313377698562653,
+       "maximum_uniform_hot_efficiency": 0.37812701761868084,
+       "minimum_clumping": 4.6179929258531445,
+       "ratio_with_clumping_169": 1.7419193031432714
+      }
+     },
+     "two_errors": {
+      "radius_lower_kpc": 1360.0,
+      "radius_upper_kpc": 1680.0000000000002,
+      "lens_mass_upper_msun": 1550000000000000.0,
+      "fresh": {
+       "additional_msun": 4206430559122098.0,
+       "gas_msun": 113499743683902.17,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 4319930302806000.0,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 55,
+       "ratio_to_lens_upper": 2.7870518082619355,
+       "maximum_uniform_hot_efficiency": 0.2695797204069095,
+       "minimum_clumping": 4.894242642781968,
+       "ratio_with_clumping_169": 2.002753440192861
+      },
+      "renewed": {
+       "additional_msun": 3622087428949665.0,
+       "gas_msun": 113499743683902.17,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 3735587172633567.0,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 55,
+       "ratio_to_lens_upper": 2.410056240408753,
+       "maximum_uniform_hot_efficiency": 0.33051708148559555,
+       "minimum_clumping": 4.07392488466788,
+       "ratio_with_clumping_169": 1.7463048776129213
+      },
+      "fixed": {
+       "additional_msun": 2017792695882449.8,
+       "gas_msun": 113499743683902.17,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2131292439566352.0,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 55,
+       "ratio_to_lens_upper": 1.3750273803653883,
+       "maximum_uniform_hot_efficiency": 0.6904827197940904,
+       "minimum_clumping": 1.7866300336234437,
+       "ratio_with_clumping_169": 1.0312274169125049
+      }
+     },
+     "widened": {
+      "radius_lower_kpc": 1360.0,
+      "radius_upper_kpc": 1680.0000000000002,
+      "lens_mass_upper_msun": 1705000000000000.0,
+      "fresh": {
+       "additional_msun": 3506427830990840.0,
+       "gas_msun": 90799794947121.75,
+       "background_allowance_msun": 19861701676301.71,
+       "total_lower_msun": 3577365924261660.5,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 55,
+       "ratio_to_lens_upper": 2.098161832411531,
+       "maximum_uniform_hot_efficiency": 0.39649931691383244,
+       "minimum_clumping": 3.2390713511593057,
+       "ratio_with_clumping_169": 1.5154411750075472
+      },
+      "renewed": {
+       "additional_msun": 2990526489001303.0,
+       "gas_msun": 90799794947121.75,
+       "background_allowance_msun": 19861701676301.71,
+       "total_lower_msun": 3061464582272123.5,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 55,
+       "ratio_to_lens_upper": 1.7955804001596032,
+       "maximum_uniform_hot_efficiency": 0.4873782573849894,
+       "minimum_clumping": 2.6023824542237395,
+       "ratio_with_clumping_169": 1.3068536049679185
+      },
+      "fixed": {
+       "additional_msun": 1586943703832770.5,
+       "gas_msun": 90799794947121.75,
+       "background_allowance_msun": 19861701676301.71,
+       "total_lower_msun": 1657881797103590.5,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 55,
+       "ratio_to_lens_upper": 0.9723646903833375,
+       "maximum_uniform_hot_efficiency": 1,
+       "minimum_clumping": 1.0,
+       "ratio_with_clumping_169": 0.7297267334563473
+      }
+     }
+    }
+   },
+   "A85": {
+    "centre_separation_kpc": 2.946046928966734,
+    "measured_shells": 69,
+    "cases": {
+     "nominal": {
+      "radius_lower_kpc": 1350.0,
+      "radius_upper_kpc": 1350.0,
+      "lens_mass_upper_msun": 740000000000000.0,
+      "fresh": {
+       "additional_msun": 3376509235394721.5,
+       "gas_msun": 91543411388158.05,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 3468052646782879.5,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 60,
+       "ratio_to_lens_upper": 4.686557630787675,
+       "maximum_uniform_hot_efficiency": 0.14983236152329482,
+       "minimum_clumping": 11.200892072744928,
+       "ratio_with_clumping_169": 3.3988000074460047
+      },
+      "renewed": {
+       "additional_msun": 2885930388715417.0,
+       "gas_msun": 91543411388158.05,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2977473800103575.0,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 60,
+       "ratio_to_lens_upper": 4.02361324338321,
+       "maximum_uniform_hot_efficiency": 0.18387774973234627,
+       "minimum_clumping": 9.410435561618142,
+       "ratio_with_clumping_169": 2.9400309176418924
+      },
+      "fixed": {
+       "additional_msun": 1568485557173134.0,
+       "gas_msun": 91543411388158.05,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 1660028968561292.0,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 60,
+       "ratio_to_lens_upper": 2.2432823899476917,
+       "maximum_uniform_hot_efficiency": 0.39189286172768334,
+       "minimum_clumping": 4.368760655892271,
+       "ratio_with_clumping_169": 1.6890954169888281
+      }
+     },
+     "two_errors": {
+      "radius_lower_kpc": 1070.0,
+      "radius_upper_kpc": 1630.0000000000002,
+      "lens_mass_upper_msun": 1200000000000000.0,
+      "fresh": {
+       "additional_msun": 2326675383340616.0,
+       "gas_msun": 63118619046698.445,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2389794002387314.5,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 57,
+       "ratio_to_lens_upper": 1.9914950019894289,
+       "maximum_uniform_hot_efficiency": 0.4092402219102951,
+       "minimum_clumping": 2.9482360843934856,
+       "ratio_with_clumping_169": 1.4317658939320195
+      },
+      "renewed": {
+       "additional_msun": 1997331401153906.0,
+       "gas_msun": 63118619046698.445,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2060450020200604.5,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 57,
+       "ratio_to_lens_upper": 1.7170416835005038,
+       "maximum_uniform_hot_efficiency": 0.5024488431736245,
+       "minimum_clumping": 2.3997242253526028,
+       "ratio_with_clumping_169": 1.2449793083328127
+      },
+      "fixed": {
+       "additional_msun": 1087351068140728.2,
+       "gas_msun": 63118619046698.445,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 1150469687187426.8,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 57,
+       "ratio_to_lens_upper": 0.9587247393228556,
+       "maximum_uniform_hot_efficiency": 1,
+       "minimum_clumping": 1.0,
+       "ratio_with_clumping_169": 0.7201778509432962
+      }
+     },
+     "widened": {
+      "radius_lower_kpc": 1070.0,
+      "radius_upper_kpc": 1630.0000000000002,
+      "lens_mass_upper_msun": 1320000000000000.0,
+      "fresh": {
+       "additional_msun": 1776944691916724.0,
+       "gas_msun": 46218298931364.555,
+       "background_allowance_msun": 18140590613008.055,
+       "total_lower_msun": 1805022400235080.5,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 56,
+       "ratio_to_lens_upper": 1.3674412122993034,
+       "maximum_uniform_hot_efficiency": 0.6665890373988077,
+       "minimum_clumping": 1.6427007307109576,
+       "ratio_with_clumping_169": 0.9820048352607471
+      },
+      "renewed": {
+       "additional_msun": 1524658772951495.2,
+       "gas_msun": 46218298931364.555,
+       "background_allowance_msun": 18140590613008.055,
+       "total_lower_msun": 1552736481269851.8,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 56,
+       "ratio_to_lens_upper": 1.1763155161135241,
+       "maximum_uniform_hot_efficiency": 0.8137917921994813,
+       "minimum_clumping": 1.3039252648068353,
+       "ratio_with_clumping_169": 0.8513349416330519
+      },
+      "fixed": {
+       "additional_msun": 835153337414110.6,
+       "gas_msun": 46218298931364.555,
+       "background_allowance_msun": 18140590613008.055,
+       "total_lower_msun": 863231045732467.1,
+       "kernel_extent_kpc": 40.0,
+       "protected_shells": 56,
+       "ratio_to_lens_upper": 0.6539629134336872,
+       "maximum_uniform_hot_efficiency": 1,
+       "minimum_clumping": 1.0,
+       "ratio_with_clumping_169": 0.48825213389163274
+      }
+     }
+    }
+   },
+   "ZW1215": {
+    "centre_separation_kpc": 2.8676925622728686,
+    "measured_shells": 61,
+    "cases": {
+     "nominal": {
+      "radius_lower_kpc": 1320.0,
+      "radius_upper_kpc": 1320.0,
+      "lens_mass_upper_msun": 700000000000000.0,
+      "fresh": {
+       "additional_msun": 3040536414447728.0,
+       "gas_msun": 74924789545551.28,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 3115461203993279.5,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 51,
+       "ratio_to_lens_upper": 4.4506588628475425,
+       "maximum_uniform_hot_efficiency": 0.16528281832142966,
+       "minimum_clumping": 10.686366823003686,
+       "ratio_with_clumping_169": 3.240831660543205
+      },
+      "renewed": {
+       "additional_msun": 2578182380803315.5,
+       "gas_msun": 74924789545551.28,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2653107170348867.0,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 51,
+       "ratio_to_lens_upper": 3.7901531004983813,
+       "maximum_uniform_hot_efficiency": 0.20388566029578215,
+       "minimum_clumping": 8.820527819132788,
+       "ratio_with_clumping_169": 2.7802496051906727
+      },
+      "fixed": {
+       "additional_msun": 1335629235695233.5,
+       "gas_msun": 74924789545551.28,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 1410554025240784.8,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 51,
+       "ratio_to_lens_upper": 2.0150771789154067,
+       "maximum_uniform_hot_efficiency": 0.45066311395930825,
+       "minimum_clumping": 3.669015501663677,
+       "ratio_with_clumping_169": 1.5229433694153238
+      }
+     },
+     "two_errors": {
+      "radius_lower_kpc": 1200.0000000000002,
+      "radius_upper_kpc": 1560.0,
+      "lens_mass_upper_msun": 1180000000000000.0,
+      "fresh": {
+       "additional_msun": 2439832807549741.5,
+       "gas_msun": 65545424474303.266,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2505378232024045.0,
+       "kernel_extent_kpc": 5.0,
+       "protected_shells": 50,
+       "ratio_to_lens_upper": 2.1232018915458006,
+       "maximum_uniform_hot_efficiency": 0.3892014770244714,
+       "minimum_clumping": 3.419350174368852,
+       "ratio_with_clumping_169": 1.5475587804439241
+      },
+      "renewed": {
+       "additional_msun": 2083399192230660.5,
+       "gas_msun": 65545424474303.266,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 2148944616704963.8,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 49,
+       "ratio_to_lens_upper": 1.8211395056821726,
+       "maximum_uniform_hot_efficiency": 0.476330976402096,
+       "minimum_clumping": 2.68469143333278,
+       "ratio_with_clumping_169": 1.3287685843616324
+      },
+      "fixed": {
+       "additional_msun": 1132959086394230.0,
+       "gas_msun": 65545424474303.266,
+       "background_allowance_msun": 0.0,
+       "total_lower_msun": 1198504510868533.2,
+       "kernel_extent_kpc": 80.0,
+       "protected_shells": 49,
+       "ratio_to_lens_upper": 1.0156817888716383,
+       "maximum_uniform_hot_efficiency": 0.9823416406215983,
+       "minimum_clumping": 1.0294435034470066,
+       "ratio_with_clumping_169": 0.7651513687071028
+      }
+     },
+     "widened": {
+      "radius_lower_kpc": 1200.0000000000002,
+      "radius_upper_kpc": 1560.0,
+      "lens_mass_upper_msun": 1298000000000000.2,
+      "fresh": {
+       "additional_msun": 2003721554574057.8,
+       "gas_msun": 48454634679418.336,
+       "background_allowance_msun": 15902390154094.33,
+       "total_lower_msun": 2036273799099381.8,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 49,
+       "ratio_to_lens_upper": 1.568777965407844,
+       "maximum_uniform_hot_efficiency": 0.5763299424070283,
+       "minimum_clumping": 2.0896200117052235,
+       "ratio_with_clumping_169": 1.1404946703865289
+      },
+      "renewed": {
+       "additional_msun": 1696253152465862.5,
+       "gas_msun": 48454634679418.336,
+       "background_allowance_msun": 15902390154094.33,
+       "total_lower_msun": 1728805396991186.5,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 49,
+       "ratio_to_lens_upper": 1.331899381349142,
+       "maximum_uniform_hot_efficiency": 0.7082327532989439,
+       "minimum_clumping": 1.6207407758947157,
+       "ratio_with_clumping_169": 0.975152969403173
+      },
+      "fixed": {
+       "additional_msun": 870620946047023.1,
+       "gas_msun": 48454634679418.336,
+       "background_allowance_msun": 15902390154094.33,
+       "total_lower_msun": 903173190572347.1,
+       "kernel_extent_kpc": 20.0,
+       "protected_shells": 49,
+       "ratio_to_lens_upper": 0.6958190990541964,
+       "maximum_uniform_hot_efficiency": 1,
+       "minimum_clumping": 1.0,
+       "ratio_with_clumping_169": 0.5236342513194786
+      }
+     }
+    }
+   }
+  },
+  "all_lifetimes_orbit_enclosures": {
+   "galaxies": {
+    "DDO154": {
+     "any_lifetime_below_2errors_kpc": [
+      0.99,
+      1.48,
+      1.97,
+      2.47,
+      2.96,
+      3.46,
+      3.95,
+      4.44,
+      4.94,
+      5.43,
+      5.92
+     ],
+     "any_lifetime_above_2errors_kpc": [],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       295695,
+       342583
+      ],
+      [
+       424595,
+       537644
+      ],
+      [
+       504949,
+       706405
+      ],
+      [
+       522885,
+       804153
+      ],
+      [
+       535613,
+       871115
+      ],
+      [
+       553922,
+       925796
+      ],
+      [
+       541041,
+       933071
+      ],
+      [
+       505838,
+       906506
+      ],
+      [
+       469778,
+       871043
+      ],
+      [
+       433880,
+       830218
+      ],
+      [
+       401176,
+       789312
+      ]
+     ]
+    },
+    "IC2574": {
+     "any_lifetime_below_2errors_kpc": [],
+     "any_lifetime_above_2errors_kpc": [
+      0.85,
+      2.28,
+      2.55,
+      2.84,
+      3.41,
+      3.7,
+      4.84,
+      5.12,
+      5.41,
+      5.68,
+      5.97,
+      6.26,
+      6.54,
+      6.83,
+      7.1,
+      7.39,
+      7.68,
+      7.96
+     ],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       219315,
+       236514
+      ],
+      [
+       1112433,
+       1321977
+      ],
+      [
+       1304417,
+       1574259
+      ],
+      [
+       1498068,
+       1848751
+      ],
+      [
+       1867807,
+       2409682
+      ],
+      [
+       2032839,
+       2689814
+      ],
+      [
+       2867608,
+       4088777
+      ],
+      [
+       3090699,
+       4466441
+      ],
+      [
+       3286553,
+       4835034
+      ],
+      [
+       3482444,
+       5194281
+      ],
+      [
+       3666125,
+       5567877
+      ],
+      [
+       3852418,
+       5951290
+      ],
+      [
+       4021442,
+       6313558
+      ],
+      [
+       4142635,
+       6643047
+      ],
+      [
+       4255036,
+       6947807
+      ],
+      [
+       4354800,
+       7262810
+      ],
+      [
+       4465672,
+       7589967
+      ],
+      [
+       4548659,
+       7877735
+      ],
+      [
+       4561875,
+       8618162
+      ],
+      [
+       4539256,
+       8708494
+      ],
+      [
+       4535074,
+       8791946
+      ],
+      [
+       4482704,
+       8803660
+      ]
+     ]
+    },
+    "NGC7793": {
+     "any_lifetime_below_2errors_kpc": [
+      1.22,
+      1.4,
+      1.57,
+      1.75,
+      1.92,
+      2.1,
+      2.45,
+      2.62,
+      2.79,
+      3.68,
+      3.85,
+      4.03,
+      4.2,
+      4.38
+     ],
+     "any_lifetime_above_2errors_kpc": [],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       2412836,
+       2412942
+      ],
+      [
+       2759818,
+       2760059
+      ],
+      [
+       3076530,
+       3077130
+      ],
+      [
+       3460863,
+       3462485
+      ],
+      [
+       3897413,
+       3900951
+      ],
+      [
+       4397061,
+       4404513
+      ],
+      [
+       5011228,
+       5024244
+      ],
+      [
+       5674921,
+       5697131
+      ],
+      [
+       6250752,
+       6284122
+      ],
+      [
+       6557240,
+       6606998
+      ],
+      [
+       6774212,
+       6842225
+      ],
+      [
+       7085851,
+       7176092
+      ],
+      [
+       7428238,
+       7548385
+      ],
+      [
+       7733944,
+       7893563
+      ],
+      [
+       7927019,
+       8123696
+      ],
+      [
+       8111703,
+       8356072
+      ],
+      [
+       8289121,
+       8582459
+      ],
+      [
+       8369008,
+       8717579
+      ],
+      [
+       8443261,
+       8859896
+      ],
+      [
+       8474369,
+       8959183
+      ],
+      [
+       8499644,
+       9066190
+      ],
+      [
+       8562925,
+       9322726
+      ],
+      [
+       8627442,
+       9719590
+      ],
+      [
+       7925315,
+       10103050
+      ],
+      [
+       7495676,
+       9961139
+      ],
+      [
+       7065934,
+       9749338
+      ]
+     ]
+    },
+    "NGC2403": {
+     "any_lifetime_below_2errors_kpc": [
+      0.26,
+      0.36,
+      0.46,
+      0.56,
+      0.66,
+      0.76,
+      0.86,
+      0.96,
+      1.06,
+      1.16,
+      1.27,
+      1.36,
+      1.47,
+      1.57,
+      1.67,
+      1.77,
+      1.87,
+      1.97,
+      2.08,
+      2.18,
+      2.28,
+      2.37,
+      2.47,
+      2.57,
+      2.68,
+      2.78,
+      2.88,
+      2.98,
+      3.08,
+      3.19,
+      3.29,
+      3.39,
+      3.49,
+      3.59,
+      3.69,
+      3.79,
+      3.9,
+      3.99,
+      4.47,
+      4.97,
+      5.47,
+      5.96,
+      6.46,
+      6.96,
+      7.45,
+      7.95,
+      8.45,
+      8.94,
+      9.44,
+      9.94,
+      10.43,
+      10.93,
+      11.43,
+      11.92,
+      12.42,
+      12.92,
+      13.42,
+      13.91,
+      14.41,
+      14.91,
+      15.4,
+      15.9,
+      16.4,
+      16.89,
+      17.39,
+      17.89,
+      18.38,
+      18.88,
+      19.38,
+      19.87,
+      20.37,
+      20.87
+     ],
+     "any_lifetime_above_2errors_kpc": [],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       643649,
+       643654
+      ],
+      [
+       1144247,
+       1144256
+      ],
+      [
+       1672734,
+       1672748
+      ],
+      [
+       2130945,
+       2130966
+      ],
+      [
+       2417119,
+       2417147
+      ],
+      [
+       2686596,
+       2686635
+      ],
+      [
+       2877291,
+       2877345
+      ],
+      [
+       3085357,
+       3085433
+      ],
+      [
+       3317658,
+       3317772
+      ],
+      [
+       3569244,
+       3569424
+      ],
+      [
+       3869377,
+       3869700
+      ],
+      [
+       4193348,
+       4193835
+      ],
+      [
+       4523738,
+       4524629
+      ],
+      [
+       4866368,
+       4867796
+      ],
+      [
+       5258208,
+       5260447
+      ],
+      [
+       5633339,
+       5636749
+      ],
+      [
+       5968813,
+       5973841
+      ],
+      [
+       6300530,
+       6307704
+      ],
+      [
+       6669490,
+       6680055
+      ],
+      [
+       7028905,
+       7042947
+      ],
+      [
+       7223511,
+       7241779
+      ],
+      [
+       7281911,
+       7304187
+      ],
+      [
+       7350307,
+       7378429
+      ],
+      [
+       7437509,
+       7472407
+      ],
+      [
+       7520418,
+       7564844
+      ],
+      [
+       7606308,
+       7659648
+      ],
+      [
+       7698106,
+       7761500
+      ],
+      [
+       7809397,
+       7884038
+      ],
+      [
+       7953342,
+       8040455
+      ],
+      [
+       8115836,
+       8219680
+      ],
+      [
+       8307176,
+       8426166
+      ],
+      [
+       8513127,
+       8648667
+      ],
+      [
+       8710244,
+       8863832
+      ],
+      [
+       8871714,
+       9044954
+      ],
+      [
+       9066369,
+       9260986
+      ],
+      [
+       9219951,
+       9437780
+      ],
+      [
+       9350972,
+       9598912
+      ],
+      [
+       9449318,
+       9719656
+      ],
+      [
+       9909469,
+       10405991
+      ],
+      [
+       10242396,
+       11006204
+      ],
+      [
+       10441380,
+       11520565
+      ],
+      [
+       10495740,
+       11917349
+      ],
+      [
+       10494915,
+       12298502
+      ],
+      [
+       10527019,
+       12734755
+      ],
+      [
+       10544320,
+       13161522
+      ],
+      [
+       10537262,
+       13586793
+      ],
+      [
+       10506819,
+       13985063
+      ],
+      [
+       10406303,
+       14268300
+      ],
+      [
+       10215956,
+       14399094
+      ],
+      [
+       9961542,
+       14379188
+      ],
+      [
+       9747271,
+       14337681
+      ],
+      [
+       9521595,
+       14250968
+      ],
+      [
+       9288404,
+       14127005
+      ],
+      [
+       9047573,
+       13968862
+      ],
+      [
+       8831062,
+       13817249
+      ],
+      [
+       8614382,
+       13647836
+      ],
+      [
+       8367521,
+       13433004
+      ],
+      [
+       8117143,
+       13200597
+      ],
+      [
+       7890413,
+       12981544
+      ],
+      [
+       7677592,
+       12766549
+      ],
+      [
+       7469905,
+       12548022
+      ],
+      [
+       7260753,
+       12321174
+      ],
+      [
+       7055473,
+       12092046
+      ],
+      [
+       6842931,
+       11850677
+      ],
+      [
+       6645358,
+       11619789
+      ],
+      [
+       6447539,
+       11385006
+      ],
+      [
+       6262248,
+       11160236
+      ],
+      [
+       6080129,
+       10935731
+      ],
+      [
+       5936388,
+       10747610
+      ],
+      [
+       5832665,
+       10598588
+      ],
+      [
+       5731193,
+       10449953
+      ],
+      [
+       5636986,
+       10307653
+      ]
+     ]
+    },
+    "NGC3198": {
+     "any_lifetime_below_2errors_kpc": [
+      2.89,
+      3.21,
+      5.46,
+      5.78,
+      34.06,
+      36.12,
+      38.19,
+      40.1,
+      42.17,
+      44.08
+     ],
+     "any_lifetime_above_2errors_kpc": [],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       5214685,
+       5233220
+      ],
+      [
+       5806110,
+       5843042
+      ],
+      [
+       6261289,
+       6331631
+      ],
+      [
+       7187562,
+       7302608
+      ],
+      [
+       8448515,
+       8610916
+      ],
+      [
+       9738973,
+       9967226
+      ],
+      [
+       11081218,
+       11393287
+      ],
+      [
+       12278593,
+       12673506
+      ],
+      [
+       13471391,
+       13982451
+      ],
+      [
+       14601187,
+       15225622
+      ],
+      [
+       15660692,
+       16429078
+      ],
+      [
+       16675348,
+       17616360
+      ],
+      [
+       17633510,
+       18767733
+      ],
+      [
+       18533435,
+       19856877
+      ],
+      [
+       19080537,
+       20628921
+      ],
+      [
+       19342084,
+       21149480
+      ],
+      [
+       19834027,
+       22519158
+      ],
+      [
+       20166675,
+       23908196
+      ],
+      [
+       20608273,
+       25513156
+      ],
+      [
+       21033804,
+       27171691
+      ],
+      [
+       21285661,
+       28715143
+      ],
+      [
+       20897520,
+       30895518
+      ],
+      [
+       19383204,
+       31392355
+      ],
+      [
+       17576847,
+       30010745
+      ],
+      [
+       16312181,
+       28635071
+      ],
+      [
+       15066932,
+       27068751
+      ],
+      [
+       14042998,
+       25666121
+      ],
+      [
+       13196868,
+       24375163
+      ],
+      [
+       12505614,
+       23234765
+      ],
+      [
+       11813829,
+       22133708
+      ],
+      [
+       11114469,
+       21011843
+      ],
+      [
+       10615238,
+       20138625
+      ],
+      [
+       10217359,
+       19361301
+      ],
+      [
+       9855658,
+       18641671
+      ],
+      [
+       9556593,
+       18032315
+      ],
+      [
+       9336183,
+       17496204
+      ],
+      [
+       8929558,
+       16816124
+      ]
+     ]
+    },
+    "NGC6946": {
+     "any_lifetime_below_2errors_kpc": [
+      4.12,
+      4.4,
+      4.77
+     ],
+     "any_lifetime_above_2errors_kpc": [
+      0.19,
+      0.56,
+      3.37,
+      7.3,
+      7.58,
+      7.95,
+      8.33,
+      8.7,
+      9.08,
+      9.36,
+      9.73,
+      10.1,
+      10.48,
+      10.76,
+      11.13,
+      11.51,
+      11.88
+     ],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       38366813,
+       38366816
+      ],
+      [
+       21934879,
+       21934897
+      ],
+      [
+       17642426,
+       17642476
+      ],
+      [
+       16597420,
+       16597504
+      ],
+      [
+       16728405,
+       16728547
+      ],
+      [
+       17045165,
+       17045388
+      ],
+      [
+       18342628,
+       18343031
+      ],
+      [
+       20602657,
+       20603640
+      ],
+      [
+       21299555,
+       21301676
+      ],
+      [
+       22684550,
+       22690804
+      ],
+      [
+       23776804,
+       23792063
+      ],
+      [
+       24987936,
+       25022455
+      ],
+      [
+       26174836,
+       26231319
+      ],
+      [
+       27884814,
+       27988887
+      ],
+      [
+       29697340,
+       29873351
+      ],
+      [
+       31939064,
+       32204958
+      ],
+      [
+       32985801,
+       33365607
+      ],
+      [
+       33041138,
+       33519827
+      ],
+      [
+       33876752,
+       34533614
+      ],
+      [
+       34954148,
+       35817433
+      ],
+      [
+       35266283,
+       36387632
+      ],
+      [
+       35156000,
+       36479203
+      ],
+      [
+       34836992,
+       36471571
+      ],
+      [
+       34537410,
+       36532529
+      ],
+      [
+       34738825,
+       37104987
+      ],
+      [
+       34962466,
+       37737003
+      ],
+      [
+       35022524,
+       38095407
+      ],
+      [
+       34921257,
+       38424095
+      ],
+      [
+       34803013,
+       38762846
+      ],
+      [
+       34511362,
+       38973210
+      ],
+      [
+       34203899,
+       39030005
+      ],
+      [
+       33628834,
+       38941245
+      ],
+      [
+       33010409,
+       38795377
+      ],
+      [
+       32342680,
+       38534431
+      ],
+      [
+       31667323,
+       38232414
+      ],
+      [
+       31190685,
+       38001470
+      ],
+      [
+       30571799,
+       37687092
+      ],
+      [
+       29993501,
+       37398309
+      ],
+      [
+       29469623,
+       37132991
+      ],
+      [
+       28933212,
+       36836515
+      ],
+      [
+       28545781,
+       36616848
+      ],
+      [
+       27844354,
+       36133879
+      ],
+      [
+       27116365,
+       35602165
+      ],
+      [
+       26474952,
+       35149631
+      ],
+      [
+       26070458,
+       34872312
+      ],
+      [
+       24720522,
+       33682550
+      ],
+      [
+       24187054,
+       33302772
+      ],
+      [
+       23695201,
+       32947897
+      ],
+      [
+       23218992,
+       32598027
+      ],
+      [
+       22854512,
+       32324710
+      ],
+      [
+       22409909,
+       31988637
+      ],
+      [
+       21987226,
+       31665102
+      ],
+      [
+       21568257,
+       31339810
+      ],
+      [
+       21266844,
+       31099054
+      ]
+     ]
+    },
+    "NGC3521": {
+     "any_lifetime_below_2errors_kpc": [
+      1.38,
+      1.55,
+      1.71,
+      15.49,
+      17.74
+     ],
+     "any_lifetime_above_2errors_kpc": [],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       22874298,
+       22874326
+      ],
+      [
+       26311240,
+       26311282
+      ],
+      [
+       29609195,
+       29609255
+      ],
+      [
+       30354828,
+       30354908
+      ],
+      [
+       31238743,
+       31238849
+      ],
+      [
+       32291893,
+       32292027
+      ],
+      [
+       34122358,
+       34122521
+      ],
+      [
+       35497267,
+       35497466
+      ],
+      [
+       37645485,
+       37645724
+      ],
+      [
+       39178815,
+       39179101
+      ],
+      [
+       39893876,
+       39894233
+      ],
+      [
+       39500972,
+       39501434
+      ],
+      [
+       39616206,
+       39616862
+      ],
+      [
+       39798506,
+       39799532
+      ],
+      [
+       40508532,
+       40510253
+      ],
+      [
+       41153678,
+       41156637
+      ],
+      [
+       42116368,
+       42121404
+      ],
+      [
+       42675615,
+       42684391
+      ],
+      [
+       43619664,
+       43633464
+      ],
+      [
+       44287510,
+       44308491
+      ],
+      [
+       44996278,
+       45027134
+      ],
+      [
+       45089042,
+       45133037
+      ],
+      [
+       45073786,
+       45134749
+      ],
+      [
+       44544524,
+       44629601
+      ],
+      [
+       43233789,
+       43388536
+      ],
+      [
+       42694722,
+       42886089
+      ],
+      [
+       41642646,
+       41942026
+      ],
+      [
+       41198321,
+       41557666
+      ],
+      [
+       40027866,
+       40741971
+      ],
+      [
+       36716734,
+       39661268
+      ],
+      [
+       34400034,
+       40136713
+      ],
+      [
+       30410094,
+       38214149
+      ],
+      [
+       26736858,
+       35644464
+      ],
+      [
+       23330611,
+       32941221
+      ]
+     ]
+    },
+    "NGC2841": {
+     "any_lifetime_below_2errors_kpc": [
+      3.44,
+      3.77,
+      4.13,
+      4.47,
+      4.8,
+      5.13,
+      5.48,
+      5.83,
+      6.16,
+      6.51,
+      6.86,
+      7.18,
+      7.51,
+      7.85,
+      8.21,
+      8.57,
+      8.9,
+      9.24,
+      9.6,
+      9.93,
+      10.27,
+      10.6,
+      10.93,
+      11.27,
+      12.31,
+      14.35,
+      16.4,
+      18.48,
+      20.57,
+      22.51,
+      24.59,
+      26.68,
+      28.77,
+      30.7,
+      32.79,
+      34.88,
+      36.96,
+      38.9,
+      40.99,
+      43.08,
+      45.16,
+      47.1,
+      49.19,
+      51.27,
+      53.36,
+      55.3,
+      57.38,
+      59.47,
+      61.56,
+      63.64
+     ],
+     "any_lifetime_above_2errors_kpc": [],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       56918120,
+       56923344
+      ],
+      [
+       55527297,
+       55539291
+      ],
+      [
+       54901651,
+       54930017
+      ],
+      [
+       54585032,
+       54638213
+      ],
+      [
+       54475098,
+       54562904
+      ],
+      [
+       54643298,
+       54778370
+      ],
+      [
+       55078909,
+       55283170
+      ],
+      [
+       55482160,
+       55772691
+      ],
+      [
+       55967351,
+       56349709
+      ],
+      [
+       57237967,
+       57742536
+      ],
+      [
+       58526673,
+       59172866
+      ],
+      [
+       59541462,
+       60356101
+      ],
+      [
+       60640031,
+       61613518
+      ],
+      [
+       62025513,
+       63187675
+      ],
+      [
+       63285859,
+       64683184
+      ],
+      [
+       64102985,
+       65760864
+      ],
+      [
+       64674754,
+       66575184
+      ],
+      [
+       64978965,
+       67159923
+      ],
+      [
+       65193087,
+       67712818
+      ],
+      [
+       65534985,
+       68367421
+      ],
+      [
+       65997012,
+       69183569
+      ],
+      [
+       66387211,
+       69933460
+      ],
+      [
+       66759324,
+       70688287
+      ],
+      [
+       67037955,
+       71392695
+      ],
+      [
+       66963518,
+       72895133
+      ],
+      [
+       64256438,
+       73649523
+      ],
+      [
+       60807832,
+       74004208
+      ],
+      [
+       55685559,
+       71539192
+      ],
+      [
+       51150708,
+       68091829
+      ],
+      [
+       48205145,
+       65648731
+      ],
+      [
+       44895530,
+       62561754
+      ],
+      [
+       41134835,
+       58786121
+      ],
+      [
+       37887743,
+       55368498
+      ],
+      [
+       35407604,
+       52637494
+      ],
+      [
+       33336196,
+       50229286
+      ],
+      [
+       31828859,
+       48342852
+      ],
+      [
+       30663258,
+       46780075
+      ],
+      [
+       29686782,
+       45420315
+      ],
+      [
+       28600873,
+       43919380
+      ],
+      [
+       27479969,
+       42387529
+      ],
+      [
+       26258556,
+       40767223
+      ],
+      [
+       25010105,
+       39154610
+      ],
+      [
+       23751812,
+       37515864
+      ],
+      [
+       22725705,
+       36125724
+      ],
+      [
+       21979202,
+       35025830
+      ],
+      [
+       21564263,
+       34295380
+      ],
+      [
+       21243915,
+       33650786
+      ],
+      [
+       20954064,
+       33047576
+      ],
+      [
+       20563087,
+       32356285
+      ],
+      [
+       20073949,
+       31581427
+      ]
+     ]
+    },
+    "NGC5055": {
+     "any_lifetime_below_2errors_kpc": [],
+     "any_lifetime_above_2errors_kpc": [
+      2.16,
+      2.87,
+      3.59,
+      4.3,
+      5.03,
+      5.75,
+      6.46,
+      7.18,
+      7.91,
+      8.62,
+      11.49,
+      14.3,
+      17.19,
+      20.07
+     ],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       29436292,
+       29436406
+      ],
+      [
+       36021246,
+       36021506
+      ],
+      [
+       41817477,
+       41817995
+      ],
+      [
+       41112597,
+       41115248
+      ],
+      [
+       42393233,
+       42411437
+      ],
+      [
+       44756133,
+       44827499
+      ],
+      [
+       47612226,
+       47813887
+      ],
+      [
+       50848350,
+       51267077
+      ],
+      [
+       51979446,
+       52726904
+      ],
+      [
+       53101053,
+       54255979
+      ],
+      [
+       53957763,
+       55661322
+      ],
+      [
+       54599410,
+       59652156
+      ],
+      [
+       53620121,
+       63170984
+      ],
+      [
+       50241346,
+       64781771
+      ],
+      [
+       45685670,
+       65079316
+      ],
+      [
+       40580429,
+       62408653
+      ],
+      [
+       36005719,
+       58017950
+      ],
+      [
+       32548701,
+       54221833
+      ],
+      [
+       29818666,
+       50922893
+      ],
+      [
+       27638423,
+       48051463
+      ],
+      [
+       25471610,
+       45147777
+      ],
+      [
+       23869062,
+       42801369
+      ],
+      [
+       22487552,
+       40696009
+      ],
+      [
+       21412017,
+       38951896
+      ],
+      [
+       20256366,
+       37125021
+      ],
+      [
+       19169388,
+       35402105
+      ],
+      [
+       18091302,
+       33723828
+      ]
+     ]
+    },
+    "NGC7331": {
+     "any_lifetime_below_2errors_kpc": [],
+     "any_lifetime_above_2errors_kpc": [
+      3.21,
+      3.74,
+      4.27,
+      4.81,
+      5.35,
+      5.88,
+      6.41,
+      7.48,
+      8.55,
+      9.62,
+      10.66,
+      11.74,
+      12.83,
+      13.91,
+      15.0,
+      16.08,
+      17.07,
+      18.15,
+      19.24,
+      20.32,
+      21.41,
+      22.49,
+      23.48
+     ],
+     "speed_squared_interval_in_1e3_kms_squared": [
+      [
+       65554543,
+       65554941
+      ],
+      [
+       72904948,
+       72905551
+      ],
+      [
+       80035258,
+       80036349
+      ],
+      [
+       81345809,
+       81349070
+      ],
+      [
+       81448279,
+       81461024
+      ],
+      [
+       83583393,
+       83625484
+      ],
+      [
+       82397209,
+       82504411
+      ],
+      [
+       81857682,
+       82083103
+      ],
+      [
+       79467436,
+       80123229
+      ],
+      [
+       75096554,
+       76433955
+      ],
+      [
+       73608479,
+       75892482
+      ],
+      [
+       72386515,
+       75883098
+      ],
+      [
+       71072987,
+       76030911
+      ],
+      [
+       70371109,
+       77023855
+      ],
+      [
+       69373873,
+       77853714
+      ],
+      [
+       68106802,
+       78555937
+      ],
+      [
+       67036137,
+       79520823
+      ],
+      [
+       66349508,
+       80754817
+      ],
+      [
+       66035881,
+       82609698
+      ],
+      [
+       65986287,
+       84825225
+      ],
+      [
+       65422976,
+       86471385
+      ],
+      [
+       63956963,
+       87124123
+      ],
+      [
+       62329807,
+       87441676
+      ],
+      [
+       60803856,
+       87472498
+      ],
+      [
+       58479961,
+       86178084
+      ],
+      [
+       56184648,
+       84252556
+      ],
+      [
+       54061837,
+       82253633
+      ],
+      [
+       51997365,
+       80174015
+      ],
+      [
+       49957896,
+       78030199
+      ],
+      [
+       48198936,
+       76117156
+      ],
+      [
+       46376948,
+       74081965
+      ],
+      [
+       44785169,
+       72240960
+      ],
+      [
+       43386517,
+       70563799
+      ],
+      [
+       42074170,
+       68953525
+      ],
+      [
+       40767316,
+       67331230
+      ],
+      [
+       39442032,
+       65707649
+      ]
+     ]
+    }
+   },
+   "fixed_radial_inventory_angular_control": {
+    "trials_per_receiver": 256,
+    "paid": {
+     "one_direction": [
+      255,
+      192
+     ],
+     "spread": [
+      248,
+      248
+     ]
+    }
+   },
+   "held_below": 155,
+   "held_above": 72,
+   "mapped_above_two_receiver_radii": {
+    "rings": 184,
+    "below": 75,
+    "above": 66
+   },
+   "free_common_amplitude": {
+    "maximum_potentially_compatible": 143,
+    "maximizing_example": 1.8971199009059476,
+    "lower_witness": [
+     "NGC2841",
+     4.47,
+     6.536210087344355
+    ],
+    "upper_witness": [
+     "NGC5055",
+     6.46,
+     0.2458080796396928
+    ]
+   },
+   "held_rings": 332
+  }
+ }
+}

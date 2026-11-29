@@ -1,0 +1,127 @@
+{
+  "source_sha256": "a392a6d17c2b2ce3a3625870bb3d5ae1311285a05e3912184eaa65fef316c4b1",
+  "previous_sha256": "e4cfdf7e2d5b1de09b9b8359b53f8db6c5d3e322a05e2a50563e423fe38b69d6",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.054,
+      "output": "173101 pair_cell_fragments phase difference 0.000637 +/- 0.11478\n173101 lower_pair_dissociated phase difference -0.002359 +/- 0.011729\n173101 lower-edge departures 524149 wrong-energy probability < 2.069e-05 six-stock departures 139 fresh-pilot departures 65831\n173117 pair_cell_fragments phase difference -0.000608 +/- 0.11549\n173117 lower_pair_dissociated phase difference 0.000885 +/- 0.011726\n173117 lower-edge departures 524105 wrong-energy probability < 2.069e-05 six-stock departures 126 fresh-pilot departures 65477\nFinite threshold zero in the tested meter. The helium-6 beta daughter and physical half-life remain unestablished."
+    },
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/headline.py",
+        "17"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.053,
+      "output": "{\n  \"tritium_assignment_pulse_prediction_intervals_MeV\": [\n    [\n      6.27018733678746,\n      6.39736014520724\n    ],\n    [\n      6.269064730906527,\n      6.396211442739622\n    ]\n  ],\n  \"largest_ideal_MeV\": 6.3336581563001\n}"
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.threshold_audit.measure"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.773,
+      "output": "All original starts, spectral returns, six-stock pathways and isotope-tag controls reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.booking_calibration.measure",
+        "17"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 1.183,
+      "output": "OW-17: native observer records and counting gates reproduced.\n{\n  \"tritium_assignment_pulse_prediction_intervals_MeV\": [\n    [\n      6.27018733678746,\n      6.39736014520724\n    ],\n    [\n      6.269064730906527,\n      6.396211442739622\n    ]\n  ],\n  \"largest_ideal_MeV\": 6.3336581563001\n}"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.threshold_audit.measure",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.487,
+      "output": "retained positive arrival does not transport the measured register and its spectator"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.booking_calibration.measure",
+        "17",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 3.04,
+      "output": "wrong delivered cross-sign bank"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/headline.py",
+        "17",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.089,
+      "output": "wrong delivered cross-sign bank"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.06,
+      "output": "fresh delivery fails the observed positive transferred-register gate"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/review/audit_check.py",
+        "."
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.323,
+      "output": "{\n  \"threshold\": {\n    \"173101\": {\n      \"low_edge_dissociations\": 524149,\n      \"six_source_final_count\": 139,\n      \"six_original_final_count\": 0,\n      \"separate_pilot_endpoint_count\": 65831\n    },\n    \"173117\": {\n      \"low_edge_dissociations\": 524105,\n      \"six_source_final_count\": 126,\n      \"six_original_final_count\": 0,\n      \"separate_pilot_endpoint_count\": 65477\n    }\n  },\n  \"bank\": {\n    \"counted_tritium_assignment_intervals_MeV\": {\n      \"172741\": [\n        6.27018733678746,\n        6.39736014520724\n      ],\n      \"172753\": [\n        6.269064730906525,\n        6.396211442739625\n      ]\n    },\n    \"max_MeV_by_pilot\": {\n      \"1\": 3.0291965276595745,\n      \"8\": 4.7734311532414315,\n      \"64\": 5.62888883841014,\n      \"mean\": 6.3336581563001415\n    },\n    \"independently_reconstructed_population_bins\": 544,\n    \"four_mark_herald_range\": {\n      \"172741\": [\n        132075,\n        133505\n      ],\n      \"172753\": [\n        131642,\n        133572\n      ]\n    }\n  }\n}"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.071,
+      "output": "Verified 28 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.264,
+      "output": "173101 pair_cell_fragments phase difference 0.000637 +/- 0.11478\n173101 lower_pair_dissociated phase difference -0.002359 +/- 0.011729\n173101 lower-edge departures 524149 wrong-energy probability < 2.069e-05 six-stock departures 139 fresh-pilot departures 65831\n173117 pair_cell_fragments phase difference -0.000608 +/- 0.11549\n173117 lower_pair_dissociated phase difference 0.000885 +/- 0.011726\n173117 lower-edge departures 524105 wrong-energy probability < 2.069e-05 six-stock departures 126 fresh-pilot departures 65477\nFinite threshold zero in the tested meter. The helium-6 beta daughter and physical half-life remain unestablished.\n{\n  \"tritium_assignment_pulse_prediction_intervals_MeV\": [\n    [\n      6.27018733678746,\n      6.39736014520724\n    ],\n    [\n      6.269064730906527,\n      6.396211442739622\n    ]\n  ],\n  \"largest_ideal_MeV\": 6.3336581563001\n}"
+    }
+  ]
+}

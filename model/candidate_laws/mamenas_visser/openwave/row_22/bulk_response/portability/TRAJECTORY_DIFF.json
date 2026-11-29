@@ -1,0 +1,280 @@
+{
+  "scope": "OW-22 bulk_response trajectory_acquisition retrospective replay of the stored two-station simulation",
+  "python": "3.12.6",
+  "scipy": "1.18.1",
+  "numpy_versions": [
+    "2.3.5",
+    "2.5.3"
+  ],
+  "linear_algebra_threads": 1,
+  "sha256": {
+    "original_and_numpy_2_3_5": "e4edbdb7e639d99e388bc4edd489b04bc62a2fdfdf09176e4280c3ca72e5bb67",
+    "numpy_2_5_3_full_regeneration": "65ca87756ecfbdd660b1d9fbbcd569c9ffdc77ec50d9698b997e3bf8d8146190",
+    "original_inference": "748d21fc206e5b3efdd0948d3461543216887c35a993ee622c295ee599142854",
+    "bulk_measure": "7d0ccff4c9b4b076be61b2efb134da9140de20cbde2814edeecd293ec3349b99",
+    "backward_calendar_producer": "b1fb7344b0d3f6ddb22208aade8c87feb4e67aaf0e60e23d1038062fdd8b4604",
+    "count_reader": "6b9797a240a0fccd9e9dd5abfbaccc724537f423debe4a43cdfa1e8bee829ab6"
+  },
+  "starts_each": 4194304,
+  "columns": [
+    "station",
+    "separation",
+    "stock",
+    "meter",
+    "observed_yes_2_3_5",
+    "regenerated_yes_2_5_3"
+  ],
+  "bank_complements": "the second bin is starts_each minus the corresponding yes count",
+  "all_changed_banks": [
+    [
+      431301,
+      1,
+      "cyclic",
+      "negative",
+      1422935,
+      1423864
+    ],
+    [
+      431301,
+      1,
+      "cyclic",
+      "trace_fidelity",
+      450437,
+      450096
+    ],
+    [
+      431301,
+      1,
+      "trace",
+      "negative",
+      1348153,
+      1347507
+    ],
+    [
+      431301,
+      1,
+      "trace",
+      "trace_fidelity",
+      597929,
+      597470
+    ],
+    [
+      431301,
+      2,
+      "cyclic",
+      "negative",
+      1423074,
+      1423327
+    ],
+    [
+      431301,
+      2,
+      "cyclic",
+      "trace_fidelity",
+      449309,
+      449338
+    ],
+    [
+      431301,
+      2,
+      "trace",
+      "negative",
+      1347023,
+      1347048
+    ],
+    [
+      431301,
+      2,
+      "trace",
+      "trace_fidelity",
+      600096,
+      601332
+    ],
+    [
+      431301,
+      3,
+      "cyclic",
+      "negative",
+      1425961,
+      1424769
+    ],
+    [
+      431301,
+      3,
+      "cyclic",
+      "trace_fidelity",
+      447750,
+      447239
+    ],
+    [
+      431301,
+      3,
+      "trace",
+      "negative",
+      1344971,
+      1344298
+    ],
+    [
+      431301,
+      3,
+      "trace",
+      "trace_fidelity",
+      609920,
+      609193
+    ],
+    [
+      431331,
+      1,
+      "cyclic",
+      "negative",
+      1422573,
+      1423661
+    ],
+    [
+      431331,
+      1,
+      "cyclic",
+      "trace_fidelity",
+      450398,
+      450743
+    ],
+    [
+      431331,
+      1,
+      "trace",
+      "negative",
+      1348174,
+      1349989
+    ],
+    [
+      431331,
+      1,
+      "trace",
+      "trace_fidelity",
+      595796,
+      598336
+    ],
+    [
+      431331,
+      2,
+      "cyclic",
+      "negative",
+      1423007,
+      1421719
+    ],
+    [
+      431331,
+      2,
+      "cyclic",
+      "trace_fidelity",
+      449570,
+      449935
+    ],
+    [
+      431331,
+      2,
+      "trace",
+      "negative",
+      1346898,
+      1347322
+    ],
+    [
+      431331,
+      2,
+      "trace",
+      "trace_fidelity",
+      600977,
+      600715
+    ],
+    [
+      431331,
+      3,
+      "cyclic",
+      "negative",
+      1423788,
+      1424864
+    ],
+    [
+      431331,
+      3,
+      "cyclic",
+      "trace_fidelity",
+      447429,
+      447698
+    ],
+    [
+      431331,
+      3,
+      "trace",
+      "negative",
+      1343944,
+      1344980
+    ],
+    [
+      431331,
+      3,
+      "trace",
+      "trace_fidelity",
+      610445,
+      608735
+    ]
+  ],
+  "affected_integer_leaves": 48,
+  "maximum_absolute_bin_difference": 2540,
+  "original_and_regenerated_simultaneous_half_width": 0.0013678641720985788,
+  "registered_count_reader_by_version": {
+    "2.3.5": {
+      "max_abs_trajectory_minus_exact": 0.0003950017196054645,
+      "minimum_cyclic_minus_trace_negative": 0.01773810386657715,
+      "minimum_trace_minus_cyclic_fidelity": 0.034665584564208984
+    },
+    "2.5.3": {
+      "max_abs_trajectory_minus_exact": 0.00038319719930568485,
+      "minimum_cyclic_minus_trace_negative": 0.017564773559570312,
+      "minimum_trace_minus_cyclic_fidelity": 0.03513669967651367
+    }
+  },
+  "first_different_multinomial": {
+    "station": 431301,
+    "separation": 1,
+    "stock": "trace",
+    "meter": "negative",
+    "one_based_multinomial_call": 2127,
+    "trials": 15003,
+    "all_ten_float64_weights_hex": "0x1.999999999999ap-4",
+    "pre_call_pcg64_state": "247682401051263192106889795246838022960",
+    "pcg64_increment": "54396878495512999380883555530183056619",
+    "next_group_counts": {
+      "2.3.5": {
+        "groups": [
+          1552,
+          1495,
+          1515,
+          1443,
+          1467,
+          1503,
+          1485,
+          1511,
+          1489,
+          1543
+        ],
+        "post_pcg64_state": "312978797384844183917570473159220247004"
+      },
+      "2.5.3": {
+        "groups": [
+          1552,
+          1495,
+          1515,
+          1443,
+          1467,
+          1503,
+          1503,
+          1477,
+          1503,
+          1545
+        ],
+        "post_pcg64_state": "98719874684899930592096348242174170814"
+      }
+    }
+  }
+}

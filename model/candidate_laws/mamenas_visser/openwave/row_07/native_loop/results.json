@@ -1,0 +1,145 @@
+{
+  "admission_probabilities": [
+    0.18821863167122968,
+    0.6235627366575409,
+    0.6235627366575409
+  ],
+  "counts_layout": "Each 9- or 3-bit enrollment pattern is ordered lexicographically, 0 refused, 1 admitted. All-ones opens the contact comparison. Cycles have three signs with + before -, then one bin or 8 lexicographic endpoint choices, then [1, omega, conjugate(omega)] multiplicities. Rotation has one sign (+ then -) and a pair of binary reference counts per quadrature.",
+  "cycle_shots": 4294967296,
+  "face": [
+    4,
+    2,
+    3
+  ],
+  "family_error": 0.01,
+  "rotation_address_paths": {
+    "perpendicular_commutator": [
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        1,
+        7,
+        0
+      ],
+      [
+        7,
+        1,
+        8
+      ],
+      [
+        2,
+        4,
+        11
+      ],
+      [
+        4,
+        2,
+        3
+      ]
+    ],
+    "turn_2pi": [
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        9
+      ],
+      [
+        4,
+        9,
+        5
+      ],
+      [
+        4,
+        5,
+        11
+      ],
+      [
+        4,
+        11,
+        2
+      ],
+      [
+        4,
+        2,
+        3
+      ]
+    ],
+    "turn_4pi": [
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        9
+      ],
+      [
+        4,
+        9,
+        5
+      ],
+      [
+        4,
+        5,
+        11
+      ],
+      [
+        4,
+        11,
+        2
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        9
+      ],
+      [
+        4,
+        9,
+        5
+      ],
+      [
+        4,
+        5,
+        11
+      ],
+      [
+        4,
+        11,
+        2
+      ],
+      [
+        4,
+        2,
+        3
+      ]
+    ]
+  },
+  "schema": "oph.mv.ow07.native_loop.v1",
+  "sector": 1,
+  "seeds": [
+    771137,
+    771151
+  ],
+  "signed_comparisons_upper_bound": 4096,
+  "source_sha256": {
+    "bookings": "8c3847a614c6e7280f57ca41553880ffbe2c9237e6a8fecd30403e2db721111f",
+    "cell": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9"
+  },
+  "turn_shots": 2097152
+}

@@ -1,0 +1,9 @@
+# Research on the Mamenas–Visser law
+
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+An experiment can close a premise of a finite OPH theorem. Specify the observer’s preparation, clock, intervention and shared readout. Match the measured quantity, construction and domain to the theorem and carry the calibration, counting and refinement errors through its implication. Once every premise is established, credit the resulting observable even when a laboratory cannot resolve it directly.
+
+For gravity, the local laboratory may measure an overlap contribution. To infer macroscopic attraction, the finite chain must connect that same contribution to stress and geometry on the observer’s reconstructed balls with the coupling fixed on ordinary matter. A detector’s response to a source also depends on what the source emits. Keep the independently launched probe and the source-alone control with that comparison. [Law-level gravity results](GRAVITY.md) · [OpenWave research and replay rules](openwave/AGENTS.md) · [Repository guidance](../../../AGENTS.md#closing-a-physical-premise)
+
+Keep each Mamenas–Visser OpenWave protocol, source-specific receipt and replay under this law’s `openwave/` directory. Cite the preparation and readout whenever a theorem or measurement from another construction supplies a premise.

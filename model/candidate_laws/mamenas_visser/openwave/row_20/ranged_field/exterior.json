@@ -1,0 +1,476 @@
+{
+  "pooled_feasibility": "all bands 2 through 6 on 80 and 320 in both labs",
+  "shapes": {
+    "chord_3d": {
+      "common_gain_range_two_sizes_two_labs": null,
+      "other_board_no_refit": [
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              -0.3767323645468007,
+              -0.34235671011065083
+            ]
+          },
+          "2": {
+            "compatible": false,
+            "residual": [
+              0.006799751767211981,
+              0.020823213607273655
+            ]
+          },
+          "3": {
+            "compatible": false,
+            "residual": [
+              0.023438307769422555,
+              0.03718069106630836
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.00740482707080771,
+              0.006178081806926861
+            ]
+          },
+          "5": {
+            "compatible": false,
+            "residual": [
+              -0.029617541843667994,
+              -0.015116064766621862
+            ]
+          },
+          "6": {
+            "compatible": false,
+            "residual": [
+              -0.04543982167176497,
+              -0.030523917025499447
+            ]
+          }
+        },
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              -0.37564685621601734,
+              -0.3412709246105937
+            ]
+          },
+          "2": {
+            "compatible": false,
+            "residual": [
+              0.00818482190346273,
+              0.02220799586025704
+            ]
+          },
+          "3": {
+            "compatible": false,
+            "residual": [
+              0.0233331050025031,
+              0.03707680648875834
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.007226850813384991,
+              0.006354559646272628
+            ]
+          },
+          "5": {
+            "compatible": false,
+            "residual": [
+              -0.03065925819820589,
+              -0.01615950529355603
+            ]
+          },
+          "6": {
+            "compatible": false,
+            "residual": [
+              -0.04459642032342831,
+              -0.029681752015977864
+            ]
+          }
+        }
+      ]
+    },
+    "flat_2d": {
+      "common_gain_range_two_sizes_two_labs": null,
+      "other_board_no_refit": [
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              0.04563251129093271,
+              0.06765262350083051
+            ]
+          },
+          "2": {
+            "compatible": true,
+            "residual": [
+              -0.009417605822580222,
+              0.004614555557341943
+            ]
+          },
+          "3": {
+            "compatible": false,
+            "residual": [
+              -0.01530261760675079,
+              -0.0015394523654158583
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.009247043213843176,
+              0.004336853891022674
+            ]
+          },
+          "5": {
+            "compatible": false,
+            "residual": [
+              0.014193622103433945,
+              0.03001533909151244
+            ]
+          },
+          "6": {
+            "compatible": false,
+            "residual": [
+              0.04504950089008361,
+              0.06269228162009527
+            ]
+          }
+        },
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              0.04671801962171607,
+              0.06873840900088762
+            ]
+          },
+          "2": {
+            "compatible": true,
+            "residual": [
+              -0.008032535686329473,
+              0.005999337810325328
+            ]
+          },
+          "3": {
+            "compatible": false,
+            "residual": [
+              -0.015407820373670241,
+              -0.0016433369429658786
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.009069066956420457,
+              0.004513331730368442
+            ]
+          },
+          "5": {
+            "compatible": false,
+            "residual": [
+              0.013151905748896048,
+              0.02897189856457827
+            ]
+          },
+          "6": {
+            "compatible": false,
+            "residual": [
+              0.04589290223842027,
+              0.06353444662961685
+            ]
+          }
+        }
+      ]
+    },
+    "flat_3d": {
+      "common_gain_range_two_sizes_two_labs": null,
+      "other_board_no_refit": [
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              -0.33898256723224196,
+              -0.3057112167792947
+            ]
+          },
+          "2": {
+            "compatible": false,
+            "residual": [
+              0.004928336546626277,
+              0.018952802277193342
+            ]
+          },
+          "3": {
+            "compatible": false,
+            "residual": [
+              0.018048779326956112,
+              0.03179405374943096
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.007738084017828467,
+              0.005845003630219225
+            ]
+          },
+          "5": {
+            "compatible": false,
+            "residual": [
+              -0.021173119746461938,
+              -0.0064171718433999325
+            ]
+          },
+          "6": {
+            "compatible": false,
+            "residual": [
+              -0.02517727287640828,
+              -0.009650760722632323
+            ]
+          }
+        },
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              -0.3378970589014586,
+              -0.3046254312792376
+            ]
+          },
+          "2": {
+            "compatible": false,
+            "residual": [
+              0.006313406682877026,
+              0.020337584530176728
+            ]
+          },
+          "3": {
+            "compatible": false,
+            "residual": [
+              0.01794357656003666,
+              0.03169016917188094
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.007560107760405749,
+              0.006021481469564993
+            ]
+          },
+          "5": {
+            "compatible": false,
+            "residual": [
+              -0.022214836100999835,
+              -0.007460612370334102
+            ]
+          },
+          "6": {
+            "compatible": false,
+            "residual": [
+              -0.02433387152807162,
+              -0.00880859571311074
+            ]
+          }
+        }
+      ]
+    },
+    "sphere_2d": {
+      "common_gain_range_two_sizes_two_labs": [
+        0.38949650588641394,
+        0.3963113424116534
+      ],
+      "other_board_no_refit": [
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              0.012179823049928706,
+              0.03517853486833694
+            ]
+          },
+          "2": {
+            "compatible": true,
+            "residual": [
+              -0.006493150622972843,
+              0.00753744198013484
+            ]
+          },
+          "3": {
+            "compatible": true,
+            "residual": [
+              -0.004364247656107361,
+              0.00939304987312541
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.008398780751900606,
+              0.005184661316251726
+            ]
+          },
+          "5": {
+            "compatible": true,
+            "residual": [
+              -0.00794527199675743,
+              0.007209294225537205
+            ]
+          },
+          "6": {
+            "compatible": true,
+            "residual": [
+              -0.010945320293168498,
+              0.005010068660936229
+            ]
+          }
+        },
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              0.013265331380712064,
+              0.036264320368394054
+            ]
+          },
+          "2": {
+            "compatible": true,
+            "residual": [
+              -0.005108080486722094,
+              0.008922224233118226
+            ]
+          },
+          "3": {
+            "compatible": true,
+            "residual": [
+              -0.004469450423026813,
+              0.009289165295575389
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.008220804494477887,
+              0.005361139155597494
+            ]
+          },
+          "5": {
+            "compatible": true,
+            "residual": [
+              -0.008986988351295327,
+              0.0061658536986030354
+            ]
+          },
+          "6": {
+            "compatible": true,
+            "residual": [
+              -0.01010191894483184,
+              0.005852233670457813
+            ]
+          }
+        }
+      ]
+    },
+    "sphere_3d": {
+      "common_gain_range_two_sizes_two_labs": null,
+      "other_board_no_refit": [
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              -0.27437126668877876,
+              -0.24299000629262058
+            ]
+          },
+          "2": {
+            "compatible": false,
+            "residual": [
+              0.0027242438762367926,
+              0.016749891956760465
+            ]
+          },
+          "3": {
+            "compatible": false,
+            "residual": [
+              0.014326611499125955,
+              0.028073882618486003
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.007751459380372347,
+              0.005831635442672803
+            ]
+          },
+          "5": {
+            "compatible": false,
+            "residual": [
+              -0.022040844190507863,
+              -0.007311044975122638
+            ]
+          },
+          "6": {
+            "compatible": false,
+            "residual": [
+              -0.03324392448099453,
+              -0.01796049912148015
+            ]
+          }
+        },
+        {
+          "1": {
+            "compatible": false,
+            "residual": [
+              -0.2732857583579954,
+              -0.24190422079256346
+            ]
+          },
+          "2": {
+            "compatible": false,
+            "residual": [
+              0.004109314012487542,
+              0.01813467420974385
+            ]
+          },
+          "3": {
+            "compatible": false,
+            "residual": [
+              0.014221408732206503,
+              0.027969998040935983
+            ]
+          },
+          "4": {
+            "compatible": true,
+            "residual": [
+              -0.0075734831229496286,
+              0.006008113282018571
+            ]
+          },
+          "5": {
+            "compatible": false,
+            "residual": [
+              -0.02308256054504576,
+              -0.008354485502056808
+            ]
+          },
+          "6": {
+            "compatible": false,
+            "residual": [
+              -0.03240052313265787,
+              -0.017118334111958566
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "status": "Retrospective exterior diagnostic after primary held bands were read.",
+  "test": "all six 320-cell bands in both labs",
+  "train": "80-cell first lab, bands 2 and 4"
+}

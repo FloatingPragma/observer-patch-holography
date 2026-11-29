@@ -1,0 +1,76 @@
+{
+  "input_sha256": "6a9dc0b1343c0edb8befbf82d9f5e8c0f7375a7f427e53476a902136f64c6ba0",
+  "native_parent_meter": {
+    "pin_dwell": 0.04833107083143444,
+    "pin_private_wait": 0.07400809360979892,
+    "forward_and_restore_elapsed": 7.853963371587844,
+    "max_branch_operator_discrepancy": 8.742809623559713e-15,
+    "per_exchange_and_later_event_probability_allowance": 1e-08,
+    "four_initial_records": [
+      {
+        "rail": 1,
+        "exchange": 1,
+        "probability_from_lower_parent": 0.25
+      },
+      {
+        "rail": 1,
+        "exchange": -1,
+        "probability_from_lower_parent": 0.25
+      },
+      {
+        "rail": -1,
+        "exchange": 1,
+        "probability_from_lower_parent": 0.25
+      },
+      {
+        "rail": -1,
+        "exchange": -1,
+        "probability_from_lower_parent": 0.25
+      }
+    ]
+  },
+  "exposed_lengths": {
+    "23": {
+      "shuttered_bath_dimers": 22,
+      "maximum_private_orientation_splitting": 0,
+      "original_arm_intervals": {
+        "parent": [
+          0.0015805475774504398,
+          0.0015811844627482896
+        ],
+        "cold": [
+          0,
+          1.605064189744082e-11
+        ],
+        "source_cut": [
+          0,
+          1.2575599628694683e-11
+        ]
+      },
+      "matched_excess_lower_per_all_launches": 0.0007902537806998989,
+      "ordinary_mode_energy": 0.01601851952371221,
+      "one_tenth_isolated_parent_energy": 0.024145300755795233
+    },
+    "45": {
+      "shuttered_bath_dimers": 44,
+      "maximum_private_orientation_splitting": 0,
+      "original_arm_intervals": {
+        "parent": [
+          0.00040568632131528947,
+          0.0004067881661276093
+        ],
+        "cold": [
+          0,
+          1.868070332753679e-10
+        ],
+        "source_cut": [
+          0,
+          4.7398850826524944e-11
+        ]
+      },
+      "matched_excess_lower_per_all_launches": 0.0002028230672541281,
+      "ordinary_mode_energy": 0.008272384467279032,
+      "one_tenth_isolated_parent_energy": 0.024145300755795233
+    }
+  }
+}

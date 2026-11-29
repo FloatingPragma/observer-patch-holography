@@ -1,0 +1,62 @@
+{
+  "level": 13,
+  "gateway_preparation": {
+    "level": 13,
+    "root": 0,
+    "peers": [
+      [
+        268435456,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        67108864,
+        0
+      ]
+    ],
+    "rows_hex": {
+      "0": {
+        "gates": "03218a",
+        "internal": "160d29410910019222"
+      },
+      "268435456": {
+        "gates": "12a830",
+        "internal": "2c0b90088c21d00045"
+      },
+      "3": {
+        "gates": "a83012",
+        "internal": "970d00400e10288022"
+      },
+      "67108864": {
+        "gates": "a83002",
+        "internal": "f10d09fc14224ce084"
+      }
+    }
+  },
+  "release_rows": {
+    "0": {
+      "gates": "03218a",
+      "internal": "160d29410910019222",
+      "external": "f65000",
+      "internal2": "b21a01016aa324",
+      "external2": "e78040"
+    },
+    "67108864": {
+      "gates": "a83002",
+      "internal": "f10d09fc14224ce084",
+      "external": "0002f9",
+      "internal2": "30bb3110067620",
+      "external2": "10e4fd"
+    },
+    "268435456": {
+      "gates": "12a830",
+      "internal": "2c0b90088c21d00045",
+      "external": "20cc46",
+      "internal2": "3a858c25d3293d",
+      "external2": "89f477"
+    }
+  }
+}

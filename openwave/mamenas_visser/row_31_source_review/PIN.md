@@ -1,0 +1,5 @@
+# Candidate, source and review scope
+
+The active ordinary zero-charge service is Mamenas–Visser at 6bf94c39e82f255cdcab6e01a8593a3ba70c69d3. Its candidate.py digest is 1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9. Every local addition and exact pinned input is identified separately. The preceding package carries its own immutable receipt and settings. [Source map](SOURCE_MAP.json) · [Preceding sealed artifact](PREVIOUS.tar.gz)
+
+The published M10 source at 09f062f77f7f540f2783f128ae6314c5d8b818ea is Interval Echo. OpenWave head 88bc21747808ac6acca23d35e8f2c2372a4906e5 identifies the official cell and its criterion. Changing the public pin, opening a PR and release are separate decisions reserved to the owner. [Official declaration](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/m10_theory_canonical.md) · [Standing decision](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L468)

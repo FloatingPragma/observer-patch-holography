@@ -1,0 +1,36 @@
+{
+  "seed": 2802791,
+  "trials_per_arm": 65536,
+  "opaque_endpoints": [
+    9146,
+    50584
+  ],
+  "heralds": [
+    0,
+    1
+  ],
+  "arms": {
+    "native": [
+      {
+        "plus": 32756,
+        "minus": 32780
+      },
+      {
+        "plus": 32623,
+        "minus": 32913
+      }
+    ],
+    "invariant_veto": [
+      {
+        "plus": 36530,
+        "minus": 29006
+      },
+      {
+        "plus": 32739,
+        "minus": 32797
+      }
+    ]
+  },
+  "design_sha256": "7be4f38c2efa07a899a682a7f47c0eef8149f2065aaedc777940544f6d6c72bc",
+  "candidate_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9"
+}

@@ -1,0 +1,401 @@
+{
+  "seed": 270044,
+  "trains_per_gate": 131072,
+  "stations": [
+    0,
+    1
+  ],
+  "internal_seams": [
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "native_gateway": [
+    10,
+    8
+  ],
+  "allowed_rate_rectangle": [
+    0.2,
+    0.4
+  ],
+  "arms": [
+    {
+      "source_z_probability": 0.0,
+      "hand": "xy",
+      "calibrated_tick_rates": [
+        0.25,
+        0.25
+      ],
+      "port_banks": [
+        {
+          "bookings": 4194304,
+          "recorded_ticks": 1049254,
+          "independent_spin_hits": 623814,
+          "spin_click_given_tick": 0.594467296237,
+          "spin_tick_rate_99": [
+            0.249246072554,
+            0.251132865175
+          ]
+        },
+        {
+          "bookings": 4194304,
+          "recorded_ticks": 1048782,
+          "independent_spin_hits": 623300,
+          "spin_click_given_tick": 0.594467296237,
+          "spin_tick_rate_99": [
+            0.249040247552,
+            0.250926398575
+          ]
+        }
+      ],
+      "gated": [
+        {
+          "route": "A to B",
+          "gates": [
+            {
+              "sender_ticks": 32,
+              "total_receiver_ticks": 4326112,
+              "receiver_ticks_squared": 151383186
+            },
+            {
+              "sender_ticks": 128,
+              "total_receiver_ticks": 16911893,
+              "receiver_ticks_squared": 2215825391
+            }
+          ],
+          "measured_receiver_per_emitter": 1.00022800763,
+          "receiver_per_emitter_99": [
+            0.974937741229,
+            1.02551827404
+          ],
+          "analytic_receiver_per_emitter": 1.0
+        },
+        {
+          "route": "B to A",
+          "gates": [
+            {
+              "sender_ticks": 32,
+              "total_receiver_ticks": 4326992,
+              "receiver_ticks_squared": 151394268
+            },
+            {
+              "sender_ticks": 128,
+              "total_receiver_ticks": 16904442,
+              "receiver_ticks_squared": 2213622252
+            }
+          ],
+          "measured_receiver_per_emitter": 0.99956591924,
+          "receiver_per_emitter_99": [
+            0.974275652835,
+            1.02485618565
+          ],
+          "analytic_receiver_per_emitter": 1.0
+        }
+      ],
+      "appointment_level_control": {
+        "trains": 384,
+        "sum_ticks": 3542,
+        "first_record": [
+          "receiver tick",
+          "ack",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "stop"
+        ]
+      }
+    },
+    {
+      "source_z_probability": 0.0,
+      "hand": "xz",
+      "calibrated_tick_rates": [
+        0.25,
+        0.25
+      ],
+      "port_banks": [
+        {
+          "bookings": 4194304,
+          "recorded_ticks": 1047688,
+          "independent_spin_hits": 622481,
+          "spin_click_given_tick": 0.594467296237,
+          "spin_tick_rate_99": [
+            0.248712289495,
+            0.25059741729
+          ]
+        },
+        {
+          "bookings": 4194304,
+          "recorded_ticks": 1049401,
+          "independent_spin_hits": 624201,
+          "spin_click_given_tick": 0.594467296237,
+          "spin_tick_rate_99": [
+            0.249401042107,
+            0.251288317509
+          ]
+        }
+      ],
+      "gated": [
+        {
+          "route": "A to B",
+          "gates": [
+            {
+              "sender_ticks": 32,
+              "total_receiver_ticks": 4326188,
+              "receiver_ticks_squared": 151373864
+            },
+            {
+              "sender_ticks": 128,
+              "total_receiver_ticks": 16914298,
+              "receiver_ticks_squared": 2216708116
+            }
+          ],
+          "measured_receiver_per_emitter": 1.00041309992,
+          "receiver_per_emitter_99": [
+            0.975122833519,
+            1.02570336633
+          ],
+          "analytic_receiver_per_emitter": 1.0
+        },
+        {
+          "route": "B to A",
+          "gates": [
+            {
+              "sender_ticks": 32,
+              "total_receiver_ticks": 4328446,
+              "receiver_ticks_squared": 151526440
+            },
+            {
+              "sender_ticks": 128,
+              "total_receiver_ticks": 16905002,
+              "receiver_ticks_squared": 2214158524
+            }
+          ],
+          "measured_receiver_per_emitter": 0.999494870504,
+          "receiver_per_emitter_99": [
+            0.974204604098,
+            1.02478513691
+          ],
+          "analytic_receiver_per_emitter": 1.0
+        }
+      ],
+      "appointment_level_control": {
+        "trains": 384,
+        "sum_ticks": 3403,
+        "first_record": [
+          "ack",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "stop"
+        ]
+      }
+    },
+    {
+      "source_z_probability": 0.25,
+      "hand": "xy",
+      "calibrated_tick_rates": [
+        0.3125,
+        0.25
+      ],
+      "port_banks": [
+        {
+          "bookings": 4194304,
+          "recorded_ticks": 1308792,
+          "independent_spin_hits": 778497,
+          "spin_click_given_tick": 0.594467296237,
+          "spin_tick_rate_99": [
+            0.311196132595,
+            0.313257711491
+          ]
+        },
+        {
+          "bookings": 4194304,
+          "recorded_ticks": 1048178,
+          "independent_spin_hits": 623632,
+          "spin_click_given_tick": 0.594467296237,
+          "spin_tick_rate_99": [
+            0.249173192858,
+            0.25105975835
+          ]
+        }
+      ],
+      "gated": [
+        {
+          "route": "A to B",
+          "gates": [
+            {
+              "sender_ticks": 32,
+              "total_receiver_ticks": 3485336,
+              "receiver_ticks_squared": 98888458
+            },
+            {
+              "sender_ticks": 128,
+              "total_receiver_ticks": 13550861,
+              "receiver_ticks_squared": 1425262427
+            }
+          ],
+          "measured_receiver_per_emitter": 0.799936056137,
+          "receiver_per_emitter_99": [
+            0.774645789731,
+            0.825226322543
+          ],
+          "analytic_receiver_per_emitter": 0.8
+        },
+        {
+          "route": "B to A",
+          "gates": [
+            {
+              "sender_ticks": 32,
+              "total_receiver_ticks": 5408189,
+              "receiver_ticks_squared": 235316197
+            },
+            {
+              "sender_ticks": 128,
+              "total_receiver_ticks": 21140493,
+              "receiver_ticks_squared": 3457265479
+            }
+          ],
+          "measured_receiver_per_emitter": 1.25029118856,
+          "receiver_per_emitter_99": [
+            1.22500092215,
+            1.27558145496
+          ],
+          "analytic_receiver_per_emitter": 1.25
+        }
+      ],
+      "appointment_level_control": {
+        "trains": 384,
+        "sum_ticks": 2731,
+        "first_record": [
+          "ack",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "stop"
+        ]
+      }
+    },
+    {
+      "source_z_probability": 0.25,
+      "hand": "xz",
+      "calibrated_tick_rates": [
+        0.25,
+        0.25
+      ],
+      "port_banks": [
+        {
+          "bookings": 4194304,
+          "recorded_ticks": 1048825,
+          "independent_spin_hits": 623371,
+          "spin_click_given_tick": 0.594467296237,
+          "spin_tick_rate_99": [
+            0.249068678619,
+            0.250954918293
+          ]
+        },
+        {
+          "bookings": 4194304,
+          "recorded_ticks": 1049735,
+          "independent_spin_hits": 624430,
+          "spin_click_given_tick": 0.594467296237,
+          "spin_tick_rate_99": [
+            0.249492742496,
+            0.251380303456
+          ]
+        }
+      ],
+      "gated": [
+        {
+          "route": "A to B",
+          "gates": [
+            {
+              "sender_ticks": 32,
+              "total_receiver_ticks": 4327501,
+              "receiver_ticks_squared": 151442885
+            },
+            {
+              "sender_ticks": 128,
+              "total_receiver_ticks": 16899062,
+              "receiver_ticks_squared": 2212608114
+            }
+          ],
+          "measured_receiver_per_emitter": 0.99909790357,
+          "receiver_per_emitter_99": [
+            0.973807637164,
+            1.02438816998
+          ],
+          "analytic_receiver_per_emitter": 1.0
+        },
+        {
+          "route": "B to A",
+          "gates": [
+            {
+              "sender_ticks": 32,
+              "total_receiver_ticks": 4328456,
+              "receiver_ticks_squared": 151548246
+            },
+            {
+              "sender_ticks": 128,
+              "total_receiver_ticks": 16908369,
+              "receiver_ticks_squared": 2215078295
+            }
+          ],
+          "measured_receiver_per_emitter": 0.999761660894,
+          "receiver_per_emitter_99": [
+            0.974471394488,
+            1.0250519273
+          ],
+          "analytic_receiver_per_emitter": 1.0
+        }
+      ],
+      "appointment_level_control": {
+        "trains": 384,
+        "sum_ticks": 3445,
+        "first_record": [
+          "ack",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "receiver tick",
+          "stop"
+        ]
+      }
+    }
+  ]
+}

@@ -134,7 +134,19 @@ def comparison_studies(record):
 
 
 def definitions():
-    return [group for file in FILES for group in read_json(HERE / file)["groups"]]
+    groups = []
+    for filename in FILES:
+        catalogue = read_json(HERE / filename)
+        file_groups = catalogue["groups"]
+        criteria = {row["id"]: row for group in file_groups for row in group["criteria"]}
+        for law_name, source in catalogue.get("candidate_results", {}).items():
+            check_source(source, local=True)
+            for key, record in read_json(ROOT / source).items():
+                if key not in criteria or law_name in criteria[key]["results"]:
+                    raise ValueError(f"{source}: unknown or duplicate assessment {law_name}/{key}")
+                criteria[key]["results"][law_name] = record
+        groups.extend(file_groups)
+    return groups
 
 
 EVIDENCE_KINDS = {'record': 'Observer records', 'mixed': 'Records on supplied settings',

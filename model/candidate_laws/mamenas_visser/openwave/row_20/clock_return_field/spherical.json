@@ -1,0 +1,457 @@
+{
+  "source_sha256": {
+    "clock_return_field/SPHERICAL_DESIGN.md": "c0de80b2924b7171e177d0e5ad2b4f80ae008695985d2e041c8960f13e7b5c65",
+    "clock_return_field/spherical.py": "78c6d00a224827594204cf5db2304c538ecccfde114b46600cb80072eafeef55",
+    "ranged_field/records.json.gz": "7bab226d5b1faffa1ed61d0f2032e2732610d8b4c87cf2a286b460f4bbc08695",
+    "ranged_field/metrology.py": "ef170af9715f672d2d6f2063e7f80fa652ee851b856b5ed21cec26523c1b29c4"
+  },
+  "multipole_order": 1024,
+  "boards": {
+    "20": {
+      "cells": 20,
+      "owner_count": 20,
+      "calibration_bins": [
+        2,
+        4
+      ],
+      "deposited_radius_units": 1,
+      "max_input_angular_cosine_roundoff": 3.4416913763379853e-15,
+      "same_site_reference_magnitude_at_interior_rho": "1 / [owner_count * (1-rho)]",
+      "nonhome_common_finite_gauge_by_bin": {
+        "2": 0.6422654356344473,
+        "3": 0.10703230097481252,
+        "4": -0.14662066711383173,
+        "5": -0.22375996814999125,
+        "6": -0.2589931028096263
+      },
+      "two_sided_radial_checks": {
+        "0.875": {
+          "interior": {
+            "radius_in_units_of_R": 0.875,
+            "max_discrepancy_all_source_reference_receivers": 1.887379141862766e-15,
+            "neutral_source_truncation_bound": 5.785945393140199e-59,
+            "neutral_source_angular_roundoff_bound": 3.083755473198835e-12
+          },
+          "exterior": {
+            "radius_in_units_of_R": 1.1428571428571428,
+            "max_discrepancy_all_source_reference_receivers": 3.552713678800501e-14,
+            "neutral_source_truncation_bound": 5.785945393140199e-59,
+            "neutral_source_angular_roundoff_bound": 3.083755473198835e-12
+          }
+        },
+        "0.96875": {
+          "interior": {
+            "radius_in_units_of_R": 0.96875,
+            "max_discrepancy_all_source_reference_receivers": 1.9539925233402755e-13,
+            "neutral_source_truncation_bound": 4.711816581846201e-13,
+            "neutral_source_angular_roundoff_bound": 2.18506102100946e-10
+          },
+          "exterior": {
+            "radius_in_units_of_R": 1.032258064516129,
+            "max_discrepancy_all_source_reference_receivers": 4.256150987203e-12,
+            "neutral_source_truncation_bound": 4.711816581846201e-13,
+            "neutral_source_angular_roundoff_bound": 2.18506102100946e-10
+          }
+        }
+      },
+      "archived_observer_tests": [
+        {
+          "held": {
+            "3": {
+              "forecast_99": [
+                -0.01005727373638414,
+                -0.007766388024816315
+              ],
+              "archived_clock_99": [
+                0.00949440723714028,
+                0.011789504703616857
+              ],
+              "held_minus_forecast_99": [
+                0.017260795261956594,
+                0.021846778440000998
+              ],
+              "compatible": false
+            },
+            "5": {
+              "forecast_99": [
+                -0.14236582493422792,
+                -0.1396512612931446
+              ],
+              "archived_clock_99": [
+                -0.15962824745293933,
+                -0.1573775403390397
+              ],
+              "held_minus_forecast_99": [
+                -0.019976986159794735,
+                -0.015011715404811776
+              ],
+              "compatible": false
+            },
+            "6": {
+              "forecast_99": [
+                -0.1565386175746705,
+                -0.15361806975352105
+              ],
+              "archived_clock_99": [
+                -0.1837162923793201,
+                -0.18147197242252713
+              ],
+              "held_minus_forecast_99": [
+                -0.03009822262579906,
+                -0.024933354847856637
+              ],
+              "compatible": false
+            }
+          }
+        },
+        {
+          "held": {
+            "3": {
+              "forecast_99": [
+                -0.009616887528981044,
+                -0.007326196361405482
+              ],
+              "archived_clock_99": [
+                0.009409017925927236,
+                0.01170402094727648
+              ],
+              "held_minus_forecast_99": [
+                0.01673521428733272,
+                0.021320908476257526
+              ],
+              "compatible": false
+            },
+            "5": {
+              "forecast_99": [
+                -0.1419152115145013,
+                -0.13920088834646263
+              ],
+              "archived_clock_99": [
+                -0.15971853170209635,
+                -0.15746804073873813
+              ],
+              "held_minus_forecast_99": [
+                -0.02051764335563372,
+                -0.015552829224236842
+              ],
+              "compatible": false
+            },
+            "6": {
+              "forecast_99": [
+                -0.15608690881713932,
+                -0.15316661840801007
+              ],
+              "archived_clock_99": [
+                -0.18379442723418807,
+                -0.18155038366762025
+              ],
+              "held_minus_forecast_99": [
+                -0.030627808826177993,
+                -0.02546347485048092
+              ],
+              "compatible": false
+            }
+          }
+        }
+      ]
+    },
+    "80": {
+      "cells": 80,
+      "owner_count": 80,
+      "calibration_bins": [
+        2,
+        4
+      ],
+      "deposited_radius_units": 1,
+      "max_input_angular_cosine_roundoff": 4.773959005888173e-15,
+      "same_site_reference_magnitude_at_interior_rho": "1 / [owner_count * (1-rho)]",
+      "nonhome_common_finite_gauge_by_bin": {
+        "1": 1.9722100569886825,
+        "2": 0.5336786253316534,
+        "3": -0.03326554442341903,
+        "4": -0.25002032591392126,
+        "5": -0.3406435982973874,
+        "6": -0.37464019875614496
+      },
+      "two_sided_radial_checks": {
+        "0.875": {
+          "interior": {
+            "radius_in_units_of_R": 0.875,
+            "max_discrepancy_all_source_reference_receivers": 9.059419880941277e-14,
+            "neutral_source_truncation_bound": 5.785945393140199e-59,
+            "neutral_source_angular_roundoff_bound": 4.277467269275803e-12
+          },
+          "exterior": {
+            "radius_in_units_of_R": 1.1428571428571428,
+            "max_discrepancy_all_source_reference_receivers": 8.149037000748649e-14,
+            "neutral_source_truncation_bound": 5.785945393140199e-59,
+            "neutral_source_angular_roundoff_bound": 4.277467269275803e-12
+          }
+        },
+        "0.96875": {
+          "interior": {
+            "radius_in_units_of_R": 0.96875,
+            "max_discrepancy_all_source_reference_receivers": 1.9895196601282805e-13,
+            "neutral_source_truncation_bound": 4.711816581846201e-13,
+            "neutral_source_angular_roundoff_bound": 3.0308910936582834e-10
+          },
+          "exterior": {
+            "radius_in_units_of_R": 1.032258064516129,
+            "max_discrepancy_all_source_reference_receivers": 4.419575816427823e-12,
+            "neutral_source_truncation_bound": 4.711816581846201e-13,
+            "neutral_source_angular_roundoff_bound": 3.0308910936582834e-10
+          }
+        }
+      },
+      "archived_observer_tests": [
+        {
+          "held": {
+            "3": {
+              "forecast_99": [
+                -0.02490358907560096,
+                -0.02033066578654253
+              ],
+              "archived_clock_99": [
+                0.005616907423688728,
+                0.010205651608240465
+              ],
+              "held_minus_forecast_99": [
+                0.025947573210231258,
+                0.03510924068384143
+              ],
+              "compatible": false
+            },
+            "5": {
+              "forecast_99": [
+                -0.14722731695090774,
+                -0.14163429182360435
+              ],
+              "archived_clock_99": [
+                -0.17008095359713263,
+                -0.1655863939157183
+              ],
+              "held_minus_forecast_99": [
+                -0.02844666177352828,
+                -0.018359076964810567
+              ],
+              "compatible": false
+            },
+            "6": {
+              "forecast_99": [
+                -0.16090012958063143,
+                -0.15490713034690382
+              ],
+              "archived_clock_99": [
+                -0.19650996119623568,
+                -0.19202932076100482
+              ],
+              "held_minus_forecast_99": [
+                -0.04160283084933186,
+                -0.031129191180373383
+              ],
+              "compatible": false
+            }
+          }
+        },
+        {
+          "held": {
+            "3": {
+              "forecast_99": [
+                -0.02472232969246016,
+                -0.02014952764026031
+              ],
+              "archived_clock_99": [
+                0.005113606501528154,
+                0.009702386541295072
+              ],
+              "held_minus_forecast_99": [
+                0.025263134141788463,
+                0.03442471623375523
+              ],
+              "compatible": false
+            },
+            "5": {
+              "forecast_99": [
+                -0.1470785391755761,
+                -0.14148558600423117
+              ],
+              "archived_clock_99": [
+                -0.17003402564721762,
+                -0.1655395935304887
+              ],
+              "held_minus_forecast_99": [
+                -0.02854843964298645,
+                -0.018461054354912604
+              ],
+              "compatible": false
+            },
+            "6": {
+              "forecast_99": [
+                -0.16075493301682586,
+                -0.15476202292129854
+              ],
+              "archived_clock_99": [
+                -0.1960107419719179,
+                -0.19153062360752782
+              ],
+              "held_minus_forecast_99": [
+                -0.04124871905061936,
+                -0.030775690590701954
+              ],
+              "compatible": false
+            }
+          }
+        }
+      ]
+    },
+    "320": {
+      "cells": 320,
+      "owner_count": 320,
+      "calibration_bins": [
+        2,
+        4
+      ],
+      "deposited_radius_units": 1,
+      "max_input_angular_cosine_roundoff": 5.10702591327572e-15,
+      "same_site_reference_magnitude_at_interior_rho": "1 / [owner_count * (1-rho)]",
+      "nonhome_common_finite_gauge_by_bin": {
+        "1": 2.171713645697986,
+        "2": 0.35979455455531906,
+        "3": -0.10734550002845078,
+        "4": -0.30634814445881303,
+        "5": -0.39315080318263707,
+        "6": -0.43185512608604054
+      },
+      "two_sided_radial_checks": {
+        "0.875": {
+          "interior": {
+            "radius_in_units_of_R": 0.875,
+            "max_discrepancy_all_source_reference_receivers": 2.717825964282383e-13,
+            "neutral_source_truncation_bound": 5.785945393140199e-59,
+            "neutral_source_angular_roundoff_bound": 4.575895218295045e-12
+          },
+          "exterior": {
+            "radius_in_units_of_R": 1.1428571428571428,
+            "max_discrepancy_all_source_reference_receivers": 2.3225865675158275e-13,
+            "neutral_source_truncation_bound": 5.785945393140199e-59,
+            "neutral_source_angular_roundoff_bound": 4.575895218295045e-12
+          }
+        },
+        "0.96875": {
+          "interior": {
+            "radius_in_units_of_R": 0.96875,
+            "max_discrepancy_all_source_reference_receivers": 6.039613253960852e-13,
+            "neutral_source_truncation_bound": 4.711816581846201e-13,
+            "neutral_source_angular_roundoff_bound": 3.242348611820489e-10
+          },
+          "exterior": {
+            "radius_in_units_of_R": 1.032258064516129,
+            "max_discrepancy_all_source_reference_receivers": 4.46931380793103e-12,
+            "neutral_source_truncation_bound": 4.711816581846201e-13,
+            "neutral_source_angular_roundoff_bound": 3.242348611820489e-10
+          }
+        }
+      },
+      "archived_observer_tests": [
+        {
+          "held": {
+            "3": {
+              "forecast_99": [
+                -0.029083295617201438,
+                -0.019938700440699154
+              ],
+              "archived_clock_99": [
+                -0.00242240846315547,
+                0.0067500180510228795
+              ],
+              "held_minus_forecast_99": [
+                0.017516291977543685,
+                0.035833313668224315
+              ],
+              "compatible": false
+            },
+            "5": {
+              "forecast_99": [
+                -0.14960674046352182,
+                -0.13815258829884147
+              ],
+              "archived_clock_99": [
+                -0.16848095391687531,
+                -0.15948900210760902
+              ],
+              "held_minus_forecast_99": [
+                -0.030328365618033842,
+                -0.009882261644087204
+              ],
+              "compatible": false
+            },
+            "6": {
+              "forecast_99": [
+                -0.16630669994046635,
+                -0.15378291350211473
+              ],
+              "archived_clock_99": [
+                -0.19913118174955144,
+                -0.19017163936398374
+              ],
+              "held_minus_forecast_99": [
+                -0.04534826824743671,
+                -0.02386493942351739
+              ],
+              "compatible": false
+            }
+          }
+        },
+        {
+          "held": {
+            "3": {
+              "forecast_99": [
+                -0.028544713630228598,
+                -0.019401255238134324
+              ],
+              "archived_clock_99": [
+                -0.0025276112300749217,
+                0.006646133473472859
+              ],
+              "held_minus_forecast_99": [
+                0.0168736440080594,
+                0.035190847103701454
+              ],
+              "compatible": false
+            },
+            "5": {
+              "forecast_99": [
+                -0.14958601875401134,
+                -0.1381335977739101
+              ],
+              "archived_clock_99": [
+                -0.1695226702714132,
+                -0.1605324426345432
+              ],
+              "held_minus_forecast_99": [
+                -0.03138907249750311,
+                -0.010946423880531853
+              ],
+              "compatible": false
+            },
+            "6": {
+              "forecast_99": [
+                -0.1663560962537205,
+                -0.15383414478789628
+              ],
+              "archived_clock_99": [
+                -0.19828778040121478,
+                -0.18932947435446215
+              ],
+              "held_minus_forecast_99": [
+                -0.0444536356133185,
+                -0.022973378100741654
+              ],
+              "compatible": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

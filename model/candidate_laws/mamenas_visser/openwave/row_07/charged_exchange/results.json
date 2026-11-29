@@ -1,0 +1,5586 @@
+{
+  "rows": {
+    "12/1768/2": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 219671707,
+            "ejecta_interval": [
+              0.9999987059722704,
+              1.0
+            ],
+            "ejecta_minus": 13736147,
+            "filled_meter": {
+              "fidelity": [
+                0.999994821391852,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.2940277296369374e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 13736147
+          },
+          {
+            "admitted": 219679470,
+            "ejecta_interval": [
+              0.999998705495884,
+              1.0
+            ],
+            "ejecta_minus": 13731092,
+            "filled_meter": {
+              "fidelity": [
+                0.9999947219945213,
+                0.9999999999999999
+              ],
+              "signal": 7.28238503935947e-08
+            },
+            "hole_interval": [
+              0.0,
+              1.2945041160117299e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 13731092
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 219697641,
+            "ejecta_interval": [
+              0.9999987048280703,
+              1.0
+            ],
+            "ejecta_minus": 13724012,
+            "filled_meter": {
+              "fidelity": [
+                0.9999948212937051,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999987048280703,
+              1.0
+            ],
+            "hole_minus": 13724012,
+            "two_moves": 13724012
+          },
+          {
+            "admitted": 219712373,
+            "ejecta_interval": [
+              0.9999987056678193,
+              1.0
+            ],
+            "ejecta_minus": 13732916,
+            "filled_meter": {
+              "fidelity": [
+                0.999994822314974,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999987056678193,
+              1.0
+            ],
+            "hole_minus": 13732916,
+            "two_moves": 13732916
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 219680222,
+            "ejecta_interval": [
+              0.49930377297357165,
+              0.5009128165820372
+            ],
+            "ejecta_minus": 6866994,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5009356531153595
+              ],
+              "signal": 2.9998642511389138
+            },
+            "hole_interval": [
+              0.0,
+              1.2945114695739335e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 13731014
+          },
+          {
+            "admitted": 219690145,
+            "ejecta_interval": [
+              0.4992059648246233,
+              0.5008150843523504
+            ],
+            "ejecta_minus": 6865004,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5009242066637358
+              ],
+              "signal": 2.9999340477722423
+            },
+            "hole_interval": [
+              0.0,
+              1.2946335690156019e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 13729719
+          }
+        ],
+        "free": [
+          {
+            "admitted": 219691757,
+            "ejecta_interval": [
+              0.9509191527433126,
+              0.9516120461224165
+            ],
+            "ejecta_minus": 13061695,
+            "filled_meter": {
+              "fidelity": [
+                0.9344313402694369,
+                0.9676742897504912
+              ],
+              "signal": 0.19532182685811564
+            },
+            "hole_interval": [
+              0.0,
+              1.2945270253528207e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 13730849
+          },
+          {
+            "admitted": 219668166,
+            "ejecta_interval": [
+              0.9508207430553605,
+              0.9515143226372407
+            ],
+            "ejecta_minus": 13059403,
+            "filled_meter": {
+              "fidelity": [
+                0.9343801659421278,
+                0.9676488552067432
+              ],
+              "signal": 0.1954748918299944
+            },
+            "hole_interval": [
+              0.0,
+              1.2946207451625114e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 13729855
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 219664221,
+            "ejecta_interval": [
+              0.9999987056833705,
+              1.0
+            ],
+            "ejecta_minus": 13733081,
+            "filled_meter": {
+              "fidelity": [
+                0.99999482140304,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49921239580379007,
+              0.5008213183556776
+            ],
+            "hole_minus": 6866772,
+            "two_moves": 13733081
+          },
+          {
+            "admitted": 219672211,
+            "ejecta_interval": [
+              0.9999987056395436,
+              1.0
+            ],
+            "ejecta_minus": 13732616,
+            "filled_meter": {
+              "fidelity": [
+                0.9999948213143661,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49905687737531423,
+              0.5006658271048477
+            ],
+            "hole_minus": 6864404,
+            "two_moves": 13732616
+          }
+        ]
+      },
+      "exact_projector_admission": 0.05114863604678535,
+      "initial_exterior_weight": 0.05114863582608298,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999996532383117,
+            0.9999999999999228
+          ],
+          "signal": 1.8208628775903245e-08
+        },
+        {
+          "fidelity": [
+            0.9999996594681343,
+            0.999999999999923
+          ],
+          "signal": 1.3655831768572488e-08
+        }
+      ]
+    },
+    "12/2343/0": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 299728588,
+            "ejecta_interval": [
+              0.9999990515505152,
+              1.0
+            ],
+            "ejecta_minus": 18741070,
+            "filled_meter": {
+              "fidelity": [
+                0.999996205101408,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              9.484494848388536e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 18741070
+          },
+          {
+            "admitted": 299742697,
+            "ejecta_interval": [
+              0.9999990511385386,
+              1.0
+            ],
+            "ejecta_minus": 18732933,
+            "filled_meter": {
+              "fidelity": [
+                0.9999961318738241,
+                0.9999999999999999
+              ],
+              "signal": 5.3380048705024036e-08
+            },
+            "hole_interval": [
+              0.0,
+              9.488614614028279e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 18732933
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 299708865,
+            "ejecta_interval": [
+              0.99999905103236,
+              1.0
+            ],
+            "ejecta_minus": 18730837,
+            "filled_meter": {
+              "fidelity": [
+                0.9999962044257962,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.99999905103236,
+              1.0
+            ],
+            "hole_minus": 18730837,
+            "two_moves": 18730837
+          },
+          {
+            "admitted": 299724442,
+            "ejecta_interval": [
+              0.9999990514587539,
+              1.0
+            ],
+            "ejecta_minus": 18739257,
+            "filled_meter": {
+              "fidelity": [
+                0.9999962045829686,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999990514587539,
+              1.0
+            ],
+            "hole_minus": 18739257,
+            "two_moves": 18739257
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 299729075,
+            "ejecta_interval": [
+              0.49950692529721497,
+              0.5008845504771865
+            ],
+            "ejecta_minus": 9369495,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.500803287606703
+              ],
+              "signal": 2.9998717938819857
+            },
+            "hole_interval": [
+              0.0,
+              9.489260978101655e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 18731657
+          },
+          {
+            "admitted": 299717714,
+            "ejecta_interval": [
+              0.499208511036126,
+              0.5005863255439682
+            ],
+            "ejecta_minus": 9361335,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.500794230414424
+              ],
+              "signal": 2.999926339056998
+            },
+            "hole_interval": [
+              0.0,
+              9.49186809595659e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 18726512
+          }
+        ],
+        "free": [
+          {
+            "admitted": 299730514,
+            "ejecta_interval": [
+              0.9509058899095728,
+              0.9514994455268105
+            ],
+            "ejecta_minus": 17820260,
+            "filled_meter": {
+              "fidelity": [
+                0.934457395396812,
+                0.967621226109929
+              ],
+              "signal": 0.1954441496411512
+            },
+            "hole_interval": [
+              0.0,
+              9.487851350131749e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 18734440
+          },
+          {
+            "admitted": 299700614,
+            "ejecta_interval": [
+              0.950839374309846,
+              0.9514333667964253
+            ],
+            "ejecta_minus": 17815747,
+            "filled_meter": {
+              "fidelity": [
+                0.9344493151777101,
+                0.9676172581599948
+              ],
+              "signal": 0.19546817324239932
+            },
+            "hole_interval": [
+              0.0,
+              9.489593312261846e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 18731001
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 299704391,
+            "ejecta_interval": [
+              0.9999990507558095,
+              1.0
+            ],
+            "ejecta_minus": 18725380,
+            "filled_meter": {
+              "fidelity": [
+                0.9999962041917837,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4993436479825364,
+              0.5007215041609554
+            ],
+            "hole_minus": 9363300,
+            "two_moves": 18725380
+          },
+          {
+            "admitted": 299724025,
+            "ejecta_interval": [
+              0.9999990512211449,
+              1.0
+            ],
+            "ejecta_minus": 18734564,
+            "filled_meter": {
+              "fidelity": [
+                0.999996131611775,
+                0.9999999999999999
+              ],
+              "signal": 5.33937380251194e-08
+            },
+            "hole_interval": [
+              0.4994852505660981,
+              0.500862768862814
+            ],
+            "hole_minus": 9370542,
+            "two_moves": 18734564
+          }
+        ]
+      },
+      "exact_projector_admission": 0.0697819981641341,
+      "initial_exterior_weight": 0.06978199799572062,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999997448302353,
+            0.9999999999903423
+          ],
+          "signal": 1.6681707546059085e-08
+        },
+        {
+          "fidelity": [
+            0.9999997536683864,
+            1.0
+          ],
+          "signal": 6.6731109309351985e-09
+        }
+      ]
+    },
+    "12/2452/6": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 260282,
+            "ejecta_interval": [
+              0.9989058791118234,
+              1.0
+            ],
+            "ejecta_minus": 16237,
+            "filled_meter": {
+              "fidelity": [
+                0.9956317909189139,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              0.0010941208881766196
+            ],
+            "hole_minus": 0,
+            "two_moves": 16237
+          },
+          {
+            "admitted": 259300,
+            "ejecta_interval": [
+              0.9988900281203307,
+              1.0
+            ],
+            "ejecta_minus": 16005,
+            "filled_meter": {
+              "fidelity": [
+                0.995650221761906,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              0.0011099718796693248
+            ],
+            "hole_minus": 0,
+            "two_moves": 16005
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 260229,
+            "ejecta_interval": [
+              0.9989099050957094,
+              1.0
+            ],
+            "ejecta_minus": 16297,
+            "filled_meter": {
+              "fidelity": [
+                0.995599385441365,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9989099050957094,
+              1.0
+            ],
+            "hole_minus": 16297,
+            "two_moves": 16297
+          },
+          {
+            "admitted": 260476,
+            "ejecta_interval": [
+              0.9988947214793957,
+              1.0
+            ],
+            "ejecta_minus": 16073,
+            "filled_meter": {
+              "fidelity": [
+                0.9956180462393232,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9988947214793957,
+              1.0
+            ],
+            "hole_minus": 16073,
+            "two_moves": 16073
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 259919,
+            "ejecta_interval": [
+              0.48376301591462123,
+              0.5304738520859238
+            ],
+            "ejecta_minus": 8252,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5229470876324456
+              ],
+              "signal": 3.0192255363698113
+            },
+            "hole_interval": [
+              0.0,
+              0.0010917687913696295
+            ],
+            "hole_minus": 0,
+            "two_moves": 16272
+          },
+          {
+            "admitted": 259222,
+            "ejecta_interval": [
+              0.48265968390029657,
+              0.5294912698615619
+            ],
+            "ejecta_minus": 8193,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5269481230043676
+              ],
+              "signal": 2.9946765345492246
+            },
+            "hole_interval": [
+              0.0,
+              0.0010973631499933134
+            ],
+            "hole_minus": 0,
+            "two_moves": 16189
+          }
+        ],
+        "free": [
+          {
+            "admitted": 260029,
+            "ejecta_interval": [
+              0.937716882880048,
+              0.9583615233902816
+            ],
+            "ejecta_minus": 15421,
+            "filled_meter": {
+              "fidelity": [
+                0.9183497865819096,
+                0.9737127915490502
+              ],
+              "signal": 0.19434481264676126
+            },
+            "hole_interval": [
+              0.0,
+              0.0010929099739913628
+            ],
+            "hole_minus": 0,
+            "two_moves": 16255
+          },
+          {
+            "admitted": 260005,
+            "ejecta_interval": [
+              0.9390036049794144,
+              0.9594427652406462
+            ],
+            "ejecta_minus": 15408,
+            "filled_meter": {
+              "fidelity": [
+                0.9160260836085502,
+                0.97279963268275
+              ],
+              "signal": 0.200577214972672
+            },
+            "hole_interval": [
+              0.0,
+              0.0010951995112248314
+            ],
+            "hole_minus": 0,
+            "two_moves": 16221
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 260507,
+            "ejecta_interval": [
+              0.9989014160422139,
+              1.0
+            ],
+            "ejecta_minus": 16171,
+            "filled_meter": {
+              "fidelity": [
+                0.9956117710592836,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4680824233602593,
+              0.5149367324713964
+            ],
+            "hole_minus": 7948,
+            "two_moves": 16171
+          },
+          {
+            "admitted": 259012,
+            "ejecta_interval": [
+              0.9988990344566626,
+              1.0
+            ],
+            "ejecta_minus": 16136,
+            "filled_meter": {
+              "fidelity": [
+                0.9956271330386607,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.47512089262055923,
+              0.5220325232333483
+            ],
+            "hole_minus": 8045,
+            "two_moves": 16136
+          }
+        ]
+      },
+      "exact_projector_admission": 6.0502430719001316e-05,
+      "initial_exterior_weight": 6.050216966713489e-05,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.999706857370676,
+            0.99999999993465
+          ],
+          "signal": 1.5410111983875816e-05
+        },
+        {
+          "fidelity": [
+            0.999708907073016,
+            0.9999999981080866
+          ],
+          "signal": 1.5381377025451838e-05
+        }
+      ]
+    },
+    "12/2506/10": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 159056,
+            "ejecta_interval": [
+              0.9982137309947563,
+              1.0
+            ],
+            "ejecta_minus": 9942,
+            "filled_meter": {
+              "fidelity": [
+                0.9928741076364876,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              0.0017862690052437014
+            ],
+            "hole_minus": 0,
+            "two_moves": 9942
+          },
+          {
+            "admitted": 159680,
+            "ejecta_interval": [
+              0.9982530556606801,
+              1.0
+            ],
+            "ejecta_minus": 10166,
+            "filled_meter": {
+              "fidelity": [
+                0.9928780873978633,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              0.001746944339319878
+            ],
+            "hole_minus": 0,
+            "two_moves": 10166
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 158843,
+            "ejecta_interval": [
+              0.9982113943326923,
+              1.0
+            ],
+            "ejecta_minus": 9929,
+            "filled_meter": {
+              "fidelity": [
+                0.9928578899119015,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9982113943326923,
+              1.0
+            ],
+            "hole_minus": 9929,
+            "two_moves": 9929
+          },
+          {
+            "admitted": 158820,
+            "ejecta_interval": [
+              0.9982253233198805,
+              1.0
+            ],
+            "ejecta_minus": 10007,
+            "filled_meter": {
+              "fidelity": [
+                0.9929049464929455,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9982253233198805,
+              1.0
+            ],
+            "hole_minus": 10007,
+            "two_moves": 10007
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 159135,
+            "ejecta_interval": [
+              0.48086827947147137,
+              0.540988574193581
+            ],
+            "ejecta_minus": 5014,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5364567501631756
+              ],
+              "signal": 2.9807712681970866
+            },
+            "hole_interval": [
+              0.0,
+              0.0018097297277305247
+            ],
+            "hole_minus": 0,
+            "two_moves": 9813
+          },
+          {
+            "admitted": 160320,
+            "ejecta_interval": [
+              0.4717790463405964,
+              0.5314210397428003
+            ],
+            "ejecta_minus": 5004,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5339822900059861
+              ],
+              "signal": 2.9938745955614783
+            },
+            "hole_interval": [
+              0.0,
+              0.0017801865016496832
+            ],
+            "hole_minus": 0,
+            "two_moves": 9976
+          }
+        ],
+        "free": [
+          {
+            "admitted": 159254,
+            "ejecta_interval": [
+              0.9375436179900567,
+              0.9631898414790644
+            ],
+            "ejecta_minus": 9521,
+            "filled_meter": {
+              "fidelity": [
+                0.911501705020398,
+                0.9751218987647657
+              ],
+              "signal": 0.19596550434946514
+            },
+            "hole_interval": [
+              0.0,
+              0.0017746766801195468
+            ],
+            "hole_minus": 0,
+            "two_moves": 10007
+          },
+          {
+            "admitted": 159802,
+            "ejecta_interval": [
+              0.9394878807506357,
+              0.9648571040546693
+            ],
+            "ejecta_minus": 9402,
+            "filled_meter": {
+              "fidelity": [
+                0.9123389281075226,
+                0.9754985645294659
+              ],
+              "signal": 0.19355671806298336
+            },
+            "hole_interval": [
+              0.0,
+              0.001800563655137477
+            ],
+            "hole_minus": 0,
+            "two_moves": 9863
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 159490,
+            "ejecta_interval": [
+              0.9982008943069578,
+              1.0
+            ],
+            "ejecta_minus": 9871,
+            "filled_meter": {
+              "fidelity": [
+                0.9929149631126147,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.46421180590306005,
+              0.5241658471624089
+            ],
+            "hole_minus": 4878,
+            "two_moves": 9871
+          },
+          {
+            "admitted": 159710,
+            "ejecta_interval": [
+              0.9982258547189258,
+              1.0
+            ],
+            "ejecta_minus": 10010,
+            "filled_meter": {
+              "fidelity": [
+                0.9928679306255473,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4698308025732041,
+              0.5293718868296117
+            ],
+            "hole_minus": 5001,
+            "two_moves": 10010
+          }
+        ]
+      },
+      "exact_projector_admission": 3.713969846252227e-05,
+      "initial_exterior_weight": 3.713966489774635e-05,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9995370715854365,
+            0.9999999999999855
+          ],
+          "signal": 1.252281630573283e-05
+        },
+        {
+          "fidelity": [
+            0.999554903291158,
+            1.0
+          ],
+          "signal": 0.0
+        }
+      ]
+    },
+    "12/3065/6": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 180196029,
+            "ejecta_interval": [
+              0.999998422507729,
+              1.0
+            ],
+            "ejecta_minus": 11267854,
+            "filled_meter": {
+              "fidelity": [
+                0.9999936874664462,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.5774922710320993e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11267854
+          },
+          {
+            "admitted": 180198538,
+            "ejecta_interval": [
+              0.9999984214894175,
+              1.0
+            ],
+            "ejecta_minus": 11260585,
+            "filled_meter": {
+              "fidelity": [
+                0.9999936864134685,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.578510582467274e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11260585
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 180187701,
+            "ejecta_interval": [
+              0.9999984216960158,
+              1.0
+            ],
+            "ejecta_minus": 11262059,
+            "filled_meter": {
+              "fidelity": [
+                0.9999936871339946,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999984216960158,
+              1.0
+            ],
+            "hole_minus": 11262059,
+            "two_moves": 11262059
+          },
+          {
+            "admitted": 180172400,
+            "ejecta_interval": [
+              0.9999984219787744,
+              1.0
+            ],
+            "ejecta_minus": 11264077,
+            "filled_meter": {
+              "fidelity": [
+                0.9999935657770489,
+                0.9999999999999999
+              ],
+              "signal": 8.878057658545463e-08
+            },
+            "hole_interval": [
+              0.9999984219787744,
+              1.0
+            ],
+            "hole_minus": 11264077,
+            "two_moves": 11264077
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 180207862,
+            "ejecta_interval": [
+              0.4989621916250129,
+              0.5007389822367725
+            ],
+            "ejecta_minus": 5628670,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5009784658371825
+              ],
+              "signal": 3.0001812123996707
+            },
+            "hole_interval": [
+              0.0,
+              1.5784937610341387e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11260705
+          },
+          {
+            "admitted": 180195959,
+            "ejecta_interval": [
+              0.4992487146402808,
+              0.501025259233542
+            ],
+            "ejecta_minus": 5633455,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.501089020535054
+              ],
+              "signal": 2.999517066258802
+            },
+            "hole_interval": [
+              0.0,
+              1.5780566698930798e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11263824
+          }
+        ],
+        "free": [
+          {
+            "admitted": 180189811,
+            "ejecta_interval": [
+              0.9508292132506959,
+              0.951594571672135
+            ],
+            "ejecta_minus": 10715952,
+            "filled_meter": {
+              "fidelity": [
+                0.9343214036173737,
+                0.9676627808900663
+              ],
+              "signal": 0.19551944141022215
+            },
+            "hole_interval": [
+              0.0,
+              1.577812514308441e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11265567
+          },
+          {
+            "admitted": 180179192,
+            "ejecta_interval": [
+              0.9507131099389203,
+              0.9514795370440587
+            ],
+            "ejecta_minus": 10708797,
+            "filled_meter": {
+              "fidelity": [
+                0.9343630323158444,
+                0.9676834718714055
+              ],
+              "signal": 0.19539492487464855
+            },
+            "hole_interval": [
+              0.0,
+              1.5786748905899373e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11259413
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 180166905,
+            "ejecta_interval": [
+              0.9999984215317508,
+              1.0
+            ],
+            "ejecta_minus": 11260887,
+            "filled_meter": {
+              "fidelity": [
+                0.999993684550316,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49935710715314985,
+              0.5011338832929111
+            ],
+            "hole_minus": 5633208,
+            "two_moves": 11260887
+          },
+          {
+            "admitted": 180177759,
+            "ejecta_interval": [
+              0.9999984206448016,
+              1.0
+            ],
+            "ejecta_minus": 11254563,
+            "filled_meter": {
+              "fidelity": [
+                0.999993564778188,
+                0.9999999999999999
+              ],
+              "signal": 8.88250138344959e-08
+            },
+            "hole_interval": [
+              0.49904227932936257,
+              0.5008195547609007
+            ],
+            "hole_minus": 5626504,
+            "two_moves": 11254563
+          }
+        ]
+      },
+      "exact_projector_admission": 0.04195257301755668,
+      "initial_exterior_weight": 0.041952572873520805,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999995923791011,
+            0.999999999999906
+          ],
+          "signal": 1.1098113001164148e-08
+        },
+        {
+          "fidelity": [
+            0.999999597821458,
+            1.0
+          ],
+          "signal": 5.5502810617927446e-09
+        }
+      ]
+    },
+    "12/3404/7": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 247419476,
+            "ejecta_interval": [
+              0.9999988505717344,
+              1.0
+            ],
+            "ejecta_minus": 15464172,
+            "filled_meter": {
+              "fidelity": [
+                0.9999954017283741,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.1494282655677424e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 15464172
+          },
+          {
+            "admitted": 247419431,
+            "ejecta_interval": [
+              0.9999988506424907,
+              1.0
+            ],
+            "ejecta_minus": 15465124,
+            "filled_meter": {
+              "fidelity": [
+                0.9999954027020447,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.1493575092780262e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 15465124
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 247410995,
+            "ejecta_interval": [
+              0.9999988500140007,
+              1.0
+            ],
+            "ejecta_minus": 15456672,
+            "filled_meter": {
+              "fidelity": [
+                0.9999954013388925,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999988500140007,
+              1.0
+            ],
+            "hole_minus": 15456672,
+            "two_moves": 15456672
+          },
+          {
+            "admitted": 247444082,
+            "ejecta_interval": [
+              0.9999988504419423,
+              1.0
+            ],
+            "ejecta_minus": 15462426,
+            "filled_meter": {
+              "fidelity": [
+                0.9999954021271559,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999988504419423,
+              1.0
+            ],
+            "hole_minus": 15462426,
+            "two_moves": 15462426
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 247458585,
+            "ejecta_interval": [
+              0.4994610999443224,
+              0.5009773798250072
+            ],
+            "ejecta_minus": 7734636,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5007753196443483
+              ],
+              "signal": 3.0005137481443125
+            },
+            "hole_interval": [
+              0.0,
+              1.1495531508920465e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 15462492
+          },
+          {
+            "admitted": 247424994,
+            "ejecta_interval": [
+              0.4991967901395804,
+              0.5007132312434238
+            ],
+            "ejecta_minus": 7728908,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5008808864707874
+              ],
+              "signal": 2.9998781981142413
+            },
+            "hole_interval": [
+              0.0,
+              1.1497974248264597e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 15459207
+          }
+        ],
+        "free": [
+          {
+            "admitted": 247415501,
+            "ejecta_interval": [
+              0.9507812257151722,
+              0.9514351484038752
+            ],
+            "ejecta_minus": 14707436,
+            "filled_meter": {
+              "fidelity": [
+                0.9344009251348013,
+                0.9676316589691475
+              ],
+              "signal": 0.19549627146826387
+            },
+            "hole_interval": [
+              0.0,
+              1.1494810412404632e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 15463462
+          },
+          {
+            "admitted": 247440648,
+            "ejecta_interval": [
+              0.9508542789263237,
+              0.9515076770873465
+            ],
+            "ejecta_minus": 14711379,
+            "filled_meter": {
+              "fidelity": [
+                0.9343917207689204,
+                0.9676269855769698
+              ],
+              "signal": 0.195524101155613
+            },
+            "hole_interval": [
+              0.0,
+              1.14926090233336e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 15466424
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 247407930,
+            "ejecta_interval": [
+              0.999998850865851,
+              1.0
+            ],
+            "ejecta_minus": 15468130,
+            "filled_meter": {
+              "fidelity": [
+                0.9999954018338153,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.499286088770893,
+              0.5008020924446506
+            ],
+            "hole_minus": 7734747,
+            "two_moves": 15468130
+          },
+          {
+            "admitted": 247448595,
+            "ejecta_interval": [
+              0.9999988509694768,
+              1.0
+            ],
+            "ejecta_minus": 15469525,
+            "filled_meter": {
+              "fidelity": [
+                0.9999954023934554,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49926410796329357,
+              0.5007800433100845
+            ],
+            "hole_minus": 7735104,
+            "two_moves": 15469525
+          }
+        ]
+      },
+      "exact_projector_admission": 0.057610160914799355,
+      "initial_exterior_weight": 0.057610160769653744,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999997031631582,
+            0.9999999999999315
+          ],
+          "signal": 8.083430835676074e-09
+        },
+        {
+          "fidelity": [
+            0.9999997071049471,
+            1.0
+          ],
+          "signal": 4.041665742304031e-09
+        }
+      ]
+    },
+    "12/3678/6": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 186582093,
+            "ejecta_interval": [
+              0.9999984758423965,
+              1.0
+            ],
+            "ejecta_minus": 11662149,
+            "filled_meter": {
+              "fidelity": [
+                0.9999939011704337,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.5241576034608073e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11662149
+          },
+          {
+            "admitted": 186575970,
+            "ejecta_interval": [
+              0.9999984757837134,
+              1.0
+            ],
+            "ejecta_minus": 11661700,
+            "filled_meter": {
+              "fidelity": [
+                0.9999939030819139,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.5242162866302422e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11661700
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 186574033,
+            "ejecta_interval": [
+              0.99999847561182,
+              1.0
+            ],
+            "ejecta_minus": 11660385,
+            "filled_meter": {
+              "fidelity": [
+                0.9999939022954675,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.99999847561182,
+              1.0
+            ],
+            "hole_minus": 11660385,
+            "two_moves": 11660385
+          },
+          {
+            "admitted": 186561014,
+            "ejecta_interval": [
+              0.9999984753816967,
+              1.0
+            ],
+            "ejecta_minus": 11658625,
+            "filled_meter": {
+              "fidelity": [
+                0.9999939016191131,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999984753816967,
+              1.0
+            ],
+            "hole_minus": 11658625,
+            "two_moves": 11658625
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 186606865,
+            "ejecta_interval": [
+              0.49911077953657534,
+              0.5008561438723609
+            ],
+            "ejecta_minus": 5834741,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5009636481239887
+              ],
+              "signal": 3.000164368682451
+            },
+            "hole_interval": [
+              0.0,
+              1.5231494545631108e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11669868
+          },
+          {
+            "admitted": 186543463,
+            "ejecta_interval": [
+              0.4990897128124949,
+              0.5008359215590815
+            ],
+            "ejecta_minus": 5828859,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5010801791514934
+              ],
+              "signal": 2.999466141272667
+            },
+            "hole_interval": [
+              0.0,
+              1.5246235341992431e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11658585
+          }
+        ],
+        "free": [
+          {
+            "admitted": 186585641,
+            "ejecta_interval": [
+              0.9507104528960724,
+              0.9514636175773326
+            ],
+            "ejecta_minus": 11091154,
+            "filled_meter": {
+              "fidelity": [
+                0.9343051716289115,
+                0.9676460322124204
+              ],
+              "signal": 0.19559438104757249
+            },
+            "hole_interval": [
+              0.0,
+              1.5242366765422233e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11661544
+          },
+          {
+            "admitted": 186579777,
+            "ejecta_interval": [
+              0.9507525060994375,
+              0.9515053689452768
+            ],
+            "ejecta_minus": 11091519,
+            "filled_meter": {
+              "fidelity": [
+                0.9344121566409023,
+                0.9676991432357929
+              ],
+              "signal": 0.19527457026522704
+            },
+            "hole_interval": [
+              0.0,
+              1.5242536685056152e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11661414
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 186563310,
+            "ejecta_interval": [
+              0.9999984750939448,
+              1.0
+            ],
+            "ejecta_minus": 11656425,
+            "filled_meter": {
+              "fidelity": [
+                0.9999939019338235,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49914324342771654,
+              0.5008896139411532
+            ],
+            "hole_minus": 5828404,
+            "two_moves": 11656425
+          },
+          {
+            "admitted": 186571560,
+            "ejecta_interval": [
+              0.9999984756250238,
+              1.0
+            ],
+            "ejecta_minus": 11660486,
+            "filled_meter": {
+              "fidelity": [
+                0.9999939024872782,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49896265157435393,
+              0.5007087178827186
+            ],
+            "hole_minus": 5828327,
+            "two_moves": 11660486
+          }
+        ]
+      },
+      "exact_projector_admission": 0.04344017874936173,
+      "initial_exterior_weight": 0.04344017842821828,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999995891044654,
+            0.9999999999972725
+          ],
+          "signal": 2.6799808234518197e-08
+        },
+        {
+          "fidelity": [
+            0.9999995916883039,
+            0.9999999999999092
+          ],
+          "signal": 2.143744159451706e-08
+        }
+      ]
+    },
+    "12/4029/3": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 19304171,
+            "ejecta_interval": [
+              0.9999852466627299,
+              1.0
+            ],
+            "ejecta_minus": 1204801,
+            "filled_meter": {
+              "fidelity": [
+                0.9999410707923193,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.4753337270079214e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 1204801
+          },
+          {
+            "admitted": 19306017,
+            "ejecta_interval": [
+              0.9999852683174408,
+              1.0
+            ],
+            "ejecta_minus": 1206572,
+            "filled_meter": {
+              "fidelity": [
+                0.999941088701736,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.4731682559165904e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 1206572
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 19309238,
+            "ejecta_interval": [
+              0.99998526461705,
+              1.0
+            ],
+            "ejecta_minus": 1206269,
+            "filled_meter": {
+              "fidelity": [
+                0.9999411014889386,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.99998526461705,
+              1.0
+            ],
+            "hole_minus": 1206269,
+            "two_moves": 1206269
+          },
+          {
+            "admitted": 19308559,
+            "ejecta_interval": [
+              0.9999852897991122,
+              1.0
+            ],
+            "ejecta_minus": 1208334,
+            "filled_meter": {
+              "fidelity": [
+                0.9999410790337689,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999852897991122,
+              1.0
+            ],
+            "hole_minus": 1208334,
+            "two_moves": 1208334
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 19301006,
+            "ejecta_interval": [
+              0.4973033418827253,
+              0.5027323083016753
+            ],
+            "ejecta_minus": 603092,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5033897374869878
+              ],
+              "signal": 2.998117305403846
+            },
+            "hole_interval": [
+              0.0,
+              1.4736946710169896e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 1206141
+          },
+          {
+            "admitted": 19313237,
+            "ejecta_interval": [
+              0.49692527054313107,
+              0.5023483734796553
+            ],
+            "ejecta_minus": 603936,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5031398931550033
+              ],
+              "signal": 2.9996138828615706
+            },
+            "hole_interval": [
+              0.0,
+              1.4705138303705567e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 1208750
+          }
+        ],
+        "free": [
+          {
+            "admitted": 19309872,
+            "ejecta_interval": [
+              0.9502765833578457,
+              0.952610860846872
+            ],
+            "ejecta_minus": 1146939,
+            "filled_meter": {
+              "fidelity": [
+                0.9332142154235213,
+                0.9681685795890776
+              ],
+              "signal": 0.1955786049236935
+            },
+            "hole_interval": [
+              0.0,
+              1.4745259753756734e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 1205461
+          },
+          {
+            "admitted": 19307214,
+            "ejecta_interval": [
+              0.9501473056852306,
+              0.952481857465963
+            ],
+            "ejecta_minus": 1149408,
+            "filled_meter": {
+              "fidelity": [
+                0.9333338999026353,
+                0.9682279071230138
+              ],
+              "signal": 0.19522103861718654
+            },
+            "hole_interval": [
+              0.0,
+              1.4711588839255718e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 1208220
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 19302448,
+            "ejecta_interval": [
+              0.9999852577976022,
+              1.0
+            ],
+            "ejecta_minus": 1205711,
+            "filled_meter": {
+              "fidelity": [
+                0.9999410924143807,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4967505054360833,
+              0.5021804368149319
+            ],
+            "hole_minus": 602211,
+            "two_moves": 1205711
+          },
+          {
+            "admitted": 19307721,
+            "ejecta_interval": [
+              0.9999852968200785,
+              1.0
+            ],
+            "ejecta_minus": 1208911,
+            "filled_meter": {
+              "fidelity": [
+                0.9999410643192785,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.498016131251764,
+              0.5034388687290812
+            ],
+            "hole_minus": 605335,
+            "two_moves": 1208911
+          }
+        ]
+      },
+      "exact_projector_admission": 0.0044952423745076445,
+      "initial_exterior_weight": 0.0044952423295529865,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999962469302309,
+            0.9999999999999999
+          ],
+          "signal": 5.17946241634456e-08
+        },
+        {
+          "fidelity": [
+            0.999996246079767,
+            0.9999999999999999
+          ],
+          "signal": 5.183273018176857e-08
+        }
+      ]
+    },
+    "12/4049/2": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 45250954,
+            "ejecta_interval": [
+              0.9999937120338542,
+              1.0
+            ],
+            "ejecta_minus": 2826814,
+            "filled_meter": {
+              "fidelity": [
+                0.9999748668040115,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              6.287966145768209e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2826814
+          },
+          {
+            "admitted": 45234910,
+            "ejecta_interval": [
+              0.9999937129012479,
+              1.0
+            ],
+            "ejecta_minus": 2827204,
+            "filled_meter": {
+              "fidelity": [
+                0.9999748390202077,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              6.2870987520557975e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2827204
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 45243480,
+            "ejecta_interval": [
+              0.9999937129879742,
+              1.0
+            ],
+            "ejecta_minus": 2827243,
+            "filled_meter": {
+              "fidelity": [
+                0.9999748529499242,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999937129879742,
+              1.0
+            ],
+            "hole_minus": 2827243,
+            "two_moves": 2827243
+          },
+          {
+            "admitted": 45246252,
+            "ejecta_interval": [
+              0.9999937186022925,
+              1.0
+            ],
+            "ejecta_minus": 2829770,
+            "filled_meter": {
+              "fidelity": [
+                0.9999748448607844,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999937186022925,
+              1.0
+            ],
+            "hole_minus": 2829770,
+            "two_moves": 2829770
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 45237627,
+            "ejecta_interval": [
+              0.4980448946093612,
+              0.5015916901826425
+            ],
+            "ejecta_minus": 1412459,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5020726215725286
+              ],
+              "signal": 2.9996312464747286
+            },
+            "hole_interval": [
+              0.0,
+              6.289899738054494e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2825945
+          },
+          {
+            "admitted": 45244740,
+            "ejecta_interval": [
+              0.49830083227612465,
+              0.5018481904077337
+            ],
+            "ejecta_minus": 1412735,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5019408238151135
+              ],
+              "signal": 3.0004234221084785
+            },
+            "hole_interval": [
+              0.0,
+              6.291894652954433e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2825049
+          }
+        ],
+        "free": [
+          {
+            "admitted": 45237655,
+            "ejecta_interval": [
+              0.9502353290987487,
+              0.9517655467810759
+            ],
+            "ejecta_minus": 2691030,
+            "filled_meter": {
+              "fidelity": [
+                0.9338376890165614,
+                0.9679341877469961
+              ],
+              "signal": 0.19540063226963084
+            },
+            "hole_interval": [
+              0.0,
+              6.28161525040305e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2829672
+          },
+          {
+            "admitted": 45223400,
+            "ejecta_interval": [
+              0.9504019051234134,
+              0.9519309639742217
+            ],
+            "ejecta_minus": 2686917,
+            "filled_meter": {
+              "fidelity": [
+                0.9336483516929395,
+                0.9678409651775575
+              ],
+              "signal": 0.19596430712441743
+            },
+            "hole_interval": [
+              0.0,
+              6.2923289818606065e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2824854
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 45235142,
+            "ejecta_interval": [
+              0.9999937139884882,
+              1.0
+            ],
+            "ejecta_minus": 2827693,
+            "filled_meter": {
+              "fidelity": [
+                0.9999748620479196,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49819974306272896,
+              0.5017454424021711
+            ],
+            "hole_minus": 1413769,
+            "two_moves": 2827693
+          },
+          {
+            "admitted": 45235946,
+            "ejecta_interval": [
+              0.9999937099288737,
+              1.0
+            ],
+            "ejecta_minus": 2825868,
+            "filled_meter": {
+              "fidelity": [
+                0.9999748599146583,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49811333937127356,
+              0.5016601834263253
+            ],
+            "hole_minus": 1412614,
+            "two_moves": 2825868
+          }
+        ]
+      },
+      "exact_projector_admission": 0.010533418859602062,
+      "initial_exterior_weight": 0.01053341881512701,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999983981971868,
+            1.0
+          ],
+          "signal": 2.210759874425302e-08
+        },
+        {
+          "fidelity": [
+            0.9999984283877047,
+            1.0
+          ],
+          "signal": 0.0
+        }
+      ]
+    },
+    "13/0/1": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 198886828,
+            "ejecta_interval": [
+              0.9999985696172967,
+              1.0
+            ],
+            "ejecta_minus": 12426712,
+            "filled_meter": {
+              "fidelity": [
+                0.9999941699237204,
+                0.9999999999999999
+              ],
+              "signal": 8.049659962239045e-08
+            },
+            "hole_interval": [
+              0.0,
+              1.43038270328244e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 12426712
+          },
+          {
+            "admitted": 198883223,
+            "ejecta_interval": [
+              0.9999985699177737,
+              1.0
+            ],
+            "ejecta_minus": 12429323,
+            "filled_meter": {
+              "fidelity": [
+                0.9999942789639398,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.4300822263058066e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 12429323
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 198873305,
+            "ejecta_interval": [
+              0.9999985695209469,
+              1.0
+            ],
+            "ejecta_minus": 12425875,
+            "filled_meter": {
+              "fidelity": [
+                0.9999942805423209,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999985695209469,
+              1.0
+            ],
+            "hole_minus": 12425875,
+            "two_moves": 12425875
+          },
+          {
+            "admitted": 198863138,
+            "ejecta_interval": [
+              0.9999985696204045,
+              1.0
+            ],
+            "ejecta_minus": 12426739,
+            "filled_meter": {
+              "fidelity": [
+                0.9999942793697137,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999985696204045,
+              1.0
+            ],
+            "hole_minus": 12426739,
+            "two_moves": 12426739
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 198863102,
+            "ejecta_interval": [
+              0.49926694175163333,
+              0.5009582902256204
+            ],
+            "ejecta_minus": 6214981,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5010228491913327
+              ],
+              "signal": 2.999621256382852
+            },
+            "hole_interval": [
+              0.0,
+              1.4303307926955e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 12427163
+          },
+          {
+            "admitted": 198891932,
+            "ejecta_interval": [
+              0.49919094742174364,
+              0.5008820133160404
+            ],
+            "ejecta_minus": 6216112,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5010102023382459
+              ],
+              "signal": 2.9996971006390605
+            },
+            "hole_interval": [
+              0.0,
+              1.4298528393519305e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 12431317
+          }
+        ],
+        "free": [
+          {
+            "admitted": 198875482,
+            "ejecta_interval": [
+              0.9508030099901321,
+              0.9515319438139531
+            ],
+            "ejecta_minus": 11823323,
+            "filled_meter": {
+              "fidelity": [
+                0.934411564268715,
+                0.9676878958375797
+              ],
+              "signal": 0.19530980427320452
+            },
+            "hole_interval": [
+              0.0,
+              1.4299679836904389e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 12430316
+          },
+          {
+            "admitted": 198863317,
+            "ejecta_interval": [
+              0.9508208894877752,
+              0.9515497499112784
+            ],
+            "ejecta_minus": 11821826,
+            "filled_meter": {
+              "fidelity": [
+                0.934386135090145,
+                0.9676752269848939
+              ],
+              "signal": 0.19538595557549682
+            },
+            "hole_interval": [
+              0.0,
+              1.4301758888279892e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 12428509
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 198885307,
+            "ejecta_interval": [
+              0.9999985699566619,
+              1.0
+            ],
+            "ejecta_minus": 12429661,
+            "filled_meter": {
+              "fidelity": [
+                0.9999942790307774,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4990679644665274,
+              0.5007591429511391
+            ],
+            "hole_minus": 6213756,
+            "two_moves": 12429661
+          },
+          {
+            "admitted": 198871026,
+            "ejecta_interval": [
+              0.9999985694941232,
+              1.0
+            ],
+            "ejecta_minus": 12425642,
+            "filled_meter": {
+              "fidelity": [
+                0.9999942797341945,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4990982609088618,
+              0.5007897128823583
+            ],
+            "hole_minus": 6212125,
+            "two_moves": 12425642
+          }
+        ]
+      },
+      "exact_projector_admission": 0.0463035596348904,
+      "initial_exterior_weight": 0.04630355951348303,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999996424873029,
+            1.0
+          ],
+          "signal": 0.0
+        },
+        {
+          "fidelity": [
+            0.9999996306895983,
+            0.9999999999999148
+          ],
+          "signal": 1.0056083329814962e-08
+        }
+      ]
+    },
+    "13/0/10": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 13375961,
+            "ejecta_interval": [
+              0.9999787229319791,
+              1.0
+            ],
+            "ejecta_minus": 835396,
+            "filled_meter": {
+              "fidelity": [
+                0.9999149101164088,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              2.1277068020908452e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 835396
+          },
+          {
+            "admitted": 13372629,
+            "ejecta_interval": [
+              0.9999787062110744,
+              1.0
+            ],
+            "ejecta_minus": 834740,
+            "filled_meter": {
+              "fidelity": [
+                0.9999149326330196,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              2.1293788925569324e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 834740
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 13372170,
+            "ejecta_interval": [
+              0.9999787232121363,
+              1.0
+            ],
+            "ejecta_minus": 835407,
+            "filled_meter": {
+              "fidelity": [
+                0.9999149326865144,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999787232121363,
+              1.0
+            ],
+            "hole_minus": 835407,
+            "two_moves": 835407
+          },
+          {
+            "admitted": 13376154,
+            "ejecta_interval": [
+              0.9999787289919149,
+              1.0
+            ],
+            "ejecta_minus": 835634,
+            "filled_meter": {
+              "fidelity": [
+                0.9999149254955664,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999787289919149,
+              1.0
+            ],
+            "hole_minus": 835634,
+            "two_moves": 835634
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 13373585,
+            "ejecta_interval": [
+              0.4958456856036495,
+              0.5023716971264183
+            ],
+            "ejecta_minus": 416608,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5043865737949453
+              ],
+              "signal": 2.995827202926848
+            },
+            "hole_interval": [
+              0.0,
+              2.1294707296948268e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 834704
+          },
+          {
+            "admitted": 13372966,
+            "ejecta_interval": [
+              0.4968232748251152,
+              0.5033441817465907
+            ],
+            "ejecta_minus": 418077,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5034469577857164
+              ],
+              "signal": 3.0014817389151722
+            },
+            "hole_interval": [
+              0.0,
+              2.126133970981048e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 836014
+          }
+        ],
+        "free": [
+          {
+            "admitted": 13376451,
+            "ejecta_interval": [
+              0.9498036679512643,
+              0.9526130981382506
+            ],
+            "ejecta_minus": 795180,
+            "filled_meter": {
+              "fidelity": [
+                0.932889499692118,
+                0.9683254876694202
+              ],
+              "signal": 0.1955530822748107
+            },
+            "hole_interval": [
+              0.0,
+              2.1262789405729343e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 835957
+          },
+          {
+            "admitted": 13375143,
+            "ejecta_interval": [
+              0.9493934903533037,
+              0.9522163969846391
+            ],
+            "ejecta_minus": 793446,
+            "filled_meter": {
+              "fidelity": [
+                0.9328463994366161,
+                0.9683058616598281
+              ],
+              "signal": 0.19567662268954433
+            },
+            "hole_interval": [
+              0.0,
+              2.1300219189002156e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 834488
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 13373702,
+            "ejecta_interval": [
+              0.9999787162824486,
+              1.0
+            ],
+            "ejecta_minus": 835135,
+            "filled_meter": {
+              "fidelity": [
+                0.9999149046158969,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4965480470717478,
+              0.503072384348136
+            ],
+            "hole_minus": 417409,
+            "two_moves": 835135
+          },
+          {
+            "admitted": 13376569,
+            "ejecta_interval": [
+              0.9999787345395841,
+              1.0
+            ],
+            "ejecta_minus": 835852,
+            "filled_meter": {
+              "fidelity": [
+                0.9999148718060719,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49584197323521584,
+              0.502363501574323
+            ],
+            "hole_minus": 417176,
+            "two_moves": 835852
+          }
+        ]
+      },
+      "exact_projector_admission": 0.003114185754625549,
+      "initial_exterior_weight": 0.0031141856683060353,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.999994684626704,
+            1.0
+          ],
+          "signal": 0.0
+        },
+        {
+          "fidelity": [
+            0.9999946840675806,
+            1.0
+          ],
+          "signal": 0.0
+        }
+      ]
+    },
+    "13/0/2": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 9997501,
+            "ejecta_interval": [
+              0.999971522092934,
+              1.0
+            ],
+            "ejecta_minus": 624158,
+            "filled_meter": {
+              "fidelity": [
+                0.9998863230841606,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              2.8477907065949104e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 624158
+          },
+          {
+            "admitted": 10002731,
+            "ejecta_interval": [
+              0.9999716285936255,
+              1.0
+            ],
+            "ejecta_minus": 626501,
+            "filled_meter": {
+              "fidelity": [
+                0.9998862547579296,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              2.8371406374461117e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 626501
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 9999325,
+            "ejecta_interval": [
+              0.9999715801013794,
+              1.0
+            ],
+            "ejecta_minus": 625432,
+            "filled_meter": {
+              "fidelity": [
+                0.999886269471425,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999715801013794,
+              1.0
+            ],
+            "hole_minus": 625432,
+            "two_moves": 625432
+          },
+          {
+            "admitted": 9996842,
+            "ejecta_interval": [
+              0.9999715522649937,
+              1.0
+            ],
+            "ejecta_minus": 624820,
+            "filled_meter": {
+              "fidelity": [
+                0.9998862038897991,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999715522649937,
+              1.0
+            ],
+            "hole_minus": 624820,
+            "two_moves": 624820
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 9999698,
+            "ejecta_interval": [
+              0.49561371893611206,
+              0.5031522020498281
+            ],
+            "ejecta_minus": 312386,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.504921994135618
+              ],
+              "signal": 2.9960645347367887
+            },
+            "hole_interval": [
+              0.0,
+              2.8414810275934066e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 625544
+          },
+          {
+            "admitted": 9993921,
+            "ejecta_interval": [
+              0.49715664474260834,
+              0.5047032981729476
+            ],
+            "ejecta_minus": 312675,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5042451495236524
+              ],
+              "signal": 3.0001583046229747
+            },
+            "hole_interval": [
+              0.0,
+              2.8476492746731807e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 624189
+          }
+        ],
+        "free": [
+          {
+            "admitted": 9992580,
+            "ejecta_interval": [
+              0.9494361824002165,
+              0.9526869682826763
+            ],
+            "ejecta_minus": 595477,
+            "filled_meter": {
+              "fidelity": [
+                0.9324240557803158,
+                0.9683951149310067
+              ],
+              "signal": 0.1959964134341966
+            },
+            "hole_interval": [
+              0.0,
+              2.838925983317253e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 626107
+          },
+          {
+            "admitted": 9998567,
+            "ejecta_interval": [
+              0.9496410050488884,
+              0.9528857244632096
+            ],
+            "ejecta_minus": 595493,
+            "filled_meter": {
+              "fidelity": [
+                0.9326617095444364,
+                0.9685109460455247
+              ],
+              "signal": 0.19529234435701942
+            },
+            "hole_interval": [
+              0.0,
+              2.8394520463770334e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 625991
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 9996149,
+            "ejecta_interval": [
+              0.9999716089263765,
+              1.0
+            ],
+            "ejecta_minus": 626067,
+            "filled_meter": {
+              "fidelity": [
+                0.999886140989372,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49550320667732983,
+              0.5030385381566289
+            ],
+            "hole_minus": 312577,
+            "two_moves": 626067
+          },
+          {
+            "admitted": 10000767,
+            "ejecta_interval": [
+              0.9999715558158,
+              1.0
+            ],
+            "ejecta_minus": 624898,
+            "filled_meter": {
+              "fidelity": [
+                0.9998861761441974,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4972209396100392,
+              0.5047633089936852
+            ],
+            "hole_minus": 313069,
+            "two_moves": 624898
+          }
+        ]
+      },
+      "exact_projector_admission": 0.002327870780458924,
+      "initial_exterior_weight": 0.0023278707530428877,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999928879074342,
+            1.0
+          ],
+          "signal": 0.0
+        },
+        {
+          "fidelity": [
+            0.999992617284847,
+            0.9999999999999998
+          ],
+          "signal": 1.9998818139223973e-07
+        }
+      ]
+    },
+    "13/0/4": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 1956154,
+            "ejecta_interval": [
+              0.9998545954194793,
+              1.0
+            ],
+            "ejecta_minus": 122236,
+            "filled_meter": {
+              "fidelity": [
+                0.9994064463188862,
+                0.9999999999999905
+              ],
+              "signal": 8.179758369937753e-06
+            },
+            "hole_interval": [
+              0.0,
+              0.0001454045805207027
+            ],
+            "hole_minus": 0,
+            "two_moves": 122236
+          },
+          {
+            "admitted": 1957714,
+            "ejecta_interval": [
+              0.9998548139499526,
+              1.0
+            ],
+            "ejecta_minus": 122420,
+            "filled_meter": {
+              "fidelity": [
+                0.999416453359359,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              0.00014518605004743002
+            ],
+            "hole_minus": 0,
+            "two_moves": 122420
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 1954453,
+            "ejecta_interval": [
+              0.9998544191670106,
+              1.0
+            ],
+            "ejecta_minus": 122088,
+            "filled_meter": {
+              "fidelity": [
+                0.9994194535054345,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9998544191670106,
+              1.0
+            ],
+            "hole_minus": 122088,
+            "two_moves": 122088
+          },
+          {
+            "admitted": 1954352,
+            "ejecta_interval": [
+              0.9998546346608437,
+              1.0
+            ],
+            "ejecta_minus": 122269,
+            "filled_meter": {
+              "fidelity": [
+                0.999419288020323,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9998546346608437,
+              1.0
+            ],
+            "hole_minus": 122269,
+            "two_moves": 122269
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 1953515,
+            "ejecta_interval": [
+              0.4919227495013121,
+              0.5089955113634576
+            ],
+            "ejecta_minus": 61029,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5091206928112677
+              ],
+              "signal": 3.003022537233328
+            },
+            "hole_interval": [
+              0.0,
+              0.0001457503422123141
+            ],
+            "hole_minus": 0,
+            "two_moves": 121946
+          },
+          {
+            "admitted": 1954466,
+            "ejecta_interval": [
+              0.4905235068571824,
+              0.5075917678956379
+            ],
+            "ejecta_minus": 60890,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5109525727421502
+              ],
+              "signal": 2.9918982708671233
+            },
+            "hole_interval": [
+              0.0,
+              0.0001456738948518721
+            ],
+            "hole_minus": 0,
+            "two_moves": 122010
+          }
+        ],
+        "free": [
+          {
+            "admitted": 1957148,
+            "ejecta_interval": [
+              0.9473549253533761,
+              0.95470101255674
+            ],
+            "ejecta_minus": 116543,
+            "filled_meter": {
+              "fidelity": [
+                0.9294388043201853,
+                0.9697517316377782
+              ],
+              "signal": 0.19565314747512297
+            },
+            "hole_interval": [
+              0.0,
+              0.00014505216910321028
+            ],
+            "hole_minus": 0,
+            "two_moves": 122533
+          },
+          {
+            "admitted": 1954702,
+            "ejecta_interval": [
+              0.9476869443096732,
+              0.955024878003105
+            ],
+            "ejecta_minus": 116098,
+            "filled_meter": {
+              "fidelity": [
+                0.9292970453220851,
+                0.9696881296979735
+              ],
+              "signal": 0.1960574266171989
+            },
+            "hole_interval": [
+              0.0,
+              0.0001456583762800001
+            ],
+            "hole_minus": 0,
+            "two_moves": 122023
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 1952460,
+            "ejecta_interval": [
+              0.9998547748053397,
+              1.0
+            ],
+            "ejecta_minus": 122387,
+            "filled_meter": {
+              "fidelity": [
+                0.9994184832666231,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.48964507415906405,
+              0.5066869458993175
+            ],
+            "hole_minus": 60969,
+            "two_moves": 122387
+          },
+          {
+            "admitted": 1955281,
+            "ejecta_interval": [
+              0.9998542747509207,
+              1.0
+            ],
+            "ejecta_minus": 121967,
+            "filled_meter": {
+              "fidelity": [
+                0.9994188881681765,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.48848476662533213,
+              0.50555576281312
+            ],
+            "hole_minus": 60620,
+            "two_moves": 121967
+          }
+        ]
+      },
+      "exact_projector_admission": 0.00045511841655239405,
+      "initial_exterior_weight": 0.0004551183993453239,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999636226079923,
+            1.0
+          ],
+          "signal": 0.0
+        },
+        {
+          "fidelity": [
+            0.9999636361611371,
+            1.0
+          ],
+          "signal": 0.0
+        }
+      ]
+    },
+    "13/1135/10": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 368704029,
+            "ejecta_interval": [
+              0.999999228717858,
+              1.0
+            ],
+            "ejecta_minus": 23045989,
+            "filled_meter": {
+              "fidelity": [
+                0.9999969149490066,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              7.712821420424731e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 23045989
+          },
+          {
+            "admitted": 368722404,
+            "ejecta_interval": [
+              0.9999990514803623,
+              0.9999999999999998
+            ],
+            "ejecta_minus": 23046492,
+            "filled_meter": {
+              "fidelity": [
+                0.9999967372475103,
+                0.9999999999999999
+              ],
+              "signal": 1.3018419185913162e-07
+            },
+            "hole_interval": [
+              0.0,
+              7.712652749791715e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 23046493
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 368677301,
+            "ejecta_interval": [
+              0.9999992286259464,
+              1.0
+            ],
+            "ejecta_minus": 23043243,
+            "filled_meter": {
+              "fidelity": [
+                0.9999969150572965,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999992286259464,
+              1.0
+            ],
+            "hole_minus": 23043243,
+            "two_moves": 23043243
+          },
+          {
+            "admitted": 368716305,
+            "ejecta_interval": [
+              0.999999228765211,
+              1.0
+            ],
+            "ejecta_minus": 23047404,
+            "filled_meter": {
+              "fidelity": [
+                0.9999969143798366,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.999999228765211,
+              1.0
+            ],
+            "hole_minus": 23047404,
+            "two_moves": 23047404
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 368696835,
+            "ejecta_interval": [
+              0.49942581212332793,
+              0.5006677270404306
+            ],
+            "ejecta_minus": 11525650,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5007134677586935
+              ],
+              "signal": 2.9999490088160825
+            },
+            "hole_interval": [
+              0.0,
+              7.711765679374594e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 23049144
+          },
+          {
+            "admitted": 368734057,
+            "ejecta_interval": [
+              0.4993285328194573,
+              0.5005702020983677
+            ],
+            "ejecta_minus": 11527965,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5006632324817382
+              ],
+              "signal": 3.000251093152002
+            },
+            "hole_interval": [
+              0.0,
+              7.708715189513882e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 23058265
+          }
+        ],
+        "free": [
+          {
+            "admitted": 368716241,
+            "ejecta_interval": [
+              0.9508415087330699,
+              0.9513771764307926
+            ],
+            "ejecta_minus": 21917518,
+            "filled_meter": {
+              "fidelity": [
+                0.9345207802786398,
+                0.9676141275672128
+              ],
+              "signal": 0.19537150543156606
+            },
+            "hole_interval": [
+              0.0,
+              7.713436595002676e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 23044151
+          },
+          {
+            "admitted": 368709708,
+            "ejecta_interval": [
+              0.9508996017853055,
+              0.9514349003204923
+            ],
+            "ejecta_minus": 21924432,
+            "filled_meter": {
+              "fidelity": [
+                0.9344846273310274,
+                0.9675961309450553
+              ],
+              "signal": 0.1954797249086074
+            },
+            "hole_interval": [
+              0.0,
+              7.711473601901275e-07
+            ],
+            "hole_minus": 0,
+            "two_moves": 23050017
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 368714498,
+            "ejecta_interval": [
+              0.9999992287376365,
+              1.0
+            ],
+            "ejecta_minus": 23046580,
+            "filled_meter": {
+              "fidelity": [
+                0.999996914691058,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49926610632455876,
+              0.5005080903399466
+            ],
+            "hole_minus": 11520688,
+            "two_moves": 23046580
+          },
+          {
+            "admitted": 368693698,
+            "ejecta_interval": [
+              0.999999228587013,
+              1.0
+            ],
+            "ejecta_minus": 23042080,
+            "filled_meter": {
+              "fidelity": [
+                0.999996914766161,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4994528989749517,
+              0.5006950042148093
+            ],
+            "hole_minus": 11522744,
+            "two_moves": 23042080
+          }
+        ]
+      },
+      "exact_projector_admission": 0.08584746390430055,
+      "initial_exterior_weight": 0.0858474635372144,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999997910490225,
+            0.9999999999986658
+          ],
+          "signal": 1.3560885310300855e-08
+        },
+        {
+          "fidelity": [
+            0.99999979339305,
+            0.999999999999954
+          ],
+          "signal": 1.0848681014184952e-08
+        }
+      ]
+    },
+    "13/1642/1": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 175801461,
+            "ejecta_interval": [
+              0.9999983815970258,
+              1.0
+            ],
+            "ejecta_minus": 10983020,
+            "filled_meter": {
+              "fidelity": [
+                0.9999935280138683,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.6184029741905803e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10983020
+          },
+          {
+            "admitted": 175821861,
+            "ejecta_interval": [
+              0.9999983826358001,
+              1.0
+            ],
+            "ejecta_minus": 10990074,
+            "filled_meter": {
+              "fidelity": [
+                0.9999935281171344,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.6173641999017718e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10990074
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 175810472,
+            "ejecta_interval": [
+              0.9999983820522244,
+              1.0
+            ],
+            "ejecta_minus": 10986110,
+            "filled_meter": {
+              "fidelity": [
+                0.9999935287465291,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999983820522244,
+              1.0
+            ],
+            "hole_minus": 10986110,
+            "two_moves": 10986110
+          },
+          {
+            "admitted": 175788067,
+            "ejecta_interval": [
+              0.9999983816387262,
+              1.0
+            ],
+            "ejecta_minus": 10983303,
+            "filled_meter": {
+              "fidelity": [
+                0.9999935280234706,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999983816387262,
+              1.0
+            ],
+            "hole_minus": 10983303,
+            "two_moves": 10983303
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 175799492,
+            "ejecta_interval": [
+              0.4992345343010124,
+              0.5010332004291853
+            ],
+            "ejecta_minus": 5495703,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5011220900909026
+              ],
+              "signal": 2.999393730397756
+            },
+            "hole_interval": [
+              0.0,
+              1.6176011715662852e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10988464
+          },
+          {
+            "admitted": 175786089,
+            "ejecta_interval": [
+              0.49916993246074426,
+              0.5009688948436424
+            ],
+            "ejecta_minus": 5493185,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5011138388866383
+              ],
+              "signal": 2.9994417412875167
+            },
+            "hole_interval": [
+              0.0,
+              1.6181340961596291e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10984845
+          }
+        ],
+        "free": [
+          {
+            "admitted": 175817611,
+            "ejecta_interval": [
+              0.9506788872245827,
+              0.9514550322479668
+            ],
+            "ejecta_minus": 10447933,
+            "filled_meter": {
+              "fidelity": [
+                0.9343780549068572,
+                0.967701964962539
+              ],
+              "signal": 0.1953166560978935
+            },
+            "hole_interval": [
+              0.0,
+              1.6180412987232273e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10985475
+          },
+          {
+            "admitted": 175816393,
+            "ejecta_interval": [
+              0.9506927918534394,
+              0.9514687880717188
+            ],
+            "ejecta_minus": 10449289,
+            "filled_meter": {
+              "fidelity": [
+                0.934248286782076,
+                0.9676375039107535
+              ],
+              "signal": 0.1957046972025489
+            },
+            "hole_interval": [
+              0.0,
+              1.6178548523093639e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10986741
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 175805323,
+            "ejecta_interval": [
+              0.9999983821975688,
+              1.0
+            ],
+            "ejecta_minus": 10987097,
+            "filled_meter": {
+              "fidelity": [
+                0.9999935279451315,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49901537482022,
+              0.5008141528418686
+            ],
+            "hole_minus": 5492612,
+            "two_moves": 10987097
+          },
+          {
+            "admitted": 175801713,
+            "ejecta_interval": [
+              0.9999983823710055,
+              1.0
+            ],
+            "ejecta_minus": 10988275,
+            "filled_meter": {
+              "fidelity": [
+                0.99999340428181,
+                0.9999999999999999
+              ],
+              "signal": 9.106296248032926e-08
+            },
+            "hole_interval": [
+              0.4990890559146256,
+              0.5008877375374252
+            ],
+            "hole_minus": 5494010,
+            "two_moves": 10988275
+          }
+        ]
+      },
+      "exact_projector_admission": 0.040931087043097725,
+      "initial_exterior_weight": 0.040931086938494905,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999995955567231,
+            1.0
+          ],
+          "signal": 0.0
+        },
+        {
+          "fidelity": [
+            0.9999995878032049,
+            1.0
+          ],
+          "signal": 5.688061766844744e-09
+        }
+      ]
+    },
+    "13/185/1": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 42013301,
+            "ejecta_interval": [
+              0.9999932293086422,
+              1.0
+            ],
+            "ejecta_minus": 2625272,
+            "filled_meter": {
+              "fidelity": [
+                0.9999729387331547,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              6.770691357793623e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2625272
+          },
+          {
+            "admitted": 42026914,
+            "ejecta_interval": [
+              0.9999932294659597,
+              1.0
+            ],
+            "ejecta_minus": 2625333,
+            "filled_meter": {
+              "fidelity": [
+                0.999972932671225,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              6.770534040301257e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2625333
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 42019676,
+            "ejecta_interval": [
+              0.9999932313171146,
+              1.0
+            ],
+            "ejecta_minus": 2626051,
+            "filled_meter": {
+              "fidelity": [
+                0.9999729286456346,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999932313171146,
+              1.0
+            ],
+            "hole_minus": 2626051,
+            "two_moves": 2626051
+          },
+          {
+            "admitted": 42031275,
+            "ejecta_interval": [
+              0.9999932362623088,
+              1.0
+            ],
+            "ejecta_minus": 2627971,
+            "filled_meter": {
+              "fidelity": [
+                0.9999729235180753,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999932362623088,
+              1.0
+            ],
+            "hole_minus": 2627971,
+            "two_moves": 2627971
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 42016593,
+            "ejecta_interval": [
+              0.4981159702165874,
+              0.5017945768356894
+            ],
+            "ejecta_minus": 1313410,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5020065401245846
+              ],
+              "signal": 3.0004787565630013
+            },
+            "hole_interval": [
+              0.0,
+              6.766096059318549e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2627055
+          },
+          {
+            "admitted": 42037920,
+            "ejecta_interval": [
+              0.498476171681566,
+              0.5021544569614821
+            ],
+            "ejecta_minus": 1314585,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5021814140288363
+              ],
+              "signal": 2.9994244322818915
+            },
+            "hole_interval": [
+              0.0,
+              6.764916669621535e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2627513
+          }
+        ],
+        "free": [
+          {
+            "admitted": 42023664,
+            "ejecta_interval": [
+              0.9505082027475582,
+              0.9520918219731748
+            ],
+            "ejecta_minus": 2498799,
+            "filled_meter": {
+              "fidelity": [
+                0.9337915780728071,
+                0.9679500152951737
+              ],
+              "signal": 0.1954192171600245
+            },
+            "hole_interval": [
+              0.0,
+              6.766987311945805e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2626709
+          },
+          {
+            "admitted": 42025808,
+            "ejecta_interval": [
+              0.9503038774108755,
+              0.9518901082121283
+            ],
+            "ejecta_minus": 2499894,
+            "filled_meter": {
+              "fidelity": [
+                0.9338454968454416,
+                0.9679761004696382
+              ],
+              "signal": 0.19526010053447185
+            },
+            "hole_interval": [
+              0.0,
+              6.762579706331984e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 2628421
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 42022783,
+            "ejecta_interval": [
+              0.9999932294711176,
+              1.0
+            ],
+            "ejecta_minus": 2625335,
+            "filled_meter": {
+              "fidelity": [
+                0.9999729173610186,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49810010249910275,
+              0.5017799139350986
+            ],
+            "hole_minus": 1312510,
+            "two_moves": 2625335
+          },
+          {
+            "admitted": 42031470,
+            "ejecta_interval": [
+              0.9999932374357308,
+              1.0
+            ],
+            "ejecta_minus": 2628427,
+            "filled_meter": {
+              "fidelity": [
+                0.9999729274667046,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49759982063187497,
+              0.5012774647324828
+            ],
+            "hole_minus": 1312738,
+            "two_moves": 2628427
+          }
+        ]
+      },
+      "exact_projector_admission": 0.009784622542983148,
+      "initial_exterior_weight": 0.009784622404181915,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999982432653629,
+            1.0
+          ],
+          "signal": 4.7593860592061284e-08
+        },
+        {
+          "fidelity": [
+            0.9999982757340499,
+            1.0
+          ],
+          "signal": 2.379591311379208e-08
+        }
+      ]
+    },
+    "13/2086/10": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 6736561,
+            "ejecta_interval": [
+              0.999957843451655,
+              1.0
+            ],
+            "ejecta_minus": 421633,
+            "filled_meter": {
+              "fidelity": [
+                0.9998312706096749,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              4.215654834505145e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 421633
+          },
+          {
+            "admitted": 6744383,
+            "ejecta_interval": [
+              0.9999579475749242,
+              1.0
+            ],
+            "ejecta_minus": 422677,
+            "filled_meter": {
+              "fidelity": [
+                0.9998280597585267,
+                0.9999999999999972
+              ],
+              "signal": 2.3737350959107664e-06
+            },
+            "hole_interval": [
+              0.0,
+              4.205242507582252e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 422677
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 6738590,
+            "ejecta_interval": [
+              0.9999578727260028,
+              1.0
+            ],
+            "ejecta_minus": 421926,
+            "filled_meter": {
+              "fidelity": [
+                0.9998312028442864,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999578727260028,
+              1.0
+            ],
+            "hole_minus": 421926,
+            "two_moves": 421926
+          },
+          {
+            "admitted": 6740657,
+            "ejecta_interval": [
+              0.9999578937823604,
+              1.0
+            ],
+            "ejecta_minus": 422137,
+            "filled_meter": {
+              "fidelity": [
+                0.9998312849032468,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999578937823604,
+              1.0
+            ],
+            "hole_minus": 422137,
+            "two_moves": 422137
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 6741241,
+            "ejecta_interval": [
+              0.49580559170053573,
+              0.5049920123019424
+            ],
+            "ejecta_minus": 210787,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5050466465247276
+              ],
+              "signal": 3.0009290910154074
+            },
+            "hole_interval": [
+              0.0,
+              4.2196078219536304e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 421238
+          },
+          {
+            "admitted": 6742651,
+            "ejecta_interval": [
+              0.49586743561796015,
+              0.5050624701976514
+            ],
+            "ejecta_minus": 210420,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5053370058044491
+              ],
+              "signal": 2.9991836628185147
+            },
+            "hole_interval": [
+              0.0,
+              4.2275260241586565e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 420449
+          }
+        ],
+        "free": [
+          {
+            "admitted": 6732994,
+            "ejecta_interval": [
+              0.9496941415265185,
+              0.9536380595246576
+            ],
+            "ejecta_minus": 400015,
+            "filled_meter": {
+              "fidelity": [
+                0.9318895776026189,
+                0.9686139158282774
+              ],
+              "signal": 0.19605364764564068
+            },
+            "hole_interval": [
+              0.0,
+              4.2288234626042254e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 420320
+          },
+          {
+            "admitted": 6740575,
+            "ejecta_interval": [
+              0.949197006743197,
+              0.953156244169469
+            ],
+            "ejecta_minus": 400535,
+            "filled_meter": {
+              "fidelity": [
+                0.9322022635607865,
+                0.9687635977685434
+              ],
+              "signal": 0.19513559943660114
+            },
+            "hole_interval": [
+              0.0,
+              4.2211610202791405e-05
+            ],
+            "hole_minus": 0,
+            "two_moves": 421083
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 6739875,
+            "ejecta_interval": [
+              0.9999577809704945,
+              1.0
+            ],
+            "ejecta_minus": 421009,
+            "filled_meter": {
+              "fidelity": [
+                0.9998313428754217,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49458969429085764,
+              0.5037786035037736
+            ],
+            "hole_minus": 210161,
+            "two_moves": 421009
+          },
+          {
+            "admitted": 6744752,
+            "ejecta_interval": [
+              0.9999579537423124,
+              1.0
+            ],
+            "ejecta_minus": 422739,
+            "filled_meter": {
+              "fidelity": [
+                0.9998313798266453,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4948437101410531,
+              0.5040138049719844
+            ],
+            "hole_minus": 211128,
+            "two_moves": 422739
+          }
+        ]
+      },
+      "exact_projector_admission": 0.0015694070430115686,
+      "initial_exterior_weight": 0.0015694067012650631,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999886421897083,
+            0.9999999999999993
+          ],
+          "signal": 5.93511548618443e-07
+        },
+        {
+          "fidelity": [
+            0.9999887537598428,
+            0.9999999999949741
+          ],
+          "signal": 5.934951454315569e-07
+        }
+      ]
+    },
+    "13/249/10": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 165322223,
+            "ejecta_interval": [
+              0.9999982800495918,
+              1.0
+            ],
+            "ejecta_minus": 10334572,
+            "filled_meter": {
+              "fidelity": [
+                0.9999931205895826,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.7199504082077155e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10334572
+          },
+          {
+            "admitted": 165377674,
+            "ejecta_interval": [
+              0.9999982803314724,
+              1.0
+            ],
+            "ejecta_minus": 10336266,
+            "filled_meter": {
+              "fidelity": [
+                0.9999931199992124,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.7196685275777668e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10336266
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 165347684,
+            "ejecta_interval": [
+              0.99999827968837,
+              1.0
+            ],
+            "ejecta_minus": 10332402,
+            "filled_meter": {
+              "fidelity": [
+                0.9999931188566047,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.99999827968837,
+              1.0
+            ],
+            "hole_minus": 10332402,
+            "two_moves": 10332402
+          },
+          {
+            "admitted": 165361489,
+            "ejecta_interval": [
+              0.999998280570516,
+              1.0
+            ],
+            "ejecta_minus": 10337703,
+            "filled_meter": {
+              "fidelity": [
+                0.9999931202571704,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.999998280570516,
+              1.0
+            ],
+            "hole_minus": 10337703,
+            "two_moves": 10337703
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 165340357,
+            "ejecta_interval": [
+              0.49891673839684586,
+              0.5007716233536443
+            ],
+            "ejecta_minus": 5164624,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5009608925335918
+              ],
+              "signal": 3.0005496728709913
+            },
+            "hole_interval": [
+              0.0,
+              1.7203006413835098e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10332468
+          },
+          {
+            "admitted": 165351627,
+            "ejecta_interval": [
+              0.49928978453149736,
+              0.5011446709483283
+            ],
+            "ejecta_minus": 5168470,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5010914445784023
+              ],
+              "signal": 2.9997667636150043
+            },
+            "hole_interval": [
+              0.0,
+              1.7203034717860888e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10332451
+          }
+        ],
+        "free": [
+          {
+            "admitted": 165345412,
+            "ejecta_interval": [
+              0.95078618184483,
+              0.9515855472309505
+            ],
+            "ejecta_minus": 9828268,
+            "filled_meter": {
+              "fidelity": [
+                0.9342414666601636,
+                0.9676500728554128
+              ],
+              "signal": 0.19567656313356735
+            },
+            "hole_interval": [
+              0.0,
+              1.7202726707576943e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10332636
+          },
+          {
+            "admitted": 165343412,
+            "ejecta_interval": [
+              0.9507532412486899,
+              0.9515526596157713
+            ],
+            "ejecta_minus": 9832911,
+            "filled_meter": {
+              "fidelity": [
+                0.9342975065654348,
+                0.9676779549586327
+              ],
+              "signal": 0.19550885613266614
+            },
+            "hole_interval": [
+              0.0,
+              1.71940087645428e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 10337875
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 165346900,
+            "ejecta_interval": [
+              0.9999982803782217,
+              1.0
+            ],
+            "ejecta_minus": 10336547,
+            "filled_meter": {
+              "fidelity": [
+                0.9999931223645897,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49908410791774227,
+              0.5009386269273057
+            ],
+            "hole_minus": 5168391,
+            "two_moves": 10336547
+          },
+          {
+            "admitted": 165333236,
+            "ejecta_interval": [
+              0.999998279928591,
+              1.0
+            ],
+            "ejecta_minus": 10333845,
+            "filled_meter": {
+              "fidelity": [
+                0.9999931203970941,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4989187079124628,
+              0.5007734692987678
+            ],
+            "hole_minus": 5165332,
+            "two_moves": 10333845
+          }
+        ]
+      },
+      "exact_projector_admission": 0.03849796316130955,
+      "initial_exterior_weight": 0.03849796307756136,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999995699934466,
+            1.0
+          ],
+          "signal": 0.0
+        },
+        {
+          "fidelity": [
+            0.9999995534778696,
+            1.0
+          ],
+          "signal": 1.2096642595332505e-08
+        }
+      ]
+    },
+    "13/3158/0": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 185996401,
+            "ejecta_interval": [
+              0.9999984707820939,
+              1.0
+            ],
+            "ejecta_minus": 11623558,
+            "filled_meter": {
+              "fidelity": [
+                0.9999938844083739,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.5292179060821809e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11623558
+          },
+          {
+            "admitted": 186010004,
+            "ejecta_interval": [
+              0.9999984712563588,
+              1.0
+            ],
+            "ejecta_minus": 11627164,
+            "filled_meter": {
+              "fidelity": [
+                0.9999938834213503,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.5287436412325661e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11627164
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 186019226,
+            "ejecta_interval": [
+              0.9999984700958227,
+              1.0
+            ],
+            "ejecta_minus": 11618344,
+            "filled_meter": {
+              "fidelity": [
+                0.9999938844194983,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999984700958227,
+              1.0
+            ],
+            "hole_minus": 11618344,
+            "two_moves": 11618344
+          },
+          {
+            "admitted": 186015137,
+            "ejecta_interval": [
+              0.999998470867999,
+              1.0
+            ],
+            "ejecta_minus": 11624211,
+            "filled_meter": {
+              "fidelity": [
+                0.9999937676373433,
+                0.9999999999999999
+              ],
+              "signal": 8.595060075172396e-08
+            },
+            "hole_interval": [
+              0.999998470867999,
+              1.0
+            ],
+            "hole_minus": 11624211,
+            "two_moves": 11624211
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 185992140,
+            "ejecta_interval": [
+              0.4990888169979685,
+              0.5008379454411004
+            ],
+            "ejecta_minus": 5809422,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5008811301210125
+              ],
+              "signal": 3.0006689047036814
+            },
+            "hole_interval": [
+              0.0,
+              1.5297262984104165e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11619695
+          },
+          {
+            "admitted": 186014578,
+            "ejecta_interval": [
+              0.49908063746793474,
+              0.5008300851173224
+            ],
+            "ejecta_minus": 5807209,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5009337193706769
+              ],
+              "signal": 3.000354334791061
+            },
+            "hole_interval": [
+              0.0,
+              1.5302846954057259e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11615455
+          }
+        ],
+        "free": [
+          {
+            "admitted": 186003292,
+            "ejecta_interval": [
+              0.9507877389896024,
+              0.9515414030778409
+            ],
+            "ejecta_minus": 11060704,
+            "filled_meter": {
+              "fidelity": [
+                0.9344025102337913,
+                0.9676998371628177
+              ],
+              "signal": 0.1952869255608216
+            },
+            "hole_interval": [
+              0.0,
+              1.5285574878065589e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11628580
+          },
+          {
+            "admitted": 185985762,
+            "ejecta_interval": [
+              0.9508232239273792,
+              0.9515768855237842
+            ],
+            "ejecta_minus": 11053566,
+            "filled_meter": {
+              "fidelity": [
+                0.9343528687063165,
+                0.9676750610328471
+              ],
+              "signal": 0.1954357212648013
+            },
+            "hole_interval": [
+              0.0,
+              1.5296016366850296e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 11620642
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 186008195,
+            "ejecta_interval": [
+              0.9999984708635263,
+              1.0
+            ],
+            "ejecta_minus": 11624177,
+            "filled_meter": {
+              "fidelity": [
+                0.9999938843470259,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4991712419237522,
+              0.5009200331647227
+            ],
+            "hole_minus": 5812619,
+            "two_moves": 11624177
+          },
+          {
+            "admitted": 186004956,
+            "ejecta_interval": [
+              0.9999984716071991,
+              1.0
+            ],
+            "ejecta_minus": 11629833,
+            "filled_meter": {
+              "fidelity": [
+                0.999993884446706,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49919774399540423,
+              0.5009461098914089
+            ],
+            "hole_minus": 5815753,
+            "two_moves": 11629833
+          }
+        ]
+      },
+      "exact_projector_admission": 0.04330884089407312,
+      "initial_exterior_weight": 0.04330884057639039,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999995904481204,
+            0.999999999999909
+          ],
+          "signal": 2.1503840217196367e-08
+        },
+        {
+          "fidelity": [
+            0.9999996030770794,
+            1.0
+          ],
+          "signal": 1.0751698480688545e-08
+        }
+      ]
+    },
+    "13/3538/11": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 1949098,
+            "ejecta_interval": [
+              0.9998540258277249,
+              1.0
+            ],
+            "ejecta_minus": 121759,
+            "filled_meter": {
+              "fidelity": [
+                0.9994160020888948,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              0.00014597417227513176
+            ],
+            "hole_minus": 0,
+            "two_moves": 121759
+          },
+          {
+            "admitted": 1946015,
+            "ejecta_interval": [
+              0.9998542986411111,
+              1.0
+            ],
+            "ejecta_minus": 121987,
+            "filled_meter": {
+              "fidelity": [
+                0.9994172197925588,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              0.00014570135888891667
+            ],
+            "hole_minus": 0,
+            "two_moves": 121987
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 1950006,
+            "ejecta_interval": [
+              0.9998540402117919,
+              1.0
+            ],
+            "ejecta_minus": 121771,
+            "filled_meter": {
+              "fidelity": [
+                0.9994158392997251,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9998540402117919,
+              1.0
+            ],
+            "hole_minus": 121771,
+            "two_moves": 121771
+          },
+          {
+            "admitted": 1949660,
+            "ejecta_interval": [
+              0.9998537724438906,
+              1.0
+            ],
+            "ejecta_minus": 121548,
+            "filled_meter": {
+              "fidelity": [
+                0.9994174264876007,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9998537724438906,
+              1.0
+            ],
+            "hole_minus": 121548,
+            "two_moves": 121548
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 1950566,
+            "ejecta_interval": [
+              0.4936984361513168,
+              0.5107514724232199
+            ],
+            "ejecta_minus": 61385,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5086580331421648
+              ],
+              "signal": 3.0059299730204474
+            },
+            "hole_interval": [
+              0.0,
+              0.0001454164760263943
+            ],
+            "hole_minus": 0,
+            "two_moves": 122226
+          },
+          {
+            "admitted": 1949153,
+            "ejecta_interval": [
+              0.4911885134357981,
+              0.5082390659711664
+            ],
+            "ejecta_minus": 61097,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5091913541965032
+              ],
+              "signal": 3.0027027642044706
+            },
+            "hole_interval": [
+              0.0,
+              0.00014537128345604167
+            ],
+            "hole_minus": 0,
+            "two_moves": 122264
+          }
+        ],
+        "free": [
+          {
+            "admitted": 1948262,
+            "ejecta_interval": [
+              0.9475409696917378,
+              0.9548994693195809
+            ],
+            "ejecta_minus": 115739,
+            "filled_meter": {
+              "fidelity": [
+                0.9296480711103332,
+                0.9698447937985681
+              ],
+              "signal": 0.1950574719163507
+            },
+            "hole_interval": [
+              0.0,
+              0.0001460893469532598
+            ],
+            "hole_minus": 0,
+            "two_moves": 121663
+          },
+          {
+            "admitted": 1949117,
+            "ejecta_interval": [
+              0.9471736989148243,
+              0.9545416133171791
+            ],
+            "ejecta_minus": 116215,
+            "filled_meter": {
+              "fidelity": [
+                0.9294689384010308,
+                0.9697504878148121
+              ],
+              "signal": 0.1956133772835606
+            },
+            "hole_interval": [
+              0.0,
+              0.00014543551288437317
+            ],
+            "hole_minus": 0,
+            "two_moves": 122210
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 1949726,
+            "ejecta_interval": [
+              0.999854204229192,
+              1.0
+            ],
+            "ejecta_minus": 121908,
+            "filled_meter": {
+              "fidelity": [
+                0.9994155163047387,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49229883115021,
+              0.5093742365998726
+            ],
+            "hole_minus": 61056,
+            "two_moves": 121908
+          },
+          {
+            "admitted": 1950913,
+            "ejecta_interval": [
+              0.9998546310943223,
+              1.0
+            ],
+            "ejecta_minus": 122266,
+            "filled_meter": {
+              "fidelity": [
+                0.9994045862112687,
+                0.9999999999999905
+              ],
+              "signal": 8.217196949776493e-06
+            },
+            "hole_interval": [
+              0.49221075859705565,
+              0.5092611560246219
+            ],
+            "hole_minus": 61223,
+            "two_moves": 122266
+          }
+        ]
+      },
+      "exact_projector_admission": 0.0004536184313966646,
+      "initial_exterior_weight": 0.0004536180794466168,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999622879724396,
+            0.9999999999912993
+          ],
+          "signal": 1.027454086929808e-06
+        },
+        {
+          "fidelity": [
+            0.9999608895544999,
+            0.9999999999913091
+          ],
+          "signal": 2.053647779258877e-06
+        }
+      ]
+    },
+    "13/3667/8": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 234449089,
+            "ejecta_interval": [
+              0.9999987866745453,
+              1.0
+            ],
+            "ejecta_minus": 14649784,
+            "filled_meter": {
+              "fidelity": [
+                0.9999950554011626,
+                0.9999999999999999
+              ],
+              "signal": 6.822476101719025e-08
+            },
+            "hole_interval": [
+              0.0,
+              1.2133254546631278e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 14649784
+          },
+          {
+            "admitted": 234456506,
+            "ejecta_interval": [
+              0.9999987868886853,
+              1.0
+            ],
+            "ejecta_minus": 14652370,
+            "filled_meter": {
+              "fidelity": [
+                0.9999951474456718,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              1.2131113147351158e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 14652370
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 234460470,
+            "ejecta_interval": [
+              0.9999987867582726,
+              1.0
+            ],
+            "ejecta_minus": 14650795,
+            "filled_meter": {
+              "fidelity": [
+                0.9999951491315768,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999987867582726,
+              1.0
+            ],
+            "hole_minus": 14650795,
+            "two_moves": 14650795
+          },
+          {
+            "admitted": 234468397,
+            "ejecta_interval": [
+              0.9999987872093398,
+              1.0
+            ],
+            "ejecta_minus": 14656244,
+            "filled_meter": {
+              "fidelity": [
+                0.9999951493265614,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999987872093398,
+              1.0
+            ],
+            "hole_minus": 14656244,
+            "two_moves": 14656244
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 234445214,
+            "ejecta_interval": [
+              0.4993004999278309,
+              0.5008577601749272
+            ],
+            "ejecta_minus": 7330855,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5009235927156448
+              ],
+              "signal": 2.9997627473477366
+            },
+            "hole_interval": [
+              0.0,
+              1.2125303877619231e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 14659390
+          },
+          {
+            "admitted": 234487079,
+            "ejecta_interval": [
+              0.49902436450181537,
+              0.5005817137787999
+            ],
+            "ejecta_minus": 7325969,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5008342498837661
+              ],
+              "signal": 3.0002987456131844
+            },
+            "hole_interval": [
+              0.0,
+              1.2126691968372683e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 14657712
+          }
+        ],
+        "free": [
+          {
+            "admitted": 234492461,
+            "ejecta_interval": [
+              0.9508384768493241,
+              0.9515095795223529
+            ],
+            "ejecta_minus": 13947182,
+            "filled_meter": {
+              "fidelity": [
+                0.9344534496260974,
+                0.9676705491712575
+              ],
+              "signal": 0.19530040801601958
+            },
+            "hole_interval": [
+              0.0,
+              1.2122226061839214e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 14663112
+          },
+          {
+            "admitted": 234495679,
+            "ejecta_interval": [
+              0.9508347787487952,
+              0.9515061318868784
+            ],
+            "ejecta_minus": 13937694,
+            "filled_meter": {
+              "fidelity": [
+                0.9343974643869045,
+                0.9676427026057697
+              ],
+              "signal": 0.19546792690761214
+            },
+            "hole_interval": [
+              0.0,
+              1.2130432629486876e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 14653192
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 234510131,
+            "ejecta_interval": [
+              0.9999987875294112,
+              1.0
+            ],
+            "ejecta_minus": 14660113,
+            "filled_meter": {
+              "fidelity": [
+                0.999995148901171,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.499110305539693,
+              0.5006675273319106
+            ],
+            "hole_minus": 7328428,
+            "two_moves": 14660113
+          },
+          {
+            "admitted": 234447462,
+            "ejecta_interval": [
+              0.9999987864934693,
+              1.0
+            ],
+            "ejecta_minus": 14647598,
+            "filled_meter": {
+              "fidelity": [
+                0.9999951495414204,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.499229180698744,
+              0.5007870676480739
+            ],
+            "hole_minus": 7323918,
+            "two_moves": 14647598
+          }
+        ]
+      },
+      "exact_projector_admission": 0.05459279825129568,
+      "initial_exterior_weight": 0.0545927980593472,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999996767463174,
+            0.9999999999998556
+          ],
+          "signal": 1.705978025915349e-08
+        },
+        {
+          "fidelity": [
+            0.9999996850845837,
+            1.0
+          ],
+          "signal": 8.530067590536635e-09
+        }
+      ]
+    },
+    "13/678/8": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 68934394,
+            "ejecta_interval": [
+              0.9999958711261495,
+              1.0
+            ],
+            "ejecta_minus": 4305031,
+            "filled_meter": {
+              "fidelity": [
+                0.999983507129901,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              4.128873850484105e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 4305031
+          },
+          {
+            "admitted": 68947269,
+            "ejecta_interval": [
+              0.9999958755724424,
+              1.0
+            ],
+            "ejecta_minus": 4309672,
+            "filled_meter": {
+              "fidelity": [
+                0.9999831828263412,
+                0.9999999999999998
+              ],
+              "signal": 2.3203433551283186e-07
+            },
+            "hole_interval": [
+              0.0,
+              4.124427557594679e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 4309672
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 68948380,
+            "ejecta_interval": [
+              0.9999958757226882,
+              1.0
+            ],
+            "ejecta_minus": 4309829,
+            "filled_meter": {
+              "fidelity": [
+                0.9999835068435984,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999958757226882,
+              1.0
+            ],
+            "hole_minus": 4309829,
+            "two_moves": 4309829
+          },
+          {
+            "admitted": 68929957,
+            "ejecta_interval": [
+              0.9999958733969584,
+              1.0
+            ],
+            "ejecta_minus": 4307400,
+            "filled_meter": {
+              "fidelity": [
+                0.9999834970024529,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999958733969584,
+              1.0
+            ],
+            "hole_minus": 4307400,
+            "two_moves": 4307400
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 68947411,
+            "ejecta_interval": [
+              0.4986149438757749,
+              0.5014874112359968
+            ],
+            "ejecta_minus": 2154474,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5015876920544373
+              ],
+              "signal": 3.0002504286566394
+            },
+            "hole_interval": [
+              0.0,
+              4.125542781063807e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 4308507
+          },
+          {
+            "admitted": 68946815,
+            "ejecta_interval": [
+              0.4989686176098357,
+              0.5018402204292667
+            ],
+            "ejecta_minus": 2157293,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5014173357265312
+              ],
+              "signal": 3.0012724316115564
+            },
+            "hole_interval": [
+              0.0,
+              4.12306234975901e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 4311099
+          }
+        ],
+        "free": [
+          {
+            "admitted": 68946659,
+            "ejecta_interval": [
+              0.9505934840411203,
+              0.951830490960301
+            ],
+            "ejecta_minus": 4102081,
+            "filled_meter": {
+              "fidelity": [
+                0.9339670883209719,
+                0.96780527276163
+              ],
+              "signal": 0.1956071222393045
+            },
+            "hole_interval": [
+              0.0,
+              4.121754435315594e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 4312467
+          },
+          {
+            "admitted": 68942477,
+            "ejecta_interval": [
+              0.9505844578863167,
+              0.9518222110222724
+            ],
+            "ejecta_minus": 4097788,
+            "filled_meter": {
+              "fidelity": [
+                0.9341454070127297,
+                0.9678931143278192
+              ],
+              "signal": 0.1950761220321067
+            },
+            "hole_interval": [
+              0.0,
+              4.1260350113203614e-06
+            ],
+            "hole_minus": 0,
+            "two_moves": 4307993
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 68957253,
+            "ejecta_interval": [
+              0.9999958722230445,
+              1.0
+            ],
+            "ejecta_minus": 4306175,
+            "filled_meter": {
+              "fidelity": [
+                0.9999834980093265,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4984843054364332,
+              0.5013575504675343
+            ],
+            "hole_minus": 2152747,
+            "two_moves": 4306175
+          },
+          {
+            "admitted": 68945720,
+            "ejecta_interval": [
+              0.9999958774903644,
+              1.0
+            ],
+            "ejecta_minus": 4311677,
+            "filled_meter": {
+              "fidelity": [
+                0.9999835016333198,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.4985453922933315,
+              0.5014168035596963
+            ],
+            "hole_minus": 2155757,
+            "two_moves": 4311677
+          }
+        ]
+      },
+      "exact_projector_admission": 0.016053960118811765,
+      "initial_exterior_weight": 0.016053959812083417,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999988953893161,
+            0.9999999999997543
+          ],
+          "signal": 5.800911726322885e-08
+        },
+        {
+          "fidelity": [
+            0.9999989293457755,
+            1.0
+          ],
+          "signal": 2.9003360123765914e-08
+        }
+      ]
+    },
+    "control/filled": {
+      "arms": {
+        "accompanied": [
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.9999999337821753,
+              1.0
+            ],
+            "ejecta_minus": 268431742,
+            "filled_meter": {
+              "fidelity": [
+                0.9999997351325192,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              6.62178246679801e-08
+            ],
+            "hole_minus": 0,
+            "two_moves": 268431742
+          },
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.9999999337786061,
+              1.0
+            ],
+            "ejecta_minus": 268417274,
+            "filled_meter": {
+              "fidelity": [
+                0.9999997351316084,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.0,
+              6.622139392398196e-08
+            ],
+            "hole_minus": 0,
+            "two_moves": 268417274
+          }
+        ],
+        "changed_empty_sign": [
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.9999999337840799,
+              1.0
+            ],
+            "ejecta_minus": 268439463,
+            "filled_meter": {
+              "fidelity": [
+                0.9999997351274469,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999999337840799,
+              1.0
+            ],
+            "hole_minus": 268439463,
+            "two_moves": 268439463
+          },
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.9999999337878446,
+              1.0
+            ],
+            "ejecta_minus": 268454726,
+            "filled_meter": {
+              "fidelity": [
+                0.9999997351402605,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.9999999337878446,
+              1.0
+            ],
+            "hole_minus": 268454726,
+            "two_moves": 268454726
+          }
+        ],
+        "dephased": [
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.49980851143370886,
+              0.5001724195013881
+            ],
+            "ejecta_minus": 134219979,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.500215169671542
+              ],
+              "signal": 2.9999489126165098
+            },
+            "hole_interval": [
+              0.0,
+              6.621453529920274e-08
+            ],
+            "hole_minus": 0,
+            "two_moves": 268445077
+          },
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.49977277208616583,
+              0.5001366754361734
+            ],
+            "ejecta_minus": 134213870,
+            "filled_meter": {
+              "fidelity": [
+                0.0,
+                0.5002181452354115
+              ],
+              "signal": 2.999930997611326
+            },
+            "hole_interval": [
+              0.0,
+              6.62128156747599e-08
+            ],
+            "hole_minus": 0,
+            "two_moves": 268452049
+          }
+        ],
+        "free": [
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.9510793030444928,
+              0.9512361785889946
+            ],
+            "ejecta_minus": 255322634,
+            "filled_meter": {
+              "fidelity": [
+                0.9347433406174164,
+                0.9674751205608285
+              ],
+              "signal": 0.19545920307537223
+            },
+            "hole_interval": [
+              0.0,
+              6.621738535272925e-08
+            ],
+            "hole_minus": 0,
+            "two_moves": 268433523
+          },
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.9510594603777915,
+              0.9512163718781963
+            ],
+            "ejecta_minus": 255298477,
+            "filled_meter": {
+              "fidelity": [
+                0.9347533938317593,
+                0.9674801379554855
+              ],
+              "signal": 0.19542907108762417
+            },
+            "hole_interval": [
+              0.0,
+              6.622227066710451e-08
+            ],
+            "hole_minus": 0,
+            "two_moves": 268413720
+          }
+        ],
+        "orthogonal_blank": [
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.9999999337808997,
+              1.0
+            ],
+            "ejecta_minus": 268426571,
+            "filled_meter": {
+              "fidelity": [
+                0.9999997351194475,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.49980194031397907,
+              0.5001658609542683
+            ],
+            "hole_minus": 134208964,
+            "two_moves": 268426571
+          },
+          {
+            "admitted": 4294967296,
+            "ejecta_interval": [
+              0.9999999337841584,
+              1.0
+            ],
+            "ejecta_minus": 268439781,
+            "filled_meter": {
+              "fidelity": [
+                0.9999997351456438,
+                1.0
+              ],
+              "signal": 0.0
+            },
+            "hole_interval": [
+              0.499849088334711,
+              0.5002130000682028
+            ],
+            "hole_minus": 134228224,
+            "two_moves": 268439781
+          }
+        ]
+      },
+      "exact_projector_admission": 1.0,
+      "initial_exterior_weight": 1.0,
+      "prepared_orbitals": [
+        {
+          "fidelity": [
+            0.9999999834457722,
+            1.0
+          ],
+          "signal": 0.0
+        },
+        {
+          "fidelity": [
+            0.9999999834457722,
+            1.0
+          ],
+          "signal": 0.0
+        }
+      ]
+    }
+  },
+  "summary": {
+    "diagnostic_binary_bounds_used_upper": 5152,
+    "donors": 22,
+    "ejecta_plus_in_accompanied_all_donors": 1,
+    "familywise_coverage": 0.99,
+    "hole_minus_in_accompanied_all_donors": 0,
+    "min_prepared_fidelity_both": 0.9995370715854365,
+    "native_admission_range": [
+      3.713969846252227e-05,
+      0.08584746390430055
+    ],
+    "prepare_fidelity_above_95_in_both": 22,
+    "resolved_free_ejecta_change_both": 22,
+    "resolved_free_filled_change_both": 22,
+    "two_moves_in_accompanied_all_donors": 334104707
+  }
+}

@@ -1,4 +1,34 @@
-# Interval Echo evidence for OpenWave rows 4 and 30
+# Interval Echo evidence for OpenWave
+
+The [submission preparation index](submission_preparation/SUBMISSIONS.md) covers
+all 31 rows, including the spectroscopy stability packet, full-clock decay
+records, overlap-gravity tests and long-wave prism measurements. The
+[combined packet](submission_preparation/ROWS_04_09_30.md) covers rows 4, 9 and 30;
+the [gravity index](submission_preparation/GRAVITY.md) covers rows 19, 26, 27 and
+28. These are local Interval Echo research packets, with each comparison
+construction and proposed source identified in its own record. The packet's
+filing decisions are HOLD.
+
+Mamenas-Visser is a separate competing law with its own
+[OpenWave results](../../mamenas_visser/README.md#openwave-row-4--stable-pairs).
+Its receipts and assessments belong to that law. Neither law inherits the
+other's results. The frozen preparation workspace preserves its original
+source bytes and manifests beside the pair and guided-wave experiments below.
+Its documents use paths relative to the original `oph-meta` workspace.
+
+Run these commands from the RER root to verify all 606 preparation files and
+replay their packet checks in a temporary workspace with that original layout:
+
+```sh
+python -m model.candidate_laws.interval_echo.openwave.preparation
+python -m model.candidate_laws.interval_echo.openwave.preparation --run verify_04_09_30.py
+python -m model.candidate_laws.interval_echo.openwave.preparation --run gravity_replay.py -- --headline
+```
+
+Use `--run row_19/replay.py`, for example, for an individual packet script.
+Arguments after `--` go to that script. The
+[custody manifest](SUBMISSION_PREPARATION.json) binds the imported files to
+Interval Echo; [agent instructions](AGENTS.md) describe the source boundaries.
 
 Interval Echo is OpenWave’s pinned M10 candidate. OpenWave awarded **partial credit on row 4** after reproducing persistence at the selected coupling in M10.3. M10.4 retained partial credit because its written layout had also been chosen for persistence. The local work on strand dispersion measures a freely propagating mode on a prepared channel. The pair’s identification as an electron requires separate measurements. [Coupling review](https://github.com/openwave-labs/openwave/pull/745#pullrequestreview-6005365373) · [Written-layout review](https://github.com/openwave-labs/openwave/pull/749#pullrequestreview-6060088147) · [Current public criteria](https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#simplest-test-per-criterion) · [Interval Echo scorecard](../SCORECARD.md)
 

@@ -1,0 +1,34 @@
+{
+  "title": "Colour charge of the eight component candidates",
+  "question": "Can two observers distinguish a common gluon colour charge from eight responses that merely have the correct average?",
+  "targets": [
+    "gluon",
+    "u",
+    "d",
+    "s",
+    "c",
+    "b",
+    "t"
+  ],
+  "readout": "A common dark-port comparison measured weak colour changes on a returned fundamental and on each of eight pair templates. The two stations independently booked both contrasts and calibrated the fundamental reference.",
+  "result": "On the registered menu the two stations measured an average factor of 2.2530 / 2.2462 at contrast 1/16. Resolving the components gave factors near 1 for three and 3 for five. A quadrupole calibrated to equalise the power per direction gave all eight consistent with 2.25 at the weaker exposure.",
+  "scope": "The fundamental is archived cell 0, port 0 on level 13. Pair preparation, coherent bypass, and common conjugate action are explicit instruments. The balanced quadrupole is a changed current. The local experiment uses no jets or freely propagating gluons.",
+  "remaining": "Particle identification requires the same colour current on a native propagating excitation and a matter source. Flavour and rest masses require separate readings.",
+  "rows": [
+    {
+      "label": "Inclusive response",
+      "measurement": "Both stations include the continuum colour ratio Cₐ/Cꜰ = 9/4 with the real, unmodified current at contrast 1/16.",
+      "interpretation": "The finite trace identity gives 9/4 for the eight-template weak average of any traceless three-colour kick."
+    },
+    {
+      "label": "Component split",
+      "measurement": "Extrapolated weak factors are 1 and 3 on the registered menu, and 1.8 and 2.52 on the trace-free gauge-paper menu. The finer two-station counts resolve both splits.",
+      "interpretation": "Measuring colour direction distinguishes the two responses within the eight proposed gluon components."
+    },
+    {
+      "label": "Equal-power quadrupole",
+      "measurement": "A factor √(5/2), derived from the single-triplet generator covariance, gives 2.25 in all eight weak channels. At contrast 1/8 the two groups resolve a finite departure.",
+      "interpretation": "The independent pair readouts test this specific normalization of the additional quadrupole."
+    }
+  ]
+}

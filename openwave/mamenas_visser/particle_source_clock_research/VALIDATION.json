@@ -1,0 +1,98 @@
+{
+  "schema": "oph.mv.source_clock_packet_validation.v1",
+  "mode": "Historical read-only rawbank replay and in-memory scientific detector mutation",
+  "recount_seconds": 0.10293529200134799,
+  "recounts": {
+    "source_clock": {
+      "original_start_banks": 2380,
+      "coordinate_derived_native_gaps": [
+        0.8804367060312083,
+        0.33629689676091323
+      ],
+      "process_probability_residual_max": 5.245803791353865e-13,
+      "computed_common_clock_rates": [
+        2.6180339887499633,
+        1.0
+      ],
+      "record_rate_intersections_99": {
+        "926101": {
+          "0": [
+            2.610264251033892,
+            2.624129621621844
+          ],
+          "1": [
+            0.9957846960491179,
+            1.0034486985593785
+          ]
+        },
+        "926113": {
+          "0": [
+            2.6123218514526925,
+            2.6262079989180895
+          ],
+          "1": [
+            0.9963325603587941,
+            1.0040062057400787
+          ]
+        }
+      }
+    },
+    "source_branch": {
+      "original_start_banks": 226,
+      "actual_axial_upper_positive_frequency_union": [
+        0.8795828771086979,
+        0.8811936158672391
+      ],
+      "phase_absolute_value_used": false
+    },
+    "recipient_context": {
+      "original_start_banks": 960,
+      "measured_clock_order_gap_lower_min": 0.03540039085790346,
+      "same_spectrum_implies_same_flow": false
+    },
+    "matched_wire": {
+      "included": true,
+      "original_start_banks": 38,
+      "qualified_charged_collection_draws": 4973097,
+      "matched_endpoint_operator_residual": 0.0
+    }
+  },
+  "unit_test": {
+    "command": "python3 -B -m unittest -q test_headline.py",
+    "exit": 0,
+    "passed": 4,
+    "scope": "Representable source yes/other-sector detector forecasts, negative unused probability law and negative wire count are rejected independently of custody hashes."
+  },
+  "component_checks": {
+    "positive_branch": "--check and2tests PASS; SourceBranchLean clean",
+    "envelope_echo_external_to_packet": "--check and3tests PASS; EchoRecordsLean clean",
+    "recipient_chronometry": "--check and4tests andLean PASS, exact REVIEW copied",
+    "observer_time": "--check and tests andLean PASS, exact REVIEW copied",
+    "matched_clock_wire": "Project/system Python --check,4tests,Lean PASS, RNG portability repair disclosed and reviewed"
+  },
+  "repository_wide_checks": "Owning root integration, outside this local assembly check",
+  "full_criterion_gate_expected_exit": 1,
+  "payload_manifest_excludes": [
+    "MANIFEST.sha256",
+    "PACKAGE_REVIEW.md",
+    "PACKAGE_REVIEW.json"
+  ],
+  "isolated_copy_replay": {
+    "integrity": {
+      "command": "python3 -I -B verify_manifest.py",
+      "exit": 0,
+      "seconds": 0.03750337500241585
+    },
+    "headline": {
+      "command": "python3 -I -B headline.py",
+      "exit": 0,
+      "seconds": 0.17905441699258517
+    },
+    "full_criterion": {
+      "command": "python3 -I -B headline.py --require-full",
+      "exit": 1,
+      "seconds": 0.17247900000074878
+    },
+    "scope": "Separate temporary directory; no source imports, network or repository-relative reads."
+  }
+}

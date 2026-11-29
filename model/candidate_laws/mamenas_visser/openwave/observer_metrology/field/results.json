@@ -1,0 +1,8360 @@
+{
+ "schema": "oph.mv.ring-wave.v1",
+ "seeds": [
+  114817,
+  114833
+ ],
+ "starts_per_setting": 67108864,
+ "signed_mean_radius": 0.00075567855,
+ "complex_return_radius": 0.00238966541,
+ "complex_winding_radius": 0.00267172715,
+ "zero_count_upper": 2.8552e-07,
+ "bounded_functions": 106496,
+ "budget": 1048576,
+ "selection_refusals": [
+  [
+   12,
+   3
+  ],
+  [
+   12,
+   8
+  ],
+  [
+   12,
+   19
+  ],
+  [
+   13,
+   11
+  ]
+ ],
+ "source_sha256": "f8fc6c8a22493af129b3805c505429ea1d6b670887b93fbf2a8879802154caf0",
+ "clock_sha256": "8c3847a614c6e7280f57ca41553880ffbe2c9237e6a8fecd30403e2db721111f",
+ "protocol_sha256": "32585c3fbbaff9ff07e33c2a9d37db0d61da0a63877254c33d0bf8ef89135d4b",
+ "clock_stops": [
+  {
+   "1": 4,
+   "2": 8,
+   "3": 10,
+   "5": 18
+  },
+  {
+   "1": 2,
+   "2": 3,
+   "3": 5,
+   "5": 7
+  }
+ ],
+ "rings": [
+  {
+   "level": 12,
+   "root": 0,
+   "cell": 1354180,
+   "center": 9,
+   "ports": [
+    1,
+    5,
+    4,
+    3,
+    8
+   ],
+   "detailed": true,
+   "labs": [
+    {
+     "fired": [
+      4,
+      3,
+      1,
+      1,
+      8
+     ],
+     "local_frequencies": [
+      2.74289842007,
+      1.96500985941,
+      0.88047076579,
+      0.88046685008,
+      1.31318034745
+     ],
+     "calibration_radius": 0.00106873541,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 7.583282e-05,
+         "interval": [
+          -0.00616878979,
+          0.00632045543
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00012523117,
+         "interval": [
+          -0.00611940039,
+          0.00636986272
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00027253002,
+       "winding_moduli_at_one": [
+        0.64654820337,
+        0.64667404594
+       ],
+       "scheduled_local_spectrum": {
+        "checks": 40,
+        "max_error_in_bounds": 0.08643649942
+       },
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.10289390162
+       }
+      },
+      "shift": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51359530742,
+         "interval": [
+          2.50735072519,
+          2.51983988966
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51332444157,
+         "interval": [
+          -2.5195701159,
+          -2.50707876724
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00017328364,
+       "winding_moduli_at_one": [
+        0.64673749177,
+        0.64654927456
+       ],
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.09048144387
+       }
+      },
+      "compensated": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51319370466,
+         "interval": [
+          2.5084142685,
+          2.51797314082
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51301055256,
+         "interval": [
+          -2.5177898543,
+          -2.50823125082
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00018958668,
+       "winding_moduli_at_one": [
+        0.9999984643,
+        0.99992143802
+       ],
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.11358445345
+       },
+       "mass_in_seam_word_units": {
+        "standing_signed_gap": 2.436622e-05,
+        "standing_interval": [
+         -0.00152248455,
+         0.00157121699
+        ],
+        "moving_gap_interval": [
+         0.0,
+         0.17147812403
+        ],
+        "held_cos_predicted": [
+         -0.82341177547,
+         -0.79529205539
+        ],
+        "held_cos_measured": [
+         -0.81174458776,
+         -0.8062276197
+        ],
+        "held_agrees": true
+       }
+      },
+      "classical": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "refused": "unresolved phase"
+        },
+        {
+         "spin": -1,
+         "refused": "unresolved phase"
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00023555874,
+       "winding_moduli_at_one": [
+        0.00012186935,
+        0.00019169819
+       ]
+      },
+      "gapped": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51329389056,
+         "interval": [
+          2.50838519219,
+          2.51820258893
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51326790673,
+         "interval": [
+          -2.51817621457,
+          -2.50835959889
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 0.94804044068,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.05200132728,
+         "addressed_sign": 0.8986877203,
+         "other_site": 0.94799867272
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 0.85195809603,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 0.80780130625,
+         "addressed_sign": 0.76579298079,
+         "other_site": 0.19219869375
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 0.9480035156,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.05195969343,
+         "addressed_sign": 0.89877790213,
+         "other_site": 0.94804030657
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 0.85213032365,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 0.80777975917,
+         "addressed_sign": 0.765821293,
+         "other_site": 0.19222024083
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.0002053273,
+       "winding_moduli_at_one": [
+        0.94813491075,
+        0.94805112713
+       ],
+       "mass_in_seam_word_units": {
+        "standing_signed_gap": 0.2299917393,
+        "standing_interval": [
+         0.22844497871,
+         0.2315384999
+        ],
+        "moving_gap_interval": [
+         0.14976834325,
+         0.28720627469
+        ],
+        "held_cos_predicted": [
+         -0.80181224048,
+         -0.77405113693
+        ],
+        "held_cos_measured": [
+         -0.79045285854,
+         -0.78493589048
+        ],
+        "held_agrees": true
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      4,
+      3,
+      1,
+      1,
+      8
+     ],
+     "local_frequencies": [
+      2.74269735464,
+      1.96506275713,
+      0.88045751093,
+      0.88032310247,
+      1.31307549488
+     ],
+     "calibration_radius": 0.0010687191,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00016837916,
+         "interval": [
+          -0.00641437244,
+          0.00607761412
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00033543354,
+         "interval": [
+          -0.00590919911,
+          0.00658006619
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00038998752,
+       "winding_moduli_at_one": [
+        0.64646832227,
+        0.64648897985
+       ],
+       "scheduled_local_spectrum": {
+        "checks": 40,
+        "max_error_in_bounds": 0.11138510852
+       },
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.08885499863
+       }
+      },
+      "shift": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51330911032,
+         "interval": [
+          2.507064912,
+          2.51955330864
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51342064733,
+         "interval": [
+          -2.51966486271,
+          -2.50717643196
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00017161968,
+       "winding_moduli_at_one": [
+        0.64656504829,
+        0.6468619838
+       ],
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.11177182061
+       }
+      },
+      "compensated": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51311733295,
+         "interval": [
+          2.50833841907,
+          2.51789624683
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51333503139,
+         "interval": [
+          -2.51811459935,
+          -2.50855546344
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00024552317,
+       "winding_moduli_at_one": [
+        1.0001252073,
+        1.00000022357
+       ],
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.08826403136
+       },
+       "mass_in_seam_word_units": {
+        "standing_signed_gap": 3.167254e-05,
+        "standing_interval": [
+         -0.00151498862,
+         0.00157833369
+        ],
+        "moving_gap_interval": [
+         0.0,
+         0.17452375527
+        ],
+        "held_cos_predicted": [
+         -0.82298854016,
+         -0.79488099149
+        ],
+        "held_cos_measured": [
+         -0.81191888841,
+         -0.80640195298
+        ],
+        "held_agrees": true
+       }
+      },
+      "classical": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "refused": "unresolved phase"
+        },
+        {
+         "spin": -1,
+         "refused": "unresolved phase"
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.0003871202,
+       "winding_moduli_at_one": [
+        0.00015033987,
+        0.00024685329
+       ]
+      },
+      "gapped": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51322561916,
+         "interval": [
+          2.50831777672,
+          2.5181334616
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51318031402,
+         "interval": [
+          -2.51808903222,
+          -2.50827159582
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 0.94804400206,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.05199085176,
+         "addressed_sign": 0.89867210388,
+         "other_site": 0.94800914824
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 0.85202337801,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 0.80775776505,
+         "addressed_sign": 0.76579754055,
+         "other_site": 0.19224223495
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 0.94803611934,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.05196593702,
+         "addressed_sign": 0.8987545073,
+         "other_site": 0.94803406298
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 0.85207810998,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 0.80773840845,
+         "addressed_sign": 0.76575632393,
+         "other_site": 0.19226159155
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00027929042,
+       "winding_moduli_at_one": [
+        0.94781615744,
+        0.94804815487
+       ],
+       "mass_in_seam_word_units": {
+        "standing_signed_gap": 0.23001139055,
+        "standing_interval": [
+         0.22846450317,
+         0.23155827794
+        ],
+        "moving_gap_interval": [
+         0.1549374834,
+         0.28989668143
+        ],
+        "held_cos_predicted": [
+         -0.80115503053,
+         -0.7734127778
+        ],
+        "held_cos_measured": [
+         -0.7906307011,
+         -0.78511376567
+        ],
+        "held_agrees": true
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 1,
+   "cell": 24825645,
+   "center": 8,
+   "ports": [
+    1,
+    7,
+    6,
+    3,
+    9
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      3,
+      1,
+      6,
+      7,
+      6
+     ],
+     "local_frequencies": [
+      9.62615e-06,
+      0.88044962989,
+      2.1656526688,
+      2.95280357102,
+      2.71207888322
+     ],
+     "calibration_radius": 0.00106869106,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 1.358294e-05,
+         "interval": [
+          -0.01015884595,
+          0.01018601183
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00052983482,
+         "interval": [
+          -0.01070031582,
+          0.00964064619
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00012380864,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05140021536
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05446298019
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      3,
+      1,
+      6,
+      7,
+      6
+     ],
+     "local_frequencies": [
+      9.697676e-05,
+      0.8804847622,
+      2.16584251746,
+      2.95254878862,
+      2.71196678661
+     ],
+     "calibration_radius": 0.00106869106,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -7.894296e-05,
+         "interval": [
+          -0.01025063264,
+          0.01009274673
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00040524945,
+         "interval": [
+          -0.00976654401,
+          0.0105770429
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00015768401,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04754487855
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04205096916
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 2,
+   "cell": 40615089,
+   "center": 0,
+   "ports": [
+    1,
+    5,
+    11,
+    10,
+    7
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      9,
+      6,
+      4,
+      2,
+      5
+     ],
+     "local_frequencies": [
+      1.26374731342,
+      2.56413423952,
+      2.79795608458,
+      1.40933446785,
+      2.62541813915
+     ],
+     "calibration_radius": 0.00106870721,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -9.153482e-05,
+         "interval": [
+          -0.00610751125,
+          0.00592444161
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 7.53596e-05,
+         "interval": [
+          -0.00594007492,
+          0.00609079412
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 9.701303e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07332803595
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08722344117
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      9,
+      6,
+      4,
+      2,
+      5
+     ],
+     "local_frequencies": [
+      1.26415416039,
+      2.56418820104,
+      2.7978695955,
+      1.40946882656,
+      2.62550510177
+     ],
+     "calibration_radius": 0.0010687833,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 1.319818e-05,
+         "interval": [
+          -0.00600263268,
+          0.00602902904
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00011433392,
+         "interval": [
+          -0.00612977618,
+          0.00590110835
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 9.685229e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06889366958
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05974926612
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 4,
+   "cell": 73185084,
+   "center": 8,
+   "ports": [
+    1,
+    7,
+    6,
+    3,
+    9
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      6,
+      5,
+      5,
+      8,
+      0
+     ],
+     "local_frequencies": [
+      1.20201594067,
+      3.05833509154,
+      2.45721504643,
+      1.96441273833,
+      0.0002040863
+     ],
+     "calibration_radius": 0.00106876087,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00012824477,
+         "interval": [
+          -0.00875042624,
+          0.00900691577
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00019402656,
+         "interval": [
+          -0.00868321737,
+          0.00907127049
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00011659394,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05171980893
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05392645096
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      6,
+      5,
+      5,
+      8,
+      0
+     ],
+     "local_frequencies": [
+      1.20192454561,
+      3.05847635665,
+      2.45704972295,
+      1.96462542058,
+      9.259582e-05
+     ],
+     "calibration_radius": 0.00106869106,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 6.51021e-05,
+         "interval": [
+          -0.00881535057,
+          0.00894555478
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 2.156358e-05,
+         "interval": [
+          -0.00885704205,
+          0.0089001692
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00021565466,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05958846986
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.03704654455
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 5,
+   "cell": 95845413,
+   "center": 2,
+   "ports": [
+    3,
+    4,
+    11,
+    10,
+    6
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      9,
+      2,
+      6,
+      9,
+      2
+     ],
+     "local_frequencies": [
+      2.96469802579,
+      1.58578123769,
+      2.96699923737,
+      2.9712558414,
+      1.26410625029
+     ],
+     "calibration_radius": 0.00106871652,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 3.70386e-06,
+         "interval": [
+          -0.00656585288,
+          0.00657326061
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00044550065,
+         "interval": [
+          -0.00701520873,
+          0.00612420743
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00011911554,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06409070641
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07451582873
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      9,
+      2,
+      6,
+      9,
+      2
+     ],
+     "local_frequencies": [
+      2.96477284303,
+      1.58575517923,
+      2.96689495495,
+      2.97123885928,
+      1.26410733242
+     ],
+     "calibration_radius": 0.00106873579,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00043251004,
+         "interval": [
+          -0.00613763379,
+          0.00700265386
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00035893692,
+         "interval": [
+          -0.00692964916,
+          0.00621177531
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.0002874372,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06956026615
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07440191807
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 6,
+   "cell": 105905666,
+   "center": 4,
+   "ports": [
+    2,
+    3,
+    9,
+    5,
+    11
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      5,
+      1,
+      3,
+      6,
+      7
+     ],
+     "local_frequencies": [
+      0.88053028295,
+      0.88047472618,
+      2.13504058603,
+      2.58938325788,
+      2.36189667268
+     ],
+     "calibration_radius": 0.00106879754,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 7.276081e-05,
+         "interval": [
+          -0.00637462117,
+          0.00652014279
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00036624559,
+         "interval": [
+          -0.00681204644,
+          0.00607955525
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00031545487,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08304451198
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07479514895
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      5,
+      1,
+      3,
+      6,
+      7
+     ],
+     "local_frequencies": [
+      0.88035374252,
+      0.88046186363,
+      2.13515283011,
+      2.58948886585,
+      2.36179837294
+     ],
+     "calibration_radius": 0.00106880646,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.34225e-05,
+         "interval": [
+          -0.00642238181,
+          0.00646922681
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 1.323501e-05,
+         "interval": [
+          -0.00643256564,
+          0.00645903567
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00021713575,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06094715265
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04627921594
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 7,
+   "cell": 120969636,
+   "center": 4,
+   "ports": [
+    2,
+    3,
+    9,
+    5,
+    11
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      4,
+      8,
+      5,
+      1,
+      5
+     ],
+     "local_frequencies": [
+      1.99346225322,
+      1.79763076062,
+      3.09897206504,
+      0.88042188384,
+      3.1232170452
+     ],
+     "calibration_radius": 0.00106879346,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 1.538768e-05,
+         "interval": [
+          -0.00706884372,
+          0.00709961908
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -8.24528e-05,
+         "interval": [
+          -0.00716787147,
+          0.00700296588
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00012284137,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06244843788
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04596557189
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      4,
+      8,
+      5,
+      1,
+      5
+     ],
+     "local_frequencies": [
+      1.99355722996,
+      1.79755918478,
+      3.09895249942,
+      0.88042959306,
+      3.12310799257
+     ],
+     "calibration_radius": 0.00106874507,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00028763535,
+         "interval": [
+          -0.00737338596,
+          0.00679811526
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00068726802,
+         "interval": [
+          -0.00639751211,
+          0.00777204814
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00020838212,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.088905967
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.09866208934
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 9,
+   "cell": 159437680,
+   "center": 1,
+   "ports": [
+    0,
+    5,
+    9,
+    8,
+    7
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      5,
+      2,
+      2,
+      4,
+      5
+     ],
+     "local_frequencies": [
+      2.9235134588,
+      1.58596976099,
+      1.58596227693,
+      2.28415047391,
+      2.79354700198
+     ],
+     "calibration_radius": 0.00106878492,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -6.329341e-05,
+         "interval": [
+          -0.00573620665,
+          0.00560961984
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -5.340755e-05,
+         "interval": [
+          -0.00572556341,
+          0.00561874831
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 8.826176e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06283619858
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06677904626
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      5,
+      2,
+      2,
+      4,
+      5
+     ],
+     "local_frequencies": [
+      2.92369455839,
+      1.58590505041,
+      1.58592582252,
+      2.28423939778,
+      2.79346775671
+     ],
+     "calibration_radius": 0.00106870765,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00038513657,
+         "interval": [
+          -0.00605817205,
+          0.0052878989
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00022633621,
+         "interval": [
+          -0.00544679043,
+          0.00589946285
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00029871219,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08029970031
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07355244721
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 10,
+   "cell": 172639937,
+   "center": 1,
+   "ports": [
+    0,
+    5,
+    9,
+    8,
+    7
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      6,
+      6,
+      7,
+      6,
+      4
+     ],
+     "local_frequencies": [
+      1.26395894956,
+      2.17029713875,
+      2.36298415934,
+      2.3940998977,
+      2.74456840901
+     ],
+     "calibration_radius": 0.00106872424,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.668159e-05,
+         "interval": [
+          -0.00538438746,
+          0.00543775064
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 2.409897e-05,
+         "interval": [
+          -0.0053879164,
+          0.00543611434
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00016096741,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04721694369
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07676558313
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      6,
+      6,
+      7,
+      6,
+      4
+     ],
+     "local_frequencies": [
+      1.26406067623,
+      2.17015898664,
+      2.36318920179,
+      2.39391846182,
+      2.74450843999
+     ],
+     "calibration_radius": 0.00106878739,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00010258414,
+         "interval": [
+          -0.00551408781,
+          0.00530891954
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 9.457977e-05,
+         "interval": [
+          -0.00531663546,
+          0.005505795
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00018972243,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05256318645
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06090146833
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 11,
+   "cell": 185704351,
+   "center": 1,
+   "ports": [
+    0,
+    5,
+    9,
+    8,
+    7
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      4,
+      4,
+      0,
+      1,
+      1
+     ],
+     "local_frequencies": [
+      1.58584449687,
+      2.74301633556,
+      2.68221e-06,
+      0.88047861603,
+      0.88033939679
+     ],
+     "calibration_radius": 0.00106877607,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00050529268,
+         "interval": [
+          -0.0079249077,
+          0.00691432234
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 6.882308e-05,
+         "interval": [
+          -0.0073521853,
+          0.00748983146
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00019939132,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.0716461457
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.076139673
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      4,
+      4,
+      0,
+      1,
+      1
+     ],
+     "local_frequencies": [
+      1.58582779982,
+      2.74296169925,
+      -2.44379e-05,
+      0.88049599938,
+      0.88031110335
+     ],
+     "calibration_radius": 0.00106878179,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00010610195,
+         "interval": [
+          -0.00731349097,
+          0.00752569486
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 8.577195e-05,
+         "interval": [
+          -0.00733232304,
+          0.00750386694
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00016689405,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.10015711981
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08303404388
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 12,
+   "cell": 204354765,
+   "center": 5,
+   "ports": [
+    0,
+    1,
+    9,
+    4,
+    11
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      9,
+      3,
+      4,
+      6,
+      4
+     ],
+     "local_frequencies": [
+      1.66471391321,
+      2.39414044862,
+      2.38866093989,
+      2.07734815589,
+      2.39009735233
+     ],
+     "calibration_radius": 0.00106871231,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00013597118,
+         "interval": [
+          -0.00484464153,
+          0.00511658388
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -8.744026e-05,
+         "interval": [
+          -0.00506738106,
+          0.00489250053
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.0001979285,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06694725394
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06028728733
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      9,
+      3,
+      4,
+      6,
+      4
+     ],
+     "local_frequencies": [
+      1.66474539805,
+      2.39429092701,
+      2.38859337151,
+      2.07752382441,
+      2.39012383286
+     ],
+     "calibration_radius": 0.00106873797,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -8.506547e-05,
+         "interval": [
+          -0.0050648974,
+          0.00489476645
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 5.570984e-05,
+         "interval": [
+          -0.00492453254,
+          0.00503595223
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00022391173,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.03723806182
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.03577608671
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 13,
+   "cell": 218980576,
+   "center": 11,
+   "ports": [
+    0,
+    5,
+    4,
+    2,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      3,
+      3,
+      3,
+      1,
+      5
+     ],
+     "local_frequencies": [
+      2.39412975101,
+      2.5784421767,
+      2.00991078677,
+      0.88038069026,
+      2.95722846026
+     ],
+     "calibration_radius": 0.0010687029,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00035759247,
+         "interval": [
+          -0.00581771566,
+          0.00653290059
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00020803627,
+         "interval": [
+          -0.00596897671,
+          0.00638504925
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00026377207,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.1167885139
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07605332713
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      3,
+      3,
+      3,
+      1,
+      5
+     ],
+     "local_frequencies": [
+      2.39429348231,
+      2.57859338527,
+      2.01016267605,
+      0.88034047025,
+      2.95728811055
+     ],
+     "calibration_radius": 0.0010687645,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00014806737,
+         "interval": [
+          -0.00602801669,
+          0.00632415143
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00013219815,
+         "interval": [
+          -0.00630738727,
+          0.00604299096
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00013338606,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.1124626456
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07464807271
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 14,
+   "cell": 243675951,
+   "center": 2,
+   "ports": [
+    3,
+    4,
+    11,
+    10,
+    6
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      4,
+      2,
+      1,
+      2,
+      2
+     ],
+     "local_frequencies": [
+      3.13669938619,
+      1.76091320678,
+      0.88033028425,
+      1.26390052309,
+      1.58605330482
+     ],
+     "calibration_radius": 0.00106888527,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 3.146927e-05,
+         "interval": [
+          -0.00639158445,
+          0.00645452299
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 5.937828e-05,
+         "interval": [
+          -0.00636349394,
+          0.0064822505
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 9.336334e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06882466117
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08334103491
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      4,
+      2,
+      1,
+      2,
+      2
+     ],
+     "local_frequencies": [
+      3.13652689527,
+      1.76097720455,
+      0.88033261225,
+      1.26394189187,
+      1.58604103524
+     ],
+     "calibration_radius": 0.00106871365,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00014666956,
+         "interval": [
+          -0.00627565298,
+          0.0065689921
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -5.92278e-05,
+         "interval": [
+          -0.00648205557,
+          0.00636359996
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00019439232,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06955776311
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06261480334
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 15,
+   "cell": 265852228,
+   "center": 3,
+   "ports": [
+    2,
+    4,
+    9,
+    8,
+    6
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      9,
+      5,
+      7,
+      4,
+      6
+     ],
+     "local_frequencies": [
+      3.1231737716,
+      3.04915543377,
+      2.53057014673,
+      2.29449104569,
+      2.49188968879
+     ],
+     "calibration_radius": 0.00106882369,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00010533321,
+         "interval": [
+          -0.00515235291,
+          0.00494168649
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00015636616,
+         "interval": [
+          -0.00520407674,
+          0.00489134442
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.0001050028,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04896661059
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04471646495
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      9,
+      5,
+      7,
+      4,
+      6
+     ],
+     "local_frequencies": [
+      3.12328215895,
+      3.04900758205,
+      2.53040992149,
+      2.29438348941,
+      2.49178505069
+     ],
+     "calibration_radius": 0.00106870735,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 9.929444e-05,
+         "interval": [
+          -0.0049479897,
+          0.00514657858
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00015881119,
+         "interval": [
+          -0.00520603265,
+          0.00488841027
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00020430554,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.10276249854
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.03798114529
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 16,
+   "cell": 277291923,
+   "center": 2,
+   "ports": [
+    3,
+    4,
+    11,
+    10,
+    6
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      6,
+      3,
+      0,
+      6,
+      0
+     ],
+     "local_frequencies": [
+      1.58566674798,
+      1.74534062126,
+      -0.00021371245,
+      3.11451648248,
+      9.784102e-05
+     ],
+     "calibration_radius": 0.00106873924,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00028879311,
+         "interval": [
+          -0.01072862203,
+          0.01130620826
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 9.63228e-06,
+         "interval": [
+          -0.01100407978,
+          0.01102334434
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00019383414,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06082871343
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04404530497
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      6,
+      3,
+      0,
+      6,
+      0
+     ],
+     "local_frequencies": [
+      1.58603029224,
+      1.74550424374,
+      0.0001770556,
+      3.11462107205,
+      -3.865361e-05
+     ],
+     "calibration_radius": 0.00106869151,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00042078396,
+         "interval": [
+          -0.01059198886,
+          0.01143355678
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00052710382,
+         "interval": [
+          -0.0115449146,
+          0.01049070697
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00025903637,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08029876831
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05755283516
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 17,
+   "cell": 296412561,
+   "center": 6,
+   "ports": [
+    2,
+    3,
+    8,
+    7,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      3,
+      8,
+      3,
+      4,
+      6
+     ],
+     "local_frequencies": [
+      2.13509993445,
+      2.81741838792,
+      1.96492100311,
+      2.52880744968,
+      2.87311444656
+     ],
+     "calibration_radius": 0.00106873762,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00010898151,
+         "interval": [
+          -0.00521786388,
+          0.00499990087
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00034054837,
+         "interval": [
+          -0.00476878788,
+          0.00544988463
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00021337483,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08898955715
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07937331379
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      3,
+      8,
+      3,
+      4,
+      6
+     ],
+     "local_frequencies": [
+      2.13499934742,
+      2.81747111807,
+      1.96509130178,
+      2.52870197477,
+      2.87330073054
+     ],
+     "calibration_radius": 0.00106871592,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00022156307,
+         "interval": [
+          -0.00532945342,
+          0.00488632728
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00015344855,
+         "interval": [
+          -0.00495441669,
+          0.00526131378
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00020281429,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08541150279
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07367226364
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "root": 18,
+   "cell": 303828352,
+   "center": 6,
+   "ports": [
+    2,
+    3,
+    8,
+    7,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      3,
+      5,
+      6,
+      2,
+      2
+     ],
+     "local_frequencies": [
+      1.58581619541,
+      3.12343143381,
+      2.56671872129,
+      1.20187778666,
+      1.58581303026
+     ],
+     "calibration_radius": 0.00106885542,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -5.964434e-05,
+         "interval": [
+          -0.00633733661,
+          0.00621804792
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00016060231,
+         "interval": [
+          -0.00643835919,
+          0.00611715457
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.0001288962,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08704643979
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08438344353
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      3,
+      5,
+      6,
+      2,
+      2
+     ],
+     "local_frequencies": [
+      1.58573449953,
+      3.12334058104,
+      2.56654874196,
+      1.20199146993,
+      1.58580719591
+     ],
+     "calibration_radius": 0.00106876708,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00048273946,
+         "interval": [
+          -0.00676082481,
+          0.00579534589
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00031536557,
+         "interval": [
+          -0.00596234993,
+          0.00659308107
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00025672738,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08341356776
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08394362536
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 0,
+   "cell": 7651098,
+   "center": 6,
+   "ports": [
+    2,
+    3,
+    8,
+    7,
+    10
+   ],
+   "detailed": true,
+   "labs": [
+    {
+     "fired": [
+      6,
+      10,
+      2,
+      2,
+      9
+     ],
+     "local_frequencies": [
+      3.08929328255,
+      2.74104363832,
+      1.58551213853,
+      1.71691776174,
+      1.61358638348
+     ],
+     "calibration_radius": 0.0010686973,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00015871758,
+         "interval": [
+          -0.00608140666,
+          0.00576397149
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00028500063,
+         "interval": [
+          -0.00620920124,
+          0.00563919997
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00024341852,
+       "winding_moduli_at_one": [
+        0.68636035219,
+        0.68653279324
+       ],
+       "scheduled_local_spectrum": {
+        "checks": 40,
+        "max_error_in_bounds": 0.08960722186
+       },
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.09322470567
+       }
+      },
+      "shift": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51334419058,
+         "interval": [
+          2.50741981471,
+          2.51926856644
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51306076167,
+         "interval": [
+          -2.51898404778,
+          -2.50713747556
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00031377432,
+       "winding_moduli_at_one": [
+        0.68651742683,
+        0.68647368228
+       ],
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.09444241976
+       }
+      },
+      "compensated": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51360171048,
+         "interval": [
+          2.50882151328,
+          2.51838190769
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51345213607,
+         "interval": [
+          -2.51823159418,
+          -2.50867267797
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00019607747,
+       "winding_moduli_at_one": [
+        1.00001203086,
+        0.99999056874
+       ],
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.10024877805
+       },
+       "mass_in_seam_word_units": {
+        "standing_signed_gap": -2.975498e-05,
+        "standing_interval": [
+         -0.00157641191,
+         0.00151690194
+        ],
+        "moving_gap_interval": [
+         0.0,
+         0.17730117087
+        ],
+        "held_cos_predicted": [
+         -0.82246862745,
+         -0.79437482504
+        ],
+        "held_cos_measured": [
+         -0.81184337014,
+         -0.8063264783
+        ],
+        "held_agrees": true
+       }
+      },
+      "classical": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "refused": "unresolved phase"
+        },
+        {
+         "spin": -1,
+         "refused": "unresolved phase"
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00029839274,
+       "winding_moduli_at_one": [
+        0.00022477199,
+        3.443181e-05
+       ]
+      },
+      "gapped": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51314348885,
+         "interval": [
+          2.5082359841,
+          2.5180509936
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51304451312,
+         "interval": [
+          -2.51795305061,
+          -2.50813597562
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 0.94804644585,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0519797802,
+         "addressed_sign": 0.8987917304,
+         "other_site": 0.9480202198
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 0.85205286741,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 0.8078430742,
+         "addressed_sign": 0.7658444792,
+         "other_site": 0.1921569258
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 0.94802232087,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.05196769536,
+         "addressed_sign": 0.89875309169,
+         "other_site": 0.94803230464
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 0.85201014578,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 0.80780392885,
+         "addressed_sign": 0.7658264488,
+         "other_site": 0.19219607115
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00022400919,
+       "winding_moduli_at_one": [
+        0.94822680227,
+        0.94838206309
+       ],
+       "mass_in_seam_word_units": {
+        "standing_signed_gap": 0.22995831548,
+        "standing_interval": [
+         0.22841158607,
+         0.2315050449
+        ],
+        "moving_gap_interval": [
+         0.15318795175,
+         0.288956929
+        ],
+        "held_cos_predicted": [
+         -0.80132342155,
+         -0.77358142506
+        ],
+        "held_cos_measured": [
+         -0.79047458506,
+         -0.78495769322
+        ],
+        "held_agrees": true
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      6,
+      10,
+      2,
+      2,
+      9
+     ],
+     "local_frequencies": [
+      3.0891593885,
+      2.74122687612,
+      1.58597849012,
+      1.71695639297,
+      1.61368856389
+     ],
+     "calibration_radius": 0.00106869352,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00020133201,
+         "interval": [
+          -0.0057231152,
+          0.00612577922
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00026061912,
+         "interval": [
+          -0.00618407934,
+          0.00566284111
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00017307567,
+       "winding_moduli_at_one": [
+        0.68651580027,
+        0.68649635686
+       ],
+       "scheduled_local_spectrum": {
+        "checks": 40,
+        "max_error_in_bounds": 0.08155072516
+       },
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.09015987008
+       }
+      },
+      "shift": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51317160341,
+         "interval": [
+          2.50724752667,
+          2.51909568014
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51344964567,
+         "interval": [
+          -2.5193738653,
+          -2.50752542604
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00026065984,
+       "winding_moduli_at_one": [
+        0.68670091479,
+        0.6864908201
+       ],
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.07667377329
+       }
+      },
+      "compensated": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51282650179,
+         "interval": [
+          2.50804740737,
+          2.51760559621
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51306358645,
+         "interval": [
+          -2.51784277035,
+          -2.50828440254
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00017239288,
+       "winding_moduli_at_one": [
+        0.99988046487,
+        0.99994284435
+       ],
+       "winding_covariance": {
+        "checks": 40,
+        "max_error_in_bounds": 0.0942095622
+       },
+       "mass_in_seam_word_units": {
+        "standing_signed_gap": 6.50852e-06,
+        "standing_interval": [
+         -0.00154024177,
+         0.00155325881
+        ],
+        "moving_gap_interval": [
+         0.0,
+         0.17275929343
+        ],
+        "held_cos_predicted": [
+         -0.82335043873,
+         -0.79523591525
+        ],
+        "held_cos_measured": [
+         -0.81161479775,
+         -0.80609791348
+        ],
+        "held_agrees": true
+       }
+      },
+      "classical": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "refused": "unresolved phase"
+        },
+        {
+         "spin": -1,
+         "refused": "unresolved phase"
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 1.0,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 1.0,
+         "addressed_sign": 1.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00035778046,
+       "winding_moduli_at_one": [
+        0.00021621393,
+        0.00010266199
+       ]
+      },
+      "gapped": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 2.51304906192,
+         "interval": [
+          2.5081403057,
+          2.51795781814
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -2.51338243596,
+         "interval": [
+          -2.51829117089,
+          -2.50847370103
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 0.94806332886,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 2,
+         "home": 0.05200114846,
+         "addressed_sign": 0.89872322977,
+         "other_site": 0.94799885154
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 0.85207693279,
+         "other_site": 1.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 5,
+         "home": 0.80782921612,
+         "addressed_sign": 0.76584397256,
+         "other_site": 0.19217078388
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 0.0,
+         "addressed_sign": 0.94803379476,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 2,
+         "home": 0.05196413398,
+         "addressed_sign": 0.89877922833,
+         "other_site": 0.94803586602
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 0.0,
+         "addressed_sign": 0.85198153555,
+         "other_site": 1.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 5,
+         "home": 0.80780173838,
+         "addressed_sign": 0.7658187151,
+         "other_site": 0.19219826162
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00020528764,
+       "winding_moduli_at_one": [
+        0.94799367346,
+        0.94807056595
+       ],
+       "mass_in_seam_word_units": {
+        "standing_signed_gap": 0.2300113644,
+        "standing_interval": [
+         0.22846478921,
+         0.23155793959
+        ],
+        "moving_gap_interval": [
+         0.15363340054,
+         0.28919651934
+        ],
+        "held_cos_predicted": [
+         -0.80135662813,
+         -0.77361204176
+        ],
+        "held_cos_measured": [
+         -0.79046636789,
+         -0.78494948362
+        ],
+        "held_agrees": true
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 1,
+   "cell": 68154069,
+   "center": 8,
+   "ports": [
+    1,
+    7,
+    6,
+    3,
+    9
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      7,
+      3,
+      5,
+      6,
+      2
+     ],
+     "local_frequencies": [
+      1.71054229387,
+      1.80889234898,
+      2.87037211332,
+      1.26411061518,
+      1.26398202446
+     ],
+     "calibration_radius": 0.00106870324,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -2.608602e-05,
+         "interval": [
+          -0.00571456712,
+          0.00566239507
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00019356956,
+         "interval": [
+          -0.00549387818,
+          0.00588101729
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00028646116,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.0616670229
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04676711976
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      7,
+      3,
+      5,
+      6,
+      2
+     ],
+     "local_frequencies": [
+      1.7108128876,
+      1.80893524922,
+      2.87031580786,
+      1.26407063874,
+      1.26383933185
+     ],
+     "calibration_radius": 0.00106868705,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 5.387891e-05,
+         "interval": [
+          -0.00563416827,
+          0.00574192608
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00021471854,
+         "interval": [
+          -0.00547344343,
+          0.00590288052
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.0001162835,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.09143449281
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04209958202
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 2,
+   "cell": 140188478,
+   "center": 11,
+   "ports": [
+    0,
+    5,
+    4,
+    2,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      9,
+      5,
+      4,
+      4,
+      4
+     ],
+     "local_frequencies": [
+      2.31846348557,
+      2.81404708293,
+      2.57327365566,
+      1.26406780493,
+      2.65067054492
+     ],
+     "calibration_radius": 0.00106879817,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00033115949,
+         "interval": [
+          -0.00590149087,
+          0.00523917188
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00019602851,
+         "interval": [
+          -0.00576522095,
+          0.00537316392
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 4.666889e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.0617063452
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.0619237718
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      9,
+      5,
+      4,
+      4,
+      4
+     ],
+     "local_frequencies": [
+      2.31858368727,
+      2.81415794952,
+      2.57311481326,
+      1.26419482354,
+      2.65067597324
+     ],
+     "calibration_radius": 0.00106880006,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00028898746,
+         "interval": [
+          -0.00528143142,
+          0.00585940633
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00012763326,
+         "interval": [
+          -0.00544381911,
+          0.00569908563
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00024736924,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.10104875849
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05604788357
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 3,
+   "cell": 236113988,
+   "center": 6,
+   "ports": [
+    2,
+    3,
+    8,
+    7,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      7,
+      5,
+      11,
+      3,
+      3
+     ],
+     "local_frequencies": [
+      2.13511921336,
+      3.12580768422,
+      2.09560313093,
+      1.96482783734,
+      1.96544958349
+     ],
+     "calibration_radius": 0.00106879514,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -3.02275e-06,
+         "interval": [
+          -0.00526396447,
+          0.00525791897
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 2.116421e-05,
+         "interval": [
+          -0.00524038956,
+          0.00528271798
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 7.836327e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04576465426
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05673957342
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      7,
+      5,
+      11,
+      3,
+      3
+     ],
+     "local_frequencies": [
+      2.13495488752,
+      3.12563284875,
+      2.0956768379,
+      1.96494719021,
+      1.96553170601
+     ],
+     "calibration_radius": 0.00106868997,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -2.362441e-05,
+         "interval": [
+          -0.00528541153,
+          0.0052381627
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00028731845,
+         "interval": [
+          -0.00554824341,
+          0.0049736065
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00035856029,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05232305132
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07135014354
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 4,
+   "cell": 301544286,
+   "center": 7,
+   "ports": [
+    0,
+    1,
+    8,
+    6,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      3,
+      5,
+      2,
+      2,
+      7
+     ],
+     "local_frequencies": [
+      1.96538996426,
+      0.88035111242,
+      1.76094870964,
+      1.71040919198,
+      2.36744921577
+     ],
+     "calibration_radius": 0.00106872508,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00023605809,
+         "interval": [
+          -0.00514963095,
+          0.00562174714
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 1.250809e-05,
+         "interval": [
+          -0.00537367703,
+          0.00539869322
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00018195678,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.09197508419
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07890569517
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      3,
+      5,
+      2,
+      2,
+      7
+     ],
+     "local_frequencies": [
+      1.96540356141,
+      0.88040800662,
+      1.76095376653,
+      1.71058965854,
+      2.36736825308
+     ],
+     "calibration_radius": 0.0010687798,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00034889687,
+         "interval": [
+          -0.00503651156,
+          0.0057343053
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00012884338,
+         "interval": [
+          -0.00551503007,
+          0.00525734332
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00027650868,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.0758920684
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07119693797
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 5,
+   "cell": 337156471,
+   "center": 3,
+   "ports": [
+    2,
+    4,
+    9,
+    8,
+    6
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      6,
+      3,
+      1,
+      10,
+      1
+     ],
+     "local_frequencies": [
+      1.96385637033,
+      2.4633754257,
+      0.88038924441,
+      1.23934610917,
+      0.88048805694
+     ],
+     "calibration_radius": 0.00106868058,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00031567386,
+         "interval": [
+          -0.00556721283,
+          0.00619856055
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00012960252,
+         "interval": [
+          -0.00601193231,
+          0.00575272728
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00016468871,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.0756680611
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06903228234
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      6,
+      3,
+      1,
+      10,
+      1
+     ],
+     "local_frequencies": [
+      1.9638150261,
+      2.4635445108,
+      0.8804568816,
+      1.23939615541,
+      0.88044890693
+     ],
+     "calibration_radius": 0.00106890515,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.0003928776,
+         "interval": [
+          -0.00549057114,
+          0.00627632634
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 8.295549e-05,
+         "interval": [
+          -0.00580021778,
+          0.00596612876
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00010448386,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06428119352
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08804248396
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 6,
+   "cell": 402772053,
+   "center": 1,
+   "ports": [
+    0,
+    5,
+    9,
+    8,
+    7
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      10,
+      3,
+      3,
+      9,
+      3
+     ],
+     "local_frequencies": [
+      3.08818680209,
+      1.96441370398,
+      2.39433459884,
+      1.86745808713,
+      2.15477186382
+     ],
+     "calibration_radius": 0.00106871466,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -5.995054e-05,
+         "interval": [
+          -0.00532000493,
+          0.00520010384
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -5.428874e-05,
+         "interval": [
+          -0.00531370988,
+          0.00520513239
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00022214964,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06398912783
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.03650565908
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      10,
+      3,
+      3,
+      9,
+      3
+     ],
+     "local_frequencies": [
+      3.08815344272,
+      1.96439665904,
+      2.39425010342,
+      1.86749819336,
+      2.1545531443
+     ],
+     "calibration_radius": 0.00106900382,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00025817968,
+         "interval": [
+          -0.00500257845,
+          0.00551893781
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 3.801123e-05,
+         "interval": [
+          -0.00522117705,
+          0.0052971995
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 8.917042e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08208235942
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05903002048
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 7,
+   "cell": 487869476,
+   "center": 5,
+   "ports": [
+    0,
+    1,
+    9,
+    4,
+    11
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      8,
+      1,
+      5,
+      5,
+      2
+     ],
+     "local_frequencies": [
+      2.38919051791,
+      0.88036994756,
+      3.12345943665,
+      2.95910383462,
+      1.26388364284
+     ],
+     "calibration_radius": 0.00106879879,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -9.65673e-06,
+         "interval": [
+          -0.00758642981,
+          0.00756711635
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00018218899,
+         "interval": [
+          -0.00739570392,
+          0.0077600819
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 6.948954e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.1004669857
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05758176563
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      8,
+      1,
+      5,
+      5,
+      2
+     ],
+     "local_frequencies": [
+      2.38920478859,
+      0.88050798802,
+      3.12373617238,
+      2.95930129999,
+      1.26394540016
+     ],
+     "calibration_radius": 0.00106876762,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00017578489,
+         "interval": [
+          -0.00775230691,
+          0.00740073713
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 6.307334e-05,
+         "interval": [
+          -0.00751357677,
+          0.00763972345
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00020980327,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08903172445
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07334918898
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 8,
+   "cell": 578292979,
+   "center": 7,
+   "ports": [
+    0,
+    1,
+    8,
+    6,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      3,
+      4,
+      8,
+      3,
+      3
+     ],
+     "local_frequencies": [
+      1.5858845908,
+      2.51826629925,
+      2.19413272324,
+      2.0100215351,
+      2.00996187415
+     ],
+     "calibration_radius": 0.00106873469,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00021799471,
+         "interval": [
+          -0.00478647664,
+          0.00522246605
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00021462566,
+         "interval": [
+          -0.00478977311,
+          0.00521902442
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00018847305,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.03769237116
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05255561779
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      3,
+      4,
+      8,
+      3,
+      3
+     ],
+     "local_frequencies": [
+      1.58606735371,
+      2.51812163034,
+      2.19418691107,
+      2.0100358339,
+      2.01011620877
+     ],
+     "calibration_radius": 0.00106870322,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00016748324,
+         "interval": [
+          -0.00517194004,
+          0.00483697356
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00010958967,
+         "interval": [
+          -0.0048947955,
+          0.00511397484
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00022097916,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07951263966
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05509609742
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 9,
+   "cell": 617166361,
+   "center": 7,
+   "ports": [
+    0,
+    1,
+    8,
+    6,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      3,
+      6,
+      5,
+      4,
+      1
+     ],
+     "local_frequencies": [
+      0.88053757387,
+      0.88041878332,
+      2.6773677072,
+      3.04579321231,
+      0.88046949199
+     ],
+     "calibration_radius": 0.00106870979,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.0003651806,
+         "interval": [
+          -0.0079992331,
+          0.0087295943
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -3.42875e-05,
+         "interval": [
+          -0.00840047862,
+          0.00833190361
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00023517034,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.0409136228
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05040405944
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      3,
+      6,
+      5,
+      4,
+      1
+     ],
+     "local_frequencies": [
+      0.88046116071,
+      0.88035763143,
+      2.67719540123,
+      3.04577717911,
+      0.88036003395
+     ],
+     "calibration_radius": 0.00106883528,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00018739581,
+         "interval": [
+          -0.00818007056,
+          0.00855486217
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00022251917,
+         "interval": [
+          -0.00858874123,
+          0.00814370288
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00020061201,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.09403717118
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08154637323
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 10,
+   "cell": 729623691,
+   "center": 2,
+   "ports": [
+    3,
+    4,
+    11,
+    10,
+    6
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      1,
+      4,
+      3,
+      4,
+      5
+     ],
+     "local_frequencies": [
+      0.88050292058,
+      3.01664563156,
+      1.9637632637,
+      2.79809001318,
+      2.99075167635
+     ],
+     "calibration_radius": 0.00106872806,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.0002280827,
+         "interval": [
+          -0.0070031576,
+          0.00654699219
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 7.710429e-05,
+         "interval": [
+          -0.00669680742,
+          0.006851016
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00010728145,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06927649918
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04974302314
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      1,
+      4,
+      3,
+      4,
+      5
+     ],
+     "local_frequencies": [
+      0.88045923517,
+      3.01646955036,
+      1.96390962327,
+      2.79810943924,
+      2.99053809749
+     ],
+     "calibration_radius": 0.00106871257,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00017667949,
+         "interval": [
+          -0.00695068272,
+          0.00659732374
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.0001458496,
+         "interval": [
+          -0.00662897249,
+          0.0069206717
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00031485677,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.11496818995
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.12507097771
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 12,
+   "cell": 838473640,
+   "center": 0,
+   "ports": [
+    1,
+    5,
+    11,
+    10,
+    7
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      5,
+      3,
+      2,
+      4,
+      5
+     ],
+     "local_frequencies": [
+      1.96398706656,
+      1.96485837081,
+      1.26394279084,
+      2.5279848329,
+      3.13383539643
+     ],
+     "calibration_radius": 0.0010687695,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00014552994,
+         "interval": [
+          -0.00570651416,
+          0.00599757405
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00014714938,
+         "interval": [
+          -0.00570702798,
+          0.00600132674
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00027597278,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.12032802848
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05678700272
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      5,
+      3,
+      2,
+      4,
+      5
+     ],
+     "local_frequencies": [
+      1.96376406562,
+      1.96526043641,
+      1.26421031165,
+      2.52796446318,
+      3.1338502879
+     ],
+     "calibration_radius": 0.00106883241,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00038792353,
+         "interval": [
+          -0.00546623622,
+          0.00624208327
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00041186055,
+         "interval": [
+          -0.00626630351,
+          0.00544258241
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00018537225,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07416375881
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07783056615
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 13,
+   "cell": 879181408,
+   "center": 1,
+   "ports": [
+    0,
+    5,
+    9,
+    8,
+    7
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      9,
+      3,
+      1,
+      5,
+      5
+     ],
+     "local_frequencies": [
+      2.13501651365,
+      1.88547727697,
+      0.88039898013,
+      2.93298426364,
+      2.41254083945
+     ],
+     "calibration_radius": 0.00106879373,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00015720942,
+         "interval": [
+          -0.00621372593,
+          0.00589930709
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 7.042495e-05,
+         "interval": [
+          -0.00598695702,
+          0.00612780692
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 9.167211e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.045044594
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04377567843
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      9,
+      3,
+      1,
+      5,
+      5
+     ],
+     "local_frequencies": [
+      2.13502291155,
+      1.88548122859,
+      0.88051822785,
+      2.93308911734,
+      2.41254475252
+     ],
+     "calibration_radius": 0.00106884748,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00028622041,
+         "interval": [
+          -0.00634401911,
+          0.00577157829
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00013674945,
+         "interval": [
+          -0.00592091318,
+          0.00619441209
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00027071453,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08200766234
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06672550586
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 14,
+   "cell": 993715784,
+   "center": 3,
+   "ports": [
+    2,
+    4,
+    9,
+    8,
+    6
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      5,
+      4,
+      0,
+      2,
+      3
+     ],
+     "local_frequencies": [
+      2.77467233738,
+      2.96463310502,
+      0.00014525652,
+      1.26401670161,
+      2.01000063043
+     ],
+     "calibration_radius": 0.00106875216,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00016346189,
+         "interval": [
+          -0.00899220075,
+          0.00931912453
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00017006327,
+         "interval": [
+          -0.00898618142,
+          0.00932630796
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00010597344,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05632076007
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05081223974
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      5,
+      4,
+      0,
+      2,
+      3
+     ],
+     "local_frequencies": [
+      2.77466938042,
+      2.96441681594,
+      7.793307e-05,
+      1.26402340688,
+      2.00985705507
+     ],
+     "calibration_radius": 0.00106869849,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00052460231,
+         "interval": [
+          -0.0086329108,
+          0.00968211542
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.0002092444,
+         "interval": [
+          -0.00936608842,
+          0.00894759961
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00017214331,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05868327074
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06004284582
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 15,
+   "cell": 1043722408,
+   "center": 8,
+   "ports": [
+    1,
+    7,
+    6,
+    3,
+    9
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      6,
+      4,
+      6,
+      6,
+      1
+     ],
+     "local_frequencies": [
+      2.51446760055,
+      2.53872637513,
+      2.65176428378,
+      1.58603082953,
+      0.88022456469
+     ],
+     "calibration_radius": 0.00106868754,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00016006446,
+         "interval": [
+          -0.00598597954,
+          0.00630610845
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00031076889,
+         "interval": [
+          -0.00645759606,
+          0.00583605829
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00023906155,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05196885567
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08040959454
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      6,
+      4,
+      6,
+      6,
+      1
+     ],
+     "local_frequencies": [
+      2.51455720862,
+      2.53869334881,
+      2.65177332568,
+      1.58596610165,
+      0.88030952189
+     ],
+     "calibration_radius": 0.00106874205,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00011041834,
+         "interval": [
+          -0.00625729826,
+          0.00603646159
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 0.00024245615,
+         "interval": [
+          -0.00590327891,
+          0.00638819121
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 5.077947e-05,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05287385224
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04851251603
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 16,
+   "cell": 1131141465,
+   "center": 4,
+   "ports": [
+    2,
+    3,
+    9,
+    5,
+    11
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      3,
+      11,
+      4,
+      4,
+      3
+     ],
+     "local_frequencies": [
+      1.66477267595,
+      2.77551451255,
+      2.52799074666,
+      2.6442232028,
+      2.13504870401
+     ],
+     "calibration_radius": 0.00106879787,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00033142568,
+         "interval": [
+          -0.00485993789,
+          0.00552278925
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00011097005,
+         "interval": [
+          -0.00530248316,
+          0.00508054306
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.0002763664,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.0641338718
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07746055878
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      3,
+      11,
+      4,
+      4,
+      3
+     ],
+     "local_frequencies": [
+      1.66482157895,
+      2.77548357322,
+      2.52779885694,
+      2.64421734649,
+      2.13489483019
+     ],
+     "calibration_radius": 0.00106884735,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00018052088,
+         "interval": [
+          -0.00501082553,
+          0.00537186728
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00024615838,
+         "interval": [
+          -0.00543694478,
+          0.00494462802
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00018396031,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06655966191
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08169662776
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 17,
+   "cell": 1184395509,
+   "center": 7,
+   "ports": [
+    0,
+    1,
+    8,
+    6,
+    10
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      4,
+      6,
+      4,
+      4,
+      7
+     ],
+     "local_frequencies": [
+      2.52558005154,
+      0.88038484404,
+      3.03294009566,
+      2.7799869543,
+      2.65207308066
+     ],
+     "calibration_radius": 0.00106878192,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.00041225884,
+         "interval": [
+          -0.00676375696,
+          0.00593923929
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -1.978399e-05,
+         "interval": [
+          -0.00637033832,
+          0.00633077033
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00020257404,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07420604824
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.105490393
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      4,
+      6,
+      4,
+      4,
+      7
+     ],
+     "local_frequencies": [
+      2.52553105987,
+      0.88052800741,
+      3.03295751748,
+      2.77994624205,
+      2.6523076471
+     ],
+     "calibration_radius": 0.00106874785,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.0001908142,
+         "interval": [
+          -0.00616190721,
+          0.00654353562
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 6.56001e-06,
+         "interval": [
+          -0.00634532664,
+          0.00635844667
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00034336979,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.11177226683
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.10460046012
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 18,
+   "cell": 1216068969,
+   "center": 3,
+   "ports": [
+    2,
+    4,
+    9,
+    8,
+    6
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      10,
+      4,
+      4,
+      5,
+      3
+     ],
+     "local_frequencies": [
+      3.06568780098,
+      3.00973269391,
+      2.74571055076,
+      2.56880514787,
+      2.15451017246
+     ],
+     "calibration_radius": 0.00106876703,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00013412111,
+         "interval": [
+          -0.00491580519,
+          0.00518404741
+         ]
+        },
+        {
+         "spin": -1,
+         "value": 9.148457e-05,
+         "interval": [
+          -0.0049591244,
+          0.00514209353
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00012261054,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04550697604
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.04981881547
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      10,
+      4,
+      4,
+      5,
+      3
+     ],
+     "local_frequencies": [
+      3.06536051279,
+      3.00980884601,
+      2.74580024251,
+      2.56876621086,
+      2.15456313624
+     ],
+     "calibration_radius": 0.00106875835,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00016763198,
+         "interval": [
+          -0.00488204941,
+          0.00521731338
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00018823128,
+         "interval": [
+          -0.0052384671,
+          0.00486200454
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00025980403,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.07022662844
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05818679485
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "root": 19,
+   "cell": 1323129243,
+   "center": 10,
+   "ports": [
+    0,
+    7,
+    6,
+    2,
+    11
+   ],
+   "detailed": false,
+   "labs": [
+    {
+     "fired": [
+      13,
+      3,
+      3,
+      9,
+      7
+     ],
+     "local_frequencies": [
+      2.71249580564,
+      1.96500137098,
+      2.56928098023,
+      2.29442833073,
+      2.04498144656
+     ],
+     "calibration_radius": 0.00106890698,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": 0.00027746003,
+         "interval": [
+          -0.00470853904,
+          0.00526345909
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.00020282777,
+         "interval": [
+          -0.0051887157,
+          0.00478306016
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00011299991,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06655083405
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.06033215077
+       }
+      }
+     }
+    },
+    {
+     "fired": [
+      13,
+      3,
+      3,
+      9,
+      7
+     ],
+     "local_frequencies": [
+      2.71260292359,
+      1.96504001026,
+      2.56920920888,
+      2.29443945212,
+      2.04502127973
+     ],
+     "calibration_radius": 0.00106878257,
+     "arms": {
+      "native": {
+       "winding2_energy_change": [
+        {
+         "spin": 1,
+         "value": -0.0002009742,
+         "interval": [
+          -0.00518726919,
+          0.00478532078
+         ]
+        },
+        {
+         "spin": -1,
+         "value": -0.0001269285,
+         "interval": [
+          -0.00511292139,
+          0.00485906439
+         ]
+        }
+       ],
+       "positions": [
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 0,
+         "spin": 1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 1,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        },
+        {
+         "site": 2,
+         "spin": -1,
+         "time": 3,
+         "home": 1.0,
+         "addressed_sign": 0.0,
+         "other_site": 0.0
+        }
+       ],
+       "worst_launch_winding_error_radians": 0.00019553574,
+       "winding_moduli_at_one": [],
+       "scheduled_local_spectrum": {
+        "checks": 8,
+        "max_error_in_bounds": 0.08206669582
+       },
+       "winding_covariance": {
+        "checks": 8,
+        "max_error_in_bounds": 0.05438447801
+       }
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "histograms_sha256": "b0ffc85b5ecfccdfdf7986dc93d171b0171218e376d8becb4b4b4e707a4fb101"
+}

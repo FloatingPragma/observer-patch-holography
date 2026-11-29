@@ -1,0 +1,7 @@
+# OW-05 submission workspace
+
+**HOLD for a full-credit award.** A clockwise or counterclockwise orbital preparation on three ports generates an opposite signed cyclic reading on a second face after two native contacts. Conditioning the remote measurement on a complete source return removes this signal. Servicing the receiving face once also erases it. The static dipole, gyromagnetic factor and dipole Larmor clauses remain open. [Criterion, comparisons and hypotheses](CLAUSES.md) · [All measured quantities](../face_current/README.md)
+
+Run `python3 -I -B headline.py` within this directory to decode the 96 original banks and the 99% family bounds with Python’s standard library. The raw fixture includes all tag refusals and every source, service and detector outcome. Verify the package with `LC_ALL=C LANG=C LC_CTYPE=C shasum -a 256 -c MANIFEST.sha256`. The full amplitude and random-count replay is given in the [method note](METHOD_NOTE.md). [Source custody](PIN.md) · [Scientific review](REVIEW.md) · [Completed local checklist](CHECKLIST.md) · [Original source hashes](RECEIPT.json)
+
+The [local Atlas](http://127.0.0.1:8765/#particles/e) describes the law-local electron evidence. The [public M10 magnetic entry](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) describes an earlier author construction with a trap, regulator and applied field. This packet presents an offline scientific replay. Registration, a public matching in-platform run and an outgoing award request remain open.

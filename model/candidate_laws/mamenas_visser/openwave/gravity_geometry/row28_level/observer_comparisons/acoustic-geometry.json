@@ -1,0 +1,174 @@
+{
+  "camb_version": "1.6.6",
+  "mean": [
+    0.01041,
+    0.02223,
+    0.14208
+  ],
+  "covariance": [
+    [
+      6.621e-12,
+      1.2444e-10,
+      -1.1929e-09
+    ],
+    [
+      1.2444e-10,
+      2.1344e-08,
+      -9.4001e-08
+    ],
+    [
+      -1.1929e-09,
+      -9.4001e-08,
+      1.4884e-06
+    ]
+  ],
+  "fixed_level": {
+    "parameters": {
+      "wb": 0.022096294,
+      "wbc": 0.14233582,
+      "vac": 55.26745,
+      "b": 1.0
+    },
+    "observables": {
+      "H0": 66.967597,
+      "rdrag_Mpc": 147.34451,
+      "rstar_Mpc": 144.58896,
+      "zstar": 1090.289,
+      "theta_star_rad": 0.010409684
+    },
+    "bao_chi2": 36.241335,
+    "external_chi2": 0.95340861,
+    "total_chi2": 37.194744,
+    "dof": 14
+  },
+  "free_vacuum": {
+    "parameters": {
+      "wb": 0.022410958,
+      "wbc": 0.1397696,
+      "vac": 57.163758,
+      "b": 1.0
+    },
+    "observables": {
+      "H0": 68.353502,
+      "rdrag_Mpc": 147.75948,
+      "rstar_Mpc": 145.09727,
+      "zstar": 1089.6362,
+      "theta_star_rad": 0.010412577
+    },
+    "bao_chi2": 11.478867,
+    "external_chi2": 3.7343762,
+    "total_chi2": 15.213243,
+    "dof": 13
+  },
+  "fixed_level_free_exponent": {
+    "parameters": {
+      "wb": 0.022182688,
+      "wbc": 0.14255363,
+      "vac": 55.26745,
+      "b": 0.985604
+    },
+    "observables": {
+      "H0": 66.983858,
+      "rdrag_Mpc": 147.2133,
+      "rstar_Mpc": 144.48918,
+      "zstar": 1090.1896,
+      "theta_star_rad": 0.010409325
+    },
+    "bao_chi2": 13.0677,
+    "external_chi2": 0.18081202,
+    "total_chi2": 13.248512,
+    "dof": 13,
+    "b_profile_68": [
+      0.98267017,
+      0.98854055
+    ],
+    "stretch_ratio_at_s1": 0.99007107
+  },
+  "fixed_level_free_exponent_plus_DES_width": {
+    "parameters": {
+      "wb": 0.02217599,
+      "wbc": 0.14253667,
+      "vac": 55.26745,
+      "b": 0.98672633
+    },
+    "observables": {
+      "H0": 66.982592,
+      "rdrag_Mpc": 147.22348,
+      "rstar_Mpc": 144.49693,
+      "zstar": 1090.1973,
+      "theta_star_rad": 0.010409352
+    },
+    "bao_chi2": 13.206038,
+    "external_chi2": 0.1886093,
+    "total_chi2": 15.513306,
+    "dof": 14,
+    "b_profile_68": [
+      0.98388704,
+      0.98956776
+    ],
+    "stretch_ratio_at_s1": 0.99084159
+  },
+  "BAO_and_primordial_abundances": {
+    "prior_wb": [
+      0.02218,
+      0.00055
+    ],
+    "fixed_level": {
+      "parameters": {
+        "wb": 0.020802641,
+        "wbc": 0.13992729,
+        "vac": 55.26745,
+        "b": 1.0
+      },
+      "observables": {
+        "H0": 66.787527,
+        "rdrag_Mpc": 149.11764,
+        "rstar_Mpc": 145.87125,
+        "zstar": 1091.949,
+        "theta_star_rad": 0.010425388
+      },
+      "bao_chi2": 18.763199,
+      "external_chi2": 6.2714622,
+      "total_chi2": 25.034661,
+      "dof": 12
+    },
+    "fixed_level_with_compressed_CMB_exponent": {
+      "parameters": {
+        "wb": 0.02190413,
+        "wbc": 0.13443363,
+        "vac": 55.26745,
+        "b": 0.985604
+      },
+      "observables": {
+        "H0": 66.374974,
+        "rdrag_Mpc": 149.65598,
+        "rstar_Mpc": 146.78054,
+        "zstar": 1089.845,
+        "theta_star_rad": 0.010312929
+      },
+      "bao_chi2": 10.190538,
+      "external_chi2": 0.25158521,
+      "total_chi2": 10.442123,
+      "dof": 12
+    },
+    "fixed_level_free_exponent": {
+      "parameters": {
+        "wb": 0.022197696,
+        "wbc": 0.13304633,
+        "vac": 55.26745,
+        "b": 0.98181358
+      },
+      "observables": {
+        "H0": 66.270387,
+        "rdrag_Mpc": 149.78705,
+        "rstar_Mpc": 147.00737,
+        "zstar": 1089.3219,
+        "theta_star_rad": 0.010283424
+      },
+      "bao_chi2": 9.7589533,
+      "external_chi2": 0.0010351571,
+      "total_chi2": 9.7599884,
+      "dof": 11
+    }
+  }
+}

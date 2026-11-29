@@ -1,0 +1,5 @@
+# Regional entropy, work and weak lensing
+
+Run `python3 -I -B replay.py` and `python3 -I -B lensing.py` from this directory. Both use the standard library. The first checks the ordinary calibration, accepted and failed native marker paths, source readings and corrected contact clock on 20 and 80 owners. The second enumerates every cell mask, proves the full-strength logarithmic mass bound by rational arithmetic and checks the original Mistele table in the sibling data directory.
+
+Dark-sector Proposition 4.11 establishes the regional time response on the prepared stationary reference. Corollary 4.12 bounds its astronomical reach. The full marker and phase generators, carrier files, protocol, derivation and a copy of the table are inside `finite_einstein.zip` under `model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/regional_reference`. They reproduce locally without obtaining observations from a server. The introduced reference apparatus, imposed contact delay and ordinary mass assignment define the tested domain.

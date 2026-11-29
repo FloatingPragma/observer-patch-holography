@@ -1,0 +1,183 @@
+{
+  "schema": "mv.field_readout.v1",
+  "charged_tag": 1,
+  "source_opportunities": [
+    163,
+    131
+  ],
+  "source_survival": 0.999997835029,
+  "ring": [
+    1,
+    7,
+    10,
+    11,
+    5
+  ],
+  "source_axis": [
+    0.0,
+    0.525731112119,
+    0.850650808352
+  ],
+  "donor_bond": [
+    1,
+    7
+  ],
+  "receiver_bond": [
+    1,
+    5
+  ],
+  "source_bins": [
+    "source refusal",
+    "positive retained hub",
+    "negative retained hub",
+    "positive donation even bond",
+    "negative donation even bond",
+    "positive donation odd bond",
+    "negative donation odd bond"
+  ],
+  "starts_per_bank": 1048576,
+  "seeds": [
+    650051,
+    650053
+  ],
+  "exploratory_phase_seeds": [
+    650071,
+    650081
+  ],
+  "phase_self_positive_cross_positive": {
+    "zero": [
+      0.85411585756,
+      0.500602401957
+    ],
+    "quarter": [
+      0.687450227337,
+      0.500602401957
+    ],
+    "opposite-quarter": [
+      0.687450227337,
+      0.500602401957
+    ],
+    "half": [
+      0.85411585756,
+      0.500602401957
+    ]
+  },
+  "exploratory_direct_turn_seeds": [
+    650101,
+    650107
+  ],
+  "direct_turn_real_imag_survival": {
+    "left": [
+      -0.988026929537,
+      0.0,
+      0.976202884129
+    ],
+    "right": [
+      -0.988026929537,
+      0.0,
+      0.976202884129
+    ],
+    "spatial": [
+      1.0,
+      0.0,
+      1.0
+    ]
+  },
+  "physical_half_turns_address_maps": [
+    [
+      3,
+      4,
+      7,
+      0,
+      1,
+      9,
+      10,
+      2,
+      11,
+      5,
+      6,
+      8
+    ],
+    [
+      8,
+      7,
+      4,
+      11,
+      2,
+      6,
+      5,
+      1,
+      0,
+      10,
+      9,
+      3
+    ]
+  ],
+  "collective_algebra_max_operator_residual": "3.331e-16",
+  "archive_sha256": {
+    "daughter": "84b0f2df846e648099a739a981e0f1ce3d3c3e4382d1e3f5d1ebe389196d30a6",
+    "cyclic": "440378f9c1b876845605450a370220c61eb48afe30c1e47c6a3c6c52131f460b"
+  },
+  "fringe_real_imag_signal_survival": {
+    "left-1": [
+      -0.169831944748,
+      0.006062632236,
+      0.035617225753
+    ],
+    "left-8": [
+      -0.81585765411,
+      -0.000617112246,
+      0.666370549566
+    ],
+    "left-32": [
+      -0.95036747863,
+      -4.8193698e-05,
+      0.903259901204
+    ],
+    "left-128": [
+      -0.987348873481,
+      -3.180714e-06,
+      0.974861932153
+    ],
+    "right-128": [
+      -0.987348873481,
+      -3.180714e-06,
+      0.974861932153
+    ],
+    "spatial": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "unfiltered": [
+      0.208230811064,
+      -0.228519254072,
+      1.0
+    ],
+    "collinear": [
+      0.988027204765,
+      0.0,
+      0.976203425375
+    ]
+  },
+  "addressed_measurements": {
+    "left preparation pass": 0.993997220737,
+    "left twice Lz and Rz": [
+      -0.999998082445,
+      0.999998082445
+    ],
+    "right preparation pass": 0.993997220737,
+    "right twice Lz and Rz": [
+      0.999998082445,
+      -0.999998082445
+    ],
+    "open endpoints TV given accepted pulse": 0.816495015251,
+    "open receiver TV given accepted pulse": 0.408247507625,
+    "weak endpoints TV given accepted pulse": 0.653196012201,
+    "weak receiver TV given accepted pulse": 0.3265980061,
+    "sharp endpoints TV given accepted pulse": 0.0,
+    "sharp receiver TV given accepted pulse": 0.0,
+    "frame endpoints TV given accepted pulse": 0.816495015251
+  },
+  "raw_uncompressed_sha256": "2ffc8b8c21c2cb72b0fd137ca2b2e30149073f1c4a32078bf1de23c64c0775ea"
+}

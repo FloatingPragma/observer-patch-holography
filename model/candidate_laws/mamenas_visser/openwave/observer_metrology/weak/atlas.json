@@ -1,0 +1,31 @@
+{
+  "title": "Which weak mixing ratio do the matter currents predict?",
+  "targets": [
+    "W",
+    "Z",
+    "H",
+    "photon"
+  ],
+  "question": "Can two stations predict the W/Z mass ratio from independently calibrated matter currents, while the photon stays dark on a neutral probe?",
+  "readout": "Separate standing clocks measure the W and Z rest frequencies. Signed W conversion and Z absorption on three matter preparations determine a second ratio and a leptonic mixing angle. A retained scalar tag selects a radial or charged-only perturbation. Both stations also record the source and return of a selected field between two matter currents at 33 possible times.",
+  "result": "Applying the earlier two-endpoint weighting only to the poles gives W/Z near 0.8800 but a spurious photon amplitude of 0.0300–0.0312 on neutral matter. Applying it also to the matter vertices preserves the same poles, restores the neutral cancellation and gives a pole/current consistency ratio of 0.991–1.010, compatible with one. All 80 independent two-current comparisons passed.",
+  "scope": "The two seam rates and archived scalar word come from Mamenas–Visser. The electroweak mass form, lepton probes, endpoint weighting and scalar links are specified instruments. The pole and coupling readings are independent measurements under those settings. The measured charged-only and radial responses concern the selected trace tag.",
+  "remaining": "The sphere would need to generate the same propagating field, matter current and scalar coupling on its own records. The fixed two-endpoint leptonic angle is below the physical CMS comparison. The earlier rate-calibration interval and the physical radiative matching remain relevant.",
+  "rows": [
+    {
+      "label": "W and Z masses and currents",
+      "measurement": "Pole-only endpoint weighting gives ρ = 0.863–0.881. Matching the endpoint weighting at the vertices gives 0.991–1.010. Both arms give W/Z near 0.8800.",
+      "interpretation": "Two equal pole spectra imply measurably different weak interactions. The unit value expresses consistency of the supplied tree-level doublet."
+    },
+    {
+      "label": "Photon and lepton mixing",
+      "measurement": "Under common weighting, |jγν| < 0.00060 and the measured leptonic sin²θ spans 0.2235–0.2277 at fixed input. CMS measured 0.23157 ± 0.00031 for its effective leptonic angle.",
+      "interpretation": "The independent original material calibration allows 0.2191–0.2322 for the weighted tree-level angle. The neutral probe tests its coupling to the photon."
+    },
+    {
+      "label": "Scalar-associated weak response",
+      "measurement": "A common 25% radial increase keeps ρ near one and reduces the zero-winding W and Z exchange. Increasing only the charged poles gives ρ = 1.547–1.578.",
+      "interpretation": "The pole ratio and the current measurements distinguish common radial response from a charged-only control. A Higgs mass or native Higgs vertex is still open."
+    }
+  ]
+}

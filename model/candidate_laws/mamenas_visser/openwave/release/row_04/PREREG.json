@@ -1,0 +1,39 @@
+{
+  "type": "local prospective terms for a new conditional-history comparison",
+  "status": "prepared before the held seeds; upstream registration pending",
+  "schema": "mv.ow04.history_comparison.v2",
+  "driver_sha256": "8688fdc034d70c83dd0c1a2b2f23d647f9d4f8a380a95710cd91e1f997bdcfb7",
+  "historical_source_manifest_sha256": "8d0b05591cdd169370c63960abcf21c4970e1db47702a456f2bae117dde44263",
+  "development": {
+    "seeds": [
+      909001,
+      909002
+    ],
+    "orientations_per_lab": 3,
+    "prior_knowledge": "Historical shared-history persistence, the single-register calculation and the 2/3 and 3/3 separate-history development witnesses were known at design."
+  },
+  "held": {
+    "seeds": [
+      54012041,
+      54012042
+    ],
+    "orientations_per_lab": 60,
+    "stops": [
+      37,
+      150,
+      300
+    ],
+    "two_copy_shots_per_port": 65536,
+    "arms": [
+      "shared",
+      "separate",
+      "erasure"
+    ],
+    "counting_family": 14400,
+    "family_error": 0.01,
+    "threshold": "5/6",
+    "numerical_tolerance_for_12_decimal_probabilities": 1e-10
+  },
+  "gate": "Every launch and shared stop must resolve the home address. At 300 all exposed erasure controls must resolve all ports below threshold; an unexposed control, contradictory or inconclusive mandatory bank precludes passing. Separate-history transfer is contradicted if at least one lot in each lab gives both a calculated and a count-resolved contradiction; otherwise that comparison is inconclusive. Keep all lots, both tapes, probabilities and counts. No rejection of the matched-history theorem follows from a separate-history contradiction.",
+  "execution": "Development only. A held first record belongs after publication of terms and upstream registration; the decision is conditional on a pair of tapes per lot."
+}

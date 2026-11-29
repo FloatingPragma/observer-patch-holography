@@ -1,0 +1,7 @@
+# OW-22 observable and evidence design
+
+The target is “linear inter-charge potential, ~1 GeV/fm (Cornell)”. The named law, exact preparations, native services, public choices, observer outcomes, failure categories and falsifiers appear in the two original protocols included in the source. The previous results and physical comparators were known in advance. The follow-up is exploratory. The original protocol digests and retrospective additions are recorded with the local versions. [Study design](reading/row_design.md) · [Shared calibration design](reading/bank_design.md) · [Chronology](PREREG.json)
+
+The represented colour pair, stationary sources, tracial temporal calibration, ordered cartridge menu and reflection balance are supplied. The native law fixes each calibrated turn. Independent and shared backgrounds hold the measurable one-end rate fixed. Only the changed schedule determines one clock for every intervening hop. An internal length in hops and a clock in visits do not supply a GeV/fm conversion.
+
+The balanced menu includes forward and inverse rotations and gives a positive transfer. Replacing the frozen temporal apparatus by a real native service per intervening hop produces a measurable slope at the same detector. The static transfer, marginal-preserving change of background and renewed finite-pilot endpoint clocks were tested independently. [Replays](VALIDATION.json)

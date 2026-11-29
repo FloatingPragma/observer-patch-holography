@@ -1,6 +1,7 @@
 """The evaluation rejects laws off the fixed carrier, nonlocal or asymmetric laws and hardcoded outcomes."""
 from __future__ import annotations
 
+import re
 from types import SimpleNamespace
 
 import numpy as np
@@ -281,8 +282,11 @@ def test_mamenas_visser_package_and_historical_id_recover_the_same_evidence():
     assert result == ev.evaluate('n4_register')
     assert result['measurement']['value'] == 67509 / 200000
     row = ev.criterion(result, 'OW-04')
-    assert row['status'] == 'partial'
-    assert row['demonstrated_measurement']['source'].endswith('openwave/row_04/uniform_release/README.md')
+    assert row['status'] == 'demonstrated'
+    assert row['demonstrated_measurement']['source'] in row['evidence']
+    assert 'model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md' in row['evidence']
+    assert row['full_credit']['source'].endswith('row_04/independent_release/records.json')
+    assert 'model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md' in row['evidence']
     assert 'model/candidate_laws/mamenas_visser/openwave/row_04/results.json' in row['evidence']
     for key in ('OW-02', 'OW-03'):
         case = ev.criterion(result, key)
@@ -306,7 +310,6 @@ def test_readout_matches_the_original_measurement_and_scope_is_preserved():
 
 
 def test_every_scorecard_requirement_links_to_its_own_evidence_heading():
-    import re
 
     ledger = ev.HERE / 'EVIDENCE.md'
     evidence = ledger.read_text()
@@ -335,10 +338,43 @@ def test_template_is_blank_and_the_mamenas_visser_card_only_grades_its_studies()
     template = grades(ev.SCORECARD)
     assert template and set(template.values()) == {''}
     card = folder / 'mamenas_visser' / 'SCORECARD.md'
-    assessed = [title.split(']')[0] for title, grade in grades(card).items() if grade]
-    assert assessed == ['[OW-02', '[OW-03', '[OW-04']
-    assert '3 of 31 assessed · 3 partial' in card.read_text()
+    assessed = set()
+    for title, grade in grades(card).items():
+        if grade:
+            joint = re.search(r'EVIDENCE\.md#(joint-[\w-]+)\)', title)
+            assessed.add(joint.group(1) if joint else title.split(']')[0].lstrip('['))
+    configured = set(ev.json.loads(card.with_name('scorecard.json').read_bytes())['assessed'])
+    assert assessed == configured
+    assert {f'OW-{i:02}' for i in range(1, 32)} <= assessed
+    assert any('**Demonstrated**' in grade for title, grade in grades(card).items()
+               if title.startswith('[PATCH-01]'))
+    assert '**Counterexample**' in next(grade for title, grade in grades(card).items()
+                                       if title.startswith('[FT-CURRENT]'))
+    assert ' of 31.' in card.read_text()
     assert any('**Partial**' in grade for grade in grades(folder / 'interval_echo' / 'SCORECARD.md').values())
+
+
+def test_law_local_evidence_rejects_unknown_rows_or_duplicate_attribution(tmp_path, monkeypatch):
+    from . import assessment
+
+    monkeypatch.setattr(assessment, 'ROOT', tmp_path)
+    monkeypatch.setattr(assessment, 'HERE', tmp_path)
+    monkeypatch.setattr(assessment, 'FILES', ['criteria.json'])
+    local = tmp_path / 'local.json'
+    case = {'status': 'open', 'note': 'Held outcome.', 'evidence': []}
+    catalogue = {'groups': [{'criteria': [{'id': 'OW-03', 'results': {}}]}],
+                 'candidate_results': {'n4_register': 'local.json'}}
+    (tmp_path / 'criteria.json').write_text(ev.json.dumps(catalogue))
+    local.write_text(ev.json.dumps({'OW-03': case}))
+    assert assessment.definitions()[0]['criteria'][0]['results'] == {'n4_register': case}
+    local.write_text(ev.json.dumps({'OW-00': case}))
+    with pytest.raises(ValueError, match='unknown or duplicate'):
+        assessment.definitions()
+    catalogue['groups'][0]['criteria'][0]['results']['n4_register'] = case
+    (tmp_path / 'criteria.json').write_text(ev.json.dumps(catalogue))
+    local.write_text(ev.json.dumps({'OW-03': case}))
+    with pytest.raises(ValueError, match='unknown or duplicate'):
+        assessment.definitions()
 
 
 def test_scorecard_configuration_distinguishes_blank_unrestricted_and_invalid_rows(tmp_path, monkeypatch):

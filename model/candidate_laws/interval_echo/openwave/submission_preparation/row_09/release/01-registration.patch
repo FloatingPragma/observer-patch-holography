@@ -1,0 +1,84 @@
+diff --git a/openwave/xperiments/m10_oph/research/data/m10_6_registration.json b/openwave/xperiments/m10_oph/research/data/m10_6_registration.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..c0fe51bba4c049c940b0bd8877d89a4992c1d3e0
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/data/m10_6_registration.json
+@@ -0,0 +1,26 @@
++{
++  "prospective_task_number": "M10.6",
++  "row": 9,
++  "candidate": "4242fb58853f14f8c5cfabb90b460041a92324c7",
++  "author_public_prerequisite": "d1108910a827557d95858d0decd79e579af49b34",
++  "canonical_pin_at_preparation": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
++  "platform_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
++  "author_terms": "openwave/interval_echo/row_09/PREREG.json",
++  "terms_sha256": {
++    "TASK_DRAFT.md": "767864abca7f9e35a21a4b702e3bf88901d8a62c1d2dce28e8c0b2fbb8d21a3c",
++    "PIN.md": "e90d7e5d84871d7f139987f3f3e9530c010e4a49c4b9980d9d54273174162802",
++    "DESIGN.md": "21e12e6504725dd26b8c9aae4dda0bde1d00d435ff6ee7adb6a7a51abc80f0e8",
++    "CLAUSES.md": "ad24e8e9dfc1ae9defdf2f93ffd2392919380dfdb85b08e54246bfff998372a3",
++    "CONTROLS.md": "e61b0dd2670594f1217334524d2e546e6305557897c86bfd10b3e848547c12cc"
++  },
++  "candidate_confirmation_files": {
++    "confirmation/README.md": "775ee7997bfb9511b4f645ad420eaa63fc185a91f2817d7774c4c93c220578b8",
++    "confirmation/bindings.json": "3bb7668ce3a812095ff5e66c3e09eb9f9c53016b3196f75b6e3c4057dfcae9c4",
++    "confirmation/development.json": "6abcd2e3e04d611a13413fb18e76669bfc8a7cce3ea8d8e599e76121b307a0f8",
++    "confirmation/instrument.py": "026571f6820221e73aa56395e89ea4d121c7d61849b0e545b3b48fbc9cea633c",
++    "confirmation/records.py": "d8f07395f4ff61fcfb3ec0ec87220030a27d6512be5d84d663205895e7d11249",
++    "confirmation/run.py": "c508ecf3c4e1abda2ce63fc5ec04ba98d9d47f698de4521fe43c4612e7268928",
++    "confirmation/sensitivity.py": "707260f0caa817c2240e1f24e6ced2ee6b411fca26ab858392c5ca052f091cb6"
++  },
++  "held_observations_collected": false
++}
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+index 69bd7d9f643bae191fb0d981f12789a962572674..9a2f0be5056699db6f63a6c0faaf5c4665791266 100644
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -18,6 +18,7 @@
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
+ | 🚧 [M10.5](tasks/m10_5_task_details.md) | Free return of a signed spectroscopy excitation | Replay the independently specified source and compare signed detector records across free exposures. | Registered terms and pinned source |
++| 🚧 [M10.6](tasks/m10_6_task_details.md) | Light neutral release on a measured parent | Measure the remnant, signed charge balance, light clock and terminal vacuum on one registered flight. | Owner nomination and published task terms |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..c24a1fdc13bcf8eb8f45f2a622d84d8568c246d6
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md
+@@ -0,0 +1,34 @@
++# M10.6 · Light neutral release on a measured parent
++
++## Revision and release order
++
++This proposed task uses row 9 on `4242fb58853f14f8c5cfabb90b460041a92324c7`. The candidate is available in the local review bundle. An owner release makes the immutable author links below public. The current registered M10 pin is `09f062f77f7f540f2783f128ae6314c5d8b818ea`. The task number is provisional until allocation. Each candidate change requires its own scope and carryover decision. All exposed inputs described here are development evidence. The future bank opens only after the task and matching author terms are published. [Exact term and code digests](../data/m10_6_registration.json) · [Candidate source](https://github.com/FloatingPragma/observer-patch-holography/tree/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09)
++
++The SHA-256 of sorted, compact JSON for the confirmation code bindings is `ea73eab09fe8ebdea2a5387e31a16d2281271959c9a15e82e2d8125543703705`. The exact author task-terms SHA-256 is `767864abca7f9e35a21a4b702e3bf88901d8a62c1d2dce28e8c0b2fbb8d21a3c`.
++
++
++Test “light charge-0 states released in decays” on the complete short native schedule and same detector in the proposed candidate. The adopted row is 🚧. An upstream task identifier and exact candidate nomination require the owner's decision. [Published criterion](https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L111) · [Candidate and calendar](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/PIN.md)
++
++## Development material
++
++The native 23- and 45-dimer lengths at \(4n\) and \(9n\), their source/charge records, frequency, parity, full vacuum, signed probe and far outcome are known. The 45-dimer higher far sign misses its pre-read light attribution bound. The passive six/eight-dimer result and the continuously open mouth failure belong to a separate source. Replaying these is reproduction. [Known short results](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/results.json) · [Known far outcomes](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.json) · [Passive comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/README.md)
++
++## Proposed prospective family
++
++Hold the same native open route on the 320-owner carrier and expose all odd prefix lengths 25, 27, …, 43 that meet the existing matched-degree dimer, native boundary and disjoint degree-five end-pin rules in `calendar.geometry`. Take the path in the existing sorted owner-route order. The first prefix in ascending order that also supports the independent routed probe is the primary. Record every enumerated geometry, refusal and eligible panel. Geometry and incidence checks use addresses and degree data alone. The 23- and 45-dimer panels remain disclosed development controls.
++
++Use the complete native calendar in [PIN.md](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/PIN.md) and a common held appointment \(7n\) whole periods on every new length. It lies between the two exposed waits and is fixed across lengths. The held detector phase uses the antecedent formula \(a_n=(1+2/65)/8\cdot\operatorname{round}[256\pi/((2n+1)(1+2/65))]/256\). Apply it without choosing the nearest measured line. Keep the two-dimer entrance and signed reference on the primary run. Test the next upstream physically admissible entrance as an additional aperture variant, preserving the terminal phase and the same sign support. Report an incidence or calibration refusal under this rule when it occurs. The proposed family and alternate aperture test choice sensitivity after the exposed pilots. The exchange-herald experiment establishes independence of a special parent pulse. The bath and full positive Fourier-grid variants test the source and clock choices on the exposed lengths. The same native arms and predetermined label remain fixed for the held test. [Herald and event bound](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/parent_preparation/README.md) · [Implemented confirmation](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/confirmation/README.md) [Antecedent phase and tested choices](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/DESIGN.md)
++
++## Gates to freeze before acquisition
++
++1. **Charge and live detector.** On the same event retain both independent material reads and the actual external signed probe port. Require both signs to reach the clock on positive-probability continuations. Require the balanced return and distinct charged quadratures at both independent dwells. Record every signed, complement, source and clock refusal. Altering the external plate must change the signed response while keeping the apparatus live.
++2. **Light and decay.** Require the lower-parent, zero-charge, positive-clock and complete-vacuum event's lower single-light contribution to exceed the higher of the matched cold and source-cut upper bounds. Independently calibrate the isolated parent and the complete physical cycle energy. The ordinary positive mode's upper bound must lie below one tenth of the parent's lower bound. Retain omitted-parent, omitted-far and promptly injected bath arms, plus bright and signed clock standards. Earlier exposed absence of discrimination without the parent read is a registered limit of the causal comparison.
++3. **Causal test and motion.** Check initial parity, compiled full-calendar conservation, parity-odd terminal phase and all vacuum analyzer outcomes. The registered joint comparison requires a lower parent and one incoming light mode. A far read precedes the aperture, with both signs and its omission. For a claim about the incoming mode and higher far sign, the lower excess must also clear the instrument-induced-mode bound on that length. Keep both signs together and their explicit separate verdict. The half common duty must move the probe signal and accept its independently calibrated standards while failing the light threshold.
++4. **Custody and uncertainty.** Freeze the exact candidate, physical route order, reference and calibration procedures, clocks, amplitudes, outcome classes and refusal rules along with the source digests. For a confirmatory synthetic count acquisition use disjoint seeds 98236 for clock standards and 98237 for event banks, \(2^{32}\) starts per event bank and familywise 99% bounds over the frozen comparisons. Specify the actual atomistic replay and coherence allowances alongside the statistical terms. Where the conservative intervals overlap, record an inconclusive contrast and retain the raw outcomes. Development results and formulas stay visible.
++
++Certification requires the actual exact-source run and A6 disposition for every deciding choice, followed by an independent audit. The proposed prospective terms carry local preparation status. Review · Required filing gates
++
++
++The runner retains both mouth widths, signed, balancing and refusing counts, initial calibration and event-bank denominators. The public author registration and published OpenWave task must bind the same terms and executing code. Replays at the two development lengths and the stock and clock alternatives disclose what was known before registration. [Acquisition and adjudication](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/confirmation/README.md)
++
++The zero-, one- and two-bin clearance comparisons on previously exposed counts are disclosed research outcomes. The positive two-bin result was selected for examination after the all-bin failure. The held primary remains the antecedent single frequency. [Window and power audit](https://github.com/FloatingPragma/observer-patch-holography/blob/4242fb58853f14f8c5cfabb90b460041a92324c7/openwave/interval_echo/row_09/clock_resolution/README.md)

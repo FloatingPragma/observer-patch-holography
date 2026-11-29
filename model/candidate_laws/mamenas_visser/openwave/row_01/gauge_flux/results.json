@@ -1,0 +1,673 @@
+{
+  "both_labs": [
+    {
+      "lab_seed": 910481,
+      "returns_by_character": {
+        "-1": {
+          "delayed": {
+            "zero_minus_2pi": [
+              -0.00817720061972449,
+              0.007967392270115115
+            ],
+            "zero_minus_pi": [
+              0.11718328827187706,
+              0.13332788116171668
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.007696548764255767,
+              0.008448044125583892
+            ],
+            "zero_minus_pi": [
+              -0.008417526547458892,
+              0.007727066342380767
+            ]
+          }
+        },
+        "0": {
+          "delayed": {
+            "zero_minus_2pi": [
+              -0.00836793548300574,
+              0.0077766574068338645
+            ],
+            "zero_minus_pi": [
+              -0.009104172055271365,
+              0.0070404208345682395
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.008264938656833892,
+              0.007879654233005767
+            ],
+            "zero_minus_pi": [
+              -0.008497635190037017,
+              0.007646957699802642
+            ]
+          }
+        },
+        "0.5": {
+          "delayed": {
+            "zero_minus_2pi": [
+              0.11642797821328331,
+              0.13257257110312293
+            ],
+            "zero_minus_pi": [
+              0.05415876739785362,
+              0.07030336028769325
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.007429519955662017,
+              0.008715072934177642
+            ],
+            "zero_minus_pi": [
+              -0.007311264340427642,
+              0.008833328549412017
+            ]
+          }
+        },
+        "1": {
+          "delayed": {
+            "zero_minus_2pi": [
+              -0.00813905364706824,
+              0.008005539242771365
+            ],
+            "zero_minus_pi": [
+              0.11745413177773643,
+              0.13359872466757605
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.008539596859958892,
+              0.007604996029880767
+            ],
+            "zero_minus_pi": [
+              -0.00946847564413858,
+              0.00667611724570108
+            ]
+          }
+        },
+        "2": {
+          "delayed": {
+            "zero_minus_2pi": [
+              -0.008144775692966677,
+              0.007999817196872927
+            ],
+            "zero_minus_pi": [
+              -0.008022705380466677,
+              0.008121887509372927
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.007145325009372955,
+              0.008999267880466705
+            ],
+            "zero_minus_pi": [
+              -0.007357040707615142,
+              0.008787552182224517
+            ]
+          }
+        }
+      },
+      "routes": {
+        "backtrack/2": {
+          "both_returned": 68719492080,
+          "negative": 5884491871,
+          "negative_interval": [
+            0.08561945936029786,
+            0.08564175613732403
+          ]
+        },
+        "backtrack/4": {
+          "both_returned": 68719494334,
+          "negative": 3680233691,
+          "negative_interval": [
+            0.05354328658921511,
+            0.053565583365875614
+          ]
+        },
+        "backtrack/6": {
+          "both_returned": 68719875240,
+          "negative": 2040646409,
+          "negative_interval": [
+            0.029683992995387532,
+            0.029706289710253773
+          ]
+        },
+        "backtrack/8": {
+          "both_returned": 68719214819,
+          "negative": 9151923845,
+          "negative_interval": [
+            0.13316737915374433,
+            0.13318967597575077
+          ]
+        },
+        "backtrack/9": {
+          "both_returned": 68719274828,
+          "negative": 9332440979,
+          "negative_interval": [
+            0.1357941406100613,
+            0.1358164374223324
+          ]
+        },
+        "exchange/0-1": {
+          "both_returned": 65294,
+          "negative": 2252,
+          "negative_interval": [
+            0.023053065144714086,
+            0.04592723932430298
+          ]
+        },
+        "exchange/0-2": {
+          "both_returned": 65769,
+          "negative": 6982,
+          "negative_interval": [
+            0.09476372530567057,
+            0.11755514832780417
+          ]
+        },
+        "exchange/0-3": {
+          "both_returned": 66016,
+          "negative": 11500,
+          "negative_interval": [
+            0.16282582098507384,
+            0.1855745667997056
+          ]
+        },
+        "exchange/0-4": {
+          "both_returned": 65473,
+          "negative": 10493,
+          "negative_interval": [
+            0.14884309435727386,
+            0.17168597869574034
+          ]
+        },
+        "exchange/1-2": {
+          "both_returned": 65844,
+          "negative": 4157,
+          "negative_interval": [
+            0.05174485499372983,
+            0.07452329396441365
+          ]
+        },
+        "exchange/1-3": {
+          "both_returned": 65330,
+          "negative": 4474,
+          "negative_interval": [
+            0.05704915041114214,
+            0.07991702133231415
+          ]
+        },
+        "exchange/1-4": {
+          "both_returned": 65546,
+          "negative": 7851,
+          "negative_interval": [
+            0.1083633959410506,
+            0.13119355642827782
+          ]
+        },
+        "exchange/2-3": {
+          "both_returned": 65581,
+          "negative": 3124,
+          "negative_interval": [
+            0.036223714385386185,
+            0.05904778193214481
+          ]
+        },
+        "exchange/2-4": {
+          "both_returned": 65430,
+          "negative": 11563,
+          "negative_interval": [
+            0.16529802106361444,
+            0.1881484102370122
+          ]
+        },
+        "exchange/3-4": {
+          "both_returned": 65737,
+          "negative": 7841,
+          "negative_interval": [
+            0.1078798515782074,
+            0.13067682122401966
+          ]
+        },
+        "same/0-1": {
+          "both_returned": 65609,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011409598352589602
+          ]
+        },
+        "same/0-2": {
+          "both_returned": 65339,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.01143314796029507
+          ]
+        },
+        "same/0-3": {
+          "both_returned": 65170,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011447962683110303
+          ]
+        },
+        "same/0-4": {
+          "both_returned": 65891,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011385156799952788
+          ]
+        },
+        "same/1-2": {
+          "both_returned": 65518,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011417519177230306
+          ]
+        },
+        "same/1-3": {
+          "both_returned": 65500,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.01141908788889256
+          ]
+        },
+        "same/1-4": {
+          "both_returned": 66071,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.01136963769250591
+          ]
+        },
+        "same/2-3": {
+          "both_returned": 65593,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011410989830662686
+          ]
+        },
+        "same/2-4": {
+          "both_returned": 65568,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011413165034712736
+          ]
+        },
+        "same/3-4": {
+          "both_returned": 65342,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011432885496354716
+          ]
+        }
+      }
+    },
+    {
+      "lab_seed": 910482,
+      "returns_by_character": {
+        "-1": {
+          "delayed": {
+            "zero_minus_2pi": [
+              -0.008903900448826052,
+              0.007240692441013552
+            ],
+            "zero_minus_pi": [
+              0.11643370025918175,
+              0.13257829314902136
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.007955948178318267,
+              0.008188644711521392
+            ],
+            "zero_minus_pi": [
+              -0.007580200497654205,
+              0.008564392392185455
+            ]
+          }
+        },
+        "0": {
+          "delayed": {
+            "zero_minus_2pi": [
+              -0.007997909848240115,
+              0.00814668304159949
+            ],
+            "zero_minus_pi": [
+              -0.008060852353122927,
+              0.008083740536716677
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.00860635406210733,
+              0.00753823882773233
+            ],
+            "zero_minus_pi": [
+              -0.00793496734335733,
+              0.00820962554648233
+            ]
+          }
+        },
+        "0.5": {
+          "delayed": {
+            "zero_minus_2pi": [
+              0.11683996551797081,
+              0.13298455840781043
+            ],
+            "zero_minus_pi": [
+              0.05420454376504112,
+              0.07034913665488075
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.007557312314060455,
+              0.008587280575779205
+            ],
+            "zero_minus_pi": [
+              -0.008053222958591705,
+              0.008091369931247955
+            ]
+          }
+        },
+        "1": {
+          "delayed": {
+            "zero_minus_2pi": [
+              -0.007465759579685427,
+              0.008678833310154177
+            ],
+            "zero_minus_pi": [
+              0.11717947357461143,
+              0.13332406646445105
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.008909622494724517,
+              0.007234970395115142
+            ],
+            "zero_minus_pi": [
+              -0.008388916317966705,
+              0.007755676571872955
+            ]
+          }
+        },
+        "2": {
+          "delayed": {
+            "zero_minus_2pi": [
+              -0.008547226254490115,
+              0.0075973666353494895
+            ],
+            "zero_minus_pi": [
+              -0.008943954770115115,
+              0.0072006381197244895
+            ]
+          },
+          "sharp": {
+            "zero_minus_2pi": [
+              -0.007749954525974517,
+              0.008394638363865142
+            ],
+            "zero_minus_pi": [
+              -0.008564392392185455,
+              0.007580200497654205
+            ]
+          }
+        }
+      },
+      "routes": {
+        "backtrack/2": {
+          "both_returned": 68719360474,
+          "negative": 5884429443,
+          "negative_interval": [
+            0.08561871489423355,
+            0.08564101169261025
+          ]
+        },
+        "backtrack/4": {
+          "both_returned": 68719628909,
+          "negative": 3680095387,
+          "negative_interval": [
+            0.05354116913980146,
+            0.05356346589462985
+          ]
+        },
+        "backtrack/6": {
+          "both_returned": 68719568127,
+          "negative": 2040617258,
+          "negative_interval": [
+            0.029683701478014815,
+            0.02970599824270386
+          ]
+        },
+        "backtrack/8": {
+          "both_returned": 68719210092,
+          "negative": 9151900542,
+          "negative_interval": [
+            0.13316704920973857,
+            0.1331893460325119
+          ]
+        },
+        "backtrack/9": {
+          "both_returned": 68719566831,
+          "negative": 9332489419,
+          "negative_interval": [
+            0.135794268464125,
+            0.1358165652290243
+          ]
+        },
+        "exchange/0-1": {
+          "both_returned": 65141,
+          "negative": 2245,
+          "negative_interval": [
+            0.02301319116794795,
+            0.04591421246417314
+          ]
+        },
+        "exchange/0-2": {
+          "both_returned": 65219,
+          "negative": 6676,
+          "negative_interval": [
+            0.09091914702091469,
+            0.11380646974720501
+          ]
+        },
+        "exchange/0-3": {
+          "both_returned": 65364,
+          "negative": 11461,
+          "negative_interval": [
+            0.1639102050783402,
+            0.18677212770423124
+          ]
+        },
+        "exchange/0-4": {
+          "both_returned": 65602,
+          "negative": 10711,
+          "negative_interval": [
+            0.1518622541438431,
+            0.174682668267059
+          ]
+        },
+        "exchange/1-2": {
+          "both_returned": 64983,
+          "negative": 4139,
+          "negative_interval": [
+            0.052229158786166394,
+            0.07515800401025728
+          ]
+        },
+        "exchange/1-3": {
+          "both_returned": 65014,
+          "negative": 4302,
+          "negative_interval": [
+            0.05470867425536943,
+            0.07763205235736012
+          ]
+        },
+        "exchange/1-4": {
+          "both_returned": 65385,
+          "negative": 7840,
+          "negative_interval": [
+            0.10847605152994791,
+            0.13133430252679293
+          ]
+        },
+        "exchange/2-3": {
+          "both_returned": 65252,
+          "negative": 3061,
+          "negative_interval": [
+            0.035469672240294486,
+            0.05835120681322112
+          ]
+        },
+        "exchange/2-4": {
+          "both_returned": 65864,
+          "negative": 11355,
+          "negative_interval": [
+            0.1610132143304327,
+            0.18378819463349294
+          ]
+        },
+        "exchange/3-4": {
+          "both_returned": 64958,
+          "negative": 7731,
+          "negative_interval": [
+            0.10754873525154272,
+            0.13048199229548765
+          ]
+        },
+        "same/0-1": {
+          "both_returned": 65616,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011408989740980653
+          ]
+        },
+        "same/0-2": {
+          "both_returned": 65107,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011453500085102783
+          ]
+        },
+        "same/0-3": {
+          "both_returned": 65612,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011409337507116743
+          ]
+        },
+        "same/0-4": {
+          "both_returned": 65780,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.0113947586525417
+          ]
+        },
+        "same/1-2": {
+          "both_returned": 65354,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011431835821321087
+          ]
+        },
+        "same/1-3": {
+          "both_returned": 65261,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011439978373821711
+          ]
+        },
+        "same/1-4": {
+          "both_returned": 65358,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011431485993886412
+          ]
+        },
+        "same/2-3": {
+          "both_returned": 65674,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011403950702933947
+          ]
+        },
+        "same/2-4": {
+          "both_returned": 65377,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011429824752036617
+          ]
+        },
+        "same/3-4": {
+          "both_returned": 65522,
+          "negative": 0,
+          "negative_interval": [
+            0.0,
+            0.011417170662428033
+          ]
+        }
+      }
+    }
+  ],
+  "flux_starts_per_lab_setting": 524288,
+  "outward_faces": [
+    [
+      3,
+      2,
+      6
+    ],
+    [
+      3,
+      4,
+      2
+    ],
+    [
+      3,
+      6,
+      8
+    ],
+    [
+      3,
+      8,
+      9
+    ],
+    [
+      3,
+      9,
+      4
+    ]
+  ],
+  "route_starts_per_lab_arm": 1099511627776,
+  "source": [
+    12,
+    4029,
+    3
+  ],
+  "two_lab_confidence_at_least": 0.99
+}

@@ -1,0 +1,5854 @@
+{
+  "design_sha256": "00e54f702f52fdf6630abd37b47ecc0419cc1a7ae51ecdee98b1873eb3a1ea46",
+  "source": "One central injection on three retained position records",
+  "per_oriented_step_probability": 0.083333333333,
+  "native_tag_returns": {
+    "10/retained": 0.5,
+    "10/delivered": 0.0,
+    "01/retained": 0.5,
+    "01/delivered": 0.0
+  },
+  "ramsey_gains_blank_marked": [
+    0.0,
+    0.090796375716
+  ],
+  "seeds": [
+    520427,
+    520439
+  ],
+  "calibration": [
+    {
+      "blank": {
+        "yes": 0,
+        "total": 268435456,
+        "simultaneous_interval": [
+          0.0,
+          4.5561e-08
+        ]
+      },
+      "marked": {
+        "yes": 24382966,
+        "total": 268435456,
+        "simultaneous_interval": [
+          0.090756078891,
+          0.090911215248
+        ]
+      },
+      "movement_by_tag_order": [
+        {
+          "yes": 134223373,
+          "total": 268435456,
+          "simultaneous_interval": [
+            0.499886069551,
+            0.500155988974
+          ]
+        },
+        {
+          "yes": 134233231,
+          "total": 268435456,
+          "simultaneous_interval": [
+            0.499922793462,
+            0.500192712884
+          ]
+        }
+      ],
+      "D_range": [
+        0.083314344925,
+        0.083365452147
+      ]
+    },
+    {
+      "blank": {
+        "yes": 0,
+        "total": 268435456,
+        "simultaneous_interval": [
+          0.0,
+          4.5561e-08
+        ]
+      },
+      "marked": {
+        "yes": 24373912,
+        "total": 268435456,
+        "simultaneous_interval": [
+          0.090722363078,
+          0.090877473507
+        ]
+      },
+      "movement_by_tag_order": [
+        {
+          "yes": 134212670,
+          "total": 268435456,
+          "simultaneous_interval": [
+            0.499846197771,
+            0.500116117194
+          ]
+        },
+        {
+          "yes": 134217267,
+          "total": 268435456,
+          "simultaneous_interval": [
+            0.499863322929,
+            0.500133242353
+          ]
+        }
+      ],
+      "D_range": [
+        0.083307699628,
+        0.083355540392
+      ]
+    }
+  ],
+  "boards": [
+    {
+      "cells": 20,
+      "guides": [
+        [
+          0,
+          1,
+          5,
+          4,
+          3,
+          9,
+          8,
+          7,
+          6,
+          2,
+          11,
+          10,
+          20,
+          13,
+          12,
+          17,
+          16,
+          21,
+          15,
+          18,
+          19,
+          22,
+          23,
+          14,
+          24,
+          25,
+          29,
+          28,
+          26,
+          35,
+          34,
+          31,
+          30,
+          27,
+          33,
+          32,
+          46,
+          36,
+          41,
+          40,
+          47,
+          38,
+          39,
+          42,
+          43,
+          44,
+          45,
+          37,
+          50,
+          51,
+          52,
+          53,
+          49,
+          57,
+          56,
+          54,
+          55,
+          58,
+          59
+        ],
+        [
+          61,
+          65,
+          64,
+          62,
+          63,
+          69,
+          68,
+          66,
+          67,
+          70,
+          71,
+          60,
+          190,
+          180,
+          181,
+          185,
+          189,
+          188,
+          187,
+          186,
+          183,
+          184,
+          191,
+          182,
+          72,
+          73,
+          77,
+          76,
+          74,
+          83,
+          82,
+          79,
+          78,
+          75,
+          81,
+          80,
+          192,
+          193,
+          197,
+          196,
+          195,
+          201,
+          200,
+          198,
+          199,
+          202,
+          203,
+          194,
+          85,
+          89,
+          88,
+          86,
+          87,
+          93,
+          92,
+          90,
+          91,
+          94,
+          95
+        ],
+        [
+          96,
+          97,
+          101,
+          100,
+          99,
+          105,
+          104,
+          103,
+          102,
+          98,
+          107,
+          106,
+          206,
+          207,
+          208,
+          209,
+          204,
+          215,
+          214,
+          210,
+          211,
+          205,
+          213,
+          212,
+          154,
+          146,
+          147,
+          148,
+          153,
+          152,
+          150,
+          151,
+          145,
+          149,
+          155,
+          144,
+          134,
+          135,
+          136,
+          137,
+          132,
+          143,
+          142,
+          138,
+          139,
+          133,
+          141,
+          140,
+          130,
+          122,
+          123,
+          124,
+          129,
+          128,
+          126,
+          127,
+          121,
+          125,
+          131
+        ]
+      ],
+      "collector_half_distance": 29,
+      "rays": {
+        "100": {
+          "coordinates": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "expected_visits": [
+            0.301761465866,
+            0.164430047011,
+            0.131590062842
+          ],
+          "receiver_started_visits": [
+            3.003751931499,
+            3.003301520265,
+            3.00297416211
+          ],
+          "independent_forward_visits": [
+            0.301761465866,
+            0.164430047011,
+            0.131590062842
+          ],
+          "finite_age": 65459,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            1.069218459185,
+            1.031698530088
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 26954484,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.100332172556,
+                      0.100494422744
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89357847,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332756730454,
+                      0.333011127236
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 2445481,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.009084504209,
+                      0.009135797989
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.301287747915,
+                    0.302005680267
+                  ],
+                  "clock_visits_interval": [
+                    0.300070183551,
+                    0.302513063396
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 14691536,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.054668863728,
+                      0.054791653694
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89373767,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332816031397,
+                      0.33307043953
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 1336959,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.004961581894,
+                      0.004999588213
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.164136042228,
+                    0.164630452037
+                  ],
+                  "clock_visits_interval": [
+                    0.163856103335,
+                    0.165521529936
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 11769047,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.043787873327,
+                      0.043898405342
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89395127,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332895595982,
+                      0.333150019339
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 1067179,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.003958589559,
+                      0.003992563015
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.131435902101,
+                    0.131868387181
+                  ],
+                  "clock_visits_interval": [
+                    0.130700777304,
+                    0.132150321395
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    1.054831201121,
+                    1.079944509638
+                  ],
+                  "direct_visits_interval": [
+                    1.064250681731,
+                    1.072134593115
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.995839551608,
+                    1.094347833942
+                  ],
+                  "direct_visits_interval": [
+                    1.013487293692,
+                    1.043239478646
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 26965324,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.100372540211,
+                      0.100534819378
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89358736,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.33276004192,
+                      0.333014439336
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 2446065,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.009086676745,
+                      0.009137976592
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.301405970297,
+                    0.302124073547
+                  ],
+                  "clock_visits_interval": [
+                    0.30025039784,
+                    0.302694643037
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 14694037,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.054678175755,
+                      0.054800975567
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89385317,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332859054382,
+                      0.333113470747
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 1334928,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.004954030195,
+                      0.004992007783
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.164142793844,
+                    0.164637178547
+                  ],
+                  "clock_visits_interval": [
+                    0.163646309298,
+                    0.165310615492
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 11762600,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.043763870826,
+                      0.043874373952
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89383523,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.33285237185,
+                      0.333106786938
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 1066852,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.003957373981,
+                      0.003991342253
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.131380904089,
+                    0.131813313235
+                  ],
+                  "clock_visits_interval": [
+                    0.130726119007,
+                    0.132176174384
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    1.055716648259,
+                    1.080798042904
+                  ],
+                  "direct_visits_interval": [
+                    1.065254313258,
+                    1.073096861355
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.988359329233,
+                    1.086793537546
+                  ],
+                  "direct_visits_interval": [
+                    1.015348166034,
+                    1.045055092243
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "110": {
+          "coordinates": [
+            [
+              3,
+              3,
+              0
+            ],
+            [
+              5,
+              5,
+              0
+            ],
+            [
+              6,
+              6,
+              0
+            ]
+          ],
+          "expected_visits": [
+            0.195798298991,
+            0.106122458596,
+            0.083677339594
+          ],
+          "receiver_started_visits": [
+            3.003515149033,
+            3.002639540384,
+            3.002016542712
+          ],
+          "independent_forward_visits": [
+            0.195798298991,
+            0.106122458596,
+            0.083677339594
+          ],
+          "finite_age": 65459,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            0.996280595031,
+            0.997210362599
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 17494254,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.065104571841,
+                      0.06523782089
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89368266,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332795540537,
+                      0.333049944748
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 1590180,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.005903191957,
+                      0.005944621524
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.195479905844,
+                    0.196029732805
+                  ],
+                  "clock_visits_interval": [
+                    0.194965031665,
+                    0.196820896476
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 9488480,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.035297522167,
+                      0.035397209108
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89394995,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332895104291,
+                      0.333149527553
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 860858,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.003191708061,
+                      0.003222233351
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.105950989715,
+                    0.106331419872
+                  ],
+                  "clock_visits_interval": [
+                    0.105380510025,
+                    0.106653245117
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 7483032,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.02783205495,
+                      0.027920925112
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89419122,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332984975773,
+                      0.33323941622
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 679268,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.002516932809,
+                      0.002544057741
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.083519696637,
+                    0.083850405105
+                  ],
+                  "clock_visits_interval": [
+                    0.083078745939,
+                    0.084183469272
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.984154725351,
+                    1.011075664413
+                  ],
+                  "direct_visits_interval": [
+                    0.991687590129,
+                    1.000123164849
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.941545116804,
+                    1.04779109179
+                  ],
+                  "direct_visits_interval": [
+                    0.981679365539,
+                    1.013888787812
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 17496158,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.06511166142,
+                      0.065244917215
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89376657,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332826796455,
+                      0.333081206649
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 1590097,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.005902883295,
+                      0.005944311788
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.195482843585,
+                    0.196032644937
+                  ],
+                  "clock_visits_interval": [
+                    0.195008917235,
+                    0.196865294153
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 9491180,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.03530757362,
+                      0.035407274222
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89392210,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.33288473035,
+                      0.333139151628
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 860757,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.003191332699,
+                      0.003221856204
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.105984461589,
+                    0.106364969593
+                  ],
+                  "clock_visits_interval": [
+                    0.105410521489,
+                    0.106683718141
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 7481814,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.027827521059,
+                      0.027916384196
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89413679,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332964700957,
+                      0.333219137528
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 678986,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.002515885085,
+                      0.002543004401
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.083511173055,
+                    0.083841873076
+                  ],
+                  "clock_visits_interval": [
+                    0.083080051131,
+                    0.084185012652
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.984452354519,
+                    1.011338464112
+                  ],
+                  "direct_visits_interval": [
+                    0.991710377749,
+                    1.000105897125
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.942734432138,
+                    1.048962752429
+                  ],
+                  "direct_visits_interval": [
+                    0.983466675299,
+                    1.015638007022
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "111": {
+          "coordinates": [
+            [
+              3,
+              3,
+              3
+            ],
+            [
+              5,
+              5,
+              5
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "expected_visits": [
+            0.153854646799,
+            0.081259375793,
+            0.063006220599
+          ],
+          "receiver_started_visits": [
+            3.003281981618,
+            3.002004977944,
+            3.001115116717
+          ],
+          "independent_forward_visits": [
+            0.153854646799,
+            0.081259375793,
+            0.063006220599
+          ],
+          "finite_age": 65459,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            0.988684906099,
+            0.993226838593
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 13747569,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.051154207503,
+                      0.051273208055
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89375084,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332820937135,
+                      0.333075346207
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 1249654,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.004636973315,
+                      0.004673723886
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.153581488649,
+                    0.154056437964
+                  ],
+                  "clock_visits_interval": [
+                    0.153133559732,
+                    0.154730848287
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 7265733,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.027023184807,
+                      0.027110791623
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89421769,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332994835674,
+                      0.333249278006
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 660687,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.002447899487,
+                      0.002474651832
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.08109000256,
+                    0.081415051283
+                  ],
+                  "clock_visits_interval": [
+                    0.080797666405,
+                    0.081884386777
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 5638090,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.020964839178,
+                      0.021042252502
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89448305,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.333093680528,
+                      0.333348141748
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 512383,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001897017127,
+                      0.001920583344
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.062891723553,
+                    0.063172175674
+                  ],
+                  "clock_visits_interval": [
+                    0.062595818069,
+                    0.063531814458
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.974895340509,
+                    1.003073216715
+                  ],
+                  "direct_visits_interval": [
+                    0.983681932638,
+                    0.992509397546
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.939289662371,
+                    1.049972340264
+                  ],
+                  "direct_visits_interval": [
+                    0.974758130555,
+                    1.008316483216
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 13751643,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.051169375995,
+                      0.051288393226
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89376786,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.332827276972,
+                      0.333081687257
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 1249830,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.004637627678,
+                      0.004674380824
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.153624104695,
+                    0.154099128211
+                  ],
+                  "clock_visits_interval": [
+                    0.153209117883,
+                    0.154807160236
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 7265868,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.027023687325,
+                      0.027111294933
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89423559,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.333001503306,
+                      0.333255946912
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 658637,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.002440283356,
+                      0.002466994274
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.081089887744,
+                    0.081414932557
+                  ],
+                  "clock_visits_interval": [
+                    0.080574570024,
+                    0.081659705906
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 5639241,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.020969123121,
+                      0.021046544177
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89457765,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.333128918407,
+                      0.333383386358
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 511544,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.00189390124,
+                      0.001917448194
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.062897924669,
+                    0.06317837634
+                  ],
+                  "clock_visits_interval": [
+                    0.062509594591,
+                    0.063444965918
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.976584476425,
+                    1.004723267373
+                  ],
+                  "direct_visits_interval": [
+                    0.983999651716,
+                    0.992788602507
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.931803236096,
+                    1.042311477904
+                  ],
+                  "direct_visits_interval": [
+                    0.974336837347,
+                    1.007852619827
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "10": {
+          "coordinates": [
+            [
+              3,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "expected_visits": [
+            4.500247965461,
+            3.508690991164,
+            3.158002001973
+          ],
+          "receiver_started_visits": [
+            9.645909546426,
+            9.613578088577,
+            9.590734327477
+          ],
+          "independent_forward_visits": [
+            4.500247965461,
+            3.508690991164,
+            3.158002001973
+          ],
+          "finite_age": 98188,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            8.433580116405,
+            11.017219521354
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 125235263,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.466403054805,
+                      0.466672369087
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 27832733,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.1036027439,
+                      0.103767316032
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 11373664,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.042315851351,
+                      0.042424594556
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    4.494700958237,
+                    4.504440244727
+                  ],
+                  "clock_visits_interval": [
+                    4.485641574686,
+                    4.512019177026
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 97958687,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.364794611351,
+                      0.365054494768
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 27930791,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.103967910376,
+                      0.104132738553
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 8898269,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.033100335022,
+                      0.033196981848
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.503169285873,
+                    3.511222774882
+                  ],
+                  "clock_visits_interval": [
+                    3.496447717298,
+                    3.518226372599
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 88388471,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.329145873503,
+                      0.32939957053
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 27983350,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.104163639409,
+                      0.104328604565
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 8023997,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.029845776167,
+                      0.029937707027
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.154895772596,
+                    3.162327779615
+                  ],
+                  "clock_visits_interval": [
+                    3.146743565951,
+                    3.166845547735
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    8.28435170966,
+                    8.581585949781
+                  ],
+                  "direct_visits_interval": [
+                    8.369640031245,
+                    8.482706192572
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    10.352398100717,
+                    11.67497466539
+                  ],
+                  "direct_visits_interval": [
+                    10.705411820251,
+                    11.198657514772
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 125232357,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.466392229308,
+                      0.466661543198
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 27821870,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.103562290276,
+                      0.103726834004
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 11367562,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.042293133573,
+                      0.042401848894
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    4.496350763872,
+                    4.506095239461
+                  ],
+                  "clock_visits_interval": [
+                    4.486648318165,
+                    4.513038224564
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 97963547,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.36481271489,
+                      0.365072601049
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 27919782,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.103926913014,
+                      0.104091712476
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 8892855,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.0330801805,
+                      0.033176798928
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.504723922885,
+                    3.512782112553
+                  ],
+                  "clock_visits_interval": [
+                    3.496993896619,
+                    3.518781641272
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 88395912,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.329173590669,
+                      0.329427293131
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 27985477,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.104171560331,
+                      0.104336531027
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 8024723,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.029848478713,
+                      0.029940413603
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.154921746288,
+                    3.16235344928
+                  ],
+                  "clock_visits_interval": [
+                    3.147957790908,
+                    3.168067967764
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    8.282336216513,
+                    8.579338977398
+                  ],
+                  "direct_visits_interval": [
+                    8.379174062476,
+                    8.491935807891
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    10.330334182047,
+                    11.652879327612
+                  ],
+                  "direct_visits_interval": [
+                    10.752577088443,
+                    11.245510935012
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "trajectories": {
+        "launches": 1024,
+        "hit_adjacent": 334,
+        "visits_adjacent": 994,
+        "complete_absorptions": 1024,
+        "longest_clock": 9066
+      },
+      "representative_offers_and_committed_sign_destinations": [
+        [
+          0,
+          1,
+          35,
+          34,
+          1,
+          1,
+          0,
+          29,
+          29,
+          29
+        ],
+        [
+          1,
+          1,
+          83,
+          82,
+          1,
+          1,
+          0,
+          29,
+          29,
+          29
+        ],
+        [
+          1,
+          0,
+          74,
+          83,
+          -1,
+          0,
+          1,
+          29,
+          29,
+          29
+        ],
+        [
+          0,
+          1,
+          35,
+          34,
+          1,
+          0,
+          1,
+          30,
+          29,
+          29
+        ],
+        [
+          1,
+          1,
+          83,
+          82,
+          1,
+          1,
+          0,
+          30,
+          29,
+          29
+        ],
+        [
+          1,
+          1,
+          83,
+          82,
+          -1,
+          1,
+          0,
+          30,
+          29,
+          29
+        ],
+        [
+          2,
+          0,
+          153,
+          152,
+          1,
+          0,
+          1,
+          30,
+          29,
+          29
+        ],
+        [
+          0,
+          0,
+          34,
+          31,
+          1,
+          0,
+          1,
+          31,
+          29,
+          29
+        ],
+        [
+          1,
+          1,
+          83,
+          82,
+          -1,
+          1,
+          0,
+          31,
+          29,
+          29
+        ],
+        [
+          2,
+          0,
+          153,
+          152,
+          1,
+          1,
+          0,
+          31,
+          29,
+          28
+        ],
+        [
+          0,
+          0,
+          34,
+          31,
+          1,
+          0,
+          1,
+          31,
+          29,
+          28
+        ],
+        [
+          2,
+          1,
+          148,
+          153,
+          1,
+          1,
+          0,
+          31,
+          29,
+          27
+        ],
+        [
+          2,
+          0,
+          147,
+          148,
+          -1,
+          0,
+          1,
+          31,
+          29,
+          27
+        ],
+        [
+          0,
+          1,
+          31,
+          30,
+          1,
+          1,
+          0,
+          31,
+          29,
+          27
+        ],
+        [
+          1,
+          0,
+          74,
+          83,
+          1,
+          0,
+          1,
+          31,
+          29,
+          27
+        ],
+        [
+          1,
+          0,
+          74,
+          83,
+          -1,
+          1,
+          0,
+          31,
+          28,
+          27
+        ],
+        [
+          0,
+          0,
+          34,
+          31,
+          1,
+          1,
+          0,
+          30,
+          28,
+          27
+        ],
+        [
+          0,
+          0,
+          34,
+          31,
+          1,
+          0,
+          1,
+          31,
+          28,
+          27
+        ],
+        [
+          2,
+          1,
+          148,
+          153,
+          1,
+          0,
+          1,
+          31,
+          28,
+          28
+        ],
+        [
+          1,
+          1,
+          76,
+          74,
+          1,
+          0,
+          1,
+          31,
+          28,
+          28
+        ],
+        [
+          0,
+          1,
+          31,
+          30,
+          1,
+          0,
+          1,
+          32,
+          28,
+          28
+        ],
+        [
+          1,
+          0,
+          74,
+          83,
+          1,
+          1,
+          0,
+          32,
+          28,
+          28
+        ],
+        [
+          1,
+          0,
+          74,
+          83,
+          -1,
+          0,
+          1,
+          32,
+          29,
+          28
+        ],
+        [
+          1,
+          0,
+          74,
+          83,
+          1,
+          1,
+          0,
+          32,
+          28,
+          28
+        ]
+      ]
+    },
+    {
+      "cells": 80,
+      "guides": [
+        [
+          0,
+          5,
+          4,
+          2,
+          11,
+          10,
+          6,
+          3,
+          9,
+          8,
+          7,
+          1,
+          38,
+          39,
+          40,
+          41,
+          36,
+          47,
+          46,
+          42,
+          43,
+          37,
+          45,
+          44,
+          22,
+          12,
+          13,
+          17,
+          16,
+          23,
+          14,
+          18,
+          19,
+          20,
+          21,
+          15,
+          216,
+          217,
+          221,
+          220,
+          219,
+          225,
+          224,
+          222,
+          223,
+          226,
+          227,
+          218,
+          229,
+          228,
+          233,
+          232,
+          231,
+          237,
+          236,
+          235,
+          234,
+          230,
+          239,
+          238,
+          200,
+          193,
+          192,
+          197,
+          196,
+          201,
+          195,
+          198,
+          199,
+          202,
+          203,
+          194,
+          145,
+          144,
+          149,
+          148,
+          147,
+          153,
+          152,
+          151,
+          150,
+          146,
+          155,
+          154,
+          104,
+          97,
+          101,
+          100,
+          105,
+          99,
+          98,
+          102,
+          103,
+          106,
+          107,
+          96,
+          50,
+          51,
+          52,
+          53,
+          49,
+          57,
+          56,
+          54,
+          55,
+          58,
+          59,
+          48,
+          87,
+          86,
+          88,
+          89,
+          85,
+          93,
+          92,
+          90,
+          91,
+          94,
+          95
+        ],
+        [
+          24,
+          25,
+          29,
+          28,
+          27,
+          33,
+          32,
+          31,
+          30,
+          26,
+          35,
+          34,
+          61,
+          65,
+          64,
+          62,
+          63,
+          69,
+          68,
+          66,
+          67,
+          70,
+          71,
+          60,
+          260,
+          253,
+          252,
+          257,
+          256,
+          261,
+          255,
+          258,
+          259,
+          262,
+          263,
+          254,
+          277,
+          276,
+          281,
+          280,
+          278,
+          287,
+          286,
+          282,
+          283,
+          284,
+          285,
+          279,
+          240,
+          241,
+          245,
+          244,
+          242,
+          251,
+          250,
+          247,
+          246,
+          243,
+          249,
+          248,
+          82,
+          72,
+          73,
+          77,
+          81,
+          80,
+          79,
+          78,
+          75,
+          76,
+          83,
+          74,
+          108,
+          109,
+          113,
+          112,
+          110,
+          119,
+          118,
+          114,
+          115,
+          116,
+          117,
+          111,
+          132,
+          133,
+          137,
+          136,
+          135,
+          141,
+          140,
+          138,
+          139,
+          142,
+          143,
+          134,
+          120,
+          121,
+          125,
+          124,
+          122,
+          131,
+          130,
+          126,
+          127,
+          128,
+          129,
+          123,
+          166,
+          158,
+          159,
+          160,
+          165,
+          164,
+          162,
+          163,
+          157,
+          161,
+          167
+        ],
+        [
+          168,
+          173,
+          172,
+          170,
+          179,
+          178,
+          174,
+          171,
+          177,
+          176,
+          175,
+          169,
+          206,
+          207,
+          208,
+          209,
+          204,
+          215,
+          214,
+          210,
+          211,
+          205,
+          213,
+          212,
+          358,
+          348,
+          353,
+          352,
+          359,
+          350,
+          351,
+          354,
+          355,
+          356,
+          357,
+          349,
+          374,
+          375,
+          376,
+          377,
+          373,
+          381,
+          380,
+          378,
+          379,
+          382,
+          383,
+          372,
+          339,
+          338,
+          340,
+          341,
+          336,
+          347,
+          346,
+          342,
+          343,
+          344,
+          345,
+          337,
+          794,
+          795,
+          796,
+          797,
+          793,
+          801,
+          800,
+          798,
+          799,
+          802,
+          803,
+          792,
+          303,
+          302,
+          304,
+          305,
+          301,
+          309,
+          308,
+          306,
+          307,
+          310,
+          311,
+          300,
+          326,
+          327,
+          328,
+          329,
+          325,
+          333,
+          332,
+          330,
+          331,
+          334,
+          335,
+          324,
+          291,
+          290,
+          292,
+          293,
+          289,
+          297,
+          296,
+          294,
+          295,
+          298,
+          299,
+          288,
+          746,
+          747,
+          748,
+          749,
+          745,
+          753,
+          752,
+          750,
+          751,
+          754,
+          755
+        ]
+      ],
+      "collector_half_distance": 59,
+      "rays": {
+        "100": {
+          "coordinates": [
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              0
+            ]
+          ],
+          "expected_visits": [
+            0.105712717072,
+            0.065572201312,
+            0.045589005306
+          ],
+          "receiver_started_visits": [
+            3.018423112864,
+            3.018146649902,
+            3.017721075131
+          ],
+          "independent_forward_visits": [
+            0.105712717072,
+            0.065572201312,
+            0.045589005306
+          ],
+          "finite_age": 270889,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            1.007382459671,
+            1.004464988279
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 9404698,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.03498562242,
+                      0.035084884343
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88923434,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331138571749,
+                      0.331392657033
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 851218,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.003155881678,
+                      0.003186236141
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.105571507627,
+                    0.105952272964
+                  ],
+                  "clock_visits_interval": [
+                    0.104750015977,
+                    0.106021191886
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 5832215,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.02168736498,
+                      0.021766070586
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88944934,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331218657739,
+                      0.331472758519
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 530065,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001962686545,
+                      0.001986655085
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.065427292055,
+                    0.065715110179
+                  ],
+                  "clock_visits_interval": [
+                    0.065129172158,
+                    0.06608945559
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 4052015,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.015062043469,
+                      0.01512786918
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88952776,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331247868639,
+                      0.331501975069
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 368387,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001362379258,
+                      0.001382367465
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.045435757859,
+                    0.045669332884
+                  ],
+                  "clock_visits_interval": [
+                    0.045204317395,
+                    0.045982746244
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.984430690889,
+                    1.019389260117
+                  ],
+                  "direct_visits_interval": [
+                    1.003441873956,
+                    1.014354750626
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.962185041595,
+                    1.05020616811
+                  ],
+                  "direct_visits_interval": [
+                    0.992917051555,
+                    1.019744312569
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 9398148,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.034961238427,
+                      0.035060467035
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88940240,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331201172918,
+                      0.331455270315
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 853441,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.003164143258,
+                      0.0031945372
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.105477998265,
+                    0.105858523162
+                  ],
+                  "clock_visits_interval": [
+                    0.105043385674,
+                    0.106316812607
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 5831454,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.021684532544,
+                      0.02176323313
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88922819,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331136280918,
+                      0.331390365758
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 528409,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.00195653616,
+                      0.00198046731
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.065435011953,
+                    0.065722889289
+                  ],
+                  "clock_visits_interval": [
+                    0.06496532904,
+                    0.065924489515
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 4054162,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.015070033083,
+                      0.015135875962
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88956400,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331261367785,
+                      0.331515476825
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 367766,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001360074267,
+                      0.001380045645
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.045458007653,
+                    0.045691642413
+                  ],
+                  "clock_visits_interval": [
+                    0.045142751078,
+                    0.045920702626
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.990305346453,
+                    1.025254380708
+                  ],
+                  "direct_visits_interval": [
+                    1.001421870474,
+                    1.012290038853
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.956992869088,
+                    1.044882479866
+                  ],
+                  "direct_visits_interval": [
+                    0.992104725498,
+                    1.018895500112
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "110": {
+          "coordinates": [
+            [
+              8,
+              8,
+              0
+            ],
+            [
+              12,
+              12,
+              0
+            ],
+            [
+              16,
+              16,
+              0
+            ]
+          ],
+          "expected_visits": [
+            0.070222658779,
+            0.042117803174,
+            0.028064477014
+          ],
+          "receiver_started_visits": [
+            3.018222739458,
+            3.017692237746,
+            3.016903751279
+          ],
+          "independent_forward_visits": [
+            0.070222658779,
+            0.042117803174,
+            0.028064477014
+          ],
+          "finite_age": 270889,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            0.998953954477,
+            0.998996528324
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 6248835,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.02323804641,
+                      0.02331944989
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88935672,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331184157439,
+                      0.331438251544
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 567037,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.002100007984,
+                      0.002124796497
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.070112747401,
+                    0.070412335151
+                  ],
+                  "clock_visits_interval": [
+                    0.069693364548,
+                    0.070692327733
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 3746574,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.013925433572,
+                      0.013988766402
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88949862,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331237014193,
+                      0.331491118524
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 339724,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001255997356,
+                      0.001275193386
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.042008466575,
+                    0.042231893788
+                  ],
+                  "clock_visits_interval": [
+                    0.041675767918,
+                    0.042419122902
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 2499158,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.009284189303,
+                      0.00933603769
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88975264,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331331634865,
+                      0.331585757491
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 226126,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000834577284,
+                      0.000850242448
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.027999360929,
+                    0.028177320567
+                  ],
+                  "clock_visits_interval": [
+                    0.027684043265,
+                    0.02827511461
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.981197364414,
+                    1.019490243818
+                  ],
+                  "direct_visits_interval": [
+                    0.993449272893,
+                    1.005378707035
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.952383482641,
+                    1.047863460585
+                  ],
+                  "direct_visits_interval": [
+                    0.982978568415,
+                    1.012125587461
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 6246559,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.023229574885,
+                      0.023310963894
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88922767,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331136087221,
+                      0.331390172024
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 567338,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.002101126015,
+                      0.002125921091
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.070097356067,
+                    0.070396929823
+                  ],
+                  "clock_visits_interval": [
+                    0.069766480308,
+                    0.070766300464
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 3746300,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.013924413985,
+                      0.013987744531
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88962514,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331284142007,
+                      0.331538255451
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 339796,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001256264561,
+                      0.001275462622
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.041999418636,
+                    0.042222801388
+                  ],
+                  "clock_visits_interval": [
+                    0.041694182733,
+                    0.042437808901
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 2495669,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.009271209697,
+                      0.009323022221
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88977603,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331340347476,
+                      0.331594471787
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 226503,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000835975199,
+                      0.000851653402
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.027959482095,
+                    0.028137298377
+                  ],
+                  "clock_visits_interval": [
+                    0.027739983454,
+                    0.028331816905
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.981507905998,
+                    1.019796433008
+                  ],
+                  "direct_visits_interval": [
+                    0.9939534915,
+                    1.005839235745
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.949586647483,
+                    1.045089912794
+                  ],
+                  "direct_visits_interval": [
+                    0.985101326556,
+                    1.014194322122
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "111": {
+          "coordinates": [
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              16,
+              16,
+              16
+            ]
+          ],
+          "expected_visits": [
+            0.054716562885,
+            0.031801307005,
+            0.02036375142
+          ],
+          "receiver_started_visits": [
+            3.018027577597,
+            3.017263669464,
+            3.016165838857
+          ],
+          "independent_forward_visits": [
+            0.054716562885,
+            0.031801307005,
+            0.02036375142
+          ],
+          "finite_age": 270889,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            0.996945721517,
+            0.995780690316
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 4864469,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.018085576976,
+                      0.01815758938
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88947832,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331229452585,
+                      0.331483555453
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 441044,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001632108076,
+                      0.001653975453
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.054559499795,
+                    0.054818764569
+                  ],
+                  "clock_visits_interval": [
+                    0.054157341645,
+                    0.055020509419
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 2829351,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.010512611808,
+                      0.010567744621
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88961426,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331280089283,
+                      0.331534201944
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 256690,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000947925082,
+                      0.000964614183
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.031708981295,
+                    0.03189972764
+                  ],
+                  "clock_visits_interval": [
+                    0.031449036141,
+                    0.032083578555
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 1810929,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.00672416419,
+                      0.006768357425
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 89007015,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331449905125,
+                      0.331704050604
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 165051,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000608194999,
+                      0.00062158055
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.020271576962,
+                    0.02042045365
+                  ],
+                  "clock_visits_interval": [
+                    0.020167035922,
+                    0.020663506022
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.971796079366,
+                    1.01186517777
+                  ],
+                  "direct_visits_interval": [
+                    0.990516331708,
+                    1.002973093441
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.938799843763,
+                    1.037882310066
+                  ],
+                  "direct_visits_interval": [
+                    0.982582021679,
+                    1.012764545928
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 4867192,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.018095711051,
+                      0.018167743234
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88949736,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331236544852,
+                      0.331490649092
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 441445,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001633596957,
+                      0.001655474255
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.05458890349,
+                    0.05484824521
+                  ],
+                  "clock_visits_interval": [
+                    0.054225713659,
+                    0.055089654612
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 2831884,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.010522035763,
+                      0.010577192985
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88972031,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331319592166,
+                      0.331573712464
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 256860,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000948555622,
+                      0.000965250242
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.031733624735,
+                    0.031924441642
+                  ],
+                  "clock_visits_interval": [
+                    0.031477889439,
+                    0.032112836293
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 1812976,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.00673177746,
+                      0.006775995493
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88981158,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.331353589603,
+                      0.331607716473
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 164556,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000606361015,
+                      0.000619726496
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.020300424645,
+                    0.020449440433
+                  ],
+                  "clock_visits_interval": [
+                    0.020119526953,
+                    0.020615517886
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.975094391949,
+                    1.015131169915
+                  ],
+                  "direct_visits_interval": [
+                    0.990449421799,
+                    1.00287221851
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.945412902952,
+                    1.044444183335
+                  ],
+                  "direct_visits_interval": [
+                    0.982125623861,
+                    1.012284149029
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "10": {
+          "coordinates": [
+            [
+              8,
+              0
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              16,
+              0
+            ]
+          ],
+          "expected_visits": [
+            3.963250734799,
+            3.187219740418,
+            2.636771655515
+          ],
+          "receiver_started_visits": [
+            10.98962190563,
+            10.9499199166,
+            10.89167077371
+          ],
+          "independent_forward_visits": [
+            3.963250734799,
+            3.187219740418,
+            2.636771655515
+          ],
+          "finite_age": 406334,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            22.225370296633,
+            27.668538555427
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 96801985,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.360485892798,
+                      0.360745112273
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 24417648,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.090885229773,
+                      0.091040465389
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 8786823,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.032685459586,
+                      0.03278151992
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.959622693685,
+                    3.969238050817
+                  ],
+                  "clock_visits_interval": [
+                    3.949135709214,
+                    3.974296555873
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 78139170,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.290968487107,
+                      0.291213717567
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 24518190,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.091259634285,
+                      0.091415157114
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 7096596,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.026393599222,
+                      0.02648020842
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.182934824944,
+                    3.191046291706
+                  ],
+                  "clock_visits_interval": [
+                    3.175866183121,
+                    3.197180599786
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 64979037,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.241950173079,
+                      0.242181404897
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 24644404,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.091729638336,
+                      0.091885520595
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 5902684,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.021949650742,
+                      0.022028819763
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    2.633169747651,
+                    2.640165264889
+                  ],
+                  "clock_visits_interval": [
+                    2.627617643377,
+                    2.646098718387
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    21.827619540063,
+                    22.572518428921
+                  ],
+                  "direct_visits_interval": [
+                    22.102683928242,
+                    22.394667441272
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    26.622949493365,
+                    28.640391285573
+                  ],
+                  "direct_visits_interval": [
+                    27.276357167628,
+                    28.052741722406
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 96807817,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.360507616988,
+                      0.360766839867
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 24426424,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.090917910368,
+                      0.091073171086
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 8784199,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.032675691354,
+                      0.03277173783
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.958439271297,
+                    3.968050281899
+                  ],
+                  "clock_visits_interval": [
+                    3.948003021426,
+                    3.973158500251
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 78137727,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.290963112181,
+                      0.291208341306
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 24509619,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.09122771705,
+                      0.091383215426
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 7091468,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.026374511158,
+                      0.026461089909
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.183988556586,
+                    3.192103789537
+                  ],
+                  "clock_visits_interval": [
+                    3.175857363546,
+                    3.197177777834
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 64981768,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.241960345193,
+                      0.242191580318
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 24641075,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.091717241578,
+                      0.091873114372
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 5903397,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.021952304537,
+                      0.022031478231
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    2.633636040809,
+                    2.640633060384
+                  ],
+                  "clock_visits_interval": [
+                    2.629266053364,
+                    2.647759391574
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    21.779089715756,
+                    22.52313454309
+                  ],
+                  "direct_visits_interval": [
+                    22.073263068963,
+                    22.364283360557
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    26.536933955064,
+                    28.553963991237
+                  ],
+                  "direct_visits_interval": [
+                    27.303624861511,
+                    28.079131492364
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "trajectories": {
+        "launches": 1024,
+        "hit_adjacent": 336,
+        "visits_adjacent": 973,
+        "complete_absorptions": 1024,
+        "longest_clock": 41387
+      },
+      "representative_offers_and_committed_sign_destinations": [
+        [
+          1,
+          1,
+          248,
+          82,
+          1,
+          0,
+          1,
+          59,
+          60,
+          59
+        ],
+        [
+          1,
+          0,
+          82,
+          72,
+          -1,
+          0,
+          1,
+          59,
+          61,
+          59
+        ],
+        [
+          0,
+          1,
+          238,
+          200,
+          -1,
+          0,
+          1,
+          60,
+          61,
+          59
+        ],
+        [
+          2,
+          1,
+          337,
+          794,
+          1,
+          1,
+          0,
+          60,
+          61,
+          59
+        ],
+        [
+          2,
+          0,
+          345,
+          337,
+          -1,
+          1,
+          0,
+          60,
+          61,
+          58
+        ],
+        [
+          0,
+          0,
+          200,
+          193,
+          -1,
+          1,
+          0,
+          60,
+          61,
+          58
+        ],
+        [
+          0,
+          1,
+          238,
+          200,
+          -1,
+          1,
+          0,
+          59,
+          61,
+          58
+        ],
+        [
+          1,
+          1,
+          72,
+          73,
+          1,
+          1,
+          0,
+          59,
+          61,
+          58
+        ],
+        [
+          1,
+          1,
+          72,
+          73,
+          1,
+          0,
+          1,
+          59,
+          62,
+          58
+        ],
+        [
+          0,
+          1,
+          238,
+          200,
+          -1,
+          1,
+          0,
+          59,
+          62,
+          58
+        ],
+        [
+          2,
+          0,
+          345,
+          337,
+          1,
+          0,
+          1,
+          59,
+          62,
+          59
+        ],
+        [
+          2,
+          1,
+          337,
+          794,
+          1,
+          1,
+          0,
+          59,
+          62,
+          59
+        ],
+        [
+          2,
+          0,
+          345,
+          337,
+          -1,
+          1,
+          0,
+          59,
+          62,
+          58
+        ],
+        [
+          1,
+          1,
+          72,
+          73,
+          -1,
+          1,
+          0,
+          59,
+          61,
+          58
+        ],
+        [
+          2,
+          0,
+          345,
+          337,
+          1,
+          1,
+          0,
+          59,
+          61,
+          58
+        ],
+        [
+          0,
+          0,
+          239,
+          238,
+          -1,
+          0,
+          1,
+          59,
+          61,
+          58
+        ],
+        [
+          0,
+          0,
+          239,
+          238,
+          -1,
+          1,
+          0,
+          58,
+          61,
+          58
+        ],
+        [
+          0,
+          1,
+          230,
+          239,
+          -1,
+          0,
+          1,
+          58,
+          61,
+          58
+        ],
+        [
+          0,
+          1,
+          230,
+          239,
+          1,
+          0,
+          1,
+          58,
+          61,
+          58
+        ],
+        [
+          1,
+          1,
+          72,
+          73,
+          1,
+          1,
+          0,
+          58,
+          61,
+          58
+        ],
+        [
+          0,
+          1,
+          230,
+          239,
+          -1,
+          0,
+          1,
+          58,
+          61,
+          58
+        ],
+        [
+          2,
+          0,
+          345,
+          337,
+          1,
+          1,
+          0,
+          58,
+          61,
+          58
+        ],
+        [
+          1,
+          0,
+          82,
+          72,
+          -1,
+          1,
+          0,
+          58,
+          60,
+          58
+        ],
+        [
+          0,
+          0,
+          239,
+          238,
+          1,
+          0,
+          1,
+          59,
+          60,
+          58
+        ]
+      ]
+    },
+    {
+      "cells": 320,
+      "guides": [
+        [
+          0,
+          5,
+          4,
+          2,
+          11,
+          10,
+          6,
+          3,
+          9,
+          8,
+          7,
+          1,
+          38,
+          39,
+          40,
+          41,
+          36,
+          47,
+          46,
+          42,
+          43,
+          37,
+          45,
+          44,
+          22,
+          12,
+          17,
+          16,
+          23,
+          14,
+          15,
+          18,
+          19,
+          20,
+          21,
+          13,
+          146,
+          147,
+          148,
+          149,
+          144,
+          155,
+          154,
+          150,
+          151,
+          145,
+          153,
+          152,
+          82,
+          72,
+          77,
+          76,
+          83,
+          74,
+          75,
+          78,
+          79,
+          80,
+          81,
+          73,
+          86,
+          87,
+          88,
+          89,
+          84,
+          95,
+          94,
+          90,
+          91,
+          85,
+          93,
+          92,
+          58,
+          48,
+          49,
+          53,
+          52,
+          59,
+          50,
+          54,
+          55,
+          56,
+          57,
+          51,
+          864,
+          865,
+          869,
+          868,
+          867,
+          873,
+          872,
+          870,
+          871,
+          874,
+          875,
+          866,
+          901,
+          900,
+          905,
+          904,
+          903,
+          909,
+          908,
+          907,
+          906,
+          902,
+          911,
+          910,
+          884,
+          877,
+          876,
+          881,
+          880,
+          885,
+          879,
+          882,
+          883,
+          886,
+          887,
+          878,
+          937,
+          936,
+          941,
+          940,
+          939,
+          945,
+          944,
+          943,
+          942,
+          938,
+          947,
+          946,
+          800,
+          793,
+          792,
+          797,
+          796,
+          801,
+          795,
+          798,
+          799,
+          802,
+          803,
+          794,
+          805,
+          804,
+          809,
+          808,
+          807,
+          813,
+          812,
+          811,
+          810,
+          806,
+          815,
+          814,
+          776,
+          769,
+          768,
+          773,
+          772,
+          777,
+          771,
+          774,
+          775,
+          778,
+          779,
+          770,
+          577,
+          576,
+          581,
+          580,
+          579,
+          585,
+          584,
+          583,
+          582,
+          578,
+          587,
+          586,
+          392,
+          385,
+          389,
+          388,
+          393,
+          387,
+          386,
+          390,
+          391,
+          394,
+          395,
+          384,
+          194,
+          195,
+          196,
+          197,
+          193,
+          201,
+          200,
+          198,
+          199,
+          202,
+          203,
+          192,
+          231,
+          230,
+          232,
+          233,
+          228,
+          239,
+          238,
+          234,
+          235,
+          236,
+          237,
+          229,
+          206,
+          207,
+          208,
+          209,
+          204,
+          215,
+          214,
+          210,
+          211,
+          205,
+          213,
+          212,
+          34,
+          26,
+          27,
+          28,
+          33,
+          32,
+          30,
+          31,
+          25,
+          29,
+          35
+        ],
+        [
+          60,
+          61,
+          65,
+          64,
+          63,
+          69,
+          68,
+          67,
+          66,
+          62,
+          71,
+          70,
+          164,
+          157,
+          161,
+          160,
+          165,
+          159,
+          158,
+          162,
+          163,
+          166,
+          167,
+          156,
+          123,
+          122,
+          124,
+          125,
+          121,
+          129,
+          128,
+          126,
+          127,
+          120,
+          131,
+          130,
+          133,
+          137,
+          136,
+          134,
+          135,
+          141,
+          140,
+          138,
+          139,
+          142,
+          143,
+          132,
+          99,
+          100,
+          101,
+          96,
+          97,
+          105,
+          104,
+          102,
+          103,
+          106,
+          107,
+          98,
+          241,
+          240,
+          245,
+          244,
+          243,
+          249,
+          248,
+          246,
+          247,
+          250,
+          251,
+          242,
+          276,
+          277,
+          281,
+          280,
+          279,
+          285,
+          284,
+          282,
+          283,
+          286,
+          287,
+          278,
+          253,
+          252,
+          257,
+          256,
+          254,
+          263,
+          262,
+          258,
+          259,
+          260,
+          261,
+          255,
+          348,
+          349,
+          353,
+          352,
+          351,
+          357,
+          356,
+          354,
+          355,
+          358,
+          359,
+          350,
+          313,
+          312,
+          317,
+          316,
+          314,
+          323,
+          322,
+          318,
+          319,
+          320,
+          321,
+          315,
+          324,
+          325,
+          329,
+          328,
+          327,
+          333,
+          332,
+          330,
+          331,
+          334,
+          335,
+          326,
+          289,
+          288,
+          293,
+          292,
+          291,
+          297,
+          296,
+          294,
+          295,
+          298,
+          299,
+          290,
+          432,
+          433,
+          437,
+          436,
+          434,
+          443,
+          442,
+          438,
+          439,
+          440,
+          441,
+          435,
+          468,
+          469,
+          473,
+          472,
+          471,
+          477,
+          476,
+          474,
+          475,
+          478,
+          479,
+          470,
+          445,
+          444,
+          449,
+          448,
+          446,
+          455,
+          454,
+          450,
+          451,
+          452,
+          453,
+          447,
+          540,
+          541,
+          545,
+          544,
+          543,
+          549,
+          548,
+          546,
+          547,
+          550,
+          551,
+          542,
+          505,
+          504,
+          509,
+          508,
+          506,
+          515,
+          514,
+          510,
+          511,
+          512,
+          513,
+          507,
+          516,
+          517,
+          521,
+          520,
+          519,
+          525,
+          524,
+          522,
+          523,
+          526,
+          527,
+          518,
+          480,
+          481,
+          485,
+          484,
+          482,
+          491,
+          490,
+          486,
+          487,
+          488,
+          489,
+          483,
+          624,
+          629,
+          628,
+          626,
+          635,
+          634,
+          630,
+          627,
+          633,
+          632,
+          631
+        ],
+        [
+          108,
+          109,
+          113,
+          112,
+          111,
+          117,
+          116,
+          115,
+          114,
+          110,
+          119,
+          118,
+          265,
+          264,
+          269,
+          268,
+          267,
+          273,
+          272,
+          270,
+          271,
+          274,
+          275,
+          266,
+          337,
+          336,
+          341,
+          340,
+          339,
+          345,
+          344,
+          342,
+          343,
+          346,
+          347,
+          338,
+          373,
+          372,
+          377,
+          376,
+          375,
+          381,
+          380,
+          378,
+          379,
+          382,
+          383,
+          374,
+          360,
+          361,
+          365,
+          364,
+          362,
+          371,
+          370,
+          366,
+          367,
+          368,
+          369,
+          363,
+          216,
+          217,
+          221,
+          220,
+          219,
+          225,
+          224,
+          222,
+          223,
+          226,
+          227,
+          218,
+          396,
+          397,
+          401,
+          400,
+          398,
+          407,
+          406,
+          402,
+          403,
+          404,
+          405,
+          399,
+          420,
+          421,
+          425,
+          424,
+          422,
+          431,
+          430,
+          426,
+          427,
+          428,
+          429,
+          423,
+          408,
+          409,
+          413,
+          412,
+          411,
+          417,
+          416,
+          414,
+          415,
+          418,
+          419,
+          410,
+          553,
+          552,
+          557,
+          556,
+          554,
+          563,
+          562,
+          558,
+          559,
+          560,
+          561,
+          555,
+          492,
+          493,
+          497,
+          496,
+          494,
+          503,
+          502,
+          498,
+          499,
+          500,
+          501,
+          495,
+          658,
+          648,
+          649,
+          653,
+          652,
+          659,
+          650,
+          654,
+          655,
+          656,
+          657,
+          651,
+          660,
+          661,
+          665,
+          664,
+          662,
+          671,
+          670,
+          666,
+          667,
+          668,
+          669,
+          663,
+          646,
+          636,
+          641,
+          640,
+          647,
+          638,
+          639,
+          642,
+          643,
+          644,
+          645,
+          637,
+          734,
+          735,
+          736,
+          737,
+          732,
+          743,
+          742,
+          738,
+          739,
+          733,
+          741,
+          740,
+          706,
+          696,
+          701,
+          700,
+          707,
+          698,
+          699,
+          702,
+          703,
+          704,
+          705,
+          697,
+          710,
+          711,
+          712,
+          713,
+          708,
+          719,
+          718,
+          714,
+          715,
+          709,
+          717,
+          716,
+          682,
+          672,
+          677,
+          676,
+          683,
+          674,
+          675,
+          678,
+          679,
+          680,
+          681,
+          673,
+          818,
+          819,
+          820,
+          821,
+          817,
+          825,
+          824,
+          822,
+          823,
+          826,
+          827,
+          816,
+          855,
+          854,
+          856,
+          857,
+          853,
+          861,
+          860,
+          858,
+          859,
+          862,
+          863
+        ]
+      ],
+      "collector_half_distance": 119,
+      "rays": {
+        "100": {
+          "coordinates": [
+            [
+              16,
+              0,
+              0
+            ],
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              0
+            ]
+          ],
+          "expected_visits": [
+            0.052729893662,
+            0.032792730491,
+            0.022832269494
+          ],
+          "receiver_started_visits": [
+            3.025660001313,
+            3.025525473902,
+            3.02531871005
+          ],
+          "independent_forward_visits": [
+            0.052729893662,
+            0.032792730491,
+            0.022832269494
+          ],
+          "finite_age": 1101950,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            1.001879002119,
+            1.001334755072
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 4676675,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.017386679088,
+                      0.017457313005
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88721244,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.33038542841,
+                      0.330639367557
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 425593,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001574741501,
+                      0.001596223113
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.05258502403,
+                    0.052839234129
+                  ],
+                  "clock_visits_interval": [
+                    0.052387139254,
+                    0.05323499338
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 2908447,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.010806888882,
+                      0.010862778641
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88715042,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330362326408,
+                      0.33061626106
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 263817,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000974360313,
+                      0.000991279237
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.032687106336,
+                    0.0328814086
+                  ],
+                  "clock_visits_interval": [
+                    0.032415864273,
+                    0.033062065975
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 2026480,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.007525885664,
+                      0.007572615969
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88736249,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330441320953,
+                      0.33069527097
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 184617,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000680698802,
+                      0.000694854798
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.022757766212,
+                    0.02291667382
+                  ],
+                  "clock_visits_interval": [
+                    0.022640210979,
+                    0.023169902434
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.978855909417,
+                    1.025636152993
+                  ],
+                  "direct_visits_interval": [
+                    0.993969419622,
+                    1.008428189699
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.929293667316,
+                    1.048122956873
+                  ],
+                  "direct_visits_interval": [
+                    0.982007196402,
+                    1.018131800718
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 4678323,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.017392812255,
+                      0.017463458394
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88724343,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330396971961,
+                      0.330650913353
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 424743,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001571585717,
+                      0.001593045904
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.052601736612,
+                    0.052855988027
+                  ],
+                  "clock_visits_interval": [
+                    0.052299737776,
+                    0.053146919372
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 2909905,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.010812313428,
+                      0.01086821704
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88715114,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330362594603,
+                      0.330616529307
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 264188,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000975736457,
+                      0.000992667259
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.032703487182,
+                    0.032897843816
+                  ],
+                  "clock_visits_interval": [
+                    0.03247367544,
+                    0.033120637978
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 2026232,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.007524963211,
+                      0.007571690678
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88731499,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330423627545,
+                      0.330677574122
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 185051,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000682307271,
+                      0.00069647988
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.022756194553,
+                    0.022915100637
+                  ],
+                  "clock_visits_interval": [
+                    0.022703353504,
+                    0.02323396574
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.973703761835,
+                    1.020445544723
+                  ],
+                  "direct_visits_interval": [
+                    0.994502712278,
+                    1.008922551346
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.928591204975,
+                    1.047538738602
+                  ],
+                  "direct_visits_interval": [
+                    0.983733250416,
+                    1.01982148065
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "110": {
+          "coordinates": [
+            [
+              16,
+              16,
+              0
+            ],
+            [
+              24,
+              24,
+              0
+            ],
+            [
+              32,
+              32,
+              0
+            ]
+          ],
+          "expected_visits": [
+            0.035185657045,
+            0.021123033695,
+            0.01409364184
+          ],
+          "receiver_started_visits": [
+            3.025562340128,
+            3.025304028368,
+            3.024920501405
+          ],
+          "independent_forward_visits": [
+            0.035185657045,
+            0.021123033695,
+            0.01409364184
+          ],
+          "finite_age": 1101950,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            0.999566447832,
+            0.999384484397
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 3122023,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.011601525292,
+                      0.011659407352
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88726893,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330406470527,
+                      0.330660413767
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 283507,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001047401661,
+                      0.001064939814
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.035085921415,
+                    0.035288072093
+                  ],
+                  "clock_visits_interval": [
+                    0.034841327883,
+                    0.035514116434
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 1875067,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.00696271169,
+                      0.00700767524
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88729133,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330414814366,
+                      0.330668759228
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 170511,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000628425383,
+                      0.000642030333
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.021056454519,
+                    0.021208719874
+                  ],
+                  "clock_visits_interval": [
+                    0.020903143519,
+                    0.021410190428
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 1251908,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.004645353633,
+                      0.004682137175
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88746790,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330480585419,
+                      0.33073454307
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 113724,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000418123453,
+                      0.000429236169
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.014045565336,
+                    0.014167661827
+                  ],
+                  "clock_visits_interval": [
+                    0.01390465389,
+                    0.014311160506
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.972718362133,
+                    1.024483376208
+                  ],
+                  "direct_visits_interval": [
+                    0.991106152805,
+                    1.007086363045
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.936983532916,
+                    1.067490327072
+                  ],
+                  "direct_visits_interval": [
+                    0.979172018641,
+                    1.018794344914
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 3121859,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.011600915096,
+                      0.011658795653
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88726304,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330404276545,
+                      0.330658219358
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 283683,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.001048054594,
+                      0.001065598183
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.035084308863,
+                    0.035286455051
+                  ],
+                  "clock_visits_interval": [
+                    0.034876224036,
+                    0.035549514631
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 1873979,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.006958665051,
+                      0.007003615647
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88724836,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330398808351,
+                      0.3306527501
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 169266,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000623812254,
+                      0.00063736749
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.02104523567,
+                    0.021197460373
+                  ],
+                  "clock_visits_interval": [
+                    0.020758396254,
+                    0.021263624748
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 1250100,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.004638631531,
+                      0.004675388628
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88755920,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330514594012,
+                      0.330768558274
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 113529,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000417401783,
+                      0.000428504975
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.014023798257,
+                    0.014145785732
+                  ],
+                  "clock_visits_interval": [
+                    0.013884377977,
+                    0.01429062069
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.97526712055,
+                    1.02700071098
+                  ],
+                  "direct_visits_interval": [
+                    0.9919871096,
+                    1.007921805184
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.91925537642,
+                    1.049403721885
+                  ],
+                  "direct_visits_interval": [
+                    0.980608616867,
+                    1.020167499343
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "111": {
+          "coordinates": [
+            [
+              16,
+              16,
+              16
+            ],
+            [
+              24,
+              24,
+              24
+            ],
+            [
+              32,
+              32,
+              32
+            ]
+          ],
+          "expected_visits": [
+            0.027440443549,
+            0.015966659346,
+            0.010243235619
+          ],
+          "receiver_started_visits": [
+            3.025467178147,
+            3.025094980358,
+            3.02456040355
+          ],
+          "independent_forward_visits": [
+            0.027440443549,
+            0.015966659346,
+            0.010243235619
+          ],
+          "finite_age": 1101950,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            0.998153113899,
+            0.996589662363
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 2434661,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.009044252846,
+                      0.009095434074
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88713397,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330356198902,
+                      0.330610132362
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 221088,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000815896924,
+                      0.000831386786
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.027356248222,
+                    0.027532203435
+                  ],
+                  "clock_visits_interval": [
+                    0.0271442234,
+                    0.027729698728
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 1416423,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.005257054723,
+                      0.00529616829
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88729938,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330417812933,
+                      0.330671758378
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 128936,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000474432901,
+                      0.000486264946
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.015898106174,
+                    0.016028700884
+                  ],
+                  "clock_visits_interval": [
+                    0.015780418717,
+                    0.01621563666
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 910543,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.003376366343,
+                      0.003407757148
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88757189,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330519320946,
+                      0.330773286127
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 82416,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000302317772,
+                      0.000311779088
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.010207494028,
+                    0.010310311476
+                  ],
+                  "clock_visits_interval": [
+                    0.010051950286,
+                    0.010393806435
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.971999129441,
+                    1.026439908293
+                  ],
+                  "direct_visits_interval": [
+                    0.989147655974,
+                    1.005941067312
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.937728737056,
+                    1.073663939111
+                  ],
+                  "direct_visits_interval": [
+                    0.972751590514,
+                    1.014006798029
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 2434360,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.009043133101,
+                      0.009094311195
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88731771,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330424640726,
+                      0.330678587499
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 221401,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000817057465,
+                      0.000832558276
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.027347198889,
+                    0.027523102316
+                  ],
+                  "clock_visits_interval": [
+                    0.027187299163,
+                    0.027773338039
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 1418036,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.005263052544,
+                      0.005302188255
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88733237,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.33043010147,
+                      0.330684049305
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 129240,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000475558424,
+                      0.000487404398
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.015915652887,
+                    0.016046323357
+                  ],
+                  "clock_visits_interval": [
+                    0.015823143926,
+                    0.016259070134
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 910322,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.003375544952,
+                      0.003406931961
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 88740571,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.330457420092,
+                      0.330711373239
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 82435,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.000302388007,
+                      0.000311850413
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    0.010206921276,
+                    0.010309745684
+                  ],
+                  "clock_visits_interval": [
+                    0.010059901959,
+                    0.010401995951
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    0.973945831144,
+                    1.028389788327
+                  ],
+                  "direct_visits_interval": [
+                    0.988576513177,
+                    1.005326333913
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    0.943665610972,
+                    1.07971619143
+                  ],
+                  "direct_visits_interval": [
+                    0.975826867356,
+                    1.017055320652
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "10": {
+          "coordinates": [
+            [
+              16,
+              0
+            ],
+            [
+              24,
+              0
+            ],
+            [
+              32,
+              0
+            ]
+          ],
+          "expected_visits": [
+            3.977459829829,
+            3.20254176509,
+            2.652483881378
+          ],
+          "receiver_started_visits": [
+            12.330117522713,
+            12.291114115848,
+            12.233934373018
+          ],
+          "independent_forward_visits": [
+            3.977459829829,
+            3.20254176509,
+            2.652483881378
+          ],
+          "finite_age": 1652925,
+          "tail_upper": 1e-12,
+          "exact_lattice_to_continuum_drop_ratio": [
+            44.400370195576,
+            55.297849808627
+          ],
+          "simulated_labs": [
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 86586935,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.322435302061,
+                      0.322687653475
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 21760930,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.080992130677,
+                      0.081139473889
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 7859065,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.029231817055,
+                      0.029322827041
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.973840186631,
+                    3.984185263136
+                  ],
+                  "clock_visits_interval": [
+                    3.962830387328,
+                    3.989215599011
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 69940176,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.26042899419,
+                      0.260665947917
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 21839975,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.081286474381,
+                      0.081434061298
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 6350863,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.023617807375,
+                      0.023699856724
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.198035196054,
+                    3.206756719367
+                  ],
+                  "clock_visits_interval": [
+                    3.190179945947,
+                    3.212565026931
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 58207160,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.21672735066,
+                      0.216949814448
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 21943097,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.08167047521,
+                      0.081818379204
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 5284872,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.019650206487,
+                      0.019725206147
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    2.648883450982,
+                    2.656404458168
+                  ],
+                  "clock_visits_interval": [
+                    2.641786863012,
+                    2.661221124413
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    43.60740636025,
+                    45.170173369149
+                  ],
+                  "direct_visits_interval": [
+                    44.137635465155,
+                    44.763639622373
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    53.164623829135,
+                    57.402995640687
+                  ],
+                  "direct_visits_interval": [
+                    54.438253530842,
+                    56.105154011582
+                  ]
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "ever_hit": {
+                    "yes": 86604556,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.322500938674,
+                      0.322753303536
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 21774719,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.081043477425,
+                      0.081190863191
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 7863987,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.029250139116,
+                      0.029341176736
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.972133390354,
+                    3.982471061078
+                  ],
+                  "clock_visits_interval": [
+                    3.964275752758,
+                    3.990665477298
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 69949112,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.260462278481,
+                      0.26069924201
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 21843329,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.08129896384,
+                      0.081446561086
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 6349122,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.023611327132,
+                      0.023693365507
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    3.197953050561,
+                    3.206673611755
+                  ],
+                  "clock_visits_interval": [
+                    3.189999124092,
+                    3.212385136681
+                  ]
+                },
+                {
+                  "ever_hit": {
+                    "yes": 58214200,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.216753571839,
+                      0.216976045354
+                    ]
+                  },
+                  "escape_before_next_visit": {
+                    "yes": 21940209,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.081659721005,
+                      0.081807616133
+                    ]
+                  },
+                  "native_clock_dark": {
+                    "yes": 5282936,
+                    "total": 268435456,
+                    "simultaneous_interval": [
+                      0.019643001056,
+                      0.019717987254
+                    ]
+                  },
+                  "direct_visits_interval": [
+                    2.649552475487,
+                    2.657075516337
+                  ],
+                  "clock_visits_interval": [
+                    2.642146232617,
+                    2.661586309252
+                  ]
+                }
+              ],
+              "normalized_drops_to_last": [
+                {
+                  "clock_visits_interval": [
+                    43.640114222479,
+                    45.201355885658
+                  ],
+                  "direct_visits_interval": [
+                    44.054456814219,
+                    44.678433468065
+                  ]
+                },
+                {
+                  "clock_visits_interval": [
+                    53.105509631324,
+                    57.34194393757
+                  ],
+                  "direct_visits_interval": [
+                    54.35821444228,
+                    56.022850659035
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "trajectories": {
+        "launches": 1024,
+        "hit_adjacent": 349,
+        "visits_adjacent": 951,
+        "complete_absorptions": 1024,
+        "longest_clock": 167496
+      },
+      "representative_offers_and_committed_sign_destinations": [
+        [
+          0,
+          1,
+          878,
+          937,
+          -1,
+          1,
+          0,
+          119,
+          119,
+          119
+        ],
+        [
+          2,
+          0,
+          561,
+          555,
+          -1,
+          1,
+          0,
+          119,
+          119,
+          118
+        ],
+        [
+          1,
+          1,
+          315,
+          324,
+          -1,
+          0,
+          1,
+          119,
+          120,
+          118
+        ],
+        [
+          0,
+          1,
+          878,
+          937,
+          -1,
+          1,
+          0,
+          119,
+          120,
+          118
+        ],
+        [
+          2,
+          0,
+          561,
+          555,
+          -1,
+          0,
+          1,
+          119,
+          120,
+          119
+        ],
+        [
+          2,
+          1,
+          555,
+          492,
+          1,
+          0,
+          1,
+          119,
+          120,
+          120
+        ],
+        [
+          0,
+          0,
+          887,
+          878,
+          1,
+          1,
+          0,
+          118,
+          120,
+          120
+        ],
+        [
+          1,
+          0,
+          324,
+          325,
+          -1,
+          0,
+          1,
+          118,
+          121,
+          120
+        ],
+        [
+          0,
+          0,
+          887,
+          878,
+          1,
+          1,
+          0,
+          118,
+          121,
+          120
+        ],
+        [
+          2,
+          0,
+          492,
+          493,
+          -1,
+          1,
+          0,
+          118,
+          121,
+          120
+        ],
+        [
+          2,
+          0,
+          492,
+          493,
+          -1,
+          0,
+          1,
+          118,
+          121,
+          121
+        ],
+        [
+          0,
+          1,
+          886,
+          887,
+          1,
+          1,
+          0,
+          117,
+          121,
+          121
+        ],
+        [
+          1,
+          0,
+          324,
+          325,
+          -1,
+          1,
+          0,
+          117,
+          120,
+          121
+        ],
+        [
+          1,
+          1,
+          315,
+          324,
+          1,
+          1,
+          0,
+          117,
+          119,
+          121
+        ],
+        [
+          0,
+          1,
+          886,
+          887,
+          -1,
+          0,
+          1,
+          118,
+          119,
+          121
+        ],
+        [
+          2,
+          0,
+          492,
+          493,
+          1,
+          1,
+          0,
+          118,
+          119,
+          120
+        ],
+        [
+          1,
+          1,
+          315,
+          324,
+          1,
+          0,
+          1,
+          118,
+          120,
+          120
+        ],
+        [
+          2,
+          0,
+          492,
+          493,
+          -1,
+          0,
+          1,
+          118,
+          120,
+          121
+        ],
+        [
+          1,
+          0,
+          324,
+          325,
+          1,
+          0,
+          1,
+          118,
+          121,
+          121
+        ],
+        [
+          2,
+          1,
+          493,
+          497,
+          -1,
+          0,
+          1,
+          118,
+          121,
+          122
+        ],
+        [
+          1,
+          0,
+          324,
+          325,
+          1,
+          1,
+          0,
+          118,
+          120,
+          122
+        ],
+        [
+          2,
+          0,
+          497,
+          496,
+          -1,
+          0,
+          1,
+          118,
+          120,
+          123
+        ],
+        [
+          0,
+          0,
+          887,
+          878,
+          -1,
+          1,
+          0,
+          118,
+          120,
+          123
+        ],
+        [
+          2,
+          0,
+          497,
+          496,
+          -1,
+          1,
+          0,
+          118,
+          120,
+          122
+        ]
+      ]
+    }
+  ]
+}

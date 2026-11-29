@@ -1,0 +1,2513 @@
+{
+  "populations": [
+    {
+      "level": 0,
+      "family": "deep",
+      "source_report": [
+        {
+          "cell": 2,
+          "port": 34,
+          "reachable_cells": [
+            2,
+            9
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 6,
+          "port": 77,
+          "reachable_cells": [
+            6
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 7,
+          "port": 84,
+          "reachable_cells": [
+            7
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 12,
+          "port": 149,
+          "reachable_cells": [
+            12
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 13,
+          "port": 158,
+          "reachable_cells": [
+            13
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 16,
+          "port": 198,
+          "reachable_cells": [
+            16
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 17,
+          "port": 212,
+          "reachable_cells": [
+            17
+          ],
+          "farthest_separation": 0
+        }
+      ],
+      "reached_at_least": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "12": 0
+      },
+      "max_separation": 1,
+      "clocked_native_first_gateways": 1,
+      "held_first_gateways": 0,
+      "guided_range_on_these_gateways": []
+    },
+    {
+      "level": 0,
+      "family": "haar",
+      "source_report": [
+        {
+          "cell": 1,
+          "port": 13,
+          "reachable_cells": [
+            1
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 3,
+          "port": 38,
+          "reachable_cells": [
+            3
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 5,
+          "port": 61,
+          "reachable_cells": [
+            5
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 8,
+          "port": 103,
+          "reachable_cells": [
+            8
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 9,
+          "port": 112,
+          "reachable_cells": [
+            9
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 10,
+          "port": 122,
+          "reachable_cells": [
+            10
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 11,
+          "port": 139,
+          "reachable_cells": [
+            11
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 13,
+          "port": 162,
+          "reachable_cells": [
+            13
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 14,
+          "port": 172,
+          "reachable_cells": [
+            14
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 18,
+          "port": 227,
+          "reachable_cells": [
+            18
+          ],
+          "farthest_separation": 0
+        }
+      ],
+      "reached_at_least": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "12": 0
+      },
+      "max_separation": 0,
+      "clocked_native_first_gateways": 0,
+      "held_first_gateways": 0,
+      "guided_range_on_these_gateways": []
+    },
+    {
+      "level": 2,
+      "family": "deep",
+      "source_report": [
+        {
+          "cell": 1,
+          "port": 15,
+          "reachable_cells": [
+            1
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 8,
+          "port": 98,
+          "reachable_cells": [
+            8
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 11,
+          "port": 133,
+          "reachable_cells": [
+            10,
+            11
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 13,
+          "port": 158,
+          "reachable_cells": [
+            13,
+            15
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 14,
+          "port": 179,
+          "reachable_cells": [
+            14
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 16,
+          "port": 198,
+          "reachable_cells": [
+            16
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 17,
+          "port": 204,
+          "reachable_cells": [
+            17
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 19,
+          "port": 231,
+          "reachable_cells": [
+            19
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 20,
+          "port": 249,
+          "reachable_cells": [
+            20
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 24,
+          "port": 288,
+          "reachable_cells": [
+            24
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 26,
+          "port": 316,
+          "reachable_cells": [
+            26
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 31,
+          "port": 377,
+          "reachable_cells": [
+            31
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 34,
+          "port": 409,
+          "reachable_cells": [
+            34
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 35,
+          "port": 427,
+          "reachable_cells": [
+            35
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 39,
+          "port": 479,
+          "reachable_cells": [
+            39
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 42,
+          "port": 505,
+          "reachable_cells": [
+            42,
+            45
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 46,
+          "port": 552,
+          "reachable_cells": [
+            46
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 48,
+          "port": 581,
+          "reachable_cells": [
+            48
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 54,
+          "port": 648,
+          "reachable_cells": [
+            54
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 58,
+          "port": 704,
+          "reachable_cells": [
+            58
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 64,
+          "port": 770,
+          "reachable_cells": [
+            64
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 65,
+          "port": 783,
+          "reachable_cells": [
+            65
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 68,
+          "port": 822,
+          "reachable_cells": [
+            68
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 69,
+          "port": 832,
+          "reachable_cells": [
+            69
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 71,
+          "port": 859,
+          "reachable_cells": [
+            71
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 77,
+          "port": 931,
+          "reachable_cells": [
+            77
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 83,
+          "port": 1007,
+          "reachable_cells": [
+            83
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 85,
+          "port": 1021,
+          "reachable_cells": [
+            85
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 91,
+          "port": 1093,
+          "reachable_cells": [
+            91
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 97,
+          "port": 1164,
+          "reachable_cells": [
+            97
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 99,
+          "port": 1191,
+          "reachable_cells": [
+            99
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 104,
+          "port": 1259,
+          "reachable_cells": [
+            104
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 105,
+          "port": 1264,
+          "reachable_cells": [
+            105
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 116,
+          "port": 1402,
+          "reachable_cells": [
+            56,
+            59,
+            68,
+            116
+          ],
+          "farthest_separation": 3
+        },
+        {
+          "cell": 127,
+          "port": 1532,
+          "reachable_cells": [
+            127
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 128,
+          "port": 1536,
+          "reachable_cells": [
+            56,
+            128
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 129,
+          "port": 1553,
+          "reachable_cells": [
+            129
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 131,
+          "port": 1580,
+          "reachable_cells": [
+            131
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 135,
+          "port": 1622,
+          "reachable_cells": [
+            135
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 139,
+          "port": 1679,
+          "reachable_cells": [
+            139
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 143,
+          "port": 1724,
+          "reachable_cells": [
+            143
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 144,
+          "port": 1730,
+          "reachable_cells": [
+            144
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 151,
+          "port": 1819,
+          "reachable_cells": [
+            151
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 155,
+          "port": 1871,
+          "reachable_cells": [
+            155
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 161,
+          "port": 1932,
+          "reachable_cells": [
+            161
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 165,
+          "port": 1986,
+          "reachable_cells": [
+            165
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 167,
+          "port": 2014,
+          "reachable_cells": [
+            167
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 168,
+          "port": 2024,
+          "reachable_cells": [
+            168
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 173,
+          "port": 2081,
+          "reachable_cells": [
+            173
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 174,
+          "port": 2098,
+          "reachable_cells": [
+            174
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 177,
+          "port": 2129,
+          "reachable_cells": [
+            177
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 178,
+          "port": 2145,
+          "reachable_cells": [
+            178
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 181,
+          "port": 2183,
+          "reachable_cells": [
+            181
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 182,
+          "port": 2192,
+          "reachable_cells": [
+            182
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 185,
+          "port": 2229,
+          "reachable_cells": [
+            185
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 186,
+          "port": 2241,
+          "reachable_cells": [
+            186
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 188,
+          "port": 2262,
+          "reachable_cells": [
+            188
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 191,
+          "port": 2297,
+          "reachable_cells": [
+            191
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 193,
+          "port": 2318,
+          "reachable_cells": [
+            193
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 195,
+          "port": 2348,
+          "reachable_cells": [
+            195
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 199,
+          "port": 2390,
+          "reachable_cells": [
+            197,
+            199
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 200,
+          "port": 2404,
+          "reachable_cells": [
+            200
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 204,
+          "port": 2453,
+          "reachable_cells": [
+            204
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 205,
+          "port": 2465,
+          "reachable_cells": [
+            205
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 206,
+          "port": 2473,
+          "reachable_cells": [
+            194,
+            206
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 208,
+          "port": 2497,
+          "reachable_cells": [
+            208,
+            224,
+            226,
+            227
+          ],
+          "farthest_separation": 3
+        },
+        {
+          "cell": 213,
+          "port": 2566,
+          "reachable_cells": [
+            212,
+            213,
+            214,
+            215
+          ],
+          "farthest_separation": 2
+        },
+        {
+          "cell": 223,
+          "port": 2677,
+          "reachable_cells": [
+            223
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 226,
+          "port": 2719,
+          "reachable_cells": [
+            226
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 227,
+          "port": 2732,
+          "reachable_cells": [
+            227
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 229,
+          "port": 2751,
+          "reachable_cells": [
+            229
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 231,
+          "port": 2772,
+          "reachable_cells": [
+            231
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 234,
+          "port": 2819,
+          "reachable_cells": [
+            234
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 236,
+          "port": 2837,
+          "reachable_cells": [
+            236
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 244,
+          "port": 2929,
+          "reachable_cells": [
+            244
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 249,
+          "port": 2988,
+          "reachable_cells": [
+            249,
+            251
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 250,
+          "port": 3010,
+          "reachable_cells": [
+            250,
+            253
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 252,
+          "port": 3031,
+          "reachable_cells": [
+            252
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 253,
+          "port": 3047,
+          "reachable_cells": [
+            253
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 255,
+          "port": 3070,
+          "reachable_cells": [
+            255
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 258,
+          "port": 3107,
+          "reachable_cells": [
+            258
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 259,
+          "port": 3108,
+          "reachable_cells": [
+            259
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 265,
+          "port": 3187,
+          "reachable_cells": [
+            265
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 266,
+          "port": 3203,
+          "reachable_cells": [
+            266
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 273,
+          "port": 3276,
+          "reachable_cells": [
+            273
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 280,
+          "port": 3364,
+          "reachable_cells": [
+            280
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 284,
+          "port": 3414,
+          "reachable_cells": [
+            284
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 286,
+          "port": 3432,
+          "reachable_cells": [
+            286
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 287,
+          "port": 3445,
+          "reachable_cells": [
+            287
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 288,
+          "port": 3463,
+          "reachable_cells": [
+            288
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 289,
+          "port": 3471,
+          "reachable_cells": [
+            289
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 290,
+          "port": 3486,
+          "reachable_cells": [
+            290
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 294,
+          "port": 3536,
+          "reachable_cells": [
+            218,
+            288,
+            289,
+            290,
+            291,
+            294,
+            300,
+            302,
+            303
+          ],
+          "farthest_separation": 4
+        },
+        {
+          "cell": 298,
+          "port": 3586,
+          "reachable_cells": [
+            298
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 300,
+          "port": 3607,
+          "reachable_cells": [
+            300
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 305,
+          "port": 3669,
+          "reachable_cells": [
+            305
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 317,
+          "port": 3806,
+          "reachable_cells": [
+            309,
+            317
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 318,
+          "port": 3820,
+          "reachable_cells": [
+            318
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 319,
+          "port": 3830,
+          "reachable_cells": [
+            319
+          ],
+          "farthest_separation": 0
+        }
+      ],
+      "reached_at_least": {
+        "1": 13,
+        "2": 4,
+        "3": 3,
+        "4": 1,
+        "6": 0,
+        "8": 0,
+        "12": 0
+      },
+      "max_separation": 4,
+      "clocked_native_first_gateways": 13,
+      "held_first_gateways": 6,
+      "guided_range_on_these_gateways": [
+        {
+          "opportunities": [
+            2,
+            4
+          ],
+          "routes": 6,
+          "intersection": [
+            0.984000357,
+            0.942341598
+          ],
+          "lower_witness": {
+            "stations": [
+              42,
+              45
+            ],
+            "edge": 76,
+            "native_acceptance": [
+              0.995261837,
+              0.990743369
+            ],
+            "allowed_scale_ratio": [
+              0.984000357,
+              1.02555259
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              128,
+              56
+            ],
+            "edge": 97,
+            "native_acceptance": [
+              0.893950161,
+              0.971080728
+            ],
+            "allowed_scale_ratio": [
+              0.899268115,
+              0.942341598
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            8
+          ],
+          "routes": 6,
+          "intersection": [
+            2.12630477,
+            0.922315347
+          ],
+          "lower_witness": {
+            "stations": [
+              208,
+              224
+            ],
+            "edge": 342,
+            "native_acceptance": [
+              0.975849587,
+              0.438218057
+            ],
+            "allowed_scale_ratio": [
+              2.12630477,
+              2.33495329
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              128,
+              56
+            ],
+            "edge": 97,
+            "native_acceptance": [
+              0.893950161,
+              0.991731577
+            ],
+            "allowed_scale_ratio": [
+              0.880920044,
+              0.922315347
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            12
+          ],
+          "routes": 6,
+          "intersection": [
+            1.12863033,
+            0.969881667
+          ],
+          "lower_witness": {
+            "stations": [
+              199,
+              197
+            ],
+            "edge": 325,
+            "native_acceptance": [
+              0.973831579,
+              0.841797579
+            ],
+            "allowed_scale_ratio": [
+              1.12863033,
+              1.18586669
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              317,
+              309
+            ],
+            "edge": 468,
+            "native_acceptance": [
+              0.94054468,
+              0.991164628
+            ],
+            "allowed_scale_ratio": [
+              0.928406174,
+              0.969881667
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            16
+          ],
+          "routes": 6,
+          "intersection": [
+            1.50695776,
+            0.966912527
+          ],
+          "lower_witness": {
+            "stations": [
+              128,
+              56
+            ],
+            "edge": 97,
+            "native_acceptance": [
+              0.893950161,
+              0.571260512
+            ],
+            "allowed_scale_ratio": [
+              1.50695776,
+              1.62580566
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              317,
+              309
+            ],
+            "edge": 468,
+            "native_acceptance": [
+              0.94054468,
+              0.994146828
+            ],
+            "allowed_scale_ratio": [
+              0.925677178,
+              0.966912527
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            32
+          ],
+          "routes": 6,
+          "intersection": [
+            1.30832025,
+            0.921321169
+          ],
+          "lower_witness": {
+            "stations": [
+              199,
+              197
+            ],
+            "edge": 325,
+            "native_acceptance": [
+              0.973831579,
+              0.723380014
+            ],
+            "allowed_scale_ratio": [
+              1.30832025,
+              1.38551312
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              128,
+              56
+            ],
+            "edge": 97,
+            "native_acceptance": [
+              0.893950161,
+              0.992780153
+            ],
+            "allowed_scale_ratio": [
+              0.880008348,
+              0.921321169
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            64
+          ],
+          "routes": 5,
+          "intersection": [
+            0.980763944,
+            0.972075233
+          ],
+          "lower_witness": {
+            "stations": [
+              42,
+              45
+            ],
+            "edge": 76,
+            "native_acceptance": [
+              0.995261837,
+              0.994080029
+            ],
+            "allowed_scale_ratio": [
+              0.980763944,
+              1.02203962
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              128,
+              56
+            ],
+            "edge": 97,
+            "native_acceptance": [
+              0.893950161,
+              0.941989247
+            ],
+            "allowed_scale_ratio": [
+              0.926451564,
+              0.972075233
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            96
+          ],
+          "routes": 6,
+          "intersection": [
+            1.81780436,
+            0.918248183
+          ],
+          "lower_witness": {
+            "stations": [
+              317,
+              309
+            ],
+            "edge": 468,
+            "native_acceptance": [
+              0.94054468,
+              0.496236138
+            ],
+            "allowed_scale_ratio": [
+              1.81780436,
+              1.9778299
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              128,
+              56
+            ],
+            "edge": 97,
+            "native_acceptance": [
+              0.893950161,
+              0.996035635
+            ],
+            "allowed_scale_ratio": [
+              0.877189818,
+              0.918248183
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "family": "haar",
+      "source_report": [
+        {
+          "cell": 4,
+          "port": 48,
+          "reachable_cells": [
+            4
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 5,
+          "port": 62,
+          "reachable_cells": [
+            5
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 7,
+          "port": 93,
+          "reachable_cells": [
+            7
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 9,
+          "port": 117,
+          "reachable_cells": [
+            9
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 11,
+          "port": 142,
+          "reachable_cells": [
+            11
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 14,
+          "port": 168,
+          "reachable_cells": [
+            14
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 15,
+          "port": 182,
+          "reachable_cells": [
+            15
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 16,
+          "port": 193,
+          "reachable_cells": [
+            16
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 18,
+          "port": 227,
+          "reachable_cells": [
+            18
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 19,
+          "port": 239,
+          "reachable_cells": [
+            19
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 20,
+          "port": 246,
+          "reachable_cells": [
+            20
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 23,
+          "port": 279,
+          "reachable_cells": [
+            22,
+            23,
+            28
+          ],
+          "farthest_separation": 2
+        },
+        {
+          "cell": 24,
+          "port": 299,
+          "reachable_cells": [
+            24
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 30,
+          "port": 367,
+          "reachable_cells": [
+            30
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 35,
+          "port": 427,
+          "reachable_cells": [
+            35
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 36,
+          "port": 439,
+          "reachable_cells": [
+            36
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 41,
+          "port": 499,
+          "reachable_cells": [
+            41
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 44,
+          "port": 535,
+          "reachable_cells": [
+            44
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 55,
+          "port": 665,
+          "reachable_cells": [
+            55
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 59,
+          "port": 710,
+          "reachable_cells": [
+            58,
+            59
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 64,
+          "port": 768,
+          "reachable_cells": [
+            0,
+            3,
+            64
+          ],
+          "farthest_separation": 2
+        },
+        {
+          "cell": 66,
+          "port": 792,
+          "reachable_cells": [
+            1,
+            66
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 67,
+          "port": 808,
+          "reachable_cells": [
+            67
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 68,
+          "port": 825,
+          "reachable_cells": [
+            68
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 73,
+          "port": 886,
+          "reachable_cells": [
+            73
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 75,
+          "port": 900,
+          "reachable_cells": [
+            75
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 83,
+          "port": 1000,
+          "reachable_cells": [
+            83
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 85,
+          "port": 1023,
+          "reachable_cells": [
+            85
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 86,
+          "port": 1036,
+          "reachable_cells": [
+            86
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 90,
+          "port": 1087,
+          "reachable_cells": [
+            90
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 91,
+          "port": 1099,
+          "reachable_cells": [
+            91
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 92,
+          "port": 1109,
+          "reachable_cells": [
+            92
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 98,
+          "port": 1178,
+          "reachable_cells": [
+            98
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 99,
+          "port": 1193,
+          "reachable_cells": [
+            99
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 101,
+          "port": 1216,
+          "reachable_cells": [
+            101
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 103,
+          "port": 1236,
+          "reachable_cells": [
+            103
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 105,
+          "port": 1271,
+          "reachable_cells": [
+            105
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 106,
+          "port": 1274,
+          "reachable_cells": [
+            106
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 111,
+          "port": 1333,
+          "reachable_cells": [
+            111
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 112,
+          "port": 1344,
+          "reachable_cells": [
+            112
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 113,
+          "port": 1359,
+          "reachable_cells": [
+            113,
+            124
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 114,
+          "port": 1376,
+          "reachable_cells": [
+            114
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 116,
+          "port": 1392,
+          "reachable_cells": [
+            116
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 117,
+          "port": 1410,
+          "reachable_cells": [
+            117
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 121,
+          "port": 1459,
+          "reachable_cells": [
+            121
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 123,
+          "port": 1481,
+          "reachable_cells": [
+            123
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 128,
+          "port": 1541,
+          "reachable_cells": [
+            128
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 131,
+          "port": 1573,
+          "reachable_cells": [
+            131
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 133,
+          "port": 1598,
+          "reachable_cells": [
+            133
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 136,
+          "port": 1637,
+          "reachable_cells": [
+            136
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 141,
+          "port": 1698,
+          "reachable_cells": [
+            141
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 142,
+          "port": 1715,
+          "reachable_cells": [
+            142
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 146,
+          "port": 1757,
+          "reachable_cells": [
+            146
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 151,
+          "port": 1819,
+          "reachable_cells": [
+            151
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 152,
+          "port": 1825,
+          "reachable_cells": [
+            152
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 161,
+          "port": 1937,
+          "reachable_cells": [
+            161
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 169,
+          "port": 2035,
+          "reachable_cells": [
+            169
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 175,
+          "port": 2109,
+          "reachable_cells": [
+            175
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 176,
+          "port": 2112,
+          "reachable_cells": [
+            176
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 180,
+          "port": 2165,
+          "reachable_cells": [
+            180
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 181,
+          "port": 2174,
+          "reachable_cells": [
+            181
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 182,
+          "port": 2192,
+          "reachable_cells": [
+            182
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 187,
+          "port": 2246,
+          "reachable_cells": [
+            184,
+            187
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 188,
+          "port": 2262,
+          "reachable_cells": [
+            188
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 192,
+          "port": 2304,
+          "reachable_cells": [
+            192
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 194,
+          "port": 2339,
+          "reachable_cells": [
+            194
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 200,
+          "port": 2405,
+          "reachable_cells": [
+            200
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 201,
+          "port": 2412,
+          "reachable_cells": [
+            201
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 202,
+          "port": 2426,
+          "reachable_cells": [
+            200,
+            201,
+            202,
+            203,
+            214,
+            217,
+            220,
+            222,
+            223,
+            272,
+            273,
+            275,
+            284
+          ],
+          "farthest_separation": 7
+        },
+        {
+          "cell": 204,
+          "port": 2458,
+          "reachable_cells": [
+            204
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 208,
+          "port": 2502,
+          "reachable_cells": [
+            208
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 209,
+          "port": 2511,
+          "reachable_cells": [
+            209,
+            220
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 213,
+          "port": 2556,
+          "reachable_cells": [
+            213
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 217,
+          "port": 2614,
+          "reachable_cells": [
+            200,
+            201,
+            202,
+            203,
+            214,
+            217,
+            220,
+            222,
+            223,
+            272,
+            273,
+            275,
+            284
+          ],
+          "farthest_separation": 9
+        },
+        {
+          "cell": 221,
+          "port": 2661,
+          "reachable_cells": [
+            221
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 226,
+          "port": 2718,
+          "reachable_cells": [
+            226
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 231,
+          "port": 2781,
+          "reachable_cells": [
+            231
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 234,
+          "port": 2810,
+          "reachable_cells": [
+            234,
+            237,
+            239
+          ],
+          "farthest_separation": 2
+        },
+        {
+          "cell": 235,
+          "port": 2826,
+          "reachable_cells": [
+            235
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 237,
+          "port": 2844,
+          "reachable_cells": [
+            237
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 238,
+          "port": 2857,
+          "reachable_cells": [
+            232,
+            233,
+            235,
+            238,
+            304,
+            306,
+            307
+          ],
+          "farthest_separation": 6
+        },
+        {
+          "cell": 239,
+          "port": 2879,
+          "reachable_cells": [
+            239
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 240,
+          "port": 2880,
+          "reachable_cells": [
+            240,
+            243
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 241,
+          "port": 2896,
+          "reachable_cells": [
+            241
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 245,
+          "port": 2940,
+          "reachable_cells": [
+            245
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 249,
+          "port": 2989,
+          "reachable_cells": [
+            249,
+            254
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 252,
+          "port": 3027,
+          "reachable_cells": [
+            252
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 254,
+          "port": 3056,
+          "reachable_cells": [
+            254
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 257,
+          "port": 3084,
+          "reachable_cells": [
+            257,
+            268
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 258,
+          "port": 3098,
+          "reachable_cells": [
+            258
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 260,
+          "port": 3121,
+          "reachable_cells": [
+            104,
+            260
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 262,
+          "port": 3150,
+          "reachable_cells": [
+            262
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 264,
+          "port": 3170,
+          "reachable_cells": [
+            264
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 267,
+          "port": 3212,
+          "reachable_cells": [
+            267
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 268,
+          "port": 3221,
+          "reachable_cells": [
+            268
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 269,
+          "port": 3238,
+          "reachable_cells": [
+            266,
+            269
+          ],
+          "farthest_separation": 1
+        },
+        {
+          "cell": 272,
+          "port": 3274,
+          "reachable_cells": [
+            272
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 279,
+          "port": 3358,
+          "reachable_cells": [
+            279
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 287,
+          "port": 3444,
+          "reachable_cells": [
+            287
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 289,
+          "port": 3471,
+          "reachable_cells": [
+            289
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 294,
+          "port": 3529,
+          "reachable_cells": [
+            294
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 298,
+          "port": 3584,
+          "reachable_cells": [
+            298
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 302,
+          "port": 3632,
+          "reachable_cells": [
+            302
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 306,
+          "port": 3677,
+          "reachable_cells": [
+            306
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 315,
+          "port": 3781,
+          "reachable_cells": [
+            315
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 316,
+          "port": 3799,
+          "reachable_cells": [
+            316
+          ],
+          "farthest_separation": 0
+        },
+        {
+          "cell": 319,
+          "port": 3835,
+          "reachable_cells": [
+            319
+          ],
+          "farthest_separation": 0
+        }
+      ],
+      "reached_at_least": {
+        "1": 16,
+        "2": 6,
+        "3": 3,
+        "4": 3,
+        "6": 3,
+        "8": 1,
+        "12": 0
+      },
+      "max_separation": 9,
+      "clocked_native_first_gateways": 13,
+      "held_first_gateways": 7,
+      "guided_range_on_these_gateways": [
+        {
+          "opportunities": [
+            2,
+            4
+          ],
+          "routes": 7,
+          "intersection": [
+            1.01011595,
+            0.619414132
+          ],
+          "lower_witness": {
+            "stations": [
+              249,
+              254
+            ],
+            "edge": 402,
+            "native_acceptance": [
+              0.984640431,
+              0.953873772
+            ],
+            "allowed_scale_ratio": [
+              1.01011595,
+              1.0548934
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              59,
+              58
+            ],
+            "edge": 102,
+            "native_acceptance": [
+              0.578941938,
+              0.968432862
+            ],
+            "allowed_scale_ratio": [
+              0.576674574,
+              0.619414132
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            8
+          ],
+          "routes": 7,
+          "intersection": [
+            1.14412979,
+            0.60974523
+          ],
+          "lower_witness": {
+            "stations": [
+              187,
+              184
+            ],
+            "edge": 304,
+            "native_acceptance": [
+              0.994471066,
+              0.848521344
+            ],
+            "allowed_scale_ratio": [
+              1.14412979,
+              1.20066086
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              59,
+              58
+            ],
+            "edge": 102,
+            "native_acceptance": [
+              0.578941938,
+              0.98347244
+            ],
+            "allowed_scale_ratio": [
+              0.568035082,
+              0.60974523
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            12
+          ],
+          "routes": 7,
+          "intersection": [
+            1.32730302,
+            0.672454134
+          ],
+          "lower_witness": {
+            "stations": [
+              249,
+              254
+            ],
+            "edge": 402,
+            "native_acceptance": [
+              0.984640431,
+              0.721050646
+            ],
+            "allowed_scale_ratio": [
+              1.32730302,
+              1.40522948
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              59,
+              58
+            ],
+            "edge": 102,
+            "native_acceptance": [
+              0.578941938,
+              0.893624909
+            ],
+            "allowed_scale_ratio": [
+              0.623872276,
+              0.672454134
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            16
+          ],
+          "routes": 7,
+          "intersection": [
+            1.03597397,
+            0.603194571
+          ],
+          "lower_witness": {
+            "stations": [
+              234,
+              237
+            ],
+            "edge": 385,
+            "native_acceptance": [
+              0.972724602,
+              0.917821389
+            ],
+            "allowed_scale_ratio": [
+              1.03597397,
+              1.08424392
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              59,
+              58
+            ],
+            "edge": 102,
+            "native_acceptance": [
+              0.578941938,
+              0.993935704
+            ],
+            "allowed_scale_ratio": [
+              0.562175578,
+              0.603194571
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            32
+          ],
+          "routes": 7,
+          "intersection": [
+            1.03055706,
+            0.604551853
+          ],
+          "lower_witness": {
+            "stations": [
+              209,
+              220
+            ],
+            "edge": 345,
+            "native_acceptance": [
+              0.925050471,
+              0.875557855
+            ],
+            "allowed_scale_ratio": [
+              1.03055706,
+              1.08318484
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              59,
+              58
+            ],
+            "edge": 102,
+            "native_acceptance": [
+              0.578941938,
+              0.991749115
+            ],
+            "allowed_scale_ratio": [
+              0.563390071,
+              0.604551853
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            64
+          ],
+          "routes": 6,
+          "intersection": [
+            0.997584886,
+            0.61548694
+          ],
+          "lower_witness": {
+            "stations": [
+              187,
+              184
+            ],
+            "edge": 304,
+            "native_acceptance": [
+              0.994471066,
+              0.976165518
+            ],
+            "allowed_scale_ratio": [
+              0.997584886,
+              1.04037767
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              59,
+              58
+            ],
+            "edge": 102,
+            "native_acceptance": [
+              0.578941938,
+              0.974484462
+            ],
+            "allowed_scale_ratio": [
+              0.573166824,
+              0.61548694
+            ]
+          }
+        },
+        {
+          "opportunities": [
+            2,
+            96
+          ],
+          "routes": 7,
+          "intersection": [
+            1.82401613,
+            0.616434953
+          ],
+          "lower_witness": {
+            "stations": [
+              187,
+              184
+            ],
+            "edge": 304,
+            "native_acceptance": [
+              0.994471066,
+              0.524638619
+            ],
+            "allowed_scale_ratio": [
+              1.82401613,
+              1.97125741
+            ]
+          },
+          "upper_witness": {
+            "stations": [
+              59,
+              58
+            ],
+            "edge": 102,
+            "native_acceptance": [
+              0.578941938,
+              0.973016564
+            ],
+            "allowed_scale_ratio": [
+              0.574013751,
+              0.616434953
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "mv.openwave.release.review.v1",
+  "date": "2026-11-29",
+  "timezone": "Asia/Bangkok",
+  "scientific_reviewer": "Independent Codex reviewer of OW-04; producer of OW-30 only",
+  "integrator": "Codex",
+  "proposal": "Mamenas–Visser replaces Interval Echo, as selected by the owner",
+  "source_commit": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "historical_row": "OW-04",
+  "criterion": "particle stability in free evolution",
+  "local_assessment": "demonstrated on the one-cell shared-history instrument",
+  "award_verdict": "HOLD",
+  "blocking_items": {
+    "A6": "OPEN; historical independence of the product completion is unresolved",
+    "C7": "OPEN; depends on A6",
+    "D3/G1": "FAIL on the historical flight; advance pushed and upstream registration absent",
+    "D6": "OPEN; the replacement introduces an outcome-deciding choice whose original provenance remains unresolved"
+  },
+  "prospective_packet": "Locally verified pin nomination and new protocol registration; held streams unopened",
+  "owner": {
+    "nomination_selected": true,
+    "authorize_push_or_pr": false
+  },
+  "upstream_pr": null,
+  "signed_material": {
+    "row_04/SOURCE.sha256": "8d0b05591cdd169370c63960abcf21c4970e1db47702a456f2bae117dde44263",
+    "row_04/INDEPENDENT_REVIEW.md": "ee6542491defd68ae492e678737490aada82005f6d5fb8e1d1a8932f120be845",
+    "row_04/CHECKLIST.md": "8a7f5e8a9563e9d40251acc882538802a9a3e187e0f5357dcefe71bae1d8388c",
+    "row_04/HISTORY_DESIGN_REVIEW.md": "db2362ad8befb4546001075466f91e28b72cab619112bf27512148c48f9fd2f6",
+    "PATCH_REVIEW.md": "ec4b61de2750e6ba5831811784f9a785f995c8c9ef5cfccc0ee6b247db701887",
+    "OUTGOING_REVIEW.md": "af75ef0244fbbba8d32677ced331c65466054ac975134877524cd0e75a2f9ab8",
+    "upstream.patch": "2110d39a2b1c54d9ce50c4dbb1f4a50dbc87401bf606d2f7223de530b4ea11aa",
+    "PR_BODY.md": "748b841a63d93d80e804ae8627844f3b3325be617b0804cebfdc91f89db2904c"
+  },
+  "additional_rows": {
+    "OW-09": "partial",
+    "OW-22": "open",
+    "OW-30": "partial"
+  },
+  "local_openwave_counts": {
+    "demonstrated": 1,
+    "partial": 15,
+    "open": 15
+  },
+  "completed_patch_criteria": [
+    "PATCH-01",
+    "PATCH-02",
+    "PATCH-03",
+    "PATCH-04"
+  ]
+}

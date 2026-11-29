@@ -1,0 +1,59 @@
+--- observed.cpp
++++ herald.cpp
+@@ -113,6 +113,7 @@
+ };
+ struct Records {
+   Readout observed;
++  uint16_t herald = 65535;
+   uint16_t source_pair = 65535, precursor_minus = 65535;
+   std::array<std::vector<uint16_t>, 8> cells;
+ };
+@@ -179,6 +180,24 @@
+           touched[port] = pairs[code][k] != 1;
+         }
+       }
++      // Both native references already live at distinct neighboring collar ports.
++      // Failure ends this preparation before the private release.
++      Random local{j.seed + 0xd1342543de82ef95ULL * (number + 1) +
++                   0x94a7b2acfe31d453ULL};
++      for (int k = 0; k < 40; ++k) {
++        const bool second = k >= 20;
++        const int a = address + (second ? 4 : 0);
++        const int b = address + (second ? 5 : 1);
++        const double p = minus_prob(v[a], v[b], complex);
++        if (local.unit() < p) {
++          const int kind = (a % 12) * 12 + (b % 12);
++          rotate(v[a], m.turn[kind][8][sector[a]], complex);
++          rotate(v[b], m.turn[kind][8][sector[b]], complex);
++          rec.herald = k;
++          return rec;
++        }
++      }
++      rec.herald = 40;
+       if (m.probe_cell >= 0) {
+         if (j.env != 5 || j.mode < 4 || m.probe_cell == j.source)
+           throw std::runtime_error("separate probe requires a distinct collar in the calibrated host");
+@@ -261,6 +280,12 @@
+                  setting("MV_WATCH_PORT"), bool(setting("MV_WATCH_IDENTITY"))};
+   Input m;
+   load(m, argv[1]);
++  if (std::getenv("MV_HERALD_CALIBRATION")) {
++    std::cout.precision(17);
++    for (int line = 0; line < 3; ++line)
++      std::cout << minus_prob(m.eigen[1], m.eigen[line], true) << "\n";
++    return 0;
++  }
+   if (argc >= 7) {
+     m.shots = std::stoi(argv[5]);
+     m.incumbent = 12 * std::stoi(argv[6]);
+@@ -300,6 +325,10 @@
+       for (const auto &a : r.cells)
+         f.write(reinterpret_cast<const char *>(a.data()), a.size() * 2);
+     }
++    std::ofstream heralds(std::string(argv[3]) + "/" + j.tag + ".herald", std::ios::binary);
++    for (const auto &r : data)
++      heralds.write(reinterpret_cast<const char *>(&r.herald), 2);
++    if (!heralds) throw std::runtime_error("cannot save local herald words");
+     std::ofstream watches(std::string(argv[3]) + "/" + j.tag + ".watch", std::ios::binary);
+     std::ofstream signs(std::string(argv[3]) + "/" + j.tag + ".signs", std::ios::binary);
+     for (const auto &r : data) {

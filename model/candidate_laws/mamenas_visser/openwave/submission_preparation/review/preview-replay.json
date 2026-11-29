@@ -1,0 +1,46 @@
+{
+  "base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "governing_source_digests_verified": 13,
+  "patches": {
+    "01-task.patch": {
+      "sha256": "f171e43cb17a34621a03b07e4df122b4a0561f0063cb7cba740f4fb29c8d113a",
+      "result_tree": "dfcfce539acadaa7cc1fd696f03c2b605d4306cc"
+    },
+    "02-reproductions.patch": {
+      "sha256": "342618643a0ff2f844a184b44a94f2de1ce2f916bfc568eccd0f50a8c2a6decc",
+      "result_tree": "a7219033e11ed4ba3c009a69d644b05c5290186a"
+    }
+  },
+  "changed_paths_in_two_diffs": 28,
+  "official_matrix_byte_identical": true,
+  "verified_material_per_row": {
+    "19": [
+      "headline.py",
+      "RECEIPT.json",
+      "inputs-sparc.json.gz",
+      "inputs.json"
+    ],
+    "26": [
+      "headline.py",
+      "RECEIPT.json",
+      "inputs.json"
+    ],
+    "27": [
+      "headline.py",
+      "RECEIPT.json",
+      "inputs.json"
+    ],
+    "28": [
+      "headline.py",
+      "RECEIPT.json",
+      "inputs-desi.txt.gz",
+      "inputs.json"
+    ]
+  },
+  "official_cell_prose_words": {
+    "19": 60,
+    "26": 47,
+    "27": 51,
+    "28": 59
+  }
+}

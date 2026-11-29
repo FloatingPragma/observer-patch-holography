@@ -1,0 +1,484 @@
+{
+  "schema": "oph.mv.decay_product_dictionary.v1",
+  "inputs": {
+    "source_counts": {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/results.json",
+      "sha256": "dee56db9e95ecfb2b23334a6a4614dc277a67e2fe9f804ee8161db4d3eba3ce1"
+    },
+    "source_detector": {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/detector.py",
+      "sha256": "cceefd4dfb8f08bf60cbd36a4e82ac3b2cf33d1f1110dd329c3001058652b608"
+    },
+    "source_builder": {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/__main__.py",
+      "sha256": "3ddad14de79dbf6df4685b56c6057534294a9873d2a0c8de7dbb22ac5faace8a"
+    },
+    "protocol": {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/PROTOCOL.md",
+      "sha256": "10b92b2fb1760eb0d47378c6e6168376b596fd42f790b56fc33213ee4f7ec5c0"
+    },
+    "analysis": {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/__main__.py",
+      "sha256": "dcedd7ce3c182af169e7ae05a621f4aa174bec50e11005f3284608daa796807f"
+    }
+  },
+  "execution": "Recomputed finite passive matrices from the enrolled source words; analyzed archived simulated draws; no fresh laboratory acquisition.",
+  "summary": {
+    "L12": {
+      "mode": 259,
+      "emitted_energy": 0.040164480355,
+      "energy_over_parent_line": 0.995191754631,
+      "inclusive_emission_at_192": [
+        212430,
+        212323
+      ]
+    },
+    "L13": {
+      "mode": 259,
+      "emitted_energy": 0.040189943174,
+      "energy_over_parent_line": 0.99522650021,
+      "inclusive_emission_at_192": [
+        212738,
+        212360
+      ]
+    }
+  },
+  "charts": {
+    "L12": {
+      "parent_tag": 2,
+      "daughter_tag": 1,
+      "reachable_channels": [
+        [
+          1,
+          259
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "mode": 259,
+      "computed_energy": 0.040164480355,
+      "energy_over_middle_rest_line": 0.995191754631,
+      "labs": [
+        {
+          "neutral_clock_interval": [
+            0.0400923173,
+            0.0402158607
+          ],
+          "charged_difference_interval": [
+            0.0401640277,
+            0.04016493582
+          ],
+          "conserving_energy_interval": [
+            0.0401640277,
+            0.04016493582
+          ],
+          "stops": {
+            "96": {
+              "all_starts": 1048576,
+              "accepted_emission": 57477,
+              "refused_after_emission": 2,
+              "inclusive_emission": 57479,
+              "inclusive_probability_interval_99": [
+                0.053774569986,
+                0.055870787355
+              ],
+              "accepted_probability_interval_99": [
+                0.053772679834,
+                0.055868862865
+              ],
+              "inclusive_mode_counts": {
+                "vacuum": 991097,
+                "emitted": 57479
+              },
+              "computed_inclusive_emission_probability": 0.054724676881
+            },
+            "192": {
+              "all_starts": 1048576,
+              "accepted_emission": 212400,
+              "refused_after_emission": 30,
+              "inclusive_emission": 212430,
+              "inclusive_probability_interval_99": [
+                0.200742983814,
+                0.204443678615
+              ],
+              "accepted_probability_interval_99": [
+                0.200714471441,
+                0.204414971356
+              ],
+              "inclusive_mode_counts": {
+                "vacuum": 836146,
+                "emitted": 212430
+              },
+              "computed_inclusive_emission_probability": 0.202484468167
+            }
+          },
+          "conditional_single_product_rest_mass_upper_c1": 0.04016493582
+        },
+        {
+          "neutral_clock_interval": [
+            0.04009935029,
+            0.04022289355
+          ],
+          "charged_difference_interval": [
+            0.04016409997,
+            0.04016500809
+          ],
+          "conserving_energy_interval": [
+            0.04016409997,
+            0.04016500809
+          ],
+          "stops": {
+            "96": {
+              "all_starts": 1048576,
+              "accepted_emission": 57361,
+              "refused_after_emission": 3,
+              "inclusive_emission": 57364,
+              "inclusive_probability_interval_99": [
+                0.053665886826,
+                0.0557601286
+              ],
+              "accepted_probability_interval_99": [
+                0.053663051629,
+                0.055757241834
+              ],
+              "inclusive_mode_counts": {
+                "vacuum": 991212,
+                "emitted": 57364
+              },
+              "computed_inclusive_emission_probability": 0.054724676881
+            },
+            "192": {
+              "all_starts": 1048576,
+              "accepted_emission": 212300,
+              "refused_after_emission": 23,
+              "inclusive_emission": 212323,
+              "inclusive_probability_interval_99": [
+                0.20064128975,
+                0.204341289325
+              ],
+              "accepted_probability_interval_99": [
+                0.200619430302,
+                0.204319280388
+              ],
+              "inclusive_mode_counts": {
+                "vacuum": 836253,
+                "emitted": 212323
+              },
+              "computed_inclusive_emission_probability": 0.202484468167
+            }
+          },
+          "conditional_single_product_rest_mass_upper_c1": 0.04016500809
+        }
+      ],
+      "kinematic_countermodels": {
+        "one_heavy_neutral": [
+          [
+            0.040164480355,
+            0,
+            0.040164480355,
+            0
+          ]
+        ],
+        "two_massless_neutrals": [
+          [
+            0.020082240177,
+            0.020082240177,
+            0,
+            0
+          ],
+          [
+            0.020082240177,
+            -0.020082240177,
+            0,
+            0
+          ]
+        ],
+        "two_massive_neutrals": [
+          [
+            0.020082240177,
+            0.017391730158,
+            0.010041120089,
+            0
+          ],
+          [
+            0.020082240177,
+            -0.017391730158,
+            0.010041120089,
+            0
+          ]
+        ],
+        "charged_conjugate_pair": [
+          [
+            0.020082240177,
+            0.017391730158,
+            0.010041120089,
+            1
+          ],
+          [
+            0.020082240177,
+            -0.017391730158,
+            0.010041120089,
+            -1
+          ]
+        ]
+      },
+      "total_records": {
+        "one_heavy_neutral": {
+          "energy": 0.040164480355,
+          "momentum": 0.0,
+          "electric_charge": 0.0,
+          "multiplicity": 1,
+          "max_individual_mass": 0.040164480355,
+          "on_shell_residual": 0.0
+        },
+        "two_massless_neutrals": {
+          "energy": 0.040164480355,
+          "momentum": 0.0,
+          "electric_charge": 0.0,
+          "multiplicity": 2,
+          "max_individual_mass": 0.0,
+          "on_shell_residual": 0.0
+        },
+        "two_massive_neutrals": {
+          "energy": 0.040164480355,
+          "momentum": 0.0,
+          "electric_charge": 0.0,
+          "multiplicity": 2,
+          "max_individual_mass": 0.010041120089,
+          "on_shell_residual": 0.0
+        },
+        "charged_conjugate_pair": {
+          "energy": 0.040164480355,
+          "momentum": 0.0,
+          "electric_charge": 0.0,
+          "multiplicity": 2,
+          "max_individual_mass": 0.010041120089,
+          "on_shell_residual": 0.0
+        }
+      }
+    },
+    "L13": {
+      "parent_tag": 2,
+      "daughter_tag": 1,
+      "reachable_channels": [
+        [
+          1,
+          259
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "mode": 259,
+      "computed_energy": 0.040189943174,
+      "energy_over_middle_rest_line": 0.99522650021,
+      "labs": [
+        {
+          "neutral_clock_interval": [
+            0.04012600353,
+            0.04024955077
+          ],
+          "charged_difference_interval": [
+            0.04018953481,
+            0.04019044294
+          ],
+          "conserving_energy_interval": [
+            0.04018953481,
+            0.04019044294
+          ],
+          "stops": {
+            "96": {
+              "all_starts": 1048576,
+              "accepted_emission": 57394,
+              "refused_after_emission": 3,
+              "inclusive_emission": 57397,
+              "inclusive_probability_interval_99": [
+                0.053697074047,
+                0.055791882972
+              ],
+              "accepted_probability_interval_99": [
+                0.053694238841,
+                0.055788996215
+              ],
+              "inclusive_mode_counts": {
+                "vacuum": 991179,
+                "emitted": 57397
+              },
+              "computed_inclusive_emission_probability": 0.054724058115
+            },
+            "192": {
+              "all_starts": 1048576,
+              "accepted_emission": 212710,
+              "refused_after_emission": 28,
+              "inclusive_emission": 212738,
+              "inclusive_probability_interval_99": [
+                0.201035711684,
+                0.204738405637
+              ],
+              "accepted_probability_interval_99": [
+                0.201009099996,
+                0.204711612334
+              ],
+              "inclusive_mode_counts": {
+                "vacuum": 835838,
+                "emitted": 212738
+              },
+              "computed_inclusive_emission_probability": 0.202479901625
+            }
+          },
+          "conditional_single_product_rest_mass_upper_c1": 0.04019044294
+        },
+        {
+          "neutral_clock_interval": [
+            0.04013164778,
+            0.04025519026
+          ],
+          "charged_difference_interval": [
+            0.04018948486,
+            0.04019039299
+          ],
+          "conserving_energy_interval": [
+            0.04018948486,
+            0.04019039299
+          ],
+          "stops": {
+            "96": {
+              "all_starts": 1048576,
+              "accepted_emission": 57578,
+              "refused_after_emission": 6,
+              "inclusive_emission": 57584,
+              "inclusive_probability_interval_99": [
+                0.053873803462,
+                0.055971822585
+              ],
+              "accepted_probability_interval_99": [
+                0.053868132951,
+                0.05596604917
+              ],
+              "inclusive_mode_counts": {
+                "vacuum": 990992,
+                "emitted": 57584
+              },
+              "computed_inclusive_emission_probability": 0.054724058115
+            },
+            "192": {
+              "all_starts": 1048576,
+              "accepted_emission": 212316,
+              "refused_after_emission": 44,
+              "inclusive_emission": 212360,
+              "inclusive_probability_interval_99": [
+                0.200676454966,
+                0.204376694988
+              ],
+              "accepted_probability_interval_99": [
+                0.200634636873,
+                0.204334590954
+              ],
+              "inclusive_mode_counts": {
+                "vacuum": 836216,
+                "emitted": 212360
+              },
+              "computed_inclusive_emission_probability": 0.202479901625
+            }
+          },
+          "conditional_single_product_rest_mass_upper_c1": 0.04019039299
+        }
+      ],
+      "kinematic_countermodels": {
+        "one_heavy_neutral": [
+          [
+            0.040189943174,
+            0,
+            0.040189943174,
+            0
+          ]
+        ],
+        "two_massless_neutrals": [
+          [
+            0.020094971587,
+            0.020094971587,
+            0,
+            0
+          ],
+          [
+            0.020094971587,
+            -0.020094971587,
+            0,
+            0
+          ]
+        ],
+        "two_massive_neutrals": [
+          [
+            0.020094971587,
+            0.017402755883,
+            0.010047485794,
+            0
+          ],
+          [
+            0.020094971587,
+            -0.017402755883,
+            0.010047485794,
+            0
+          ]
+        ],
+        "charged_conjugate_pair": [
+          [
+            0.020094971587,
+            0.017402755883,
+            0.010047485794,
+            1
+          ],
+          [
+            0.020094971587,
+            -0.017402755883,
+            0.010047485794,
+            -1
+          ]
+        ]
+      },
+      "total_records": {
+        "one_heavy_neutral": {
+          "energy": 0.040189943174,
+          "momentum": 0.0,
+          "electric_charge": 0.0,
+          "multiplicity": 1,
+          "max_individual_mass": 0.040189943174,
+          "on_shell_residual": 0.0
+        },
+        "two_massless_neutrals": {
+          "energy": 0.040189943174,
+          "momentum": 0.0,
+          "electric_charge": 0.0,
+          "multiplicity": 2,
+          "max_individual_mass": 0.0,
+          "on_shell_residual": 0.0
+        },
+        "two_massive_neutrals": {
+          "energy": 0.040189943174,
+          "momentum": 0.0,
+          "electric_charge": 0.0,
+          "multiplicity": 2,
+          "max_individual_mass": 0.010047485794,
+          "on_shell_residual": 0.0
+        },
+        "charged_conjugate_pair": {
+          "energy": 0.040189943174,
+          "momentum": 0.0,
+          "electric_charge": 0.0,
+          "multiplicity": 2,
+          "max_individual_mass": 0.010047485794,
+          "on_shell_residual": 0.0
+        }
+      }
+    }
+  },
+  "unmeasured": [
+    "individual emitted electric charge",
+    "individual emitted momentum or dispersion",
+    "particle multiplicity"
+  ],
+  "conclusion": "The same-source emission and positive energy premises hold on the supplied conserving apparatus. Its aggregate records admit light, heavy and charged-pair products. A same-product current or mass theorem needs an additional measured antecedent."
+}

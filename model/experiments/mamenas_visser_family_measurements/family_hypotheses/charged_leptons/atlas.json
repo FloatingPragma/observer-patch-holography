@@ -1,0 +1,19 @@
+{
+  "family": "Charged leptons",
+  "targets": [
+    "e",
+    "mu",
+    "tau"
+  ],
+  "question": "What pays for the lowest charged tag to make a heavier daughter?",
+  "alternatives": [
+    "A cold vertex conserving charged plus neutral energy forbids uphill emission at every exposure while allowing resonant downhill decay.",
+    "A switched interaction can use external work to make a heavier charged daughter and a positive-energy pair. Smoothing the switch can suppress the event.",
+    "A prepared incoming neutral pair can pay for a heavier charged tag while the battery keeps its energy."
+  ],
+  "readout": "Two stations ordered the same three charge-spin preparations by host-referenced frequency, read the final charged tag and neutral pair, and measured a calibrated battery pointer on those events. The same-source controls included an inert pointer, two pulse shapes, a cold conserving bath and resonant absorption.",
+  "result": "At level 13 and time 192 the lowest tag emitted upward on 4.535% / 4.505% of rectangular launches, with signed work pointers +0.297 / +0.296. Smooth switching reduced these rates to 0.437% / 0.446%. The cold conserving arm gave zero upward events per 1,048,576 launches at both stations, with each of the three downhill branches at 17.95–20.29%. A prepared pair raised the light tag to the middle tag on 20.23% / 20.19% of launches, consistent with zero battery work.",
+  "implication": "On a cold bath with a vertex that commutes with charged plus neutral energy, the measured lowest tag cannot decay to either higher tag. The zero is exact for this finite instrument. A heavier charged daughter can be distinguished from an unpowered decay by recording the neutral input and work on the same trial.",
+  "scope": "The archived level-13 and held level-12 populations set the coherent selector. The native turn is real. The charged spinor, coherent tag comparison, neutral vertex, battery and matched beat modes are supplied. Direct native service gives the same frequency on all three tags.",
+  "remaining": "Measure this charged energy balance and the daughter current on a freely propagating sphere source to attach the passive selection rule and a lifetime to an electron, muon or tau."
+}

@@ -1,0 +1,84 @@
+{
+  "compiler": "Lean 4.29.1",
+  "command": "lake env lean -j1 FILE",
+  "working_directory": "RER/Lean",
+  "compiled_five_modules": {
+    "row19_overlap/tagged_volume/TaggedVolume.lean": {
+      "source_sha256": "e5ffa5e1be9ed9b4870d8f50ee18682c4def7f124ce679139c2866ade72f71f8",
+      "declarations": [
+        "source_sign_recovers",
+        "source_purity_recovers",
+        "sign_forgotten",
+        "unitary_purity",
+        "differential_work",
+        "site_rates",
+        "hotter_link",
+        "negative_paid_response",
+        "closed_itinerary",
+        "euclidean_fork"
+      ],
+      "exit_code": 0
+    },
+    "row19_overlap/paid_shells/PaidShells.lean": {
+      "source_sha256": "420c55b35593c5cf06ede099efd79f3c94dbf920b22e07d2ff8bdc7b7ce993df",
+      "declarations": [
+        "spherical_excess_nonpositive",
+        "cold_speed_ceiling",
+        "positive_observation_excludes",
+        "root_speed_ceiling",
+        "positive_stack_ceiling",
+        "cold_sink_sign",
+        "closed_static_profile"
+      ],
+      "exit_code": 0
+    },
+    "row26_stationarity/physical_boundary/Boundary.lean": {
+      "source_sha256": "403bb4859145e13484d1179f028253365e71a2f68e5b372b43b7e14736a7a1e3",
+      "declarations": [
+        "booked_cross_block",
+        "fixed_triplet",
+        "marginal_unseen_tag",
+        "adaptive_indistinguishability",
+        "finite_area_floor",
+        "fixed_area_source",
+        "hidden_pair_entropy"
+      ],
+      "exit_code": 0
+    },
+    "row27_metric/common_rulers/CommonClock.lean": {
+      "source_sha256": "c1f5de03471944242e87777fd5c40af5d3ce9f6e3b81728c57a2576695fc7789",
+      "declarations": [
+        "marginal_A",
+        "marginal_B",
+        "joint_interaction",
+        "Hamiltonian_fixed",
+        "random_time_keeps_energy",
+        "inverse_excludes_fixed",
+        "positive_gap_survives",
+        "commuting_click_order",
+        "disjoint_clock_responses",
+        "corrected_frame",
+        "all_detectors_frame_time_freedom",
+        "golden_clock_ratio",
+        "golden_clock_rates_incommensurate",
+        "fringe_tail"
+      ],
+      "exit_code": 0
+    },
+    "row28_level/distributed_records/Distributed.lean": {
+      "source_sha256": "3b041ea056fea248df0f4060990b7c8afcd4742c11a1ee1807d3643b2ed3c766",
+      "declarations": [
+        "integrated_eq",
+        "closed_consistency",
+        "odd_receipt_excludes_one_tag",
+        "all_cylinders_positive",
+        "finite_word_has_positive_overlap",
+        "fresh_mark_calibration",
+        "common_factor_lower",
+        "binary_mark_common_probability",
+        "ruler_rescaling"
+      ],
+      "exit_code": 0
+    }
+  }
+}

@@ -269,25 +269,6 @@
               "evidence": [
                 "model/experiments/cage/PROOF.md"
               ]
-            },
-            "n4_register": {
-              "status": "partial",
-              "demonstrated_measurement": {
-                "label": "One-anchor test of opposite material signs and separated internal transitions",
-                "source": "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
-                "kind": "mixed"
-              },
-              "note": "Sector commitments locate an excitation drawn from a broad one-mark preparation. Using the shared clock, two distant copies of its smaller triplet transition give exactly twice its phase. With that gap set to 511 keV the opposite material sign's corresponding gap gives 1,337.815 keV, outside the equal-mass test. The single-seam gap ratio is fixed at (3+√5)/2 for every positive common setting. These are internal transition measurements. Every finite history of the sharp instrument is invariant under independent phases on its sector outcomes. A formation or inertia measurement on the same excitation is open.",
-              "evidence": [
-                "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_02/DESIGN.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_02/METHOD.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_02/results.json",
-                "model/candidate_laws/mamenas_visser/openwave/row_02/__main__.py",
-                "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py",
-                "model/candidate_laws/mamenas_visser/openwave/row_02/spectroscopy.py",
-                "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean"
-              ]
             }
           }
         },
@@ -413,29 +394,6 @@
                 "model/experiments/cage/results.json",
                 "model/experiments/cage/PROOF.md"
               ]
-            },
-            "n4_register": {
-              "status": "partial",
-              "demonstrated_measurement": {
-                "label": "Directed internal turns on repeated contact and a test of their frequency against host material",
-                "source": "model/candidate_laws/mamenas_visser/openwave/row_03/README.md",
-                "kind": "mixed"
-              },
-              "note": "Two simulated observers recover a directed spin rotation on a repeated seam using local completion records. A prepared polarization gives a terminal oscillation without an in-flight drive other than the seam services. On an unpolarized defect a retained spin reference or a launch reading reveals the rotation through correlations. Changing the opposite-sector material doubles the measured mismatch cost and changes the ideal turn from 0.171234 to 0.258881 radians per completion, a ratio of 4/√7. Independently drawing the incident seam at each visit suppresses the persistent polarization signal of a fixed analyzer on a same-sector host. The relationship of an internal frequency to the same defect's independently measured rest energy is open.",
-              "evidence": [
-                "model/candidate_laws/mamenas_visser/openwave/row_03/README.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/DESIGN.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/METHOD.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/MaterialClock.lean",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/records.json",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/measure.py",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/POLARIZED_RELEASE.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/polarized.py",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/polarized.json",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/README.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/results.json",
-                "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/enclosure.py"
-              ]
             }
           }
         },
@@ -466,27 +424,6 @@
                 "model/candidate_laws/private_record_walk/results.json",
                 "model/candidate_laws/private_record_walk/probe.py",
                 "model/candidate_laws/private_record_walk/release.py"
-              ]
-            },
-            "n4_register": {
-              "status": "partial",
-              "demonstrated_measurement": {
-                "label": "Discovery and all-time return of a sharp mark on uniformly prepared ports",
-                "source": "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
-                "kind": "mixed"
-              },
-              "note": "All twelve ports receive the same independent preparation. Exactly 12 of 4,096 equally probable completed sector records contain one sector-one mark, and its discovery address repeats at every free exposure. The quarter-swap control returns it there with probability 0.276382 after 37 bookings. At fixed bookings, a frozen classical word reproduces every sector-only history. When service outcomes are unread, phase and purity readers can instead locate the last coherent port. It occurs on 94.493678% of random booking histories and lasts six more bookings on average. All 66 preplaced pairs also keep both addresses. At 37 bookings their quarter-swap control has original-pair probability 0.12224 and adjacency probability 0.51609 on the adjacent launch. Adjacent defects save four thirds of a squared-contrast unit relative to two singles. Prepared entangled pairs retain a joint SWAP witness even when separated on common bookings. The record establishes neither a binding energy nor independent selection of the decisive no-transfer rule for the full row.",
-              "evidence": [
-                "model/candidate_laws/mamenas_visser/openwave/row_04/README.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/results.json",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/DESIGN.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/__main__.py",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/DESIGN.md",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/records.json",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/__main__.py",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/coverage.py",
-                "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean"
               ]
             },
             "interval_echo": {
@@ -3694,5 +3631,8 @@
         }
       ]
     }
-  ]
+  ],
+  "candidate_results": {
+    "n4_register": "model/candidate_laws/mamenas_visser/openwave/assessments.json"
+  }
 }

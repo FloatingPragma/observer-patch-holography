@@ -1,0 +1,54 @@
+# Correction to the electric far-field analysis
+
+**The directed time from a receiver back to the emitter predicts the original electric clock readings on all three larger boards without fitting a voltage.** Both detector types in both simulated laboratories agree on all 113 federation shells. Centering receiver shells on the actual source also corrects an error on the single cell. The inverse of a mean round-trip time still misses all three larger-board far measurements. OW-20 remains locally **Partial** for the three-dimensional physical field of an elementary charge. [Return-time prediction](return_leg_field/README.md) · [Every measured shell](return_leg_field/uniform_reference.json) · [Source-centering audit](far_field_audit/README.md)
+
+## What the original clock predicts on all three boards
+
+Home counts every comparison offered at its station until the retained marker arrives, including the terminal offer. Start the marker at either receiver. The finite hitting-time theorem converts the difference of those two mean home counts into the voltage difference between the receivers. The conversion divides by twice the number of material ports times the degree at home. Both factors and the native half-transfer are fixed before the voltage comparison. A different theorem relates the round-trip mean to resistance. [Finite clock-to-field proof](return_leg_field/ReturnLeg.lean) · [Round-trip identity](return_rod/ReturnRod.lean)
+
+| Board | Original far shells | Predicted drop, first shell to last | Predicted drop, middle shell to last |
+| --- | --- | ---: | ---: |
+| 20 cells | 3, 5, 6 | 0.207559 | 0.063186 |
+| 80 cells | 8, 12, 16 | 0.273663 | 0.106499 |
+| 320 cells | 16, 24, 32 | 0.242703 | 0.104001 |
+
+All six predictions agree with both laboratories’ clock and sharp-tag readings. For the 320-cell drop of **0.242703**, the clock intervals are **[0.238968, 0.247466]** and **[0.238837, 0.247334]**, rounded outward. All 14 distinct near and far drops across the four boards pass. The original uniform reference also fixes the absolute voltage. With the actual finite exposure, the return-time equation fits none of the field data and predicts every shell. All **452 of 452** measured federation intervals contain the full numerical predictions. Including the four single-cell shells at each of the two sources brings the count to **484 of 484**. These comprise two detector types in two labs on the same shell populations. [Timed drops and degree normalization](return_leg_field/README.md) · [Absolute voltage from a uniform launch reference](return_leg_field/UNIFORM_REFERENCE.md)
+
+The unrestricted return times are predictions of the calibrated finite stopping law. A separate direct experiment followed 24,576 remotely launched markers. It registered 12,216 arrivals and 12,360 timeouts. Every one of the 72 cumulative return counts agreed within the stated 99% simultaneous bound. Those observations test the return law up to the three specified cutoffs. [Individual trajectories and terminal readings](return_leg_field/TRAJECTORIES.md)
+
+## Which number was wrong?
+
+On the single cell, the code placed an emitter first at port 0 and then at port 3. It kept the port-0 shell membership in both fits. For the second emitter, the shell labelled “farthest” even contained the source. The corrected analysis computes graph distances from the requested emitter and groups the original measured receiver records accordingly. The apparent held error of roughly **+0.166** becomes **[−0.000238, +0.000214]** in lab A and **[−0.000244, +0.000207]** in lab B, rounded outward. Both cover zero and agree with the finite cell potential \(1/(10r)-4/45\). The port-0 analyses retain their original receiver memberships. [Corrected entry point](far_field_audit/audit.py) · [Recomputed raw-count intervals and control sources](far_field_audit/results.json)
+
+The federation measurements already used receivers centered on their source at port 0. On the 320-cell board, canceling the common blank and using exact simultaneous binomial intervals still gives a timed-rod residual between **−0.0381 and −0.0249** across the two labs. A separately read material-sector detector gives **−0.0345 to −0.0301**. The audit also checked individual receiver weights, return-time normalization, finite acquisition age, the stationary numerical solve, the compact background and a separately grounded far boundary. The finite-age correction is below \(2\times10^{-10}\); even the conservative stationary solve allowance is below \(2.08\times10^{-6}\). [Independent bare-incidence audit](far_field_audit/README.md)
+
+## Which potential does the same emitter produce?
+
+The single retained marker moves on a material screen. The mean time for it to reach a target and return measures a diffusion time proportional to electrical resistance. On the single cell observers timed 49,152 acknowledged returns. For the larger boards the rod values were computed from the calibrated first-passage law and independently reproduced from the board edges. A separate pulse survey identifies the first relay front, and the federation's triangulation supplies the angular separations. These procedures range different events. The field comparison therefore has an independent distance calibration for each proposed interpretation. [First-return theorem and controls](return_rod/README.md) · [Independent pulse ranging](ranged_field/README.md)
+
+| Observable on the original registrations | Held result |
+| --- | --- |
+| Compact spherical surface Green profile against angularly grouped clock readings | All 12 held exterior comparisons on 80 and 320 cells pass. The nearest caps show finite-source discrepancies. In an additional cross-refinement check, gain and gauge taken only from the 80-cell readings predict all 10 exterior readings on 320 cells. |
+| Three-dimensional spherical boundary response with the same signed discrete source | The interior/exterior harmonic calculation misses all 18 held comparisons under its specified two-bin calibration. The source and uniform reference remain at the measured owner locations. |
+| Original marker plus an independent signed SWAP clock, with the receiver gated on return of that clock | This implements the inverse square root of the screen Laplacian. The far residual falls in magnitude to 10.30%, 3.90% and 6.44% of the calibration drop on the 20-, 80- and 320-cell boards. Both labs still resolve all three residuals. |
+
+The surface calculation uses the finite screen size and its compensating background. Its radial dependence is proportional to \(-\log\sin(\gamma/2)\), up to the calibrated gain and an additive gauge, where \(\gamma\) is angular separation. In the retrospective cross-board check, the 80-cell calibration predicts 10 of 10 exterior readings on 320 cells for the spherical surface and 2 of 10 for the three-dimensional inverse-chord-distance potential. The 20-cell board and the nearest caps give the measured limits of this identification. The 18-comparison spherical boundary diagnostic uses a different reference and calibration. [Measured profiles and error bars](ranged_field/angular-field.png) · [Angular data and scale limits](ranged_field/README.md) · [Independent clock gate and bulk diagnostic](clock_return_field/README.md)
+
+The finite graph also supplies an exact check on a proposed boundary fix. On the 320-cell board, two receivers six hops from the source give discrete Laplacians of \(-3/70\) and \(4/105\) for the same trial voltage \(1/r\). The original uniform reference requires the same value at both. Changing a distant boundary leaves this local inconsistency in place. This test concerns distance measured in graph hops. [Exact cut and receiver witnesses](ranged_field/boundary.json)
+
+## Where the three-dimensional law closes
+
+On each of the same three native federations, three disjoint material guides carry tagged stocks at a measured per-oriented-step rate \(D=1/12\). Observers detect a first joint visit and, from independently launched receiver stocks, the chance of escape before a return. Their ratio gives the local potential in expected visits per source injection. There is no adjustable field strength in the held drop prediction \((1/r-1/s)/(4\pi D)\). At the original triplets of radii, six axial and diagonal voltage comparisons per board give deviations of at most **6.93%, 0.74% and 0.35%**, rounded upward. With one coordinate parked, every test excludes that prediction. [Exact and observed drops](three_guides/README.md) · [Native controls and counting records](three_guides/results.json)
+
+An independent reviewer followed 24,576 source launches and 73,728 receiver launches to termination at the nine far receiver settings. All eighteen first-hit and escape probabilities from the finite equations lie inside the simultaneous 99% trajectory intervals. The sub-percent deviations quoted above come from the finite equations. The independent trajectories check the underlying events at their own counting precision. [Independent review and raw counts](three_guides/INDEPENDENT_REVIEW.md)
+
+The source in this last experiment is a triple coincidence at three physically different stations, and the rod is their joint coordinate distance. A complete physical OW-20 result would require one independently identified elementary source whose flux and test-body work couple to those same three physical spatial coordinates at the observed electric strength. The correction to the historic count reduction, the spherical field on the actual screen, and the conditional three-dimensional field each have their own measured domain. [Charge and test-body work on the original cell](charge_transfer/README.md) · [OpenWave full-credit rules](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md)
+
+## Replay the correction
+
+The first command returns the corrected source-3 measurement and its interval for both simulated laboratories. The second checks the correction, directed first-passage predictions, angular profiles, independent clock gate and three-guide experiment, then runs the row tests and Lean proofs. From a checkout of the preceding local tag `mamenas-visser-openwave-premises-20261129` (`d4914a417`), extract the research archive at the repository root. Use the project's Python environment and Lean build. Passing `--hashes-only` to the replay checks the archived files and the inherited inputs. The original acquisition stays available through its historical replay. [Research archive](far_field_release/field-studies.zip) · [Archive SHA-256](far_field_release/field-studies.zip.sha256) · [Preceding handoff](../release_supplement/README.md)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_20.far_field_audit.audit --source 3
+.venv/bin/python -B model/candidate_laws/mamenas_visser/openwave/row_20/far_field_release/replay.py
+~~~

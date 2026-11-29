@@ -1,0 +1,111 @@
+{
+  "bounded": "python3 -B replay.py",
+  "designs": {
+    "CLOCK_DESIGN.md": "13ce079c13fc55bfb691034e60e62d7b46f857c8615925cd08125a46d2ab5d67",
+    "DESIGN.md": "1ffd83b4fb60c7132a4062263e5f3851e758061babc4837579aee20c83bf1a0a",
+    "EQUILIBRIUM_DESIGN.md": "6b1c290871193946fc4633c3d86a4149923df7e83e207874836056da4b225fea"
+  },
+  "environment": {
+    "lean": "4.29.1",
+    "numpy": "2.3.5",
+    "platform": "Darwin arm64",
+    "python": "3.12.6",
+    "scipy": "1.18.1"
+  },
+  "evidence": {
+    "best_shared_equilibrium_price_residual_floor": 0.0004738655473139546,
+    "feasible_dual_gap_nats": 2.3191042703494405e-29,
+    "full_prices": [
+      9.93047948685887,
+      10.192555034423087
+    ],
+    "held_equilibrium_count_residual": [
+      -0.0007481779661963586,
+      -0.0003919366918764369
+    ],
+    "independent_ordinary_pair_score": {
+      "held_belt_joint": -0.029798831751762123,
+      "held_belt_local": -0.029797688801536992,
+      "held_cap_joint": -0.11141158878511703,
+      "held_cap_local": -0.11141159112243315,
+      "maximum_calibration_multiplier_error": 1.6277293542265975e-07
+    },
+    "max_entropy_shapes": 9,
+    "maximum_entropy": 7.6052934395242096,
+    "maximum_entropy_prices": [
+      9.485161265829435,
+      9.67943233782221
+    ],
+    "maximum_moment_error": 7.288799603547622e-16,
+    "native_material_shapes": 18,
+    "positive_source_deficit": 0.000508106463475929,
+    "ray_lower_ratio": 1.6427146209379548,
+    "reconstructed_tag_words": 4096,
+    "relative_prices": [
+      9.738717248568443,
+      10.020412595659097
+    ],
+    "required_ratio": 1.618033988749895,
+    "route_launches_each": 1048576,
+    "volumes": {
+      "ordinary": 6.090152017170222
+    }
+  },
+  "full": "../../../../../../../.venv/bin/python -B replay.py --full",
+  "full_transcript_sha256": "8aadc2ac55442bb277b281f1427eda4a61aaf882eb2130d906a7b1c72195f0fc",
+  "law": "Mamenas\u2013Visser Q=0",
+  "measured_seconds": {
+    "bounded": 2.93,
+    "full": 94.29
+  },
+  "package_sha256": {
+    "CLOCK_DESIGN.md": "13ce079c13fc55bfb691034e60e62d7b46f857c8615925cd08125a46d2ab5d67",
+    "DERIVATION.md": "9b02dfb69b5f4c51f3d970e8b382173e775a5f03d1d26fc915338d9958e82050",
+    "DESIGN.md": "1ffd83b4fb60c7132a4062263e5f3851e758061babc4837579aee20c83bf1a0a",
+    "EQUILIBRIUM_DESIGN.md": "6b1c290871193946fc4633c3d86a4149923df7e83e207874836056da4b225fea",
+    "ProperBall.lean": "823eebf28291d94d5f2a025fd7dda9336ad35e48b0fb620552360a8cda464e85",
+    "README.md": "8c6df09a6c5b33976c651c85b232abc25c8287045551a839ca651a6cc34899b5",
+    "acquire.py": "ee67fd67650b6e1e486e538fd96c289582fb6d89368742880305424379ef1971",
+    "ceiling.py": "7744e67b1c3d978d9d6837bebb28f1090db83dd061fc82d79b38810e17c9158c",
+    "check_lean.py": "a172b8ccc40db54fdd1203f198134f52c11ad540ebbc9354a237371d0ceead8b",
+    "equilibrium.json.gz": "46a796e7d483ae3f5668537bbd161203d1ecf929249e1d46aec5970ecbb1cb6a",
+    "equilibrium.py": "54c3b589be15a488506b59a3bacd15d459d312810a382e1496086053e123d8b2",
+    "hands.json.gz": "a1a3c033903142472a7c767b0933b839f375915363245243a11f9792724365aa",
+    "hands.py": "63f4b5e9192e0cbfa8518535fa632705d15c554be8bd083c9094bd6cbdb0f76a",
+    "interval.py": "0ac3763220180b507bc8fa3f89da397323a2c9b4bc2746a09b8ab067cdad046c",
+    "local_score.py": "0386b67fcb5dcc94248ce1fa3ddf5f7fb0fe09aa4d01a6b0576ca8f59836ed3e",
+    "material.json.gz": "cbe4c385fdd938e5f514e3991bface4f58a4fa596236994a7e7cfde9f87a7de7",
+    "material.py": "fd1a604069ec61868b1c92f555059fddabe63093bba1abc46da32202108f1c63",
+    "ranging.json.gz": "b5b33e2709388c22c0859b6ad257910ff5e453a129eafd7491c1a56f1ce3549b",
+    "ranging.py": "4d38a7dee8994938b27a7c0537cb1826098523b9b3e24d574cee402a3836b9ef",
+    "replay.py": "f0a932fe541cc4e34dc3aac5d33beedc6cad0ce8002841e61779772ea59edd82"
+  },
+  "primary_rer_sha256": {
+    "Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean": "c71bdea545e559ab627aa04c92dca9f0053ffb685f9597531c6ff1d8d8e14396",
+    "Lean/lean-toolchain": "7dc000621e0046d1aada809e2b7177e64454645cf4c741e9daaf79c99ec2e7a2",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/boundary_transmission/transmissions.json": "5be0d038842b59bdf82fae06b74a6aec391def35eb760396bfd8dff541e54922",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/Boundary.lean": "403bb4859145e13484d1179f028253365e71a2f68e5b372b43b7e14736a7a1e3",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/capacity.json": "10a19bd7d338a3fafc6b2f810b7cf3e58bfe8a822f1f3727da67c874e2a869f8",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/MaterialClock.lean": "9e44c1304eb098aee1cbe0a01220936efe8a32e5a2b9c68b3af9c939a8d83639",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/measure.py": "fc6540646fd84c083148815b5bbed087b7007628a19135449c334084e660c1b4",
+    "model/candidate_laws/mamenas_visser/openwave/row_26/submission/TASK.md": "b511939f12efc6c16c434e67ebc9469066a3c05caddd332fb34067d0a85b6181",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex": "3dfe39d79adcef1674cb49ab8c93a6ba09f3ccdfe67ec86b2a0348dff909e5b0"
+  },
+  "row": "OW-26",
+  "scope": "Controlled observer experiments in cell 2, level zero; no external action.",
+  "seeds": [
+    261129,
+    261130,
+    261131,
+    261132,
+    261133,
+    261134,
+    261135,
+    261136
+  ],
+  "status": "Local entropy ceiling and modular first law measured; proper geometry, common stress/coupling and literal two-mass force open.",
+  "when": "2026-11-29"
+}

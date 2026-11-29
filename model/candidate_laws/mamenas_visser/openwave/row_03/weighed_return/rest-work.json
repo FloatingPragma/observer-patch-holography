@@ -1,0 +1,610 @@
+{
+ "schema": "mv.openwave.03.rest-only-work.v1",
+ "native_cartesian_counts_sha256": "fca0a8f18a25da093047f5111741f541d7b3014a43a03665e747e8339c99f33a",
+ "modal_enrollment_counts_sha256": "6b8c5a51515495630c1aed0edf4448f1bc6303d1acc0ebb115f735b6909802f2",
+ "material_excerpt_sha256": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+ "level_cell_mesh": [
+  13,
+  0,
+  64
+ ],
+ "independent_modal_and_terminal_probability_simultaneous_confidence": 0.99,
+ "cap_on_scalar_count_intervals": 4096,
+ "angular_clock_interval_separate_confidence": 0.99,
+ "battery_unit_per_radar_period_hbar": 1.0,
+ "offline_control_only": "The energy-conserving source loader and its bulk-referenced offset are supplied control constructions. The native archive contains no creation battery.",
+ "sources": {
+  "1": {
+   "sector": 1,
+   "principal_eigenenergies_axial_positive_negative": [
+    -1.97215226305253e-31,
+    0.7698269633281033,
+    -0.7698269633281031
+   ],
+   "source_modal_probabilities_axial_positive_negative": [
+    0.30545359647825543,
+    0.3472732017608721,
+    0.3472732017608723
+   ],
+   "offline_balanced_pointers": {
+    "0": {
+     "calibrated_work_units": 0.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    },
+    "1": {
+     "calibrated_work_units": 1.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 8.881784197001252e-16,
+     "unfiltered_material_fidelity": 1.0
+    },
+    "2": {
+     "calibrated_work_units": 2.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 8.881784197001252e-16,
+     "unfiltered_material_fidelity": 1.0
+    }
+   }
+  },
+  "2": {
+   "sector": 1,
+   "principal_eigenenergies_axial_positive_negative": [
+    -0.0,
+    0.45647256299340216,
+    -0.45647256299340233
+   ],
+   "source_modal_probabilities_axial_positive_negative": [
+    0.684659086030693,
+    0.15767045698465373,
+    0.1576704569846536
+   ],
+   "offline_balanced_pointers": {
+    "0": {
+     "calibrated_work_units": 0.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    },
+    "1": {
+     "calibrated_work_units": 1.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    },
+    "2": {
+     "calibrated_work_units": 2.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    }
+   }
+  },
+  "4": {
+   "sector": 1,
+   "principal_eigenenergies_axial_positive_negative": [
+    1.8488927466117456e-32,
+    0.32003425473027675,
+    -0.32003425473027697
+   ],
+   "source_modal_probabilities_axial_positive_negative": [
+    0.6235627366575409,
+    0.18821863167122968,
+    0.18821863167122954
+   ],
+   "offline_balanced_pointers": {
+    "0": {
+     "calibrated_work_units": 0.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    },
+    "1": {
+     "calibrated_work_units": 1.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    },
+    "2": {
+     "calibrated_work_units": 2.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    }
+   }
+  },
+  "10": {
+   "sector": 1,
+   "principal_eigenenergies_axial_positive_negative": [
+    -0.0,
+    0.4752902842982856,
+    -0.4752902842982855
+   ],
+   "source_modal_probabilities_axial_positive_negative": [
+    0.08978515811281308,
+    0.4551074209435932,
+    0.45510742094359335
+   ],
+   "offline_balanced_pointers": {
+    "0": {
+     "calibrated_work_units": 0.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    },
+    "1": {
+     "calibrated_work_units": 1.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    },
+    "2": {
+     "calibrated_work_units": 2.0,
+     "battery_before": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "battery_after": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "reversible_slots": 30,
+     "max_balance_residual": 0.0,
+     "unfiltered_material_fidelity": 1.0
+    }
+   }
+  },
+  "7": {
+   "sector": 0,
+   "principal_eigenenergies_axial_positive_negative": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "source_modal_probabilities_axial_positive_negative": [
+    0.0,
+    0.4999999999999999,
+    0.4999999999999999
+   ],
+   "offline_balanced_pointers": {}
+  }
+ },
+ "labs": [
+  {
+   "1": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 4.9649173661237e-13,
+     "maximum_original_count_fraction_residual": 3.164005818467874e-05,
+     "probability_radius": 7.96271498057729e-05
+    },
+    "original_angular_clock_interval": [
+     0.769783383391,
+     0.769869951244
+    ],
+    "modal_read": {
+     "counts_plus_axial_minus": [
+      364626,
+      320230,
+      363720
+     ],
+     "signed_mean": 0.0008640289306640625,
+     "signed_mean_interval": [
+      -0.004232108656905403,
+      0.005960166518233528
+     ],
+     "mean_above_axial_on_principal_word": [
+      -0.0032581732853510736,
+      0.004588553106798568
+     ],
+     "mean_above_lowest_on_principal_word": [
+      0.7665255764702091,
+      0.7744585043507987
+     ]
+    }
+   },
+   "2": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 2.496891582381977e-13,
+     "maximum_original_count_fraction_residual": 4.501734548811864e-05,
+     "probability_radius": 7.96271498057729e-05
+    },
+    "original_angular_clock_interval": [
+     0.456428686417,
+     0.456514500628
+    ],
+    "modal_read": {
+     "counts_plus_axial_minus": [
+      165652,
+      717548,
+      165376
+     ],
+     "signed_mean": 0.000263214111328125,
+     "signed_mean_interval": [
+      -0.004832923476241341,
+      0.005359351698897591
+     ],
+     "mean_above_axial_on_principal_word": [
+      -0.0022062996473296535,
+      0.002446621764512057
+     ],
+     "mean_above_lowest_on_principal_word": [
+      0.45422280150318534,
+      0.4589611223925121
+     ]
+    }
+   },
+   "4": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 1.695310558602614e-13,
+     "maximum_original_count_fraction_residual": 2.7886585709568923e-05,
+     "probability_radius": 7.96271498057729e-05
+    },
+    "original_angular_clock_interval": [
+     0.319994559968,
+     0.320076859283
+    ],
+    "modal_read": {
+     "counts_plus_axial_minus": [
+      197560,
+      654681,
+      196335
+     ],
+     "signed_mean": 0.0011682510375976562,
+     "signed_mean_interval": [
+      -0.00392788654997181,
+      0.006264388625167122
+     ],
+     "mean_above_axial_on_principal_word": [
+      -0.0012572255905349153,
+      0.002005085836471643
+     ],
+     "mean_above_lowest_on_principal_word": [
+      0.3187376576398376,
+      0.3220819451194717
+     ]
+    }
+   },
+   "10": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 3.468336728928989e-13,
+     "maximum_original_count_fraction_residual": 3.642440490103649e-05,
+     "probability_radius": 7.96271498057729e-05
+    },
+    "original_angular_clock_interval": [
+     0.47522110825,
+     0.475360589535
+    ],
+    "modal_read": {
+     "counts_plus_axial_minus": [
+      476557,
+      94298,
+      477721
+     ],
+     "signed_mean": -0.001110076904296875,
+     "signed_mean_interval": [
+      -0.006206214491866341,
+      0.003986060683272591
+     ],
+     "mean_above_axial_on_principal_word": [
+      -0.002950189779634244,
+      0.0018948161563227437
+     ],
+     "mean_above_lowest_on_principal_word": [
+      0.4722717841211381,
+      0.4772554056913228
+     ]
+    }
+   },
+   "7": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 0.0,
+     "maximum_original_count_fraction_residual": 3.687851130973474e-05,
+     "probability_radius": 7.96271498057729e-05
+    }
+   }
+  },
+  {
+   "1": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 4.9649173661237e-13,
+     "maximum_original_count_fraction_residual": 3.081294084261721e-05,
+     "probability_radius": 7.96271498057729e-05
+    },
+    "original_angular_clock_interval": [
+     0.769784171543,
+     0.769870740793
+    ],
+    "modal_read": {
+     "counts_plus_axial_minus": [
+      364122,
+      320480,
+      363974
+     ],
+     "signed_mean": 0.000141143798828125,
+     "signed_mean_interval": [
+      -0.004954993788741341,
+      0.005237281386397591
+     ],
+     "mean_above_axial_on_principal_word": [
+      -0.00381470473876301,
+      0.004032029700687304
+     ],
+     "mean_above_lowest_on_principal_word": [
+      0.7659698957543332,
+      0.7739027704936874
+     ]
+    }
+   },
+   "2": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 2.496891582381977e-13,
+     "maximum_original_count_fraction_residual": 3.3815154010574666e-05,
+     "probability_radius": 7.96271498057729e-05
+    },
+    "original_angular_clock_interval": [
+     0.456427608241,
+     0.456513424831
+    ],
+    "modal_read": {
+     "counts_plus_axial_minus": [
+      164658,
+      719069,
+      164849
+     ],
+     "signed_mean": -0.00018215179443359375,
+     "signed_mean_interval": [
+      -0.00527828938200306,
+      0.004913985793135872
+     ],
+     "mean_above_axial_on_principal_word": [
+      -0.002409609963027319,
+      0.002243300483995335
+     ],
+     "mean_above_lowest_on_principal_word": [
+      0.45401845124276846,
+      0.45875672531499534
+     ]
+    }
+   },
+   "4": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 1.695310558602614e-13,
+     "maximum_original_count_fraction_residual": 3.22761538810723e-05,
+     "probability_radius": 7.96271498057729e-05
+    },
+    "original_angular_clock_interval": [
+     0.319992735494,
+     0.32007503104
+    ],
+    "modal_read": {
+     "counts_plus_axial_minus": [
+      197502,
+      653402,
+      197672
+     ],
+     "signed_mean": -0.0001621246337890625,
+     "signed_mean_interval": [
+      -0.005258262221358528,
+      0.004934012953780403
+     ],
+     "mean_above_axial_on_principal_word": [
+      -0.0016830384437177904,
+      0.0015792543493330247
+     ],
+     "mean_above_lowest_on_principal_word": [
+      0.3183101297818427,
+      0.32165428538933305
+     ]
+    }
+   },
+   "10": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 3.468336728928989e-13,
+     "maximum_original_count_fraction_residual": 3.241938876247241e-05,
+     "probability_radius": 7.96271498057729e-05
+    },
+    "original_angular_clock_interval": [
+     0.475220102793,
+     0.475359580069
+    ],
+    "modal_read": {
+     "counts_plus_axial_minus": [
+      476519,
+      94527,
+      477530
+     ],
+     "signed_mean": -0.0009641647338867188,
+     "signed_mean_interval": [
+      -0.006060302321456185,
+      0.004131972853682747
+     ],
+     "mean_above_axial_on_principal_word": [
+      -0.0028808227666185975,
+      0.0019641728805831382
+     ],
+     "mean_above_lowest_on_principal_word": [
+      0.4723401253008409,
+      0.4773237529495832
+     ]
+    }
+   },
+   "7": {
+    "native_terminal_replay": {
+     "five_bin_banks": 49,
+     "maximum_absolute_probability_change": 0.0,
+     "maximum_original_count_fraction_residual": 5.11901453138508e-05,
+     "probability_radius": 7.96271498057729e-05
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema": "oph.mv.weak_inertia_review.v1",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "producer_author": false,
+    "provided_design_feedback": true,
+    "independence": "Independent standard-library reconstruction from frozen native vectors, generator formulas and raw records, without candidate/source/guide producer imports; prior design/interface feedback disclosed."
+  },
+  "source_manifest_sha256": "823aa8672c79c5b15338e5552df844d06afe928a0e861757435f6c164edcc69c",
+  "source_hashes": {
+    "DESIGN.md": "1b024f966b1d0846abad0b3d42d5efab497d382f87a14e75dec45819c656c1b5",
+    "README.md": "20d366e595c5e7223b3e287f3994443368b2879b5b1c527c4a835ae32f11bc82",
+    "__main__.py": "add6289e8e46fc79b99c075becdd5e84a5c1035f84b9bc0c9994df6246da41ae",
+    "__init__.py": "f2c9bdcd52c969abc25099d88c3a49536302e2dea2e80a475d25959513b1c503",
+    "WeakInertia.lean": "32c63076e22cc333af89a79e6f906bf2c654e1a038ace6800e92a80ba539c8be",
+    "test_inertia.py": "a3d80253b72328ab002792ff80c6edd74bf1ab208d70e752dbbea3c640392653",
+    "results.json": "2476a72b24a28aeb7f110cab8e5af907779007516653e0091ad39bef676875a8"
+  },
+  "dependency_hashes": {
+    "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/__main__.py": "add6289e8e46fc79b99c075becdd5e84a5c1035f84b9bc0c9994df6246da41ae",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/DESIGN.md": "1b024f966b1d0846abad0b3d42d5efab497d382f87a14e75dec45819c656c1b5",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md": "78e87f420c94020d87b304151446357eb4420dc888f817d4eab6d3cb12d84ecb",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/receiver.py": "4411778dd58cdba3d40bdbd6ad38e92e9b9e09357a6aa11b6c648bfac67256a4",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean": "09fc27cd904ed9a5e7e9a78d0065f23e5947460bd5c3285b446053a24a8599b8",
+    "model/experiments/mamenas_visser/defect_field.py": "35fa2337f556a204e339e6ef389fbe17585d1e41091f5ee78d7787bc6495a5d6",
+    "model/experiments/mamenas_visser/__main__.py": "8cd7b63ca3c1c60e56ad960075ea071d7160bc39cac51e433556f75852d7b6d9",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/executable_model/carriers/FEDERATION_LEVEL0.npz": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+    "model/executable_model/carriers/FEDERATION_LEVEL1.npz": "c7d4ad87b09d9158a3d9be60c537d1aaecc69e951e6a9979e505e0162e134d4b",
+    "model/executable_model/carriers/FEDERATION_LEVEL2.npz": "e7273bbd0e814abf49f3a333ecfe58a542262aee7d2399db677d15c19fcac673"
+  },
+  "review_markdown_sha256": "9db5be96b094b62ea07910d4d36c75020ed5b7a8134f8549610e001f807dfb88",
+  "scoped_verdict": "PASS",
+  "literal_OW09_lightness_clause": "Closed as same-emitted-material finite transport-inertia comparison to independently fixed native reference, with observed common rod/clock; no eV/SM/intrinsic free-particle extension.",
+  "checks": {
+    "producer_check_exit": 0,
+    "pytest_passed": 5,
+    "lean_exit": 0,
+    "independent_raw_banks": 404,
+    "first_failure_count_entries": 29416,
+    "independent_decoder_residual_max": 1.1e-10,
+    "recorded_source_hashes_verified": 18,
+    "same_board_ratio_enclosures": {
+      "8": [
+        0.210455547508,
+        0.211293338734
+      ],
+      "16": [
+        0.103449125431,
+        0.104141002142
+      ],
+      "32": [
+        0.050901607213,
+        0.052506504321
+      ]
+    },
+    "changed_eight_turn_ratio_lower": 3.56984949537
+  },
+  "claim_verdicts": [
+    {
+      "claim": "Actual source-to-flight material, including cooled donor and all original-start detector fates",
+      "verdict": "PASS at explicitly marginalized tape scope"
+    },
+    {
+      "claim": "Local native spatial phase and two-lag flight records discharge finite inverse premises",
+      "verdict": "PASS"
+    },
+    {
+      "claim": "Same fixed strong-hand and physical rod attach relative curvature inertia",
+      "verdict": "PASS"
+    },
+    {
+      "claim": "Literal light neutral decay-emission primary on declared native construction",
+      "verdict": "PASS with same-source all-input current theorem join"
+    },
+    {
+      "claim": "Universal intrinsic SM rest mass, absolute eV or full Lorentz continuum",
+      "verdict": "Not established or required for scoped primary"
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "issue": "Unavailable global launch read / q-erasing local complete rail read",
+      "status": "Verified resolved",
+      "resolution": "Actual local unresolved e+R/L filters; all first refusals retained"
+    },
+    {
+      "id": "R2",
+      "issue": "Weak hand would scale out the target and cross-mesh rods could change units",
+      "status": "Verified resolved",
+      "resolution": "Independent strong-hand elapsed records and within-board identical rods"
+    },
+    {
+      "id": "R3",
+      "issue": "Huge-cohort source signs/internal wire tape not separately sampled; launch changes internal polarization",
+      "status": "Verified resolved",
+      "resolution": "Explicit coarse-detector analytic marginalization and polarization/energy scope"
+    }
+  ],
+  "unresolved_scientific_findings": [],
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "upstream_actions": []
+}

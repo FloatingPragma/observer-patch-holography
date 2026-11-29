@@ -1,0 +1,53 @@
+{
+  "scope": "Integration verification of the independently reviewed local downloads.",
+  "payload_sha256": "444407a7e1f47b6e333e5b524cb05acf24541abf698ef4cb8d127ce6c2076ff2",
+  "review_sha256": "1a1fb2b8a166ccef61f13c6c19f294957e84c4ef49c4728d4cfe61af59b2b373",
+  "source_commit": "aae30121de6306685c84b95a7e5ebb3dbc30a376",
+  "scientific_verdict": "HOLD",
+  "archives": {
+    "OW-19.zip": {
+      "sha256": "1cf79457527631a28d64b0844899b40c752c07b61731ffde15ce0d8131b353b0",
+      "bytes": 44194906,
+      "files": 517
+    },
+    "OW-26.zip": {
+      "sha256": "6b619d7ad1d6075812d1c72414b5887fc207261c38afb4643cbff9a2d8e25745",
+      "bytes": 44131198,
+      "files": 516
+    },
+    "OW-27.zip": {
+      "sha256": "450ae9ad8556ad03ff50729576c361e2aaf3371358ac00f8aa5764b3a9fbaadf",
+      "bytes": 44134077,
+      "files": 516
+    },
+    "OW-28.zip": {
+      "sha256": "3ec8c9a0c6f455c00b7bdc0dfc53428bc3e9588d51c5c3b7bb7540bda65b1b45",
+      "bytes": 44543146,
+      "files": 517
+    }
+  },
+  "archive_checks": {
+    "verification_exit": 0,
+    "require_full_exit": 2,
+    "byte_identical_rebuilds": 4,
+    "verified_zip_CRCS": 4,
+    "isolated_offline_entry_points": 12,
+    "review_study_and_root_citations_resolve_after_each_extraction": true,
+    "normal_command": "python3 -B package.py",
+    "strict_command": "python3 -B package.py --require-full"
+  },
+  "scientific_and_repository_checks": {
+    "three_bundles_imported_in_order_started_with_public_prerequisite_only": true,
+    "recovered_science_blobs": 88,
+    "lean_declarations_compiled": 38,
+    "clean_checkouts_reproduced_all_four_studies": true,
+    "new_regenerated_row27_native_archives_matched": 3,
+    "verified_primary_USB_inputs": 16,
+    "verified_primary_DESI_chains": 8,
+    "repository_pytest": "358 passed in 39.98s",
+    "repository_observable_register_and_generated_candidate_evaluation_checked": true,
+    "scanned_law_and_dossier_documents": 27,
+    "prior_packages_and_official_patch_pair_verified_against_upstream": "88bc21747808ac6acca23d35e8f2c2372a4906e5"
+  },
+  "external_action": null
+}

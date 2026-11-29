@@ -1,0 +1,3406 @@
+{
+  "schema": "mv.native.turn.work.v1",
+  "rows_checked": 192,
+  "signed_active_responses": 77,
+  "sign_reversal_rejections": 80,
+  "max_absolute_residual_rungs": 0.00259534,
+  "max_parked_drift": 0.00222778,
+  "radius_range_rungs": [
+    0.03049809,
+    0.0312998
+  ],
+  "fixed_posting_input_control": [
+    {
+      "station": 0,
+      "port": "1",
+      "donor": "1",
+      "unfiltered_compensated_return": [
+        0.88679838,
+        0.99850297
+      ],
+      "cold": [
+        0.03606629,
+        -0.03591418
+      ],
+      "upper": [
+        -0.03598666,
+        0.03587914
+      ]
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "donor": "10",
+      "unfiltered_compensated_return": [
+        0.84376645,
+        0.99774027
+      ],
+      "cold": [
+        0.05429316,
+        -0.05446911
+      ],
+      "upper": [
+        -0.05438852,
+        0.05431223
+      ]
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "donor": "1",
+      "unfiltered_compensated_return": [
+        0.90906191,
+        0.99864221
+      ],
+      "cold": [
+        0.03904629,
+        -0.03900194
+      ],
+      "upper": [
+        -0.03926349,
+        0.03903198
+      ]
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "donor": "10",
+      "unfiltered_compensated_return": [
+        0.9966476,
+        0.99991345
+      ],
+      "cold": [
+        0.00269723,
+        -0.0026896
+      ],
+      "upper": [
+        -0.00266933,
+        0.00266576
+      ]
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "donor": "2",
+      "unfiltered_compensated_return": [
+        0.91061473,
+        0.99851108
+      ],
+      "cold": [
+        0.02916169,
+        -0.0290904
+      ],
+      "upper": [
+        -0.02900887,
+        0.02911448
+      ]
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "donor": "8",
+      "unfiltered_compensated_return": [
+        0.85075808,
+        0.9974041
+      ],
+      "cold": [
+        0.05260515,
+        -0.05252576
+      ],
+      "upper": [
+        -0.05260396,
+        0.05279756
+      ]
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "donor": "4",
+      "unfiltered_compensated_return": [
+        0.8263123,
+        0.99767542
+      ],
+      "cold": [
+        0.05613542,
+        -0.05598068
+      ],
+      "upper": [
+        -0.05609703,
+        0.0560832
+      ]
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "donor": "6",
+      "unfiltered_compensated_return": [
+        0.8583467,
+        0.99775267
+      ],
+      "cold": [
+        0.0508101,
+        -0.05066538
+      ],
+      "upper": [
+        -0.05054474,
+        0.05036879
+      ]
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "donor": "1",
+      "unfiltered_compensated_return": [
+        0.88687849,
+        0.99851775
+      ],
+      "cold": [
+        0.03602982,
+        -0.03590536
+      ],
+      "upper": [
+        -0.03587341,
+        0.03602409
+      ]
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "donor": "10",
+      "unfiltered_compensated_return": [
+        0.84392762,
+        0.99774957
+      ],
+      "cold": [
+        0.05454826,
+        -0.05432439
+      ],
+      "upper": [
+        -0.05452299,
+        0.05444598
+      ]
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "donor": "1",
+      "unfiltered_compensated_return": [
+        0.90889692,
+        0.99865413
+      ],
+      "cold": [
+        0.03901529,
+        -0.03926754
+      ],
+      "upper": [
+        -0.03911662,
+        0.03919435
+      ]
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "donor": "10",
+      "unfiltered_compensated_return": [
+        0.99661732,
+        0.99990892
+      ],
+      "cold": [
+        0.00267673,
+        -0.0026648
+      ],
+      "upper": [
+        -0.00265265,
+        0.00267625
+      ]
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "donor": "2",
+      "unfiltered_compensated_return": [
+        0.91060328,
+        0.99849272
+      ],
+      "cold": [
+        0.02892208,
+        -0.02920222
+      ],
+      "upper": [
+        -0.0291183,
+        0.02904415
+      ]
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "donor": "8",
+      "unfiltered_compensated_return": [
+        0.85092354,
+        0.99739027
+      ],
+      "cold": [
+        0.0527153,
+        -0.05260777
+      ],
+      "upper": [
+        -0.05265808,
+        0.05253315
+      ]
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "donor": "4",
+      "unfiltered_compensated_return": [
+        0.82642722,
+        0.99766517
+      ],
+      "cold": [
+        0.05591726,
+        -0.05588555
+      ],
+      "upper": [
+        -0.05609918,
+        0.05587363
+      ]
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "donor": "6",
+      "unfiltered_compensated_return": [
+        0.85804296,
+        0.99780703
+      ],
+      "cold": [
+        0.0504849,
+        -0.05068207
+      ],
+      "upper": [
+        -0.05045843,
+        0.05039167
+      ]
+    }
+  ],
+  "exact_sharp_store_starts": 134217728,
+  "max_sharp_native_vs_recoil_mean_residual": 0.00028014,
+  "sharp_store_return_range": [
+    0.8263123,
+    0.9966476
+  ],
+  "coherent_store_return_range": [
+    0.99739027,
+    0.99991345
+  ],
+  "source_means": [
+    {
+      "station": 0,
+      "port": "1",
+      "means": {
+        "return": 1.0004225,
+        "tracial": 1.0007181,
+        "cartesian": 0.9996502,
+        "cold": 0.0,
+        "upper": 2.0
+      }
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "means": {
+        "return": 0.999887,
+        "tracial": 1.0002563,
+        "cartesian": 0.9995489,
+        "cold": 0.0,
+        "upper": 2.0
+      }
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "means": {
+        "return": 0.9998298,
+        "tracial": 1.0001545,
+        "cartesian": 0.9993644,
+        "cold": 0.0,
+        "upper": 2.0
+      }
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "means": {
+        "return": 0.9995401,
+        "tracial": 0.9995949,
+        "cartesian": 0.9998143,
+        "cold": 0.0,
+        "upper": 2.0
+      }
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "means": {
+        "return": 1.0006106,
+        "tracial": 0.9997005,
+        "cartesian": 1.0002682,
+        "cold": 0.0,
+        "upper": 2.0
+      }
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "means": {
+        "return": 1.0003607,
+        "tracial": 0.999882,
+        "cartesian": 1.0002842,
+        "cold": 0.0,
+        "upper": 2.0
+      }
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "means": {
+        "return": 0.9999127,
+        "tracial": 0.999742,
+        "cartesian": 0.999995,
+        "cold": 0.0,
+        "upper": 2.0
+      }
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "means": {
+        "return": 0.9999228,
+        "tracial": 0.9998155,
+        "cartesian": 0.9999912,
+        "cold": 0.0,
+        "upper": 2.0
+      }
+    }
+  ],
+  "max_real_or_tracial_input_drift_from_one": 0.00071812,
+  "clock": [
+    {
+      "station": 0,
+      "port": "1",
+      "return": [
+        -0.770001,
+        0.0116176
+      ],
+      "tracial": [
+        0.0003951,
+        0.0037825
+      ]
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "return": [
+        -0.4740633,
+        0.0187193
+      ],
+      "tracial": [
+        0.0007782,
+        0.0037825
+      ]
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "return": [
+        -0.4566026,
+        0.011514
+      ],
+      "tracial": [
+        0.0006527,
+        0.0037825
+      ]
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "return": [
+        -0.3186689,
+        0.0110416
+      ],
+      "tracial": [
+        0.0004619,
+        0.0037825
+      ]
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "return": [
+        -0.7685388,
+        0.0116173
+      ],
+      "tracial": [
+        0.0005647,
+        0.0037825
+      ]
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "return": [
+        -0.4750151,
+        0.0187173
+      ],
+      "tracial": [
+        0.0004623,
+        0.0037825
+      ]
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "return": [
+        -0.4558574,
+        0.0115139
+      ],
+      "tracial": [
+        0.0007228,
+        0.0037825
+      ]
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "return": [
+        -0.3203575,
+        0.0110398
+      ],
+      "tracial": [
+        0.0004367,
+        0.0037825
+      ]
+    }
+  ],
+  "live_pairs": [
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.05430269,
+        -0.02856068
+      ],
+      "work": -0.08286338,
+      "terminal_excess": -0.08334351,
+      "residual": -0.00048013,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        -0.05831761,
+        -0.02656964
+      ],
+      "work": -0.08488725,
+      "terminal_excess": -0.08351803,
+      "residual": 0.00136922,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.00013632,
+        -0.01432517
+      ],
+      "work": -0.01446149,
+      "terminal_excess": -0.01546001,
+      "residual": -0.00099852,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        -0.02950575,
+        -6.414e-05
+      ],
+      "work": -0.02956989,
+      "terminal_excess": -0.02922916,
+      "residual": 0.00034073,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.01424891,
+        0.00536362
+      ],
+      "work": -0.00888529,
+      "terminal_excess": -0.0074749,
+      "residual": 0.00141039,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        0.01096174,
+        -0.00701951
+      ],
+      "work": 0.00394224,
+      "terminal_excess": 0.00420189,
+      "residual": 0.00025965,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        0.09683868,
+        0.02998707
+      ],
+      "work": 0.12682575,
+      "terminal_excess": 0.12799072,
+      "residual": 0.00116497,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        0.0617205,
+        0.04713018
+      ],
+      "work": 0.10885068,
+      "terminal_excess": 0.10802364,
+      "residual": -0.00082703,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.05425844,
+        -0.02855688
+      ],
+      "work": -0.08281532,
+      "terminal_excess": -0.08320618,
+      "residual": -0.00039086,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        -0.05829893,
+        -0.02653574
+      ],
+      "work": -0.08483467,
+      "terminal_excess": -0.08617306,
+      "residual": -0.00133839,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.00011847,
+        -0.01431842
+      ],
+      "work": -0.01443689,
+      "terminal_excess": -0.01451302,
+      "residual": -7.613e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        -0.0294356,
+        -4.589e-05
+      ],
+      "work": -0.02948149,
+      "terminal_excess": -0.03207684,
+      "residual": -0.00259534,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.01428144,
+        0.00542732
+      ],
+      "work": -0.00885412,
+      "terminal_excess": -0.00959206,
+      "residual": -0.00073793,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        0.01104003,
+        -0.00707595
+      ],
+      "work": 0.00396409,
+      "terminal_excess": 0.00376415,
+      "residual": -0.00019993,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        0.09684278,
+        0.03004467
+      ],
+      "work": 0.12688744,
+      "terminal_excess": 0.12647247,
+      "residual": -0.00041497,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        0.0617135,
+        0.04710227
+      ],
+      "work": 0.10881577,
+      "terminal_excess": 0.10842896,
+      "residual": -0.00038681,
+      "simultaneous_radius": 0.03129976
+    }
+  ],
+  "all_separated_loads": [
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "01",
+      "contact_work": [
+        0.0,
+        0.02725712
+      ],
+      "work": 0.02725712,
+      "terminal_excess": 0.02705956,
+      "residual": -0.00019757,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "02",
+      "contact_work": [
+        0.0,
+        6.074e-05
+      ],
+      "work": 6.074e-05,
+      "terminal_excess": -0.00021267,
+      "residual": -0.00027341,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "0L",
+      "contact_work": [
+        0.0,
+        -0.05830092
+      ],
+      "work": -0.05830092,
+      "terminal_excess": -0.05720329,
+      "residual": 0.00109763,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "10",
+      "contact_work": [
+        0.01797617,
+        0.02004546
+      ],
+      "work": 0.03802163,
+      "terminal_excess": 0.0380621,
+      "residual": 4.046e-05,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "11",
+      "contact_work": [
+        0.01795233,
+        0.01335049
+      ],
+      "work": 0.03130282,
+      "terminal_excess": 0.03121853,
+      "residual": -8.429e-05,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "12",
+      "contact_work": [
+        0.01799017,
+        -0.01320734
+      ],
+      "work": 0.00478283,
+      "terminal_excess": 0.0047245,
+      "residual": -5.833e-05,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "20",
+      "contact_work": [
+        -8.5e-06,
+        -0.00600256
+      ],
+      "work": -0.00601106,
+      "terminal_excess": -0.00632286,
+      "residual": -0.0003118,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "21",
+      "contact_work": [
+        -1.625e-05,
+        -6.258e-05
+      ],
+      "work": -7.884e-05,
+      "terminal_excess": 4.578e-05,
+      "residual": 0.00012461,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "22",
+      "contact_work": [
+        -3.437e-05,
+        0.00606589
+      ],
+      "work": 0.00603152,
+      "terminal_excess": 0.0063715,
+      "residual": 0.00033998,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "L0",
+      "contact_work": [
+        -0.05431002,
+        -0.02535459
+      ],
+      "work": -0.07966461,
+      "terminal_excess": -0.0789175,
+      "residual": 0.00074711,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.05430269,
+        -0.02856068
+      ],
+      "work": -0.08286338,
+      "terminal_excess": -0.08334351,
+      "residual": -0.00048013,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "01",
+      "contact_work": [
+        0.02715482,
+        0.01643501
+      ],
+      "work": 0.04358983,
+      "terminal_excess": 0.04368019,
+      "residual": 9.036e-05,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "02",
+      "contact_work": [
+        -7.842e-05,
+        -0.00698732
+      ],
+      "work": -0.00706574,
+      "terminal_excess": -0.0068655,
+      "residual": 0.00020024,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "0L",
+      "contact_work": [
+        -0.05832268,
+        -0.02506035
+      ],
+      "work": -0.08338304,
+      "terminal_excess": -0.08291912,
+      "residual": 0.00046392,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "10",
+      "contact_work": [
+        0.0,
+        0.01797506
+      ],
+      "work": 0.01797506,
+      "terminal_excess": 0.0182724,
+      "residual": 0.00029734,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "11",
+      "contact_work": [
+        0.02710017,
+        0.0087833
+      ],
+      "work": 0.03588346,
+      "terminal_excess": 0.03547859,
+      "residual": -0.00040487,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "12",
+      "contact_work": [
+        -4.26e-06,
+        -1.308e-05
+      ],
+      "work": -1.734e-05,
+      "terminal_excess": 0.00042057,
+      "residual": 0.00043791,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "20",
+      "contact_work": [
+        0.0,
+        1.529e-05
+      ],
+      "work": 1.529e-05,
+      "terminal_excess": 0.00020885,
+      "residual": 0.00019356,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "21",
+      "contact_work": [
+        0.02717912,
+        -0.00849172
+      ],
+      "work": 0.0186874,
+      "terminal_excess": 0.01852608,
+      "residual": -0.00016132,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "22",
+      "contact_work": [
+        -3.614e-05,
+        0.00700088
+      ],
+      "work": 0.00696474,
+      "terminal_excess": 0.00711536,
+      "residual": 0.00015063,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "L0",
+      "contact_work": [
+        0.0,
+        -0.05431515
+      ],
+      "work": -0.05431515,
+      "terminal_excess": -0.05581284,
+      "residual": -0.00149768,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "1",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        -0.05831761,
+        -0.02656964
+      ],
+      "work": -0.08488725,
+      "terminal_excess": -0.08351803,
+      "residual": 0.00136922,
+      "simultaneous_radius": 0.03115331
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "01",
+      "contact_work": [
+        0.0,
+        0.01963071
+      ],
+      "work": 0.01963071,
+      "terminal_excess": 0.01961327,
+      "residual": -1.745e-05,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "02",
+      "contact_work": [
+        0.0,
+        -1.8e-05
+      ],
+      "work": -1.8e-05,
+      "terminal_excess": 0.00020695,
+      "residual": 0.00022495,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "0L",
+      "contact_work": [
+        0.0,
+        -0.02944126
+      ],
+      "work": -0.02944126,
+      "terminal_excess": -0.02878284,
+      "residual": 0.00065841,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "10",
+      "contact_work": [
+        0.00134076,
+        0.0090077
+      ],
+      "work": 0.01034846,
+      "terminal_excess": 0.0102272,
+      "residual": -0.00012126,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "11",
+      "contact_work": [
+        0.00133863,
+        0.0097719
+      ],
+      "work": 0.01111053,
+      "terminal_excess": 0.0110836,
+      "residual": -2.693e-05,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "12",
+      "contact_work": [
+        0.00134262,
+        -0.00982584
+      ],
+      "work": -0.00848322,
+      "terminal_excess": -0.0087862,
+      "residual": -0.00030298,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "20",
+      "contact_work": [
+        6.77e-06,
+        0.00086342
+      ],
+      "work": 0.00087019,
+      "terminal_excess": 0.00081921,
+      "residual": -5.098e-05,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "21",
+      "contact_work": [
+        4.28e-06,
+        2.64e-05
+      ],
+      "work": 3.068e-05,
+      "terminal_excess": -0.00015926,
+      "residual": -0.00018994,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "22",
+      "contact_work": [
+        1.071e-05,
+        -0.00079274
+      ],
+      "work": -0.00078204,
+      "terminal_excess": -0.00083351,
+      "residual": -5.148e-05,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "L0",
+      "contact_work": [
+        -0.00013662,
+        -0.01593439
+      ],
+      "work": -0.01607101,
+      "terminal_excess": -0.01621151,
+      "residual": -0.0001405,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.00013632,
+        -0.01432517
+      ],
+      "work": -0.01446149,
+      "terminal_excess": -0.01546001,
+      "residual": -0.00099852,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "01",
+      "contact_work": [
+        0.01957872,
+        -0.00116189
+      ],
+      "work": 0.01841683,
+      "terminal_excess": 0.01813126,
+      "residual": -0.00028557,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "02",
+      "contact_work": [
+        -3.437e-05,
+        0.00181317
+      ],
+      "work": 0.0017788,
+      "terminal_excess": 0.00165462,
+      "residual": -0.00012417,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "0L",
+      "contact_work": [
+        -0.02944112,
+        0.000982
+      ],
+      "work": -0.02845913,
+      "terminal_excess": -0.02756786,
+      "residual": 0.00089126,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "10",
+      "contact_work": [
+        0.0,
+        0.00133935
+      ],
+      "work": 0.00133935,
+      "terminal_excess": 0.00136757,
+      "residual": 2.822e-05,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "11",
+      "contact_work": [
+        0.01959215,
+        0.00065065
+      ],
+      "work": 0.0202428,
+      "terminal_excess": 0.0199852,
+      "residual": -0.0002576,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "12",
+      "contact_work": [
+        3.085e-05,
+        5e-07
+      ],
+      "work": 3.135e-05,
+      "terminal_excess": 0.00017929,
+      "residual": 0.00014794,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "20",
+      "contact_work": [
+        0.0,
+        2.051e-05
+      ],
+      "work": 2.051e-05,
+      "terminal_excess": -1.526e-05,
+      "residual": -3.577e-05,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "21",
+      "contact_work": [
+        0.01967898,
+        -0.00068437
+      ],
+      "work": 0.0189946,
+      "terminal_excess": 0.01886082,
+      "residual": -0.00013379,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "22",
+      "contact_work": [
+        7.756e-05,
+        -0.00180963
+      ],
+      "work": -0.00173207,
+      "terminal_excess": -0.00163269,
+      "residual": 9.938e-05,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "L0",
+      "contact_work": [
+        0.0,
+        -0.00012632
+      ],
+      "work": -0.00012632,
+      "terminal_excess": 0.00104141,
+      "residual": 0.00116773,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "10",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        -0.02950575,
+        -6.414e-05
+      ],
+      "work": -0.02956989,
+      "terminal_excess": -0.02922916,
+      "residual": 0.00034073,
+      "simultaneous_radius": 0.03049817
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "01",
+      "contact_work": [
+        0.0,
+        0.02624759
+      ],
+      "work": 0.02624759,
+      "terminal_excess": 0.02634716,
+      "residual": 9.957e-05,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "02",
+      "contact_work": [
+        0.0,
+        2.925e-05
+      ],
+      "work": 2.925e-05,
+      "terminal_excess": 0.00017166,
+      "residual": 0.00014241,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "0L",
+      "contact_work": [
+        0.0,
+        0.010953
+      ],
+      "work": 0.010953,
+      "terminal_excess": 0.01010513,
+      "residual": -0.00084786,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "10",
+      "contact_work": [
+        0.01449928,
+        0.02077536
+      ],
+      "work": 0.03527463,
+      "terminal_excess": 0.03553677,
+      "residual": 0.00026213,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "11",
+      "contact_work": [
+        0.01454027,
+        0.01295842
+      ],
+      "work": 0.02749868,
+      "terminal_excess": 0.02739906,
+      "residual": -9.962e-05,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "12",
+      "contact_work": [
+        0.01443484,
+        -0.01297183
+      ],
+      "work": 0.00146301,
+      "terminal_excess": 0.00155067,
+      "residual": 8.767e-05,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "20",
+      "contact_work": [
+        -2.7e-07,
+        -0.00740992
+      ],
+      "work": -0.0074102,
+      "terminal_excess": -0.00713921,
+      "residual": 0.00027099,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "21",
+      "contact_work": [
+        0.00013882,
+        -4.365e-05
+      ],
+      "work": 9.516e-05,
+      "terminal_excess": 0.00011635,
+      "residual": 2.118e-05,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "22",
+      "contact_work": [
+        1.27e-05,
+        0.00734831
+      ],
+      "work": 0.00736101,
+      "terminal_excess": 0.00720406,
+      "residual": -0.00015696,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "L0",
+      "contact_work": [
+        -0.01423807,
+        0.01458883
+      ],
+      "work": 0.00035076,
+      "terminal_excess": -0.00034714,
+      "residual": -0.0006979,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.01424891,
+        0.00536362
+      ],
+      "work": -0.00888529,
+      "terminal_excess": -0.0074749,
+      "residual": 0.00141039,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "01",
+      "contact_work": [
+        0.02623414,
+        0.01550464
+      ],
+      "work": 0.04173878,
+      "terminal_excess": 0.04173279,
+      "residual": -5.99e-06,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "02",
+      "contact_work": [
+        -3.77e-06,
+        -0.00789856
+      ],
+      "work": -0.00790234,
+      "terminal_excess": -0.0079174,
+      "residual": -1.507e-05,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "0L",
+      "contact_work": [
+        0.01100603,
+        -0.00338162
+      ],
+      "work": 0.0076244,
+      "terminal_excess": 0.00740147,
+      "residual": -0.00022294,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "10",
+      "contact_work": [
+        0.0,
+        0.01452976
+      ],
+      "work": 0.01452976,
+      "terminal_excess": 0.01440907,
+      "residual": -0.00012069,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "11",
+      "contact_work": [
+        0.02631722,
+        0.00704478
+      ],
+      "work": 0.033362,
+      "terminal_excess": 0.03343391,
+      "residual": 7.191e-05,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "12",
+      "contact_work": [
+        5.364e-05,
+        -2.216e-05
+      ],
+      "work": 3.148e-05,
+      "terminal_excess": -0.00010395,
+      "residual": -0.00013543,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "20",
+      "contact_work": [
+        0.0,
+        -4.04e-05
+      ],
+      "work": -4.04e-05,
+      "terminal_excess": 0.00014305,
+      "residual": 0.00018345,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "21",
+      "contact_work": [
+        0.02626468,
+        -0.00683835
+      ],
+      "work": 0.01942634,
+      "terminal_excess": 0.01957893,
+      "residual": 0.0001526,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "22",
+      "contact_work": [
+        3.278e-05,
+        0.00783879
+      ],
+      "work": 0.00787157,
+      "terminal_excess": 0.00785351,
+      "residual": -1.806e-05,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "L0",
+      "contact_work": [
+        0.0,
+        -0.01437082
+      ],
+      "work": -0.01437082,
+      "terminal_excess": -0.01467514,
+      "residual": -0.00030432,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "2",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        0.01096174,
+        -0.00701951
+      ],
+      "work": 0.00394224,
+      "terminal_excess": 0.00420189,
+      "residual": 0.00025965,
+      "simultaneous_radius": 0.03106694
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "01",
+      "contact_work": [
+        0.0,
+        0.02530269
+      ],
+      "work": 0.02530269,
+      "terminal_excess": 0.02535725,
+      "residual": 5.455e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "02",
+      "contact_work": [
+        0.0,
+        -2.009e-05
+      ],
+      "work": -2.009e-05,
+      "terminal_excess": 5.72e-06,
+      "residual": 2.581e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "0L",
+      "contact_work": [
+        0.0,
+        0.06167066
+      ],
+      "work": 0.06167066,
+      "terminal_excess": 0.06230164,
+      "residual": 0.00063097,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "10",
+      "contact_work": [
+        0.0280507,
+        0.01864285
+      ],
+      "work": 0.04669355,
+      "terminal_excess": 0.04641438,
+      "residual": -0.00027918,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "11",
+      "contact_work": [
+        0.02799267,
+        0.01227322
+      ],
+      "work": 0.04026589,
+      "terminal_excess": 0.04027653,
+      "residual": 1.064e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "12",
+      "contact_work": [
+        0.0280006,
+        -0.01209557
+      ],
+      "work": 0.01590504,
+      "terminal_excess": 0.01602936,
+      "residual": 0.00012432,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "20",
+      "contact_work": [
+        -3.161e-05,
+        -0.00551672
+      ],
+      "work": -0.00554833,
+      "terminal_excess": -0.00554943,
+      "residual": -1.1e-06,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "21",
+      "contact_work": [
+        2.308e-05,
+        -0.00010615
+      ],
+      "work": -8.306e-05,
+      "terminal_excess": -7.153e-05,
+      "residual": 1.154e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "22",
+      "contact_work": [
+        5.44e-05,
+        0.00551643
+      ],
+      "work": 0.00557083,
+      "terminal_excess": 0.00608635,
+      "residual": 0.00051552,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "L0",
+      "contact_work": [
+        0.09682737,
+        0.03127239
+      ],
+      "work": 0.12809976,
+      "terminal_excess": 0.12840652,
+      "residual": 0.00030677,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        0.09683868,
+        0.02998707
+      ],
+      "work": 0.12682575,
+      "terminal_excess": 0.12799072,
+      "residual": 0.00116497,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "01",
+      "contact_work": [
+        0.02526752,
+        0.01886537
+      ],
+      "work": 0.04413289,
+      "terminal_excess": 0.04408455,
+      "residual": -4.834e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "02",
+      "contact_work": [
+        -3.998e-05,
+        -0.00442012
+      ],
+      "work": -0.0044601,
+      "terminal_excess": -0.00425339,
+      "residual": 0.00020671,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "0L",
+      "contact_work": [
+        0.06172125,
+        0.0487124
+      ],
+      "work": 0.11043365,
+      "terminal_excess": 0.10941029,
+      "residual": -0.00102336,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "10",
+      "contact_work": [
+        0.0,
+        0.02801495
+      ],
+      "work": 0.02801495,
+      "terminal_excess": 0.02799606,
+      "residual": -1.889e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "11",
+      "contact_work": [
+        0.02526903,
+        0.01365613
+      ],
+      "work": 0.03892516,
+      "terminal_excess": 0.03887081,
+      "residual": -5.435e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "12",
+      "contact_work": [
+        3.025e-05,
+        3.461e-05
+      ],
+      "work": 6.486e-05,
+      "terminal_excess": 3.433e-05,
+      "residual": -3.052e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "20",
+      "contact_work": [
+        0.0,
+        -4.254e-05
+      ],
+      "work": -4.254e-05,
+      "terminal_excess": -3.052e-05,
+      "residual": 1.203e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "21",
+      "contact_work": [
+        0.02524528,
+        -0.01348607
+      ],
+      "work": 0.01175921,
+      "terminal_excess": 0.01161385,
+      "residual": -0.00014536,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "22",
+      "contact_work": [
+        -3.232e-05,
+        0.00437483
+      ],
+      "work": 0.00434251,
+      "terminal_excess": 0.00425148,
+      "residual": -9.103e-05,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "L0",
+      "contact_work": [
+        0.0,
+        0.09694852
+      ],
+      "work": 0.09694852,
+      "terminal_excess": 0.09782791,
+      "residual": 0.0008794,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 0,
+      "port": "4",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        0.0617205,
+        0.04713018
+      ],
+      "work": 0.10885068,
+      "terminal_excess": 0.10802364,
+      "residual": -0.00082703,
+      "simultaneous_radius": 0.0312998
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "01",
+      "contact_work": [
+        0.0,
+        0.02715385
+      ],
+      "work": 0.02715385,
+      "terminal_excess": 0.02739239,
+      "residual": 0.00023853,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "02",
+      "contact_work": [
+        0.0,
+        0.00014126
+      ],
+      "work": 0.00014126,
+      "terminal_excess": -5.436e-05,
+      "residual": -0.00019562,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "0L",
+      "contact_work": [
+        0.0,
+        -0.05832313
+      ],
+      "work": -0.05832313,
+      "terminal_excess": -0.05799198,
+      "residual": 0.00033115,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "10",
+      "contact_work": [
+        0.01795539,
+        0.02000574
+      ],
+      "work": 0.03796113,
+      "terminal_excess": 0.03784847,
+      "residual": -0.00011265,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "11",
+      "contact_work": [
+        0.01792864,
+        0.01338702
+      ],
+      "work": 0.03131566,
+      "terminal_excess": 0.03139305,
+      "residual": 7.739e-05,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "12",
+      "contact_work": [
+        0.01803339,
+        -0.01315136
+      ],
+      "work": 0.00488202,
+      "terminal_excess": 0.0045023,
+      "residual": -0.00037973,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "20",
+      "contact_work": [
+        -1.658e-05,
+        -0.006127
+      ],
+      "work": -0.00614358,
+      "terminal_excess": -0.00568104,
+      "residual": 0.00046254,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "21",
+      "contact_work": [
+        3.652e-05,
+        2.713e-05
+      ],
+      "work": 6.365e-05,
+      "terminal_excess": 0.00049782,
+      "residual": 0.00043417,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "22",
+      "contact_work": [
+        1.67e-06,
+        0.00604755
+      ],
+      "work": 0.00604922,
+      "terminal_excess": 0.00612259,
+      "residual": 7.336e-05,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "L0",
+      "contact_work": [
+        -0.0542247,
+        -0.02536891
+      ],
+      "work": -0.07959362,
+      "terminal_excess": -0.07966709,
+      "residual": -7.347e-05,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.05425844,
+        -0.02855688
+      ],
+      "work": -0.08281532,
+      "terminal_excess": -0.08320618,
+      "residual": -0.00039086,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "01",
+      "contact_work": [
+        0.02718501,
+        0.01643645
+      ],
+      "work": 0.04362146,
+      "terminal_excess": 0.0438776,
+      "residual": 0.00025614,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "02",
+      "contact_work": [
+        -6.23e-06,
+        -0.00702016
+      ],
+      "work": -0.00702639,
+      "terminal_excess": -0.00682259,
+      "residual": 0.0002038,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "0L",
+      "contact_work": [
+        -0.05828785,
+        -0.02506149
+      ],
+      "work": -0.08334933,
+      "terminal_excess": -0.08369637,
+      "residual": -0.00034703,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "10",
+      "contact_work": [
+        0.0,
+        0.01794526
+      ],
+      "work": 0.01794526,
+      "terminal_excess": 0.01799011,
+      "residual": 4.485e-05,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "11",
+      "contact_work": [
+        0.02719892,
+        0.00872436
+      ],
+      "work": 0.03592329,
+      "terminal_excess": 0.03574371,
+      "residual": -0.00017957,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "12",
+      "contact_work": [
+        -2.74e-05,
+        -3.34e-06
+      ],
+      "work": -3.074e-05,
+      "terminal_excess": -0.00024796,
+      "residual": -0.00021721,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "20",
+      "contact_work": [
+        0.0,
+        6.076e-05
+      ],
+      "work": 6.076e-05,
+      "terminal_excess": 2.289e-05,
+      "residual": -3.787e-05,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "21",
+      "contact_work": [
+        0.02718715,
+        -0.00851234
+      ],
+      "work": 0.01867481,
+      "terminal_excess": 0.01891518,
+      "residual": 0.00024037,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "22",
+      "contact_work": [
+        -3.792e-05,
+        0.00705196
+      ],
+      "work": 0.00701404,
+      "terminal_excess": 0.00719166,
+      "residual": 0.00017762,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "L0",
+      "contact_work": [
+        0.0,
+        -0.05430778
+      ],
+      "work": -0.05430778,
+      "terminal_excess": -0.05581856,
+      "residual": -0.00151078,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "1",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        -0.05829893,
+        -0.02653574
+      ],
+      "work": -0.08483467,
+      "terminal_excess": -0.08617306,
+      "residual": -0.00133839,
+      "simultaneous_radius": 0.03115314
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "01",
+      "contact_work": [
+        0.0,
+        0.01957194
+      ],
+      "work": 0.01957194,
+      "terminal_excess": 0.01956081,
+      "residual": -1.112e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "02",
+      "contact_work": [
+        0.0,
+        6.688e-05
+      ],
+      "work": 6.688e-05,
+      "terminal_excess": -0.00010014,
+      "residual": -0.00016701,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "0L",
+      "contact_work": [
+        0.0,
+        -0.02938475
+      ],
+      "work": -0.02938475,
+      "terminal_excess": -0.0306282,
+      "residual": -0.00124345,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "10",
+      "contact_work": [
+        0.00133796,
+        0.00899617
+      ],
+      "work": 0.01033413,
+      "terminal_excess": 0.01040268,
+      "residual": 6.855e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "11",
+      "contact_work": [
+        0.00131997,
+        0.00976862
+      ],
+      "work": 0.01108859,
+      "terminal_excess": 0.01103497,
+      "residual": -5.363e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "12",
+      "contact_work": [
+        0.00134594,
+        -0.00977627
+      ],
+      "work": -0.00843033,
+      "terminal_excess": -0.00805187,
+      "residual": 0.00037846,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "20",
+      "contact_work": [
+        6.17e-06,
+        0.00078056
+      ],
+      "work": 0.00078673,
+      "terminal_excess": 0.00049114,
+      "residual": -0.00029559,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "21",
+      "contact_work": [
+        1.513e-05,
+        7.862e-05
+      ],
+      "work": 9.375e-05,
+      "terminal_excess": -9.5e-07,
+      "residual": -9.47e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "22",
+      "contact_work": [
+        1.001e-05,
+        -0.00082248
+      ],
+      "work": -0.00081247,
+      "terminal_excess": -0.00078678,
+      "residual": 2.568e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "L0",
+      "contact_work": [
+        -0.00012664,
+        -0.01596397
+      ],
+      "work": -0.01609061,
+      "terminal_excess": -0.01466656,
+      "residual": 0.00142405,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.00011847,
+        -0.01431842
+      ],
+      "work": -0.01443689,
+      "terminal_excess": -0.01451302,
+      "residual": -7.613e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "01",
+      "contact_work": [
+        0.01954316,
+        -0.00116691
+      ],
+      "work": 0.01837625,
+      "terminal_excess": 0.01840401,
+      "residual": 2.776e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "02",
+      "contact_work": [
+        5.228e-05,
+        0.00180587
+      ],
+      "work": 0.00185816,
+      "terminal_excess": 0.00192165,
+      "residual": 6.35e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "0L",
+      "contact_work": [
+        -0.02949649,
+        0.0009792
+      ],
+      "work": -0.02851729,
+      "terminal_excess": -0.0277319,
+      "residual": 0.00078539,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "10",
+      "contact_work": [
+        0.0,
+        0.00133408
+      ],
+      "work": 0.00133408,
+      "terminal_excess": 0.00136089,
+      "residual": 2.682e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "11",
+      "contact_work": [
+        0.01957403,
+        0.00064697
+      ],
+      "work": 0.02022101,
+      "terminal_excess": 0.02035046,
+      "residual": 0.00012945,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "12",
+      "contact_work": [
+        -3.097e-05,
+        9.73e-06
+      ],
+      "work": -2.123e-05,
+      "terminal_excess": -0.00016594,
+      "residual": -0.00014471,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "20",
+      "contact_work": [
+        0.0,
+        -3e-08
+      ],
+      "work": -3e-08,
+      "terminal_excess": 8.392e-05,
+      "residual": 8.395e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "21",
+      "contact_work": [
+        0.01955726,
+        -0.00066512
+      ],
+      "work": 0.01889214,
+      "terminal_excess": 0.01882458,
+      "residual": -6.756e-05,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "22",
+      "contact_work": [
+        -7.27e-06,
+        -0.00179391
+      ],
+      "work": -0.00180118,
+      "terminal_excess": -0.00129414,
+      "residual": 0.00050704,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "L0",
+      "contact_work": [
+        0.0,
+        -0.00012154
+      ],
+      "work": -0.00012154,
+      "terminal_excess": 0.00040245,
+      "residual": 0.00052399,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "10",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        -0.0294356,
+        -4.589e-05
+      ],
+      "work": -0.02948149,
+      "terminal_excess": -0.03207684,
+      "residual": -0.00259534,
+      "simultaneous_radius": 0.03049809
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "01",
+      "contact_work": [
+        0.0,
+        0.02632564
+      ],
+      "work": 0.02632564,
+      "terminal_excess": 0.02625179,
+      "residual": -7.384e-05,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "02",
+      "contact_work": [
+        0.0,
+        -0.00012775
+      ],
+      "work": -0.00012775,
+      "terminal_excess": 0.00029469,
+      "residual": 0.00042243,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "0L",
+      "contact_work": [
+        0.0,
+        0.01100609
+      ],
+      "work": 0.01100609,
+      "terminal_excess": 0.01018333,
+      "residual": -0.00082275,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "10",
+      "contact_work": [
+        0.01452443,
+        0.02084044
+      ],
+      "work": 0.03536487,
+      "terminal_excess": 0.03509426,
+      "residual": -0.00027061,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "11",
+      "contact_work": [
+        0.01456611,
+        0.01295813
+      ],
+      "work": 0.02752424,
+      "terminal_excess": 0.02751923,
+      "residual": -5.02e-06,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "12",
+      "contact_work": [
+        0.0145245,
+        -0.01282367
+      ],
+      "work": 0.00170083,
+      "terminal_excess": 0.00185585,
+      "residual": 0.00015502,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "20",
+      "contact_work": [
+        -1.154e-05,
+        -0.00730803
+      ],
+      "work": -0.00731957,
+      "terminal_excess": -0.00732231,
+      "residual": -2.74e-06,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "21",
+      "contact_work": [
+        5.003e-05,
+        7.13e-05
+      ],
+      "work": 0.00012133,
+      "terminal_excess": -0.0001545,
+      "residual": -0.00027583,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "22",
+      "contact_work": [
+        1.704e-05,
+        0.0073323
+      ],
+      "work": 0.00734934,
+      "terminal_excess": 0.00730515,
+      "residual": -4.419e-05,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "L0",
+      "contact_work": [
+        -0.01421524,
+        0.01463969
+      ],
+      "work": 0.00042444,
+      "terminal_excess": 0.00022507,
+      "residual": -0.00019938,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        -0.01428144,
+        0.00542732
+      ],
+      "work": -0.00885412,
+      "terminal_excess": -0.00959206,
+      "residual": -0.00073793,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "01",
+      "contact_work": [
+        0.02639354,
+        0.01556711
+      ],
+      "work": 0.04196065,
+      "terminal_excess": 0.04201317,
+      "residual": 5.252e-05,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "02",
+      "contact_work": [
+        4.013e-05,
+        -0.00782942
+      ],
+      "work": -0.00778929,
+      "terminal_excess": -0.00765705,
+      "residual": 0.00013224,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "0L",
+      "contact_work": [
+        0.01103454,
+        -0.00336834
+      ],
+      "work": 0.0076662,
+      "terminal_excess": 0.00821209,
+      "residual": 0.00054589,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "10",
+      "contact_work": [
+        0.0,
+        0.01455219
+      ],
+      "work": 0.01455219,
+      "terminal_excess": 0.01455307,
+      "residual": 8.8e-07,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "11",
+      "contact_work": [
+        0.02631851,
+        0.00709271
+      ],
+      "work": 0.03341122,
+      "terminal_excess": 0.03331184,
+      "residual": -9.937e-05,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "12",
+      "contact_work": [
+        -1.035e-05,
+        1.99e-05
+      ],
+      "work": 9.55e-06,
+      "terminal_excess": -0.00012684,
+      "residual": -0.00013639,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "20",
+      "contact_work": [
+        0.0,
+        3.536e-05
+      ],
+      "work": 3.536e-05,
+      "terminal_excess": -0.0001421,
+      "residual": -0.00017746,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "21",
+      "contact_work": [
+        0.02634521,
+        -0.00680717
+      ],
+      "work": 0.01953805,
+      "terminal_excess": 0.01928711,
+      "residual": -0.00025094,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "22",
+      "contact_work": [
+        2.065e-05,
+        0.00785454
+      ],
+      "work": 0.0078752,
+      "terminal_excess": 0.00768471,
+      "residual": -0.00019049,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "L0",
+      "contact_work": [
+        0.0,
+        -0.01426221
+      ],
+      "work": -0.01426221,
+      "terminal_excess": -0.01337433,
+      "residual": 0.00088788,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "2",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        0.01104003,
+        -0.00707595
+      ],
+      "work": 0.00396409,
+      "terminal_excess": 0.00376415,
+      "residual": -0.00019993,
+      "simultaneous_radius": 0.03106699
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "01",
+      "contact_work": [
+        0.0,
+        0.02534027
+      ],
+      "work": 0.02534027,
+      "terminal_excess": 0.02509499,
+      "residual": -0.00024528,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "02",
+      "contact_work": [
+        0.0,
+        2.184e-05
+      ],
+      "work": 2.184e-05,
+      "terminal_excess": -2.193e-05,
+      "residual": -4.378e-05,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "0L",
+      "contact_work": [
+        0.0,
+        0.06175141
+      ],
+      "work": 0.06175141,
+      "terminal_excess": 0.06184292,
+      "residual": 9.151e-05,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "10",
+      "contact_work": [
+        0.02792649,
+        0.01866784
+      ],
+      "work": 0.04659433,
+      "terminal_excess": 0.04690838,
+      "residual": 0.00031405,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "11",
+      "contact_work": [
+        0.02790019,
+        0.0123123
+      ],
+      "work": 0.04021249,
+      "terminal_excess": 0.04050827,
+      "residual": 0.00029578,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "12",
+      "contact_work": [
+        0.02797678,
+        -0.01212684
+      ],
+      "work": 0.01584993,
+      "terminal_excess": 0.01590061,
+      "residual": 5.068e-05,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "20",
+      "contact_work": [
+        -5.944e-05,
+        -0.00555152
+      ],
+      "work": -0.00561096,
+      "terminal_excess": -0.00560951,
+      "residual": 1.45e-06,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "21",
+      "contact_work": [
+        -3.368e-05,
+        2.213e-05
+      ],
+      "work": -1.155e-05,
+      "terminal_excess": -0.00033188,
+      "residual": -0.00032032,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "22",
+      "contact_work": [
+        -0.00010217,
+        0.00552308
+      ],
+      "work": 0.00542091,
+      "terminal_excess": 0.00571728,
+      "residual": 0.00029637,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "L0",
+      "contact_work": [
+        0.09684022,
+        0.03122387
+      ],
+      "work": 0.12806409,
+      "terminal_excess": 0.12697697,
+      "residual": -0.00108712,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "forward",
+      "load": "LL",
+      "contact_work": [
+        0.09684278,
+        0.03004467
+      ],
+      "work": 0.12688744,
+      "terminal_excess": 0.12647247,
+      "residual": -0.00041497,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "00",
+      "contact_work": [
+        0.0,
+        0.0
+      ],
+      "work": 0.0,
+      "terminal_excess": 0.0,
+      "residual": 0.0,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "01",
+      "contact_work": [
+        0.02529342,
+        0.01886616
+      ],
+      "work": 0.04415958,
+      "terminal_excess": 0.04439163,
+      "residual": 0.00023205,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "02",
+      "contact_work": [
+        1.212e-05,
+        -0.00443807
+      ],
+      "work": -0.00442595,
+      "terminal_excess": -0.00439739,
+      "residual": 2.856e-05,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "0L",
+      "contact_work": [
+        0.06174794,
+        0.04869285
+      ],
+      "work": 0.11044079,
+      "terminal_excess": 0.11179352,
+      "residual": 0.00135272,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "10",
+      "contact_work": [
+        0.0,
+        0.02795913
+      ],
+      "work": 0.02795913,
+      "terminal_excess": 0.02792358,
+      "residual": -3.555e-05,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "11",
+      "contact_work": [
+        0.02528829,
+        0.01358082
+      ],
+      "work": 0.03886911,
+      "terminal_excess": 0.03892326,
+      "residual": 5.416e-05,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "12",
+      "contact_work": [
+        -1.853e-05,
+        4.929e-05
+      ],
+      "work": 3.077e-05,
+      "terminal_excess": -0.00019169,
+      "residual": -0.00022246,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "20",
+      "contact_work": [
+        0.0,
+        5.6e-07
+      ],
+      "work": 5.6e-07,
+      "terminal_excess": 2.384e-05,
+      "residual": 2.328e-05,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "21",
+      "contact_work": [
+        0.0252886,
+        -0.01351177
+      ],
+      "work": 0.01177684,
+      "terminal_excess": 0.01138783,
+      "residual": -0.00038901,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "22",
+      "contact_work": [
+        -3.232e-05,
+        0.00428814
+      ],
+      "work": 0.00425583,
+      "terminal_excess": 0.00439072,
+      "residual": 0.00013489,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "L0",
+      "contact_work": [
+        0.0,
+        0.09685708
+      ],
+      "work": 0.09685708,
+      "terminal_excess": 0.09541512,
+      "residual": -0.00144196,
+      "simultaneous_radius": 0.03129976
+    },
+    {
+      "station": 1,
+      "port": "4",
+      "order": "reverse",
+      "load": "LL",
+      "contact_work": [
+        0.0617135,
+        0.04710227
+      ],
+      "work": 0.10881577,
+      "terminal_excess": 0.10842896,
+      "residual": -0.00038681,
+      "simultaneous_radius": 0.03129976
+    }
+  ],
+  "interpretation": {
+    "OW-02": "Partial. Mean drive work on the chosen three-rung material dials is accounted for. This angular dial gives one expected rung for every real and tracial input. A source-specific localized rest energy and independent prediction remain open.",
+    "OW-03": "Partial. The same dial mean coexists with a rotating hand and a tracial null. A constant per occupied source cancels from every stopped turn-work operator. The absolute mass side of the rest-clock relation remains open."
+  },
+  "counts_sha256": "bc073418c0d237a93c01644e76173b7a285f94853163ee4a7106287cbccff055"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "oph.mv.ow09_full_filing_packet.v1",
+  "row": "OW-09",
+  "literal_criterion": "Identify electrically neutral, light excitations among the products of a decay.",
+  "requested_credit": "full",
+  "scientific_verdict": "PASS at finite source/current/operational-inertia scope per independent component reviews; final packet verdict in REVIEW.json",
+  "filing_verdict": "HOLD",
+  "submittable": false,
+  "platform_award_claimed": false,
+  "full_packet_audit": "The final independent G6 record is REVIEW.md/json. Component reviews do not substitute for it.",
+  "local_obligations": [
+    "Bind the exact nominated local source version and verify clean extraction.",
+    "Complete the version-bound full-packet G6 audit."
+  ],
+  "release_obligations": [
+    "Eligible public immutable source/pin and required upstream task/registration/release checks.",
+    "Owner release authorization; current instruction is no PR or push."
+  ],
+  "scientific_scope": "Actual native internal ejectum; zero calibrated finite Coulomb-current excess; same-source finite transport inertia below6% of fixed reference on N32 with physical-port rod and independent strong-hand time; no SM/eV/Lorentz-continuum claim."
+}

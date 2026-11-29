@@ -1,0 +1,12 @@
+# Two local readouts of a shared service
+
+The question is whether the polarization reported by observers on a twelve-port board must survive a specified sequence of bookings. The earlier local release establishes this for a particular homogeneous two-endpoint service by entangled calibration. Here the two observers independently prepare and read single registers, then compare classical records. The prior stability result, original pilots and alternative channels are known. This is a local calibration study on the occupied first triplet.
+
+Use the signed-probe preparation, all 60 ordered edges, both reachable booking settings and the separately constructed single-register decoder of the existing release. Each trial uses fresh material. Fix these two records in advance.
+
+1. Each observer independently chooses a uniform label from the same orthonormal triplet basis. The pair succeeds when both returned labels equal their launch labels in the turned output frame.
+2. Both observers launch the equal, positive superposition of their three local labels. Each checks for that same superposition in the turned frame. The pair succeeds when both detectors click.
+
+Count sector leakage, an orthogonal outcome, or either partner missing as a failure. Retain the nine conditional label returns as well as the uniform average and the joint interference return. Unit returns in both tests must force the target service on every occupied input, including one entangled with other ports. Either return below one rejects the exact equality. Propagate their errors through the existing two-copy stability theorem for a fixed public tape. Use the baseline address exchange, coherent exchange and erasure controls. Also try a joint phase that only the interference reading detects, and explicit leakage into the other triplet. Test mixed noise channels and coherent perturbations against an independently calculated distance upper bound.
+
+Record probabilities from the exact finite model, numerically evaluated. Any zero-failure counting forecast must be labelled hypothetical. The separately sealed, prospective independent-history experiment supplies no data here. The choice chronology and public registration have their own audit. [Source and decoder](../independent_release/channel.py) · [Existing terminal theorem](../independent_release/ReleaseBound.lean) · [Release audit](../../release/row_04/CHECKLIST.md)

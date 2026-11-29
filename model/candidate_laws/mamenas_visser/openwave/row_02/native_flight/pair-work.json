@@ -1,0 +1,105 @@
+{
+ "schema": "mv.ow02.pair_work_ambiguity.v1",
+ "source_hashes": {
+  "model/candidate_laws/mamenas_visser/openwave/row_02/results.json": "bd189b8509f48293d973dc1881a8107963c14e7fbe30cbcb022f037cc11c208e",
+  "model/experiments/mamenas_visser_family_measurements/nucleons/archive_cell.json": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+  "model/experiments/mamenas_visser_family_measurements/rest_mass/results.json": "8c3847a614c6e7280f57ca41553880ffbe2c9237e6a8fecd30403e2db721111f",
+  "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/time-balance.json": "ddbd95e33eaefe4ca9f5759cccd5e0a4b15bd88ee449d9a1b0826b24b298b134",
+  "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/separated_work.py": "83ce83d541802fc36e0fd863028675064f6a92087a50ed062768c6bba396501e"
+ },
+ "archived_antipodal_counts_on_phase_scale": [
+  {
+   "separated": {
+    "energy_at_511_anchor_keV": 1024.3914147889,
+    "interval_keV": [
+     1002.71271733053,
+     1046.34148944132
+    ],
+    "computed_energy_keV": 1021.99999999999
+   },
+   "one_stock_detuned": {
+    "energy_at_511_anchor_keV": 1175.4881224529,
+    "interval_keV": [
+     1152.67385978502,
+     1198.58797749083
+    ],
+    "computed_energy_keV": 1174.92738765718
+   }
+  },
+  {
+   "separated": {
+    "energy_at_511_anchor_keV": 1022.53764673748,
+    "interval_keV": [
+     1000.73213254282,
+     1044.61566031727
+    ],
+    "computed_energy_keV": 1021.99999999999
+   },
+   "one_stock_detuned": {
+    "energy_at_511_anchor_keV": 1174.03768122068,
+    "interval_keV": [
+     1151.34943603621,
+     1197.00945711245
+    ],
+    "computed_energy_keV": 1174.92738765718
+   }
+  }
+ ],
+ "sector_defect": {
+  "max_commutator_with_total_material": 0.0,
+  "reference_keV_if_pair_is_additive": [
+   0,
+   511,
+   1022
+  ],
+  "reference_plus_pair_quarter_anchor_keV": [
+   0.0,
+   511.0,
+   1149.75
+  ]
+ },
+ "same_sector_cold_comparison": {
+  "1": {
+   "one_source_principal_and_lifted": 0.7698269633281027,
+   "single_warm_probability": 0.6527267982391276,
+   "cold_pair_energy_both": 0.0,
+   "two_source_principal": 1.539653926656205,
+   "two_source_lifted": 172.86543841821378,
+   "analytic_pair_difference": 171.3257844915576,
+   "max_phase_change_per_completed_word": 6.106226635438361e-16,
+   "max_energy_change_under_exchange_of_any_source_or_store": 4.440892098500626e-16
+  },
+  "2": {
+   "one_source_principal_and_lifted": 0.45647256299340233,
+   "single_warm_probability": 0.8423295430153468,
+   "cold_pair_energy_both": 0.0,
+   "two_source_principal": 0.912945125986805,
+   "two_source_lifted": 286.2274876476933,
+   "analytic_pair_difference": 285.31454252170647,
+   "max_phase_change_per_completed_word": 2.508410146262463e-15,
+   "max_energy_change_under_exchange_of_any_source_or_store": 0.0
+  },
+  "4": {
+   "one_source_principal_and_lifted": 0.3200342547302768,
+   "single_warm_probability": 0.8117813683287706,
+   "cold_pair_energy_both": 0.0,
+   "two_source_principal": 0.6400685094605537,
+   "two_source_lifted": 265.6352646275916,
+   "analytic_pair_difference": 264.99519611813105,
+   "max_phase_change_per_completed_word": 1.8490817803089887e-15,
+   "max_energy_change_under_exchange_of_any_source_or_store": 0.0
+  },
+  "10": {
+   "one_source_principal_and_lifted": 0.47529028429828496,
+   "single_warm_probability": 0.5448925790564063,
+   "cold_pair_energy_both": 0.0,
+   "two_source_principal": 0.9505805685965695,
+   "two_source_lifted": 120.34434041252271,
+   "analytic_pair_difference": 119.39375984392618,
+   "max_phase_change_per_completed_word": 1.4821483875836087e-15,
+   "max_energy_change_under_exchange_of_any_source_or_store": 0.0
+  }
+ },
+ "same_sector_units": "hbar per radar round trip; one archived weak word is 1/64 round trip"
+}

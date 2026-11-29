@@ -1,0 +1,35 @@
+{
+  "level": 13,
+  "cell": 0,
+  "screen_cells": 1342177280,
+  "peers": [
+    {
+      "port": 3,
+      "peer_cell": 268435456,
+      "peer_port": 0,
+      "peer_slot": 2,
+      "peer_sector": 0
+    },
+    {
+      "port": 1,
+      "peer_cell": 3,
+      "peer_port": 2,
+      "peer_slot": 2,
+      "peer_sector": 1
+    },
+    {
+      "port": 10,
+      "peer_cell": 67108864,
+      "peer_port": 8,
+      "peer_slot": 0,
+      "peer_sector": 1
+    }
+  ],
+  "cell_bytes_hex": {
+    "gates": "03218a",
+    "internal": "160d29410910019222",
+    "external": "f65000",
+    "internal2": "b21a01016aa324",
+    "external2": "e78040"
+  }
+}

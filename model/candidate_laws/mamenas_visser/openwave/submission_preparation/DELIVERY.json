@@ -1,0 +1,38 @@
+{
+  "law": "Mamenas\u2013Visser",
+  "prepared_on": "2026-11-29",
+  "reviewed_payload_sha256": "8fbaa411dd0854463f08baf72b253a32999d977e40907ce8039171e7402233aa",
+  "review_files_sha256": {
+    "review/CHOICES.md": "3fc270990e3a7d6826a2c313e188498799175bac8e9848f3b9ee4fa6dd2a3f5b",
+    "review/PRECEDENTS.md": "6ad5824f6d259230691a4e626e520b4d7340e7295748dd4c519b56f7a836ded2",
+    "review/REVIEW.json": "9511d712817e1c06309107c57df574b632e4b51c0528c25d43bc68ee23a36b4f",
+    "review/REVIEW.md": "6bf0ceb9f3a1d1d64fe14937c1688ae2b1d6e45299be48a44579e9be327aa6aa",
+    "review/check_preview.py": "fec69d9235bcd5e7f5abb3787971cf82d6dc9841d8b06bd01030ce3442d4aef2",
+    "review/clean-packets.json": "6bf32244122b333d3e07aefa246e4f946e9a46e5736d7483ab6ad1bc45aca849",
+    "review/clean_packets.py": "316d997bb8ffe4db22d981c20e466efc20c0d5e96812afce245321090720346d",
+    "review/clean_source.py": "3d692a2cdee04ae6775b1a40f220868cfd7b177d66a99243fbfeb7e43f5e4089",
+    "review/independent-results.json": "87d4698c6b831d679b9fbf317d80fd50917ee781a81980fba1abed0bdf6f8965",
+    "review/preview-replay.json": "312764f3532f970095526740d3407bc8cd0401a6a3dc6d00fcd42a9a2fc8f04e",
+    "review/recompute.py": "8d257da83e55634eeb7aa229b330142fde682769568944e5d1e91a3e8da2ebf4",
+    "review/source-replay.json": "7d5f9b3eff79818b21f905981984d7e84011ef8e62cf9e235a283d108d591dc9"
+  },
+  "assembly_script_sha256": "fc591d81ca50e8196aaf08180eb0031ca492cf41e3c611d01a517541da8136e8",
+  "archives_sha256": {
+    "packages/OW-19.zip": "2ce5e661048f8de1c98cab0ff5479765e16f76bbcb0d7200825a58b0f162c6af",
+    "packages/OW-26.zip": "ed18ba9526fb85c1a7b5581726d95b529a6be992d97e106e2345493ba84ac5c2",
+    "packages/OW-27.zip": "b50029dcb6f44a955c8bb9a3f58ffda1401846ce5ceae97627d4c29468fd471c",
+    "packages/OW-28.zip": "02f163aea873aa0800f3aab0a4bc357609e78f93de556d1280499bbbb12ca857"
+  },
+  "archive_bytes": {
+    "OW-19.zip": 6349838,
+    "OW-26.zip": 2010020,
+    "OW-27.zip": 2097147,
+    "OW-28.zip": 3719295
+  },
+  "archive_file_counts": {
+    "OW-19.zip": 170,
+    "OW-26.zip": 134,
+    "OW-27.zip": 142,
+    "OW-28.zip": 147
+  }
+}

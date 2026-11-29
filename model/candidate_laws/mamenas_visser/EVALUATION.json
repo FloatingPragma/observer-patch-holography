@@ -2140,9 +2140,23 @@
      "premises": [
       "PR-11"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "counterexample",
+     "note": "On the registered Qₚ = 0 seam instrument the two material readers certify six current directions and the real triplet algebra bounds the rank above by six. The gauge paper’s separate Qₚ gives eleven ordinary responses; its central direction requires a coherent bypass.",
+     "evidence": [
+      "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md",
+      "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/tangent.json",
+      "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/reference.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean"
+     ],
+     "demonstrated_measurement": {
+      "label": "Two readers resolve six native current directions",
+      "source": "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md",
+      "kind": "record",
+      "observer": "Two independently sampled sharp-triplet laboratories",
+      "instrument": "Linear and circular polarizers on thirty weakly booked seams and on independent zero-service specimens",
+      "clock": "One public seam service at the independently measured weak contrast",
+      "outcomes": "Both response matrices resolve six directions; the registered triplet representation supplies the matching upper bound."
+     }
     },
     {
      "id": "FT-GLOBAL",
@@ -2325,9 +2339,18 @@
      "sources": [
       "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "kind": "mixed",
+      "label": "Two returning material hands on a common pulse clock at independently ranged speeds",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md"
+     },
+     "note": "Four held out-and-back journeys at speeds 1/3 and 3/5 have two separately counted material hands on a common pulse trigger. Independent home radar events measure the speed, and the holders reunite at the stationary patch. All 16 phase forecasts pass. An ungated hand on identical proper durations resolves a different rate. Common time dilation across independent native clock mechanisms remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/PulseMetric.lean"
+     ]
     },
     {
      "id": "OBS-02",
@@ -2427,9 +2450,31 @@
       "model/experiments/contrast_clock/README.md",
       "model/experiments/cage/README.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "demonstrated_measurement": {
+      "kind": "record",
+      "label": "Two local material clocks predict each other's held readings on changing seams",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/README.md",
+      "observer": "Two separate simulated laboratories with their own enrollment and count banks.",
+      "instrument": "Tracial triplets with retained references, opposite sector hand and terminal signed spin quadratures.",
+      "clock": "One calibrated return angle per completed internal service, summed through the compared words.",
+      "outcomes": "One independent relative-rate calibration predicted the three held cumulative-angle intervals for each lab. Halving one rate failed all six."
+     },
+     "note": "At the registered zero-quadrupole setting, two unpolarized sector hands and independent retained references measure a common duration at multiple settings. One rate calibration, (3+√5)/2, predicts all six held words across two labs. Induction over the measured composition law establishes a common cumulative time for every finite internal word on this apparatus. An independent sector energy offset leaves its readings unchanged.",
+     "full_credit": {
+      "kind": "record",
+      "scope": "Two simulated finite-patch observers at zero quadrupole on the twelve native ports, using a retained spin reference and recorded service appointments.",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/results.json",
+      "observer": "Two separate simulated laboratories with their own enrollment and count banks.",
+      "clock": "One calibrated return angle per completed internal service, summed through the compared words.",
+      "instrument": "Tracial triplets with retained references, opposite sector hand and terminal signed spin quadratures.",
+      "outcomes": "One independent relative-rate calibration predicted the three held cumulative-angle intervals for each lab. Halving one rate failed all six."
+     },
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/ClockRatio.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/results.json"
+     ]
     },
     {
      "id": "PATCH-02",
@@ -2440,9 +2485,32 @@
       "model/candidate_laws/interval_echo/SPEC.md",
       "model/candidate_laws/interval_echo/clock.py"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "demonstrated_measurement": {
+      "label": "Two owners read both hands and the full moving history through one local reunion register",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "kind": "record",
+      "observer": "Each of two simulated laboratories hosts a stationary and a returning patch owner.",
+      "instrument": "An adjacent-port whole-register exchange carries the hand, count, owner token and complete segment records. Both owners have access to the retained local reunion memory.",
+      "clock": "A local counter reads two passed serial trains per inertial segment. Two material triplet hands turn when its reading crosses a whole tick.",
+      "outcomes": "All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Both owners obtained identical full local records in 1,523 of 1,536 reunion starts. The other 13 were recorded erasures."
+     },
+     "note": "Fixed-home and returning travellers on the stated adjacent-port exchange, independent pulse trains, moving registers and gated material hands. All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Of 1,536 reunion starts, 1,523 gave identical complete records and 13 gave erasures.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/custody.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/PulseMetric.lean"
+     ],
+     "full_credit": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
+      "scope": "Fixed-home and returning travellers on the stated adjacent-port exchange, independent pulse trains, moving registers and gated material hands.",
+      "kind": "record",
+      "observer": "Each of two simulated laboratories hosts a stationary and a returning patch owner.",
+      "instrument": "An adjacent-port whole-register exchange carries the hand, count, owner token and complete segment records. Both owners have access to the retained local reunion memory.",
+      "clock": "A local counter reads two passed serial trains per inertial segment. Two material triplet hands turn when its reading crosses a whole tick.",
+      "outcomes": "All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Both owners obtained identical full local records in 1,523 of 1,536 reunion starts. The other 13 were recorded erasures."
+     }
     },
     {
      "id": "PATCH-03",
@@ -2454,9 +2522,31 @@
       "model/candidate_laws/contrast_memory_spherical_v1/PROOF.md",
       "model/experiments/cage/PROOF.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "demonstrated_measurement": {
+      "label": "Terminal purity census identifies a protected local excitation through 150 free bookings",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+      "kind": "record",
+      "observer": "Two independently seeded simulated laboratories blind to source address until they commit their localization decisions.",
+      "instrument": "Homogeneous-material Choi comparison, then a terminal two-copy SWAP purity receiver on every port with a fixed threshold and independent sector census.",
+      "clock": "0, 1, 11, 37 and 150 free service bookings, including idle offers.",
+      "outcomes": "Each lab recovered all 60 hidden addresses at all stops. Neither quarter-exchange nor internal erasure returned a single correct address at 150 bookings."
+     },
+     "note": "A finite patch detects the spectroscopy-selected polarization excess after 0, 1, 11, 37 and 150 bookings in every oriented embedding. Both matched exchange and erasure controls lose all 60 addresses by 150 in both labs. This proves protected local support on that release.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/ReleaseBound.lean"
+     ],
+     "full_credit": {
+      "kind": "record",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
+      "scope": "Protected local support of the spectroscopy-selected polarization on all twelve possible addresses under the registered freely booked release, through 150 service opportunities.",
+      "observer": "Two independently seeded simulated laboratories blind to source address until they commit their localization decisions.",
+      "instrument": "Homogeneous-material Choi comparison, then a terminal two-copy SWAP purity receiver on every port with a fixed threshold and independent sector census.",
+      "clock": "0, 1, 11, 37 and 150 free service bookings, including idle offers.",
+      "outcomes": "Each lab recovered all 60 hidden addresses at all stops. Neither quarter-exchange nor internal erasure returned a single correct address at 150 bookings."
+     }
     },
     {
      "id": "PATCH-04",
@@ -2468,9 +2558,32 @@
       "model/candidate_laws/interval_echo/observations.py",
       "model/experiments/cage/PROOF.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "demonstrated_measurement": {
+      "label": "Reference-entangled marked material detected after four serviced hops",
+      "source": "model/candidate_laws/mamenas_visser/openwave/stock_transport/README.md",
+      "kind": "record",
+      "observer": "Two simulated laboratories read the initial stock and reference, all stalled trials and a local terminal sector and spin census.",
+      "instrument": "Retained full-register SWAP-sign and sector readings, recorded local frame compensation, and four mutually unbiased qutrit bases measured jointly with the untouched reference.",
+      "clock": "One attempted service per successive enrolled seam, with all first failures and terminal counts accounted for.",
+      "outcomes": "The two labs recovered the mark four hops away on 4,194,025 and 4,193,873 of 67,108,864 starts. Conditional fidelity to the reference exceeded 0.99998 for each. Resetting the arriving spin preserves the marker counts and reduces fidelity to approximately 1/9. The ordinary discarded-stock service yields zero arrivals."
+     },
+     "note": "A marked three-level stock entangled with a separate reference crosses one to four native graph links when the physical comparison outputs are retained and measured, including one inter-cell gateway. The two labs recovered the mark four hops away on 4,194,025 and 4,193,873 of 67,108,864 starts. Conditional fidelity to the reference exceeded 0.99998 for each. Resetting the arriving spin preserves the marker counts and reduces fidelity to approximately 1/9. The ordinary discarded-stock service yields zero arrivals.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/Transport.lean"
+     ],
+     "full_credit": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/stock_transport/results.json",
+      "scope": "A marked three-level stock entangled with a separate reference crosses one to four native graph links when the physical comparison outputs are retained and measured, including one inter-cell gateway.",
+      "kind": "record",
+      "observer": "Two simulated laboratories read the initial stock and reference, all stalled trials and a local terminal sector and spin census.",
+      "instrument": "Retained full-register SWAP-sign and sector readings, recorded local frame compensation, and four mutually unbiased qutrit bases measured jointly with the untouched reference.",
+      "clock": "One attempted service per successive enrolled seam, with all first failures and terminal counts accounted for.",
+      "outcomes": "The two labs recovered the mark four hops away on 4,194,025 and 4,193,873 of 67,108,864 starts. Conditional fidelity to the reference exceeded 0.99998 for each. Resetting the arriving spin preserves the marker counts and reduces fidelity to approximately 1/9. The ordinary discarded-stock service yields zero arrivals."
+     }
     },
     {
      "id": "PATCH-05",
@@ -2576,9 +2689,50 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L101"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Face-order transport and a scalar-flux test on a measured one-mark sphere donor",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/README.md",
+      "kind": "mixed"
+     },
+     "note": "On one sphere donor carrying a calibrated material unit, observers distinguish the order of two closed routes on all ten face pairs. A separately monitored scalar flux leaves every sharply resolved marked history invariant. Removing intermediate sector measurements restores charge-dependent interference. A static split into half-units of the calibrated material is excluded. Its primitive electromagnetic coupling remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_01/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/FaceWinding.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/CapCharge.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/retained_winding/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/retained_winding/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/retained_winding/RetainedWinding.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/record_charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/record_charge/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/submission/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/relational_charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/charge_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/HeraldedTransport.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/SphereRead.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/contact_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/long_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/SingletonPolarization.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/electron_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/SharpFlux.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/results.json"
+     ]
     },
     {
      "id": "OW-02",
@@ -2592,20 +2746,72 @@
      ],
      "status": "partial",
      "demonstrated_measurement": {
-      "label": "One-anchor test of opposite material signs and separated internal transitions",
-      "source": "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
+      "label": "Opposite cyclic recoil and free density spectra on the 18 naturally formed singletons",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/README.md",
       "kind": "mixed"
      },
-     "note": "Sector commitments locate an excitation drawn from a broad one-mark preparation. Using the shared clock, two distant copies of its smaller triplet transition give exactly twice its phase. With that gap set to 511 keV the opposite material sign's corresponding gap gives 1,337.815 keV, outside the equal-mass test. The single-seam gap ratio is fixed at (3+√5)/2 for every positive common setting. These are internal transition measurements. Every finite history of the sharp instrument is invariant under independent phases on its sector outcomes. A formation or inertia measurement on the same excitation is open.",
+     "note": "On 18 naturally formed charged donors the probe recorded 19,323,236 nonzero opposite cyclic-momentum transfers. The freely repaired density grating broadened without a recoil-dependent shift. A calibrated dispersive guide moved the same grating in opposite directions. The measured density modes give decay rates. A source-matched kinetic or rest energy and a second prediction on one physical scale remain open.",
      "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/rebooking/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_02/DESIGN.md",
       "model/candidate_laws/mamenas_visser/openwave/row_02/METHOD.md",
       "model/candidate_laws/mamenas_visser/openwave/row_02/results.json",
       "model/candidate_laws/mamenas_visser/openwave/row_02/__main__.py",
       "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py",
+      "model/experiments/mamenas_visser_family_measurements/rest_mass/README.md",
+      "model/experiments/mamenas_visser_family_measurements/rest_mass/results.json",
+      "model/experiments/mamenas_visser_family_measurements/rest_mass/RestReadout.lean",
+      "model/experiments/mamenas_visser_family_measurements/electron_prediction/README.md",
+      "model/experiments/mamenas_visser_family_measurements/electron_prediction/atlas.json",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/AddressSpectrum.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/OpticalRecoil.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_02/spectroscopy.py",
-      "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean"
+      "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/unpolarized.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/WindowEscape.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/LocalReturn.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/PROTOCOL.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/instrument.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/PAIR_WORK.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/pair-work.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/capacity.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/submission/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/balanced_work/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_clock_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/RestReference.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/orbit.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/electron_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/ChargedRecoil.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/structure_results.json"
      ]
     },
     {
@@ -2621,12 +2827,17 @@
      ],
      "status": "partial",
      "demonstrated_measurement": {
-      "label": "Directed internal turns on repeated contact and a test of their frequency against host material",
-      "source": "model/candidate_laws/mamenas_visser/openwave/row_03/README.md",
+      "label": "Orbital flight histories under the all-encounter and negative-sign clocks",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/README.md",
       "kind": "mixed"
      },
-     "note": "Two simulated observers recover a directed spin rotation on a repeated seam using local completion records. A prepared polarization gives a terminal oscillation without an in-flight drive other than the seam services. On an unpolarized defect a retained spin reference or a launch reading reveals the rotation through correlations. Changing the opposite-sector material doubles the measured mismatch cost and changes the ideal turn from 0.171234 to 0.258881 radians per completion, a ratio of 4/√7. Independently drawing the incident seam at each visit suppresses the persistent polarization signal of a fixed analyzer on a same-sector host. The relationship of an internal frequency to the same defect's independently measured rest energy is open.",
+     "note": "Both observers follow the orbital hand of a freely moving single mark using either all encounters or only negative comparison signs. The measured orbital ensemble has no persistent nonzero frequency on either counter. Its logged path retains a recoverable rotation. A supplied repeated rotation oscillates. An independently weighed object with a self-starting Compton clock remains open.",
      "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/OrbitClock.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_03/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_03/DESIGN.md",
       "model/candidate_laws/mamenas_visser/openwave/row_03/METHOD.md",
@@ -2638,7 +2849,54 @@
       "model/candidate_laws/mamenas_visser/openwave/row_03/polarized.json",
       "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/results.json",
-      "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/enclosure.py"
+      "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/enclosure.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/REST_WORK.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/rest-work.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/RestWork.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/time-balance.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/time_balance.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/PassiveWork.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/TIME_BALANCE.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/TimeBalance.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/HandoffBalance.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/travelling_hand/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/travelling_hand/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/within_word/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/within_word/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/submission/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/balanced_work/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_clock_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/RestReference.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/orbit.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/SphereRead.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/contact_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/long_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/SingletonPolarization.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/electron_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/FreeClock.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/ChargedRecoil.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/structure_results.json"
      ]
     },
     {
@@ -2659,14 +2917,22 @@
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L438",
       "https://github.com/openwave-labs/openwave/pull/754"
      ],
-     "status": "partial",
+     "status": "demonstrated",
      "demonstrated_measurement": {
-      "label": "Discovery and all-time return of a sharp mark on uniformly prepared ports",
-      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
-      "kind": "mixed"
+      "label": "Blinded polarization localization on matched free histories and a homogeneous-material channel test",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+      "kind": "record",
+      "observer": "Two independently seeded simulated laboratories blind to source address until they commit their localization decisions.",
+      "instrument": "Homogeneous-material Choi comparison, then a terminal two-copy SWAP purity receiver on every port with a fixed threshold and independent sector census.",
+      "clock": "0, 1, 11, 37 and 150 free service bookings, including idle offers.",
+      "outcomes": "Each simulated lab recovered the hidden launch port across all 60 orientations at every stop. Quarter exchange and erasure each gave zero recovered launch ports at 150 bookings."
      },
-     "note": "All twelve ports receive the same independent preparation. Exactly 12 of 4,096 equally probable completed sector records contain one sector-one mark, and its discovery address repeats at every free exposure. The quarter-swap control returns it there with probability 0.276382 after 37 bookings. At fixed bookings, a frozen classical word reproduces every sector-only history. When service outcomes are unread, phase and purity readers can instead locate the last coherent port. It occurs on 94.493678% of random booking histories and lasts six more bookings on average. All 66 preplaced pairs also keep both addresses. At 37 bookings their quarter-swap control has original-pair probability 0.12224 and adjacency probability 0.51609 on the adjacent launch. Adjacent defects save four thirds of a squared-contrast unit relative to two singles. Prepared entangled pairs retain a joint SWAP witness even when separated on common bookings. The record establishes neither a binding energy nor independent selection of the decisive no-transfer rule for the full row.",
+     "note": "A retained negative comparison protects one material unit against every common coherent cell-symmetric two-register repair preserving endpoint exchange. Recording the occupied address before a competing gate restores measurable doubling. Reversible coupling to clear auxiliary qutrits can also double it, with the changed auxiliary symmetry directly recorded. The registered finite persistence result holds. Independent provenance of the mixed-endpoint rule remains open.",
      "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/ReleaseBound.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/DESIGN.md",
       "model/candidate_laws/mamenas_visser/openwave/row_04/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_04/results.json",
       "model/candidate_laws/mamenas_visser/openwave/row_04/DESIGN.md",
@@ -2676,8 +2942,49 @@
       "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/records.json",
       "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/__main__.py",
       "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/coverage.py",
-      "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean"
-     ]
+      "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/endpoint_witness/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/endpoint_witness/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/archival_histories/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/archival_histories/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/local_pilots/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/local_pilots/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/submission/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/orbital_line/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/SphereRead.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/contact_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/long_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/DarkShell.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/SingletonPolarization.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/electron_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/RetainedParity.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/environment_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/purity_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/results.json"
+     ],
+     "full_credit": {
+      "kind": "record",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
+      "scope": "Freely released signed-detector polarization excess on the twelve-port Mamenas–Visser cell, through 150 uniform native bookings on matched histories, with all 60 oriented embeddings.",
+      "observer": "Two independently seeded simulated laboratories blind to source address until they commit their localization decisions.",
+      "instrument": "Homogeneous-material Choi comparison, then a terminal two-copy SWAP purity receiver on every port with a fixed threshold and independent sector census.",
+      "clock": "0, 1, 11, 37 and 150 free service bookings, including idle offers.",
+      "outcomes": "Each simulated lab recovered the hidden launch port across all 60 orientations at every stop. Quarter exchange and erasure each gave zero recovered launch ports at 150 bookings."
+     }
     },
     {
      "id": "OW-05",
@@ -2690,8 +2997,47 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L105"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Coincident charge and polarization at a separate clear receiver",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/README.md",
+      "kind": "mixed"
+     },
+     "note": "At the geographical neighbor of a circularly prepared charged donor, observers see half the signed polarization on average. Sorting by delivered charge shows the full signal travels with the mark. The separate clear receiver reads zero. A calibrated orbital-transfer contact sends half to the clear receiver at unchanged charge positions. Intrinsic exterior dipole and Larmor response remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_05/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/CirculationRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/RealRelay.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/retained_dipole/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/retained_dipole/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/retained_dipole/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/retained_dipole/RetainedExterior.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/face_current/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/face_current/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/submission/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/stationary_current/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/field_readout_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/DarkShell.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/HeraldedTransport.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/electron_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/ClearHistory.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/results.json"
+     ]
     },
     {
      "id": "OW-06",
@@ -2704,8 +3050,57 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L106"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Calibrated pair angular-momentum projector on charged ejecta",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/README.md",
+      "kind": "mixed"
+     },
+     "note": "Two charge-one orbitals extracted from the same filled reference have a measured antisymmetric exchange sector. In the calibrated vector chart this is precisely the pair’s spin-one subspace. Independently extracted partners with matching single-core records give a different pair result. Single-donor polarimeters track a prepared orbital hand. Field-carried angular momentum ℏ/2 for an independently identified electron remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_06/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/CirculationRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/retained.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/ExteriorAngular.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/coherent_ring/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/coherent_ring/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/coherent_ring/source_banks.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/boundary_doublet/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/boundary_doublet/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/submission/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/transverse_doublet/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/field_readout_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/DarkShell.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/HeraldedTransport.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/SingletonPolarization.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/electron_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/ChargedExchange.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/route_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/route_results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/ClearHistory.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/results.json"
+     ]
     },
     {
      "id": "OW-07",
@@ -2719,8 +3114,50 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Independent-host and matched-marginal controls through a physical exchange",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/README.md",
+      "kind": "mixed"
+     },
+     "note": "Through a physical exchange, 334,096,431 of 334,096,432 common-host ejecta pairs gave a negative calibrated comparison. Individually matched ejecta from separate hosts gave about one third, and identical independent clocks gave zero. The comparison certifies entanglement of the common-host pair. Intrinsic exchange or full-turn minus for an independently identified electron, or a dynamically selected half-turn, remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_07/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/CirculationRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/CrossedPairs.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/history_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/RetainedSigns.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/coherent_face/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/coherent_face/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/composite_exchange/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/composite_exchange/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/submission/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/native_loop/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/field_readout_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/electron_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/DarkShell.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/HeraldedTransport.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/electron_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/ChargedExchange.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/route_counts.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/route_results.json"
+     ]
     },
     {
      "id": "OW-08",
@@ -2732,9 +3169,49 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L110"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "demonstrated_measurement": {
+      "label": "Same-pair charge cancellation and conserved neutral observer-time energy export",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md",
+      "kind": "mixed"
+     },
+     "note": "The native retained AB comparison removes measured opposite unit finite Coulomb-source defects. On the same completed source histories, neutral positive generator-energy reaches the same port in an identical exterior cell, with probability 0.003086384432 on all original starts. Registered native fractional service, independent material hands and full-M3 process records discharge the finite Stone generator premise; the unknown-register wire intertwines that exact flow and restores source/helper stocks. The independently fixed sharp SWAP/Lueders primitive and prior OW-30 wire provide the recorded construction ancestry. This closes the literal finite primary annihilation-to-neutral-energy-export chain; identified photons and positronium multiplicities are follow-on. Local scientific closure does not constitute upstream award, source-pin eligibility or full-row G6 filing clearance.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-08",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/DecayRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_05/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/PairRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/antimatter/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/antimatter/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/ChargeClosure.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/antimatter/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/ClockContext.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/MatchedWire.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/REVIEW.json"
+     ]
     },
     {
      "id": "OW-09",
@@ -2748,9 +3225,74 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10",
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L444"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Two-body recoil of the same neutral decay product",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/README.md",
+      "kind": "mixed"
+     },
+     "note": "On the native retained donor the discharged excitation has zero measured excess charge. The two-body comparison of the actual released material and donor conserves total cyclic recoil. Each momentum bin reads the same internal clock rung. A cold donor alone can yield a false final herald while the collector stays empty. The separately calibrated eight-site rod and clock would give negative squared mass if this internal rung were total energy. Intrinsic light inertial mass remains open. Independent guide phase and common-gain calibration close 48 finite envelope-shell comparisons on the same emitted specimen. Complete-generator conservation shows that internal rung drift alone does not establish guide work. Physical-time and intrinsic-mass attachments remain explicit. The actual upper f donor emitted against axial e matches the original guide code, with a positive signed branch and conserved same-source generator excess; this does not yet identify intrinsic light mass. The source-matched fractional-service M3 receipt also identifies the f−e emission energy gap in common observer-hand units; its future-causal physical translation and shared light-reference attachment remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/chart.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/Recoil.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/CROSS_REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/physical_decay/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/physical_decay/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/physical_decay/PhysicalDecay.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/FlightRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/terminal_energy/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/Recapture.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-09",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/DecayRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/BookingRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/RecordTransfer.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/PROTOCOL.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/TransferLedger.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/EchoRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/REVIEW.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/GuideEnergy.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/REVIEW.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/SourceBranch.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/REVIEW.json"
+     ]
     },
     {
      "id": "OW-10",
@@ -2763,9 +3305,20 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L112",
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Three-flavour flight and independent charged-endpoint angle reconstruction",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-10",
+      "kind": "mixed"
+     },
+     "note": "On the supplied guide the three tags oscillate and their independently calibrated production and detection counts give mixing angles about 34.29°, 15.55° and 39.63° in the declared ordering. Every assignment of the electron tag gives |Ue3|² at least 0.07049, outside the registered physical upper target of 0.02364. The native flight contrast against a blank is at most 0.00571 in total variation. Physical PMNS angles on native neutrinos remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-10",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/DecayRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/README.md"
+     ]
     },
     {
      "id": "OW-11",
@@ -2777,9 +3330,24 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L113"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Exact number of charged-band minima, recoil ratios and an all-starts frequency test",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_11/README.md",
+      "kind": "mixed"
+     },
+     "note": "On the each-turn charged return both labs measure three ordered, disjoint positive gaps and a strictly positive kinetic coefficient for each. The OPH phase shell proves precisely one minimum per role in the released parity band. All 180 held moving counts agree. On the reoriented fine chart the recoil ratios are 1 : 206.7585 : 3477.3370 and 1 : 206.7265 : 3476.7989. The all-starts, energy-only classifier exceeds 0.77384 accuracy on the monitored material. Without the equality measurements the same operator has just two common poles and every energy-only classifier has accuracy at most 0.647787. The monitored three-minimum result is complete. Three intrinsic charged-lepton species are still open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_11/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_11/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_11/BandMinima.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_11/test_minima.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-11",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/DecayRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/README.md"
+     ]
     },
     {
      "id": "OW-12",
@@ -2791,9 +3359,19 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L114"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Fractional impulse and independent five-port holonomy at every native address",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_12/README.md",
+      "kind": "mixed"
+     },
+     "note": "The momentum and kinetic-work readers recover −1/3 and +2/3 on the given distributed coupling at all twelve central ports. The same rim supports both charges. Conversely, changing the rim at fixed charge changes the sign of the observed cyclic amplitude. A referenced open-path phase changes when only the bypass shifts. Recovering the electrical fraction from a quark string's own partial winding remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_12/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_12/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_12/test_rim.py",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md"
+     ]
     },
     {
      "id": "OW-13",
@@ -2805,9 +3383,20 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L115"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Measured three-colour correlations and the separated-fragment control",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-13",
+      "kind": "mixed"
+     },
+     "note": "On the registered faces the archived product has determinant fidelity at most 0.003541. A prepared determinant survives above 0.996831 even at separated sites. A retained colour comparator can herald a determinant above 0.99992 with its measured refusals. A binding response and identification of the three constituents as quarks in that same material remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-13",
+      "model/candidate_laws/mamenas_visser/openwave/row_16/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_16/FragmentRecords.lean",
+      "model/experiments/mamenas_visser_family_measurements/nucleons/records.json",
+      "model/experiments/mamenas_visser_family_measurements/assignments/colour_matter/results.json"
+     ]
     },
     {
      "id": "OW-14",
@@ -2819,9 +3408,19 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L116"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Nominated proton and neutron ordering and held signed charge-radius profiles",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-14",
+      "kind": "mixed"
+     },
+     "note": "Two costs order the nominated neutral face above the charged face by factors near 1.05258 and 1.16290. Held neutral faces give +0.03587 and +0.03599 fm² on the calibrated repair-centred charge ruler. This is opposite the neutron's observed signed mean-square radius. A common rest-energy and electric profile for the same baryon remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-14",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/results.json",
+      "model/experiments/mamenas_visser_family_measurements/nucleons/mass/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/README.md"
+     ]
     },
     {
      "id": "OW-15",
@@ -2834,8 +3433,16 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L117"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Two neutron forecasts from an independently fixed proton anchor",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-15",
+      "kind": "mixed"
+     },
+     "note": "Normalizing the two selected measures of native repair effort to the proton gives neutron predictions near 987.6 and 1091.1 MeV. Both exclude 939.565 MeV at their stated counting resolution. Connected breakup work is insensitive to independent per-word energy offsets. An absolute formation-energy measurement for each nucleon remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-15",
+      "model/experiments/mamenas_visser_family_measurements/nucleons/mass/results.json"
+     ]
     },
     {
      "id": "OW-16",
@@ -2848,9 +3455,19 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L118",
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Six-site quadrupole and compound return compared with separately timed fragments",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-16",
+      "kind": "mixed"
+     },
+     "note": "The near pn axial material quadrupole resolves to [0.59016, 0.59964] in material-charge times edge-squared units. Both laboratories predict all 36 held compound returns from the product of separate fragment readings over the six configurations. The matched factorized service gives zero connected binding phase for this coherent implementation. A below-threshold bound deuteron with a calibrated electric quadrupole remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-16",
+      "model/candidate_laws/mamenas_visser/openwave/row_16/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_16/FragmentRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_16/DESIGN.md"
+     ]
     },
     {
      "id": "OW-17",
@@ -2863,9 +3480,76 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L119",
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "An exterior-triggered daughter with a changed nuclear charge count, preserved internal colour and two exterior material polarizations",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/README.md",
+      "kind": "mixed"
+     },
+     "note": "Opening the six-face nucleus to an identified material donor raises the counted second-sector constituents from eight to nine across the same eighteen nuclear ports. The retained daughter preserves its internal three-stock colour. Two live Fourier readings and the recorded exchange identify complementary polarizations on the outgoing ports. An independent clock fixes their signed levels. At eight ready contacts 231,449 and 232,243 of two independent banks of 2,097,152 original nuclei gave the changed daughter. An independently identified isotope binding curve, excitation energies and spontaneous halo daughter lifetime on a physical clock remain open. Two ordinary catalogue faces can prepare the requisite exterior donor resource. The tested chart-spin assignment also disagrees with ground-state lithium-6.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-17",
+      "model/candidate_laws/mamenas_visser/openwave/row_16/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_16/FragmentRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/verify.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/PairRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/fragments.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/complete_release/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/complete_release/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/complete_release/INPUT.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/complete_release/RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/complete_release/headline.py",
+      "openwave/mamenas_visser/row_17/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/DaughterRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/THRESHOLDS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/measure.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/review/REVIEW_CROSS.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/JointMeters.lean",
+      "openwave/mamenas_visser/row_17_premises/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/PHYSICAL.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/ThresholdRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/review/SCIENCE.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW17.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/IndependentBanks.lean",
+      "openwave/mamenas_visser/row_17_physical_audit/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/RESULTS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/Connected.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean",
+      "openwave/mamenas_visser/row_17_interaction_review/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PARTITIONS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/review/audit_check.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/headline.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/review/audit_check.py",
+      "openwave/mamenas_visser/row_17_source_review/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/Daughter.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESOURCE.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESULTS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/INITIAL_BANKS.json.gz"
+     ],
+     "filing": {
+      "official_status": "🚧 M10 Interval Echo",
+      "decision": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L452",
+      "stage_label": "Mamenas–Visser full-credit submission",
+      "resubmission": "HOLD",
+      "review": "openwave/mamenas_visser/row_17_source_review/README.md"
+     }
     },
     {
      "id": "OW-18",
@@ -2878,8 +3562,19 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L120"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Colour-pair production work and a failed held heavy–light splitting",
+      "source": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md",
+      "kind": "mixed"
+     },
+     "note": "The supplied colour-pair apparatus resolves formation energy and heavy–light substitution. Its calibrated splitting fails on the held heavy family. A common preparation identifying pion and kaon sources and the strange parent-to-proton-plus-pion decay is still missing.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-18",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/DecayRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
+     ]
     },
     {
      "id": "OW-19",
@@ -2897,8 +3592,31 @@
       "https://github.com/openwave-labs/openwave/blob/1babc108a5abce02b770a443cda4c196d738dd9e/MODELS.md#L454"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Transported modular charge, balanced impulse and ordinary pointer work",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_19/README.md",
+      "kind": "mixed"
+     },
+     "note": "A round trip of the original stocks lets two observers measure a positive charge-dependent recoil. The mean two-pointer kinetic increment is +0.00065499 units per launch. Native angular energy balances. Pressure and its spatial distribution at ordinary gravitational coupling remain open. The pressureless outbound heat hypothesis has the opposite sign from all 39 nominal held disks.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_19/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/TaggedVolume.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/calorimetry.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/paid-energy.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/geometry-and-energy.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/SourceWork.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/full_credit/ConservedCollar.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/full_credit/dilation-readings.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/product-caps.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/Composition.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/results.json"
+     ]
     },
     {
      "id": "OW-20",
@@ -2910,9 +3628,31 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L124"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Electric potential from a marker’s directed return time, local clocks and link currents",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_20/FAR_FIELD.md",
+      "kind": "mixed"
+     },
+     "note": "Both source placements give the exact cell potential 1/(10r) − 4/45 when the detector shells are centered on the emitter. One unit of current crosses each nested cell cut. Independent local mechanical and clock readings also recover signed and fractional source responses on matched stocks. On 20, 80 and 320 cells the calibrated mean inward time determines all 113 source-centered shell voltages without a field fit. Both detectors in both simulated labs include the predictions throughout. The original inverse-round-trip test misses its far prediction on all three boards. The compact surface potential agrees with the twelve held exterior angular readings on 80 and 320 cells. A separate three-coordinate marker coincidence gives the bulk Coulomb coefficient in guide units. The coupling of one elementary charge to a three-dimensional physical field at the observed electric strength remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_20/FAR_FIELD.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/uniform_reference.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/ReturnLeg.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/trajectories.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/far_field_audit/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/ranged_field/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/three_guides/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/ChargeTransfer.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/ComparisonGreen.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_20/README.md"
+     ]
     },
     {
      "id": "OW-21",
@@ -2924,9 +3664,27 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L125"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Speed-independent pulse clock, contraction and a physical home reunion in five collinear frames",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "kind": "mixed"
+     },
+     "note": "On a scheduled collinear path, the geometric mean of two independently emitted and locally decoded pulse-count differences measures proper duration without a velocity input. All ten frame pairs at two speeds and both directions preserve the finite interval. Both enrolled moving rods contract to 4/5 at relative speed 3/5. Two materially different pulse-triggered hands and full histories reunite at home on a supplied adjacent-port carrier. On a pair of histories with equal proper time the ungated native hand gives a response difference of 0.85792–0.87558. This closes the collinear metric and the triggered scalar phase on the opposed pulse network. The law's physical action and an invariant signal bound for all paths remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/PulseMetric.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/custody.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/radar_frames/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/radar_frames/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/radar_frames/RadarOverlap.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/BookingRecords.lean"
+     ]
     },
     {
      "id": "OW-22",
@@ -2938,9 +3696,91 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L126"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Measured charge transport writes stored link parity whose minimum work rises linearly at fixed charges",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/README.md",
+      "kind": "mixed"
+     },
+     "note": "Moving a charge through a calibrated material link changes its retained exchange parity. On the enrolled field, two fixed charges at graph distance d require at least d odd links and a shortest path attains d. Across 39 distance increments the simultaneous 99% bounds span 0.9710–1.0286 work units per gateway. Leaving a supplied second pair at the pins returns the link work to zero. The positive work is in a measured binary-flux sector. Full credit requires an approximately linear static potential near 1 GeV/fm between identified colour charges. Inferring it from this link meter also requires an independent way to bound screening and transfer its work and distance units.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/cut_pins.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/CentreTwist.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/CROSS_REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/walls.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/StaticColour.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/CROSS_REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/gauss_link/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/gauss_link/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/gauss_link/LinkPairing.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/ColourParity.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/mobile_colour/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/mobile_colour/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/mobile_colour/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/mobile_colour/test_mobile_colour.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/PairRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/free_interior/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/free_interior/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/free_interior/INPUT.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/free_interior/RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/free_interior/headline.py",
+      "openwave/mamenas_visser/row_22/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/COLOUR_RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/colour_contact.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/review/REVIEW_CROSS.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/JointMeters.lean",
+      "openwave/mamenas_visser/row_22_premises/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/INFERENCE.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/ORIGINAL.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/RECORDS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/INFERENCE.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/SOURCES.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/review/SCIENCE.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW22.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/IndependentBanks.lean",
+      "openwave/mamenas_visser/row_22_physical_audit/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/RECORDS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/INFERENCE.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/SOURCES.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean",
+      "openwave/mamenas_visser/row_22_interaction_review/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/review/audit_check.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/headline.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/review/audit_check.py",
+      "openwave/mamenas_visser/row_22_source_review/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/INFERENCE.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/RECORDS.json"
+     ],
+     "filing": {
+      "official_status": "🚧 M10 Interval Echo",
+      "decision": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L458",
+      "stage_label": "Mamenas–Visser full-credit submission",
+      "resubmission": "HOLD",
+      "review": "openwave/mamenas_visser/row_22_source_review/README.md"
+     }
     },
     {
      "id": "OW-23",
@@ -2952,9 +3792,19 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L127"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Core-radius cutoff response and fixed-aperture momentum test",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_23/README.md",
+      "kind": "mixed"
+     },
+     "note": "The fitted odd-channel coefficient changes by 10% near the measured core when the aperture changes. At fixed full aperture all 1,752 informative returns agree with a constant interaction. The 1,200 core-window measurements bound its complex variation below 1.92%. A scale-dependent physical force coupling remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_23/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_23/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_23/momentum_results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_23/CutoffReturn.lean"
+     ]
     },
     {
      "id": "OW-24",
@@ -2967,9 +3817,25 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L128",
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "A charged daughter and sequential recapture of its emitted energy on the same socket",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/README.md",
+      "kind": "mixed"
+     },
+     "note": "The cooled, conserving apparatus registers a lowest-role daughter plus a positive neutral-reservoir mode in 212,738 and 212,360 of 1,048,576 starts in the two laboratories at 192 services. The shorter stops exclude irreversible single-rate decay at fixed efficiency and branching fraction. Native muon/electron identification and a physical neutral coproduct with the same transition remain open. On the level-13 socket two consecutive probes recapture the emitted gap on 7.34225% of all launches, with zero double captures. The same records do not determine individual neutral masses or multiplicities.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-24",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/DecayRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/Recapture.lean"
+     ]
     },
     {
      "id": "OW-25",
@@ -2982,8 +3848,17 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L129"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Mirrored source, spin detector and same-event charge-transfer census",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_25/README.md",
+      "kind": "mixed"
+     },
+     "note": "A tilted receiver resolves a handed signal on 24 of 30 mirror pairs. Reversing the receiver reverses the sign. A neutral linear receiver gives zero signed correlation and no same-event transported material was recorded. Identified neutron, proton, electron and antineutrino records in a common parity-violating decay remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_25/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_25/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_25/SpinDirection.lean"
+     ]
     },
     {
      "id": "OW-26",
@@ -2996,8 +3871,30 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L130"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Constrained entropy saturation, conserved pair scores and independent material geometry",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_26/README.md",
+      "kind": "mixed"
+     },
+     "note": "Nine material preparations saturate the entropy ceiling at the 25 measured pair correlations. Two independent instruments agree on their local modular energy. Two fixed-volume strains require 9.48516 and 9.67943 nats per squared clock tick. A common regional entropy–area price, mobile ordinary stress and two-body gravity at a derived strength remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_26/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/audit.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/Boundary.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/capacity.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/joint.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/time.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/RegionalCapacity.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/full-clock.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/two-tags.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/held-tags.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/boundary_transmission/transmissions.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/InteriorBalance.lean"
+     ]
     },
     {
      "id": "OW-27",
@@ -3010,8 +3907,29 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L131"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Source-dependent receiver times and normalized material-pulse directions",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_27/README.md",
+      "kind": "mixed"
+     },
+     "note": "Two clocks detect source-dependent receiver times. At a held natural junction the raw directional redistribution is accounted for by total attenuation. Across two emissions and two instruments, the normalized outlet fraction changes by less than 0.90 percentage points in magnitude at the stated confidence. Mass-sourced common proper time and gravitational bending remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/SourceRays.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_27/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/CommonClock.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/arrival_records/herald-results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/arrival_records/active-results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/arrival_records/ReceiverCut.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/full_credit/radar.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/full_credit/witnesses.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/live_ruler/observations.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/live_ruler/ExteriorRuler.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/results.json"
+     ]
     },
     {
      "id": "OW-28",
@@ -3024,8 +3942,34 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L132"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Material-clock stopping times, complete shared sign histories and observed acoustic distances",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_28/README.md",
+      "kind": "mixed"
+     },
+     "note": "A certified antipodal gateway prevents whole-screen first-turn completion on the level-202 angular construction. Among 32 registered addresses 21 are silent, giving a one-sided 99% complete-record floor of 0.447529 nats per triangle at 256 comparisons on the independent-stock ensemble. The level-202 prediction is 4.2843 posterior SD below the original flat constant-vacuum DESI+CMB mean. Replaying every released acoustic likelihood reproduces its χ² within 0.00047. Horizon identification and an independent area price remain open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/sky.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/quiet-gates.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/SurveyClocks.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/Level202.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_28/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/Distributed.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/formation-source.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/desi-source.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/Receiver.lean",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/full_credit/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/full_credit/sky.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/repair_stopping/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/readouts.json"
+     ]
     },
     {
      "id": "OW-29",
@@ -3038,8 +3982,27 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L135"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "demonstrated_measurement": {
+      "label": "Zero-winding Maxwell test on the pentagons transmitting two source contrasts",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_29/maxwell_modes/README.md",
+      "kind": "mixed"
+     },
+     "note": "Two independent source tilts affect distant receivers. On the identical pentagons the temporal curvature of the uniform circular mode is 0.52722–0.82804 where Maxwell requires zero. Removing the measured clock rotation passes the zero-mode check but leaves the winding contrast below 0.00741. The same receiver resolves this contrast on the coherent-translation control. Native transverse electric and magnetic fields obeying Maxwell remain open. A separate retained SWAP instrument transports the marked qutrit's reference correlations through four native hops and resolves a coherent one-edge position split. An intervening location record or ordinary delivered-sector service erases the spatial interference on that test.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_29/maxwell_modes/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_29/maxwell_modes/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_29/maxwell_modes/ZeroMode.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_29/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/live_results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/LiveAperture.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_29/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_29/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_29/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/BookingRecords.lean"
+     ]
     },
     {
      "id": "OW-30",
@@ -3054,9 +4017,47 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#L467",
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L467"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Dispersion of ordinary matter and the range of its public booking signal",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/README.md",
+      "kind": "mixed"
+     },
+     "note": "The prepared retained guide obeys the finite wave relation. On an independently specified formation calendar all 72 ordinary temporal comparisons agree with the rest return and all 18 moving retained comparisons exclude the real undamped three-stop recurrence. An actual decay can trigger polarized remote material and shared booking notices under uniform native service. Opposite circular sources yield identical ordinary remote records. At the recorded 320-cell owner-0 source the material reaches four owners and its directly incident public signs can reach nine. Original gateway records on the level-13 sphere also confine material at the enrolled origin to four owners, with measurable shared booking signs across its boundary. A freely propagating matter-wave shell remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/AutonomousModes.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/CROSS_REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/accessible/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/FrontRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/components.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/census.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/record_boundary/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/record_boundary/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/NativeReturn.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/headline.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/CROSS_REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/retained_cycle/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/retained_cycle/records.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/retained_cycle/RetainedCycle.lean",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/stock_transport/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/phase_shell/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/phase_shell/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/phase_shell/PhaseShell.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/live_contact.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/BookingRecords.lean"
+     ]
     },
     {
      "id": "OW-31",
@@ -3068,9 +4069,97 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L137"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "demonstrated_measurement": {
+      "label": "Four hydrogen-like bound standing modes on the supplied radial probe, with all three higher bindings within 5%",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/README.md",
+      "kind": "mixed",
+      "observer": "Two independently seeded simulated stations compare signed source, splitter and terminal address registers on the same radial instrument.",
+      "instrument": "Three retained native guide tags set a local hit/miss charge mixture. Sharp exchange and axial/circular hand readouts determine the admitted finite propagator. Joint source, address, adjacent odd signs and small-region return records check it.",
+      "clock": "One symmetric pulse period on a 479-contact radial rail. The source collector is at 2^20 signed guide contacts with two independent fair admissions. All 716 grant factors and zero observed full-length survivors are included.",
+      "outcomes": "Four stationary modes have 0, 1, 2 and 3 nodes. The simultaneous two-station envelopes for excited/ground bindings are [0.245017,0.245967], [0.108024,0.108877] and [0.059598,0.060410]. Closing the source removes all four negative bindings. The finite ratios follow from measured primitive operations."
+     },
+     "note": "Four standing levels on the 479-contact radial probe give binding fractions 0.245491, 0.108445 and 0.059999 at the far collector. All three agree within 5% of the hydrogen series. On a separate full three-coordinate probe the first two dipole-visible transitions depend measurably on which previously calibrated exchange clock is used. The hydrogen-like spectrum is established on the specified radial apparatus. The independent origin of the radial coupling, charge admission and far collector that give the successful law-level prediction remains open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_31/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/OrbitClock.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/README.md#clock-on-a-moving-bound-pair",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/verify.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_17/PairRecords.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_30/retained_cycle/RetainedCycle.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/material_reference/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/material_reference/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/material_reference/INPUT.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/material_reference/RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/material_reference/headline.py",
+      "openwave/mamenas_visser/row_31/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/field_records.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/instrument.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/field.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/review/REVIEW_CROSS.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/RECEIPT.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/JointMeters.lean",
+      "openwave/mamenas_visser/row_31_premises/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/CentralProbe.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/source_check.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/review/SCIENCE.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW31.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/IndependentBanks.lean",
+      "openwave/mamenas_visser/row_31_physical_audit/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/occupation.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/source_check.py",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean",
+      "openwave/mamenas_visser/row_31_interaction_review/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/EncodedExchange.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/review/audit_check.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/root_spectra.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/fixed_calendar.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/free_launch_history.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/PROOF.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/headline.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/review/audit_check.py",
+      "openwave/mamenas_visser/row_31_source_review/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/CONTROLS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/RECORDS.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/RESULTS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/RESULTS.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/spectrum.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/coincidence.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/CubicWork.lean"
+     ],
+     "filing": {
+      "official_status": "🚧 M10 Interval Echo",
+      "decision": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L468",
+      "stage_label": "Mamenas–Visser full-credit submission",
+      "resubmission": "HOLD",
+      "review": "openwave/mamenas_visser/row_31_source_review/README.md"
+     },
+     "full_credit": {
+      "kind": "record",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/RECORDS.json.gz",
+      "scope": "Hydrogen-like spacings of four conditional standing modes on the supplied, booked reduced-radial Mamenas–Visser apparatus at quarter admission and the measured far-collector zero. Independent origin of this apparatus and a physical atomic identification are outside this local certificate.",
+      "observer": "Two independently seeded simulated stations compare signed source, splitter and terminal address registers on the same radial instrument.",
+      "instrument": "Three retained native guide tags set a local hit/miss charge mixture. Sharp exchange and axial/circular hand readouts determine the admitted finite propagator. Joint source, address, adjacent odd signs and small-region return records check it.",
+      "clock": "One symmetric pulse period on a 479-contact radial rail. The source collector is at 2^20 signed guide contacts with two independent fair admissions. All 716 grant factors and zero observed full-length survivors are included.",
+      "outcomes": "Four stationary modes have 0, 1, 2 and 3 nodes. The simultaneous two-station envelopes for excited/ground bindings are [0.245017,0.245967], [0.108024,0.108877] and [0.059598,0.060410]. Closing the source removes all four negative bindings. The finite ratios follow from measured primitive operations."
+     }
     }
    ]
   },
@@ -3126,10 +4215,16 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The up, charm and top hypotheses share the same local triplet. An electrically calibrated positive two-thirds source and an up/down weak tag would select the light channel.",
+     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The up, charm and top hypotheses share the same local triplet. An electrically calibrated positive two-thirds source and an up/down weak tag would select the light channel. The calibrated material pointer returns +2/3 for the marked stock. A conjugate requires a separately observed hole reference. A two-copy colour quartet is exactly real on the native words and resolves a conjugation-sensitive phase on 12 of 14 held first-sector words with the gauge-paper quadrupole. Each material charge class still contains three possible flavours. On five seams programmed with the gauge paper’s quadrupole, two stations resolved a common centre phase on all three colours of the first sector. Triality separated a fundamental from its conjugate, with all fourteen held first-sector inputs passing. Registered real repair excludes this nontrivial scalar phase. Flavour requires an independent weak tag. A fractional material charge can be distinguished from a mixture of whole-unit forces. The native comparison still requires an electromagnetic current and an independent flavour tag. Its resolved gluon-template colour factors split near 1 and 3 against one triplet reference.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md"
      ]
     },
     {
@@ -3146,10 +4241,17 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The down, strange and bottom hypotheses share this triplet. A negative one-third electric response and the light up/down weak doublet would select down.",
+     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The down, strange and bottom hypotheses share this triplet. A negative one-third electric response and the light up/down weak doublet would select down. The calibrated material pointer returns −1/3 for the unmarked stock. A conjugate requires a separately observed hole reference. A two-copy colour quartet is exactly real on the native words and resolves a conjugation-sensitive phase on 12 of 14 held first-sector words with the gauge-paper quadrupole. Each material charge class still contains three possible flavours. On five seams programmed with the gauge paper’s quadrupole, two stations resolved a common centre phase on all three colours of the first sector. Triality separated a fundamental from its conjugate, with all fourteen held first-sector inputs passing. Registered real repair excludes this nontrivial scalar phase. Flavour requires an independent weak tag. A fractional material charge can be distinguished from a mixture of whole-unit forces. The native comparison still requires an electromagnetic current and an independent flavour tag. Its resolved gluon-template colour factors split near 1 and 3 against one triplet reference. Four held singlet lines also rejected the additive charm-to-bottom splitting after one physical calibration.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
      ]
     },
     {
@@ -3166,10 +4268,17 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no strangeness discriminator. A colour-singlet final state with a measured strangeness-changing transition would select strange.",
+     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no strangeness discriminator. A colour-singlet final state with a measured strangeness-changing transition would select strange. The calibrated material pointer returns −1/3 for the unmarked stock. A conjugate requires a separately observed hole reference. A two-copy colour quartet is exactly real on the native words and resolves a conjugation-sensitive phase on 12 of 14 held first-sector words with the gauge-paper quadrupole. Each material charge class still contains three possible flavours. On five seams programmed with the gauge paper’s quadrupole, two stations resolved a common centre phase on all three colours of the first sector. Triality separated a fundamental from its conjugate, with all fourteen held first-sector inputs passing. Registered real repair excludes this nontrivial scalar phase. Flavour requires an independent weak tag. A fractional material charge can be distinguished from a mixture of whole-unit forces. The native comparison still requires an electromagnetic current and an independent flavour tag. Its resolved gluon-template colour factors split near 1 and 3 against one triplet reference. Four held singlet lines also rejected the additive charm-to-bottom splitting after one physical calibration.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
      ]
     },
     {
@@ -3186,10 +4295,17 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no charm discriminator. A charm-tagged hadron and its measured weak transition would select charm.",
+     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no charm discriminator. A charm-tagged hadron and its measured weak transition would select charm. The calibrated material pointer returns +2/3 for the marked stock. A conjugate requires a separately observed hole reference. A two-copy colour quartet is exactly real on the native words and resolves a conjugation-sensitive phase on 12 of 14 held first-sector words with the gauge-paper quadrupole. Each material charge class still contains three possible flavours. On five seams programmed with the gauge paper’s quadrupole, two stations resolved a common centre phase on all three colours of the first sector. Triality separated a fundamental from its conjugate, with all fourteen held first-sector inputs passing. Registered real repair excludes this nontrivial scalar phase. Flavour requires an independent weak tag. A fractional material charge can be distinguished from a mixture of whole-unit forces. The native comparison still requires an electromagnetic current and an independent flavour tag. Its resolved gluon-template colour factors split near 1 and 3 against one triplet reference. Four held singlet lines also rejected the additive charm-to-bottom splitting after one physical calibration.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
      ]
     },
     {
@@ -3206,10 +4322,17 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no bottom discriminator. A bottom-tagged hadron and its weak decay would select bottom.",
+     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no bottom discriminator. A bottom-tagged hadron and its weak decay would select bottom. The calibrated material pointer returns −1/3 for the unmarked stock. A conjugate requires a separately observed hole reference. A two-copy colour quartet is exactly real on the native words and resolves a conjugation-sensitive phase on 12 of 14 held first-sector words with the gauge-paper quadrupole. Each material charge class still contains three possible flavours. On five seams programmed with the gauge paper’s quadrupole, two stations resolved a common centre phase on all three colours of the first sector. Triality separated a fundamental from its conjugate, with all fourteen held first-sector inputs passing. Registered real repair excludes this nontrivial scalar phase. Flavour requires an independent weak tag. A fractional material charge can be distinguished from a mixture of whole-unit forces. The native comparison still requires an electromagnetic current and an independent flavour tag. Its resolved gluon-template colour factors split near 1 and 3 against one triplet reference. Four held singlet lines also rejected the additive charm-to-bottom splitting after one physical calibration.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
      ]
     },
     {
@@ -3226,10 +4349,16 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The same triplet supplies the top lead. A heavy production line with correlated W and bottom decay tags would select top.",
+     "note": "No species assignment is registered. The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The same triplet supplies the top lead. A heavy production line with correlated W and bottom decay tags would select top. The calibrated material pointer returns +2/3 for the marked stock. A conjugate requires a separately observed hole reference. A two-copy colour quartet is exactly real on the native words and resolves a conjugation-sensitive phase on 12 of 14 held first-sector words with the gauge-paper quadrupole. Each material charge class still contains three possible flavours. On five seams programmed with the gauge paper’s quadrupole, two stations resolved a common centre phase on all three colours of the first sector. Triality separated a fundamental from its conjugate, with all fourteen held first-sector inputs passing. Registered real repair excludes this nontrivial scalar phase. Flavour requires an independent weak tag. A fractional material charge can be distinguished from a mixture of whole-unit forces. The native comparison still requires an electromagnetic current and an independent flavour tag. Its resolved gluon-template colour factors split near 1 and 3 against one triplet reference.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md"
      ]
     },
     {
@@ -3246,11 +4375,28 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. A first-sector excitation on two supplied rails has a massive Dirac dispersion when coherent spatial transfers are supplied. An electron assignment needs the same carrier to yield electric charge, spin and exchange and a light mass in calibrated units.",
+     "note": "No species assignment is registered. A first-sector excitation on two supplied rails has a massive Dirac dispersion when coherent spatial transfers are supplied. An electron assignment needs the same carrier to yield electric charge, spin and exchange and a light mass in calibrated units. None of the four already weighed native lots passed the same-source unit-charge and weak-daughter screen. Two held light-role masses are recorded on an additional muon-calibrated charged-family apparatus. The lowest charged tag produces resolved upward transitions on the pulsed circuit. A cold energy-conserving vertex forbids them and permits all three downhill channels on the matched apparatus. A separately read energy store distinguishes supplied work from a passive decay. The same charged circuit gave two lines when the address comparison was deferred and three when equality was recorded every turn. Changing the cadence shifted the middle line. The muon-calibrated values characterize that schedule. The four sphere returns span at most a factor 2.4091 in optical recoil mass. This excludes assigning any two of these modes to different charged-lepton generations under one calibration. A native scalar electric unit also failed the orientation-averaged test. Across 32 matched-return and cold resonant settings both observers recover tag 1 as the unique terminal role from forward and reverse daughter counts, even assigning every missing endpoint against the order. Six assignments survive in all 16 controls. None of 1,287 eligible sphere bonds gave both stations an exchange-odd formation witness. The supplied odd-pair control was readable. The signed-displacement and unpolarized two-lag measurements resolve a reoriented mass of about 0.510735 MeV/c² with the fixed level-12 muon standard. The within-chart terminal/middle mass ratios cover the physical electron/muon ratio. A held 36° relative spatial rotation discriminates a higher-spin control that shares every binary icosahedral doublet reading. A retained comparison delivers both material registers of a resolved daughter. Four-tick position returns recover the one-anchor mass comparison at that localized source. Interchanging only the receiving selector exchanges the two gaps. The exterior of the charged tag gives integer angular readings, and independently identical cores give positive exchange on their retained route.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser/defect_field.json"
+      "model/experiments/mamenas_visser/defect_field.json",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/electron_prediction/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/rebooking/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/retained.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/results.json"
      ]
     },
     {
@@ -3267,11 +4413,18 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The routed internal Dirac excitation fits the same field kinematics as the electron and tau leads. Across both triplets the local seam phases exclude the measured three-lepton gap ratio. A distinct charged rest line followed by muon-tagged leptonic decay would distinguish a muon.",
+     "note": "No species assignment is registered. The routed internal Dirac excitation fits the same field kinematics as the electron and tau leads. Across both triplets the local seam phases exclude the measured three-lepton gap ratio. A distinct charged rest line followed by muon-tagged leptonic decay would distinguish a muon. The supplied three-role experiment uses one identified middle daughter role as its muon unit. Charge and exchange tags alone leave multiple moving masses. The lowest charged tag produces resolved upward transitions on the pulsed circuit. A cold energy-conserving vertex forbids them and permits all three downhill channels on the matched apparatus. A separately read energy store distinguishes supplied work from a passive decay. The same charged circuit gave two lines when the address comparison was deferred and three when equality was recorded every turn. Changing the cadence shifted the middle line. The muon-calibrated values characterize that schedule. The four sphere returns span at most a factor 2.4091 in optical recoil mass. This excludes assigning any two of these modes to different charged-lepton generations under one calibration. A native scalar electric unit also failed the orientation-averaged test.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser/defect_field.json"
+      "model/experiments/mamenas_visser/defect_field.json",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/electron_prediction/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md"
      ]
     },
     {
@@ -3288,11 +4441,18 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The routed internal Dirac excitation fits the same field kinematics as the electron and muon leads. The three local seam phases fail the mass-spacing test. A distinct rest line with a tau-tagged weak decay and lifetime on the same electrically calibrated excitation would distinguish a tau.",
+     "note": "No species assignment is registered. The routed internal Dirac excitation fits the same field kinematics as the electron and muon leads. The three local seam phases fail the mass-spacing test. A distinct rest line with a tau-tagged weak decay and lifetime on the same electrically calibrated excitation would distinguish a tau. On the muon-calibrated circuit, the upper role independently has two resolved charged daughters. The level-13 and independently recharted masses miss the held physical tau. The lowest charged tag produces resolved upward transitions on the pulsed circuit. A cold energy-conserving vertex forbids them and permits all three downhill channels on the matched apparatus. A separately read energy store distinguishes supplied work from a passive decay. The same charged circuit gave two lines when the address comparison was deferred and three when equality was recorded every turn. Changing the cadence shifted the middle line. The muon-calibrated values characterize that schedule. The four sphere returns span at most a factor 2.4091 in optical recoil mass. This excludes assigning any two of these modes to different charged-lepton generations under one calibration. A native scalar electric unit also failed the orientation-averaged test.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser/defect_field.json"
+      "model/experiments/mamenas_visser/defect_field.json",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/electron_prediction/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md"
      ]
     },
     {
@@ -3309,10 +4469,16 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. An electron-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+     "note": "No species assignment is registered. Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. An electron-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel. The supplied colour current changes each tested first-sector neutral tag by at least 62.87% on one pulse. Flavour tagging still requires a charged daughter at production and detection. A held native recurrence beats the classical two-basis bound at the donor. Distinctive twelve-word echoes recur at 42 of 1,920 held ports, while the three-seam native receiver recovers no launch-specific marked signal. Two stations relayed a newly selected neutral tag across a level-13 gateway with a retained joint exchange-sign instrument. Their conditional process-fidelity lower bounds exceed 0.9989 at about 1.24% heralded yield. The registered sacrificial comparison gave chance agreement. The relay alone cannot determine weak flavour or flight mass. The supplied weak vertex gave third propagation-mode weights near 7.2%, 37.8% and 55.1% on its three tags. All are above the measured electron-flavour weight near 2.2% for the tested normal ordering. Relabelling those tags cannot identify an electron flavour on this vertex.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/neutrinos/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/README.md"
      ]
     },
     {
@@ -3329,10 +4495,16 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A muon-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+     "note": "No species assignment is registered. Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A muon-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel. The supplied colour current changes each tested first-sector neutral tag by at least 62.87% on one pulse. Flavour tagging still requires a charged daughter at production and detection. A held native recurrence beats the classical two-basis bound at the donor. Distinctive twelve-word echoes recur at 42 of 1,920 held ports, while the three-seam native receiver recovers no launch-specific marked signal. Two stations relayed a newly selected neutral tag across a level-13 gateway with a retained joint exchange-sign instrument. Their conditional process-fidelity lower bounds exceed 0.9989 at about 1.24% heralded yield. The registered sacrificial comparison gave chance agreement. The relay alone cannot determine weak flavour or flight mass. The supplied weak vertex gave third propagation-mode weights near 7.2%, 37.8% and 55.1% on its three tags. All are above the measured electron-flavour weight near 2.2% for the tested normal ordering. Relabelling those tags cannot identify an electron flavour on this vertex.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/neutrinos/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/README.md"
      ]
     },
     {
@@ -3349,10 +4521,16 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A tau-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+     "note": "No species assignment is registered. Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A tau-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel. The supplied colour current changes each tested first-sector neutral tag by at least 62.87% on one pulse. Flavour tagging still requires a charged daughter at production and detection. A held native recurrence beats the classical two-basis bound at the donor. Distinctive twelve-word echoes recur at 42 of 1,920 held ports, while the three-seam native receiver recovers no launch-specific marked signal. Two stations relayed a newly selected neutral tag across a level-13 gateway with a retained joint exchange-sign instrument. Their conditional process-fidelity lower bounds exceed 0.9989 at about 1.24% heralded yield. The registered sacrificial comparison gave chance agreement. The relay alone cannot determine weak flavour or flight mass. The supplied weak vertex gave third propagation-mode weights near 7.2%, 37.8% and 55.1% on its three tags. All are above the measured electron-flavour weight near 2.2% for the tested normal ordering. Relabelling those tags cannot identify an electron flavour on this vertex.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/neutrinos/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/README.md"
      ]
     },
     {
@@ -3369,10 +4547,20 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. Two circular preparations are locally distinguishable with certainty. On a real background their complete adaptive SWAP-booking laws agree, and every distant receiver with the same marginal has the same output under these coupled bookings. Photon identification requires transverse quantum transfer, massless dispersion and an electromagnetic current.",
+     "note": "No species assignment is registered. Two circular preparations are locally distinguishable with certainty. On a real background their complete adaptive SWAP-booking laws agree, and every distant receiver with the same marginal has the same output under these coupled bookings. Photon identification requires transverse quantum transfer, massless dispersion and an electromagnetic current. The supplied transverse field has a bounded rest gap. A common electromagnetic reference vertex measures a null neutral channel and a finite response to the charged probe. On a supplied reversible route, the booked polarization rotations produce a noncommuting loop response. The native endpoint-only service fails at the first distant waypoint. With fresh booking stocks, reversing a circular source changed a polarimeter two hops away by about 0.91 percentage points. Changing only the booking stocks reproduced the signal. The untouched reference and receiver gave Bell fidelity 0.240 on native repair and 1.000 on a supplied exchange. On prepared level-12 and level-13 rings, independent changes in two source polarizations affected two distant detectors. The public booking records predicted their click rates within 0.00000069. A phase observable at the source gave distant contrast below 0.0000141. A photon assignment still needs a transverse propagating quantum coupled to electric charge on the same construction.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/live_results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/LiveAperture.lean",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md"
      ]
     },
     {
@@ -3389,11 +4577,18 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. Two independent labs identify all eight prepared traceless modes on two triplets after 37 native services. Common native rotations preserve three antisymmetric and five symmetric traceless modes separately. A supplied complex turn on a fundamental and its conjugate converts g4 to g5. A propagating octet gauge interaction requires colour-singlet production or scattering and a non-Abelian response.",
+     "note": "No species assignment is registered. Two independent labs identify all eight prepared traceless modes on two triplets after 37 native services. Common native rotations preserve three antisymmetric and five symmetric traceless modes separately. A supplied complex turn on a fundamental and its conjugate converts g4 to g5. A propagating octet gauge interaction requires colour-singlet production or scattering and a non-Abelian response. The complete proper-rotation filter separates the three antisymmetric and five symmetric traceless templates. The independently supplied complex current tests all eight colour modes. On a supplied reversible route, the booked polarization rotations produce a noncommuting loop response. The native endpoint-only service fails at the first distant waypoint. Three single-leg comparison rays distinguished four classes among the eight templates. A reference ray returned by native repairs let both stations correctly identify all eight freshly prepared templates in 152 of 160 held sphere cells. A misregistered control gave six agreed wrong names. The registered current gave the QCD colour-factor average 9/4 within counting error at the weaker contrast, with resolved triplet and five-component responses near 1 and 3. A quadrupole with equal power per colour direction gave 2.25 in all eight weak channels on the enlarged instrument.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/ColourReadout.lean"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/ColourReadout.lean",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/momentum/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/shared_frames/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md"
      ]
     },
     {
@@ -3410,10 +4605,19 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. A native turn produces both opposite transitions between two internal tags in the same sector at accepted ticks. The axial spectator gives zero, and a sector-flip detector gives zero in both directions. Identifying either W sign requires an electric charge transfer, a weak current and a massive vector resonance.",
+     "note": "No species assignment is registered. A native turn produces both opposite transitions between two internal tags in the same sector at accepted ticks. The axial spectator gives zero, and a sector-flip detector gives zero in both directions. Identifying either W sign requires an electric charge transfer, a weak current and a massive vector resonance. The supplied charged-current vertex resolves the opposite unit-charge raising and lowering transitions on the same routed W modes. On a supplied reversible route, the booked polarization rotations produce a noncommuting loop response. The native endpoint-only service fails at the first distant waypoint. Fresh registered bookings carried a W-template-dependent far signal of about 5.01 percentage points. Setting only the comparison stocks reproduced it. Conditioning on the final booking removed the resolved difference. Provisional W⁺ and W⁻ candidates. The supplied weak interaction transfers opposite units on its charge meter. Native repair stopped after 25 firings exchanged opposite internal labels on over 99.98% of launches, but about 0.0196% changed their proposed total. The exact conserved one-port sector marks stayed at their original addresses. The weak assignment requires an identified charge balance including any field that participates.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/w_resonance/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/w_resonance/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/LocalCharge.lean"
      ]
     },
     {
@@ -3430,10 +4634,20 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. A rotating local triplet supplies a vector-polarization probe. The protected sharp labels and fixed-booking transfer test give a stationary alternative. A calibrated neutral-current resonance with a mass, width and spin-one angular response would distinguish the Z.",
+     "note": "No species assignment is registered. A rotating local triplet supplies a vector-polarization probe. The protected sharp labels and fixed-booking transfer test give a stationary alternative. A calibrated neutral-current resonance with a mass, width and spin-one angular response would distinguish the Z. A neutral material vertex resolves left-neutral, left-charged and right-charged responses. Independent clock and ruler comparisons transfer the physical Z calibration on a specified field. On a supplied reversible route, the booked polarization rotations produce a noncommuting loop response. The native endpoint-only service fails at the first distant waypoint. Fresh registered bookings carried a Z-template-dependent far signal of about 3.18 percentage points. Setting only the comparison stocks reproduced it. Conditioning on the final booking removed the resolved difference. Provisional Z⁰ candidate. None of 1,920 enrolled fundamental port-clock intervals matched the independent Z frequency in both laboratories at the declared clock conversion. A real native receiver gave equal responses to conjugate source signs. A neutral absorber on the supplied weak interaction resolved a left–right asymmetry near +0.192 at the Z frequency. A sector-sensitive native control gave ±0.20 without frequency selection.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/sector_results.json",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md"
      ]
     },
     {
@@ -3450,10 +4664,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. A sector-uniform exception and a pure same-sector mode both give squared contrast two thirds against the same reference, while their sector outcomes are opposite. A spin-zero resonance and common couplings across independent production or decay channels would distinguish a Higgs excitation.",
+     "note": "No species assignment is registered. A sector-uniform exception and a pure same-sector mode both give squared contrast two thirds against the same reference, while their sector outcomes are opposite. A spin-zero resonance and common couplings across independent production or decay channels would distinguish a Higgs excitation. At equal effort the native scalar is stationary or rings near 0.45 or 0.90 radians per tick. Its native Higgs rest pole remains open. One-port rotation measurements predict all 50 held trace-scalar returns. An internal phase reference bounds a constant excess singlet phase to about 0.000029 radians per word on the matched archived drives. Changing a jointly resolved trace-scalar tag at fixed one-port marginals left the native lines within 0.073% of equal response. A separate clock removed a common 25% timing gain and retained the 25% W and Z response to a supplied radial contact. Complementary records distinguished coherent contact from classical feedback. The two-current measurement distinguishes a common radial response from a charged-only driver. An identified propagating scalar coupled to those currents would establish a Higgs assignment.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/README.md",
+      "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/results.json",
+      "model/experiments/mamenas_visser_family_measurements/family_hypotheses/scalar_boson/README.md",
+      "model/experiments/mamenas_visser_family_measurements/family_discriminators/scalar_boson/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md"
      ]
     }
    ]

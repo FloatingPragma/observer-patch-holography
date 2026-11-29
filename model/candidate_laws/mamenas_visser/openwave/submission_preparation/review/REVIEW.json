@@ -1,0 +1,718 @@
+{
+  "auditor": "Codex independent dossier reviewer (/root/dossier_reviewer)",
+  "signed_at": "2026-11-29T15:01:10+07:00",
+  "timezone": "Asia/Bangkok",
+  "attestation": "I inspected the stated local payload, independently recomputed the reported components and reviewed the two unfiled diffs. Each full-criterion disposition below is my verdict.",
+  "producer": "Codex mass-and-sky worker (19/28), gravity-premises worker (26/27) and project integrator (final documents, staging and verification).",
+  "independence": "Separate reviewer. I edited no producer material, used original recorded counts and independently implemented the calculations. I used producer raw observations, preparations, calibration conventions, expected output as a check, and the recorded envelope endpoints for the lens intersection check. For custody tests only I ran the submitted programs in isolated copies. See CHOICES.md and PRECEDENTS.md.",
+  "scope": "Local retrospective Mamenas–Visser preparation evaluated against all clauses of each full official criterion.",
+  "payload_sha256": "8fbaa411dd0854463f08baf72b253a32999d977e40907ce8039171e7402233aa",
+  "verified_payload_files": 118,
+  "public_rer_prerequisite": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "local_science_commit": "70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555",
+  "local_science_tree": "5c2e682e7a1e87f06c4adafb31a4603ca0968914",
+  "science_bundle_sha256": "9d87f1e3f487b1704534697210c48cb831fc9c377e3a8abe1cdd259aeb3bc08c",
+  "verified_science_files": 517,
+  "unique_scientific_inputs_across_rows": 129,
+  "openwave_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "adopted_M10_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "adopted_M10_law": "Interval Echo",
+  "reviewed_law": "Mamenas–Visser",
+  "combined_verdict": "HOLD",
+  "full_credit_requested": false,
+  "expected_full_credit": false,
+  "ready_to_send": false,
+  "owner_authorization": "Local preparation only. No source push, PR, submission, task number or pin move authorized.",
+  "outgoing_diff": null,
+  "reviewed_local_preview": {
+    "01-task.patch": {
+      "sha256": "f171e43cb17a34621a03b07e4df122b4a0561f0063cb7cba740f4fb29c8d113a",
+      "result_tree": "dfcfce539acadaa7cc1fd696f03c2b605d4306cc"
+    },
+    "02-reproductions.patch": {
+      "sha256": "342618643a0ff2f844a184b44a94f2de1ce2f916bfc568eccd0f50a8c2a6decc",
+      "result_tree": "a7219033e11ed4ba3c009a69d644b05c5290186a"
+    }
+  },
+  "cover_sha256": "2a6977f8aedeb6ee37aa7560fff35466c82c09a7da09e6c350df8b3410b30b29",
+  "repository_checks": "Reviewed captured clean science, aggregate, documents, evaluation, private links and 253 passing tests in VERIFICATION.md. Separate independent source and packet replay verified in this audit.",
+  "gates": {
+    "G0": "Local design, terms, predecessors and every choice inspected. See CHOICES.md and PRECEDENTS.md.",
+    "G1": "OPEN. Replays are retrospective. No public pre-result task or frozen prospective confirmation for this package.",
+    "G2": "Local source, measured records, enumerations and statistical scope verified. Prospective filing terms are absent.",
+    "G3": "Passed for specified components and scientific rejections. Full-criterion physical controls remain open in each checklist.",
+    "G4": "PASS for the frozen offline component reproductions and file manifests.",
+    "G5": "PASS for four withheld local method notes and cells at their stated scope.",
+    "G6": "Signed independent review on four rows and combined local preparation. Each official full-criterion assessment is HOLD.",
+    "G7": "OPEN. The owner has not nominated this alternative law as the adopted M10 pin.",
+    "G8": "FAIL. Full clause sets incomplete as stated per row.",
+    "G9": "Unfiled. No maintainer decision on these local materials."
+  },
+  "row_verdicts": {
+    "19": {
+      "verdict": "HOLD",
+      "official_criterion_scope": "full",
+      "component": "Local fixed-marginal modular collar and held detector response measured.",
+      "blocker": "No law-selected free neutral stable massive state. The particle-free route lacks the same regional conserved stress, active sign at ordinary coupling, and a native astronomical distribution.",
+      "official_existing_mark": "🚧 on Interval Echo",
+      "public_pin_move": null,
+      "requested_mark": null,
+      "expected_full_credit": false,
+      "manifest_sha256": "449afc288c22c79c249190d8fe3545339ee27c73f57c56206cf2a309ac049df4",
+      "pr_text_sha256": "96cac93ba940de4a9304d97792d4aa5ded93fee3b3619bb54fd35d633d34e5f8",
+      "cell_sha256": "48fd6c716a715c8dd45c12ea80afbb3004b834e45c3784222aa3ad4978893eea",
+      "checklist_sha256": "8bc7220b9a6c3b83351a501e529244f73fc0537ac1efed3112e2a08cf2cff522",
+      "official_cell_words": 60,
+      "source_entries_verified_against_science_git": 60,
+      "receipt_sha256": "2fb3064ff2be89c50661960d845cec128b1e139ec63813e3efbdf2356993daa3",
+      "reviewed_checklist_dispositions": {
+        "A1": {
+          "status": "PASS",
+          "reason_and_evidence": "The literal clause, regime, admission terms and relevant decisions are recorded. [Evidence](CLAUSES.md)"
+        },
+        "A2": {
+          "status": "FAIL",
+          "reason_and_evidence": "The sign of the regional active stress, its ordinary coupling and its astronomical distribution remain unmeasured. The literal neutral massive state is also open. [Evidence](CLAUSES.md)"
+        },
+        "A3": {
+          "status": "OPEN",
+          "reason_and_evidence": "One rest density permits pressures of either active sign. The distant hit rate admits an ordinary source-emission explanation. [Evidence](METHOD_NOTE.md)"
+        },
+        "A4": {
+          "status": "OPEN",
+          "reason_and_evidence": "One rest density permits pressures of either active sign. The distant hit rate admits an ordinary source-emission explanation. [Evidence](DESIGN.md)"
+        },
+        "A5": {
+          "status": "PASS",
+          "reason_and_evidence": "The scientific snapshot preserves the relevant prior results, numbered theorems and unsuccessful comparisons. [Evidence](SOURCES.json)"
+        },
+        "A6": {
+          "status": "FAIL",
+          "reason_and_evidence": "Seam, source weights, prepared host and astronomical normalization are supplied or selected. The outcome on that setting cannot establish a universal attractive response. [Evidence](DESIGN.md)"
+        },
+        "A7": {
+          "status": "OPEN",
+          "reason_and_evidence": "The sign of the regional active stress, its ordinary coupling and its astronomical distribution remain unmeasured. The literal neutral massive state is also open. [Evidence](CONTROLS.md)"
+        },
+        "B1": {
+          "status": "OPEN",
+          "reason_and_evidence": "Component thresholds and possible falsifiers are given. A pushed prospective registration for the whole-row confirmation is absent. [Evidence](PREREG.json)"
+        },
+        "B2": {
+          "status": "OPEN",
+          "reason_and_evidence": "A fair-sign law removes the collar and preserves the signed-action distribution. A variance-only account cannot identify this source. The full-row mechanism remains open. [Evidence](CONTROLS.md)"
+        },
+        "B3": {
+          "status": "PASS",
+          "reason_and_evidence": "The component readouts keep the stated controls and complement. Four pure sources predict a −1/12 change in extra probe receipts. The held value is −333/4096. Early source signals account for the change. [Evidence](CONTROLS.md)"
+        },
+        "B4": {
+          "status": "PASS",
+          "reason_and_evidence": "The source mixes distinguishable calibrated line pairs. The native probability comes from the quantum instrument. The sky transfer is a conditional classical fit. [Evidence](METHOD_NOTE.md)"
+        },
+        "B5": {
+          "status": "OPEN",
+          "reason_and_evidence": "One rest density permits pressures of either active sign. The distant hit rate admits an ordinary source-emission explanation. Single-event and ensemble scopes appear in the method note. [Evidence](METHOD_NOTE.md)"
+        },
+        "B6": {
+          "status": "OPEN",
+          "reason_and_evidence": "Each composition uses one normalization trained on 35 galaxies. The 39 held orbits and eight lensing stacks retain the misses. Their fits do not fix a native Newton constant. This tests a component of the complete criterion. [Evidence](CONTROLS.md)"
+        },
+        "C1": {
+          "status": "OPEN",
+          "reason_and_evidence": "Seam, source weights, prepared host and astronomical normalization are supplied or selected. The outcome on that setting cannot establish a universal attractive response. The independent comparisons and their misses are retained. [Evidence](DESIGN.md)"
+        },
+        "C2": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-1 charge-quantization claim. [Evidence](CLAUSES.md)"
+        },
+        "C3": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-2 electron mass or anchored-energy claim. [Evidence](CLAUSES.md)"
+        },
+        "C4": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-7 spin-statistics claim. [Evidence](CLAUSES.md)"
+        },
+        "C5": {
+          "status": "OPEN",
+          "reason_and_evidence": "Seam, source weights, prepared host and astronomical normalization are supplied or selected. The outcome on that setting cannot establish a universal attractive response. [Evidence](DESIGN.md)"
+        },
+        "C6": {
+          "status": "N/A",
+          "reason_and_evidence": "There is no dimension-from-cell-count claim. The radial assumptions are disclosed. [Evidence](METHOD_NOTE.md)"
+        },
+        "C7": {
+          "status": "N/A",
+          "reason_and_evidence": "The row-4 object and its award describe ancestry. [Evidence](PIN.md)"
+        },
+        "D1": {
+          "status": "PASS",
+          "reason_and_evidence": "The booked channel, preparation, service schedule, observer and local science commit are specified. [Evidence](PIN.md)"
+        },
+        "D2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The candidate is identified on one local science commit. Each construction has its own scope. The M10 pin remains Interval Echo. [Evidence](PIN.md)"
+        },
+        "D3": {
+          "status": "OPEN",
+          "reason_and_evidence": "The results were known before assembly. The full-row claim lacks a public pre-result registration and task. [Evidence](PREREG.json)"
+        },
+        "D4": {
+          "status": "PASS",
+          "reason_and_evidence": "The receipt, source digests and method distinguish calculated probabilities, sampled histories and bounded extracts. [Evidence](SOURCE_FILES.sha256)"
+        },
+        "D5": {
+          "status": "PASS",
+          "reason_and_evidence": "The measured component retains the outcomes, failed controls and unsuccessful comparisons in the named records. [Evidence](CONTROLS.md)"
+        },
+        "D6": {
+          "status": "OPEN",
+          "reason_and_evidence": "The M10 cell concerns a different candidate. The same physical objection and how to address it are recorded. [Evidence](CLAUSES.md)"
+        },
+        "E1": {
+          "status": "PASS",
+          "reason_and_evidence": "An isolated replay reproduced in under 60 seconds. The row verification records an input mutation returning nonzero. [Evidence](../../submission_preparation/VERIFICATION.md)"
+        },
+        "E2": {
+          "status": "OPEN",
+          "reason_and_evidence": "A clean local replay and scientific Git bundle are supplied. A public RER commit carrying the final award package is still required. [Evidence](PIN.md)"
+        },
+        "E3": {
+          "status": "PASS",
+          "reason_and_evidence": "The independent reviewer reproduced the component and challenged its physical interpretation. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "E4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The separate verdict binds the local payload and preview. A final award-requesting version on an adopted or proposed pin is absent. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "E5": {
+          "status": "PASS",
+          "reason_and_evidence": "The canonical evaluation, private links, docs policy, scientific replay and applicable row tests are recorded. [Evidence](../../submission_preparation/VERIFICATION.md)"
+        },
+        "E6": {
+          "status": "PASS",
+          "reason_and_evidence": "The headline is the authors’ own calculation. The reviewer used a different computation. The method and inventory describe the implementation and bounds. [Evidence](METHOD_NOTE.md)"
+        },
+        "F1": {
+          "status": "PASS",
+          "reason_and_evidence": "The local task, method, receipt, cell and PR text record the scoped result and withheld decision. The public demonstration has a different law. [Evidence](PR_DRAFT.md)"
+        },
+        "F2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The checked local preview is bound separately. Publication and a future owner-nominated source for an actual filing remain open. [Evidence](../../submission_preparation/UPSTREAM.md)"
+        },
+        "F3": {
+          "status": "FAIL",
+          "reason_and_evidence": "The independent review signs a HOLD. The requirement that all applicable items through F2 pass remains unmet. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "F4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The owner authorized local packages and explicitly withheld PR creation. No authorization to release this version or move the pin was issued. [Evidence](../../submission_preparation/README.md)"
+        }
+      }
+    },
+    "26": {
+      "verdict": "HOLD",
+      "official_criterion_scope": "full",
+      "component": "Independent exterior modular score measured. Common additive repair-band price ruled out on these three preparations.",
+      "blocker": "No two-mass force or own strength on the identified proper geometry. Same-ball ordinary stress, conservation, calibration and refinement are open.",
+      "official_existing_mark": "🚧 on Interval Echo",
+      "public_pin_move": null,
+      "requested_mark": null,
+      "expected_full_credit": false,
+      "manifest_sha256": "d2b4f40edd475879454b17b98e1d3a5fd4b6ac2db85cbd28b40086f272042f93",
+      "pr_text_sha256": "a63c68546cafe517802b2ab864444e1907e18752b71fc5170e8c021d84b5e2b4",
+      "cell_sha256": "c0638a5ed2957b39bf780719a76f3951e420541a51a01b0ad94b7c8c52aec466",
+      "checklist_sha256": "1f3fd0ab727d63685aca196f88b5b2e02b807689c5bcf1a0cb673efa0d997344",
+      "official_cell_words": 47,
+      "source_entries_verified_against_science_git": 23,
+      "receipt_sha256": "17f1b1fb850daef8ab801866cf2994bb1a5b88971fc9f78210b746937db03dbc",
+      "reviewed_checklist_dispositions": {
+        "A1": {
+          "status": "PASS",
+          "reason_and_evidence": "The literal clause, regime, admission terms and relevant decisions are recorded. [Evidence](CLAUSES.md)"
+        },
+        "A2": {
+          "status": "FAIL",
+          "reason_and_evidence": "The same matter source needs measured proper area, independently conserved stress, one ordinary coupling and a held two-mass inverse-square response. [Evidence](CLAUSES.md)"
+        },
+        "A3": {
+          "status": "OPEN",
+          "reason_and_evidence": "An exterior complement supplies an entropy ceiling on this register. Applying the proper-volume theorem requires independent area and ordinary stress measurements on the same balls. [Evidence](METHOD_NOTE.md)"
+        },
+        "A4": {
+          "status": "OPEN",
+          "reason_and_evidence": "An exterior complement supplies an entropy ceiling on this register. Applying the proper-volume theorem requires independent area and ordinary stress measurements on the same balls. [Evidence](DESIGN.md)"
+        },
+        "A5": {
+          "status": "PASS",
+          "reason_and_evidence": "The scientific snapshot preserves the relevant prior results, numbered theorems and unsuccessful comparisons. [Evidence](SOURCES.json)"
+        },
+        "A6": {
+          "status": "OPEN",
+          "reason_and_evidence": "The choice of area instrument or boundary price changes the gravitational interpretation. A common price on the two ordinary bands fails a held comparison. [Evidence](DESIGN.md)"
+        },
+        "A7": {
+          "status": "OPEN",
+          "reason_and_evidence": "The same matter source needs measured proper area, independently conserved stress, one ordinary coupling and a held two-mass inverse-square response. [Evidence](CONTROLS.md)"
+        },
+        "B1": {
+          "status": "OPEN",
+          "reason_and_evidence": "Component thresholds and possible falsifiers are given. A pushed prospective registration for the whole-row confirmation is absent. [Evidence](PREREG.json)"
+        },
+        "B2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The native determinant is about −0.05716 in the ideal channel and −0.05711 in the sampled records. Removing the commutator makes the compensated rows coincide. The full-row mechanism remains open. [Evidence](CONTROLS.md)"
+        },
+        "B3": {
+          "status": "PASS",
+          "reason_and_evidence": "The component readouts keep the stated controls and complement. The weak held source gives 0.255986 against 0.255843 predicted. The full word and tag tables keep the rejections and quiet outcomes. [Evidence](CONTROLS.md)"
+        },
+        "B4": {
+          "status": "PASS",
+          "reason_and_evidence": "Complex channel probabilities and their grouped simulated words are reported separately. Sampling the known probabilities checks the sampler. [Evidence](METHOD_NOTE.md)"
+        },
+        "B5": {
+          "status": "OPEN",
+          "reason_and_evidence": "An exterior complement supplies an entropy ceiling on this register. Applying the proper-volume theorem requires independent area and ordinary stress measurements on the same balls. Single-event and ensemble scopes appear in the method note. [Evidence](METHOD_NOTE.md)"
+        },
+        "B6": {
+          "status": "OPEN",
+          "reason_and_evidence": "Cross-SWAP radar area stays fixed during a changing modular source. The 20.34% volume contraction belongs to a different preparation. These controls distinguish the proposed identification of a boundary pulse with proper area. This tests a component of the complete criterion. [Evidence](CONTROLS.md)"
+        },
+        "C1": {
+          "status": "OPEN",
+          "reason_and_evidence": "The choice of area instrument or boundary price changes the gravitational interpretation. A common price on the two ordinary bands fails a held comparison. The independent comparisons and their misses are retained. [Evidence](DESIGN.md)"
+        },
+        "C2": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-1 charge-quantization claim. [Evidence](CLAUSES.md)"
+        },
+        "C3": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-2 electron mass or anchored-energy claim. [Evidence](CLAUSES.md)"
+        },
+        "C4": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-7 spin-statistics claim. [Evidence](CLAUSES.md)"
+        },
+        "C5": {
+          "status": "OPEN",
+          "reason_and_evidence": "The choice of area instrument or boundary price changes the gravitational interpretation. A common price on the two ordinary bands fails a held comparison. [Evidence](DESIGN.md)"
+        },
+        "C6": {
+          "status": "OPEN",
+          "reason_and_evidence": "Proper geometry is needed for the stated implication. Cell counts alone do not establish dimension or proper balls. [Evidence](METHOD_NOTE.md)"
+        },
+        "C7": {
+          "status": "N/A",
+          "reason_and_evidence": "The row-4 object and its award describe ancestry. [Evidence](PIN.md)"
+        },
+        "D1": {
+          "status": "PASS",
+          "reason_and_evidence": "The booked channel, preparation, service schedule, observer and local science commit are specified. [Evidence](PIN.md)"
+        },
+        "D2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The candidate is identified on one local science commit. Each construction has its own scope. The M10 pin remains Interval Echo. [Evidence](PIN.md)"
+        },
+        "D3": {
+          "status": "OPEN",
+          "reason_and_evidence": "The results were known before assembly. The full-row claim lacks a public pre-result registration and task. [Evidence](PREREG.json)"
+        },
+        "D4": {
+          "status": "PASS",
+          "reason_and_evidence": "The receipt, source digests and method distinguish calculated probabilities, sampled histories and bounded extracts. [Evidence](SOURCE_FILES.sha256)"
+        },
+        "D5": {
+          "status": "PASS",
+          "reason_and_evidence": "The measured component retains the outcomes, failed controls and unsuccessful comparisons in the named records. [Evidence](CONTROLS.md)"
+        },
+        "D6": {
+          "status": "OPEN",
+          "reason_and_evidence": "The M10 cell concerns a different candidate. The same physical objection and how to address it are recorded. [Evidence](CLAUSES.md)"
+        },
+        "E1": {
+          "status": "PASS",
+          "reason_and_evidence": "An isolated replay reproduced in under 60 seconds. The row verification records an input mutation returning nonzero. [Evidence](../../submission_preparation/VERIFICATION.md)"
+        },
+        "E2": {
+          "status": "OPEN",
+          "reason_and_evidence": "A clean local replay and scientific Git bundle are supplied. A public RER commit carrying the final award package is still required. [Evidence](PIN.md)"
+        },
+        "E3": {
+          "status": "PASS",
+          "reason_and_evidence": "The independent reviewer reproduced the component and challenged its physical interpretation. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "E4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The separate verdict binds the local payload and preview. A final award-requesting version on an adopted or proposed pin is absent. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "E5": {
+          "status": "PASS",
+          "reason_and_evidence": "The canonical evaluation, private links, docs policy, scientific replay and applicable row tests are recorded. [Evidence](../../submission_preparation/VERIFICATION.md)"
+        },
+        "E6": {
+          "status": "PASS",
+          "reason_and_evidence": "The headline is the authors’ own calculation. The reviewer used a different computation. The method and inventory describe the implementation and bounds. [Evidence](METHOD_NOTE.md)"
+        },
+        "F1": {
+          "status": "PASS",
+          "reason_and_evidence": "The local task, method, receipt, cell and PR text record the scoped result and withheld decision. The public demonstration has a different law. [Evidence](PR_DRAFT.md)"
+        },
+        "F2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The checked local preview is bound separately. Publication and a future owner-nominated source for an actual filing remain open. [Evidence](../../submission_preparation/UPSTREAM.md)"
+        },
+        "F3": {
+          "status": "FAIL",
+          "reason_and_evidence": "The independent review signs a HOLD. The requirement that all applicable items through F2 pass remains unmet. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "F4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The owner authorized local packages and explicitly withheld PR creation. No authorization to release this version or move the pin was issued. [Evidence](../../submission_preparation/README.md)"
+        }
+      }
+    },
+    "27": {
+      "verdict": "HOLD",
+      "official_criterion_scope": "full",
+      "component": "Opposite calibrated area slopes and a measurable held probe contrast accounted for by source-only receptions.",
+      "blocker": "No common native proper clock and light-ray metric that predicts bending and a gravitational clock shift or Shapiro delay.",
+      "official_existing_mark": "🚧 on Interval Echo",
+      "public_pin_move": null,
+      "requested_mark": null,
+      "expected_full_credit": false,
+      "manifest_sha256": "bca04be8917b6ced0c5e67cf6c4b611e12c1b1a6e54e71042a0f4babf9b0c1c1",
+      "pr_text_sha256": "45d7bc011a8b542f300a54aeeb39122cc275f61e4220ce811bab39e76a4426e2",
+      "cell_sha256": "5d591c878bf267303a3b492639581a85b82c7181d3e18d936bf72016959bf952",
+      "checklist_sha256": "7b4cc6a77aa8d070bfb49cd24c00aad9f2df1044477278229c2bee7adaa2bb9a",
+      "official_cell_words": 51,
+      "source_entries_verified_against_science_git": 36,
+      "receipt_sha256": "cf85769fdbf6a5dac8eacd5528d8171b4d1a175cdcab8d9452a335411e52dad2",
+      "reviewed_checklist_dispositions": {
+        "A1": {
+          "status": "PASS",
+          "reason_and_evidence": "The literal clause, regime, admission terms and relevant decisions are recorded. [Evidence](CLAUSES.md)"
+        },
+        "A2": {
+          "status": "FAIL",
+          "reason_and_evidence": "Bending and gravitational clock dilation or travel delay still require a source-generated common metric on this law. [Evidence](CLAUSES.md)"
+        },
+        "A3": {
+          "status": "OPEN",
+          "reason_and_evidence": "The two terminal instruments respond to source-only background. Predicting their hit rates leaves the proper clock and angular response undetermined. [Evidence](METHOD_NOTE.md)"
+        },
+        "A4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The two terminal instruments respond to source-only background. Predicting their hit rates leaves the proper clock and angular response undetermined. [Evidence](DESIGN.md)"
+        },
+        "A5": {
+          "status": "PASS",
+          "reason_and_evidence": "The scientific snapshot preserves the relevant prior results, numbered theorems and unsuccessful comparisons. [Evidence](SOURCES.json)"
+        },
+        "A6": {
+          "status": "FAIL",
+          "reason_and_evidence": "The ordinary calibration fixes equal reference lengths but leaves opposite signs under a source change. The host and the collar also determine the remote contrast. [Evidence](DESIGN.md)"
+        },
+        "A7": {
+          "status": "OPEN",
+          "reason_and_evidence": "Bending and gravitational clock dilation or travel delay still require a source-generated common metric on this law. [Evidence](CONTROLS.md)"
+        },
+        "B1": {
+          "status": "OPEN",
+          "reason_and_evidence": "Component thresholds and possible falsifiers are given. A pushed prospective registration for the whole-row confirmation is absent. [Evidence](PREREG.json)"
+        },
+        "B2": {
+          "status": "OPEN",
+          "reason_and_evidence": "Calibrated amplitude and waiting-time rulers give −0.025684822 and +0.025684822. Pinching the coherence erases the compared geometric response. The full-row mechanism remains open. [Evidence](CONTROLS.md)"
+        },
+        "B3": {
+          "status": "PASS",
+          "reason_and_evidence": "The component readouts keep the stated controls and complement. Across 24,576 trials, the control forecast −1/12 matches the change of −333/4096 in additional hit probability. The three bright pairs trigger the receiver even with the probe silent. [Evidence](CONTROLS.md)"
+        },
+        "B4": {
+          "status": "PASS",
+          "reason_and_evidence": "The exterior spin meter has a coherent response and a pinching control. The midpoint experiment compares binary events from native histories. [Evidence](METHOD_NOTE.md)"
+        },
+        "B5": {
+          "status": "OPEN",
+          "reason_and_evidence": "The two terminal instruments respond to source-only background. Predicting their hit rates leaves the proper clock and angular response undetermined. Single-event and ensemble scopes appear in the method note. [Evidence](METHOD_NOTE.md)"
+        },
+        "B6": {
+          "status": "OPEN",
+          "reason_and_evidence": "The original emitting source gives 43 and 43 sweeps median first arrival and median duration three in both arms. The separate probe retains timeouts through sweep 96. The unconditional focal-plane control is flat. This tests a component of the complete criterion. [Evidence](CONTROLS.md)"
+        },
+        "C1": {
+          "status": "OPEN",
+          "reason_and_evidence": "The ordinary calibration fixes equal reference lengths but leaves opposite signs under a source change. The host and the collar also determine the remote contrast. The independent comparisons and their misses are retained. [Evidence](DESIGN.md)"
+        },
+        "C2": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-1 charge-quantization claim. [Evidence](CLAUSES.md)"
+        },
+        "C3": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-2 electron mass or anchored-energy claim. [Evidence](CLAUSES.md)"
+        },
+        "C4": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-7 spin-statistics claim. [Evidence](CLAUSES.md)"
+        },
+        "C5": {
+          "status": "OPEN",
+          "reason_and_evidence": "The ordinary calibration fixes equal reference lengths but leaves opposite signs under a source change. The host and the collar also determine the remote contrast. [Evidence](DESIGN.md)"
+        },
+        "C6": {
+          "status": "OPEN",
+          "reason_and_evidence": "Proper geometry is needed for the stated implication. Cell counts alone do not establish dimension or proper balls. [Evidence](METHOD_NOTE.md)"
+        },
+        "C7": {
+          "status": "N/A",
+          "reason_and_evidence": "The row-4 object and its award describe ancestry. [Evidence](PIN.md)"
+        },
+        "D1": {
+          "status": "PASS",
+          "reason_and_evidence": "The booked channel, preparation, service schedule, observer and local science commit are specified. [Evidence](PIN.md)"
+        },
+        "D2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The candidate is identified on one local science commit. Each construction has its own scope. The M10 pin remains Interval Echo. [Evidence](PIN.md)"
+        },
+        "D3": {
+          "status": "OPEN",
+          "reason_and_evidence": "The results were known before assembly. The full-row claim lacks a public pre-result registration and task. [Evidence](PREREG.json)"
+        },
+        "D4": {
+          "status": "PASS",
+          "reason_and_evidence": "The receipt, source digests and method distinguish calculated probabilities, sampled histories and bounded extracts. [Evidence](SOURCE_FILES.sha256)"
+        },
+        "D5": {
+          "status": "PASS",
+          "reason_and_evidence": "The measured component retains the outcomes, failed controls and unsuccessful comparisons in the named records. [Evidence](CONTROLS.md)"
+        },
+        "D6": {
+          "status": "OPEN",
+          "reason_and_evidence": "The M10 cell concerns a different candidate. The same physical objection and how to address it are recorded. [Evidence](CLAUSES.md)"
+        },
+        "E1": {
+          "status": "PASS",
+          "reason_and_evidence": "An isolated replay reproduced in under 60 seconds. The row verification records an input mutation returning nonzero. [Evidence](../../submission_preparation/VERIFICATION.md)"
+        },
+        "E2": {
+          "status": "OPEN",
+          "reason_and_evidence": "A clean local replay and scientific Git bundle are supplied. A public RER commit carrying the final award package is still required. [Evidence](PIN.md)"
+        },
+        "E3": {
+          "status": "PASS",
+          "reason_and_evidence": "The independent reviewer reproduced the component and challenged its physical interpretation. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "E4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The separate verdict binds the local payload and preview. A final award-requesting version on an adopted or proposed pin is absent. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "E5": {
+          "status": "PASS",
+          "reason_and_evidence": "The canonical evaluation, private links, docs policy, scientific replay and applicable row tests are recorded. [Evidence](../../submission_preparation/VERIFICATION.md)"
+        },
+        "E6": {
+          "status": "PASS",
+          "reason_and_evidence": "The headline is the authors’ own calculation. The reviewer used a different computation. The method and inventory describe the implementation and bounds. [Evidence](METHOD_NOTE.md)"
+        },
+        "F1": {
+          "status": "PASS",
+          "reason_and_evidence": "The local task, method, receipt, cell and PR text record the scoped result and withheld decision. The public demonstration has a different law. [Evidence](PR_DRAFT.md)"
+        },
+        "F2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The checked local preview is bound separately. Publication and a future owner-nominated source for an actual filing remain open. [Evidence](../../submission_preparation/UPSTREAM.md)"
+        },
+        "F3": {
+          "status": "FAIL",
+          "reason_and_evidence": "The independent review signs a HOLD. The requirement that all applicable items through F2 pass remains unmet. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "F4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The owner authorized local packages and explicitly withheld PR creation. No authorization to release this version or move the pin was issued. [Evidence](../../submission_preparation/README.md)"
+        }
+      }
+    },
+    "28": {
+      "verdict": "HOLD",
+      "official_criterion_scope": "full",
+      "component": "Conditional level-202 amplitude established. Standalone DESI posterior and native stopping-rule countertests reproduced.",
+      "blocker": "Uniform horizon area and level lack a law-selected physical identification. The conditional amplitude lies 4.2843 posterior SD below the joint mean and a native multi-epoch clock/ruler expansion is open.",
+      "official_existing_mark": "🚧 on Interval Echo",
+      "public_pin_move": null,
+      "requested_mark": null,
+      "expected_full_credit": false,
+      "manifest_sha256": "3e08896c2bf688fc38441204ecc73452c3573aa0204691d013facfaec862b7c4",
+      "pr_text_sha256": "cbed439b5ca322e566fd9e8387e920e6496b0a8a7b7f7028b94811102d071a0e",
+      "cell_sha256": "4470d3335d1b3887b2f5cdfa511b9f4843788849a918d1d315243563df497548",
+      "checklist_sha256": "515679512059724b419da9271087016cec5195d93798398c9a851396483d3c4c",
+      "official_cell_words": 59,
+      "source_entries_verified_against_science_git": 42,
+      "receipt_sha256": "b6497b63a3f798d695feaacd1801fcef817d2a549a600fee131da653cf035817",
+      "reviewed_checklist_dispositions": {
+        "A1": {
+          "status": "PASS",
+          "reason_and_evidence": "The literal clause, regime, admission terms and relevant decisions are recorded. [Evidence](CLAUSES.md)"
+        },
+        "A2": {
+          "status": "FAIL",
+          "reason_and_evidence": "The formation has yet to select this physical horizon and its level independently of the astronomical amplitude or predict the matching expansion from its records. [Evidence](CLAUSES.md)"
+        },
+        "A3": {
+          "status": "OPEN",
+          "reason_and_evidence": "This is a deterministic capacity conditional on a physical identification. The observational value is inferred within a specified survey background model. A posterior offset is not a model-independent significance. [Evidence](METHOD_NOTE.md)"
+        },
+        "A4": {
+          "status": "OPEN",
+          "reason_and_evidence": "This is a deterministic capacity conditional on a physical identification. The observational value is inferred within a specified survey background model. A posterior offset is not a model-independent significance. [Evidence](DESIGN.md)"
+        },
+        "A5": {
+          "status": "PASS",
+          "reason_and_evidence": "The scientific snapshot preserves the relevant prior results, numbered theorems and unsuccessful comparisons. [Evidence](SOURCES.json)"
+        },
+        "A6": {
+          "status": "FAIL",
+          "reason_and_evidence": "The paper supplies the price-to-area relation and whole physical horizon identification. Astronomical data were already known when the ordinal was selected. The discrete spacing cannot independently select a level. [Evidence](DESIGN.md)"
+        },
+        "A7": {
+          "status": "OPEN",
+          "reason_and_evidence": "The formation has yet to select this physical horizon and its level independently of the astronomical amplitude or predict the matching expansion from its records. [Evidence](CONTROLS.md)"
+        },
+        "B1": {
+          "status": "OPEN",
+          "reason_and_evidence": "Component thresholds and possible falsifiers are given. A pushed prospective registration for the whole-row confirmation is absent. [Evidence](PREREG.json)"
+        },
+        "B2": {
+          "status": "OPEN",
+          "reason_and_evidence": "Between 202 and 212, capacity grows by 4¹⁰, Λ falls by 4¹⁰ and HΛ falls by 2¹⁰. A conditional calculation retains both outcomes. The full-row mechanism remains open. [Evidence](CONTROLS.md)"
+        },
+        "B3": {
+          "status": "PASS",
+          "reason_and_evidence": "The component readouts keep the stated controls and complement. Six screen depths have actual gateway counts. Opposite-sector request frequencies at the deepest levels agree with 15/32. Whole-screen conformity and these frequencies imply the small total stopping bound. [Evidence](CONTROLS.md)"
+        },
+        "B4": {
+          "status": "PASS",
+          "reason_and_evidence": "Level arithmetic is deterministic. Local signs test the stopping-rule premises. The sky histogram is an external weighted posterior. [Evidence](METHOD_NOTE.md)"
+        },
+        "B5": {
+          "status": "OPEN",
+          "reason_and_evidence": "This is a deterministic capacity conditional on a physical identification. The observational value is inferred within a specified survey background model. A posterior offset is not a model-independent significance. Single-event and ensemble scopes appear in the method note. [Evidence](METHOD_NOTE.md)"
+        },
+        "B6": {
+          "status": "OPEN",
+          "reason_and_evidence": "The conditional level-202 offsets are −4.28 posterior SD with 59,891 BAO+CMB samples and −0.35 for the CMB-only chain. A change in the observer redshift mapping would need independent support in durations and distances. This tests a component of the complete criterion. [Evidence](CONTROLS.md)"
+        },
+        "C1": {
+          "status": "OPEN",
+          "reason_and_evidence": "The paper supplies the price-to-area relation and whole physical horizon identification. Astronomical data were already known when the ordinal was selected. The discrete spacing cannot independently select a level. The independent comparisons and their misses are retained. [Evidence](DESIGN.md)"
+        },
+        "C2": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-1 charge-quantization claim. [Evidence](CLAUSES.md)"
+        },
+        "C3": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-2 electron mass or anchored-energy claim. [Evidence](CLAUSES.md)"
+        },
+        "C4": {
+          "status": "N/A",
+          "reason_and_evidence": "This packet makes no row-7 spin-statistics claim. [Evidence](CLAUSES.md)"
+        },
+        "C5": {
+          "status": "OPEN",
+          "reason_and_evidence": "The paper supplies the price-to-area relation and whole physical horizon identification. Astronomical data were already known when the ordinal was selected. The discrete spacing cannot independently select a level. [Evidence](DESIGN.md)"
+        },
+        "C6": {
+          "status": "OPEN",
+          "reason_and_evidence": "Proper geometry is needed for the stated implication. Cell counts alone do not establish dimension or proper balls. [Evidence](METHOD_NOTE.md)"
+        },
+        "C7": {
+          "status": "N/A",
+          "reason_and_evidence": "The row-4 object and its award describe ancestry. [Evidence](PIN.md)"
+        },
+        "D1": {
+          "status": "PASS",
+          "reason_and_evidence": "The booked channel, preparation, service schedule, observer and local science commit are specified. [Evidence](PIN.md)"
+        },
+        "D2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The candidate is identified on one local science commit. Each construction has its own scope. The M10 pin remains Interval Echo. [Evidence](PIN.md)"
+        },
+        "D3": {
+          "status": "OPEN",
+          "reason_and_evidence": "The results were known before assembly. The full-row claim lacks a public pre-result registration and task. [Evidence](PREREG.json)"
+        },
+        "D4": {
+          "status": "PASS",
+          "reason_and_evidence": "The receipt, source digests and method distinguish calculated probabilities, sampled histories and bounded extracts. [Evidence](SOURCE_FILES.sha256)"
+        },
+        "D5": {
+          "status": "PASS",
+          "reason_and_evidence": "The measured component retains the outcomes, failed controls and unsuccessful comparisons in the named records. [Evidence](CONTROLS.md)"
+        },
+        "D6": {
+          "status": "OPEN",
+          "reason_and_evidence": "The M10 cell concerns a different candidate. The same physical objection and how to address it are recorded. [Evidence](CLAUSES.md)"
+        },
+        "E1": {
+          "status": "PASS",
+          "reason_and_evidence": "An isolated replay reproduced in under 60 seconds. The row verification records an input mutation returning nonzero. [Evidence](../../submission_preparation/VERIFICATION.md)"
+        },
+        "E2": {
+          "status": "OPEN",
+          "reason_and_evidence": "A clean local replay and scientific Git bundle are supplied. A public RER commit carrying the final award package is still required. [Evidence](PIN.md)"
+        },
+        "E3": {
+          "status": "PASS",
+          "reason_and_evidence": "The independent reviewer reproduced the component and challenged its physical interpretation. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "E4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The separate verdict binds the local payload and preview. A final award-requesting version on an adopted or proposed pin is absent. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "E5": {
+          "status": "PASS",
+          "reason_and_evidence": "The canonical evaluation, private links, docs policy, scientific replay and applicable row tests are recorded. [Evidence](../../submission_preparation/VERIFICATION.md)"
+        },
+        "E6": {
+          "status": "PASS",
+          "reason_and_evidence": "The headline is the authors’ own calculation. The reviewer used a different computation. The method and inventory describe the implementation and bounds. [Evidence](METHOD_NOTE.md)"
+        },
+        "F1": {
+          "status": "PASS",
+          "reason_and_evidence": "The local task, method, receipt, cell and PR text record the scoped result and withheld decision. The public demonstration has a different law. [Evidence](PR_DRAFT.md)"
+        },
+        "F2": {
+          "status": "OPEN",
+          "reason_and_evidence": "The checked local preview is bound separately. Publication and a future owner-nominated source for an actual filing remain open. [Evidence](../../submission_preparation/UPSTREAM.md)"
+        },
+        "F3": {
+          "status": "FAIL",
+          "reason_and_evidence": "The independent review signs a HOLD. The requirement that all applicable items through F2 pass remains unmet. [Evidence](../../submission_preparation/review/REVIEW.md)"
+        },
+        "F4": {
+          "status": "OPEN",
+          "reason_and_evidence": "The owner authorized local packages and explicitly withheld PR creation. No authorization to release this version or move the pin was issued. [Evidence](../../submission_preparation/README.md)"
+        }
+      }
+    }
+  },
+  "verification_files_sha256": {
+    "CHOICES.md": "3fc270990e3a7d6826a2c313e188498799175bac8e9848f3b9ee4fa6dd2a3f5b",
+    "PRECEDENTS.md": "6ad5824f6d259230691a4e626e520b4d7340e7295748dd4c519b56f7a836ded2",
+    "REVIEW.md": "6bf0ceb9f3a1d1d64fe14937c1688ae2b1d6e45299be48a44579e9be327aa6aa",
+    "check_preview.py": "fec69d9235bcd5e7f5abb3787971cf82d6dc9841d8b06bd01030ce3442d4aef2",
+    "clean-packets.json": "6bf32244122b333d3e07aefa246e4f946e9a46e5736d7483ab6ad1bc45aca849",
+    "clean_packets.py": "316d997bb8ffe4db22d981c20e466efc20c0d5e96812afce245321090720346d",
+    "clean_source.py": "3d692a2cdee04ae6775b1a40f220868cfd7b177d66a99243fbfeb7e43f5e4089",
+    "independent-results.json": "87d4698c6b831d679b9fbf317d80fd50917ee781a81980fba1abed0bdf6f8965",
+    "preview-replay.json": "312764f3532f970095526740d3407bc8cd0401a6a3dc6d00fcd42a9a2fc8f04e",
+    "recompute.py": "8d257da83e55634eeb7aa229b330142fde682769568944e5d1e91a3e8da2ebf4",
+    "source-replay.json": "7d5f9b3eff79818b21f905981984d7e84011ef8e62cf9e235a283d108d591dc9"
+  }
+}

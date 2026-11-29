@@ -1,0 +1,52 @@
+{
+  "schema": "oph.openwave.local_packet_receipt.v1",
+  "task": "ROW-09",
+  "written": "2026-11-29T14:54:26.556171+07:00",
+  "base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "machine": "workstation",
+  "versions": {
+    "python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1"
+  },
+  "jobs": [
+    {
+      "name": "headline",
+      "command": "python -B -W error headline.py --check",
+      "exit_code": 0,
+      "wall_seconds": 0.608875,
+      "expected_nonzero": false,
+      "verification_pass": true,
+      "log": "logs/headline.txt"
+    },
+    {
+      "name": "full_criterion",
+      "command": "python -B -W error headline.py --require-full",
+      "exit_code": 1,
+      "wall_seconds": 0.656502,
+      "expected_nonzero": true,
+      "verification_pass": true,
+      "log": "logs/full_criterion.txt"
+    },
+    {
+      "name": "mutation_blocked",
+      "command": "python -B -W error headline.py --mutate blocked",
+      "exit_code": 1,
+      "wall_seconds": 0.212884,
+      "expected_nonzero": true,
+      "verification_pass": true,
+      "log": "logs/mutation_blocked.txt"
+    },
+    {
+      "name": "mutation_detector",
+      "command": "python -B -W error headline.py --mutate detector",
+      "exit_code": 1,
+      "wall_seconds": 0.217567,
+      "expected_nonzero": true,
+      "verification_pass": true,
+      "log": "logs/mutation_detector.txt"
+    }
+  ],
+  "verdict": "HOLD",
+  "scope": "Component replay and source-identification audit; no scientific complete-row or upstream validation pass."
+}

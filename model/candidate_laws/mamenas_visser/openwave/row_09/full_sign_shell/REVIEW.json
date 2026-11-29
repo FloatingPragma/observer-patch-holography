@@ -1,0 +1,75 @@
+{
+  "schema": "oph.mv.scoped_full_sign_shell_review.v1",
+  "reviewer": "/root/particle_design_review",
+  "reviewed_at": "2026-11-29T16:20:28.706135+07:00",
+  "source_hashes": {
+    "DESIGN.md": "2e44462bdf5c49850be5474010c12be6df078008b06eb5eaac59d9f7329752b3",
+    "README.md": "83c10814713acb525e1386e05a9ad4dbcb0db7fd26c297abb2e6a942577bc1b8",
+    "__main__.py": "115049d5b91b63b94ea7012c8c0d759fde952ac13568b21f19391a5664980d23",
+    "__init__.py": "6d28d43e0482e5b68e3e580d1668f37a567b0666dc2335f91f4eecc7a3c0be90",
+    "FullSign.lean": "d3d7c08dbc527c0d6f24f5a0fda176c175ff9423153a1ea618c0a3e60079e348",
+    "test_full_sign.py": "aabbcfffc8b2dcc2128119561584b1159251c8260ab1fe2ad4b0fb5632bc5cb3",
+    "results.json": "345fa3daae9b2a22bb1ecdaae46fd1cf51577053969b3243e4622caf7cf3fb3c"
+  },
+  "source_digest_line_manifest_sha256": "be824b5b5955ab9603760d46444eed1a45febda0a4c590a1d4a5b17b1b9ecbaf",
+  "digest_line_manifest_format": "SHA256 + two spaces + basename + newline, sorted by basename",
+  "review_markdown_sha256": "9c7ec76250c287400ab3f4ea7802d7fc9da6b8c3bdb3eaa3559d2d0c75f105a2",
+  "scoped_component_verdict": "PASS",
+  "full_OW09_verdict": "HOLD",
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "actual_independence": "Reviewer suggested general mode-generator interfaces and helped identify preceding source phase channel; did not author this source producer/cycle selection/receipt. Direct archived-bank verification used no producer imports.",
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_09.full_sign_shell --check",
+      "exit_code": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell",
+      "exit_code": 0,
+      "result": "1 passed in 1.18s"
+    },
+    {
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/FullSign.lean",
+      "exit_code": 0
+    }
+  ],
+  "independent_checks": {
+    "complete_binary_banks": 420,
+    "native_moment_max_archive_residual": 8.296872470440223e-13,
+    "minimum_measured_absolute_recurrence_gap_lower": 0.011684643273,
+    "normalization_and_original_counts_verified": true
+  },
+  "claim_verdicts": [
+    {
+      "claim": "Exact all-sign coherence marginal on the native retained receiving process",
+      "verdict": "PASS",
+      "scope": "Homogeneous same-sector receiving vacuum, parked source and idle reference; negative population retained."
+    },
+    {
+      "claim": "Actual signed temporal recurrence at any real phase",
+      "verdict": "REJECTED",
+      "scope": "Nonzero windings on the specified native four- and ten-site receiving cycles."
+    },
+    {
+      "claim": "A light rest mass or universal absence of light native particles",
+      "verdict": "NOT_CLAIMED",
+      "scope": "No mass is inferred and other source/controller choices retain their own premises."
+    },
+    {
+      "claim": "Internal public-tape acquisition was archived",
+      "verdict": "NOT_CLAIMED",
+      "scope": "Receipt stores exact final-law marginalization and sampled final binary outcomes."
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "FULLSIGN-R1",
+      "finding": "Cosine polynomial prose needed its zero-initial-phase condition.",
+      "status": "VERIFIED",
+      "resolution": "DESIGN/README qualify the polynomial; the main absolute temporal recurrence test remains phase-independent."
+    }
+  ],
+  "frozen_submission_packets_edited": false,
+  "upstream_actions_performed": []
+}

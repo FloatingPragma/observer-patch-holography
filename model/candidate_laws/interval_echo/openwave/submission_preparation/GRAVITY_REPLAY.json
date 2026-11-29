@@ -1,0 +1,3779 @@
+{
+  "schema": "oph.gravity-local-replay.v2",
+  "date": "2026-11-29",
+  "scope": "Local four-row preparation; all full-criterion filings HOLD",
+  "archive": {
+    "file": "gravity-submissions.zip",
+    "sha256": "d04f421ba529821d7a9fd47e928e9b5f5ca572ce6e55393a2819b2cdda5b2d16",
+    "size_bytes": 27991877,
+    "members": 226
+  },
+  "manifest": {
+    "file": "GRAVITY_MANIFEST.sha256",
+    "sha256": "6d25f682c02e1c77552e0104b965623aa4e058588490fda8b888079ea60e4ca4",
+    "size_bytes": 23200,
+    "members_hashed": 225
+  },
+  "nested_archives": [
+    {
+      "file": "finite_einstein.zip",
+      "sha256": "10a8940671280a6a3067055605943cc26aa7c8803c335148c944c89565eb4d89",
+      "size_bytes": 25502915,
+      "members": 337
+    },
+    {
+      "file": "gravity_review.zip",
+      "sha256": "24fde9a9546a8a76564aa76cdd06dacbe8acedf7a2ed2179741b7444a93ed119",
+      "size_bytes": 95519,
+      "members": 24
+    }
+  ],
+  "official_openwave_revision": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "candidate": "d1108910a827557d95858d0decd79e579af49b34",
+  "meta_revision": "612556b588e4f1ec659673864ef138216f814267",
+  "working_tree_binding": "The candidate is the research base commit; final dirty-workspace content is identified by GRAVITY_THEOREMS.json and the archive manifests.",
+  "environment": {
+    "python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "lean": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+    "astropy_radio_acquisition": "7.2.0"
+  },
+  "numerical_check": {
+    "command": "Archived gravity_replay.py --headline --verbose, followed by its unmodified execute(path, True) for all 25 row scripts in its SCRIPTS table, in independent processes.",
+    "runs_from_clean_extraction": 2,
+    "working_directory": "/",
+    "scientific_stdout_sha256": "04a0589eef635b214cb625ee219f30dd6195a00842d2dc75dbd4cb881a152d01",
+    "stdout_digest_convention": "UTF-8 of lines joined by LF, no trailing LF, omitting wrapper lines starting with Passed followed by a space (wall-clock duration).",
+    "all_outputs_equal": true,
+    "changed_DESI_input_rejected": true,
+    "rows": [
+      19,
+      26,
+      27,
+      28
+    ],
+    "scripts": [
+      "gravity/headline.py",
+      "gravity/controls.py",
+      "openwave/astronomical_budget.py",
+      "openwave/curved_budget.py",
+      "row_19/replay.py",
+      "row_19/particle_replay.py",
+      "row_19/relay_population.py",
+      "row_19/lensing.py",
+      "row_19/population.py",
+      "row_19/coverage.py",
+      "row_19/native_release.py",
+      "row_19/material_flow.py",
+      "ordinary_probes/analyze.py",
+      "regional_reference/replay.py",
+      "regional_reference/lensing.py",
+      "confirmed_visits/replay.py",
+      "extended_sources/replay.py",
+      "disk_gravity/verify.py",
+      "ordinary_passage/replay.py",
+      "common_geometry/replay.py",
+      "clock_and_range/replay.py",
+      "clock_and_range/astronomy.py",
+      "loaded_endpoint/replay.py",
+      "row_19/native_readouts.py",
+      "full_network/replay.py",
+      "row_26/exam.py",
+      "row_27/replay.py",
+      "row_28/replay.py",
+      "row_28/verify.py"
+    ],
+    "runs": [
+      {
+        "archive_sha256": "d04f421ba529821d7a9fd47e928e9b5f5ca572ce6e55393a2819b2cdda5b2d16",
+        "run": 1,
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-loaded-release-check-honkthfm/openwave",
+        "seconds": 134.348,
+        "exit_code": 0,
+        "scientific_stdout_sha256": "04a0589eef635b214cb625ee219f30dd6195a00842d2dc75dbd4cb881a152d01",
+        "stdout_log": "/tmp/oph-loaded-last-report-1.log",
+        "passed_scripts": [
+          "gravity/headline.py",
+          "gravity/controls.py",
+          "openwave/astronomical_budget.py",
+          "openwave/curved_budget.py",
+          "row_19/replay.py",
+          "row_19/particle_replay.py",
+          "row_19/relay_population.py",
+          "row_19/lensing.py",
+          "row_19/population.py",
+          "row_19/coverage.py",
+          "row_19/native_release.py",
+          "row_19/material_flow.py",
+          "ordinary_probes/analyze.py",
+          "regional_reference/replay.py",
+          "regional_reference/lensing.py",
+          "confirmed_visits/replay.py",
+          "extended_sources/replay.py",
+          "disk_gravity/verify.py",
+          "ordinary_passage/replay.py",
+          "common_geometry/replay.py",
+          "clock_and_range/replay.py",
+          "clock_and_range/astronomy.py",
+          "loaded_endpoint/replay.py",
+          "row_19/native_readouts.py",
+          "full_network/replay.py",
+          "row_26/exam.py",
+          "row_27/replay.py",
+          "row_28/replay.py",
+          "row_28/verify.py"
+        ],
+        "changed_DESI_input_rejected": true,
+        "invocation": "Archived gravity_replay.py --headline --verbose, followed by its unmodified execute(path, True) for all 25 row scripts in its SCRIPTS table, in independent processes."
+      },
+      {
+        "archive_sha256": "d04f421ba529821d7a9fd47e928e9b5f5ca572ce6e55393a2819b2cdda5b2d16",
+        "run": 2,
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-loaded-release-check-pp8xjwx1/openwave",
+        "seconds": 134.167,
+        "exit_code": 0,
+        "scientific_stdout_sha256": "04a0589eef635b214cb625ee219f30dd6195a00842d2dc75dbd4cb881a152d01",
+        "stdout_log": "/tmp/oph-loaded-last-report-2.log",
+        "passed_scripts": [
+          "gravity/headline.py",
+          "gravity/controls.py",
+          "openwave/astronomical_budget.py",
+          "openwave/curved_budget.py",
+          "row_19/replay.py",
+          "row_19/particle_replay.py",
+          "row_19/relay_population.py",
+          "row_19/lensing.py",
+          "row_19/population.py",
+          "row_19/coverage.py",
+          "row_19/native_release.py",
+          "row_19/material_flow.py",
+          "ordinary_probes/analyze.py",
+          "regional_reference/replay.py",
+          "regional_reference/lensing.py",
+          "confirmed_visits/replay.py",
+          "extended_sources/replay.py",
+          "disk_gravity/verify.py",
+          "ordinary_passage/replay.py",
+          "common_geometry/replay.py",
+          "clock_and_range/replay.py",
+          "clock_and_range/astronomy.py",
+          "loaded_endpoint/replay.py",
+          "row_19/native_readouts.py",
+          "full_network/replay.py",
+          "row_26/exam.py",
+          "row_27/replay.py",
+          "row_28/replay.py",
+          "row_28/verify.py"
+        ],
+        "changed_DESI_input_rejected": true,
+        "invocation": "Archived gravity_replay.py --headline --verbose, followed by its unmodified execute(path, True) for all 25 row scripts in its SCRIPTS table, in independent processes."
+      }
+    ],
+    "coverage": "Two complete fresh extractions of the final archive ran all 25 row reductions and four shared reductions with matching scientific outputs. Changes to the loaded-endpoint input and the DESI input were separately rejected. The release manifest was checked, and the scientific inputs also match the archive built before the metadata refresh.",
+    "final_archive_member_comparison": {
+      "scientifically_tested_archive": "0bf72240377ea6d171975f5e066c5a88360f44e39263133331fc69e7a80c0a84",
+      "final_archive": "d04f421ba529821d7a9fd47e928e9b5f5ca572ce6e55393a2819b2cdda5b2d16",
+      "all_member_names_identical": true,
+      "byte_identical_members": 224,
+      "only_differing_members": [
+        "GRAVITY_MANIFEST.sha256",
+        "GRAVITY_THEOREMS.json"
+      ],
+      "sole_evidence_index_difference": "reverse-engineering-reality/paper/paper_release_manifest.json",
+      "clean_final_extractions": [
+        {
+          "run": 1,
+          "seconds": 16.988,
+          "new_reduction_passed": true,
+          "headline_passed": true,
+          "corrupted_loaded_input_rejected": true,
+          "stdout_sha256": "be7fcb07ed89ace65697edfe62c7cb29747eda79ce984218bec8defddc656435"
+        },
+        {
+          "run": 2,
+          "seconds": 16.522,
+          "new_reduction_passed": true,
+          "headline_passed": true,
+          "corrupted_loaded_input_rejected": true,
+          "stdout_sha256": "1899ee4025cfed8897c60e02091a4bc47633124a44eb253ed8ed0c50aa428388"
+        }
+      ]
+    }
+  },
+  "proof_check": {
+    "archive_sha256": "10a8940671280a6a3067055605943cc26aa7c8803c335148c944c89565eb4d89",
+    "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-loaded-lean-kxa6u35j",
+    "command": "lake build +ObserverPatchHolography.EinsteinBranch.Composition +ObserverPatchHolography.EinsteinBranch.ConfirmedVisits +ObserverPatchHolography.EinsteinBranch.Consensus +ObserverPatchHolography.EinsteinBranch.DarkSector +ObserverPatchHolography.EinsteinBranch.DeepProfileClosure +ObserverPatchHolography.EinsteinBranch.DirectionalSources +ObserverPatchHolography.EinsteinBranch.Entropy +ObserverPatchHolography.EinsteinBranch.ExtendedSources +ObserverPatchHolography.EinsteinBranch.FullRelayRange +ObserverPatchHolography.EinsteinBranch.GravityCalibration +ObserverPatchHolography.EinsteinBranch.LoadedEndpoint +ObserverPatchHolography.EinsteinBranch.Manifest +ObserverPatchHolography.EinsteinBranch.NativeBoundary +ObserverPatchHolography.EinsteinBranch.NativeCommonGeometry +ObserverPatchHolography.EinsteinBranch.NativeLoopCoverage +ObserverPatchHolography.EinsteinBranch.NativeOverlapPopulation +ObserverPatchHolography.EinsteinBranch.NativeOverlapStress +ObserverPatchHolography.EinsteinBranch.NativeTransverseLoops +ObserverPatchHolography.EinsteinBranch.NestedVolumes +ObserverPatchHolography.EinsteinBranch.OrdinaryPassage +ObserverPatchHolography.EinsteinBranch.OrdinaryProbeClocks +ObserverPatchHolography.EinsteinBranch.PublishedSourcePopulation +ObserverPatchHolography.EinsteinBranch.QuantitativeSmallBall +ObserverPatchHolography.EinsteinBranch.RecordMass +ObserverPatchHolography.EinsteinBranch.RegionalModularReference +ObserverPatchHolography.EinsteinBranch.RegionalMoments +ObserverPatchHolography.EinsteinBranch.RelayPopulation +ObserverPatchHolography.EinsteinBranch.SharedApertures +ObserverPatchHolography.EinsteinBranch.SmallBall +ObserverPatchHolography.EinsteinBranch.SphericalDust +ObserverPatchHolography.EinsteinBranch.StaticMassFlux +ObserverPatchHolography.EinsteinBranch.StationarityReadout +ObserverPatchHolography.EinsteinBranch.TaggedClockCurrent +ObserverPatchHolography.EinsteinBranch.Tensor +ObserverPatchHolography.EinsteinBranch.TwoFrequencyClock +ObserverPatchHolography.EinsteinBranch.WrittenPopulation +ObserverPatchHolography.ObservablePriority.NativeColumns +ObserverPatchHolography.ObservablePriority.StrictQuantum",
+    "exit_code": 0,
+    "seconds": 428.242,
+    "log": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-loaded-lean-kxa6u35j/build.log",
+    "targets": 38,
+    "dependency_cache": "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/Lean/.lake/packages",
+    "local_build_directory_is_symlink": false,
+    "archive": {
+      "file": "finite_einstein.zip",
+      "sha256": "10a8940671280a6a3067055605943cc26aa7c8803c335148c944c89565eb4d89",
+      "size_bytes": 25502915,
+      "members": 337
+    },
+    "fresh_local_module_build": true,
+    "only_shared_build_content": "Locked Mathlib dependencies. Every archive-local module was built from the fresh extraction.",
+    "formal_inputs_identical_to_final_archive": true,
+    "printed_axiom_statements": 302,
+    "reported_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sorryAx_present": false,
+    "log_sha256": "36f9978cce21be1ba07117e20b0c650ced36828f6b016055e68946f9aff69142"
+  },
+  "numbered_evidence_check": {
+    "command": "python -I -B openwave/check_theorem_links.py",
+    "numbered_results": 47,
+    "bound_files": 881,
+    "compiled_headings_from_pdfs": true,
+    "supplementary_controls_not_assigned_new_theorem_numbers": true
+  },
+  "packaging": {
+    "exact_outer_member_set_and_all_hashes_verified": true,
+    "original_outer_members_preserved": 215,
+    "deterministic_finite_and_outer_rebuilds_byte_identical": true,
+    "receipt_is_external_to_archive_to_avoid_self_hash_cycle": true,
+    "baseline_bundle_working_tree_files_bound": 83,
+    "release_manifest_validation": "Canonical release manifest validated. The dark-sector PDF is separately bound in the evidence and finite archive.",
+    "generated_untracked_gravity_and_dark_aux_out_toc_removed": true,
+    "full_new_native_generator_and_local_inputs_bundled": true,
+    "raw_atomic_gas_images_in_finite_archive": 10
+  },
+  "observations": {
+    "galaxies": 136,
+    "outer_rings": 1288,
+    "orbit_certificates": 2176,
+    "native_instrumented_optics_configurations": 486,
+    "rational_seam_column_checks": 20,
+    "cosmology_holdout_groups": 7,
+    "curved_budget": {
+      "distance_coordinates": 13,
+      "age_rate_marginals": 3,
+      "linear_leaves": 25,
+      "distance_cone_leaves": 103,
+      "joint_coverage_lower_percent": 95.263621,
+      "equal_ticket_cap_1": "excluded under the declared FLRW/density/error assumptions",
+      "isolated_energy_cap_11_over_32": "excluded as a subset",
+      "positive_high_source_control_full_Q_approx": 10.777,
+      "low_source_control_radial_Q_approx": 23.517,
+      "same_control_full_Q_approx": 551.704
+    },
+    "relay_population": {
+      "local_banks_shots": 68719476736,
+      "held_settings": 15,
+      "heads": 8,
+      "repaired_modular_gain_nats": 0.09280592743787577,
+      "resolved_ordinary_addition": 480,
+      "unrestricted_release": "8/13",
+      "local_head_gate_exterior_and_unrestricted_mutations_rejected": true
+    },
+    "ACT_lensing": {
+      "bands": 10,
+      "independent_pool_settings": 14,
+      "least_growth_squared_distance": 368.7310652292226,
+      "least_frozen_squared_distance": 715.26153972178,
+      "reference_squared_distance": 13.6865385652638,
+      "covariance": "Released ACT-only lens-only Gaussian compression; no native alternative covariance assumed for rarity exclusions.",
+      "fitted_two_bump_Limber": 6.915012376891985,
+      "fitted_two_bump_full_spherical": 6.9149245368980194,
+      "atomic_64_core_peak_g": 0.6817267941756054,
+      "z_ge_0p21_positive_Limber_lower": 27.719584133071177,
+      "history_scope": "Retrospective positive fixed-mean compatibility example. OPH has not independently predicted this time history."
+    },
+    "publication_population": {
+      "native_journeys": 288,
+      "native_ordinary_posts": 4403,
+      "native_coincidences": 2175,
+      "exact_independence_comparison": {
+        "services": 9504,
+        "observed": 2175,
+        "mean": "72437/33",
+        "variance": "627247/1089",
+        "central_99": [
+          2133,
+          2257
+        ],
+        "two_sided_tail": 0.40470638715724594,
+        "observed_connected_rate": "-331/156816"
+      },
+      "tested_mass_counts": 65,
+      "max_mass_errors": [
+        4.117422968055273e-13,
+        3.1749633225527674e-10
+      ],
+      "matched_exterior_differences": {
+        "coupled": [
+          0.01515151515149189,
+          0.015151515409039954
+        ],
+        "optically_blind": [
+          0.0,
+          0.015151515409039954
+        ]
+      },
+      "astro_conditional_mean": {
+        "galaxies": 136,
+        "rings": 1288,
+        "nominal_passing": {
+          "rings_at_2": 56,
+          "galaxies_at_2": 4,
+          "rings_at_5": 281,
+          "galaxies_at_5": 26
+        },
+        "envelope_excluded": {
+          "0": 46,
+          "10": 29
+        }
+      },
+      "changed_home_addresses_release_aperture_and_sky_gain_rejected": true
+    },
+    "regional_work": {
+      "uniform_action": {
+        "held_collar_prediction": [
+          1.7131900284140606e-06,
+          2.066677623045049e-06
+        ],
+        "held_collar_target": [
+          0.033888257191352245,
+          0.0353218256027909
+        ],
+        "held_prediction_minus_target": [
+          -0.03532011241276249,
+          -0.03388619051372919
+        ],
+        "excluded_ordinary_controls": [
+          "parity0_one_head_axis1",
+          "parity0_one_head_axis2",
+          "parity0_one_head_axis3",
+          "parity0_one_head_axis4",
+          "parity0_one_head_axis8",
+          "parity0_one_head_axis12",
+          "parity1_one_head_axis1",
+          "parity1_one_head_axis2",
+          "parity1_one_head_axis3",
+          "parity1_one_head_axis8"
+        ]
+      },
+      "with_registered_volume": {
+        "held_collar_prediction": [
+          0.025958030594341406,
+          0.029198716671159655
+        ],
+        "held_collar_target": [
+          0.033888257191352245,
+          0.0353218256027909
+        ],
+        "held_prediction_minus_target": [
+          -0.009363795008449494,
+          -0.0046895405201925885
+        ],
+        "excluded_ordinary_controls": [
+          "parity0_one_head_axis1",
+          "parity0_one_head_axis3",
+          "parity0_one_head_axis8",
+          "parity0_one_head_axis12",
+          "parity1_one_head_axis1",
+          "parity1_one_head_axis8"
+        ]
+      }
+    },
+    "full_native_routes": {
+      "all_exterior_pairs": 250278,
+      "stations": 708,
+      "repair_rel_unloaded": {
+        "all_exterior_pairs": {
+          "pairs": 250278,
+          "inward": 30908,
+          "outward": 27689,
+          "silent": 191681,
+          "uniform_pair_signed_mean": {
+            "pairs": 250278,
+            "grid_denominator": 1000000000000000000,
+            "floor_weighted_sum": "-6129068051153582831",
+            "ceiling_weighted_sum": "-6129068051153524234",
+            "exact_lower": "-6129068051153582831/250278000000000000000000",
+            "exact_upper": "-3064534025576762117/125139000000000000000000",
+            "outward_interval": [
+              -2.4489040391698767e-05,
+              -2.4489040391698526e-05
+            ]
+          }
+        },
+        "common_initial_chord": {
+          "pairs": 202428,
+          "inward": 10853,
+          "outward": 0,
+          "silent": 191575,
+          "uniform_pair_signed_mean": {
+            "pairs": 202428,
+            "grid_denominator": 1000000000000000000,
+            "floor_weighted_sum": "-74030914351080161425",
+            "ceiling_weighted_sum": "-74030914351080150572",
+            "exact_lower": "-2961236574043206457/8097120000000000000000",
+            "exact_upper": "-18507728587770037643/50607000000000000000000",
+            "outward_interval": [
+              -0.00036571479415436684,
+              -0.0003657147941543667
+            ]
+          }
+        },
+        "not_universally_blind": {
+          "pairs": 78172,
+          "inward": 30908,
+          "outward": 27689,
+          "silent": 19575,
+          "uniform_pair_signed_mean": {
+            "pairs": 78172,
+            "grid_denominator": 1000000000000000000,
+            "floor_weighted_sum": "-6129068051153582831",
+            "ceiling_weighted_sum": "-6129068051153524234",
+            "exact_lower": "-6129068051153582831/78172000000000000000000",
+            "exact_upper": "-3064534025576762117/39086000000000000000000",
+            "outward_interval": [
+              -7.840490266532242e-05,
+              -7.840490266532164e-05
+            ]
+          }
+        }
+      },
+      "ordinary_matched_at_480": {
+        "pairs": 250278,
+        "inward": 35868,
+        "outward": 41799,
+        "silent": 172611,
+        "uniform_pair_signed_mean": {
+          "pairs": 250278,
+          "grid_denominator": 1000000000000000000,
+          "floor_weighted_sum": "3818354748434276480",
+          "ceiling_weighted_sum": "3818354748434354147",
+          "exact_lower": "5966179294428557/391059375000000000000",
+          "exact_upper": "3818354748434354147/250278000000000000000000",
+          "outward_interval": [
+            1.5256453817092498e-05,
+            1.5256453817092811e-05
+          ]
+        }
+      },
+      "observed_clocks": [
+        {
+          "pair": [
+            668,
+            776
+          ],
+          "dose": 0,
+          "arms": [
+            "repaired",
+            "unloaded"
+          ],
+          "interval": [
+            -0.006361012879251338,
+            -0.0062810650143811375
+          ]
+        },
+        {
+          "pair": [
+            764,
+            910
+          ],
+          "dose": 0,
+          "arms": [
+            "repaired",
+            "unloaded"
+          ],
+          "interval": [
+            0.0059728059121441635,
+            0.0064239887284765484
+          ]
+        },
+        {
+          "pair": [
+            653,
+            813
+          ],
+          "dose": 480,
+          "arms": [
+            "repaired",
+            "ordinary_match"
+          ],
+          "interval": [
+            -0.0018220477762244114,
+            -0.0014360613357987662
+          ]
+        },
+        {
+          "pair": [
+            649,
+            813
+          ],
+          "dose": 480,
+          "arms": [
+            "repaired",
+            "ordinary_match"
+          ],
+          "interval": [
+            0.0026382917667115424,
+            0.002794356241915541
+          ]
+        },
+        {
+          "pair": [
+            913,
+            337
+          ],
+          "dose": 0,
+          "arms": [
+            "repaired",
+            "unloaded"
+          ],
+          "interval": [
+            -1.999999943436137e-09,
+            1.999999943436137e-09
+          ]
+        }
+      ]
+    },
+    "repair_defect_catalogue": {
+      "terminal_words": 531441,
+      "proper_rotation_classes": 9099,
+      "protected_sharp_shapes": 9,
+      "distinct_formation_energies": 452,
+      "single_shape_energies": 78,
+      "catalogue_regenerated": true,
+      "position_current_and_exchange_banks_regenerated": true,
+      "scope": "Isolated finite-cell load records and named native guided preparations. A physical charged lepton is a separate identification.",
+      "elementary_targets": 17,
+      "gluon_current_directions": 8,
+      "covered_net_minus_one_15_port_words": 1704510,
+      "absolute_energy_enclosure": [
+        16,
+        462
+      ],
+      "max_heavy_light_ratio": 28.875,
+      "explicit_conjugate_and_charged_current_channels": 14,
+      "intact_cell_colour_and_rotation": {
+        "intact_cell": {
+          "3": {
+            "spatial_copies": 60,
+            "certified_distinct_energies": 60,
+            "maximum_same_energy_spatial_multiplicity": 1
+          },
+          "4": {
+            "spatial_copies": 132,
+            "certified_distinct_energies": 131,
+            "maximum_same_energy_spatial_multiplicity": 2
+          }
+        },
+        "single_exchange_pulses_per_full_turn": 40,
+        "ideal_return_bright": 1,
+        "spinor_comparison_bright": 0
+      },
+      "neutral_parent_and_control": {
+        "comparisons": 16,
+        "minimum_excess_per_original_launch": 1.4344213599576763e-08,
+        "largest_lower_excess_without_parent": -5.921191529692593e-07,
+        "mode_energies": {
+          "23": 0.01601851952371221,
+          "45": 0.008272384467279032
+        },
+        "flavour_tags": [],
+        "simultaneous_count_confidence": 0.99
+      },
+      "particle_screen_evidence_sha256": "4b0fc80555fede50aa681c58550f1c198e839df9abea1573fcbdd003070e3218",
+      "scope_of_identification": "The six fractional-endpoint quark hypotheses share two material charge readings. The isolated wall colour and rotation controls exclude a complete quark in those tested sectors. A powered neutral emission has no charged-lepton tag. Physical Standard Model identities remain unassigned on the frozen law.",
+      "elementary_best_guesses": {
+        "Up quark": "Positive two-thirds endpoint of a period-three material wall",
+        "Down quark": "Negative one-third endpoint of a period-three material wall",
+        "Charm quark": "Positive two-thirds endpoint of a period-three material wall",
+        "Strange quark": "Negative one-third endpoint of a period-three material wall",
+        "Top quark": "Positive two-thirds endpoint of a period-three material wall",
+        "Bottom quark": "Negative one-third endpoint of a period-three material wall",
+        "Electron": "Light signed spin carrier on the interacting ring",
+        "Muon": "Middle free Dirac branch of the three-character register",
+        "Tau": "Heavy free Dirac branch of the three-character register",
+        "Electron neutrino": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+        "Muon neutrino": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+        "Tau neutrino": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+        "Photon": "Propagating transverse quantum in the finite Wilson–Maxwell construction",
+        "Gluons": "Eight traceless colour-current directions of the bound-pair triplet",
+        "W bosons": "Conjugate weak raising and lowering current directions",
+        "Z boson": "Neutral weak current orthogonal to the electromagnetic direction",
+        "Higgs boson": "Radial amplitude of the calibrated scalar doublet"
+      },
+      "native_unique_species": 0,
+      "conjugate_channels_in_chart": 14,
+      "gluon_basis_directions": 8,
+      "shortlist_sha256": "93e0f0ddba6e0c87f1d6fcb030cdf1238e28634902a7c531efca8d8c4c559a73",
+      "graphic_sha256": "f31f45d0e8480941e0e57f85decabb1d4bfac3b62d46ce29977c58df350eb10a",
+      "five_group_results": {
+        "quarks": "d799ba27eebaa01975987ddd366af4b00ac36ed7b8568b42e7a2f402899c9879",
+        "charged_leptons": "2855ccb0a967b356d64c638e86cfe659320f9824901b143ad9d3b2c65fa0db61",
+        "active_neutrinos": "fd02225bda53044a661fa1ce9148741d42bdc32fbdcbc90d3b9fb96f1fbb197e",
+        "gauge_bosons": "e21ea685d199ee491b9285a8ff08fdacaf61b62ac93cf48e38eeb3be390a3344",
+        "higgs": "e60c0213897e827c157302058ebcdecf7bb0986ffbbd032066e1bdc912cb1098"
+      },
+      "frozen_observer_read_replay": {
+        "table_sha256": "93e0f0ddba6e0c87f1d6fcb030cdf1238e28634902a7c531efca8d8c4c559a73",
+        "receipt_sha256": "4b0fc80555fede50aa681c58550f1c198e839df9abea1573fcbdd003070e3218",
+        "group_replay_verification": 0,
+        "elementary_rows": 17,
+        "gluon_basis": 8,
+        "distinct_charge_channels": 14,
+        "verified_source_hashes": 27,
+        "svg_sha256": "f31f45d0e8480941e0e57f85decabb1d4bfac3b62d46ce29977c58df350eb10a",
+        "passed_tests": 9,
+        "shapes_by_simultaneous_ports": [
+          91,
+          3688,
+          8985,
+          9099
+        ],
+        "hidden_source_orientations": 60,
+        "evidence_scope": "Replayed the catalogue, five group reductions and 17 elementary candidate rows on one frozen input set. Measured ties and separately supplied field instruments are explicit. Unique native assignments remain open."
+      }
+    },
+    "native_history": {
+      "predicted_stationary_flag": "12146325/191000576",
+      "persistent_fraction_of_lag_covariance": 0.23106114044553677,
+      "third_contact_repaired_minus_original": {
+        "0": 0.003010977118123807,
+        "16": 0.006482000335793292,
+        "512": 6.4516323809094e-05
+      },
+      "material_clock_to_redshift_calibration": null,
+      "scope": "Declared monitored source protocol. Regional stress and astronomical source epoch remain additional premises.",
+      "independent_count_check": {
+        "held_lags": 6,
+        "relay_settings": 8,
+        "sweep_16_repair_excess_lower_by_probe": [
+          0.0030647537233350897,
+          0.0010219833375929022
+        ]
+      },
+      "fresh_process_verification": {
+        "members": 14,
+        "repository_source_bindings": 82,
+        "manifest_sha256": "006691233e5eb9dbd6a9a66f7c57ad23e1d738db1f7311b8021e3738dab7bebd",
+        "cold_log_sha256": "6747029a87c21d6fdef0f27b2e3d641f38f493a0346d7836a422e7565ef3f33b",
+        "verified_package_results": [
+          "results.json",
+          "records.json",
+          "embeddings.json"
+        ]
+      }
+    },
+    "radial_material_work": {
+      "centres": 80,
+      "minimum_disagreement_nats_floor_1e9": 2231025,
+      "signed_cases": 320,
+      "ordinary_directions": 12,
+      "marked_centre_minimum_nats_floor_1e9": {
+        "0": 4218493,
+        "3": 3546910
+      },
+      "held_collar_used_to_fit": false,
+      "scope": "Every single-centre decreasing weighting of the native cell energies in measured velocity distance, with arbitrary signed volume gain. All twelve ordinary perturbations preserve parked reversal energy.",
+      "exact_native_regeneration": true,
+      "altered_contrast_rejected": true
+    },
+    "observation_coverage": {
+      "paper_result": "Dark-sector Proposition 4.4",
+      "source": "Opposite-end post coincidences in excess of independent pairing, with both single rates one half.",
+      "independent_omission_settings": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "shots_per_independent_bank": 1048576,
+      "source_difference": "51/1024",
+      "sparse_minus_dense_mass_length": {
+        "population": [
+          0.01245117187495735,
+          0.012451172030220429
+        ],
+        "independent_stock": [
+          0.012876749038638459,
+          0.012876749116306504
+        ],
+        "exact": "51/4096",
+        "inward_acceleration_at_radius_two": "51/16384"
+      },
+      "signed_modular_difference": -0.057930362597743874,
+      "specified_source_action": "One ordinary unit per traveller post and one additional pressureless action unit per coincidence, at the independently ordinary-calibrated coupling.",
+      "source_contact_energy_difference_per_excess": "Either -65 or +65 in native contact energy units, according to the measured physical mounting.",
+      "sites": 80,
+      "apertures": 12,
+      "held_sites": [
+        0,
+        52
+      ],
+      "simultaneous_coverage": 0.99,
+      "min_excess_from_first_visits": 0.000738127895558337,
+      "near_far_mass_length": {
+        "population_geometry": [
+          0.012184458147041308,
+          0.01218445812507222
+        ],
+        "held_geometry": [
+          0.011415481567500945,
+          0.011415481877823671
+        ],
+        "exact": "4470693528679/366917713920000",
+        "from_ordinary_visits": [
+          0.011987097342094811,
+          0.012388004209318725
+        ],
+        "precision_readings": [
+          0.0122013092039224,
+          0.012201308777245382
+        ],
+        "precision_comparison_halfwidth": 0.001207457153049925
+      },
+      "galaxy_envelopes": {
+        "independent": {
+          "galaxies": 136,
+          "rings": 1288,
+          "nominal": {
+            "rings_2": 93,
+            "galaxies_2": 6,
+            "rings_5": 316,
+            "galaxies_5": 27
+          },
+          "excluded": {
+            "0": 41,
+            "10": 25
+          }
+        },
+        "arbitrary_visits": {
+          "galaxies": 136,
+          "rings": 1288,
+          "nominal": {
+            "rings_2": 101,
+            "galaxies_2": 6,
+            "rings_5": 330,
+            "galaxies_5": 28
+          },
+          "excluded": {
+            "0": 39,
+            "10": 24
+          }
+        }
+      },
+      "arbitrary_nonnegative_mass_shape_bound": {
+        "radial_multiplier_cap": "5/4",
+        "excluded": {
+          "0": 2,
+          "10": 0
+        },
+        "NGC1003": {
+          "inner_line": 642,
+          "outer_line": 656,
+          "max_tracer_ratio": "708964/1212201",
+          "missing_outer_fraction": {
+            "0": "42240091151/232839568080",
+            "10": "0"
+          }
+        }
+      },
+      "astro_scope": "Co-located pressureless extrapolation to the luminous tracers. Correlated histories can be chosen independently in each ring. A universal native stress and an independently predicted compatible astronomical distribution remain open.",
+      "evidence_sha256": {
+        "coverage_records.json": "56ca4f33374251274a95eb9e6c8b1b8394215c469de73eac19082ecc31ef614e",
+        "coverage_spatial.json": "a631bc7187fee1fae37e8beb341e3c0f6da6ddd3e3859b8fcc0b5a837bcb1b9f",
+        "coverage_galaxies.json": "2811e996822ecff4516c2bb7aa095f7591a1d792f113e7835c4a766717aaeea9"
+      },
+      "falsified_site_zero_visit_probability_rejected": true,
+      "erased_uninterrupted_endpoint_contrast_rejected": true,
+      "zeroed_NGC1003_residual_rejected": true
+    },
+    "released_native_source": {
+      "numbered_dark_sector_results": [
+        "4.5",
+        "4.6"
+      ],
+      "source": "Four physical sharp words from two printed dual-rail records, dense and sparse single-post probabilities one half. The source word correlation changes by 51/1024.",
+      "construction": "Native kappa-eight blank 0/2 board. Complete unmonitored two-double transport and sharp calorimetry. Each captured held native energy profile is separately loaded as pressureless proper mass at 195 energy units per ordinary unit on one regular marginally bound spherical body, with ordinary geometric coupling 1/4. The radial placement and pressureless identification are construction inputs.",
+      "held_native_owners": 80,
+      "ports": 960,
+      "configurations": 460320,
+      "source_trials": 274877906944,
+      "regional_meter_trials": 281474976710656,
+      "simultaneous_confidence": 0.99,
+      "outside_writer_energy_at_time_12": {
+        "facing": {
+          "ordinary_forecast": -3.2069856465442683,
+          "held": -3.2069411161182586,
+          "population": -3.20692155734589,
+          "simultaneous_population_halfwidth": 0.038738756980270204
+        },
+        "reversed": {
+          "ordinary_forecast": 3.2067048087019145,
+          "held": 3.2067764153784424,
+          "population": 3.20692155734589,
+          "simultaneous_population_halfwidth": 0.038738756980270204
+        }
+      },
+      "capacity_by_inventory": {
+        "one": {
+          "doubles": 2,
+          "installed_degree": 22,
+          "cross_edges": 1,
+          "dense_energy": "1493/4",
+          "energy_upper": 396,
+          "maximum_ratio": "1584/1493"
+        },
+        "array": {
+          "doubles": 76,
+          "installed_degree": 849,
+          "cross_edges": 38,
+          "dense_energy": "56747/4",
+          "energy_upper": 15048,
+          "maximum_ratio": "60192/56747"
+        }
+      },
+      "packed_publishers": 38,
+      "mount_probes": [
+        "facing",
+        "reversed"
+      ],
+      "universal_fixed_inventory_ratio": "792/455",
+      "flat_total_mass_per_baryon_floor": "1139/500",
+      "common_outer_mass_length": {
+        "facing": [
+          -0.004150377098289804,
+          -0.004150366901778613
+        ],
+        "reversed": [
+          0.004150477508376271,
+          0.004150472984954967
+        ]
+      },
+      "layer_and_vacuum_counts": [
+        11,
+        10
+      ],
+      "layer_from_13_to_15": {
+        "radii": [
+          13,
+          15
+        ],
+        "calorimeter_mass": "7132105945345593/40250921669623808",
+        "measured_mass_interval": [
+          0.17719112133188414,
+          0.17719112133493997
+        ],
+        "geometric_ricci_average_interval": [
+          0.00046325304782192817,
+          0.00046325304782991744
+        ]
+      },
+      "screen_times": [
+        "0",
+        "1/2"
+      ],
+      "screen_tick": "1/73786976294838206464",
+      "native_mass_uncertainty_in_layer": 4.253160351782522e-06,
+      "geometric_checks": {
+        "positive_layers": {
+          "facing/dense": [
+            9,
+            9
+          ],
+          "facing/sparse": [
+            8,
+            9
+          ],
+          "reversed/dense": [
+            9,
+            9
+          ],
+          "reversed/sparse": [
+            9,
+            8
+          ]
+        },
+        "volume_change_percent": -0.010080447055584887,
+        "population_interval_percent": [
+          -0.010122314534510846,
+          -0.010038579561266747
+        ]
+      },
+      "dense_substitution_rejected_layers": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          [
+            43,
+            45
+          ],
+          [
+            53,
+            55
+          ],
+          [
+            63,
+            65
+          ],
+          [
+            73,
+            75
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            33,
+            35
+          ],
+          [
+            43,
+            45
+          ],
+          [
+            53,
+            55
+          ],
+          [
+            63,
+            65
+          ],
+          [
+            73,
+            75
+          ]
+        ]
+      ],
+      "reversed_outer_released_area_change_over_4pi": -2.4018940789701853e-06,
+      "source_statistical_scope": "The two simulated sample banks and the geometric rounding have different resolutions. The screen intervals weigh the realized captured loading. The population percent interval propagates both native acquisition uncertainties.",
+      "astronomical_counts": {
+        "1/independent": {
+          "galaxies": 136,
+          "rings": 1288,
+          "nominal": {
+            "rings_2": 17,
+            "galaxies_2": 2,
+            "rings_5": 162,
+            "galaxies_5": 14
+          },
+          "excluded": {
+            "0": 42,
+            "10": 27
+          }
+        },
+        "1/arbitrary": {
+          "galaxies": 136,
+          "rings": 1288,
+          "nominal": {
+            "rings_2": 23,
+            "galaxies_2": 2,
+            "rings_5": 187,
+            "galaxies_5": 17
+          },
+          "excluded": {
+            "0": 40,
+            "10": 24
+          }
+        },
+        "3/2/independent": {
+          "galaxies": 136,
+          "rings": 1288,
+          "nominal": {
+            "rings_2": 170,
+            "galaxies_2": 6,
+            "rings_5": 407,
+            "galaxies_5": 34
+          },
+          "excluded": {
+            "0": 24,
+            "10": 12
+          }
+        },
+        "3/2/arbitrary": {
+          "galaxies": 136,
+          "rings": 1288,
+          "nominal": {
+            "rings_2": 201,
+            "galaxies_2": 12,
+            "rings_5": 437,
+            "galaxies_5": 36
+          },
+          "excluded": {
+            "0": 20,
+            "10": 8
+          }
+        }
+      },
+      "scope_of_exclusion": "The fixed native material-energy budget and positive readout fail as a complete cold source at the declared calibrations. General native active stress, observer-independent coupling to clocks and free motion on the released carrier, and predictive sky profiles remain open.",
+      "evidence_sha256": {
+        "release_transport.json": "6e206424e28fee97b865321524d649c03319b69767168a1885a62d3a2e300c0e",
+        "release_geometry.json": "8c597a9fa2d6d97218fdffb4f729e4f788470b7ff476c06f1f05cecfe5bc310a",
+        "release_focusing.json": "2f53ec3927e84ba2b7e334f6a49a84f4b8fcbb8c7ec451504d5c5478628fe0a9",
+        "release_astronomy.json": "38cd81b582a51983c3a2865276e33d318a4c3c6644b3d0ab433fa9794dfbd6da",
+        "release_packing.json": "e446c206b15ad775726e7fdb36f5af24b771956450079ed031bf9b32ab8cfa24"
+      },
+      "negative_controls": {
+        "modified_interior_screen_rejected": true,
+        "erased_population_uncertainty_rejected": true,
+        "altered_outer_release_rejected": true,
+        "altered_SPARC_ring_rejected": true,
+        "altered_native_calorimeter_rejected": true
+      }
+    },
+    "native_tracer_work": {
+      "numbered_dark_sector_results": [
+        "4.7",
+        "4.8",
+        "4.9"
+      ],
+      "native_preparation": "20 and 80 owners at native coupling eight, plus the 80-owner exchange-only control. The same four physical source words, two printed doubles, facing and reversed rails, dense and sparse timing, capture each joint load and calibrated energy read including all quiet outcomes.",
+      "evidence_grade": "Native binding and work relative to the ordered double count are measured. The spherical optical change is proved conditional on equating this energy to Misner–Sharp mass at the ordinary coupling. A homogeneous sphere with an imposed mass history realizes the implication. The isolated static DEC lens bound excludes the specified fixed inventory at ordinary calibration. Native universal stress, common geometry and sufficient astronomical material require further evidence.",
+      "counts_per_simulated_bank": {
+        "grid": 17592186044416,
+        "independent_after_count_calibration": 281474976710656
+      },
+      "grid_times": {
+        "previously_consulted": [
+          0,
+          1,
+          4,
+          12
+        ],
+        "held": [
+          2,
+          3,
+          6,
+          8,
+          10,
+          14,
+          16
+        ]
+      },
+      "board_ports": 960,
+      "configurations": 460320,
+      "simultaneous_family_error": 0.01,
+      "comparison_budget": 131072,
+      "registered_enclosed_counts": [
+        "3/4",
+        "1",
+        "5/4",
+        "3/2",
+        "7/4",
+        "15/8",
+        "31/16"
+      ],
+      "unbracketed_counts": [
+        "3/4",
+        "1",
+        "5/4",
+        "3/2",
+        "7/4"
+      ],
+      "bound_on_wrong_contact_for_each_launch": [
+        0.017977525298139316,
+        0.016249526644851096,
+        0.016249526644851096,
+        0.017977525298139316
+      ],
+      "all_time_facing_excess_contact": [
+        0.04729071727736336,
+        0.05070005252949718
+      ],
+      "absolute_contact_and_energy_contrast_at_12": {
+        "facing": {
+          "N": [
+            -6.460831869503636e-12,
+            6.460831869503636e-12
+          ],
+          "B": [
+            0.049749513116805366,
+            0.04975249027666265
+          ],
+          "K": [
+            -0.053526916392430124,
+            -0.052875244530270926
+          ],
+          "E": [
+            -3.2576612742993234,
+            -3.2219388176620214
+          ]
+        },
+        "reversed": {
+          "N": [
+            -6.460831869503636e-12,
+            6.460831869503636e-12
+          ],
+          "B": [
+            -0.04975234669650677,
+            -0.04974965395631262
+          ],
+          "K": [
+            0.05287540239350719,
+            0.053530391519417186
+          ],
+          "E": [
+            3.2187375883208347,
+            3.2546151699821735
+          ]
+        }
+      },
+      "outside_writers_at_12": {
+        "facing": {
+          "N": [
+            -0.016731805545229017,
+            -0.016724640742116437
+          ],
+          "B": [
+            -3.15646948320647e-06,
+            2.79784412640649e-06
+          ],
+          "K": [
+            -0.05744096187947756,
+            -0.05671027264464046
+          ],
+          "E": [
+            -3.2292039699140105,
+            -3.1891668987864534
+          ],
+          "surface": [
+            0.061935259569117385,
+            0.06201052276304009
+          ]
+        },
+        "reversed": {
+          "N": [
+            0.016724464603730116,
+            0.01673170450487338
+          ],
+          "B": [
+            -2.5140604686668677e-06,
+            2.8714120782757924e-06
+          ],
+          "K": [
+            0.056698730637283035,
+            0.057432687316047115
+          ],
+          "E": [
+            3.1863088602263474,
+            3.226501358130207
+          ],
+          "surface": [
+            -0.06201764583825997,
+            -0.06193876073079019
+          ]
+        }
+      },
+      "matched_counts": {
+        "15/8": {
+          "components": {
+            "N": [
+              -6.019552281855134e-05,
+              -5.9484750851268586e-05
+            ],
+            "B": [
+              -1.1466012220712196e-05,
+              -1.0830231343600394e-05
+            ],
+            "K": [
+              0.06446949595784623,
+              0.06450360345203521
+            ],
+            "surface": [
+              5.119930603309161,
+              5.11995256060494
+            ],
+            "E": [
+              5.172745726491371,
+              5.174616808083329
+            ],
+            "occupied_energy": [
+              0.052793165886431126,
+              0.054686204774167635
+            ]
+          },
+          "early": [
+            2.388336181640625,
+            0
+          ],
+          "late": [
+            12.603179931640625,
+            1
+          ],
+          "lower_optical_mass_change": 0.013263450580747104,
+          "lower_optical_mass_change_all_boundary_weights": 0.00013536709201649006
+        },
+        "31/16": {
+          "components": {
+            "N": [
+              -6.061164654314055e-05,
+              -6.0109055570745085e-05
+            ],
+            "B": [
+              -1.2588423845827368e-05,
+              -1.1952630192851865e-05
+            ],
+            "K": [
+              0.03450515606642579,
+              0.03453986437123113
+            ],
+            "surface": [
+              4.5376872592070185,
+              4.537704390715701
+            ],
+            "E": [
+              4.56043061560149,
+              4.562335894641535
+            ],
+            "occupied_energy": [
+              0.02272622488578868,
+              0.024648635434516564
+            ]
+          },
+          "early": [
+            1.8455657958984375,
+            0
+          ],
+          "late": [
+            8.524063110351562,
+            1
+          ],
+          "lower_optical_mass_change": 0.011693411834875616,
+          "lower_optical_mass_change_all_boundary_weights": 5.827237150202226e-05
+        }
+      },
+      "screen_resolution": "1/281474976710656",
+      "screen_half_stencil": "1/256",
+      "optical_change": [
+        0.013293396666591017,
+        0.013297239606717803
+      ],
+      "direct_and_component_population_intervals": [
+        [
+          0.013292737446530811,
+          0.013297885281793542
+        ],
+        [
+          0.013294763259236397,
+          0.013295710996531929
+        ]
+      ],
+      "midpoint_geometric_pressure": [
+        8.367602359816428e-06,
+        8.369076940042718e-06
+      ],
+      "midpoint_frozen_pressure": [
+        -7.451874203758413e-10,
+        7.291118607983011e-10
+      ],
+      "weak_lens_aperture_kpc": 291.07,
+      "weak_optical_limit": "1001/999",
+      "tested_mass_caps": {
+        "universal_fixed_inventory": "792/455",
+        "measured_two_double_reference": "1584/1493",
+        "measured_38_pair_reference": "60192/56747"
+      },
+      "observed_inventory_multipliers": {
+        "two_systematic_double_baryons": [
+          4.219186170042562,
+          4.08153360106787,
+          5.194994100987193,
+          3.675995739558156
+        ],
+        "bonferroni_four_normal_95_double_baryons": [
+          3.4652476753287895,
+          3.611784679602368,
+          4.991940808718665,
+          3.5984135914854383
+        ]
+      },
+      "archived_publisher_table_sha256": "2d2f446b70fbc74d8fa6fe66b51f69ac7615dcec1214a4f75bb62f900c947c71",
+      "negative_controls": {
+        "sharp_degree_vs_native_edges": true,
+        "matched_energy_vs_independent_components": true,
+        "missing_registered_unbracketed_count": true,
+        "null_ticks_vs_spherical_mass": true,
+        "optical_prediction_vs_native_count_uncertainty": true,
+        "optical_allowance_vs_observed_lens_budget": true,
+        "changed_publisher_measurement_after_rehashing": true
+      },
+      "evidence_sha256": {
+        "flow_records.json": "2687cc7cf82cad54cddc10ab269eeaf14b564839699a0504e30f9c4c03e14da1",
+        "flow_matched.json": "9195ca92d6d78eeccd43714ec2b639df22316c26c8809bce1b914654335c265b",
+        "flow_analysis.json": "13666af541f6691e15df81b7c30de5386444bf213616453d669a66bbeac9bfa6",
+        "flow_optics.json": "46d4ae012b840006f267b390cc7d0943b2d7751085266957f639ef79a750a6b8",
+        "flow_lenses.json": "441f20ced39ed692f3cf86e8652a2200233003cb4da85a8f7a3f7031f91081b7",
+        "flow_lens_inputs.json": "6564f6451d809b35af45074805a7ac782a9e7f252688a12a1d434220ee0dc1a3",
+        "flow_lens_table.txt": "2d2f446b70fbc74d8fa6fe66b51f69ac7615dcec1214a4f75bb62f900c947c71",
+        "material_flow.py": "b36c34835a95a303041d57d14d655b994eb6285e1435b44d449ff3940fd1bf93"
+      }
+    },
+    "native_ordinary_probe_clocks": {
+      "numbered_dark_sector_result": "4.10",
+      "scope": "Sharp two-rail publications on 20 and 80 owners with a native free third load on the same board, and a changed zero mismatch cost on 80 owners. Clock checkout, private references, publications and contact ranges are registered apparatus. Native binding energy and terminal material arrivals are measured. Universal regional gravitating stress and a sufficient astronomical population remain open.",
+      "trials_per_simulated_pointer_bank": 281474976710656,
+      "joint_confidence": 0.99,
+      "comparison_budget": 200000,
+      "native_source_sha256": "6e206424e28fee97b865321524d649c03319b69767168a1885a62d3a2e300c0e",
+      "single_double_calibration": [
+        32.49994137921477,
+        32.50005846680451
+      ],
+      "reversed_energy_from_clocks": [
+        3.237253444353618,
+        3.2373497539688834
+      ],
+      "independent_reversed_energy": [
+        3.2369767871517183,
+        3.237465587855752
+      ],
+      "reversed_exterior_80": {
+        "forecast": [
+          -4.731617751276783e-07,
+          -4.43340463645006e-07
+        ],
+        "held": [
+          -6.169994095431286e-07,
+          -3.132070161213085e-07
+        ]
+      },
+      "reversed_exterior_20": {
+        "forecast": [
+          9.894691691443658e-07,
+          1.0142736533167528e-06
+        ],
+        "held": [
+          8.829807169388748e-07,
+          1.1448430017810263e-06
+        ]
+      },
+      "mean_near_fringe": {
+        "weights": {
+          "8/0.125/X": 0.5,
+          "46/0.125/X": 0.5
+        },
+        "observed": [
+          0.0005106978106530768,
+          0.0005121484908956198
+        ],
+        "positive_ordinary_hull": [
+          -0.02197192286044047,
+          -5.665450478005182e-06
+        ],
+        "certified_separation": 0.0005163632611310821
+      },
+      "mean_near_flight": {
+        "weights": {
+          "8/0.125/D": 0.5,
+          "46/0.125/D": 0.5
+        },
+        "observed": [
+          0.00012037620689035874,
+          0.00012056519676668801
+        ],
+        "positive_ordinary_hull": [
+          -2.413368825488503e-05,
+          4.664540855319277e-05
+        ],
+        "certified_separation": 7.373079833716597e-05
+      },
+      "complete_generator_replay_from_archive": {
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-probes-physics-40mddksx",
+        "archive_sha256": "2db3075975d245392d54ecc6cd1daf940edf4ec66e576582998673f9e093fcd3",
+        "seconds": 14.665,
+        "stdout_sha256": "19fa5c0a04c4763c7f6bca837017adf4704a503fff736c95b71d317532b0400c",
+        "exit_code": 0,
+        "all_model_modules_from_extraction": true,
+        "targets": [
+          "measure",
+          "analyze"
+        ]
+      },
+      "changed_input_controls": {
+        "unrelated_classical_publications_fail_clock_energy": true,
+        "source_blind_exterior_arrivals_fail_held_forecast": true,
+        "unchanged_energy_fails_reversed_source": true,
+        "wrong_ordinary_admixture_fails_control": true
+      },
+      "archive_files": {
+        "counts.json": "23adf63400e0487f764f1d1045fe16163b55f6052bcd10926d5fae0e452f1e75",
+        "analysis.json": "c20ced00614d7deedb396ea28b950c59580bdea0e318cde985fe74cb31762f19",
+        "analyze.py": "cbcfb429de3752969bf5bcdb4c7cba0cdf03b97f4d7b275034f250d747a5f460"
+      }
+    },
+    "regional_modular_clock_and_lensing": {
+      "numbered_dark_sector_results": [
+        "4.11",
+        "4.12"
+      ],
+      "scope": "Stationary reference prepared by ordinary contact markers on the fixed-double federation. Its native contact-time action, exterior-stock and crossing corrections are finite identities. A freely reconstructed proper geometry, universal coupling and sufficient astronomical population remain open.",
+      "joint_confidence": 0.99,
+      "flight_comparisons": 1044,
+      "source_seam": {
+        "read": 3.237310765425164,
+        "predicted": 3.2377176627526865,
+        "completed": 3.2216385493796906,
+        "outside": -0.01608508598033609,
+        "boundary": -5.972607340254399e-06,
+        "read_radius": 6.999169946889557e-05,
+        "difference_radius": 0.037858198173385024
+      },
+      "ordinary_reference": {
+        "gap": "1947/274",
+        "reference_ordinary_gain": "274/1947",
+        "native_parity_gain": 0.0,
+        "reversed_entropy_tangent_by_strength": {
+          "0": -0.034573994063443636,
+          "1/16": -0.012018568395847029,
+          "1/4": 0.025494607482035136,
+          "1": 0.08598670486814641
+        },
+        "original_reference_entropy_tangent": {
+          "dense": -1.3877787807814457e-17,
+          "facing": 0.04022602771657857,
+          "reversed": -0.04022602771657849
+        },
+        "interior_binding_energy": 3.2373046875000813
+      },
+      "log_ceiling": {
+        "density_partitions": 2048,
+        "cell_width": "1/4096",
+        "exp_terms": 21,
+        "worst_numeric_bin": [
+          "1/4",
+          "1025/4096"
+        ],
+        "largest_numeric_enclosure": 2.7966226182917557,
+        "certified_ceiling": "14/5",
+        "smallest_taylor_margin": 0.3086266708082001
+      },
+      "lensing": {
+        "radius_kpc": 291.07,
+        "input_table_sha256": "2d2f446b70fbc74d8fa6fe66b51f69ac7615dcec1214a4f75bb62f900c947c71",
+        "optical_mass_allowance": "1001/999",
+        "cases": {
+          "two_stat_plus_systematic": [
+            {
+              "total_over_doubled_baryons": 7.344165816865295,
+              "required_over_reference_cap": 2.6229163631661767,
+              "after_25_percent_lensing_reduction": 1.9671872723746326
+            },
+            {
+              "total_over_doubled_baryons": 7.1045595869137435,
+              "required_over_reference_cap": 2.5373427096120516,
+              "after_25_percent_lensing_reduction": 1.9030070322090384
+            },
+            {
+              "total_over_doubled_baryons": 9.042715006553532,
+              "required_over_reference_cap": 3.229541073769119,
+              "after_25_percent_lensing_reduction": 2.422155805326839
+            },
+            {
+              "total_over_doubled_baryons": 6.398656320285845,
+              "required_over_reference_cap": 2.2852344001020874,
+              "after_25_percent_lensing_reduction": 1.7139258000765656
+            }
+          ],
+          "simultaneous_four_normal_95": [
+            {
+              "total_over_doubled_baryons": 6.031815733759124,
+              "required_over_reference_cap": 2.154219904913973,
+              "after_25_percent_lensing_reduction": 1.6156649286854796
+            },
+            {
+              "total_over_doubled_baryons": 6.286886739000166,
+              "required_over_reference_cap": 2.2453166925000594,
+              "after_25_percent_lensing_reduction": 1.6839875193750444
+            },
+            {
+              "total_over_doubled_baryons": 8.689268396714688,
+              "required_over_reference_cap": 3.103310141683817,
+              "after_25_percent_lensing_reduction": 2.327482606262863
+            },
+            {
+              "total_over_doubled_baryons": 6.263612229574653,
+              "required_over_reference_cap": 2.237004367705233,
+              "after_25_percent_lensing_reduction": 1.6777532757789249
+            }
+          ]
+        }
+      },
+      "generator_replay_from_archive": {
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-regional-physics-_4inboaj",
+        "archive_sha256": "0831a72939cb45ede683abb37aeb02513cbf5ac02a8a6483564dc0794f8efbae",
+        "seconds": 27.12,
+        "stdout_sha256": "e5c33dd3e33938e5fb35b8ca6a8fdb48965085c014e7b618910f1b213c66b612",
+        "exit_code": 0,
+        "all_model_modules_from_extraction": true,
+        "targets": [
+          "reference",
+          "flight",
+          "replay",
+          "lensing"
+        ]
+      },
+      "altered_input_controls": {
+        "independent clock detects a false completed-energy reading": true,
+        "marker pass and failure total detects lost enrollments": true,
+        "cell certificate rejects a changed face": true,
+        "altered published optical row rejected": true
+      },
+      "archive_files": {
+        "lensing.py": "229377d8e8b06025b06b4cb9981ff3ee3fddc9950979ba8cdd1e9cc88850a359",
+        "flight.json": "41ba1d2ab20dd916954505febba3e7041696ed7a079c45df902bd64c14e4dd38",
+        "reference.json": "4619cbed76b129c71a25104f1f57de40b0e48bc43e704e2321ed4bbf055f718b",
+        "README.md": "de28e0440e152dcb7b40963aa09e75a0764c467aaabce1c9cbac0b17ef1e61c3",
+        "replay.py": "c8145b54806f3302bcfc3cea2c45d5f7a6d0b0124c14c2fa7dcf8b463b82f144",
+        "analysis.json": "99c180d764c759f33b093c14eaab005e6e467c7f18188668dc6794630e73f322",
+        "lens_bound.json": "0ea6089e5c08d2eb3be20d3821a5b195d6b1d83ca2c4b830bf1cd291dc633cd9"
+      }
+    },
+    "confirmed_visits_and_spatial_reach": {
+      "numbered_dark_sector_results": [
+        "4.13",
+        "4.14"
+      ],
+      "scope": "Confirmed independently tagged visit to a receiver within an ordinary first-return clock. Positive measured native binding or written storage on two alternative apparatuses. The emitter service, writing work, 3D diffusion for astronomy, receiver size and two fitted physical conversions are inputs. A common proper geometry and astronomically sufficient source remain unestablished.",
+      "native_primary": {
+        "exact": 0.23392694712337272,
+        "ordinary_record_forecast": [
+          0.22405923356588625,
+          0.2432461449501434
+        ],
+        "return_interval": [
+          0.22030601612667028,
+          0.244651149408165
+        ],
+        "connected_entropy": [
+          0.009410176031416572,
+          8.039112621375185e-06
+        ],
+        "local_rail_work": [
+          0.7570208211908778,
+          0.0039507461511608475
+        ],
+        "persistent_head_work": [
+          1.9883744970377446,
+          9.261117146549913e-05
+        ],
+        "square_root_fraction": 0.9895299264866402
+      },
+      "fully_followed_launches": {
+        "location": "20/82/32",
+        "emitters": 1,
+        "visits": 4,
+        "L": 23,
+        "enrolled": 16384,
+        "arrivals": 570,
+        "appointments": 280350,
+        "words": [
+          4048,
+          4107,
+          4199,
+          4030
+        ],
+        "prediction": 0.036588458678164064,
+        "observed": [
+          0.02782839589663613,
+          0.04278165745173253
+        ],
+        "from_ordinary": [
+          0.03388979722114593,
+          0.04076487068345049
+        ]
+      },
+      "per_success": {
+        "connected_entropy_nats": 0.04022602771657857,
+        "rail_contact_work": 3.2373046875,
+        "retained_head_work": 8.5
+      },
+      "retrospective_maps": {
+        "calibrator": "NGC3198",
+        "emitter_mass_msun": 14214177.953221302,
+        "density_msun_kpc3": 16051069.41158415,
+        "held": {
+          "rings": 332,
+          "within_2": 70,
+          "median_absolute_kms": 19.02680885249219,
+          "root_mean_square_kms": 34.88915212765827,
+          "median_signed_kms": -10.501613775025433
+        },
+        "ordinary": {
+          "rings": 332,
+          "within_2": 26,
+          "median_absolute_kms": 36.9452927484967,
+          "root_mean_square_kms": 65.50652277408943,
+          "median_signed_kms": -36.75784394047966
+        },
+        "independent_maximum_difference_kms": 0.001666009910815447
+      },
+      "compact_lenses": [
+        {
+          "radius_kpc": 291.07,
+          "measured": [
+            132.43,
+            19.22,
+            1.81
+          ],
+          "bin_edge_masses": [
+            1000000000.0,
+            31622776601.683792
+          ],
+          "finite_speed_range": [
+            11.083101362247373,
+            43.32697788878475
+          ],
+          "deep_compact_speed_range": [
+            58.5025026346636,
+            140.1090475894246
+          ],
+          "global_finite_compact_upper_kms": 43.985731777332326,
+          "all_clock_compact_upper_kms": 116.45177480794905,
+          "extent_bounds": {
+            "nominal_bin_ceiling": {
+              "minimum_total_mass_msun": 464485799696.49274,
+              "compact_total_mass_msun": 130674661201.33592,
+              "minimum_support_radius_kpc": 9.705178163183875,
+              "analytic_support_lower_kpc": 9.328022120225196,
+              "minimum_noncentral_fraction": 0.18951002683525267
+            },
+            "doubled_baryons": {
+              "minimum_total_mass_msun": 464485799696.49274,
+              "compact_total_mass_msun": 229830302571.31174,
+              "minimum_support_radius_kpc": 6.739843084087884,
+              "analytic_support_lower_kpc": 6.276242852070723,
+              "minimum_noncentral_fraction": 0.06660887614131815
+            },
+            "simultaneous_doubled": {
+              "minimum_total_mass_msun": 381485498091.986,
+              "compact_total_mass_msun": 229830302571.31174,
+              "minimum_support_radius_kpc": 4.971433813586814,
+              "analytic_support_lower_kpc": 4.499152621642572,
+              "minimum_noncentral_fraction": 0.043048563781291335
+            }
+          }
+        },
+        {
+          "radius_kpc": 291.07,
+          "measured": [
+            169.03,
+            18.72,
+            7.81
+          ],
+          "bin_edge_masses": [
+            31622776601.683792,
+            63095734448.019424
+          ],
+          "finite_speed_range": [
+            43.32697788878475,
+            57.292126784943086
+          ],
+          "deep_compact_speed_range": [
+            140.1090475894246,
+            167.33549919934845
+          ],
+          "global_finite_compact_upper_kms": 58.27712307097451,
+          "all_clock_compact_upper_kms": 139.38339640146063,
+          "extent_bounds": {
+            "nominal_bin_ceiling": {
+              "minimum_total_mass_msun": 896534751824.8217,
+              "compact_total_mass_msun": 229384436316.52777,
+              "minimum_support_radius_kpc": 12.71684245208489,
+              "analytic_support_lower_kpc": 12.271102180526364,
+              "minimum_noncentral_fraction": 0.1898257239658828
+            },
+            "doubled_baryons": {
+              "minimum_total_mass_msun": 896534751824.8217,
+              "compact_total_mass_msun": 405854615492.88354,
+              "minimum_support_radius_kpc": 9.249691183797527,
+              "analytic_support_lower_kpc": 8.703635661430583,
+              "minimum_noncentral_fraction": 0.06980714087193614
+            },
+            "simultaneous_doubled": {
+              "minimum_total_mass_msun": 793351420780.8569,
+              "compact_total_mass_msun": 405854615492.88354,
+              "minimum_support_radius_kpc": 7.9222937999243355,
+              "analytic_support_lower_kpc": 7.37092442814143,
+              "minimum_noncentral_fraction": 0.05512765256073827
+            }
+          }
+        },
+        {
+          "radius_kpc": 291.07,
+          "measured": [
+            218.5,
+            12.49,
+            7.13
+          ],
+          "bin_edge_masses": [
+            63095734448.019424,
+            125892541179.41661
+          ],
+          "finite_speed_range": [
+            57.292126784943086,
+            75.97136989590827
+          ],
+          "deep_compact_speed_range": [
+            167.33549919934845,
+            200.23982424413967
+          ],
+          "global_finite_compact_upper_kms": 77.44174008779407,
+          "all_clock_compact_upper_kms": 167.28922263771915,
+          "extent_bounds": {
+            "nominal_bin_ceiling": {
+              "minimum_total_mass_msun": 2276820594596.6646,
+              "compact_total_mass_msun": 405058682044.65247,
+              "minimum_support_radius_kpc": 19.825906963307357,
+              "analytic_support_lower_kpc": 19.303739485961927,
+              "minimum_noncentral_fraction": 0.26692052780633124
+            },
+            "doubled_baryons": {
+              "minimum_total_mass_msun": 2276820594596.6646,
+              "compact_total_mass_msun": 721284696586.414,
+              "minimum_support_radius_kpc": 16.1455729067177,
+              "analytic_support_lower_kpc": 15.511666447102053,
+              "minimum_noncentral_fraction": 0.11091273418222572
+            },
+            "simultaneous_doubled": {
+              "minimum_total_mass_msun": 2187828016616.6838,
+              "compact_total_mass_msun": 721284696586.414,
+              "minimum_support_radius_kpc": 15.609665218293623,
+              "analytic_support_lower_kpc": 14.974495060354721,
+              "minimum_noncentral_fraction": 0.10456739033107436
+            }
+          }
+        },
+        {
+          "radius_kpc": 291.07,
+          "measured": [
+            267.81,
+            9.78,
+            2.48
+          ],
+          "bin_edge_masses": [
+            125892541179.41661,
+            316227766016.83795
+          ],
+          "finite_speed_range": [
+            75.97136989590827,
+            111.20541344884964
+          ],
+          "deep_compact_speed_range": [
+            200.23982424413967,
+            255.4843752728089
+          ],
+          "global_finite_compact_upper_kms": 113.70571820949237,
+          "all_clock_compact_upper_kms": 214.65956513537907,
+          "extent_bounds": {
+            "nominal_bin_ceiling": {
+              "minimum_total_mass_msun": 4046865324154.081,
+              "compact_total_mass_msun": 873237446500.5371,
+              "minimum_support_radius_kpc": 22.957411280556055,
+              "analytic_support_lower_kpc": 22.297245313462238,
+              "minimum_noncentral_fraction": 0.18017202990006131
+            },
+            "doubled_baryons": {
+              "minimum_total_mass_msun": 4046865324154.081,
+              "compact_total_mass_msun": 1569230419194.395,
+              "minimum_support_radius_kpc": 17.82937295005095,
+              "analytic_support_lower_kpc": 17.025055475035526,
+              "minimum_noncentral_fraction": 0.070329686936687
+            },
+            "simultaneous_doubled": {
+              "minimum_total_mass_msun": 3961455947470.035,
+              "compact_total_mass_msun": 1569230419194.395,
+              "minimum_support_radius_kpc": 17.460647606930774,
+              "analytic_support_lower_kpc": 16.655306364022085,
+              "minimum_noncentral_fraction": 0.06790527214029299
+            }
+          }
+        }
+      ],
+      "unrestricted_population_extra_mass_ceiling_in_baryons": 55.701723207304404,
+      "generator_replay_from_archive": {
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-extended-physics-1homedg8",
+        "archive_sha256": "0ea78a0f7dd86e257762b86ca49640a74f18e80524bca8edf85218f58befc445",
+        "seconds": 147.439,
+        "stdout_sha256": "3cfd438331c9afaf35fac7379b916438e7a57aa4e24511731c52dfd1cbb72d6c",
+        "exit_code": 0,
+        "all_model_modules_from_extraction": true,
+        "targets": [
+          "measure",
+          "astronomy",
+          "replay",
+          "extended_sources.native",
+          "extended_sources.transfer",
+          "extended_sources.replay"
+        ]
+      },
+      "altered_input_controls": {
+        "changed_persistent_phase_count": true,
+        "replaced_confirmation_with_single_pair": true,
+        "changed_ordinary_first_visit_counts": true,
+        "changed_ordinary_galaxy_speed": true,
+        "altered_support_bound": true,
+        "changed_published_lens_table": true
+      },
+      "archive_files": {
+        "galaxies.json": "ab17b97403643d25968e6631f8da850b3ab7d626cd9b2c50944d24394b58b649",
+        "README.md": "6e3517b27ee28c0613e1c654efae21da6dcd5e4561a318895da8a41388140e00",
+        "replay.py": "43064609eb558477082708a01e768229b696d5283e7fd5b4f8b6b36ed3041906",
+        "records.json": "07dbf4592f89a800ec030a57cf65fc2a35502044deb5ed36dfefe403b849d638",
+        "analysis.json": "521beb0d76e7d47ce3d300898c527f8a8aa2fa19fb3c21a081aa1e44763bd81d",
+        "maps.json": "50fefc706af69d97c1a27140ee325c82a36de6679984e4c0a3ec7d61a26b95e2"
+      }
+    },
+    "measured_emitter_lifetime_and_extended_sources": {
+      "numbered_dark_sector_results": [
+        "4.15",
+        "4.16",
+        "4.17"
+      ],
+      "angular_implication": "At fixed radial inventory and calibration the spherical fresh-source upper bound applies to enclosed mass for every angular placement and independent renewal schedule. This preserves the 155 deficient spherical masses. Equatorial forces are direction dependent.",
+      "scope": "Driven three-reservoir experiment on 20 owners with four independent same-emitter reports, external replenishment and an ordinary return clock. The quiet-pair and passage observations predict held energy storage. Astronomy assumes a three-dimensional ordinary-baryon emitter law and uses the two NGC 3198 conversions. The common proper stress and a sufficiently predictive astronomical source remain open.",
+      "native_retention": {
+        "redraw": {
+          "quiet_pair_retention": [
+            0.0,
+            0.059281076083909
+          ],
+          "native_retention": [
+            0.0,
+            2.5970281077980495e-05
+          ]
+        },
+        "single": {
+          "quiet_pair_retention": [
+            0.6799212468512293,
+            0.8297100958680851
+          ],
+          "native_retention": [
+            0.7470966399838078,
+            0.7533361652443697
+          ]
+        },
+        "double": {
+          "quiet_pair_retention": [
+            0.9292165765437391,
+            1.0
+          ],
+          "native_retention": [
+            0.999974029718922,
+            1.0
+          ]
+        }
+      },
+      "fully_followed_receiver": {
+        "paid": 6508,
+        "enrolled": 16384,
+        "observed": [
+          0.37738955485925424,
+          0.41727170856514045
+        ],
+        "predicted_from_contact": [
+          0.3907073062303275,
+          0.40091619032864795
+        ],
+        "predicted_from_quiet_pair": [
+          0.3841568147222117,
+          0.40508580259731997
+        ],
+        "energy_per_start": 3.37255859375,
+        "energy_interval": [
+          3.198136343424558,
+          3.5494781528712998
+        ]
+      },
+      "fully_followed_counts": {
+        "receiver": 1,
+        "enrolled": 16384,
+        "paid": 6508,
+        "appointments": 44986,
+        "phase": [
+          {
+            "quiet_dark": 0,
+            "paid_dark": 6378
+          },
+          {
+            "quiet_dark": 0,
+            "paid_dark": 3192
+          }
+        ]
+      },
+      "native_aggregate_work": {
+        "redraw": [
+          11.845536386946584,
+          12.447294234294809
+        ],
+        "single": [
+          11.291379471495121,
+          11.884267336720116
+        ],
+        "double": [
+          9.711507147245676,
+          10.280085526350705
+        ]
+      },
+      "fresh_aperture": {
+        "first_lower": 0.8488958944818868,
+        "second_upper": 0.34658576828606474,
+        "lower_paid_cells": 1.203799430599704,
+        "lower_energy": 10.232295160097484
+      },
+      "galaxy_calibration": {
+        "history": "renewed",
+        "m0": 14214177.953221302,
+        "rho": 16051069.41158415
+      },
+      "held_speed_counts": {
+        "fresh": 70,
+        "same_scale_fixed": 74,
+        "measured_lifetime": 72,
+        "calibrated_lifetime": 66,
+        "calibrated_fixed": 64
+      },
+      "all_lifetime_bound": {
+        "fixed_radial_inventory_angular_control": {
+          "trials_per_receiver": 256,
+          "paid": {
+            "one_direction": [
+              255,
+              192
+            ],
+            "spread": [
+              248,
+              248
+            ]
+          }
+        },
+        "held_below": 155,
+        "held_above": 72,
+        "mapped_above_two_receiver_radii": {
+          "rings": 184,
+          "below": 75,
+          "above": 66
+        },
+        "free_common_amplitude": {
+          "maximum_potentially_compatible": 143,
+          "maximizing_example": 1.8971199009059476,
+          "lower_witness": [
+            "NGC2841",
+            4.47,
+            6.536210087344355
+          ],
+          "upper_witness": [
+            "NGC5055",
+            6.46,
+            0.2458080796396928
+          ]
+        },
+        "held_rings": 332
+      },
+      "cluster_input_design": "All five common members of 12 X-COP X-ray density profiles and 100 optical lens apertures of Herbonnet et al. The ratio is a lower mass over a widened upper lens mass. Smooth and clumping-cap results assume the lowered three-dimensional gas RMS and stated conversion. Centre, upper background volume and aperture are widened before computing the lower bounds.",
+      "cluster_lower_over_upper": {
+        "A1795": {
+          "fresh_smooth": 1.2497,
+          "fresh_clumping169": 0.9114,
+          "renewed_smooth": 1.0506,
+          "renewed_clumping169": 0.7709,
+          "fixed_smooth": 0.5356,
+          "fixed_clumping169": 0.4005
+        },
+        "A2029": {
+          "fresh_smooth": 1.7739,
+          "fresh_clumping169": 1.282,
+          "renewed_smooth": 1.5202,
+          "renewed_clumping169": 1.1063,
+          "fixed_smooth": 0.8529,
+          "fixed_clumping169": 0.6381
+        },
+        "A2142": {
+          "fresh_smooth": 2.0699,
+          "fresh_clumping169": 1.4965,
+          "renewed_smooth": 1.7666,
+          "renewed_clumping169": 1.2869,
+          "fixed_smooth": 0.9587,
+          "fixed_clumping169": 0.7197
+        },
+        "A85": {
+          "fresh_smooth": 1.3496,
+          "fresh_clumping169": 0.9702,
+          "renewed_smooth": 1.1577,
+          "renewed_clumping169": 0.8386,
+          "fixed_smooth": 0.6446,
+          "fixed_clumping169": 0.4814
+        },
+        "ZW1215": {
+          "fresh_smooth": 1.546,
+          "fresh_clumping169": 1.125,
+          "renewed_smooth": 1.3092,
+          "renewed_clumping169": 0.9593,
+          "fixed_smooth": 0.6857,
+          "fixed_clumping169": 0.5161
+        }
+      },
+      "source_archives": {
+        "xcop-release.tar.gz": {
+          "url": "https://drive.switch.ch/index.php/s/j3WUOYXWgv9Jbnz/download?download=1",
+          "sha256": "0edf5038b419b70d070b73b22f4801e27f318b0854db61eec52142c27c140d94"
+        },
+        "clens": {
+          "url": "https://arxiv.org/src/1912.04414v1",
+          "sha256": "234a28ace97f0c0ac01804f2f4de97a782e1b9518833dd8e58735ea88c9d5cbc"
+        },
+        "xgas": {
+          "url": "https://arxiv.org/src/2401.17308v3",
+          "sha256": "8e0a030592d587031863a95e4645582f6463c9adb5495b804605447f663d46bf"
+        },
+        "dragon": {
+          "url": "https://arxiv.org/src/1802.02583v1",
+          "sha256": "e8d56900473c517878e900e7e6b9f1b81c2ddc73a89767a83f0b477f6bfe4eed"
+        },
+        "clump": {
+          "url": "https://arxiv.org/src/1606.05657v1",
+          "sha256": "4c455eb8c5320a57abefe17d915a22d05d0143c3dbbf6482b587e69d2535abeb"
+        },
+        "lensgal": {
+          "url": "https://arxiv.org/src/2406.09685v1",
+          "sha256": "4a3ae0518cefddcb2aae64bed7c4fdf0eff1f8d6bcccbb8a55327081f87959e0"
+        }
+      },
+      "generator_replay_from_archive": {
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-extended-physics-1homedg8",
+        "archive_sha256": "0ea78a0f7dd86e257762b86ca49640a74f18e80524bca8edf85218f58befc445",
+        "seconds": 147.439,
+        "stdout_sha256": "3cfd438331c9afaf35fac7379b916438e7a57aa4e24511731c52dfd1cbb72d6c",
+        "exit_code": 0,
+        "all_model_modules_from_extraction": true,
+        "targets": [
+          "measure",
+          "astronomy",
+          "replay",
+          "extended_sources.native",
+          "extended_sources.transfer",
+          "extended_sources.replay"
+        ]
+      },
+      "altered_input_controls": {
+        "replace measured single passage by a permanently blocking double": true,
+        "late quiet pairs all quiet on the single arm": true,
+        "remove independently registered odd energy at the held receiver": true,
+        "record a paid receipt despite the blocking report contact": true,
+        "changed raw X-ray FITS file": true,
+        "doubling the independent optical upper mass removes the A2029 exclusion": true
+      },
+      "archive_files": {
+        "README.md": "a5021a14716770ef6d41638750133919fd821db26962abbe26ebde6f0253bbd5",
+        "analysis.json": "d22e309a0bda234a463ae8f16169147f8a97669a4dca77d16936d8b5f0dd8bdb",
+        "apertures.py": "5330b9d480130653876f51f35c3dcbb8ec8abccc8805e0b1549e512d90712cad",
+        "data/A1795_density_L1.fits": "e45a8f7bb1c28b3aaa0645684c8890d2471c717ed3454fed57c04fbfd5534e15",
+        "data/A2029_density_L1.fits": "473594d299944c0f818a37f47f9810f50090de49cbc0e163cab26120f21fb84b",
+        "data/A2142_density_L1.fits": "f87274934034842c268f4da5e10ae7fd89310b8ea99a234b69dcb6b5b603f370",
+        "data/A85_density_L1.fits": "ee0ec85ca23bb06cf0c54304004523e84002c3ba26530a4f76b29bf26bece085",
+        "data/ZW1215_density_L1.fits": "6f5bfffe166c4bfc547ec25a442c4113a66dd76d28faa136f1bc37ffa7b74458",
+        "disk_bounds.py": "9b70aa3a98c9d23f54746510b2145c1864e1025445d51b999c1261e62c3b0e0c",
+        "forecasts.json": "61f0d574b9417b61e5c79f12d8d32aaa7706e089eb0a75398f59a72d18ed0e3a",
+        "inputs.json": "a79e751c2193b2b98134d72b6d66c1e46ef229cacacbc1b9bb597b6b5a8ccc44",
+        "proof_bounds.py": "4411d167fffb4b061ce21aee46d96317887c1133443809fcc94c1679be9e1b2d",
+        "records.json": "6177aba0ec3951fa62194fb54751973020b0e97fdd7e5922afbe4791a67ae40c",
+        "replay.py": "fc524c7bb80cab69702dcb6e081850379896c9e0cf60df6d383f7a4b797c0f59"
+      }
+    },
+    "ordinary_passage_and_entropy_stationarity": {
+      "numbered_dark_sector_results": [
+        "4.20",
+        "4.21"
+      ],
+      "originals": {
+        "starts": 16384,
+        "receipts": 6518,
+        "appointments": 45310,
+        "original_payment_probability": [
+          0.3754632802716218,
+          0.4201910166033782
+        ]
+      },
+      "ordinary_price_intervals": [
+        [
+          1.0639015287863887,
+          1.0709958243839321
+        ],
+        [
+          1.1972925095491556,
+          1.2053579342107745
+        ]
+      ],
+      "measured_energy_and_price_on_payment_classes": {
+        "written": [
+          0.3975768775285875,
+          0.3980774193464125
+        ],
+        "odd": [
+          0.1979650618797919,
+          0.19996722915109189
+        ],
+        "ordinary_passage_energy": [
+          3.378580082108492,
+          3.384586583922392
+        ],
+        "independent_energy_clock": [
+          3.3770568006708688,
+          3.385997018866294
+        ],
+        "regional_reference_increment": [
+          0.44725929275286824,
+          0.4553515854937881
+        ]
+      },
+      "two_contact_modular_charge": {
+        "dense": {
+          "reference_log_odds_half": [
+            -0.012298701213141805,
+            0.009049157408297816
+          ],
+          "measured_modular_difference": [
+            -0.02371213550150575,
+            0.01975648213711545
+          ]
+        },
+        "sparse": {
+          "reference_log_odds_half": [
+            0.391126401923264,
+            0.413985777102857
+          ],
+          "measured_modular_difference": [
+            0.378773341972206,
+            0.4245829454092873
+          ]
+        }
+      },
+      "entropy_secants": {
+        "8": [
+          0.3166276440273563,
+          0.3910991791283873
+        ],
+        "32": [
+          0.244011077310887,
+          0.5403748391686776
+        ]
+      },
+      "stationarity_on_the_passive_double_geometry": {
+        "ideal_tangent_difference": 0.403837768448789,
+        "ideal_minimum_maximum_residual": 0.2019188842243945,
+        "measured_minimum_maximum_residual": 0.189386670986103
+      },
+      "free_comparisons_by_board": {
+        "20/8": {
+          "checked_bins": 840,
+          "single_at_time_four": {
+            "appointment": 4,
+            "far_port_contrast": [
+              -0.08315801608108461,
+              -0.0709589413319201
+            ],
+            "away_owner_contrast": [
+              -0.0722820018140774,
+              -0.06008292706491286
+            ],
+            "same": {
+              "admissions": 33551092,
+              "far_port": 3457933,
+              "rate": 0.10306469309553322
+            },
+            "opposite": {
+              "admissions": 33555672,
+              "far_port": 872656,
+              "rate": 0.026006214389030863
+            }
+          },
+          "double_at_time_four": {
+            "appointment": 4,
+            "far_port_contrast": [
+              -0.003050813137627586,
+              0.003050887797958651
+            ],
+            "away_owner_contrast": [
+              -0.0046617322271037456,
+              0.0046775180184152375
+            ],
+            "same": {
+              "admissions": 33549171,
+              "far_port": 34,
+              "rate": 1.0134378581217402e-06
+            },
+            "opposite": {
+              "admissions": 33563252,
+              "far_port": 40,
+              "rate": 1.191779628505605e-06
+            }
+          }
+        },
+        "80/8": {
+          "checked_bins": 3240,
+          "single_at_time_four": {
+            "appointment": 4,
+            "far_port_contrast": [
+              -0.09506141851956618,
+              -0.08286239647907939
+            ],
+            "away_owner_contrast": [
+              -0.07615378371876194,
+              -0.06395476167827505
+            ],
+            "same": {
+              "admissions": 33557990,
+              "far_port": 3778331,
+              "rate": 0.11259109976491441
+            },
+            "opposite": {
+              "admissions": 33552353,
+              "far_port": 792815,
+              "rate": 0.023629192265591625
+            }
+          },
+          "double_at_time_four": {
+            "appointment": 4,
+            "far_port_contrast": [
+              -0.0030507488224603653,
+              0.0030507808541933488
+            ],
+            "away_owner_contrast": [
+              -0.004677120148446978,
+              0.004677746241761523
+            ],
+            "same": {
+              "admissions": 33553838,
+              "far_port": 33,
+              "rate": 9.834940491755369e-07
+            },
+            "opposite": {
+              "admissions": 33557567,
+              "far_port": 35,
+              "rate": 1.0429838372966669e-06
+            }
+          }
+        },
+        "20/7": {
+          "checked_bins": 840,
+          "single_at_time_four": {
+            "appointment": 4,
+            "far_port_contrast": [
+              -0.04188816736336244,
+              -0.02950816850467665
+            ],
+            "away_owner_contrast": [
+              -0.07102795310166202,
+              -0.05864795424297617
+            ],
+            "same": {
+              "admissions": 33552069,
+              "far_port": 2668649,
+              "rate": 0.07953753910079286
+            },
+            "opposite": {
+              "admissions": 33550390,
+              "far_port": 1470828,
+              "rate": 0.04383937116677332
+            }
+          },
+          "double_at_time_four": {
+            "appointment": 4,
+            "far_port_contrast": [
+              -0.0030964760774003044,
+              0.003096816301296631
+            ],
+            "away_owner_contrast": [
+              -0.005217054783901535,
+              0.005219006450177835
+            ],
+            "same": {
+              "admissions": 33553105,
+              "far_port": 50,
+              "rate": 1.4901750523535751e-06
+            },
+            "opposite": {
+              "admissions": 33547418,
+              "far_port": 60,
+              "rate": 1.7885132024169491e-06
+            }
+          }
+        }
+      },
+      "ordinary_positive_control": {
+        "added_energy": [
+          129.15938788996502,
+          129.83993953122334
+        ],
+        "launch_interaction_at_time_eight": [
+          0.005327110146313485,
+          0.008142779967977964
+        ]
+      },
+      "scope": "Externally supplied pair of marks and faithful four-sector reference, parity heralds with one-quarter acceptance, two material rulers and a fixed mask. This observed source does not give common stationarity for the passive double geometry.",
+      "native_regeneration": {
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-loaded-physics-c79iejey",
+        "archive_sha256": "10a8940671280a6a3067055605943cc26aa7c8803c335148c944c89565eb4d89",
+        "seconds": 478.25,
+        "stdout_sha256": "5e9b2769c783605b242b7f9d2791741a2cea1343edab7b11dcf80657bfbe901f",
+        "exit_code": 0,
+        "all_model_modules_from_extraction": true,
+        "network_connections_forbidden": true,
+        "radio_images_from_archive": 10,
+        "targets": [
+          "measure",
+          "astronomy",
+          "replay",
+          "extended_sources.native",
+          "extended_sources.transfer",
+          "extended_sources.replay",
+          "extended_sources.ordinary_passage.measure",
+          "extended_sources.ordinary_passage.ordinary_control",
+          "extended_sources.ordinary_passage.replay",
+          "extended_sources.disk_gravity.controls",
+          "extended_sources.disk_gravity.radio --cache observations/THINGS",
+          "extended_sources.disk_gravity.forecast --source leroy --resolution standard",
+          "extended_sources.disk_gravity.forecast --source leroy --resolution refined",
+          "extended_sources.disk_gravity.forecast --source radio --resolution standard",
+          "extended_sources.disk_gravity.forecast --source radio --resolution refined",
+          "extended_sources.ordinary_passage.common_geometry.acquire",
+          "extended_sources.ordinary_passage.common_geometry.passive",
+          "extended_sources.ordinary_passage.common_geometry.interventions",
+          "extended_sources.ordinary_passage.common_geometry.replay",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.measure",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.clockwork",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.forecast",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.replay",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.astronomy",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.loaded_endpoint.measure",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.loaded_endpoint.positions",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.loaded_endpoint.replay",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.loaded_endpoint.direct"
+        ]
+      },
+      "altered_inputs": {
+        "independent_reference_bank_substituted": true,
+        "double_crosses_one_third_of_marked_odd_contacts": true,
+        "opposite_and_equal_parity_preparations_interchanged": true,
+        "single_has_even_only_arrival_law": true,
+        "zero_ordinary_mass_interaction_at_launch": true,
+        "noncompact_radio_source_in_exterior_orbit_lemma": true
+      },
+      "source_record_sha256": "815d689eb9daa47a602f4a56eabb29f98aeb004cac77c615e8c46e85fafd7ce4",
+      "ordinary_addition_raw_sha256": "16895c26f7f63bc1917004875e3d876e40cbaf1f3d2519db6f1b306378f2733b"
+    },
+    "signed_orbital_forces_and_extended_gas_maps": {
+      "numbered_dark_sector_results": [
+        "4.18",
+        "4.19"
+      ],
+      "held_speed_counts": {
+        "compact": {
+          "measured": {
+            "within": 87,
+            "below": 176,
+            "above": 69,
+            "no_circular_solution": 0,
+            "rms_kms": 37.646662
+          },
+          "one_galaxy_fit": {
+            "within": 74,
+            "below": 140,
+            "above": 118,
+            "no_circular_solution": 0,
+            "rms_kms": 36.313395
+          }
+        },
+        "extended": {
+          "measured": {
+            "within": 74,
+            "below": 172,
+            "above": 86,
+            "no_circular_solution": 0,
+            "rms_kms": 33.168997
+          },
+          "one_galaxy_fit": {
+            "within": 79,
+            "below": 125,
+            "above": 128,
+            "no_circular_solution": 0,
+            "rms_kms": 34.127782
+          }
+        }
+      },
+      "maximum_force_exclusions": {
+        "compact": {
+          "original": 43,
+          "one_galaxy_fit": 15
+        },
+        "extended": {
+          "original": 9,
+          "one_galaxy_fit": 0
+        }
+      },
+      "all_positive_scale_bounds_on_compact_inventories": {
+        "low": {
+          "lambda_max": [
+            1,
+            16
+          ],
+          "min_product_floor_1e8": 67301364,
+          "max_product_ceil_1e8": 57986254
+        },
+        "high": {
+          "lambda_min": [
+            64,
+            1
+          ],
+          "min_gain_floor_1e8": 12237732,
+          "max_gain_ceil_1e8": 6727359,
+          "outer_tidal_boundary_kpc": 102.0
+        },
+        "contiguous_intervals": 14,
+        "minimum_separation_at_1e6": 1004349
+      },
+      "scope": "Two conversions calibrated on NGC 3198, nine additional galaxies, 332 velocities, two quoted pointwise errors at fixed galaxy geometry and ordinary mass. At fixed original conversion the extended angular upper bound is below nine NGC 2841 points. The low-intensity all-conversions proof requires the compact DDO 154 source and does not apply to its extended atomic disk.",
+      "bundled_radio_images": 10,
+      "source_map_sha256": "347d7d298ce21c3e70a7d63596335977db3fd58eebf5e664d208bd0e580ede55"
+    },
+    "ordinary_source_on_shared_apertures": {
+      "numbered_result": "Dark-sector Proposition 4.22",
+      "source_protocol": "Two naturally published bits gate native sharp writes, retaining every start. Both readers infer the same contact-presence operator. The regional entropy is on the faithful four-mask law. Area counts conducting boundary links at fixed port volume.",
+      "simultaneous_coverage": 0.99,
+      "direct_modular_derivative": [
+        0.040156555002811074,
+        0.04029395951590499
+      ],
+      "exact_modular_derivative_nats": 0.04022602771657859,
+      "shared_readers_by_price": {
+        "7": {
+          "ordinary_energy": {
+            "blank": [
+              -0.0007574244662162036,
+              0.0007574244662162036
+            ],
+            "write": [
+              7.499244721300996,
+              7.500759570233428
+            ]
+          },
+          "shared_mask": {
+            "1": {
+              "each_frequency_radius": 0.00030482826675645166,
+              "frequencies": {
+                "dense": [
+                  0.2500050130458694,
+                  0.24999647196954977,
+                  0.24998908939570558,
+                  0.25000942558887523
+                ],
+                "sparse": [
+                  0.299802359695323,
+                  0.20019895418677608,
+                  0.20019923776869986,
+                  0.29979944834920114
+                ]
+              },
+              "modular_derivative_nats": [
+                0.036531764426318065,
+                0.04389760151650747
+              ]
+            },
+            "2": {
+              "each_frequency_radius": 6.811787316319057e-06,
+              "frequencies": {
+                "dense": [
+                  0.2500009513205441,
+                  0.2499998109160515,
+                  0.2500004622452252,
+                  0.24999877551817917
+                ],
+                "sparse": [
+                  0.29980683963003685,
+                  0.2001956295025593,
+                  0.2001940210320754,
+                  0.29980350983532844
+                ]
+              },
+              "modular_derivative_nats": [
+                0.0401446350774844,
+                0.04030923737279444
+              ]
+            }
+          },
+          "three_contacts": {
+            "1": {
+              "by_source": {
+                "dense": {
+                  "far_probability": [
+                    0.39057837766369496,
+                    0.3906843912344643
+                  ],
+                  "forecast": [
+                    0.3904577962344083,
+                    0.3907912624175473
+                  ]
+                },
+                "sparse": {
+                  "far_probability": [
+                    0.4185933849286071,
+                    0.41869939849937643
+                  ],
+                  "forecast": [
+                    0.41847248023322287,
+                    0.4188059464163619
+                  ]
+                }
+              },
+              "inferred_covariance": [
+                0.0496007674519558,
+                0.05000797997679549
+              ],
+              "sparse_minus_dense": [
+                0.027908993694142823,
+                0.028121020835681434
+              ]
+            },
+            "2": {
+              "by_source": {
+                "dense": {
+                  "far_probability": [
+                    0.24994922256802835,
+                    0.25005523613879765
+                  ],
+                  "forecast": [
+                    0.24983348207304906,
+                    0.25016694825618807
+                  ]
+                },
+                "sparse": {
+                  "far_probability": [
+                    0.2997456119838885,
+                    0.29985162555465783
+                  ],
+                  "forecast": [
+                    0.2996374150999002,
+                    0.2999708812830392
+                  ]
+                }
+              },
+              "inferred_covariance": [
+                0.04967845388665003,
+                0.0499143797236447
+              ],
+              "sparse_minus_dense": [
+                0.04969037584509087,
+                0.049902402986629485
+              ]
+            }
+          }
+        },
+        "8": {
+          "ordinary_energy": {
+            "blank": [
+              -0.0007668087948546007,
+              0.0007668087948546007
+            ],
+            "write": [
+              8.49922285049777,
+              8.500756468087477
+            ]
+          },
+          "shared_mask": {
+            "1": {
+              "each_frequency_radius": 0.00030733078100874615,
+              "frequencies": {
+                "dense": [
+                  0.25000465125743543,
+                  0.24999325448749946,
+                  0.2499990671691379,
+                  0.25000302708592725
+                ],
+                "sparse": [
+                  0.2998065499888719,
+                  0.2001895959105161,
+                  0.2001964225908641,
+                  0.2998074315097479
+                ]
+              },
+              "modular_derivative_nats": [
+                0.03651417322370397,
+                0.04394060780786551
+              ]
+            },
+            "2": {
+              "each_frequency_radius": 6.811787316319057e-06,
+              "frequencies": {
+                "dense": [
+                  0.2500012198361219,
+                  0.24999973082958604,
+                  0.24999961899084155,
+                  0.2499994303434505
+                ],
+                "sparse": [
+                  0.29980495315248845,
+                  0.20019542072623153,
+                  0.20019577935818234,
+                  0.2998038467630977
+                ]
+              },
+              "modular_derivative_nats": [
+                0.04014299368070399,
+                0.04030759561074995
+              ]
+            }
+          },
+          "three_contacts": {
+            "1": {
+              "by_source": {
+                "dense": {
+                  "far_probability": [
+                    0.39057061170503665,
+                    0.3906785021415336
+                  ],
+                  "forecast": [
+                    0.39045682922054087,
+                    0.3907921722694075
+                  ]
+                },
+                "sparse": {
+                  "far_probability": [
+                    0.41859453289114107,
+                    0.418702423327638
+                  ],
+                  "forecast": [
+                    0.41847151664999466,
+                    0.4188068596988613
+                  ]
+                }
+              },
+              "inferred_covariance": [
+                0.04961316959491035,
+                0.050027262383676094
+              ],
+              "sparse_minus_dense": [
+                0.027916030749607433,
+                0.0281318116226014
+              ]
+            },
+            "2": {
+              "by_source": {
+                "dense": {
+                  "far_probability": [
+                    0.2499391040885465,
+                    0.2500469945250435
+                  ],
+                  "forecast": [
+                    0.24983254364018523,
+                    0.2501678866890519
+                  ]
+                },
+                "sparse": {
+                  "far_probability": [
+                    0.2997535513834672,
+                    0.29986144181996416
+                  ],
+                  "forecast": [
+                    0.2996364766670364,
+                    0.29997181971590303
+                  ]
+                }
+              },
+              "inferred_covariance": [
+                0.0496945532994265,
+                0.049934397359676544
+              ],
+              "sparse_minus_dense": [
+                0.0497065568584237,
+                0.04992233773141767
+              ]
+            }
+          }
+        }
+      },
+      "free_flight": {
+        "20_price_7": {
+          "1": {
+            "far_sparse_minus_dense": {
+              "0": [
+                -1.528000526983571e-08,
+                1.528000526983571e-08
+              ],
+              "1": [
+                0.00033455478753883854,
+                0.0003700824601809594
+              ],
+              "2": [
+                0.0005485032293312884,
+                0.0005936525906673545
+              ],
+              "4": [
+                0.0030395790867544445,
+                0.0031438736836415498
+              ],
+              "8": [
+                0.00462866823931192,
+                0.004756484743135048
+              ]
+            },
+            "receiver_comparisons": 210
+          },
+          "2": {
+            "far_sparse_minus_dense": {
+              "0": [
+                -5.225945953241428e-09,
+                5.225945953241428e-09
+              ],
+              "1": [
+                9.76345821258318e-06,
+                1.2679087404112748e-05
+              ],
+              "2": [
+                8.217360310297013e-05,
+                9.023096829222088e-05
+              ],
+              "4": [
+                2.137832197179078e-05,
+                2.5556610234476283e-05
+              ],
+              "8": [
+                0.00018320134222106824,
+                0.00019514146666268746
+              ]
+            },
+            "receiver_comparisons": 210
+          }
+        },
+        "20_price_8": {
+          "1": {
+            "far_sparse_minus_dense": {
+              "0": [
+                -1.528000526983571e-08,
+                1.528000526983571e-08
+              ],
+              "1": [
+                7.201738268437948e-05,
+                8.908512109298187e-05
+              ],
+              "2": [
+                0.0011287674457780275,
+                0.001193144945370231
+              ],
+              "4": [
+                0.003190908232503141,
+                0.003297534513686095
+              ],
+              "8": [
+                0.0031175082185875905,
+                0.003222973916395141
+              ]
+            },
+            "receiver_comparisons": 210
+          },
+          "2": {
+            "far_sparse_minus_dense": {
+              "0": [
+                -5.225945953241428e-09,
+                5.225945953241428e-09
+              ],
+              "1": [
+                9.79228255090212e-06,
+                1.270614241995743e-05
+              ],
+              "2": [
+                8.224788033187627e-05,
+                9.030477135182983e-05
+              ],
+              "4": [
+                2.0915690623091537e-05,
+                2.508838467509526e-05
+              ],
+              "8": [
+                0.00018304170361749088,
+                0.0001949667604638312
+              ]
+            },
+            "receiver_comparisons": 210
+          }
+        },
+        "80_price_8": {
+          "1": {
+            "far_sparse_minus_dense": {
+              "0": [
+                -1.528000526983571e-08,
+                1.528000526983571e-08
+              ],
+              "1": [
+                7.056056711839901e-05,
+                8.745786201984303e-05
+              ],
+              "2": [
+                0.0012007444081574082,
+                0.00126690692424876
+              ],
+              "4": [
+                0.003346554769465035,
+                0.003455710149969357
+              ],
+              "8": [
+                0.003974556088104361,
+                0.004093236018789845
+              ]
+            },
+            "receiver_comparisons": 810
+          },
+          "2": {
+            "far_sparse_minus_dense": {
+              "0": [
+                -5.225945953241428e-09,
+                5.225945953241428e-09
+              ],
+              "1": [
+                1.0490407004041705e-05,
+                1.3481370271492282e-05
+              ],
+              "2": [
+                0.00010512261699751398,
+                0.00011414564042658325
+              ],
+              "4": [
+                5.1276344463711585e-06,
+                7.3185603732171215e-06
+              ],
+              "8": [
+                8.483824301409979e-05,
+                9.29996642507304e-05
+              ]
+            },
+            "receiver_comparisons": 810
+          }
+        }
+      },
+      "fixed_volume": {
+        "0": {
+          "all_mixed_differences_sha256": "213815886e1d36472560e9c585394b7ad50ecaf1a450c4d0fc92a3b3e6c513b3",
+          "contacts": [
+            [
+              0,
+              1
+            ],
+            [
+              82,
+              72
+            ]
+          ],
+          "counts": {
+            "all": [
+              89,
+              18075,
+              106
+            ],
+            "at_most_half": [
+              40,
+              2379,
+              37
+            ]
+          },
+          "ports": 240,
+          "signs_in_order": [
+            "negative",
+            "zero",
+            "positive"
+          ],
+          "witnesses": {
+            "half_negative": {
+              "W": "-498943/294525",
+              "areas": [
+                "1289/35",
+                "5303/150",
+                "3049/77",
+                "11147/306"
+              ],
+              "centre": 0,
+              "ordinary_left_dA": "63049513/60318720",
+              "ordinary_right_dA": "-324744499/301593600",
+              "volume": 48
+            },
+            "half_positive": {
+              "W": "3869/990",
+              "areas": [
+                "529/15",
+                "326/11",
+                "31",
+                "527/18"
+              ],
+              "centre": 0,
+              "ordinary_left_dA": "-1369543/1013760",
+              "ordinary_right_dA": "-2060743/1013760",
+              "volume": 44
+            },
+            "half_zero": {
+              "W": "0",
+              "areas": [
+                "21",
+                "254/13",
+                "21",
+                "254/13"
+              ],
+              "centre": 1,
+              "ordinary_left_dA": "0",
+              "ordinary_right_dA": "-19/26",
+              "volume": 26
+            },
+            "large_negative": {
+              "W": "-231799/69368",
+              "areas": [
+                "691/13",
+                "4715/87",
+                "2201/39",
+                "9961/184"
+              ],
+              "centre": 0,
+              "ordinary_left_dA": "207143711/213098496",
+              "ordinary_right_dA": "-31579361/213098496",
+              "volume": 123
+            },
+            "large_positive": {
+              "W": "5937471/1734200",
+              "areas": [
+                "17881/325",
+                "7382/145",
+                "2137/39",
+                "29869/552"
+              ],
+              "centre": 0,
+              "ordinary_left_dA": "3055961689/5327462400",
+              "ordinary_right_dA": "-2430457997/1775820800",
+              "volume": 121
+            },
+            "large_zero": {
+              "W": "0",
+              "areas": [
+                "5",
+                "5",
+                "5",
+                "5"
+              ],
+              "centre": 0,
+              "ordinary_left_dA": "0",
+              "ordinary_right_dA": "0",
+              "volume": 239
+            }
+          }
+        },
+        "1": {
+          "all_mixed_differences_sha256": "755a2a7d9b7ebc521998f707939ccdda3198cde22df82f8857530d1cb3a9e2e2",
+          "contacts": [
+            [
+              0,
+              1
+            ],
+            [
+              38,
+              39
+            ]
+          ],
+          "counts": {
+            "all": [
+              0,
+              383713,
+              0
+            ],
+            "at_most_half": [
+              0,
+              78475,
+              0
+            ]
+          },
+          "ports": 960,
+          "signs_in_order": [
+            "negative",
+            "zero",
+            "positive"
+          ],
+          "witnesses": {
+            "half_zero": {
+              "W": "0",
+              "areas": [
+                "326/11",
+                "326/11",
+                "527/18",
+                "527/18"
+              ],
+              "centre": 0,
+              "ordinary_left_dA": "-71/396",
+              "ordinary_right_dA": "0",
+              "volume": 44
+            },
+            "large_zero": {
+              "W": "0",
+              "areas": [
+                "218179/1770",
+                "218179/1770",
+                "68038/663",
+                "68038/663"
+              ],
+              "centre": 0,
+              "ordinary_left_dA": "-2691713/260780",
+              "ordinary_right_dA": "0",
+              "volume": 481
+            }
+          }
+        }
+      },
+      "ordinary_interventions": {
+        "0": {
+          "centre": 0,
+          "changes": {
+            "dense": {
+              "energy_minus_sparse": [
+                -0.0006710981535207192,
+                0.0006869533455528962
+              ],
+              "fixed_volume_area_minus_sparse": {
+                "44": [
+                  -0.1979823090648054,
+                  -0.19174253640473182
+                ],
+                "48": [
+                  0.08142278618689858,
+                  0.0881656676509408
+                ]
+              }
+            },
+            "ordinary_left": {
+              "energy_minus_sparse": [
+                4.249319348834274,
+                4.250677400333347
+              ],
+              "fixed_volume_area_minus_sparse": {
+                "44": [
+                  -1.3546373579859825,
+                  -1.3484527121301575
+                ],
+                "48": [
+                  1.0421309805540346,
+                  1.0489145219034484
+                ]
+              }
+            },
+            "ordinary_right": {
+              "energy_minus_sparse": [
+                4.249326202400721,
+                4.250684253899794
+              ],
+              "fixed_volume_area_minus_sparse": {
+                "44": [
+                  -2.035732733037648,
+                  -2.029581125451873
+                ],
+                "48": [
+                  -1.0793785846438695,
+                  -1.0726856876704147
+                ]
+              }
+            }
+          }
+        },
+        "1": {
+          "centre": 0,
+          "changes": {
+            "dense": {
+              "energy_minus_sparse": [
+                -0.0006875443861418116,
+                0.0006705071129318039
+              ],
+              "fixed_volume_area_minus_sparse": {
+                "44": [
+                  -0.00529097367043363,
+                  0.007063439694640294
+                ],
+                "48": [
+                  -0.006900591295625702,
+                  0.006707904415769406
+                ]
+              }
+            },
+            "ordinary_left": {
+              "energy_minus_sparse": [
+                4.2493124023793145,
+                4.250670453878388
+              ],
+              "fixed_volume_area_minus_sparse": {
+                "44": [
+                  -0.1855219670616748,
+                  -0.17318620753592384
+                ],
+                "48": [
+                  0.5693198291261794,
+                  0.5829818639455269
+                ]
+              }
+            },
+            "ordinary_right": {
+              "energy_minus_sparse": [
+                4.249306780323264,
+                4.250664831822337
+              ],
+              "fixed_volume_area_minus_sparse": {
+                "44": [
+                  -0.005540285765334829,
+                  0.006814101863497513
+                ],
+                "48": [
+                  -0.00751346060124547,
+                  0.006094978007268992
+                ]
+              }
+            }
+          }
+        }
+      },
+      "modified_input_controls": {
+        "ordinary publication labels interchanged": true,
+        "independent double reader replaced by dense frequencies": true,
+        "held double routed to launch": true,
+        "changed exact regional mixed difference": true,
+        "distant bins replaced by one launch receipt": true,
+        "empty fixed-volume survey at the held aperture": true
+      },
+      "portable_output_sha256": "5801910d58f8462f44deef3eea4af46db65e8d68508c3886bb26a9eeb4d8e8cd",
+      "independent_native_regeneration": {
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-apertures-physics-gpr1yrqi",
+        "archive_sha256": "43bc5ea70c03fbdd0011ebcbea875c2cd53994a76a44cf9ab1e8a4be0e5fbad0",
+        "seconds": 519.866,
+        "stdout_sha256": "f5c9e8258ae558e8c022cc2aa5af9a6485aece8e431b31167bcfbdd272627f88",
+        "exit_code": 0,
+        "all_model_modules_from_extraction": true,
+        "network_connections_forbidden": true,
+        "radio_images_from_archive": 10,
+        "targets": [
+          "measure",
+          "astronomy",
+          "replay",
+          "extended_sources.native",
+          "extended_sources.transfer",
+          "extended_sources.replay",
+          "extended_sources.ordinary_passage.measure",
+          "extended_sources.ordinary_passage.ordinary_control",
+          "extended_sources.ordinary_passage.replay",
+          "extended_sources.disk_gravity.controls",
+          "extended_sources.disk_gravity.radio --cache observations/THINGS",
+          "extended_sources.disk_gravity.forecast --source leroy --resolution standard",
+          "extended_sources.disk_gravity.forecast --source leroy --resolution refined",
+          "extended_sources.disk_gravity.forecast --source radio --resolution standard",
+          "extended_sources.disk_gravity.forecast --source radio --resolution refined",
+          "extended_sources.ordinary_passage.common_geometry.acquire",
+          "extended_sources.ordinary_passage.common_geometry.passive",
+          "extended_sources.ordinary_passage.common_geometry.interventions",
+          "extended_sources.ordinary_passage.common_geometry.replay"
+        ]
+      },
+      "scope": "Common local source and distant transport were measured in the finite model. Every eligible 960-port aperture area has zero mean variation. A proper stress and geometry with the ordinary coupling and a successful astronomical population remain open."
+    },
+    "tagged_current_from_regional_record_entropy": {
+      "numbered_result": "Dark-sector Proposition 4.23",
+      "native_regeneration": {
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-tagged-physics-sny7p652",
+        "archive_sha256": "61ea5ef070d2ad4d6c7723f77b90a2388c3dcef261af89fb06ba3295f60f4fc4",
+        "seconds": 671.038,
+        "stdout_sha256": "7eec1ab1c52d299a9569f3d6a13f47c49fdfd84b490777cb044744f9e4db36f6",
+        "exit_code": 0,
+        "all_model_modules_from_extraction": true,
+        "network_connections_forbidden": true,
+        "radio_images_from_archive": 10,
+        "targets": [
+          "measure",
+          "astronomy",
+          "replay",
+          "extended_sources.native",
+          "extended_sources.transfer",
+          "extended_sources.replay",
+          "extended_sources.ordinary_passage.measure",
+          "extended_sources.ordinary_passage.ordinary_control",
+          "extended_sources.ordinary_passage.replay",
+          "extended_sources.disk_gravity.controls",
+          "extended_sources.disk_gravity.radio --cache observations/THINGS",
+          "extended_sources.disk_gravity.forecast --source leroy --resolution standard",
+          "extended_sources.disk_gravity.forecast --source leroy --resolution refined",
+          "extended_sources.disk_gravity.forecast --source radio --resolution standard",
+          "extended_sources.disk_gravity.forecast --source radio --resolution refined",
+          "extended_sources.ordinary_passage.common_geometry.acquire",
+          "extended_sources.ordinary_passage.common_geometry.passive",
+          "extended_sources.ordinary_passage.common_geometry.interventions",
+          "extended_sources.ordinary_passage.common_geometry.replay",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.measure",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.clockwork",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.forecast",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.replay",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.astronomy"
+        ]
+      },
+      "finite_columns_checked": 32,
+      "simultaneous_coverage": 0.99,
+      "modular_derivative_nats": [
+        0.040211650394960316,
+        0.04024008129426611
+      ],
+      "exact_positive_tag_excess": 0.099609375,
+      "current_calibration": {
+        "20_8": {
+          "probe_equivalents": [
+            [
+              0.025526323261853823,
+              0.026547991866936387
+            ],
+            [
+              0.0495456059470983,
+              0.05007814251616857
+            ]
+          ],
+          "ordinary_witness": [
+            1.497919850915812,
+            1.5928947251361638
+          ]
+        },
+        "80_8": {
+          "probe_equivalents": [
+            [
+              0.025540118642859516,
+              0.026561787373575268
+            ],
+            [
+              0.049529400960182345,
+              0.050061923614029044
+            ]
+          ],
+          "ordinary_witness": [
+            1.4959224717961692,
+            1.5908973398245874
+          ]
+        },
+        "20_7": {
+          "probe_equivalents": [
+            [
+              0.025630738376724777,
+              0.026796126249176475
+            ],
+            [
+              0.049501320727736824,
+              0.05010859254134078
+            ]
+          ],
+          "ordinary_witness": [
+            1.2972265759602926,
+            1.3922014461418724
+          ]
+        }
+      },
+      "remote_comparisons": 240,
+      "lensing_bins_exceeding_one_partner": {
+        "two_stat_plus_syst": 40,
+        "simultaneous_40_normal_95": 29
+      },
+      "scoped_mass_ceiling": 1.0498046875,
+      "modified_input_controls": {
+        "polarity_reversed": true,
+        "one_refusal_omitted": true,
+        "written_source_substituted_for_mobile_mass": true,
+        "written_clock_reversed": true,
+        "sparse_dense_interchanged": true,
+        "wrong_remote_forecast": true,
+        "wrong_kinetic_calibration": true,
+        "changed_primary_lensing_table": true
+      },
+      "standalone_analysis_sha256": "d1ae538634ad61d5cae49d63c4c33b4fb2acf3d477d7e3805b600e5a77d30108",
+      "lensing_sha256": "e4389a7ae7d77463c6ed5024959cc8a8a4f2e333fb9cd97d79044d15324d74d8",
+      "scope": "The regional readout predicts signed conditional inward motion in the finite model. Ordinary-equivalent strengths disagree, and a linear one-partner mass falls short in lensing. An ordinary-coupled proper stress and an independently successful astronomical population remain open."
+    },
+    "coincident_writing_and_ordinary_delivery": {
+      "numbered_result": "Dark-sector Proposition 4.24",
+      "complete_ensemble": true,
+      "source_entropy_nats": 0.04022602771657859,
+      "source_excess_11": 0.0498046875,
+      "simultaneous_coverage_lower": 0.99,
+      "native_regeneration": {
+        "fresh_extraction": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/oph-loaded-physics-c79iejey",
+        "archive_sha256": "10a8940671280a6a3067055605943cc26aa7c8803c335148c944c89565eb4d89",
+        "seconds": 478.25,
+        "stdout_sha256": "5e9b2769c783605b242b7f9d2791741a2cea1343edab7b11dcf80657bfbe901f",
+        "exit_code": 0,
+        "all_model_modules_from_extraction": true,
+        "network_connections_forbidden": true,
+        "radio_images_from_archive": 10,
+        "targets": [
+          "measure",
+          "astronomy",
+          "replay",
+          "extended_sources.native",
+          "extended_sources.transfer",
+          "extended_sources.replay",
+          "extended_sources.ordinary_passage.measure",
+          "extended_sources.ordinary_passage.ordinary_control",
+          "extended_sources.ordinary_passage.replay",
+          "extended_sources.disk_gravity.controls",
+          "extended_sources.disk_gravity.radio --cache observations/THINGS",
+          "extended_sources.disk_gravity.forecast --source leroy --resolution standard",
+          "extended_sources.disk_gravity.forecast --source leroy --resolution refined",
+          "extended_sources.disk_gravity.forecast --source radio --resolution standard",
+          "extended_sources.disk_gravity.forecast --source radio --resolution refined",
+          "extended_sources.ordinary_passage.common_geometry.acquire",
+          "extended_sources.ordinary_passage.common_geometry.passive",
+          "extended_sources.ordinary_passage.common_geometry.interventions",
+          "extended_sources.ordinary_passage.common_geometry.replay",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.measure",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.clockwork",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.forecast",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.replay",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.astronomy",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.loaded_endpoint.measure",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.loaded_endpoint.positions",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.loaded_endpoint.replay",
+          "extended_sources.ordinary_passage.common_geometry.clock_and_range.loaded_endpoint.direct"
+        ]
+      },
+      "direct_full_board": {
+        "verified": 96,
+        "largest_operator_dimension": 229440,
+        "maximum_absolute_difference": 1.3193781364523316e-06,
+        "complete_board_ports": 240,
+        "truncated_paths": false
+      },
+      "adversarial_controls": {
+        "interferometer_sign": "rejected",
+        "unmatched_ordinary_direction": "rejected",
+        "impossible_material_recovery": "rejected",
+        "stopped_insertion_spectrum": "rejected",
+        "unseen_second_stock": "rejected",
+        "independent_delivery_for_linked": "rejected",
+        "localized_signs_exchanged": "rejected",
+        "modified_lens_table": "rejected"
+      },
+      "active_boards": {
+        "20_8": {
+          "calorimetric_equivalent": 0.0234375,
+          "outside_phase_equivalent": 2.1083984375,
+          "ordinary_inventory_limits": {
+            "upper_mean_deviant_ports_sparse_dense": [
+              0.5000003787528086,
+              0.5000003488649652
+            ],
+            "current_ceiling_from_enrolled_ordinary_inventory": 0.7500005457133303,
+            "whole_active_source_work": [
+              1.195160451954001,
+              1.1954443778189958
+            ],
+            "current_ceiling_for_an_ordinary_addition_of_that_work": 0.1054803862781467,
+            "measured_charge_even_current_slope_lower": {
+              "outside": 1.5366847206160061,
+              "shared": 1.5369082886854937
+            }
+          },
+          "outside_localized_source_change": {
+            "-1": [
+              -2.6128311928816843e-05,
+              -1.7422292957105596e-05
+            ],
+            "1": [
+              0.00016683458525313457,
+              0.00017603730606673905
+            ]
+          }
+        },
+        "80_8": {
+          "calorimetric_equivalent": 0.0234375,
+          "outside_phase_equivalent": 2.1083984375,
+          "ordinary_inventory_limits": {
+            "upper_mean_deviant_ports_sparse_dense": [
+              0.5000003895256451,
+              0.5000003739720777
+            ],
+            "current_ceiling_from_enrolled_ordinary_inventory": 0.7500005726232921,
+            "whole_active_source_work": [
+              1.19517035466384,
+              1.1954615728614655
+            ],
+            "current_ceiling_for_an_ordinary_addition_of_that_work": 0.10548190348777636,
+            "measured_charge_even_current_slope_lower": {
+              "outside": 1.5366262759334974,
+              "shared": 1.5365875530924435
+            }
+          },
+          "outside_localized_source_change": {
+            "-1": [
+              -2.61214288067783e-05,
+              -1.741540917153024e-05
+            ],
+            "1": [
+              0.00016685943053025557,
+              0.00017606215677383471
+            ]
+          }
+        },
+        "20_7": {
+          "calorimetric_equivalent": 0.0232421875,
+          "outside_phase_equivalent": 1.8427734375,
+          "ordinary_inventory_limits": {
+            "upper_mean_deviant_ports_sparse_dense": [
+              0.5000003189229928,
+              0.5000003453922871
+            ],
+            "current_ceiling_from_enrolled_ordinary_inventory": 0.7500004982364599,
+            "whole_active_source_work": [
+              1.0457755525518242,
+              1.0460250620569904
+            ],
+            "current_ceiling_for_an_ordinary_addition_of_that_work": 0.10460250620569904,
+            "measured_charge_even_current_slope_lower": {
+              "outside": 1.3375158424075204,
+              "shared": 1.3372860530844386
+            }
+          },
+          "outside_localized_source_change": {
+            "-1": [
+              -1.1970863153090918e-05,
+              -2.952031269306884e-06
+            ],
+            "1": [
+              0.000159533875035225,
+              0.00016895720480611707
+            ]
+          }
+        }
+      },
+      "lensing": {
+        "one_partner_total_ceiling": 3.1083984375,
+        "arbitrary_fair_cadence_total_ceiling": 11.583333333333334,
+        "arbitrary_fair_work_total_ceiling": 1.1176470588235294,
+        "additive_population_current_to_work_mass_ratio": 89.95833333333333,
+        "cases": {
+          "two_stat_plus_syst": {
+            "compared_bins": 40,
+            "above_ceiling": 29,
+            "minimum_total_at_291_kpc": [
+              7.344165816865294,
+              7.1045595869137435,
+              9.042715006553534,
+              6.398656320285846
+            ],
+            "required_coincidence_excess_at_291_kpc": [
+              0.14986218465036127,
+              0.14420219496646638,
+              0.1899853938555953,
+              0.12752731465242154
+            ],
+            "above_arbitrary_fair_cadence": [
+              [
+                395.66,
+                2
+              ],
+              [
+                395.66,
+                3
+              ],
+              [
+                537.85,
+                1
+              ],
+              [
+                537.85,
+                3
+              ],
+              [
+                731.13,
+                1
+              ],
+              [
+                731.13,
+                2
+              ],
+              [
+                731.13,
+                3
+              ],
+              [
+                731.13,
+                4
+              ],
+              [
+                993.86,
+                3
+              ],
+              [
+                993.86,
+                4
+              ]
+            ],
+            "above_arbitrary_fair_work_ceiling": 39
+          },
+          "simultaneous_40_normal_95": {
+            "compared_bins": 40,
+            "above_ceiling": 18,
+            "minimum_total_at_291_kpc": [
+              0.6725750717482187,
+              2.947758231164197,
+              7.245899384373945,
+              5.712133023362598
+            ],
+            "required_coincidence_excess_at_291_kpc": [
+              0.0,
+              0.046010036956634574,
+              0.147540930339542,
+              0.11131022889832907
+            ],
+            "above_arbitrary_fair_cadence": [
+              [
+                537.85,
+                3
+              ],
+              [
+                731.13,
+                3
+              ],
+              [
+                993.86,
+                3
+              ],
+              [
+                993.86,
+                4
+              ]
+            ],
+            "above_arbitrary_fair_work_ceiling": 29
+          }
+        },
+        "table_sha256": "2d2f446b70fbc74d8fa6fe66b51f69ac7615dcec1214a4f75bb62f900c947c71",
+        "reference": "https://doi.org/10.3847/2041-8213/ad54b0"
+      },
+      "observational_assumptions": "One positive spherical enclosed partner, linear transfer, twice the bin upper baryonic mass, and the registered 1001/999 optical allowance. The four simultaneous perfect-correlation exclusions are above 500 kpc, where isolation is an additional environmental assumption. At 291.07 kpc all four bins exceed the measured-cadence ceiling at the individual two-error threshold.",
+      "model_assumptions": "Two marginally fair native publications, conditional transport of balanced stock to the recording contact, sharp launch arms and fixed material readout. The calibrated Ramsey register and routing are supplied. An arbitrary redistribution of enrolled material on blank memories cannot reproduce the measured even current. Independently calibrated localized releases distinguish the probe responses. A proper stress, common perceived geometry and an independently successful galactic population are unproved.",
+      "receipt_sha256": "78eed3d55308d6a15a9873d5f37b10e762615bd7ac0722abe6e021f46e1803c1",
+      "phase_bank_sha256": "e0c57a4727c5e43cae68c1ffee6a0ae6a54410a066de249b4744d5a3f9ad19e4",
+      "localized_bank_sha256": "c6795839f18610e733830ef28fe6407fdcc406c159a84e5e10ad2da4badb2343",
+      "independent_original_lensing_table": {
+        "url": "https://content.cld.iop.org/journals/2041-8205/969/1/L3/revision1/apjlad54b0t1_mrt.txt",
+        "original_bytes": 10463,
+        "sha256": "2d2f446b70fbc74d8fa6fe66b51f69ac7615dcec1214a4f75bb62f900c947c71",
+        "independent_reader": "Whitespace columns, nominal solar gravitational parameter in Mpc (km/s)^2, all 40 combined bins",
+        "comparisons": {
+          "two_stat_plus_syst": {
+            "measured_partner_failures": 29,
+            "perfect_correlation_failures": [
+              [
+                395.66,
+                2
+              ],
+              [
+                395.66,
+                3
+              ],
+              [
+                537.85,
+                1
+              ],
+              [
+                537.85,
+                3
+              ],
+              [
+                731.13,
+                1
+              ],
+              [
+                731.13,
+                2
+              ],
+              [
+                731.13,
+                3
+              ],
+              [
+                731.13,
+                4
+              ],
+              [
+                993.86,
+                3
+              ],
+              [
+                993.86,
+                4
+              ]
+            ],
+            "at_291": [
+              7.344165816803346,
+              7.104559586853815,
+              9.042715006477257,
+              6.398656320231872
+            ]
+          },
+          "simultaneous_40_normal_95": {
+            "measured_partner_failures": 18,
+            "perfect_correlation_failures": [
+              [
+                537.85,
+                3
+              ],
+              [
+                731.13,
+                3
+              ],
+              [
+                993.86,
+                3
+              ],
+              [
+                993.86,
+                4
+              ]
+            ],
+            "at_291": [
+              0.6725750717425455,
+              2.9477582311393324,
+              7.245899384312826,
+              5.712133023314415
+            ]
+          }
+        }
+      }
+    }
+  },
+  "paper_build": {
+    "environment": {
+      "TZ": "UTC",
+      "SOURCE_DATE_EPOCH": "1795737600"
+    },
+    "engine": "tectonic -X compile",
+    "pdfs": [
+      {
+        "file": "reverse-engineering-reality/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
+        "sha256": "d65f195b0cc5c38a92c27be9819821c4918c4987fc0bbf01324ead708ca2e542",
+        "size_bytes": 992982,
+        "pages": 173
+      },
+      {
+        "file": "reverse-engineering-reality/cosmology/oph_dark_matter_paper.pdf",
+        "sha256": "78c7ddf3ccdfc1dad84bb87113351a4f111f41cad5eb7280820e43abc695277c",
+        "size_bytes": 1207538,
+        "pages": 146
+      },
+      {
+        "file": "reverse-engineering-reality/flagship/from_observer_consensus_to_standard_physics.pdf",
+        "sha256": "8502a2d08814b517ef01d5f7fe9cb23d09c2301a9ccedb0bdc9014733a5d26fb",
+        "size_bytes": 780837,
+        "pages": 58
+      },
+      {
+        "file": "reverse-engineering-reality/paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
+        "sha256": "d51d06cec40f2e846b9a67feb0e3cb3ca3af187f582bc0f8b171527f12df7bcf",
+        "size_bytes": 327860,
+        "pages": 51
+      }
+    ],
+    "visual_verification": {
+      "rendering": "Poppler PNG",
+      "dark_sector": [
+        22,
+        23
+      ],
+      "einstein": [
+        14
+      ],
+      "flagship": [
+        37
+      ],
+      "particle_catalogue": [
+        45,
+        46,
+        47
+      ],
+      "build_warning_check": "Two deterministic builds with no compiler warnings for each gravity manuscript. Poppler renders reviewed for the material comparison and its Proposition 4.24 statement, proof and observational limits."
+    },
+    "byte_identical_rebuilds_this_revision": [
+      "dark",
+      "einstein",
+      "flagship"
+    ],
+    "markdown_theorem_number_verification": {
+      "einstein": {
+        "headings": 38,
+        "references": 35
+      },
+      "dark": {
+        "headings": 45,
+        "references": 35
+      },
+      "flagship": {
+        "headings": 28,
+        "references": 27
+      },
+      "zoo": {
+        "headings": 5,
+        "references": 3
+      }
+    }
+  },
+  "publications": {
+    "action": "local preparation only",
+    "upstream_filing": false
+  },
+  "supplementary_proof_check": {
+    "module": "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/UniformWork.lean",
+    "four_declarations_checked": true,
+    "reported_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_source_sha256": "a4f9d33bc7719c128f61195687b56de2937bfe5ed243d363ba8ad60ae7eef878",
+    "radial_material_work": {
+      "module": "code/matched_einstein_limit/native_overlap_stress/physical_attachment/regional_work/RegionalWork.lean",
+      "declarations": [
+        "layer_cake",
+        "nonnegative_step",
+        "diamond_decreases",
+        "separated_contrast"
+      ],
+      "sha256": "403628d074c0a2daec51c4f4abb2c5777e0fd7317f04b1855f22291a615935d1"
+    }
+  },
+  "official_row_19_check": {
+    "previous_packet_revision": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+    "source_revision": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+    "simplest_test_line": 121,
+    "m10_cell_line": 454,
+    "cell_verbatim_unchanged": true,
+    "open_m10_threads": [],
+    "source_table_sha256": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f"
+  }
+}

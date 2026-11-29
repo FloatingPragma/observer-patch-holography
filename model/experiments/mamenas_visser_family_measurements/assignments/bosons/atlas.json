@@ -1,0 +1,66 @@
+{
+  "photon": {
+    "observable": "The local circular tags and the charged-loop comparison are the closest candidates for polarization and field curvature. Two adjacent supplied loop readings give +0.35989 and −0.35989 rad in lab A, +0.35988 and −0.36007 in lab B.",
+    "premise": "After a native seam sweep, independent endpoint populations on all 30 edges tested a scalar potential. All 20 face curls were below 0.000189 in magnitude, with simultaneous allowance 0.001352. An oriented link was added for the positive control.",
+    "consequence": "On this cell a scalar endpoint difference has exactly zero magnetic face flux. The supplied link gives a divergence-free response CᵀF to the quadratic face action, 0.72 on the pulsed seam within counting error.",
+    "scope": "Native endpoint populations. A separate supplied periodic transverse field propagates both helicities and bounds each rest gap below 0.000108 rad/tick (below 0.02094 GeV on its Z scale). Adding a mass term at the same bookings gives a rest gap above 0.16717 rad/tick.",
+    "remaining": "At the same charged source and receiver, measure an independently sourced transverse response obeying the time-dependent Maxwell update at several momenta and its quantum transfer.",
+    "theorems": [
+      "Lean/Screen/LocalFaceMaxwellAction.lean",
+      "Lean/Screen/TemporalMaxwellEvolution.lean",
+      "Lean/Screen/SeamCurrentFreePhotonLift.lean",
+      "Lean/Screen/NeutralCurrentDictionary.lean"
+    ]
+  },
+  "gluon": {
+    "observable": "Observers resolve g1 through g8 as eight traceless color analyzers. Two ordered first-triplet currents at a single relay preserve the three directions g2/g5/g7 and the five g1/g3/g4/g6/g8 as separate subspaces.",
+    "premise": "Tomography bounds the amplitude crossing the 3+5 split below 0.01392 for each direction in two labs. A supplied complex pair with the same individual spectra crosses that split by at least 0.2429 for every direction.",
+    "consequence": "The native rotations realize the restricted real action on these eight probes. The faithful twelve-current Lie-type theorem specifies an internal SU(3) factor only under its complete response and inner transport premises.",
+    "scope": "Native local triplet rotations, prepared color analyzers and external complex plates. On the separate supplied color-spectator field all eight propagating components have held rest gaps below 0.000108 rad/tick (0.02094 GeV on its Z scale).",
+    "remaining": "Measure a native local current bridging the 3+5 sectors and carry its non-Abelian vertex into a color-singlet production or scattering record.",
+    "theorems": [
+      "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
+      "Lean/Screen/LocalGaugeJetAction.lean",
+      "Lean/Screen/GaugeSectorBracketCompletion.lean",
+      "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
+    ]
+  },
+  "W": {
+    "observable": "The opposed internal transition tags are the current W⁺ and W⁻ candidates. Complete relay tomography distinguishes their native triplet rotations from a weak doublet with a spectator even when the individual gate spectra agree.",
+    "premise": "For any pure spectator in the addressed triplet, two native rotations cause at least 0.593% mean leakage in both labs. The supplied doublet-plus-singlet leaves its spectator in place on every trial.",
+    "consequence": "These particular native relay currents have no invariant complex line. The charged-current dictionary forces opposite unit charge steps and strength gW/√2 on its marked doublet partner slots once their action is measured.",
+    "scope": "Fixed-address, first-sector current test at native Qₚ=0. A spin-one internal triplet remains possible as an adjoint. Its coupling to weak matter and its spacetime spin remain open.",
+    "remaining": "Show opposite unit charge changes on actual tagged matter partners, a null singlet channel, and the same charged propagating pole in the conjugate processes.",
+    "theorems": [
+      "Lean/Screen/ChargedCurrentDictionary.lean",
+      "Lean/Screen/ElectroweakBreakingComposition.lean",
+      "Lean/Screen/ElectroweakPoleScaleQuotient.lean",
+      "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex"
+    ]
+  },
+  "Z": {
+    "observable": "The axial versus transverse neutral tag is the nearest Z locator. The previously calibrated asymmetric endpoint comparison gives 80.23064 GeV for W when the physical Z is used as input.",
+    "premise": "The same first-triplet relay reads native common-fixed-line singular values 0.22765 and 0.22717. Separate isospectral doublet controls give 0.00010 and 0.00015. The normalized neutral current has yet to be read on these sources.",
+    "consequence": "A local neutral tag or a rest-frequency ratio can coexist with a different matter representation. On the committed electroweak bundle the neutral coupling is gZ(T3−Q sin²θW), including a nonzero weak neutral current on its neutral lepton slot.",
+    "scope": "Native local representation and earlier endpoint comparison. Gauge mass form, relative endpoint weights and Z-to-GeV anchor enter the mass comparison as inputs.",
+    "remaining": "Show diagonal responses on a neutral weak partner and a charged comparison with a common calibrated photon-null direction, and attach the same neutral pole to those currents.",
+    "theorems": [
+      "Lean/Screen/NeutralCurrentDictionary.lean",
+      "Lean/Screen/ElectroweakBreakingComposition.lean",
+      "Lean/Screen/ElectroweakPoleScaleQuotient.lean"
+    ]
+  },
+  "H": {
+    "observable": "The native seam mismatch is a measured scalar. The propagated order +1 scalar in the separate protected clocked field has rest gaps 3.14308 and 3.14491 per chart time in the two labs.",
+    "premise": "The native first-triplet relay excludes a doublet plus inert spectator for its two tested transformations. The clocked scalar's gap and its private winding were measured on the supplied periodic field.",
+    "consequence": "The tested triplet cannot supply that fundamental Higgs-doublet embedding on its own. The electroweak theorem produces a single radial scalar and a neutral gauge null direction once the specified doublet, minimum and couplings are attached.",
+    "scope": "Native mismatch and relay representation. The scalar propagation word and private dimension come from Interval Echo. Setting order +1 to 125.13 GeV is a calibration.",
+    "remaining": "Measure one radial excitation changing the calibrated charged and neutral current responses at the same vacuum, with an independent scalar coupling or decay readout.",
+    "theorems": [
+      "Lean/Screen/ElectroweakBreakingComposition.lean",
+      "Lean/Screen/ChargedCurrentDictionary.lean",
+      "Lean/Screen/NeutralCurrentDictionary.lean",
+      "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
+    ]
+  }
+}

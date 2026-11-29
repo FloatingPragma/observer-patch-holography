@@ -1,0 +1,33 @@
+{
+  "row": "OW-05",
+  "title": "Stationary orbital current and a separate fourth-port polarimeter",
+  "law": "Mamenas–Visser",
+  "public_m10_ow05": "untested on Interval Echo",
+  "local_grade": "open",
+  "filing": "HOLD",
+  "execution": "Simulated full sharp sign instrument and exact finite word probabilities; complete synthetic multinomial acquisitions. No prospective held seeds.",
+  "preparation": "Level-13 tag-1 donor and equal conjugate orientation mixture, one orbital donor, four same-sector ports, and fixed pure self-comparison standards.",
+  "conclusions": {
+    "single_port_povm": "exact blindness to opposite orbital launch hands on every posted sign word of this family",
+    "joint_distinguishability_squared": [
+      "1",
+      "2/3",
+      "1/6",
+      "0"
+    ],
+    "fixed_verifier_conditional_spin_contrast": 0.0047603136,
+    "fixed_verifier_joint_signed_contrast": 0,
+    "fixed_verifier_acceptance_contrast": "1/3",
+    "stationary_source": "bound on cumulative squared pre-contact currents on any predetermined tape",
+    "dipole_field": "open",
+    "g_factor": "open",
+    "larmor": "open"
+  },
+  "scope": "The survival and count ratios use a supplied joint verifier; the polarimeter alone reads no signed field from this orbital bit.",
+  "replay": [
+    "python3 -I -B headline.py",
+    "python -m model.candidate_laws.mamenas_visser.openwave.row_05.stationary_current.measure",
+    "python -m model.candidate_laws.mamenas_visser.openwave.row_05.stationary_current.crossed"
+  ],
+  "cell_word_count": 64
+}

@@ -1,0 +1,65 @@
+{
+  "row": 26,
+  "kind": "known-result local reproduction; no public G1 registration or award",
+  "science_source": "70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555",
+  "public_rer_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "openwave_head": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "submitted": false,
+  "working_directory": "row_26/submission",
+  "command": "python3 -I -B headline.py",
+  "environment": {
+    "python": "3.13.7",
+    "implementation": "CPython",
+    "os": "Darwin",
+    "release": "24.3.0",
+    "machine": "arm64",
+    "dependencies": "Python standard library",
+    "network": "none"
+  },
+  "measured_wall_seconds": 0.02505,
+  "exit_status": 0,
+  "isolated_copy_files": [
+    "headline.py",
+    "inputs.json"
+  ],
+  "input_bytes": 5259,
+  "input_sha256": "d9f8d70a79cc2e8a59ba55eb4f8da53dc00a4ec7ba9164869fe693677fb092f6",
+  "checker_sha256": "1b5bbc18b42d25d7d911bb364abed589e2c59fd1d4508b4d17dd35a33ba960f4",
+  "extraction_sha256": "60173901c964709b06953f9212e340bddf99e93cbd948eab16c2c84a44143d3e",
+  "corrupted_copy_exit": 1,
+  "results": {
+    "address_order": [
+      1,
+      6,
+      8
+    ],
+    "draw_determinant": -0.05710818819017183,
+    "draws_per_spectral_bank": 35184372088832,
+    "ideal_determinant": -0.057158153453327906,
+    "ideal_matrix": [
+      [
+        0.18633899812498247,
+        0.03250587840335673,
+        0.2558427881104495
+      ],
+      [
+        3.1608619654628054,
+        0.3613396971164485,
+        4.273046882859053
+      ],
+      [
+        3.1608619654628054,
+        -4.230243499159537,
+        4.273046882859053
+      ]
+    ],
+    "joint_99": [
+      -0.06450189975154812,
+      -0.04971460045763044
+    ],
+    "no_commutator_determinant": 2.183959819903812e-59,
+    "planted_residual": -8.881784197001252e-16,
+    "row": 26,
+    "seed": 202611297729
+  }
+}

@@ -849,6 +849,25 @@
                 "model/candidate_laws/scalar_channel/OBLIGATIONS.json",
                 "model/candidate_laws/scalar_channel/gauge_capacity.py"
               ]
+            },
+            "n4_register": {
+              "status": "counterexample",
+              "note": "On the registered Qₚ = 0 seam instrument the two material readers certify six current directions and the real triplet algebra bounds the rank above by six. The gauge paper’s separate Qₚ gives eleven ordinary responses; its central direction requires a coherent bypass.",
+              "evidence": [
+                "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md",
+                "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/tangent.json",
+                "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/reference.json",
+                "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean"
+              ],
+              "demonstrated_measurement": {
+                "label": "Two readers resolve six native current directions",
+                "source": "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md",
+                "kind": "record",
+                "observer": "Two independently sampled sharp-triplet laboratories",
+                "instrument": "Linear and circular polarizers on thirty weakly booked seams and on independent zero-service specimens",
+                "clock": "One public seam service at the independently measured weak contrast",
+                "outcomes": "Both response matrices resolve six directions; the registered triplet representation supplies the matching upper bound."
+              }
             }
           }
         },

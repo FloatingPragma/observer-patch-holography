@@ -1,0 +1,1130 @@
+{
+  "candidate": "Mamenas\u2013Visser Q=0, retained comparison outputs",
+  "source": {
+    "charged_tag": 1,
+    "source_stops": [
+      163,
+      131
+    ],
+    "survival": 0.9999978350292427,
+    "donation_probability_if_admitted": 0.5,
+    "four_port_path": [
+      1,
+      7,
+      10,
+      11
+    ]
+  },
+  "model_probabilities": {
+    "domain_dimension": 4,
+    "boundary_gram_diagonal": [
+      21,
+      20,
+      20,
+      20
+    ],
+    "minimum_nonzero_constraint_singular_value": 0.670041689643,
+    "native_verified_domain_then_plus_and_adjacent_spin_two": [
+      0.238095238095,
+      0.166666666667,
+      0.166666666667,
+      0.166666666667
+    ],
+    "by_ordered_bond_pair": [
+      [
+        0.238095238095,
+        0.166666666667,
+        0.166666666667,
+        0.166666666667
+      ],
+      [
+        0.238095238095,
+        0.166666666667,
+        0.166666666667,
+        0.166666666667
+      ],
+      [
+        0.238095238095,
+        0.166666666667,
+        0.166666666667,
+        0.166666666667
+      ],
+      [
+        0.238095238095,
+        0.166666666667,
+        0.166666666667,
+        0.166666666667
+      ]
+    ],
+    "angular_filter_control": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "charged_initial_domain_probability": 0.05,
+    "charged_six_offer_domain_probability": 0.050844968963,
+    "number_of_reachable_six_contact_words": 81,
+    "highest_conditional_final_probability": 0.255401608466
+  },
+  "words": {
+    "bond_order": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      0
+    ],
+    "decision": "P crossed plus, H crossed minus on both self minuses, T crossed minus and at least one self plus",
+    "conditional_prefix_AAplus_BBplus_ABplus": {
+      "": [
+        1.0,
+        1.0,
+        0.5
+      ],
+      "P": [
+        0.75,
+        1.0,
+        0.75
+      ],
+      "PP": [
+        0.861111111111,
+        1.0,
+        0.916666666667
+      ],
+      "PPP": [
+        0.956611570248,
+        0.956611570248,
+        1.0
+      ],
+      "PPPP": [
+        0.851239669421,
+        0.956611570248,
+        0.977272727273
+      ],
+      "PPPPP": [
+        0.809626825311,
+        0.906300703083,
+        0.854651162791
+      ],
+      "PPPPH": [
+        1.0,
+        0.75,
+        0.75
+      ],
+      "PPPPT": [
+        1.0,
+        0.75,
+        0.73650281848
+      ],
+      "PPT": [
+        0.75,
+        0.75,
+        0.0
+      ],
+      "PPTH": [
+        1.0,
+        0.75,
+        0.73650281848
+      ],
+      "PPTHP": [
+        1.0,
+        0.85744509513,
+        0.910557986029
+      ],
+      "PPTHT": [
+        1.0,
+        0.737850143247,
+        0.736944955634
+      ],
+      "PPTT": [
+        1.0,
+        0.75,
+        0.708684185185
+      ],
+      "PPTTP": [
+        1.0,
+        0.848736603895,
+        0.897233555897
+      ],
+      "PPTTT": [
+        1.0,
+        0.719572363776,
+        0.738416801007
+      ],
+      "PT": [
+        0.75,
+        1.0,
+        0.73650281848
+      ],
+      "PTP": [
+        0.85744509513,
+        0.85744509513,
+        1.0
+      ],
+      "PTPP": [
+        0.775778866878,
+        0.85744509513,
+        0.25
+      ],
+      "PTPPP": [
+        1.0,
+        0.85744509513,
+        0.910557986029
+      ],
+      "PTPPH": [
+        1.0,
+        0.748444842856,
+        0.743891319363
+      ],
+      "PTPPT": [
+        1.0,
+        0.748444842856,
+        0.720160633147
+      ],
+      "PTT": [
+        0.737850143247,
+        0.737850143247,
+        0.0
+      ],
+      "PTTH": [
+        0.951400572987,
+        0.737850143247,
+        0.69936581649
+      ],
+      "PTTHP": [
+        1.0,
+        0.853468372728,
+        0.890780300007
+      ],
+      "PTTHH": [
+        1.0,
+        0.734806675587,
+        0.730036934168
+      ],
+      "PTTHT": [
+        1.0,
+        0.734806675587,
+        0.720017732848
+      ],
+      "PTTT": [
+        0.951400572987,
+        0.737850143247,
+        0.719719446107
+      ],
+      "PTTTP": [
+        1.0,
+        0.839374182117,
+        0.861463313414
+      ],
+      "PTTTH": [
+        1.0,
+        0.730844804375,
+        0.745785451312
+      ],
+      "PTTTT": [
+        1.0,
+        0.730844804375,
+        0.728654806761
+      ],
+      "T": [
+        0.75,
+        1.0,
+        0.73650281848
+      ],
+      "TP": [
+        0.85744509513,
+        1.0,
+        0.910557986029
+      ],
+      "TPP": [
+        0.95495550724,
+        0.95495550724,
+        1.0
+      ],
+      "TPPP": [
+        0.84736130932,
+        0.95495550724,
+        0.975443075745
+      ],
+      "TPPPP": [
+        0.806291571382,
+        0.903118291752,
+        0.296481638305
+      ],
+      "TPPPH": [
+        0.951400572987,
+        0.737850143247,
+        0.698776751834
+      ],
+      "TPPPT": [
+        0.951400572987,
+        0.737850143247,
+        0.69936581649
+      ],
+      "TPT": [
+        0.737850143247,
+        0.737850143247,
+        0.0
+      ],
+      "TPTH": [
+        1.0,
+        0.737850143247,
+        0.737144945656
+      ],
+      "TPTHP": [
+        0.951501499452,
+        0.855777105739,
+        0.84842713561
+      ],
+      "TPTHT": [
+        0.951290976392,
+        0.728567767265,
+        0.741120143408
+      ],
+      "TPTT": [
+        1.0,
+        0.737850143247,
+        0.70937079712
+      ],
+      "TPTTP": [
+        0.951659468579,
+        0.845966556772,
+        0.870531766765
+      ],
+      "TPTTT": [
+        0.952152836188,
+        0.713917734264,
+        0.738293854003
+      ],
+      "TT": [
+        0.737850143247,
+        1.0,
+        0.736133947093
+      ],
+      "TTP": [
+        0.855484826984,
+        0.855484826984,
+        1.0
+      ],
+      "TTPP": [
+        0.755118880404,
+        0.855484826984,
+        0.25
+      ],
+      "TTPPP": [
+        0.951368193321,
+        0.855484826984,
+        0.858774856091
+      ],
+      "TTPPH": [
+        0.951368193321,
+        0.736545409989,
+        0.710594586015
+      ],
+      "TTPPT": [
+        0.951368193321,
+        0.736545409989,
+        0.728577067894
+      ],
+      "TTT": [
+        0.727824151874,
+        0.727824151874,
+        0.0
+      ],
+      "TTTH": [
+        0.945501258816,
+        0.727824151874,
+        0.696858506175
+      ],
+      "TTTHP": [
+        0.951352465088,
+        0.849129751587,
+        0.839351692683
+      ],
+      "TTTHH": [
+        0.954191999618,
+        0.724691996681,
+        0.727985429501
+      ],
+      "TTTHT": [
+        0.954191999618,
+        0.724691996681,
+        0.739174364811
+      ],
+      "TTTT": [
+        0.945501258816,
+        0.727824151874,
+        0.718385945489
+      ],
+      "TTTTP": [
+        0.9515623076,
+        0.831728421929,
+        0.812188808346
+      ],
+      "TTTTH": [
+        0.952695258252,
+        0.721285912186,
+        0.712360152093
+      ],
+      "TTTTT": [
+        0.952695258252,
+        0.721285912186,
+        0.695868041021
+      ]
+    },
+    "leaves_mass_and_verified_probability": {
+      "PPPPPP": [
+        0.287109375,
+        0.000680272109
+      ],
+      "PPPPPH": [
+        0.000870987921,
+        0.1
+      ],
+      "PPPPPT": [
+        0.047957137079,
+        0.1
+      ],
+      "PPPPHP": [
+        3.7819202e-05,
+        0.033333333333
+      ],
+      "PPPPHT": [
+        1.2606401e-05,
+        0.1
+      ],
+      "PPPPTP": [
+        0.005716789671,
+        0.032111597206
+      ],
+      "PPPPTT": [
+        0.002045284726,
+        0.106194457152
+      ],
+      "PPTHPP": [
+        0.001309821334,
+        0.081360768936
+      ],
+      "PPTHPT": [
+        0.000128660733,
+        0.101356577834
+      ],
+      "PPTHTP": [
+        0.000379263513,
+        0.035268038835
+      ],
+      "PPTHTT": [
+        0.000135379419,
+        0.102327584615
+      ],
+      "PPTTPP": [
+        0.018628571235,
+        0.0803414372
+      ],
+      "PPTTPT": [
+        0.002133660753,
+        0.118929001826
+      ],
+      "PPTTTP": [
+        0.006302123791,
+        0.04089702309
+      ],
+      "PPTTTT": [
+        0.002232519221,
+        0.107136329402
+      ],
+      "PTPPPP": [
+        0.020957141347,
+        0.081360768936
+      ],
+      "PTPPPT": [
+        0.002058571731,
+        0.112174404856
+      ],
+      "PTPPHP": [
+        0.001641775944,
+        0.033196470137
+      ],
+      "PTPPHT": [
+        0.000565234544,
+        0.095254589814
+      ],
+      "PTPPTP": [
+        0.048135629436,
+        0.030951272477
+      ],
+      "PTPPTT": [
+        0.018704499308,
+        0.102759359591
+      ],
+      "PTTHPP": [
+        0.001410133537,
+        0.079184328043
+      ],
+      "PTTHPT": [
+        0.000172898258,
+        0.173745191152
+      ],
+      "PTTHHP": [
+        6.329206e-06,
+        0.038738389075
+      ],
+      "PTTHHT": [
+        2.3405e-06,
+        0.142240799159
+      ],
+      "PTTHTP": [
+        0.000483724612,
+        0.037352518086
+      ],
+      "PTTHTT": [
+        0.00018809858,
+        0.145911045151
+      ],
+      "PTTTPP": [
+        0.019018011236,
+        0.076243509589
+      ],
+      "PTTTPT": [
+        0.003058391717,
+        0.17461939322
+      ],
+      "PTTTHP": [
+        8.1686958e-05,
+        0.043148164204
+      ],
+      "PTTTHT": [
+        2.7844487e-05,
+        0.107741943977
+      ],
+      "PTTTTP": [
+        0.006184595096,
+        0.040598043235
+      ],
+      "PTTTTT": [
+        0.002303093503,
+        0.103634633793
+      ],
+      "TPPPPP": [
+        0.096973206734,
+        0.001905349252
+      ],
+      "TPPPPH": [
+        0.004318368489,
+        0.097892043918
+      ],
+      "TPPPPT": [
+        0.225788399404,
+        0.09729928564
+      ],
+      "TPPPHP": [
+        3.956132e-05,
+        0.032111597206
+      ],
+      "TPPPHH": [
+        2.17271e-07,
+        0.142512694885
+      ],
+      "TPPPHT": [
+        1.6836515e-05,
+        0.138255461301
+      ],
+      "TPPPTP": [
+        0.005719184127,
+        0.030720969528
+      ],
+      "TPPPTH": [
+        3.1321951e-05,
+        0.138836072644
+      ],
+      "TPPPTT": [
+        0.002427165738,
+        0.138429986177
+      ],
+      "TPTHPP": [
+        0.001415639523,
+        0.078031147192
+      ],
+      "TPTHPH": [
+        1.768977e-06,
+        0.153509334092
+      ],
+      "TPTHPT": [
+        0.000251137288,
+        0.132798799504
+      ],
+      "TPTHTP": [
+        0.000440950852,
+        0.042985285417
+      ],
+      "TPTHTH": [
+        2.036436e-06,
+        0.121108581999
+      ],
+      "TPTHTT": [
+        0.000151991618,
+        0.104668361538
+      ],
+      "TPTTPP": [
+        0.018941876683,
+        0.079513260987
+      ],
+      "TPTTPH": [
+        2.0976259e-05,
+        0.190249805292
+      ],
+      "TPTTPT": [
+        0.002796119454,
+        0.193862209432
+      ],
+      "TPTTTP": [
+        0.006581631749,
+        0.045578131145
+      ],
+      "TPTTTH": [
+        3.1934887e-05,
+        0.161209731064
+      ],
+      "TPTTTT": [
+        0.002301083965,
+        0.131593694371
+      ],
+      "TTPPPP": [
+        0.020821986154,
+        0.0756921081
+      ],
+      "TTPPPH": [
+        2.4065158e-05,
+        0.147632760083
+      ],
+      "TTPPPT": [
+        0.003400101223,
+        0.136987841117
+      ],
+      "TTPPHP": [
+        0.001829172786,
+        0.033622974865
+      ],
+      "TTPPHH": [
+        9.544774e-06,
+        0.127101502859
+      ],
+      "TTPPHT": [
+        0.000735426434,
+        0.131635175769
+      ],
+      "TTPPTP": [
+        0.051120109881,
+        0.032864867163
+      ],
+      "TTPPTH": [
+        0.000243999531,
+        0.109751813676
+      ],
+      "TTPPTT": [
+        0.018800204198,
+        0.102029987452
+      ],
+      "TTTHPP": [
+        0.001506320009,
+        0.075373819081
+      ],
+      "TTTHPH": [
+        2.115991e-06,
+        0.236241169004
+      ],
+      "TTTHPT": [
+        0.000286187186,
+        0.255401608466
+      ],
+      "TTTHHP": [
+        8.430101e-06,
+        0.036133362396
+      ],
+      "TTTHHH": [
+        3.9725e-08,
+        0.146225301949
+      ],
+      "TTTHHT": [
+        3.110215e-06,
+        0.115929147775
+      ],
+      "TTTHTP": [
+        0.000568500305,
+        0.038203146092
+      ],
+      "TTTHTH": [
+        2.529847e-06,
+        0.158386694902
+      ],
+      "TTTHTT": [
+        0.000198071608,
+        0.132877072798
+      ],
+      "TTTTPP": [
+        0.018780966433,
+        0.06859885317
+      ],
+      "TTTTPH": [
+        3.5397828e-05,
+        0.195097992052
+      ],
+      "TTTTPT": [
+        0.004307527918,
+        0.206988445997
+      ],
+      "TTTTHP": [
+        9.578403e-05,
+        0.038949560787
+      ],
+      "TTTTHH": [
+        5.09925e-07,
+        0.126195383993
+      ],
+      "TTTTHT": [
+        3.8166163e-05,
+        0.106330883605
+      ],
+      "TTTTTP": [
+        0.006214326605,
+        0.039900878463
+      ],
+      "TTTTTH": [
+        3.5809053e-05,
+        0.156497361056
+      ],
+      "TTTTTT": [
+        0.002680187677,
+        0.147377484398
+      ]
+    }
+  },
+  "joint_event_sampling_99_radius": 0.001387174813,
+  "shots_per_bank": 2097152,
+  "labs": [
+    {
+      "seed": 742061,
+      "release_counts": {
+        "tag refused": 4,
+        "hub retained": 1048345,
+        "PPPPHP/verified": 0,
+        "PPPPHP/outside": 39,
+        "PPPPHT/verified": 2,
+        "PPPPHT/outside": 10,
+        "PPPPPH/verified": 93,
+        "PPPPPH/outside": 842,
+        "PPPPPP/verified": 212,
+        "PPPPPP/outside": 300821,
+        "PPPPPT/verified": 5113,
+        "PPPPPT/outside": 45362,
+        "PPPPTP/verified": 213,
+        "PPPPTP/outside": 5823,
+        "PPPPTT/verified": 247,
+        "PPPPTT/outside": 1956,
+        "PPTHPP/verified": 117,
+        "PPTHPP/outside": 1270,
+        "PPTHPT/verified": 16,
+        "PPTHPT/outside": 119,
+        "PPTHTP/verified": 18,
+        "PPTHTP/outside": 358,
+        "PPTHTT/verified": 25,
+        "PPTHTT/outside": 120,
+        "PPTTPP/verified": 1598,
+        "PPTTPP/outside": 17800,
+        "PPTTPT/verified": 269,
+        "PPTTPT/outside": 1976,
+        "PPTTTP/verified": 275,
+        "PPTTTP/outside": 6400,
+        "PPTTTT/verified": 259,
+        "PPTTTT/outside": 2059,
+        "PTPPHP/verified": 56,
+        "PTPPHP/outside": 1586,
+        "PTPPHT/verified": 64,
+        "PTPPHT/outside": 496,
+        "PTPPPP/verified": 1764,
+        "PTPPPP/outside": 20102,
+        "PTPPPT/verified": 235,
+        "PTPPPT/outside": 1929,
+        "PTPPTP/verified": 1510,
+        "PTPPTP/outside": 49294,
+        "PTPPTT/verified": 2066,
+        "PTPPTT/outside": 17894,
+        "PTTHHP/verified": 2,
+        "PTTHHP/outside": 7,
+        "PTTHHT/verified": 1,
+        "PTTHHT/outside": 2,
+        "PTTHPP/verified": 128,
+        "PTTHPP/outside": 1373,
+        "PTTHPT/verified": 32,
+        "PTTHPT/outside": 146,
+        "PTTHTP/verified": 21,
+        "PTTHTP/outside": 494,
+        "PTTHTT/verified": 20,
+        "PTTHTT/outside": 170,
+        "PTTTHP/verified": 5,
+        "PTTTHP/outside": 87,
+        "PTTTHT/verified": 3,
+        "PTTTHT/outside": 28,
+        "PTTTPP/verified": 1521,
+        "PTTTPP/outside": 18318,
+        "PTTTPT/verified": 582,
+        "PTTTPT/outside": 2650,
+        "PTTTTP/verified": 280,
+        "PTTTTP/outside": 6063,
+        "PTTTTT/verified": 224,
+        "PTTTTT/outside": 2164,
+        "TPPPHH/verified": 0,
+        "TPPPHH/outside": 1,
+        "TPPPHP/verified": 1,
+        "TPPPHP/outside": 41,
+        "TPPPHT/verified": 4,
+        "TPPPHT/outside": 19,
+        "TPPPPH/verified": 429,
+        "TPPPPH/outside": 4024,
+        "TPPPPP/verified": 188,
+        "TPPPPP/outside": 101450,
+        "TPPPPT/verified": 23136,
+        "TPPPPT/outside": 213145,
+        "TPPPTH/verified": 4,
+        "TPPPTH/outside": 26,
+        "TPPPTP/verified": 196,
+        "TPPPTP/outside": 5878,
+        "TPPPTT/verified": 387,
+        "TPPPTT/outside": 2125,
+        "TPTHPH/verified": 0,
+        "TPTHPH/outside": 0,
+        "TPTHPP/verified": 125,
+        "TPTHPP/outside": 1360,
+        "TPTHPT/verified": 25,
+        "TPTHPT/outside": 237,
+        "TPTHTH/verified": 1,
+        "TPTHTH/outside": 0,
+        "TPTHTP/verified": 17,
+        "TPTHTP/outside": 430,
+        "TPTHTT/verified": 16,
+        "TPTHTT/outside": 144,
+        "TPTTPH/verified": 3,
+        "TPTTPH/outside": 20,
+        "TPTTPP/verified": 1532,
+        "TPTTPP/outside": 18368,
+        "TPTTPT/verified": 636,
+        "TPTTPT/outside": 2325,
+        "TPTTTH/verified": 5,
+        "TPTTTH/outside": 30,
+        "TPTTTP/verified": 318,
+        "TPTTTP/outside": 6747,
+        "TPTTTT/verified": 292,
+        "TPTTTT/outside": 2041,
+        "TTPPHH/verified": 3,
+        "TTPPHH/outside": 4,
+        "TTPPHP/verified": 70,
+        "TTPPHP/outside": 1911,
+        "TTPPHT/verified": 85,
+        "TTPPHT/outside": 689,
+        "TTPPPH/verified": 6,
+        "TTPPPH/outside": 23,
+        "TTPPPP/verified": 1608,
+        "TTPPPP/outside": 20291,
+        "TTPPPT/verified": 482,
+        "TTPPPT/outside": 3065,
+        "TTPPTH/verified": 26,
+        "TTPPTH/outside": 221,
+        "TTPPTP/verified": 1740,
+        "TTPPTP/outside": 51792,
+        "TTPPTT/verified": 2022,
+        "TTPPTT/outside": 17766,
+        "TTTHHH/verified": 0,
+        "TTTHHH/outside": 0,
+        "TTTHHP/verified": 1,
+        "TTTHHP/outside": 6,
+        "TTTHHT/verified": 0,
+        "TTTHHT/outside": 4,
+        "TTTHPH/verified": 2,
+        "TTTHPH/outside": 4,
+        "TTTHPP/verified": 126,
+        "TTTHPP/outside": 1423,
+        "TTTHPT/verified": 82,
+        "TTTHPT/outside": 238,
+        "TTTHTH/verified": 0,
+        "TTTHTH/outside": 4,
+        "TTTHTP/verified": 26,
+        "TTTHTP/outside": 536,
+        "TTTHTT/verified": 34,
+        "TTTHTT/outside": 200,
+        "TTTTHH/verified": 0,
+        "TTTTHH/outside": 1,
+        "TTTTHP/verified": 3,
+        "TTTTHP/outside": 77,
+        "TTTTHT/verified": 7,
+        "TTTTHT/outside": 33,
+        "TTTTPH/verified": 8,
+        "TTTTPH/outside": 32,
+        "TTTTPP/verified": 1342,
+        "TTTTPP/outside": 18613,
+        "TTTTPT/verified": 951,
+        "TTTTPT/outside": 3525,
+        "TTTTTH/verified": 4,
+        "TTTTTH/outside": 22,
+        "TTTTTP/verified": 273,
+        "TTTTTP/outside": 6208,
+        "TTTTTT/verified": 436,
+        "TTTTTT/outside": 2323
+      },
+      "prior_domain_two_contact_banks": [
+        {
+          "native": [
+            499560,
+            1597592
+          ],
+          "spin_two_filter": [
+            0,
+            2097152
+          ]
+        },
+        {
+          "native": [
+            349778,
+            1747374
+          ],
+          "spin_two_filter": [
+            0,
+            2097152
+          ]
+        },
+        {
+          "native": [
+            348992,
+            1748160
+          ],
+          "spin_two_filter": [
+            0,
+            2097152
+          ]
+        },
+        {
+          "native": [
+            350118,
+            1747034
+          ],
+          "spin_two_filter": [
+            0,
+            2097152
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 742067,
+      "release_counts": {
+        "tag refused": 4,
+        "hub retained": 1047549,
+        "PPPPHP/verified": 2,
+        "PPPPHP/outside": 33,
+        "PPPPHT/verified": 1,
+        "PPPPHT/outside": 19,
+        "PPPPPH/verified": 96,
+        "PPPPPH/outside": 783,
+        "PPPPPP/verified": 190,
+        "PPPPPP/outside": 301544,
+        "PPPPPT/verified": 4997,
+        "PPPPPT/outside": 45369,
+        "PPPPTP/verified": 192,
+        "PPPPTP/outside": 5854,
+        "PPPPTT/verified": 208,
+        "PPPPTT/outside": 1908,
+        "PPTHPP/verified": 123,
+        "PPTHPP/outside": 1278,
+        "PPTHPT/verified": 15,
+        "PPTHPT/outside": 119,
+        "PPTHTP/verified": 24,
+        "PPTHTP/outside": 380,
+        "PPTHTT/verified": 14,
+        "PPTHTT/outside": 138,
+        "PPTTPP/verified": 1554,
+        "PPTTPP/outside": 17948,
+        "PPTTPT/verified": 239,
+        "PPTTPT/outside": 1933,
+        "PPTTTP/verified": 247,
+        "PPTTTP/outside": 6361,
+        "PPTTTT/verified": 237,
+        "PPTTTT/outside": 2117,
+        "PTPPHP/verified": 55,
+        "PTPPHP/outside": 1665,
+        "PTPPHT/verified": 60,
+        "PTPPHT/outside": 525,
+        "PTPPPP/verified": 1795,
+        "PTPPPP/outside": 20212,
+        "PTPPPT/verified": 257,
+        "PTPPPT/outside": 1957,
+        "PTPPTP/verified": 1553,
+        "PTPPTP/outside": 48989,
+        "PTPPTT/verified": 1996,
+        "PTPPTT/outside": 17791,
+        "PTTHHP/verified": 0,
+        "PTTHHP/outside": 3,
+        "PTTHHT/verified": 0,
+        "PTTHHT/outside": 0,
+        "PTTHPP/verified": 125,
+        "PTTHPP/outside": 1320,
+        "PTTHPT/verified": 20,
+        "PTTHPT/outside": 145,
+        "PTTHTP/verified": 21,
+        "PTTHTP/outside": 471,
+        "PTTHTT/verified": 32,
+        "PTTHTT/outside": 153,
+        "PTTTHP/verified": 5,
+        "PTTTHP/outside": 71,
+        "PTTTHT/verified": 3,
+        "PTTTHT/outside": 25,
+        "PTTTPP/verified": 1473,
+        "PTTTPP/outside": 18401,
+        "PTTTPT/verified": 566,
+        "PTTTPT/outside": 2565,
+        "PTTTTP/verified": 259,
+        "PTTTTP/outside": 6206,
+        "PTTTTT/verified": 237,
+        "PTTTTT/outside": 2159,
+        "TPPPHH/verified": 0,
+        "TPPPHH/outside": 1,
+        "TPPPHP/verified": 1,
+        "TPPPHP/outside": 38,
+        "TPPPHT/verified": 2,
+        "TPPPHT/outside": 11,
+        "TPPPPH/verified": 456,
+        "TPPPPH/outside": 4061,
+        "TPPPPP/verified": 182,
+        "TPPPPP/outside": 101350,
+        "TPPPPT/verified": 22909,
+        "TPPPPT/outside": 213998,
+        "TPPPTH/verified": 6,
+        "TPPPTH/outside": 21,
+        "TPPPTP/verified": 174,
+        "TPPPTP/outside": 5749,
+        "TPPPTT/verified": 368,
+        "TPPPTT/outside": 2190,
+        "TPTHPH/verified": 0,
+        "TPTHPH/outside": 3,
+        "TPTHPP/verified": 118,
+        "TPTHPP/outside": 1398,
+        "TPTHPT/verified": 44,
+        "TPTHPT/outside": 204,
+        "TPTHTH/verified": 0,
+        "TPTHTH/outside": 4,
+        "TPTHTP/verified": 26,
+        "TPTHTP/outside": 449,
+        "TPTHTT/verified": 18,
+        "TPTHTT/outside": 143,
+        "TPTTPH/verified": 11,
+        "TPTTPH/outside": 15,
+        "TPTTPP/verified": 1635,
+        "TPTTPP/outside": 18088,
+        "TPTTPT/verified": 605,
+        "TPTTPT/outside": 2359,
+        "TPTTTH/verified": 9,
+        "TPTTTH/outside": 28,
+        "TPTTTP/verified": 286,
+        "TPTTTP/outside": 6445,
+        "TPTTTT/verified": 342,
+        "TPTTTT/outside": 2158,
+        "TTPPHH/verified": 2,
+        "TTPPHH/outside": 13,
+        "TTPPHP/verified": 71,
+        "TTPPHP/outside": 1842,
+        "TTPPHT/verified": 102,
+        "TTPPHT/outside": 644,
+        "TTPPPH/verified": 4,
+        "TTPPPH/outside": 13,
+        "TTPPPP/verified": 1663,
+        "TTPPPP/outside": 20449,
+        "TTPPPT/verified": 509,
+        "TTPPPT/outside": 2992,
+        "TTPPTH/verified": 28,
+        "TTPPTH/outside": 236,
+        "TTPPTP/verified": 1788,
+        "TTPPTP/outside": 52203,
+        "TTPPTT/verified": 1936,
+        "TTPPTT/outside": 17686,
+        "TTTHHH/verified": 0,
+        "TTTHHH/outside": 0,
+        "TTTHHP/verified": 0,
+        "TTTHHP/outside": 10,
+        "TTTHHT/verified": 0,
+        "TTTHHT/outside": 3,
+        "TTTHPH/verified": 1,
+        "TTTHPH/outside": 5,
+        "TTTHPP/verified": 115,
+        "TTTHPP/outside": 1414,
+        "TTTHPT/verified": 77,
+        "TTTHPT/outside": 226,
+        "TTTHTH/verified": 0,
+        "TTTHTH/outside": 1,
+        "TTTHTP/verified": 18,
+        "TTTHTP/outside": 582,
+        "TTTHTT/verified": 31,
+        "TTTHTT/outside": 188,
+        "TTTTHH/verified": 0,
+        "TTTTHH/outside": 1,
+        "TTTTHP/verified": 1,
+        "TTTTHP/outside": 106,
+        "TTTTHT/verified": 5,
+        "TTTTHT/outside": 22,
+        "TTTTPH/verified": 9,
+        "TTTTPH/outside": 29,
+        "TTTTPP/verified": 1336,
+        "TTTTPP/outside": 18396,
+        "TTTTPT/verified": 943,
+        "TTTTPT/outside": 3488,
+        "TTTTTH/verified": 9,
+        "TTTTTH/outside": 40,
+        "TTTTTP/verified": 257,
+        "TTTTTP/outside": 6388,
+        "TTTTTT/verified": 426,
+        "TTTTTT/outside": 2348
+      },
+      "prior_domain_two_contact_banks": [
+        {
+          "native": [
+            498870,
+            1598282
+          ],
+          "spin_two_filter": [
+            0,
+            2097152
+          ]
+        },
+        {
+          "native": [
+            349561,
+            1747591
+          ],
+          "spin_two_filter": [
+            0,
+            2097152
+          ]
+        },
+        {
+          "native": [
+            349350,
+            1747802
+          ],
+          "spin_two_filter": [
+            0,
+            2097152
+          ]
+        },
+        {
+          "native": [
+            350036,
+            1747116
+          ],
+          "spin_two_filter": [
+            0,
+            2097152
+          ]
+        }
+      ]
+    }
+  ]
+}

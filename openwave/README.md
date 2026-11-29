@@ -1,5 +1,19 @@
 # OpenWave measurements
 
+The [Mamenas–Visser OW-01–07 follow-up packets](../model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md) are prepared locally with each full-credit decision on HOLD.
+
+The [Mamenas–Visser electron package index](../model/candidate_laws/mamenas_visser/openwave/electron_submission/README.md) covers the seven local OW-01 through OW-07 submissions in preparation.
+
+Research is separated by candidate law. The
+[Interval Echo evidence index](../model/candidate_laws/interval_echo/openwave/README.md)
+includes the complete [31-row preparation workspace](../model/candidate_laws/interval_echo/openwave/submission_preparation/SUBMISSIONS.md).
+The competing [Mamenas-Visser law](../model/candidate_laws/mamenas_visser/README.md)
+has its own results under `model/candidate_laws/mamenas_visser/openwave/`.
+Each result retains its tested law and preparation; shared row numbers imply no
+transfer between candidates.
+
+The [Mamenas–Visser local row 8 and row 9 packets](mamenas_visser/README.md) contain compact source audits, finite proofs and complete submission checklists. Both are **HOLD for full credit**: the same-pair radiative conversion and same-emitted-product light neutral identification are unestablished. They are local review artifacts with no upstream filing. The filing table records Interval Echo. The Mamenas–Visser gravity packages are listed separately below.
+
 [Gravity and dark matter submission drafts](interval_echo/gravity/README.md) cover rows 19, 26, 27 and 28. The four method notes give observer measurements, finite theorems, changed-law controls and the remaining criterion for each row. The local packet includes a compact offline replay. All four are on HOLD.
 
 | Filing | Candidate and evidence | Status |
@@ -19,3 +33,11 @@ On a separate written-field extension, a finite clock and a local signed-load an
 Two local M10.5 drafts describe different candidates. The blank-memory single-load draft proposes a gateway filter selected for stability. The row 30 draft binds a coherent dimer strand and its decoder at `92370140`. Both are on HOLD. [Single-load packet](interval_echo/row_04/single_load/README.md) · [Strand confirmation](../model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md)
 
 The [Interval Echo experiment directory](https://github.com/FloatingPragma/observer-patch-holography/tree/e93472c72821d992c9824a287b7062a377ceffad/openwave/interval_echo/review) contains the free-pair experiment on the spherical echosahedral federation, the receiver records, the author scorecard and the replay instructions.
+
+## Mamenas–Visser gravity packages
+
+Four additional unfiled packets cover dark matter, Newtonian gravity, local metric phenomena and the cosmological constant on Mamenas–Visser. Each has an independently checked headline replay and an explicit HOLD for the complete criterion. [Row 19](mamenas_visser/row_19/README.md) · [Row 26](mamenas_visser/row_26/README.md) · [Row 27](mamenas_visser/row_27/README.md) · [Row 28](mamenas_visser/row_28/README.md) · [Complete packages](../model/candidate_laws/mamenas_visser/openwave/submission_preparation/README.md)
+
+## Mamenas–Visser nuclear, confinement and orbital packages
+
+The [daughter and outgoing-stock](mamenas_visser/row_17_source_review/README.md), [charge-written flux](mamenas_visser/row_22_source_review/README.md) and [four-level orbital](mamenas_visser/row_31_source_review/README.md) packages contain the local Mamenas–Visser experiments, finite implications and independently audited scope. The full-credit filing verdict for each is **HOLD**. [Download the local packages](mamenas_visser/README.md#nuclear-structure-confinement-and-atomic-orbitals)

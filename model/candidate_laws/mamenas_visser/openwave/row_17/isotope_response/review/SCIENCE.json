@@ -1,0 +1,308 @@
+{
+  "actual_observations": {
+    "all_site_exact": {
+      "0P1N+0P1N+1P0N+1P0N": [
+        -0.6706304713744728,
+        -0.6416643529971671
+      ],
+      "0P1N+0P1N+2P0N": [
+        -0.3008687268514514,
+        -0.26948866632682833
+      ],
+      "0P1N+1P0N+1P1N": [
+        -0.4706632201849823,
+        -0.4496405350888848
+      ],
+      "0P1N+2P1N": [
+        0.016665835549005692,
+        0.04844688415821974
+      ],
+      "0P2N+1P0N+1P0N": [
+        -0.3008687268514514,
+        -0.26948866632682833
+      ],
+      "0P2N+2P0N": [
+        0.3381106509789875,
+        0.3639728052090332
+      ],
+      "1P0N+1P2N": [
+        0.016665835549005692,
+        0.04844688415821974
+      ],
+      "1P1N+1P1N": [
+        -0.008896581196343512,
+        0.0041826706185474904
+      ],
+      "2H_n": [
+        -0.0031990617932020626,
+        -0.001745163569384811
+      ],
+      "3H_n": [
+        -0.1329826050437699,
+        -0.10768039979674349
+      ],
+      "3He_p": [
+        -0.1329826050437699,
+        -0.10768039979674349
+      ],
+      "4He_n": [
+        0.016665835549005692,
+        0.04844688415821974
+      ],
+      "4He_p": [
+        0.016665835549005692,
+        0.04844688415821974
+      ],
+      "6He_2n": [
+        -1.057594297921197,
+        -0.7706164503892907
+      ],
+      "6He_nn_cluster": [
+        -0.4186149200907572,
+        -0.13905531806711924
+      ]
+    },
+    "four_free_held_phases": [
+      [
+        -0.6405075387274559,
+        0.004842765873348202
+      ],
+      [
+        -0.6399548454906405,
+        0.0048457290316749405
+      ],
+      [
+        -0.6703593454903389,
+        0.004842374615235333
+      ],
+      [
+        -0.6690260457505488,
+        0.004843410110270539
+      ],
+      [
+        -0.640383222514795,
+        0.004841506739306504
+      ],
+      [
+        -0.6400296902632796,
+        0.00484268849342793
+      ],
+      [
+        -0.6695773692456886,
+        0.004843902188557727
+      ],
+      [
+        -0.668313888594902,
+        0.004841890979743194
+      ]
+    ],
+    "isotope_sha256": "973ecb58ac7d6d5145126ee341fc67defac934c379cc97eafa5d948b35fe4d12",
+    "mediated_exchange": {
+      "N20_ground_and_zone_edge_fragment_binding": {
+        "2": {
+          "0": -5.60855501349543e-17,
+          "10": 0.9999999999999996
+        },
+        "3": {
+          "0": 4.858427999285191e-16,
+          "10": 0.33333332721499265
+        },
+        "4": {
+          "0": -2.0605109674794465e-15,
+          "10": 0.16665808891386935
+        }
+      },
+      "two_station_random_bond_cohorts": 24
+    },
+    "mediated_sha256": "6f29e30ee4b08af44846579109a70855143319e90e38d0c592d41f690f2fe402",
+    "partitions_sha256": "5b67f16333b02c3f000cb48daf48799921bacaecb966ec0b69423f13badb1d11",
+    "stationary": {
+      "beta_censuses": [
+        [
+          "east",
+          1,
+          2097152
+        ],
+        [
+          "east",
+          16,
+          2097152
+        ],
+        [
+          "east",
+          256,
+          2097152
+        ],
+        [
+          "west",
+          1,
+          2097152
+        ],
+        [
+          "west",
+          16,
+          2097152
+        ],
+        [
+          "west",
+          256,
+          2097152
+        ]
+      ],
+      "catalogue_spectral_floor_brights_by_arm_station": {
+        "ascending/dephased": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ascending/determinant": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "descending/dephased": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "descending/determinant": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "minimum_4He_held_lower": 0.012122442759740823,
+      "observed_joined_minus_separated_axial_X": {
+        "ascending/dephased/east": [
+          0.03379424514588178,
+          0.013696921172272534
+        ],
+        "ascending/dephased/west": [
+          0.03762260783908156,
+          0.013694641180540135
+        ],
+        "ascending/determinant/east": [
+          0.030452924076935922,
+          0.01369493604736836
+        ],
+        "ascending/determinant/west": [
+          0.033486833735270366,
+          0.013686080077963052
+        ],
+        "descending/dephased/east": [
+          0.04283548094257905,
+          0.01369413659304844
+        ],
+        "descending/dephased/west": [
+          0.04045427420365383,
+          0.013696475306202948
+        ],
+        "descending/determinant/east": [
+          0.03911187158422039,
+          0.01370262578045341
+        ],
+        "descending/determinant/west": [
+          0.04000929040568629,
+          0.013695522589479849
+        ]
+      },
+      "one_edge_formula": 0.03412919856783447,
+      "two_station_held_and_radius": {
+        "pair": [
+          [
+            0.033956497772578476,
+            0.0034237114509048654
+          ],
+          [
+            0.034082466637428976,
+            0.003422797515765537
+          ]
+        ],
+        "pair_without_commutator": [
+          [
+            -0.00011643704544406219,
+            0.0034236851619862084
+          ],
+          [
+            -7.836318470655357e-05,
+            0.0034230078499360964
+          ]
+        ]
+      }
+    },
+    "supplementary_source_and_two_gate": {
+      "source_only_uniform_minus_central_Y": {
+        "10/175321": 0.00010992976469825777,
+        "10/175327": 0.0001108484023824019,
+        "20/175321": 1.517753118474019e-05,
+        "20/175327": 1.470508854861663e-05,
+        "5/175321": 0.0003567933659747169,
+        "5/175327": 0.0003560582027883896
+      },
+      "total_move_and_hand_edge_records": 134,
+      "two_gate_conditional_Y": {
+        "175321/balanced": 1.0,
+        "175321/conjugate": -1.0,
+        "175327/balanced": 1.0,
+        "175327/conjugate": -1.0
+      }
+    }
+  },
+  "challenge": "Replacing the ordinary pair results by the separately measured commutator-off control makes audit_check.py . --mutate exit 1. The unaltered source exits 0. The separate native parked-hand challenge now exits 1 on the delivered parity Y detector (−0.000164 ± 0.002258) before route calibration. The original energy analyser and independent replay only clip the signed hand interval to its physical bounds and require its upper endpoint to stay negative.",
+  "disposition": "Partial for finite measured nuclear-analogue comparisons. HOLD for the physical OpenWave criterion.",
+  "limitations": [
+    "The elementary nuclear markers are sector-sharp and the vacuum marker is the 50/50 mixture. Any affine charge satisfying neutral blank and neutral neutron assigns the proton marker zero. The joined-versus-fragment phase also depends on the blank word, composition, calendar and the common axial clock datum.",
+    "The positive four-mark full-cell width and held witness concern selected inventories in a finite stationary clock. The freely optimized 2H candidate has a negative connected width in every registered setting, so it provides no positive deuteron anchor. The two-free-neutron 6He candidate has a negative width throughout.",
+    "Positive single-removal thresholds cannot establish total four-constituent stability. All eight fragmentation partitions were covered. Two like dimers give positive separation work, two unlike dimers change sign with service chronology, and every complete four-free comparison has negative connected width between −0.670630 and −0.641664 radians.",
+    "The catalogue determinant has genuine four-basis antisymmetry records and different joined versus separated Ramsey returns. Coherent and dephased materials have the same numerically resolved lower edges here. The retained weights exceed the computational cutoff of 1e-13. Every direct ground-line bin returned zero on the original-start census, so the edge comparison has numerical rather than direct ground-line sensitivity. The source conserves all frozen sector tags, and the measured six-face inventory stays at 8. No emitted daughter or halo half-life is obtained.",
+    "The separate exchange study supplies the two-code, heralded mediator, normalized phase reference and a routed intact ring. It establishes finite nonzero-winding breakup energy and vanishing zero-winding binding. It supplies no physical isotope identification, energy unit, positive deuteron rest gap or halo rate.",
+    "These are seeded finite-model observations. The uncertainty family covers the reported count regressions. No independent physical laboratory observation is claimed."
+  ],
+  "method": [
+    "Compared independent self/self/cross pilot banks with the tracial sector decomposition and reconstructed Ramsey angles and held winding using every original axis enrollment and the documented mode selection.",
+    "Built local lookup tables for each chronological site monodromy from the six-level source. Independently enumerated every parent and fragment composition on 12 ports and every common balanced blank count. Both sector identifications and calendar directions were included. No author isotope or exchange experiment module was imported.",
+    "Derived the rotation-sector graph Laplacian on the independent 20-site exchange ring and diagonalized the translation-character blocks. Checked fragment minima at every possible daughter winding and 24 full original-count energy banks including preparation failures against the measured odd/even hand.",
+    "Read all four-basis colour tag outcomes and all 2,097,152 original six-face parent/daughter counts at each of three held stops per station. Verified original-start rare-floor and first-period axial-key detector counts for both orders and stored material controls.",
+    "On the complete common source I independently propagated the two coherent sequential exchange amplitudes and checked all seven original dispositions on each analysis axis against a simultaneous Bernstein bound. I verified the physical route edges on the original 20-cell carrier and the separate source-only central versus uniform record from each enrolled local phase. These supplementary measurements are on the supplied apparatus.",
+    "Constructed every nontrivial partition of four individually identified constituent labels into two, three or four nonempty bins, then identified permutations within species and among bins. All eight distinct 2P+2N fragmentation comparisons and their 32 reoptimized spatial extremal differences agree with the companion source. Reconstructed all eight held completely fragmented phase measurements from the two independently observed stations and both material assignments and calendar orders."
+  ],
+  "owner_facing_correction": "The author corrected the distinction between 00/11 conditional supplies and their fair mixture, whose one-body marginals agree with balanced 01/10. The scientific account explicitly distinguishes calculated rare lower edges, zero actual original ground hits, nonzero Ramsey returns and sector census.",
+  "reproduction": "OPENBLAS_NUM_THREADS=1 python3 -B model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/review/audit_check.py .",
+  "reviewer": "Codex colour reviewer",
+  "scope": "Independent source, finite implication and detector review for OW-17",
+  "source_sha256_from_repository": {
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/DESIGN.md": "31fe848e73041a11bb9ba326d475719ddac020284118206263bfd9a8bcd9dc7f",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean": "2851f91f3e4b2d3c1f44f3591b83b51164260f3158f4f4cfc982347c994b74d1",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md": "9dc092f3ee1c10029d20077872a0782671134e99991603c2c24fcb2c1f7273df",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md": "64bf33e91a4fe5072fdc4be65a866e7bb07311e8ff7bbaf961f40cd4c2d45151",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json": "6f29e30ee4b08af44846579109a70855143319e90e38d0c592d41f690f2fe402",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/__init__.py": "a84592609b097b5996a4142b2b03c3f111e42cf1f87555fa89f1a7e8e8d21b3a",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/__main__.py": "3decbbf18e977f0ac89c033b076d4866a5af0a085526c896c403b85b0d86ceb0",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/composition.py": "45fa30dfae60734305008339b2b7905755141766d859a6e6a95d1b9057f45704",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py": "09e464eec35c12ad6d2214266bdc6afbda1b8423805b3c9dfe1d2e64c68e637f",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/instrument.py": "3e088436709d9ea1af297fdb27dcb6a6766288b3109e4bbd99b4e91617b54fe8",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/rings.py": "4a0038363455e91705ee3846ed0bc345d6213f570510e70f236f333257211e77",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/Connected.lean": "655c81da3a682c4456d55f52029cc827e64ae8683fbe260d8cf84d7f48d0df0c",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/DESIGN.md": "ddf55ee9b3bda1e819b0b3a5d5f6a09888e53fe1c190003e0fc35f883b8c8b97",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PARTITIONS.json": "5b67f16333b02c3f000cb48daf48799921bacaecb966ec0b69423f13badb1d11",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PARTITION_DESIGN.md": "4f8674e3d5f3cdf7d66d50e893803892ff1d73b61d5bd691542915e0ee673f8e",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PROOF.md": "dce8ceceb9196b2580086b5c82e26c7f39369fdcde770072400c1caf1ea8d1b4",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/README.md": "05388d0daa2aa105899d20ca227ee13e071c2ab3c0bcda2583b67aa163092721",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/RESULTS.json": "973ecb58ac7d6d5145126ee341fc67defac934c379cc97eafa5d948b35fe4d12",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/__init__.py": "30e7579b00c4c179339bea39c9a0c41e319cc4fdbba6374ab376b61b35c8c475",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/__main__.py": "566e1d78266afe527c6d65a49cd0258760c33248fbb9077b0ddb13a9df3f3606",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/all_sites.py": "3f4955ba37903e8b432a9ae929054178628b7680b768ce72df40acf774eef6be",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/composites.py": "b9a9cde8fb2e6f2cc307f59f013675e00f99d17beca66d2b2c9cdcfb696cf7d1",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/headline.py": "103a035bf4c6421af712fc0700027f8d3d0ee6ca0b6993f4d1532d795dfbe772",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/instrument.py": "0db3bbfc2510d041caaf1e3b83b8b0149cf630935e9634814e3cbe3a6188fdcf",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/partitions.py": "d931c0cc3075cb71b7280eb05eaf3143485fe37b2cf5295c619153bab24a0ab5",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/review/audit_check.py": "f91a7f379541b4c18898afff92393bcc4bd2c0f30e2b28108c6746935c57e4ad",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/survey.py": "45e676e8cbea91b4f63096abcf3f47adc4058ad9bc54e08f71449acdb7ee21ce",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/test_response.py": "769bc9bd291b6e929e21769f52e19cffd5934ebf724e5317c001d1d61fbb0340"
+  }
+}

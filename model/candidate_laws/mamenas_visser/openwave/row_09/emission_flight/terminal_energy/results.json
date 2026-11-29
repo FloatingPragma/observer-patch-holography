@@ -1,0 +1,986 @@
+{
+  "schema": "oph.mv.emission_terminal_energy.v1",
+  "outcomes": [
+    "moving g",
+    "moving e",
+    "moving f",
+    "parked",
+    "divider refusal",
+    "wire timeout",
+    "gather refusal",
+    "no emission"
+  ],
+  "shots_per_bank": 16777216,
+  "labs": [
+    {
+      "seed": 923517,
+      "banks": [
+        {
+          "cells": 20,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4191603,
+            0,
+            4195659,
+            0,
+            0,
+            0,
+            8389954
+          ],
+          "arrived": 4191603,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001022462609
+        },
+        {
+          "cells": 20,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.007811367593,
+            0.007811367593,
+            0.249963762985,
+            0.1875,
+            4.5296269e-05,
+            0.04686820556,
+            0.5
+          ],
+          "counts": [
+            0,
+            130945,
+            130461,
+            4192463,
+            3147500,
+            802,
+            786745,
+            8388300
+          ],
+          "arrived": 261406,
+          "mean_rungs": 1.499074237011,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004094300653
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4196748,
+            0,
+            4194606,
+            0,
+            0,
+            0,
+            8385862
+          ],
+          "arrived": 4196748,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001021835674
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.007811367593,
+            0.007811367593,
+            0.249963762985,
+            0.1875,
+            4.5296269e-05,
+            0.04686820556,
+            0.5
+          ],
+          "counts": [
+            0,
+            131232,
+            131342,
+            4194376,
+            3145698,
+            732,
+            786612,
+            8387224
+          ],
+          "arrived": 262574,
+          "mean_rungs": 1.50020946476,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004085184227
+        },
+        {
+          "cells": 80,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4195037,
+            0,
+            4193112,
+            0,
+            0,
+            0,
+            8389067
+          ],
+          "arrived": 4195037,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001022044037
+        },
+        {
+          "cells": 80,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.00781014597,
+            0.00781014597,
+            0.249924671044,
+            0.1875,
+            9.4161195e-05,
+            0.046860875821,
+            0.5
+          ],
+          "counts": [
+            0,
+            131340,
+            130881,
+            4194154,
+            3144158,
+            1556,
+            785677,
+            8389450
+          ],
+          "arrived": 262221,
+          "mean_rungs": 1.499124784056,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004087933025
+        },
+        {
+          "cells": 80,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4192233,
+            0,
+            4193746,
+            0,
+            0,
+            0,
+            8391237
+          ],
+          "arrived": 4192233,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.00102238578
+        },
+        {
+          "cells": 80,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.00781014597,
+            0.00781014597,
+            0.249924671044,
+            0.1875,
+            9.4161195e-05,
+            0.046860875821,
+            0.5
+          ],
+          "counts": [
+            0,
+            130844,
+            131033,
+            4193346,
+            3144460,
+            1565,
+            787137,
+            8388831
+          ],
+          "arrived": 261877,
+          "mean_rungs": 1.500360856433,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004090617085
+        },
+        {
+          "cells": 320,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4193670,
+            0,
+            4192012,
+            0,
+            0,
+            0,
+            8391534
+          ],
+          "arrived": 4193670,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.0010222106
+        },
+        {
+          "cells": 320,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.00780779265,
+            0.00780779265,
+            0.249849364786,
+            0.1875,
+            0.000188294017,
+            0.046846755897,
+            0.5
+          ],
+          "counts": [
+            0,
+            131162,
+            130924,
+            4192591,
+            3144326,
+            3136,
+            785382,
+            8389695
+          ],
+          "arrived": 262086,
+          "mean_rungs": 1.499545950566,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004088985732
+        },
+        {
+          "cells": 320,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4194888,
+            0,
+            4196513,
+            0,
+            0,
+            0,
+            8385815
+          ],
+          "arrived": 4194888,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001022062188
+        },
+        {
+          "cells": 320,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.00780779265,
+            0.00780779265,
+            0.249849364786,
+            0.1875,
+            0.000188294017,
+            0.046846755897,
+            0.5
+          ],
+          "counts": [
+            0,
+            131266,
+            131357,
+            4194549,
+            3147200,
+            3153,
+            783680,
+            8386011
+          ],
+          "arrived": 262623,
+          "mean_rungs": 1.500173252152,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004084803104
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "cold",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16777216
+          ],
+          "arrived": 0,
+          "mean_rungs": null,
+          "exact_mean_rungs": null,
+          "radius_99_rungs": null
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "cold",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16777216
+          ],
+          "arrived": 0,
+          "mean_rungs": null,
+          "exact_mean_rungs": null,
+          "radius_99_rungs": null
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "separate_delivery",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16777216
+          ],
+          "arrived": 0,
+          "mean_rungs": null,
+          "exact_mean_rungs": null,
+          "radius_99_rungs": null
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "separate_delivery",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16777216
+          ],
+          "arrived": 0,
+          "mean_rungs": null,
+          "exact_mean_rungs": null,
+          "radius_99_rungs": null
+        }
+      ]
+    },
+    {
+      "seed": 923529,
+      "banks": [
+        {
+          "cells": 20,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4195344,
+            0,
+            4191585,
+            0,
+            0,
+            0,
+            8390287
+          ],
+          "arrived": 4195344,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001022006641
+        },
+        {
+          "cells": 20,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.007811367593,
+            0.007811367593,
+            0.249963762985,
+            0.1875,
+            4.5296269e-05,
+            0.04686820556,
+            0.5
+          ],
+          "counts": [
+            0,
+            131751,
+            131385,
+            4189619,
+            3146328,
+            773,
+            787929,
+            8389431
+          ],
+          "arrived": 263136,
+          "mean_rungs": 1.499304542138,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004080819372
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4191162,
+            0,
+            4196362,
+            0,
+            0,
+            0,
+            8389692
+          ],
+          "arrived": 4191162,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001022516401
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.007811367593,
+            0.007811367593,
+            0.249963762985,
+            0.1875,
+            4.5296269e-05,
+            0.04686820556,
+            0.5
+          ],
+          "counts": [
+            0,
+            131194,
+            130663,
+            4191342,
+            3143986,
+            762,
+            786825,
+            8392444
+          ],
+          "arrived": 261857,
+          "mean_rungs": 1.498986087827,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004090773298
+        },
+        {
+          "cells": 80,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4195295,
+            0,
+            4194582,
+            0,
+            0,
+            0,
+            8387339
+          ],
+          "arrived": 4195295,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.00102201261
+        },
+        {
+          "cells": 80,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.00781014597,
+            0.00781014597,
+            0.249924671044,
+            0.1875,
+            9.4161195e-05,
+            0.046860875821,
+            0.5
+          ],
+          "counts": [
+            0,
+            131329,
+            130913,
+            4194843,
+            3147400,
+            1650,
+            785581,
+            8385500
+          ],
+          "arrived": 262242,
+          "mean_rungs": 1.499206839484,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004087769343
+        },
+        {
+          "cells": 80,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4193070,
+            0,
+            4194913,
+            0,
+            0,
+            0,
+            8389233
+          ],
+          "arrived": 4193070,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001022283733
+        },
+        {
+          "cells": 80,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.00781014597,
+            0.00781014597,
+            0.249924671044,
+            0.1875,
+            9.4161195e-05,
+            0.046860875821,
+            0.5
+          ],
+          "counts": [
+            0,
+            130987,
+            130763,
+            4193278,
+            3147751,
+            1608,
+            786368,
+            8386461
+          ],
+          "arrived": 261750,
+          "mean_rungs": 1.499572110793,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.00409160934
+        },
+        {
+          "cells": 320,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4194491,
+            0,
+            4193514,
+            0,
+            0,
+            0,
+            8389211
+          ],
+          "arrived": 4194491,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001022110555
+        },
+        {
+          "cells": 320,
+          "setting": 0.0,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.00780779265,
+            0.00780779265,
+            0.249849364786,
+            0.1875,
+            0.000188294017,
+            0.046846755897,
+            0.5
+          ],
+          "counts": [
+            0,
+            130478,
+            131270,
+            4192413,
+            3143206,
+            3170,
+            786093,
+            8390586
+          ],
+          "arrived": 261748,
+          "mean_rungs": 1.501512905543,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004091624972
+        },
+        {
+          "cells": 320,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.25,
+            0.0,
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "counts": [
+            0,
+            4194013,
+            0,
+            4195784,
+            0,
+            0,
+            0,
+            8387419
+          ],
+          "arrived": 4194013,
+          "mean_rungs": 1.0,
+          "exact_mean_rungs": 1.0,
+          "radius_99_rungs": 0.001022168799
+        },
+        {
+          "cells": 320,
+          "setting": 1.414213562373,
+          "source": "hot",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.00780779265,
+            0.00780779265,
+            0.249849364786,
+            0.1875,
+            0.000188294017,
+            0.046846755897,
+            0.5
+          ],
+          "counts": [
+            0,
+            131484,
+            131239,
+            4192373,
+            3144439,
+            3148,
+            787087,
+            8387446
+          ],
+          "arrived": 262723,
+          "mean_rungs": 1.499533729441,
+          "exact_mean_rungs": 1.5,
+          "radius_99_rungs": 0.004084025632
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "cold",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16777216
+          ],
+          "arrived": 0,
+          "mean_rungs": null,
+          "exact_mean_rungs": null,
+          "radius_99_rungs": null
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "cold",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16777216
+          ],
+          "arrived": 0,
+          "mean_rungs": null,
+          "exact_mean_rungs": null,
+          "radius_99_rungs": null
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "separate_delivery",
+          "stop": 0,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16777216
+          ],
+          "arrived": 0,
+          "mean_rungs": null,
+          "exact_mean_rungs": null,
+          "radius_99_rungs": null
+        },
+        {
+          "cells": 20,
+          "setting": 1.414213562373,
+          "source": "separate_delivery",
+          "stop": 1,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16777216
+          ],
+          "arrived": 0,
+          "mean_rungs": null,
+          "exact_mean_rungs": null,
+          "radius_99_rungs": null
+        }
+      ]
+    }
+  ]
+}

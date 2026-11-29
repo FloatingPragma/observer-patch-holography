@@ -1,0 +1,44 @@
+19190401 0 {'native': (0.058065, 0.045249, 0.070842), 'independent': (0.058065, 0.045249, 0.070842), 'changed': (0.058065, 0.045249, 0.070842)} native fresh comparison [0.044189453125, 0.02237274291211311, 0.06597576861056548]
+19190401 32 {'native': (0.058065, 0.045249, 0.070842), 'independent': (-0.004336, -0.012949, 0.00428), 'changed': (0.003236, -0.010065, 0.016536)} native fresh comparison [-0.005523681640625, -0.026636908248655333, 0.015593345124161218]
+19190402 0 {'native': (0.05724, 0.044393, 0.070048), 'independent': (0.05724, 0.044393, 0.070048), 'changed': (0.05724, 0.044393, 0.070048)} native fresh comparison [0.0372314453125, 0.015432549131534468, 0.05900473253219235]
+19190402 32 {'native': (0.05724, 0.044393, 0.070048), 'independent': (-0.003342, -0.012009, 0.005327), 'changed': (-0.003025, -0.016415, 0.010368)} native fresh comparison [0.001678466796875, -0.019435208259523107, 0.02279098710866867]
+experiment.py verified in 13.3 s
+0 0.1666667
+1 0.1666667
+4 0.10870189999999999
+16 0.0008777137
+32 2.74479e-06
+one_copy.py verified in 1.2 s
+Literal native services 30720 transferred charge calibrated interval [0.04415233473348415, 0.07038340456901843]
+audit.py verified in 5.4 s
+clock age 0 tagged words [17166, 11700] clock contrasts [{'estimate': 0.0012760471663131323, 'interval': [-0.02734345099453306, 0.029895545327159434]}, {'estimate': 0.003923076648516821, 'interval': [-0.02421179548468594, 0.032057948781719636]}]
+clock age 32 tagged words [17166, 11700] clock contrasts [{'estimate': 0.0006850358471786498, 'interval': [-0.026968174840840634, 0.02833939971806842]}, {'estimate': -0.0030229186503982547, 'interval': [-0.03068566478220514, 0.024634739909921204]}]
+shell insertion volume ratio 0.7965643214191268
+dilation.py verified in 10.5 s
+Native mark late counts [17201, 11795]
+Native mark late energy contrasts [{'calibrated_delta': -0.015285701844888304, 'interval': [-0.07060614230680334, 0.04000900681101476]}, {'calibrated_delta': 0.006798208164895629, 'interval': [-0.048516475835735956, 0.06212433354851672]}]
+native_clock.py verified in 11.2 s
+L0.deep.native.npz 80640 7680 {'sites': 240, 'first_mean': 1.0012369791666667, 'last_mean': 1.0152994791666667, 'addressed': {'covariance': -0.00016668107774522572, 'correlation': -0.02135470487303951}, 'permuted': {'covariance': -1.0596381293390249e-07, 'correlation': -1.357578186459902e-05}}
+L0.haar.native.npz 80640 7680 {'sites': 240, 'first_mean': 0.490234375, 'last_mean': 0.4910807291666667, 'addressed': {'covariance': 0.08327802022298177, 'correlation': 0.9264321852712825}, 'permuted': {'covariance': 0.003239822387695314, 'correlation': 0.03604163171130591}}
+L2.deep.native.npz 1290240 122880 {'sites': 3840, 'first_mean': 0.99981689453125, 'last_mean': 0.998101806640625, 'addressed': {'covariance': 5.825571715831752e-05, 'correlation': 0.007265402299078692}, 'permuted': {'covariance': 8.524470031261439e-05, 'correlation': 0.010631352111800692}}
+L2.haar.native.npz 1290240 122880 {'sites': 3840, 'first_mean': 0.4957275390625, 'last_mean': 0.49406331380208335, 'addressed': {'covariance': 0.08135528912146886, 'correlation': 0.9193428366782794}, 'permuted': {'covariance': 0.00047305772701899235, 'correlation': 0.005345715532039739}}
+formation_marker.py verified in 3.3 s
+seed 19190401, cycles 0: low/high counts of 32768, calibrated nats {'native': (8639, 5894, 0.05806546), 'independent': (8639, 5894, 0.05806546), 'changed': (8639, 5894, 0.05806546)}
+seed 19190401, cycles 32: low/high counts of 32768, calibrated nats {'native': (8639, 5894, 0.05806546), 'independent': (2650, 2855, -0.0043364), 'changed': (8024, 7871, 0.00323644)}
+seed 19190402, cycles 0: low/high counts of 32768, calibrated nats {'native': (8663, 5957, 0.05724049), 'independent': (8663, 5957, 0.05724049), 'changed': (8663, 5957, 0.05724049)}
+seed 19190402, cycles 32: low/high counts of 32768, calibrated nats {'native': (8663, 5957, 0.05724049), 'independent': (2711, 2869, -0.0033422), 'changed': (8038, 8181, -0.0030249)}
+native tag mistakes / calls 0 / 1048576
+independent clock late tagged counts and signed line means 17166 (-0.01136, 0.000524)
+independent clock late tagged counts and signed line means 11700 (-0.002137, 0.000427)
+shell insertion ratio, six-outcome fixed volume 0.796564321 3.70015649
+native comparison late tagged count and ordinary energies 17201 (0.007984, -0.006859)
+native comparison late tagged count and ordinary energies 11795 (-0.025673, 0.004778)
+both active signs agree with the input record: E1/E0 = 1 or 5/3 at doubled V
+formation L0.deep.native.npz true / shuffled correlation -0.02135 -1e-05 99% simultaneous finite spatial variance interval (-0.081482, 0.081148)
+formation L0.haar.native.npz true / shuffled correlation 0.92643 0.03604 99% simultaneous finite spatial variance interval (0.001963, 0.164593)
+formation L2.deep.native.npz true / shuffled correlation 0.00727 0.01063 99% simultaneous finite spatial variance interval (-0.020271, 0.020387)
+formation L2.haar.native.npz true / shuffled correlation 0.91934 0.00535 99% simultaneous finite spatial variance interval (0.061027, 0.101684)
+archived signs and polarization clicks 2741760 261120
+headline.py verified in 0.1 s
+Verified observer-tag and obstruction theorems.
+check_lean.py verified in 52.7 s

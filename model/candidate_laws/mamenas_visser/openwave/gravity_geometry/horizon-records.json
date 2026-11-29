@@ -1,0 +1,425 @@
+{
+  "seed": 280069,
+  "independent_copies_per_letter": 16384,
+  "supported_applied_probability": 0.416666666667,
+  "basis_certificate": [
+    {
+      "sector": 0,
+      "word_masks": [
+        7,
+        0,
+        26,
+        12,
+        31,
+        19,
+        1,
+        30,
+        8
+      ],
+      "outward_determinant": [
+        -0.9528677359,
+        -0.9528677356
+      ]
+    },
+    {
+      "sector": 1,
+      "word_masks": [
+        2,
+        17,
+        11,
+        30,
+        20,
+        9,
+        29,
+        6,
+        0
+      ],
+      "outward_determinant": [
+        1.59762e-05,
+        1.59765e-05
+      ]
+    }
+  ],
+  "terminal_only_M0": 2,
+  "shared_word_M0": 6,
+  "N_out_nats": [
+    0.69314718056,
+    1.79175946923
+  ],
+  "messages": [
+    {
+      "sector": 0,
+      "letter": 0,
+      "bare_basis_counts": [
+        4751,
+        5747,
+        5886
+      ],
+      "recorded_word_counts": [
+        1092,
+        817,
+        777,
+        554,
+        782,
+        553,
+        554,
+        413,
+        744,
+        568,
+        566,
+        411,
+        598,
+        415,
+        410,
+        270,
+        786,
+        569,
+        533,
+        388,
+        560,
+        425,
+        422,
+        275,
+        549,
+        444,
+        398,
+        271,
+        425,
+        290,
+        303,
+        222
+      ],
+      "decoded_basis_counts": [
+        16384,
+        0,
+        0
+      ]
+    },
+    {
+      "sector": 0,
+      "letter": 1,
+      "bare_basis_counts": [
+        8028,
+        5451,
+        2905
+      ],
+      "recorded_word_counts": [
+        1103,
+        750,
+        810,
+        578,
+        776,
+        542,
+        552,
+        398,
+        786,
+        550,
+        595,
+        435,
+        604,
+        391,
+        393,
+        311,
+        774,
+        598,
+        570,
+        418,
+        617,
+        372,
+        392,
+        290,
+        552,
+        382,
+        389,
+        264,
+        399,
+        289,
+        295,
+        209
+      ],
+      "decoded_basis_counts": [
+        0,
+        16384,
+        0
+      ]
+    },
+    {
+      "sector": 0,
+      "letter": 2,
+      "bare_basis_counts": [
+        3550,
+        5252,
+        7582
+      ],
+      "recorded_word_counts": [
+        1154,
+        765,
+        724,
+        571,
+        763,
+        570,
+        575,
+        417,
+        794,
+        551,
+        563,
+        420,
+        555,
+        405,
+        432,
+        295,
+        783,
+        546,
+        577,
+        409,
+        583,
+        423,
+        424,
+        289,
+        592,
+        400,
+        366,
+        299,
+        417,
+        281,
+        273,
+        168
+      ],
+      "decoded_basis_counts": [
+        0,
+        0,
+        16384
+      ]
+    },
+    {
+      "sector": 1,
+      "letter": 0,
+      "bare_basis_counts": [
+        13988,
+        978,
+        1418
+      ],
+      "recorded_word_counts": [
+        1121,
+        800,
+        809,
+        561,
+        764,
+        554,
+        537,
+        425,
+        816,
+        559,
+        570,
+        441,
+        596,
+        384,
+        415,
+        274,
+        821,
+        546,
+        575,
+        396,
+        569,
+        423,
+        415,
+        285,
+        537,
+        388,
+        400,
+        286,
+        357,
+        278,
+        271,
+        211
+      ],
+      "decoded_basis_counts": [
+        16384,
+        0,
+        0
+      ]
+    },
+    {
+      "sector": 1,
+      "letter": 1,
+      "bare_basis_counts": [
+        905,
+        14531,
+        948
+      ],
+      "recorded_word_counts": [
+        1163,
+        793,
+        789,
+        594,
+        777,
+        600,
+        530,
+        411,
+        753,
+        573,
+        588,
+        405,
+        577,
+        424,
+        406,
+        305,
+        763,
+        614,
+        598,
+        379,
+        543,
+        400,
+        409,
+        269,
+        524,
+        384,
+        371,
+        306,
+        407,
+        275,
+        278,
+        176
+      ],
+      "decoded_basis_counts": [
+        0,
+        16384,
+        0
+      ]
+    },
+    {
+      "sector": 1,
+      "letter": 2,
+      "bare_basis_counts": [
+        1443,
+        889,
+        14052
+      ],
+      "recorded_word_counts": [
+        1147,
+        832,
+        785,
+        569,
+        757,
+        560,
+        543,
+        416,
+        788,
+        567,
+        586,
+        400,
+        576,
+        414,
+        406,
+        286,
+        737,
+        544,
+        529,
+        394,
+        552,
+        419,
+        400,
+        275,
+        586,
+        400,
+        384,
+        288,
+        446,
+        283,
+        320,
+        195
+      ],
+      "decoded_basis_counts": [
+        0,
+        0,
+        16384
+      ]
+    }
+  ],
+  "cut_census": [
+    {
+      "level": 0,
+      "cells": 20,
+      "gateways": 30,
+      "components": 1,
+      "raw_AB_minus_and_reads": [
+        60,
+        120
+      ],
+      "antipodal_gateways": 8,
+      "antipodal_AB_minus_and_reads": [
+        19,
+        32
+      ]
+    },
+    {
+      "level": 1,
+      "cells": 80,
+      "gateways": 120,
+      "components": 1,
+      "raw_AB_minus_and_reads": [
+        176,
+        480
+      ],
+      "antipodal_gateways": 64,
+      "antipodal_AB_minus_and_reads": [
+        97,
+        256
+      ]
+    },
+    {
+      "level": 2,
+      "cells": 320,
+      "gateways": 480,
+      "components": 1,
+      "raw_AB_minus_and_reads": [
+        680,
+        1920
+      ],
+      "antipodal_gateways": 308,
+      "antipodal_AB_minus_and_reads": [
+        432,
+        1232
+      ]
+    },
+    {
+      "level": 6,
+      "cells": 81920,
+      "gateways": 122880,
+      "components": 1,
+      "raw_AB_minus_and_reads": [
+        175242,
+        491520
+      ],
+      "antipodal_gateways": 96332,
+      "antipodal_AB_minus_and_reads": [
+        138376,
+        385328
+      ]
+    }
+  ],
+  "gateway_repetition": [
+    {
+      "visits": 1,
+      "enrolled_one_messages": 131072,
+      "missed_one": 65712,
+      "exact_miss": 0.5,
+      "false_positive_probability": 0
+    },
+    {
+      "visits": 4,
+      "enrolled_one_messages": 131072,
+      "missed_one": 8167,
+      "exact_miss": 0.0625,
+      "false_positive_probability": 0
+    },
+    {
+      "visits": 12,
+      "enrolled_one_messages": 131072,
+      "missed_one": 38,
+      "exact_miss": 0.000244140625,
+      "false_positive_probability": 0
+    }
+  ],
+  "isolated_one_use_shannon_capacity_bits": 0.321928094887
+}

@@ -1,0 +1,141 @@
+{
+  "construction": "Finite locally evaluated proper angular chart at level 202; unit chord including radial component and native distinct-port assignment. No full level-202 run or cosmological horizon was observed.",
+  "sources": {
+    "RER_checkout": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+    "sibling_simulator_checkout": "05f035ef035126ebdb7a8a32f72595539cc30d8a",
+    "sibling_simulator_files": {
+      "bigboard.py": "untracked worktree source included verbatim",
+      "boards.py": "tracked source included verbatim"
+    },
+    "local_exact_bindings": {
+      "oph-model-sim/oph_model_sim/bigboard.py": "4d2dda5c3b30721d0dcf3e9b5f4cd69c7298411274ff4ce616793b7924c5ea90",
+      "oph-model-sim/oph_model_sim/boards.py": "14186325d771bd8c76a0d15497277a421a4aa117ea9494a63fb15600e2c29728",
+      "reverse-engineering-reality/model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+      "reverse-engineering-reality/model/experiments/mamenas_visser_formation/geometry.py": "aed3b50ec3f1841b5fbf8adc9dee5cf768a4fc74ef6440dbd6f898692d92f79b",
+      "reverse-engineering-reality/model/experiments/mamenas_visser_formation/reader.py": "f0deb49f4054cce7e52bf80423b88c13c730f3685da5f6c2b3933274c4efc94f"
+    },
+    "USB_formation": "mamenas-visser-formation-20261129",
+    "USB_protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+    "USB_manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+    "USB_original_files": {
+      "L0.gates": {
+        "bytes": 60,
+        "sha256": "42284d16dc7cc35fd549ed71c90cd22f6f49c46cf093483fc258035131cf5a7f"
+      },
+      "L1.gates": {
+        "bytes": 240,
+        "sha256": "edb022b22f5bbd6f357d5206515b45055816069a4ffc4df89af8e7b63c692c15"
+      },
+      "L12.gates": {
+        "bytes": 1006632960,
+        "sha256": "9cb4c5c7e1bf139767d667995d3bb1cc49585c1132b91dbaaab512af236cbffb"
+      },
+      "L13.gates": {
+        "bytes": 4026531840,
+        "sha256": "fc9303d5488b34aea2faf88ecaf02db0797c3b40474e468b4cccb4b1bf1f8e07"
+      },
+      "L2.gates": {
+        "bytes": 960,
+        "sha256": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922"
+      },
+      "L6.gates": {
+        "bytes": 245760,
+        "sha256": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4"
+      }
+    },
+    "available_raw_data": "Local source survey re-read the registered endpoints on all six levels, checked archive file sizes and used per-file identities from the manifest. The separate full-file readback in ../../row27_metric/source_rays/verification.json agrees on every hash."
+  },
+  "preregistration_sha256": "816369f096d821cb0798e46cb647f0df212562ad1d9746bae1c6a0bddb3d133b",
+  "address_ledger_sha256": "3e0cefa5fab57869e122e7e6141d95cf5c8cbfd6e90cea1e04c6ae597602bf16",
+  "draw_source": "33 independent-request operating-system secrets.token_bytes(52) draws. Retained 32 with replacement by exact rejection; confidence requires each source draw to be independent and uniform.",
+  "proper_angular_outcomes": {
+    "active": 11,
+    "silent": 21,
+    "unresolved": 0
+  },
+  "one_sided_confidence_level": "99/100",
+  "uniform_edge_fraction_lower": "0.43609895",
+  "product_prep_per_triangle_at_99_sampling_confidence_floor": "0.4475293155533060",
+  "binomial_and_information_certificates": "results.json assignment.exact_binomial_inversion and assignment.complete_sign_information",
+  "level202_deterministic_counterexample": "Address 0, slot 1 pairs with address 3, slot 2; native ports 1 and 2. Order-independent assignment score gaps >=1/4 at each end.",
+  "first_held_counterexample": "held-01, ports 0 and 3, both gaps >=1/4",
+  "opposing_controls": [
+    "corner-slot2 (10,8) nonantipodal",
+    "center-slot0 (10,8) nonantipodal",
+    "held-08 (8,10) nonantipodal",
+    "held-01 binary64 rounds the three chords to zero"
+  ],
+  "prefix_endpoint_comparisons": {
+    "0": {
+      "ended_comparisons": 76,
+      "strict_matches": 72,
+      "unresolved_but_compatible": 4,
+      "incompatible": 0
+    },
+    "1": {
+      "ended_comparisons": 76,
+      "strict_matches": 68,
+      "unresolved_but_compatible": 8,
+      "incompatible": 0
+    },
+    "12": {
+      "ended_comparisons": 76,
+      "strict_matches": 76,
+      "unresolved_but_compatible": 0,
+      "incompatible": 0
+    },
+    "13": {
+      "ended_comparisons": 76,
+      "strict_matches": 76,
+      "unresolved_but_compatible": 0,
+      "incompatible": 0
+    },
+    "2": {
+      "ended_comparisons": 76,
+      "strict_matches": 72,
+      "unresolved_but_compatible": 4,
+      "incompatible": 0
+    },
+    "6": {
+      "ended_comparisons": 76,
+      "strict_matches": 76,
+      "unresolved_but_compatible": 0,
+      "incompatible": 0
+    }
+  },
+  "prefix_scope": "The 456 endpoint comparisons include shared registered prefixes.",
+  "isolated_python": "3.13.7",
+  "isolated_replay": [
+    {
+      "command": "python3 -I -B check.py",
+      "exit": 0,
+      "seconds": 1.246,
+      "scope": "Complete 456 archived endpoint checks, all 32+6 held and deterministic level-202 gateways, integer one-sided tails and rigorous 256-comparison information bounds."
+    },
+    {
+      "command": "python3 -I -B independent.py",
+      "exit": 0,
+      "seconds": 0.41,
+      "scope": "Independent 215-digit decimal evaluation resolved all 216 scores and six selected cells."
+    }
+  ],
+  "failed_control": {
+    "change": "Append a comment to the temporary copy of reference/bigboard.py.txt.",
+    "command": "python3 -I -B check.py",
+    "exit": 1,
+    "observed": "ValueError: Angular source binding changed: bigboard.py"
+  },
+  "fresh_USB_acquisition": {
+    "command": "../../../../../../../.venv/bin/python -B survey_inputs.py",
+    "exit": 0,
+    "inputs_sha256": "8dfb7c380f5dbb6809ea80bba1da13de719d22f578297a3c9183b191eaa5b479"
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/Level202.lean",
+    "from": "RER/Lean",
+    "exit": 0,
+    "assert_no_sorry_count": 6
+  },
+  "physical_scope": "The universal first material turn on this finite chart cannot finish for the specified faithful sharp-sector clock, Q=0 and common generator frame. Sampling and word-information bounds also require the independent-stock preparation, detection protocol and uniform address weighting. Relating its triangle count or information price to measured horizon area is an additional premise."
+}

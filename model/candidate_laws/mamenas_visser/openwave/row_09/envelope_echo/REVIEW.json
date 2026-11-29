@@ -1,0 +1,86 @@
+{
+  "schema": "oph.mv.scoped_envelope_echo_review.v1",
+  "reviewer": "/root/particle_design_review",
+  "reviewed_at": "2026-11-29T17:20:46.349268+07:00",
+  "source_hashes": {
+    "DESIGN.md": "fee66c3b6ad798dd82855a9e6cbf75ab58aef3a3c817f264b51ce235f59309ef",
+    "README.md": "4589095ac56409ba1b86c13752b19ce1db786a330d858b5c943c4d591e7c217a",
+    "__main__.py": "97b81c4a3f71e7e34ebffae00e1c3ee8a2e30fd671d7f41ab13572e9fd08f5a2",
+    "__init__.py": "0a420b0386d4dc90db5bb80e9597c59ca31e770d96b810701abfc8cd2c07ce46",
+    "EchoRecords.lean": "0974883bc40feab4134c33cd6fde401930823fe60a46aeebeb1f91024a1aaf7a",
+    "test_echo.py": "42dbb658b987011f14724324703fcd97f69029f234619d884a8fef54c690e995",
+    "results.json": "7df341096d660160ef3946b7f68c27551938226e30c5d21da4126c265a541e60"
+  },
+  "source_digest_line_manifest_sha256": "98ae8394de4d5547427134840c9c45e6445e081abc990240c3d182b6548489ee",
+  "digest_line_manifest_format": "SHA256 + two spaces + basename + newline, sorted by basename",
+  "dependency_hashes": {
+    "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/DESIGN.md": "fee66c3b6ad798dd82855a9e6cbf75ab58aef3a3c817f264b51ce235f59309ef",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/__main__.py": "97b81c4a3f71e7e34ebffae00e1c3ee8a2e30fd671d7f41ab13572e9fd08f5a2",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/__main__.py": "a6a80fb7a2875028432de42f2bd8d50da1a644bfcca75f1ad022a1151510c864",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/source.py": "06d80763bbc78ea8326ac70f41a0dcf5ee57698307b48beac63a596b23e514bf",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed"
+  },
+  "review_markdown_sha256": "d8a732e7d4c27d01cbeec4ce38a99cad8d654c91c016d4fcb5254f9095696f01",
+  "actual_independence": "Reviewer discussed general theorem interfaces; separate authors identified trace offset and produced payload. Independent source-unitary/guide-bank reconstruction used archived primitive coordinates and route compiler, no candidate/envelope/flight_coin imports. Author replays and tests separately disclosed.",
+  "scoped_component_verdict": "PASS",
+  "full_OW09_verdict": "HOLD",
+  "full_row_G6_clearance": false,
+  "submittable": false,
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_09.envelope_echo --check",
+      "exit_code": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo",
+      "exit_code": 0,
+      "result": "3 passed in 3.34s"
+    },
+    {
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/EchoRecords.lean",
+      "exit_code": 0
+    }
+  ],
+  "independent_checks": {
+    "complete_active_idle_guide_banks": 576,
+    "native_probability_max_archive_residual": 5.473694414392938e-13,
+    "calibration_phase_and_spatial_intervals_verified": true,
+    "all_original_calibration_spatial_control_counts_verified": true,
+    "finite_shell_comparisons_passed": 48,
+    "held_moving_comparisons": 36,
+    "uncentered_active_comparisons_failed": 22,
+    "total_uncentered_active_comparisons": 24
+  },
+  "claim_verdicts": [
+    {
+      "claim": "Actual source-matched relative determinant and rest-half-split calibration",
+      "verdict": "PASS",
+      "scope": "Specified two-register and single-register standards, with stated principal half-angle band."
+    },
+    {
+      "claim": "Common scalar unitary admission permits independently measured gain normalization",
+      "verdict": "PASS",
+      "scope": "Entire two-mode code and stated native_record wire/divider member, including idle reference."
+    },
+    {
+      "claim": "Measured centered returns close the finite lattice phase-shell consumer",
+      "verdict": "PASS",
+      "scope": "Same guided emitted material, fixed source settings, calibrated analyzer modes and logical epochs."
+    },
+    {
+      "claim": "Raw lower-laboratory-frequency negative slope proves negative intrinsic inertial mass",
+      "verdict": "REJECTED",
+      "scope": "Trace offset and envelope are distinct measured quantities."
+    },
+    {
+      "claim": "Intrinsic source mass or physical proper-time/four-momentum identification",
+      "verdict": "OPEN",
+      "scope": "Not inferred from this finite guided envelope alone."
+    }
+  ],
+  "resolved_findings": [],
+  "wire_member_scope": "Retained payload comparisons and tag retries; ordinary product service on separate delivered witnesses; standing coin on moving code. Individual wire tapes analytically marginalized.",
+  "frozen_submission_packets_edited": false,
+  "upstream_actions_performed": []
+}

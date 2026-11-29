@@ -1,0 +1,97 @@
+{
+  "protocol_sha256": "4ce2cf56c89594d6a42b181a499dd833a7cd1d4d5c36408ebd69a55f1d6ca32d",
+  "supplied_common_stretch": 2.0,
+  "quantile_order": [
+    0,
+    0.025,
+    0.5,
+    0.975,
+    1
+  ],
+  "populations": [
+    {
+      "level": 2,
+      "raw_sha256": {
+        "L2.gates": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+        "L2.internal": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e"
+      },
+      "total": 960,
+      "both_clocks_and_both_transitions": 316,
+      "by_transition": [
+        {
+          "eligible_near_one": 98,
+          "Q": [
+            0.94927653289,
+            0.9886879559,
+            1.0,
+            1.0112890507,
+            1.0534338155
+          ],
+          "below_unity": 11
+        },
+        {
+          "eligible_near_one": 88,
+          "Q": [
+            0.92865156814,
+            0.99833372165,
+            1.0,
+            1.0016692153,
+            1.076830142
+          ],
+          "below_unity": 6
+        }
+      ],
+      "both_near_one": 88,
+      "log_line_disagreement": [
+        0.0,
+        0.0,
+        0.0,
+        0.0056074766847,
+        0.0058243302047
+      ],
+      "both_near_and_equal_lines": 76
+    },
+    {
+      "level": 6,
+      "raw_sha256": {
+        "L6.gates": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+        "L6.internal": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56"
+      },
+      "total": 245760,
+      "both_clocks_and_both_transitions": 47730,
+      "by_transition": [
+        {
+          "eligible_near_one": 16061,
+          "Q": [
+            0.29438632648,
+            0.99225948976,
+            1.0,
+            1.0076548892,
+            3.3968969006
+          ],
+          "below_unity": 1352
+        },
+        {
+          "eligible_near_one": 15480,
+          "Q": [
+            0.80397620846,
+            0.99872175411,
+            1.0,
+            1.0012798819,
+            1.2438179009
+          ],
+          "below_unity": 1060
+        }
+      ],
+      "both_near_one": 15480,
+      "log_line_disagreement": [
+        0.0,
+        0.0,
+        0.0,
+        0.0052111967378,
+        0.014555219498
+      ],
+      "both_near_and_equal_lines": 13362
+    }
+  ]
+}

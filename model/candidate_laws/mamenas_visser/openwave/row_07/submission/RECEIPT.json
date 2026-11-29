@@ -1,0 +1,202 @@
+{
+  "schema": "openwave.research-receipt/1",
+  "candidate": "Mamenas–Visser Q=0",
+  "row": "OW-07",
+  "normative_clause": "a measured sign of −1 under a 2π rotation or under the exchange of two cores; a half turn that the dynamics selects against a polar control earns partial",
+  "registered_public_column": "Interval Echo",
+  "public_OpenWave_commit": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "RER_base_commit": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "evidence_version": "content-addressed local working-tree snapshot",
+  "observed_on": "2026-11-29",
+  "time_zone": "Asia/Bangkok",
+  "source_files_manifest": {
+    "root": "RER",
+    "local_file": "SOURCE_FILES.sha256",
+    "sha256": "320604f14a8acc84fce216849ce3efa14f81948b01bc52f75d899caa7bc3b0f9",
+    "method": "Observed project file reads and imported module sources, augmented with the candidate, protocol and immediate test sources. Entry paths are relative to RER."
+  },
+  "artifact_sha256": {
+    "headline.py": "ec19fc606a95424ad547a14192dcc1353b269058d465b16fb029416a36a8119e",
+    "inputs.json": "0a0f5b2127dc9d35c5f6acb2db0f15cd81fcb0a7055838645c8ee1536d4dfb2c",
+    "counts.json.gz": "f1c58f043ccd48d8c9613b14f06a199dd414f8ebc27b0fd10818121db9d444fd"
+  },
+  "core_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "measurement_source_sha256": "5fa2a97571dfb90b332c9fe48e30b29696542f96f4b81355bfdafd1aa62b3fcd",
+  "candidate_grade": "Open",
+  "filing_decision": "HOLD",
+  "upstream_mark_requested": null,
+  "prospective_seeds_opened": false,
+  "result": "Two independently prepared identical odd dimers give positive entire-object exchange.",
+  "row_disposition": "Resolved native odd-pair fringe +1; marked-location 0; supplied symmetric joint phase -1; native fermionic exchange on an electron remains open.",
+  "physical_preparation_and_readout": "Two native, disjoint triangular faces and two rungs; 16 phase settings, two labs.",
+  "execution_method": "Full resolved 27 by 27 two-lane amplitudes, 4-coherent-path Gram matrices, all sign words, final vacancy pairs, two-rung parities and optical refusals.",
+  "calibrations": "Port-4 projected level-13 preparations, inverse native turns, normal axial hosts and two supplied coherent phase dials.",
+  "targeted_control": "Record first vacancy location, or attach π only to simultaneous visits while preserving each separate lane calibration.",
+  "sampling": "Joint 99% Hoeffding bounds across labs, arms, both quadratures, all parity and dial settings; maximum radius below 0.03270.",
+  "data_origin": "Exact or floating-point finite model probabilities; seeded aggregate multinomial or binomial simulations for separate observers. No physical laboratory observation.",
+  "development_seeds": [
+    743071,
+    743089
+  ],
+  "known_before_run": "Previous single-core coherent exchange, ordinary tensor-product permutation, source heralds and the polar rotation control were known. The four dimer-parity banks and joint Fourier coefficients are new development results.",
+  "pre_acquisition_upstream_task": null,
+  "code_and_design_frozen_publicly_before_run": false,
+  "author_replay": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_07.composite_exchange.measure",
+    "virtual_env_python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "exit": 0,
+    "checks": "saved JSON text and (where applicable) decompressed complete count table match the independent working-copy rerun byte-for-byte",
+    "explicit_first_record_flag": "--write",
+    "default_mode": "read-only",
+    "regression_test_count": 2,
+    "regression_failures": 0
+  },
+  "headless_isolated": {
+    "command": "python3 -I -B headline.py",
+    "python": "3.13.7",
+    "elapsed_seconds": 0.326,
+    "exit": 0,
+    "mutations_expected_nonzero": {
+      "scientific": 1,
+      "denominator": 1
+    },
+    "result": {
+      "native": [
+        [
+          1,
+          1,
+          1.0,
+          [
+            1.00012993,
+            1.00091142
+          ]
+        ],
+        [
+          1,
+          -1,
+          0.0,
+          [
+            -0.00109085,
+            -0.00099725
+          ]
+        ],
+        [
+          -1,
+          1,
+          0.0,
+          [
+            0.00025195,
+            0.00089382
+          ]
+        ],
+        [
+          -1,
+          -1,
+          1.0,
+          [
+            0.9997599,
+            0.99942696
+          ]
+        ]
+      ],
+      "record": [
+        [
+          1,
+          1,
+          0.0,
+          [
+            -0.00018945,
+            0.00100854
+          ]
+        ],
+        [
+          1,
+          -1,
+          0.0,
+          [
+            -0.00131282,
+            -0.00018229
+          ]
+        ],
+        [
+          -1,
+          1,
+          0.0,
+          [
+            7.116e-05,
+            -0.00090809
+          ]
+        ],
+        [
+          -1,
+          -1,
+          0.0,
+          [
+            0.00033148,
+            0.00063974
+          ]
+        ]
+      ],
+      "joint_phase": [
+        [
+          1,
+          1,
+          -1.0,
+          [
+            -1.00019387,
+            -0.99985832
+          ]
+        ],
+        [
+          1,
+          -1,
+          0.0,
+          [
+            -0.00078699,
+            0.00072776
+          ]
+        ],
+        [
+          -1,
+          1,
+          0.0,
+          [
+            -7.99e-05,
+            0.00111807
+          ]
+        ],
+        [
+          -1,
+          -1,
+          -1.0,
+          [
+            -1.00102371,
+            -0.99977197
+          ]
+        ]
+      ]
+    }
+  },
+  "mutations": {
+    "scientific": "Declare the native odd-odd exchange expectation negative",
+    "denominator": "Increase an upstream failed-herald count by five"
+  },
+  "reproducibility": "Isolated offline headline uses stdlib and bounded adjacent inputs. The authors’ full source and regressions use the RER tree; no reviewer code imported.",
+  "open_gates": [
+    "prospective public timing",
+    "independent outgoing audit and candidate pin",
+    "full physical criterion",
+    "owner release and maintainer decision"
+  ],
+  "full_inputs": {
+    "results": "inputs.json",
+    "raw_counts": "counts.json.gz",
+    "numerical_source": "../composite_exchange/measure.py",
+    "design": "../composite_exchange/DESIGN.md",
+    "scope": "METHOD_NOTE.md",
+    "prior_knowledge": "PREREG.json",
+    "checklist": "CHECKLIST.md"
+  }
+}

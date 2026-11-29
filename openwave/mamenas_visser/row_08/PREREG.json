@@ -1,0 +1,16 @@
+{
+  "schema": "oph.local_reproduction_registration.v1",
+  "packet": "OW-08",
+  "type": "known-result reproduction and source-identification audit",
+  "prospective": false,
+  "upstream_task": null,
+  "target_known": true,
+  "prior_results_known": true,
+  "pushed_before_acquisition": false,
+  "claim": "No prospective prediction or in-platform execution is claimed.",
+  "gates": {
+    "component_probability_error": 2e-12,
+    "full_criterion": "HOLD: same-pair conversion and outgoing radiative energy transfer is unestablished"
+  },
+  "source_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3"
+}

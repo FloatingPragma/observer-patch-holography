@@ -1,0 +1,14 @@
+# OW-28 draft — can a shared repair rule select a cosmological horizon?
+
+**Withheld. No matrix or pin change is requested.** An astronomical interval selects one discrete OPH level. A proposed native refinement rule measured on Mamenas–Visser does not select that horizon, and the fixed level’s amplitude misses the full DESI BAO+CMB posterior. The admitted M10 pin remains marked 🚧 at the inspected upstream revision. [Official cell](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L464)
+
+- The criterion requires Λ from the model’s own mechanism without a fit, its open premises and a falsification. The level choice is externally constrained. An intrinsic horizon algebra, operational area conversion, stopping law and native common expansion history are unresolved. [Criteria and alternatives](DESIGN.md)
+- At fixed pixel, level 202 gives $1.070822795\times10^{-52}$ m⁻² and 55.26745 km/s/Mpc. Level 212 gives $1.021216197\times10^{-58}$ m⁻² and 0.05397212 km/s/Mpc. The rate is inversely proportional to $2^L$. The exact screen amplitude at level 202 is 4.28429 posterior SD below the BAO+CMB mean over 59,891 weighted released samples. [Derivation and physical hypotheses](METHOD_NOTE.md)
+- The whole-sphere four-visit trigger fractions are 46.87855% and 46.87608% on the two held screens. Connected mesh conformity turns a single request into uniform subdivision. The tested rule has probability below $5.741\times10^{-9}$ of ever stopping under the specified preparation. An alternate trigger overspends the price. [Counts and controls](RECEIPT.json) · [Local roadmap task](TASK.md)
+- The headless command `python3 -I -B headline.py` reads all posterior rows, checks the intervals and the six screen censuses and runs in about 0.30 seconds on Python 3.13.7, arm64 macOS. [Reproduction entry point](headline.py) · [Observer comparison figure](../../gravity_geometry/row28_level/observer_comparisons/observer-comparison.svg)
+
+The local scientific source is `70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555`. Public prerequisite `6bf94c39e82f255cdcab6e01a8593a3ba70c69d3` does not contain this complete evidence. This draft has no registered upstream task, approved candidate move or owner-cleared release. The designated reviewer binds the independent audit to the local files. [Source inventory](SOURCES.json) · [Withheld matrix wording](CELL.md)
+
+The owner’s public gravity view illustrates Interval Echo with the Einstein closure and coupling supplied. The Mamenas–Visser measurements here come from the local headless acquisition and its frozen records. [Owner’s simulation index](https://floatingpragma.ai/oph/simulation/) · [Interval Echo gravity view](https://floatingpragma.ai/oph/simulation/simulations/gravity/) · [Local research readout](../README.md)
+
+[Completed submission checklist](CHECKLIST.md) · [Independent review](../../submission_preparation/review/REVIEW.md)

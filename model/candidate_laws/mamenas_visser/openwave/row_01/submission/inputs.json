@@ -1,0 +1,126 @@
+{
+  "construction": "Three adaptive native contacts, complete observer records",
+  "letters": "AA/BB/AB bit code and both post-service sector bits per contact",
+  "raw_columns": [
+    "word",
+    "probability",
+    "word and linear plus",
+    "word and circular plus",
+    "regional impulse",
+    "complement impulse",
+    "circular plus draws",
+    "circular minus draws"
+  ],
+  "shots_per_arm": 1048576,
+  "ports": [
+    0,
+    5,
+    1
+  ],
+  "source_sha256": "de54cc574f1397aea9ad43bd1d83a5a8841868ba32ca16b7e16c631207099d6c",
+  "raw_uncompressed_sha256": "5c41bc66564092b6bfa13eb0da14e4a4f2d8977aba97d5784130f38eb925fa12",
+  "labs": [
+    {
+      "seed": 740121,
+      "source_tape_seed": 731011,
+      "winding": [
+        1,
+        -1
+      ],
+      "results": {
+        "0/0": {
+          "TV": {
+            "record": 0.0,
+            "with_linear": 0.0,
+            "with_circular": 0.317483539474
+          },
+          "positive_impulses": {
+            "0,0": 1.0
+          }
+        },
+        "0/1": {
+          "TV": {
+            "record": 0.0,
+            "with_linear": 0.0,
+            "with_circular": 0.189272013916
+          },
+          "positive_impulses": {
+            "0,2": 0.702960739495,
+            "2,0": 0.297039260505
+          }
+        },
+        "1/0": {
+          "TV": {
+            "record": 0.012162690143,
+            "with_linear": 0.027547570297,
+            "with_circular": 0.329498650601
+          },
+          "positive_impulses": {
+            "0,0": 1.0
+          }
+        },
+        "-1/0": {
+          "TV": {
+            "record": 0.012162690143,
+            "with_linear": 0.027547570297,
+            "with_circular": 0.341585339503
+          },
+          "positive_impulses": {
+            "0,0": 1.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 740127,
+      "source_tape_seed": 731012,
+      "winding": [
+        1,
+        -1
+      ],
+      "results": {
+        "0/0": {
+          "TV": {
+            "record": 0.0,
+            "with_linear": 0.0,
+            "with_circular": 0.318556356048
+          },
+          "positive_impulses": {
+            "0,0": 1.0
+          }
+        },
+        "0/1": {
+          "TV": {
+            "record": 0.0,
+            "with_linear": 0.0,
+            "with_circular": 0.1905005888
+          },
+          "positive_impulses": {
+            "0,2": 0.703096773086,
+            "2,0": 0.296903226914
+          }
+        },
+        "1/0": {
+          "TV": {
+            "record": 0.011084444856,
+            "with_linear": 0.026907064296,
+            "with_circular": 0.330053419293
+          },
+          "positive_impulses": {
+            "0,0": 1.0
+          }
+        },
+        "-1/0": {
+          "TV": {
+            "record": 0.011084444856,
+            "with_linear": 0.026907064296,
+            "with_circular": 0.342182731256
+          },
+          "positive_impulses": {
+            "0,0": 1.0
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "reviewer": "Codex nuclear reviewer",
+  "independence": "Independent of both radial and three-coordinate producer code. The checker imports NumPy/SciPy, uses only the committed raw/public data and constructs its own field, schedule, local Kraus effects, geometry quotient and singular/sign conventions.",
+  "decision": {
+    "finite_rer_domain": "Demonstrated on the expressly supplied reduced radial instrument, at the registered 5% comparison resolution. Four standing levels and characteristic spacings meet the literal local test on that instrument.",
+    "candidate_origin_A6": "FAIL. The effective radial encoding, coherent source-to-probe coupling, charge admission and extended collection range were selected to address this row. Alternative settings materially change the outcome.",
+    "upstream_expected": "Partial",
+    "upstream_complete_submission": "HOLD",
+    "three_coordinate_domain": "Independent dipole-visible work levels are established on the finite cubic instrument. That different source, kinetic work observable and inferred time-composition rule do not yield the same four-binding prediction."
+  },
+  "independent_measurements": [
+    "All 36 configurations, both finite station postings plus each ideal posting. Independently compose the scalar source plates with rank-one bond projectors and recompute the five lowest phases, the three binding ratios and the three transition ratios. Maximum difference from published eigenphases 5.8e-13 rad.",
+    "Direct complex Schur gives all 478 phases at each of three decisive postings, 1434 complex eigenphases altogether. The first four eigenvectors have 0,1,2,3 sign nodes. Fresh released position and odd-projector banks agree. Source-off finite rail has positive floor. No empirical hydrogen level enters its zero.",
+    "From raw AA and AB counts independently rebuild each local first-stock contrast. Propagate measured sine-quadrature errors from every pickup and native half/full/endpoint gate to the eigenphase bounds. Independently contract 37 signed live and returned-word Kraus outcomes at both angles for all 12 cartridge types per lab. Norm on the complete vacuum/one-mark code is 1/64 for a grant. Parking the native turn changes the projected gate. The 24 cartridge station banks agree within the declared precision. A further independent Cartesian rotation calculation checks the full and half source phases on all 478 postings at both stations.",
+    "Full inverse Dirichlet cubic Laplacian from a sine transform checks the near-source Green values; a separate adaptive log-time integral, using an exact lattice Fourier variable for the short-time heat kernel and a finite sine sum later, checks hits, escapes and visits at radii 1,16,256,478 on B=32768 and 1048576 in 2D and 3D. Short controls comprise 131072 complete original trajectories. The far-wall draws aggregate exact finite laws; individual histories were walked on the short collectors.",
+    "Only one of the 36 settings places all six station binding intervals (n=2/3/4 at two stations) inside the registered 5% windows. Far-wall ideal fractions 0.245490607, 0.108445270 and 0.059998664. Union of reported intervals 0.245017\u20130.245967, 0.108024\u20130.108877 and 0.059598\u20130.060410. Simultaneous adjacent-gap envelope 0.180443\u20130.182831 against 5/27=0.185185. This held gap is within the 5% criterion and its uncertainty distinguishes exact hydrogen from the finite model.",
+    "The 716-gate whole-rail conditional clock costs 64^-716 even before counting parked self checks; zero grants on either 2^36-stock full rail bank. The localized causal cone registered 16403/16088 completions among 2^50 independent launches per station. Finite composition on the measured local code establishes whole-period stationary phases. Measured release profiles and a local completed period have distinct denominators.",
+    "For the separate cubic instrument, construct a full ground-to-wall first-hit field by a 3-D Dirichlet sine transform. On both boards independently build the even and odd-coordinate orbit spaces, count all six signed neighbors, diagonalize both kinetic clocks, then calculate the true signed coordinate matrix elements from the independent eigenvectors. Check original hit banks and the measured work from each signed odd-contact and sampled potential-energy sum.",
+    "At guide R=59, ratios are 1.138241693 on pi/5 and 1.394496989 on pi/2, with the first two absolute dipoles respectively (1.4173853,0.6573573) and (5.3164232,2.9631951). R=29 ratios are 1.219600685 and 2.100701801. A positive energy on such a rail is a box level. The cubic query needs 48 local grants at 1/5832 each; no complete query was observed, captured phase-hand calibrations have both signs, and global continuous-time composition remains a separate assumption."
+  ],
+  "challenge_resolved": "The two central physical-unit transition predictions are within 0.4% after the one measured anchor. Their complete confidence envelopes extend past that narrow number and exclude the exact physical lines. The six scoped binding intervals still meet the registered 5% test.",
+  "replay": "python model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/review/audit_check.py .",
+  "sha256": {
+    "REGISTRATIONS.sha256": "c60a1c5f61f7d4315e6b45fb8d94b6403fa3a97d04c6d1c3b19d063c83682a4d",
+    "RESULTS.json": "93b4bf94bb1a6c64dc517eea8424e702f78e96d5b9269e7d285e48e72e8f92ab",
+    "RECORDS.json.gz": "47b07e5ae67c7b28d15970f8ae78c9c5cb31bae1d59f23bf040c5a4847d9f55a",
+    "CONTROLS.json": "a78ee65d1f08fb8d5c87543454ebbe15b8d01067299a982dc1beadaca3966542",
+    "review/audit_check.py": "fccaf83c20d2980e696947765a30f98649f4bca8a6c86db3e1eb03a6b8234d82",
+    "../three_coordinate_orbitals/RESULTS.json": "5f1d34e3da615b2bafb7c8b613a6c344784a1b6451f87c7d9572a40a13d5fe01"
+  }
+}

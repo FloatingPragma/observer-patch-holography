@@ -1,0 +1,61 @@
+{
+  "scope": "Producer's numerical and custody checks; independent scientific review is separate.",
+  "clean_local_inputs": [
+    "check.py",
+    "verify.py",
+    "verify_active.py",
+    "verify_herald.py",
+    "DESIGN.md",
+    "HERALD.md",
+    "ACTIVE.md",
+    "records.zip",
+    "active-records.zip",
+    "herald-records.zip",
+    "results.json",
+    "active-results.json",
+    "herald-results.json"
+  ],
+  "offline_command": "python3 -I -B check.py",
+  "offline_time_seconds": 11.13,
+  "offline_python": "3.13.7",
+  "offline_exit": 0,
+  "bounded_stdout_sha256": "8cdfdd345d2b854b8b245c83c3574d517ccadada530a0f09fe54601c51a1b058",
+  "local_scientific_mutations": {
+    "native_release_replaced_by_sham": "native remote transmission unresolved",
+    "receiver_word_changes_under_cut": "private release changes a cut receiver word"
+  },
+  "checked_local_markdown_targets": 34,
+  "lean_command": "lake env lean -j1 model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/arrival_records/ReceiverCut.lean (absolute module path from RER/Lean)",
+  "lean_proved_declarations": 10,
+  "lean_exit": 0,
+  "native_reacquisition": {
+    "ordinary_trace_and_cut": {
+      "entry": "acquire.py",
+      "exit": 0,
+      "archive": "records.zip"
+    },
+    "herald": {
+      "entry": "acquire_herald.py",
+      "exit": 0,
+      "archive": "herald-records.zip"
+    },
+    "active_collar": {
+      "entry": "acquire_active.py",
+      "exit": 0,
+      "archive": "active-records.zip"
+    }
+  },
+  "kernel_comparison": "kernel.json",
+  "source_fingerprints": {
+    "DESIGN.md": "67e7bae77edd63e396cf99aad07ae0aa08d11f55970cedbe9ad5c0abc39a88e7",
+    "HERALD.md": "5e5deeeece7fa6b1cbd2318ce69d1dc2bd6e2e5d93c4e94f5ca891a073d6e3a5",
+    "ACTIVE.md": "dde9c934853254e8d46aa9af829e8a39ff2145e4f286439d02f21636b7e5f867",
+    "observer.patch": "bf285434ea6975de02fdc39bddb31a932b624548c0f75b0b698559a7c7f4101b",
+    "observer.hpp": "a5c0fe66977c2e5605cd1467641f4db02171bcd654b39684627df89133581f91",
+    "herald.patch": "5648896f1b91b3119b181c74caed09037b6115bb9e194c66f78fde29ab80b259",
+    "ReceiverCut.lean": "4b0a8d86b6dcf8884f25726b06a8656e28d1542d8bd24b2e2df0e7e4f1556aac",
+    "records.zip": "bbd711e8c1d304e28969a21140ebbd42aea38558224f61cd956e33a0e43fea8f",
+    "herald-records.zip": "bee97632399bf51e65c85377c236b60c553938f3619e7c8eb8887a325ff9c7b5",
+    "active-records.zip": "795b2b96efe5dd97b93671d9415ac295888347d16d4aad6bc87bb3d136db26f5"
+  }
+}

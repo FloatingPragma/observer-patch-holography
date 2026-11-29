@@ -980,10 +980,13 @@
     "Lean/Geometry/RestFiberShellTransport.lean",
     "Lean/Geometry/InverseSquareShellLaw.lean",
     "Lean/Geometry/SpatialReadbackSoldering.lean",
-    "Lean/SourceLaw/ChargedRegisterPole.lean"
+    "Lean/SourceLaw/ChargedRegisterPole.lean",
+    "model/experiments/mamenas_visser_family_measurements/rest_mass/RestReadout.lean"
    ],
    "model": [
     "code/matched_einstein_limit/record_masses/guide.json",
+    "model/experiments/mamenas_visser_family_measurements/rest_mass/README.md",
+    "model/experiments/mamenas_visser_family_measurements/rest_mass/results.json",
     "code/matched_einstein_limit/record_masses/reference.json",
     "model/evaluation/EVIDENCE.md",
     "model/candidate_laws/interval_echo/openwave/row_30_collective/README.md",
@@ -1810,6 +1813,9 @@
     "Lean/Screen/AssembledActionComposition.lean"
    ],
    "model": [
+    "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md",
+    "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/tangent.json",
+    "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/reference.json",
     "code/a5_closure/README.md",
     "code/a5_closure/port_current_inner_certificate.py",
     "code/a5_closure/receipts/port_current_inner_reference.receipt.json",
@@ -2666,7 +2672,11 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2703,7 +2713,12 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2740,7 +2755,12 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2777,7 +2797,12 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2814,7 +2839,12 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2851,7 +2881,11 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3026,7 +3060,11 @@
     "model/experiments/interval_echo_defect_catalogue/particle_search/guide_coincidences.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/results.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/spatial.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/time_read.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/time_read.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3112,7 +3150,11 @@
     "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json",
     "model/experiments/interval_echo_defect_catalogue/motion/README.md",
     "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/shared_recoil.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/shared_recoil.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3196,7 +3238,11 @@
     "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json",
     "model/experiments/interval_echo_defect_catalogue/motion/README.md",
     "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/shared_recoil.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/shared_recoil.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3226,7 +3272,8 @@
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_09_neutral/charge_profile/ChargeRecords.lean",
     "code/a5_closure/neutral_observer/NeutralProjectors.lean",
-    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/RemoteFlavour.lean"
+    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/RemoteFlavour.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -3248,7 +3295,13 @@
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/audit.py",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/counts.json",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/neutrinos/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/results.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3278,7 +3331,8 @@
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_09_neutral/charge_profile/ChargeRecords.lean",
     "code/a5_closure/neutral_observer/NeutralProjectors.lean",
-    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/RemoteFlavour.lean"
+    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/RemoteFlavour.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -3300,7 +3354,13 @@
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/audit.py",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/counts.json",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/neutrinos/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/results.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3330,7 +3390,8 @@
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_09_neutral/charge_profile/ChargeRecords.lean",
     "code/a5_closure/neutral_observer/NeutralProjectors.lean",
-    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/RemoteFlavour.lean"
+    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/RemoteFlavour.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -3352,7 +3413,13 @@
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/audit.py",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/counts.json",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/neutrinos/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/results.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3385,7 +3452,8 @@
     "Lean/Screen/SeamCurrentFreePhotonLift.lean",
     "Lean/Screen/SeamMaxwellContinuum.lean",
     "Lean/Screen/Z6Descent.lean",
-    "Lean/Screen/ExteriorSelection.lean"
+    "Lean/Screen/ExteriorSelection.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/LiveAperture.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -3397,7 +3465,14 @@
     "code/electromagnetism/seam_maxwell_continuum.py",
     "code/electromagnetism/runtime/seam_maxwell_continuum_receipt.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/gauge_bosons/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/gauge_bosons/detector_audit.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/gauge_bosons/detector_audit.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/live_results.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md"
    ],
    "papers": [
     "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf",
@@ -3426,7 +3501,12 @@
     "code/defect_particle_classes/results.json",
     "model/experiments/interval_echo_gauge/README.md",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_22_confinement/records.json"
+    "model/candidate_laws/interval_echo/openwave/row_22_confinement/records.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/momentum/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/shared_frames/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md"
    ],
    "papers": [
     "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf",
@@ -3453,11 +3533,18 @@
    ],
    "lean": [
     "Lean/Screen/ChargedCurrentDictionary.lean",
-    "Lean/Screen/ElectroweakBreakingComposition.lean"
+    "Lean/Screen/ElectroweakBreakingComposition.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/LocalCharge.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
-    "code/defect_particle_classes/results.json"
+    "code/defect_particle_classes/results.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/w_resonance/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/w_resonance/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3487,7 +3574,15 @@
     "Lean/Screen/ElectroweakBreakingComposition.lean"
    ],
    "model": [
-    "model/evaluation/SCORECARD.md"
+    "model/evaluation/SCORECARD.md",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/sector_results.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3530,7 +3625,10 @@
     "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/apparatus.py",
     "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/results.json",
     "model/experiments/interval_echo_defect_catalogue/particle_search/higgs/results.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/higgs/source_read.json"
+    "model/experiments/interval_echo_defect_catalogue/particle_search/higgs/source_read.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/scalar_boson/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/scalar_boson/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3562,7 +3660,11 @@
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/results.json",
     "code/a5_closure/receipts/port_current_inner_reference.receipt.json",
     "code/defect_particle_classes/PROOF.md",
-    "code/defect_particle_classes/results.json"
+    "code/defect_particle_classes/results.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/nucleons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/nucleons/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3599,7 +3701,11 @@
     "model/candidate_laws/interval_echo/openwave/row_14_profile/scattering/README.md",
     "model/candidate_laws/interval_echo/openwave/row_14_profile/scattering/results.json",
     "model/candidate_laws/interval_echo/openwave/row_14_profile/free_release/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_14_profile/free_release/results.json"
+    "model/candidate_laws/interval_echo/openwave/row_14_profile/free_release/results.json",
+    "model/experiments/mamenas_visser_family_measurements/family_hypotheses/nucleons/README.md",
+    "model/experiments/mamenas_visser_family_measurements/family_discriminators/nucleons/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
@@ -3861,7 +3967,13 @@
    "lean": [
     "Lean/SourceLaw/ChargedRegisterPole.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean",
-    "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/flavor_search/ThreeArmFlavor.lean"
+    "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/flavor_search/ThreeArmFlavor.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/DaughterOrder.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/BondRecords.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/PhysicalScale.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/WindowEscape.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/LocalReturn.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -3898,7 +4010,18 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/collected.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json",
     "model/experiments/interval_echo_defect_catalogue/README.md",
-    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json"
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/rebooking/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json"
    ],
    "papers": [
     "docs/EMPIRICAL_STATUS.md",
@@ -4538,9 +4661,14 @@
    "lean": [
     "Lean/ObserverPatchHolography/CapacityNonidentifiability.lean",
     "Lean/ObserverPatchHolography/GlobalCapacityAttachment.lean",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/Frame.lean"
+    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/Frame.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/SurveyClocks.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/Level202.lean"
    ],
    "model": [
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/results.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/README.md",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity.json",
@@ -4578,7 +4706,11 @@
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity_distances.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/replay.py",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/verify.py",
-    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/results.json"
+    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/sky.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/quiet-gates.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/results.json"
    ],
    "papers": [
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
@@ -5226,9 +5358,13 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/DirectionalSources.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/OrdinaryPassage.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/SharedApertures.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/TaggedClockCurrent.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/TaggedClockCurrent.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean"
    ],
    "model": [
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/paid-energy.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/results.json",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/exterior_field/analysis.json",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/analysis.json",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/records.json",
@@ -5582,7 +5718,10 @@
     "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/passive.py",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/readers.py",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/records.json",
-    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/replay.py"
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/replay.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/results.json"
    ],
    "papers": [
     "openwave/interval_echo/row_19/selected_collar/reference_read.json",
@@ -5883,7 +6022,8 @@
     "model/candidate_laws/interval_echo/openwave/row_01_charge/released_half_walls/WallCharge.lean",
     "model/candidate_laws/interval_echo/openwave/row_01_charge/released_half_walls/charge_identification/LocalCharge.lean",
     "model/candidate_laws/interval_echo/openwave/row_01_charge/compact_boundary/QuietBoundary.lean",
-    "Lean/Screen/DiscreteCoulombGreen.lean"
+    "Lean/Screen/DiscreteCoulombGreen.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/CapCharge.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -5915,7 +6055,9 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/fresh_arrival/README.md",
     "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/radial_probe/results.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/radial_probe/finite_pin/results.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/cycle_flux/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/cycle_flux/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/results.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -5936,7 +6078,13 @@
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean",
     "Lean/Dynamics/CyclicEnergy.lean",
     "model/experiments/interval_echo_lepton_register/phase_feedback/MeasuredDwell.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/DaughterOrder.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/BondRecords.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/PhysicalScale.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/WindowEscape.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/LocalReturn.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6000,7 +6148,18 @@
     "model/experiments/interval_echo_defect_catalogue/README.md",
     "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json",
     "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/results.json"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/rebooking/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -6023,7 +6182,8 @@
     "model/candidate_laws/interval_echo/openwave/row_03_clock/wall_arrival/WallBand.lean",
     "model/candidate_laws/interval_echo/openwave/row_03_clock/polar_island/PassiveRead.lean",
     "model/candidate_laws/interval_echo/openwave/row_03_clock/free_end/FreeEnd.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_03/MaterialClock.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_03/MaterialClock.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/HandoffBalance.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6078,7 +6238,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_03/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_03/polarized.json",
     "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/results.json"
+    "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/results.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -6154,7 +6316,8 @@
    "lean": [
     "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/magnetic_response/CurrentReflection.lean",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/StaticThreshold.lean",
-    "Lean/SourceLaw/ExteriorHeadCurrent.lean"
+    "Lean/SourceLaw/ExteriorHeadCurrent.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/RealRelay.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6179,7 +6342,9 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/weak_probe.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/records.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/collected.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/results.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -6203,7 +6368,8 @@
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/composite_exchange/RigidExchange.lean",
     "model/experiments/interval_echo_angular/charged_orientation/rest_spin_search/WheelPole.lean",
     "model/experiments/interval_echo_angular/charged_orientation/winding_exchange/MatchedWinding.lean",
-    "Lean/SourceLaw/ExteriorHeadCurrent.lean"
+    "Lean/SourceLaw/ExteriorHeadCurrent.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/ExteriorAngular.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6241,7 +6407,10 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/records.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/records.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/collected.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/retained.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
@@ -6271,7 +6440,9 @@
     "model/experiments/interval_echo_angular/charged_orientation/aklt_edge/EndpointAlgebra.lean",
     "model/experiments/interval_echo_angular/charged_orientation/flux_doublet/passive_faces/LocalFiber.lean",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_rotation/EnergyOrder.lean",
-    "model/candidate_laws/interval_echo/openwave/electron_field/dressed_exchange/intact_path/junction/marker_transfer/native_lift/NativeRecordPhase.lean"
+    "model/candidate_laws/interval_echo/openwave/electron_field/dressed_exchange/intact_path/junction/marker_transfer/native_lift/NativeRecordPhase.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/CrossedPairs.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/RetainedSigns.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6350,7 +6521,11 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/dressed_exchange/intact_path/junction/results.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/dressed_exchange/intact_path/junction_flight/records.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/dressed_exchange/intact_path/junction/marker_transfer/results.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/dressed_exchange/intact_path/junction/marker_transfer/native_lift/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/dressed_exchange/intact_path/junction/marker_transfer/native_lift/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/results.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
@@ -6365,10 +6540,15 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Every charged particle has an antiparticle with which it annihilates into radiation, as in positronium decay to two or three photons.",
-   "why": "Producing conjugate pairs that annihilate into radiation quanta tests whether a model's matter carries charge conjugation and couples to light.",
+   "why": "The Mamenas–Visser source closes the local pair-to-neutral-energy primary through measured native clock and charge records; the main-law observable and universal antiparticle/positronium identification remain separate.",
    "premises": [],
    "lean": [
-    "model/candidate_laws/interval_echo/openwave/row_08_annihilation/material_separator/PinnedRead.lean"
+    "model/candidate_laws/interval_echo/openwave/row_08_annihilation/material_separator/PinnedRead.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/PairRecords.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/ChargeClosure.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/ClockContext.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/MatchedWire.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6397,7 +6577,25 @@
     "model/candidate_laws/interval_echo/openwave/row_08_annihilation/material_separator/neutral_field.py",
     "model/candidate_laws/interval_echo/openwave/row_08_annihilation/material_separator/results.json",
     "model/candidate_laws/interval_echo/openwave/row_08_annihilation/material_separator/separator.py",
-    "model/candidate_laws/interval_echo/openwave/row_08_annihilation/material_separator/test_separator.py"
+    "model/candidate_laws/interval_echo/openwave/row_08_annihilation/material_separator/test_separator.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/antimatter/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -6422,7 +6620,13 @@
     "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/ReceiverBound.lean",
     "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parent_preparation/ParentRead.lean",
     "openwave/interval_echo/row_09/full_band/FullBand.lean",
-    "openwave/interval_echo/review_09_30_local/BathRead.lean"
+    "openwave/interval_echo/review_09_30_local/BathRead.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/RecordTransfer.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/EchoRecords.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/GuideEnergy.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/SourceBranch.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6574,7 +6778,31 @@
     "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/README.md",
     "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/FAR_PROTOCOL.md",
     "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.py",
-    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.json"
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/REVIEW.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/REVIEW.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -6922,7 +7150,14 @@
    "why": "Ten finite material inventories bind and a trimer has eight resolved subthreshold levels, while physical isotope assignments, nuclear spectra and halo lifetimes remain open.",
    "premises": [],
    "lean": [
-    "model/candidate_laws/interval_echo/openwave/row_17_nuclei/sign_fragments/SignedFragments.lean"
+    "model/candidate_laws/interval_echo/openwave/row_17_nuclei/sign_fragments/SignedFragments.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/DaughterRecords.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/JointMeters.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/ThresholdRecords.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/IndependentBanks.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/Connected.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/Daughter.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6937,7 +7172,33 @@
     "model/candidate_laws/interval_echo/openwave/row_17_nuclei/sign_fragments/counts.json",
     "model/candidate_laws/interval_echo/openwave/row_17_nuclei/sign_fragments/collisions.json",
     "model/candidate_laws/interval_echo/openwave/row_17_nuclei/sign_fragments/collisions.py",
-    "model/candidate_laws/interval_echo/openwave/row_17_nuclei/like_stock/outer_pair/counts.json"
+    "model/candidate_laws/interval_echo/openwave/row_17_nuclei/like_stock/outer_pair/counts.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/verify.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/THRESHOLDS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/RECEIPT.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/PHYSICAL.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/review/SCIENCE.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW17.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/RESULTS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PARTITIONS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESOURCE.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESULTS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/INITIAL_BANKS.json.gz"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
@@ -6991,7 +7252,9 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapStress.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/RelayPopulation.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/FullRelayRange.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/PublishedSourcePopulation.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/PublishedSourcePopulation.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/PaidShells.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7097,7 +7360,11 @@
     "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/galaxies.json",
     "code/matched_einstein_limit/record_masses/relay_population/full_network/results.json",
     "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/calibration.json",
-    "code/cosmology/collective_lensing/growth_history/results.json"
+    "code/cosmology/collective_lensing/growth_history/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/results.json"
    ],
    "papers": [
     "openwave/interval_echo/row_19/DECISION.md",
@@ -7205,7 +7472,10 @@
    "premises": [],
    "lean": [
     "Lean/Screen/EndpointGroundWork.lean",
-    "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/MobileString.lean"
+    "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/MobileString.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/JointMeters.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/IndependentBanks.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7232,7 +7502,38 @@
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/results.json",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/ruler.json",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/ruler.py",
-    "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/test_mobile_string.py"
+    "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/test_mobile_string.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/mobile_colour/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/mobile_colour/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/COLOUR_RECEIPT.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/RECEIPT.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/RECEIPT.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/INFERENCE.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/ORIGINAL.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/RECORDS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/INFERENCE.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/SOURCES.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/review/SCIENCE.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW22.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/RECORDS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/INFERENCE.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/SOURCES.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/INFERENCE.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/RECORDS.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -7310,7 +7611,9 @@
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/resonant_delivery/ResonantTransfer.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/emission_channels/EmissionBound.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/level_transfer/ObserverTransfer.lean",
-    "model/candidate_laws/interval_echo/openwave/row_24_decay/fork/ChargeWitness.lean"
+    "model/candidate_laws/interval_echo/openwave/row_24_decay/fork/ChargeWitness.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/RecordTransfer.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7341,7 +7644,11 @@
     "model/candidate_laws/interval_echo/openwave/row_24_decay/fork/measure.py",
     "model/candidate_laws/interval_echo/openwave/row_24_decay/fork/records.json",
     "model/candidate_laws/interval_echo/openwave/row_24_decay/fork/source.py",
-    "model/candidate_laws/interval_echo/openwave/row_24_decay/fork/test_fork.py"
+    "model/candidate_laws/interval_echo/openwave/row_24_decay/fork/test_fork.py",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/results.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
@@ -7381,7 +7688,9 @@
     "model/experiments/interval_echo_shell_flux/product_address/green_response/material_recoil/MaterialRecoil.lean",
     "code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/range_contraction/RangeContraction.lean",
     "model/experiments/interval_echo_shell_flux/product_address/green_response/material_recoil/energy_source/EnergySource.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/GravityCalibration.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/GravityCalibration.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/Boundary.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7415,7 +7724,10 @@
     "model/candidate_laws/interval_echo_published_records/spherical_dust/exterior_reader.json",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/EXTERIOR_READER.md",
     "model/candidate_laws/interval_echo/openwave/row_26_newton/cubic_strength/strength.py",
-    "model/candidate_laws/interval_echo/openwave/row_26_newton/cubic_strength/results.json"
+    "model/candidate_laws/interval_echo/openwave/row_26_newton/cubic_strength/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/RECEIPT.json"
    ],
    "papers": []
   },
@@ -7431,7 +7743,9 @@
    "lean": [
     "code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/range_contraction/RangeContraction.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonGeometry.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonGeometry.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/CommonClock.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/SourceRays.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7505,7 +7819,10 @@
     "code/matched_einstein_limit/native_common_geometry/README.md",
     "code/matched_einstein_limit/native_common_geometry/measure.py",
     "code/matched_einstein_limit/native_common_geometry/results.json",
-    "code/matched_einstein_limit/native_common_geometry/pixel_effects.json"
+    "code/matched_einstein_limit/native_common_geometry/pixel_effects.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/results.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -7521,7 +7838,11 @@
    "what": "Distant supernovae and the CMB show that cosmic expansion accelerates, consistent with a small positive cosmological constant.",
    "why": "With an identified physical horizon and the stated length and ruler calibrations, the constant-vacuum branch is compatible with the 13 DESI distances. Identifying the horizon and its capacity from observer records remains open.",
    "premises": [],
-   "lean": [],
+   "lean": [
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/Distributed.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/SurveyClocks.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/Level202.lean"
+   ],
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
@@ -7540,7 +7861,12 @@
     "code/cosmology/screen_coherence/distance_redshift.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/replay.py",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/verify.py",
-    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/results.json"
+    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/sky.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/quiet-gates.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/results.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7809,7 +8135,14 @@
    "what": "Atoms have discrete standing-wave energy levels, with hydrogen's levels spaced as 1/n².",
    "why": "Discrete levels with the hydrogenic spacing test whether a model's bound states reproduce atomic structure.",
    "premises": [],
-   "lean": [],
+   "lean": [
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/JointMeters.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/CentralProbe.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/IndependentBanks.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/EncodedExchange.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/CubicWork.lean"
+   ],
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
@@ -7833,7 +8166,37 @@
     "model/candidate_laws/interval_echo/openwave/row_31_orbitals/occupied_write/measure.py",
     "model/candidate_laws/interval_echo/openwave/row_31_orbitals/occupied_write/results.json.gz",
     "model/candidate_laws/interval_echo/openwave/row_31_orbitals/occupied_write/test_occupied.py",
-    "model/candidate_laws/interval_echo/openwave/row_31_orbitals/occupied_write/PROOF.md"
+    "model/candidate_laws/interval_echo/openwave/row_31_orbitals/occupied_write/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/verify.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/field_records.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/RECEIPT.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/review/SCIENCE.json",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW31.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/occupation.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/root_spectra.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/fixed_calendar.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/free_launch_history.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/CONTROLS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/RECORDS.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/RESULTS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/RESULTS.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -8630,9 +8993,13 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/Composition.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/TileCapacity.lean",
     "code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/range_contraction/RangeContraction.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/TicketBath.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/TicketBath.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean"
    ],
    "model": [
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/capacity.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/audit.json",
     "model/experiments/interval_echo_einstein_station/equilibrium_refinement/README.md",
     "model/experiments/interval_echo_einstein_station/shape_stationarity/README.md",
     "model/experiments/interval_echo_einstein_station/density_area/README.md",
@@ -8706,7 +9073,9 @@
     "model/candidate_laws/interval_echo_partition_repair/published_strings/counted_tower/README.md",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/registered_reference.py",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.json",
-    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md"
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/RECEIPT.json"
    ],
    "papers": [],
    "statement": "The first-order bulk entropy variation balances the fixed-volume area variation over 4G, and the declared MaxEnt family has zero normalization rate, unit constraint speed and the Gibbs differential equation.",
@@ -10815,7 +11184,9 @@
     "code/cosmology/rar_deep_regime/brightness_pairs/outer_requirement.json",
     "code/cosmology/rar_deep_regime/brightness_pairs/shared_outer_order.json",
     "code/cosmology/rar_deep_regime/brightness_pairs/midpoint_halo.json",
-    "code/cosmology/rar_deep_regime/brightness_pairs/midpoint_shear.json"
+    "code/cosmology/rar_deep_regime/brightness_pairs/midpoint_shear.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/PROOF.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/README.md"
    ],
    "papers": [
     "cosmology/oph_dark_matter_paper.pdf",

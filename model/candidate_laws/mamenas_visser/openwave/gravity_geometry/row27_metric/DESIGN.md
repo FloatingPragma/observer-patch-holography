@@ -1,0 +1,9 @@
+# A timed exterior comparison on the spatial entropy source
+
+Use the unchanged ordered contacts (0,5), (0,7), (1,5), (1,7) in the four-port entropy experiment. Observer 1 receives the signs of its last two contacts and can retain its prepared polarization label. Unknown source arms are the original signed transfer ±1/32 on the inner region. All observations are retained. Determine the binary channel to the exterior after zero, one and two exterior contacts, with and without the first sign and the receiver preparation label. Test a second controlled launch by an initial local rotation at port 0, chosen as the native active rotation on seam (0,5). This is a supplied modulation on a source copy. Its null control consumes the same appointments with identity precession.
+
+Time the two declared return patterns (first exterior sign negative, second negative or positive) in repeated independent four-contact trains. Observer 1 reads its own cumulative negative internal bookings, including all failed cycles. Compare fixed baseline tag rates, held source arms and the mean native clock increment. A signal tag can recur on a blank reference, so the operational quantities are source discrimination and time to a recorded event. A common multiplicative elapsed-time change requires the same baseline-normalized delay for the two patterns.
+
+On copies, apply the two exterior recorded settings to both triplet spin hands in forward and reverse order. Measure spin overlap by a SWAP comparison, uniformly averaging x/y/z preparations. The both-active word is the only possible order witness. Compare its independently measured incidence and the conditional spin calibration against a held all-trial detector bank. Clock agreement tests elapsed booking count. Spatial Lorentzian parallel transport requires an independent identification.
+
+The existing entropy result was known when choosing the design. Every sign history, both return patterns and both triplets are reported.

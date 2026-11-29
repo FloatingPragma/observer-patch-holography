@@ -1,0 +1,54 @@
+{
+  "headline": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/headline.py"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/headline.py",
+      "22"
+    ]
+  ],
+  "full": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_22.static_force_audit.extract"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_22.static_force_audit.measure"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.booking_calibration.measure",
+      "22"
+    ]
+  ],
+  "mutations": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_22.static_force_audit.measure",
+      "--mutate"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.booking_calibration.measure",
+      "22",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/headline.py",
+      "22",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/headline.py",
+      "--mutate"
+    ]
+  ],
+  "cross_review": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/review/audit_check.py",
+      "."
+    ]
+  ]
+}

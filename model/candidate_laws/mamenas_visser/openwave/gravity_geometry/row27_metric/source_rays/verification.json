@@ -1,0 +1,145 @@
+{
+  "scope": "Reproduce local physical source and reference-clock measurements on native Mamenas\u2013Visser preparations. OW-27 full scientific criterion remains open.",
+  "isolated_python": "3.13.7",
+  "isolated_dependency_files": [
+    "AFTER_ARRIVAL.md",
+    "CONFIRM.md",
+    "DESIGN.md",
+    "JUNCTIONS.md",
+    "REFINEMENT.md",
+    "check.py",
+    "confirm_read.py",
+    "confirmation.zip",
+    "controls.py",
+    "geometry.zip",
+    "junction-records.zip",
+    "junction_read.py",
+    "junctions.zip",
+    "late-records.zip",
+    "late_read.py",
+    "records.zip",
+    "refinement-counts.json",
+    "results.json"
+  ],
+  "isolated_exec": [
+    {
+      "command": "python3 -I -B check.py",
+      "seconds": 6.802,
+      "stdout": "Native histories across four studies 2189312 level-six cycle-free components 55372 transverse internal/polarimeter hits 0\nHeld sector-pulse split, simultaneous interval for change in outlet A's share [-0.008732396082821862, 0.007622443367553339]",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -I -B controls.py",
+      "seconds": 1.01,
+      "stdout": "The actual opened gateway and the falsely advanced ordinary clock both defeat their respective scientific claims.",
+      "exit_code": 0
+    }
+  ],
+  "archive_sources": {
+    "0": {
+      "cells": 20,
+      "degree_0_to_3": [
+        0,
+        4,
+        8,
+        8
+      ],
+      "sha256": "42284d16dc7cc35fd549ed71c90cd22f6f49c46cf093483fc258035131cf5a7f",
+      "distinct_ordered_port_triples": 16
+    },
+    "1": {
+      "cells": 80,
+      "degree_0_to_3": [
+        0,
+        52,
+        24,
+        4
+      ],
+      "sha256": "edb022b22f5bbd6f357d5206515b45055816069a4ffc4df89af8e7b63c692c15",
+      "distinct_ordered_port_triples": 37
+    },
+    "2": {
+      "cells": 320,
+      "degree_0_to_3": [
+        16,
+        270,
+        28,
+        6
+      ],
+      "sha256": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+      "distinct_ordered_port_triples": 76
+    },
+    "6": {
+      "cells": 81920,
+      "degree_0_to_3": [
+        29140,
+        52464,
+        316,
+        0
+      ],
+      "sha256": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+      "distinct_ordered_port_triples": 232
+    },
+    "12": {
+      "cells": 335544320,
+      "degree_0_to_3": [
+        127476260,
+        208052738,
+        15320,
+        2
+      ],
+      "sha256": "9cb4c5c7e1bf139767d667995d3bb1cc49585c1132b91dbaaab512af236cbffb",
+      "distinct_ordered_port_triples": 376
+    },
+    "13": {
+      "cells": 1342177280,
+      "degree_0_to_3": [
+        510171072,
+        831975424,
+        30784,
+        0
+      ],
+      "sha256": "fc9303d5488b34aea2faf88ecaf02db0797c3b40474e468b4cccb4b1bf1f8e07",
+      "distinct_ordered_port_triples": 360
+    }
+  },
+  "native_simulations": 2189312,
+  "native_jobs_reacquired": [
+    "acquire.py --threads 4",
+    "acquire_late.py --threads 4",
+    "acquire_junctions.py --threads 4",
+    "acquire_confirmation.py --threads 4"
+  ],
+  "native_job_verification": "All four regenerated ZIP ledgers were byte-identical.",
+  "lean": {
+    "declarations_without_sorry": 13,
+    "command": "lake env lean -j1 SourceRays.lean using RER/Lean",
+    "exit_code": 0
+  },
+  "upstream_worktree_sha256": {
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/propagation.cpp": "d1b11dd96c559aa74bc6cca4a6a881350e89986d380e6b7c44ec77ac3730a652",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/long_signal.py": "84396f5a013fe0236eadd33b9e507db2e336ef69bdd7a1f3188b66f9ccb88e47",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/apparatus.py": "20fe41df17e21ba6c9ef773917da8b60c4d32dc33d792e34126d217a79920896",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/wide_board.py": "513faba5ea5ffb3734adf7cf7ce263c6d41129f07242258e4dad1b0f300999ea",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/expansion_history/formation.py": "892fdb3a5e2db9022f2850070f78fed078a05a62b4a89abdf795962af854a880",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/experiments/mamenas_visser_formation/reader.py": "f0deb49f4054cce7e52bf80423b88c13c730f3685da5f6c2b3933274c4efc94f",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/results.json": "7ef86b16da73717165261248aac34450d15d946ac480c5a2e7977f6216f430e0"
+  },
+  "raw_ledger_sha256": {
+    "confirmation.zip": "28d83646a8c847e14d7b5281313158d493a59697406b66a5ca498c83834ee05f",
+    "geometry.zip": "92ce1540db494a427d48a72694b465611213b2e8e4770d7c79c80a96544baa26",
+    "junction-records.zip": "5051f25135c9577b796a29fbdf01e376e4497cea603e2b40c015a13444747151",
+    "junctions.zip": "5a76bc9ae3486aa4fe7e99220f2bd02d637bab537e883be1f0d5a3695c08cff5",
+    "late-records.zip": "c7eab407a9f5040a11869518e11f9be960e3c52d077bf265ce447dc11b9726ab",
+    "records.zip": "fa3b00490f8dcf0c7542c9897a840c1de7ee0387b20393542943f3e5c8fae727"
+  },
+  "protocol_sha256": {
+    "AFTER_ARRIVAL.md": "987505ad91cc7250980ddee2b9d527de0118ad7e43e27663daaa57be9ca0ed6b",
+    "CONFIRM.md": "eb25f5deaf9ec536abd6fb646985c8949b9a2950e43ac6440dc24651e445c9ec",
+    "DESIGN.md": "6fa436952a486dfbefec6fabbc30551fbf8ebf640f6ab11791dfa9b56f1bb31d",
+    "JUNCTIONS.md": "367c4bf3256615c9a731e348f827d451fe0d6208f6fdbbe78297251ff295afa4",
+    "REFINEMENT.md": "f0e9dd5c62309c41a5055f0a65be09fe416d48a3abeca93f28f9e320d3865041"
+  },
+  "drive_reproduction": "The full gateway files and both sets of compact boards were reconstructed independently. The six levels contain 1,677,803,940 cells and 5,033,411,820 bytes of ordered original gateway labels."
+}

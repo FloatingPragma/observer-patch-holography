@@ -1,0 +1,1 @@
+🚧 A specified capacity law fixes a vacuum amplitude consistent with thirteen DESI distances after matter calibration. Repeating a noisy single-distance calibration accounts for the larger forecast residual. Native seam signals cross the tested boundary. A source-selected horizon, its area calibration, and equality of its writable capacity to the entropy that fixes Λ remain open.

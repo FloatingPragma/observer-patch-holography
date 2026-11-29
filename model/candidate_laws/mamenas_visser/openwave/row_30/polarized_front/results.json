@@ -1,0 +1,4442 @@
+{
+  "schema": "oph.mv.polarized_front.v1",
+  "inputs_sha256": {
+    "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/DESIGN.md": "09767c955e75f086bf2e709ef8d8fdc39b5922e4091a3d2f6c99352bf418fa3f",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/front.py": "f556927262a42e003ba6ba781de06cc48661555459f897ac9dbe0af740eda63c",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/__main__.py": "f9b947a4bad138f9347a875f5a83ddd2be5bea160e03db4913fec18465bbc951",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/physical_decay/source.py": "50658235bf9fa1dec5fccfa5192153baa23cb31b8ba64aa83913424ed6d2bd5c",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "model/experiments/mamenas_visser_formation/reference.py": "ec981d923a89ce56a1bea04d4a86fc155d2363a60ea85a5ee389bc8efc6954a6",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+  },
+  "launch": {
+    "port": 1,
+    "donor_sign_weights": [
+      0.25,
+      0.25
+    ],
+    "source_gap": 0.880436706031,
+    "source_blank_contrast": 0.953871759458
+  },
+  "shots_per_simulated_bank": 4294967296,
+  "front_counts_order": [
+    "no emission",
+    "+ emit and click",
+    "+ emit and quiet",
+    "- emit and click",
+    "- emit and quiet"
+  ],
+  "coverage": {
+    "simultaneous": 0.99,
+    "bin_budget": 128
+  },
+  "boards": [
+    {
+      "cells": 1,
+      "ordered_seams": 60,
+      "shells": [
+        {
+          "distance": 1,
+          "ports": 5,
+          "recipient": 0,
+          "shortest_routes_to_recipient": 1,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -2.623614923526,
+            -2.325563287364
+          ],
+          "recipient_log10_per_original": -2.450066430748
+        },
+        {
+          "distance": 2,
+          "ports": 5,
+          "recipient": 3,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -4.624659846883,
+            -4.277224112767
+          ],
+          "recipient_log10_per_original": -4.348933132726
+        },
+        {
+          "distance": 3,
+          "ports": 1,
+          "recipient": 2,
+          "shortest_routes_to_recipient": 10,
+          "finite_positive_receivers": 1,
+          "min_max_log10_per_original": [
+            -5.845215323849,
+            -5.845215323849
+          ],
+          "recipient_log10_per_original": -5.845215323849
+        }
+      ]
+    },
+    {
+      "cells": 20,
+      "ordered_seams": 1260,
+      "shells": [
+        {
+          "distance": 1,
+          "ports": 6,
+          "recipient": 0,
+          "shortest_routes_to_recipient": 1,
+          "finite_positive_receivers": 6,
+          "min_max_log10_per_original": [
+            -3.94583421826,
+            -3.647782582098
+          ],
+          "recipient_log10_per_original": -3.772285725482
+        },
+        {
+          "distance": 2,
+          "ports": 10,
+          "recipient": 3,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 10,
+          "min_max_log10_per_original": [
+            -7.653258614716,
+            -6.921662702235
+          ],
+          "recipient_log10_per_original": -6.993371722194
+        },
+        {
+          "distance": 3,
+          "ports": 9,
+          "recipient": 2,
+          "shortest_routes_to_recipient": 10,
+          "finite_positive_receivers": 8,
+          "min_max_log10_per_original": [
+            -11.098897469013,
+            -9.811873208051
+          ],
+          "recipient_log10_per_original": -9.811873208051
+        },
+        {
+          "distance": 4,
+          "ports": 17,
+          "recipient": 13,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 12,
+          "min_max_log10_per_original": [
+            -14.723191682767,
+            -13.437573126224
+          ],
+          "recipient_log10_per_original": -14.047000282528
+        },
+        {
+          "distance": 5,
+          "ports": 21,
+          "recipient": 12,
+          "shortest_routes_to_recipient": 4,
+          "finite_positive_receivers": 16,
+          "min_max_log10_per_original": [
+            -18.129261107257,
+            -17.196716007839
+          ],
+          "recipient_log10_per_original": -17.196716007839
+        },
+        {
+          "distance": 6,
+          "ports": 18,
+          "recipient": 23,
+          "shortest_routes_to_recipient": 20,
+          "finite_positive_receivers": 15,
+          "min_max_log10_per_original": [
+            -21.600606088094,
+            -20.043242953462
+          ],
+          "recipient_log10_per_original": -20.043242953462
+        },
+        {
+          "distance": 7,
+          "ports": 28,
+          "recipient": 25,
+          "shortest_routes_to_recipient": 4,
+          "finite_positive_receivers": 17,
+          "min_max_log10_per_original": [
+            -24.845769121429,
+            -24.009186697327
+          ],
+          "recipient_log10_per_original": -24.501852237164
+        },
+        {
+          "distance": 8,
+          "ports": 27,
+          "recipient": 26,
+          "shortest_routes_to_recipient": 8,
+          "finite_positive_receivers": 16,
+          "min_max_log10_per_original": [
+            -28.580702418163,
+            -27.651567962475
+          ],
+          "recipient_log10_per_original": -27.722938233876
+        },
+        {
+          "distance": 9,
+          "ports": 22,
+          "recipient": 27,
+          "shortest_routes_to_recipient": 40,
+          "finite_positive_receivers": 13,
+          "min_max_log10_per_original": [
+            -32.244566061725,
+            -30.498094908098
+          ],
+          "recipient_log10_per_original": -30.498094908098
+        },
+        {
+          "distance": 10,
+          "ports": 31,
+          "recipient": 97,
+          "shortest_routes_to_recipient": 8,
+          "finite_positive_receivers": 11,
+          "min_max_log10_per_original": [
+            -35.715911042562,
+            -34.25434625356
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 11,
+          "ports": 23,
+          "recipient": 96,
+          "shortest_routes_to_recipient": 16,
+          "finite_positive_receivers": 8,
+          "min_max_log10_per_original": [
+            -39.325227345533,
+            -37.578756191906
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 12,
+          "ports": 12,
+          "recipient": 107,
+          "shortest_routes_to_recipient": 80,
+          "finite_positive_receivers": 8,
+          "min_max_log10_per_original": [
+            -42.796572326369,
+            -41.691554453634
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 13,
+          "ports": 13,
+          "recipient": 156,
+          "shortest_routes_to_recipient": 16,
+          "finite_positive_receivers": 9,
+          "min_max_log10_per_original": [
+            -46.26307017447,
+            -45.187081200919
+          ],
+          "recipient_log10_per_original": -45.925688791819
+        },
+        {
+          "distance": 14,
+          "ports": 2,
+          "recipient": 159,
+          "shortest_routes_to_recipient": 64,
+          "finite_positive_receivers": 2,
+          "min_max_log10_per_original": [
+            -49.119742065058,
+            -48.880098617584
+          ],
+          "recipient_log10_per_original": -48.880098617584
+        }
+      ]
+    },
+    {
+      "cells": 80,
+      "ordered_seams": 5040,
+      "shells": [
+        {
+          "distance": 1,
+          "ports": 6,
+          "recipient": 0,
+          "shortest_routes_to_recipient": 1,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -4.547894209588,
+            -4.249842573426
+          ],
+          "recipient_log10_per_original": -4.374345716809
+        },
+        {
+          "distance": 2,
+          "ports": 10,
+          "recipient": 3,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -8.473218419006,
+            -8.125782684891
+          ],
+          "recipient_log10_per_original": -8.19749170485
+        },
+        {
+          "distance": 3,
+          "ports": 8,
+          "recipient": 2,
+          "shortest_routes_to_recipient": 10,
+          "finite_positive_receivers": 2,
+          "min_max_log10_per_original": [
+            -12.402434535537,
+            -11.618053182035
+          ],
+          "recipient_log10_per_original": -11.618053182035
+        },
+        {
+          "distance": 4,
+          "ports": 13,
+          "recipient": 22,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -16.475839507701,
+            -16.410563951355
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 5,
+          "ports": 20,
+          "recipient": 12,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -20.416209913028,
+            -20.207015964479
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 6,
+          "ports": 16,
+          "recipient": 13,
+          "shortest_routes_to_recipient": 4,
+          "finite_positive_receivers": 2,
+          "min_max_log10_per_original": [
+            -24.663466464157,
+            -23.65560290143
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 7,
+          "ports": 26,
+          "recipient": 21,
+          "shortest_routes_to_recipient": 20,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -28.736871436322,
+            -28.671595879975
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 8,
+          "ports": 41,
+          "recipient": 60,
+          "shortest_routes_to_recipient": 4,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -32.677241841648,
+            -32.468047893099
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 9,
+          "ports": 35,
+          "recipient": 63,
+          "shortest_routes_to_recipient": 8,
+          "finite_positive_receivers": 1,
+          "min_max_log10_per_original": [
+            -35.91663483005,
+            -35.91663483005
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 10,
+          "ports": 42,
+          "recipient": 62,
+          "shortest_routes_to_recipient": 80,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 11,
+          "ports": 46,
+          "recipient": 74,
+          "shortest_routes_to_recipient": 40,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 12,
+          "ports": 31,
+          "recipient": 108,
+          "shortest_routes_to_recipient": 40,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 13,
+          "ports": 47,
+          "recipient": 109,
+          "shortest_routes_to_recipient": 56,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 14,
+          "ports": 45,
+          "recipient": 121,
+          "shortest_routes_to_recipient": 80,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 15,
+          "ports": 40,
+          "recipient": 122,
+          "shortest_routes_to_recipient": 160,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 16,
+          "ports": 56,
+          "recipient": 265,
+          "shortest_routes_to_recipient": 16,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 17,
+          "ports": 48,
+          "recipient": 264,
+          "shortest_routes_to_recipient": 32,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 18,
+          "ports": 39,
+          "recipient": 275,
+          "shortest_routes_to_recipient": 160,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 19,
+          "ports": 55,
+          "recipient": 369,
+          "shortest_routes_to_recipient": 352,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 20,
+          "ports": 46,
+          "recipient": 411,
+          "shortest_routes_to_recipient": 64,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 21,
+          "ports": 41,
+          "recipient": 410,
+          "shortest_routes_to_recipient": 64,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 22,
+          "ports": 52,
+          "recipient": 409,
+          "shortest_routes_to_recipient": 128,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 23,
+          "ports": 30,
+          "recipient": 408,
+          "shortest_routes_to_recipient": 640,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 24,
+          "ports": 27,
+          "recipient": 481,
+          "shortest_routes_to_recipient": 448,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 25,
+          "ports": 42,
+          "recipient": 480,
+          "shortest_routes_to_recipient": 448,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 26,
+          "ports": 32,
+          "recipient": 483,
+          "shortest_routes_to_recipient": 896,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 27,
+          "ports": 27,
+          "recipient": 482,
+          "shortest_routes_to_recipient": 4608,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 28,
+          "ports": 13,
+          "recipient": 584,
+          "shortest_routes_to_recipient": 896,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 29,
+          "ports": 9,
+          "recipient": 634,
+          "shortest_routes_to_recipient": 896,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 30,
+          "ports": 11,
+          "recipient": 624,
+          "shortest_routes_to_recipient": 896,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 31,
+          "ports": 5,
+          "recipient": 627,
+          "shortest_routes_to_recipient": 3584,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        }
+      ]
+    },
+    {
+      "cells": 320,
+      "ordered_seams": 20160,
+      "shells": [
+        {
+          "distance": 1,
+          "ports": 6,
+          "recipient": 0,
+          "shortest_routes_to_recipient": 1,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -5.149954200916,
+            -4.851902564754
+          ],
+          "recipient_log10_per_original": -4.976405708137
+        },
+        {
+          "distance": 2,
+          "ports": 10,
+          "recipient": 3,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -9.677338401662,
+            -9.329902667547
+          ],
+          "recipient_log10_per_original": -9.401611687505
+        },
+        {
+          "distance": 3,
+          "ports": 8,
+          "recipient": 2,
+          "shortest_routes_to_recipient": 10,
+          "finite_positive_receivers": 2,
+          "min_max_log10_per_original": [
+            -14.208614509521,
+            -13.424233156019
+          ],
+          "recipient_log10_per_original": -13.424233156019
+        },
+        {
+          "distance": 4,
+          "ports": 13,
+          "recipient": 22,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -18.884079473013,
+            -18.818803916667
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 5,
+          "ports": 20,
+          "recipient": 12,
+          "shortest_routes_to_recipient": 2,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -23.426509869668,
+            -23.217315921119
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 6,
+          "ports": 16,
+          "recipient": 13,
+          "shortest_routes_to_recipient": 4,
+          "finite_positive_receivers": 2,
+          "min_max_log10_per_original": [
+            -28.275826412125,
+            -27.267962849397
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 7,
+          "ports": 26,
+          "recipient": 21,
+          "shortest_routes_to_recipient": 20,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -32.951291375617,
+            -32.886015819271
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 8,
+          "ports": 41,
+          "recipient": 147,
+          "shortest_routes_to_recipient": 4,
+          "finite_positive_receivers": 5,
+          "min_max_log10_per_original": [
+            -37.493721772272,
+            -37.284527823723
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 9,
+          "ports": 32,
+          "recipient": 144,
+          "shortest_routes_to_recipient": 8,
+          "finite_positive_receivers": 1,
+          "min_max_log10_per_original": [
+            -41.335174752001,
+            -41.335174752001
+          ],
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 10,
+          "ports": 31,
+          "recipient": 82,
+          "shortest_routes_to_recipient": 8,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 11,
+          "ports": 50,
+          "recipient": 72,
+          "shortest_routes_to_recipient": 8,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 12,
+          "ports": 43,
+          "recipient": 73,
+          "shortest_routes_to_recipient": 16,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 13,
+          "ports": 52,
+          "recipient": 81,
+          "shortest_routes_to_recipient": 80,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 14,
+          "ports": 73,
+          "recipient": 87,
+          "shortest_routes_to_recipient": 16,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 15,
+          "ports": 47,
+          "recipient": 84,
+          "shortest_routes_to_recipient": 32,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 16,
+          "ports": 55,
+          "recipient": 58,
+          "shortest_routes_to_recipient": 32,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 17,
+          "ports": 80,
+          "recipient": 48,
+          "shortest_routes_to_recipient": 32,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 18,
+          "ports": 71,
+          "recipient": 49,
+          "shortest_routes_to_recipient": 64,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 19,
+          "ports": 66,
+          "recipient": 57,
+          "shortest_routes_to_recipient": 320,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 20,
+          "ports": 89,
+          "recipient": 243,
+          "shortest_routes_to_recipient": 224,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 21,
+          "ports": 70,
+          "recipient": 433,
+          "shortest_routes_to_recipient": 56,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 22,
+          "ports": 73,
+          "recipient": 444,
+          "shortest_routes_to_recipient": 80,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 23,
+          "ports": 112,
+          "recipient": 454,
+          "shortest_routes_to_recipient": 224,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 24,
+          "ports": 70,
+          "recipient": 504,
+          "shortest_routes_to_recipient": 320,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 25,
+          "ports": 73,
+          "recipient": 480,
+          "shortest_routes_to_recipient": 1280,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 26,
+          "ports": 102,
+          "recipient": 481,
+          "shortest_routes_to_recipient": 1280,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 27,
+          "ports": 73,
+          "recipient": 482,
+          "shortest_routes_to_recipient": 2816,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 28,
+          "ports": 91,
+          "recipient": 995,
+          "shortest_routes_to_recipient": 960,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 29,
+          "ports": 115,
+          "recipient": 1118,
+          "shortest_routes_to_recipient": 256,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 30,
+          "ports": 70,
+          "recipient": 1088,
+          "shortest_routes_to_recipient": 128,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 31,
+          "ports": 87,
+          "recipient": 1076,
+          "shortest_routes_to_recipient": 896,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 32,
+          "ports": 108,
+          "recipient": 1069,
+          "shortest_routes_to_recipient": 896,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 33,
+          "ports": 78,
+          "recipient": 1068,
+          "shortest_routes_to_recipient": 1792,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 34,
+          "ports": 96,
+          "recipient": 1079,
+          "shortest_routes_to_recipient": 8960,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 35,
+          "ports": 101,
+          "recipient": 1094,
+          "shortest_routes_to_recipient": 1792,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 36,
+          "ports": 79,
+          "recipient": 1064,
+          "shortest_routes_to_recipient": 512,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 37,
+          "ports": 89,
+          "recipient": 1057,
+          "shortest_routes_to_recipient": 512,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 38,
+          "ports": 103,
+          "recipient": 1056,
+          "shortest_routes_to_recipient": 1024,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 39,
+          "ports": 83,
+          "recipient": 1067,
+          "shortest_routes_to_recipient": 5120,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 40,
+          "ports": 91,
+          "recipient": 1450,
+          "shortest_routes_to_recipient": 122880,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 41,
+          "ports": 103,
+          "recipient": 1440,
+          "shortest_routes_to_recipient": 122880,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 42,
+          "ports": 73,
+          "recipient": 1441,
+          "shortest_routes_to_recipient": 253952,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 43,
+          "ports": 81,
+          "recipient": 1449,
+          "shortest_routes_to_recipient": 1236992,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 44,
+          "ports": 104,
+          "recipient": 1632,
+          "shortest_routes_to_recipient": 51200,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 45,
+          "ports": 94,
+          "recipient": 2005,
+          "shortest_routes_to_recipient": 8192,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 46,
+          "ports": 63,
+          "recipient": 2006,
+          "shortest_routes_to_recipient": 16384,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 47,
+          "ports": 74,
+          "recipient": 1993,
+          "shortest_routes_to_recipient": 16384,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 48,
+          "ports": 66,
+          "recipient": 1992,
+          "shortest_routes_to_recipient": 16384,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 49,
+          "ports": 65,
+          "recipient": 1995,
+          "shortest_routes_to_recipient": 32768,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 50,
+          "ports": 75,
+          "recipient": 1994,
+          "shortest_routes_to_recipient": 163840,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 51,
+          "ports": 68,
+          "recipient": 2065,
+          "shortest_routes_to_recipient": 598016,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 52,
+          "ports": 54,
+          "recipient": 1945,
+          "shortest_routes_to_recipient": 757760,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 53,
+          "ports": 57,
+          "recipient": 1933,
+          "shortest_routes_to_recipient": 1196032,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 54,
+          "ports": 50,
+          "recipient": 1932,
+          "shortest_routes_to_recipient": 1196032,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 55,
+          "ports": 40,
+          "recipient": 1935,
+          "shortest_routes_to_recipient": 2392064,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 56,
+          "ports": 42,
+          "recipient": 1934,
+          "shortest_routes_to_recipient": 11960320,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 57,
+          "ports": 34,
+          "recipient": 1958,
+          "shortest_routes_to_recipient": 3031040,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 58,
+          "ports": 27,
+          "recipient": 1921,
+          "shortest_routes_to_recipient": 3031040,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 59,
+          "ports": 34,
+          "recipient": 1920,
+          "shortest_routes_to_recipient": 3063808,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 60,
+          "ports": 8,
+          "recipient": 1923,
+          "shortest_routes_to_recipient": 6127616,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 61,
+          "ports": 13,
+          "recipient": 2506,
+          "shortest_routes_to_recipient": 229376,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 62,
+          "ports": 15,
+          "recipient": 2496,
+          "shortest_routes_to_recipient": 229376,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 63,
+          "ports": 5,
+          "recipient": 2497,
+          "shortest_routes_to_recipient": 720896,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        },
+        {
+          "distance": 64,
+          "ports": 1,
+          "recipient": 2505,
+          "shortest_routes_to_recipient": 3014656,
+          "finite_positive_receivers": 0,
+          "min_max_log10_per_original": null,
+          "recipient_log10_per_original": null
+        }
+      ]
+    }
+  ],
+  "cell_full_word_max_error": 0.0,
+  "conjugate_control": {
+    "paired_tapes": 96,
+    "events_per_tape": 48,
+    "active_events": 369,
+    "largest_discrepancies": {
+      "probability": 0.0,
+      "remote_material": 0.0,
+      "conjugate_material": 0.0
+    }
+  },
+  "labs": [
+    {
+      "seed": 3092621,
+      "front": [
+        {
+          "distance": 1,
+          "probability_per_emission": 0.007095182405,
+          "probability_per_original": 0.003547591203,
+          "counts": [
+            2147507245,
+            7614847,
+            1066162930,
+            7622137,
+            1066060137
+          ],
+          "remote_hits": 15236984,
+          "original_interval_99": [
+            0.003544054281,
+            0.003551221785
+          ]
+        },
+        {
+          "distance": 2,
+          "probability_per_emission": 8.9556449e-05,
+          "probability_per_original": 4.4778224e-05,
+          "counts": [
+            2147470100,
+            95522,
+            1073696364,
+            96229,
+            1073609081
+          ],
+          "remote_hits": 191751,
+          "original_interval_99": [
+            4.424392e-05,
+            4.5049598e-05
+          ]
+        },
+        {
+          "distance": 3,
+          "probability_per_emission": 2.856371e-06,
+          "probability_per_original": 1.428186e-06,
+          "counts": [
+            2147526415,
+            3068,
+            1073659781,
+            3055,
+            1073774977
+          ],
+          "remote_hits": 6123,
+          "original_interval_99": [
+            1.354786e-06,
+            1.498963e-06
+          ]
+        }
+      ],
+      "first_active": [
+        {
+          "tilt": 0.0625,
+          "stops": 16,
+          "witnesses": 1,
+          "active_at_least_once": 22281230,
+          "quiet": 4272686066,
+          "prediction": 0.005188891818,
+          "original_interval_99": [
+            0.00518342426,
+            0.005192084459
+          ]
+        },
+        {
+          "tilt": 0.015625,
+          "stops": 16,
+          "witnesses": 1,
+          "active_at_least_once": 1397790,
+          "quiet": 4293569506,
+          "prediction": 0.000325444686,
+          "original_interval_99": [
+            0.000324362311,
+            0.000326536879
+          ]
+        },
+        {
+          "tilt": 0.00390625,
+          "stops": 16,
+          "witnesses": 1,
+          "active_at_least_once": 87162,
+          "quiet": 4294880134,
+          "prediction": 2.0344755e-05,
+          "original_interval_99": [
+            2.0023595e-05,
+            2.0566875e-05
+          ]
+        },
+        {
+          "tilt": 0.0625,
+          "stops": 16,
+          "witnesses": 16,
+          "active_at_least_once": 339014378,
+          "quiet": 3955952918,
+          "prediction": 0.078939272271,
+          "original_interval_99": [
+            0.078916685001,
+            0.078949188779
+          ]
+        },
+        {
+          "tilt": 0.015625,
+          "stops": 16,
+          "witnesses": 16,
+          "active_at_least_once": 22294989,
+          "quiet": 4272672307,
+          "prediction": 0.005190473515,
+          "original_interval_99": [
+            0.005186626447,
+            0.005195289305
+          ]
+        },
+        {
+          "tilt": 0.00390625,
+          "stops": 16,
+          "witnesses": 16,
+          "active_at_least_once": 1397317,
+          "quiet": 4293569979,
+          "prediction": 0.000325450892,
+          "original_interval_99": [
+            0.000324252366,
+            0.000326426566
+          ]
+        }
+      ],
+      "helicity": {
+        "right_source": {
+          "expectation": 1.0,
+          "probabilities": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "original_counts": [
+            4294967296,
+            0,
+            0
+          ],
+          "signed_interval_99": [
+            0.999999995273,
+            1.0
+          ]
+        },
+        "right_ordinary": {
+          "expectation": 0.0,
+          "probabilities": [
+            0.498534730248,
+            0.498534730248,
+            0.002930539505
+          ],
+          "original_counts": [
+            2141182292,
+            2141198435,
+            12586569
+          ],
+          "signed_interval_99": [
+            -6.4032e-05,
+            5.651483e-05
+          ]
+        },
+        "right_exchange": {
+          "expectation": 0.030907548256,
+          "probabilities": [
+            0.514423245922,
+            0.483515697665,
+            0.002061056413
+          ],
+          "original_counts": [
+            2209501072,
+            2076616052,
+            8850172
+          ],
+          "signed_interval_99": [
+            0.030879459971,
+            0.030999949351
+          ]
+        },
+        "left_source": {
+          "expectation": -1.0,
+          "probabilities": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "original_counts": [
+            0,
+            4294967296,
+            0
+          ],
+          "signed_interval_99": [
+            -1.0,
+            -0.999999995273
+          ]
+        },
+        "left_ordinary": {
+          "expectation": 0.0,
+          "probabilities": [
+            0.498534730248,
+            0.498534730248,
+            0.002930539505
+          ],
+          "original_counts": [
+            2141187342,
+            2141193136,
+            12586818
+          ],
+          "signed_interval_99": [
+            -6.1622436e-05,
+            5.8924394e-05
+          ]
+        },
+        "left_exchange": {
+          "expectation": -0.030907548256,
+          "probabilities": [
+            0.483515697665,
+            0.514423245922,
+            0.002061056413
+          ],
+          "original_counts": [
+            2076670400,
+            2209450006,
+            8846890
+          ],
+          "signed_interval_99": [
+            -0.030975405788,
+            -0.030854916316
+          ]
+        }
+      },
+      "native_histories": [
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              1,
+              5,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ],
+            [
+              3,
+              9,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ],
+            [
+              6,
+              3,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              0,
+              5,
+              1
+            ],
+            [
+              1,
+              8,
+              1
+            ],
+            [
+              4,
+              5,
+              1
+            ],
+            [
+              10,
+              6,
+              1
+            ],
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              4,
+              11,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              7,
+              8,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              7,
+              8,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              10,
+              7,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              5,
+              1,
+              1
+            ],
+            [
+              9,
+              4,
+              1
+            ],
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              1,
+              8,
+              1
+            ],
+            [
+              11,
+              4,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              11,
+              10,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              9,
+              4,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ],
+            [
+              10,
+              7,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              0,
+              5,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              1,
+              7,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              5,
+              4,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              5,
+              0,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              9,
+              4,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              8,
+              6,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              1,
+              5,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              11,
+              4,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              6,
+              3,
+              1
+            ],
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              6,
+              3,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              7,
+              10,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              10,
+              0,
+              1
+            ],
+            [
+              10,
+              7,
+              1
+            ],
+            [
+              11,
+              10,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              5,
+              1,
+              1
+            ],
+            [
+              6,
+              3,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              7,
+              8,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              1,
+              8,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              3,
+              8,
+              1
+            ],
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              6,
+              3,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              2,
+              11,
+              1
+            ],
+            [
+              9,
+              4,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              2,
+              11,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              0,
+              5,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "minus emission",
+          "ordered_seam_and_AB": [
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              5,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              1,
+              5,
+              1
+            ],
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              5,
+              4,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              8,
+              6,
+              1
+            ],
+            [
+              2,
+              11,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              1,
+              7,
+              1
+            ],
+            [
+              9,
+              8,
+              1
+            ],
+            [
+              11,
+              10,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              1,
+              5,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              9,
+              8,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              7,
+              10,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              3,
+              9,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              9,
+              3,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              5,
+              4,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              1,
+              8,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              7,
+              8,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              5,
+              9,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              3,
+              9,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              6,
+              3,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              2,
+              11,
+              1
+            ],
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              1,
+              9,
+              -1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              9,
+              8,
+              -1
+            ],
+            [
+              9,
+              4,
+              -1
+            ],
+            [
+              10,
+              6,
+              1
+            ],
+            [
+              10,
+              6,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              1,
+              5,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              1,
+              8,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              11,
+              4,
+              1
+            ],
+            [
+              3,
+              8,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              6,
+              3,
+              1
+            ],
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              9,
+              8,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              5,
+              1,
+              1
+            ],
+            [
+              10,
+              7,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              7,
+              8,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              5,
+              1,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              10,
+              6,
+              1
+            ],
+            [
+              5,
+              1,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              5,
+              11,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              4,
+              11,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              2,
+              11,
+              1
+            ],
+            [
+              9,
+              3,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              5,
+              11,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        }
+      ]
+    },
+    {
+      "seed": 3092629,
+      "front": [
+        {
+          "distance": 1,
+          "probability_per_emission": 0.007095182405,
+          "probability_per_original": 0.003547591203,
+          "counts": [
+            2147496888,
+            7614980,
+            1066071006,
+            7615900,
+            1066168522
+          ],
+          "remote_hits": 15230880,
+          "original_interval_99": [
+            0.003542633798,
+            0.003549799871
+          ]
+        },
+        {
+          "distance": 2,
+          "probability_per_emission": 8.9556449e-05,
+          "probability_per_original": 4.4778224e-05,
+          "counts": [
+            2147476007,
+            96104,
+            1073625815,
+            96479,
+            1073672891
+          ],
+          "remote_hits": 192583,
+          "original_interval_99": [
+            4.4436762e-05,
+            4.5244186e-05
+          ]
+        },
+        {
+          "distance": 3,
+          "probability_per_emission": 2.856371e-06,
+          "probability_per_original": 1.428186e-06,
+          "counts": [
+            2147516531,
+            3114,
+            1073736748,
+            3054,
+            1073707849
+          ],
+          "remote_hits": 6168,
+          "original_interval_99": [
+            1.365e-06,
+            1.509704e-06
+          ]
+        }
+      ],
+      "first_active": [
+        {
+          "tilt": 0.0625,
+          "stops": 16,
+          "witnesses": 1,
+          "active_at_least_once": 22286132,
+          "quiet": 4272681164,
+          "prediction": 0.005188891818,
+          "original_interval_99": [
+            0.005184565122,
+            0.005193226268
+          ]
+        },
+        {
+          "tilt": 0.015625,
+          "stops": 16,
+          "witnesses": 1,
+          "active_at_least_once": 1396763,
+          "quiet": 4293570533,
+          "prediction": 0.000325444686,
+          "original_interval_99": [
+            0.000324123593,
+            0.000326297362
+          ]
+        },
+        {
+          "tilt": 0.00390625,
+          "stops": 16,
+          "witnesses": 1,
+          "active_at_least_once": 87186,
+          "quiet": 4294880110,
+          "prediction": 2.0344755e-05,
+          "original_interval_99": [
+            2.0029146e-05,
+            2.05725e-05
+          ]
+        },
+        {
+          "tilt": 0.0625,
+          "stops": 16,
+          "witnesses": 16,
+          "active_at_least_once": 339029025,
+          "quiet": 3955938271,
+          "prediction": 0.078939272271,
+          "original_interval_99": [
+            0.07892009495,
+            0.078952599371
+          ]
+        },
+        {
+          "tilt": 0.015625,
+          "stops": 16,
+          "witnesses": 16,
+          "active_at_least_once": 22294363,
+          "quiet": 4272672933,
+          "prediction": 0.005190473515,
+          "original_interval_99": [
+            0.005186480755,
+            0.005195143493
+          ]
+        },
+        {
+          "tilt": 0.00390625,
+          "stops": 16,
+          "witnesses": 16,
+          "active_at_least_once": 1397391,
+          "quiet": 4293569905,
+          "prediction": 0.000325450892,
+          "original_interval_99": [
+            0.000324269566,
+            0.000326443824
+          ]
+        }
+      ],
+      "helicity": {
+        "right_source": {
+          "expectation": 1.0,
+          "probabilities": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "original_counts": [
+            4294967296,
+            0,
+            0
+          ],
+          "signed_interval_99": [
+            0.999999995273,
+            1.0
+          ]
+        },
+        "right_ordinary": {
+          "expectation": 0.0,
+          "probabilities": [
+            0.498534730248,
+            0.498534730248,
+            0.002930539505
+          ],
+          "original_counts": [
+            2141234814,
+            2141150584,
+            12581898
+          ],
+          "signed_interval_99": [
+            -4.066209e-05,
+            7.988474e-05
+          ]
+        },
+        "right_exchange": {
+          "expectation": 0.030907548256,
+          "probabilities": [
+            0.514423245922,
+            0.483515697665,
+            0.002061056413
+          ],
+          "original_counts": [
+            2209393320,
+            2076725522,
+            8848454
+          ],
+          "signed_interval_99": [
+            0.030828883939,
+            0.030949373508
+          ]
+        },
+        "left_source": {
+          "expectation": -1.0,
+          "probabilities": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "original_counts": [
+            0,
+            4294967296,
+            0
+          ],
+          "signed_interval_99": [
+            -1.0,
+            -0.999999995273
+          ]
+        },
+        "left_ordinary": {
+          "expectation": 0.0,
+          "probabilities": [
+            0.498534730248,
+            0.498534730248,
+            0.002930539505
+          ],
+          "original_counts": [
+            2141135940,
+            2141246695,
+            12584661
+          ],
+          "signed_interval_99": [
+            -8.6060573e-05,
+            3.4486257e-05
+          ]
+        },
+        "left_exchange": {
+          "expectation": -0.030907548256,
+          "probabilities": [
+            0.483515697665,
+            0.514423245922,
+            0.002061056413
+          ],
+          "original_counts": [
+            2076643065,
+            2209470693,
+            8853538
+          ],
+          "signed_interval_99": [
+            -0.03098658676,
+            -0.03086609733
+          ]
+        }
+      },
+      "native_histories": [
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              9,
+              4,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              5,
+              1,
+              1
+            ],
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              5,
+              9,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              7,
+              8,
+              1
+            ],
+            [
+              0,
+              5,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              5,
+              11,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              9,
+              4,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              3,
+              9,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              7,
+              10,
+              1
+            ],
+            [
+              7,
+              10,
+              1
+            ],
+            [
+              9,
+              1,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              10,
+              0,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              5,
+              9,
+              1
+            ],
+            [
+              9,
+              4,
+              1
+            ],
+            [
+              10,
+              7,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              0,
+              7,
+              -1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              4,
+              5,
+              1
+            ],
+            [
+              7,
+              1,
+              -1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 1
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              3,
+              8,
+              1
+            ],
+            [
+              10,
+              0,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              0,
+              5,
+              1
+            ],
+            [
+              7,
+              10,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              5,
+              11,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              9,
+              3,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "plus emission",
+          "ordered_seam_and_AB": [
+            [
+              1,
+              8,
+              -1
+            ],
+            [
+              9,
+              1,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              5,
+              0,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              9,
+              8,
+              1
+            ],
+            [
+              9,
+              3,
+              1
+            ],
+            [
+              1,
+              8,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              3,
+              9,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              4,
+              5,
+              1
+            ],
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              11,
+              4,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ],
+            [
+              7,
+              10,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              2,
+              11,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              10,
+              7,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ],
+            [
+              3,
+              8,
+              1
+            ],
+            [
+              3,
+              8,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              4,
+              11,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              9,
+              1,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "minus emission",
+          "ordered_seam_and_AB": [
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              11,
+              10,
+              1
+            ],
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              5,
+              0,
+              1
+            ],
+            [
+              5,
+              4,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              7,
+              10,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "minus emission",
+          "ordered_seam_and_AB": [
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              10,
+              0,
+              1
+            ],
+            [
+              5,
+              4,
+              1
+            ],
+            [
+              1,
+              7,
+              -1
+            ],
+            [
+              8,
+              7,
+              -1
+            ],
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              9,
+              1,
+              -1
+            ],
+            [
+              9,
+              3,
+              1
+            ],
+            [
+              8,
+              1,
+              -1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "minus emission",
+          "ordered_seam_and_AB": [
+            [
+              4,
+              5,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              8,
+              6,
+              1
+            ],
+            [
+              10,
+              0,
+              1
+            ],
+            [
+              5,
+              0,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              10,
+              7,
+              1
+            ],
+            [
+              5,
+              4,
+              1
+            ],
+            [
+              1,
+              8,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              3,
+              8,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              9,
+              3,
+              1
+            ],
+            [
+              3,
+              8,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              5,
+              1,
+              1
+            ],
+            [
+              11,
+              10,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              4,
+              5,
+              1
+            ],
+            [
+              5,
+              1,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              4,
+              11,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              9,
+              1,
+              1
+            ],
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              9,
+              3,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              4,
+              11,
+              1
+            ],
+            [
+              8,
+              1,
+              1
+            ],
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              8,
+              9,
+              1
+            ],
+            [
+              2,
+              11,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              7,
+              0,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              9,
+              8,
+              1
+            ],
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              9,
+              4,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "minus emission",
+          "ordered_seam_and_AB": [
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              11,
+              2,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              8,
+              6,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              1,
+              9,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              5,
+              11,
+              1
+            ],
+            [
+              2,
+              10,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              10,
+              7,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ],
+            [
+              7,
+              1,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              11,
+              4,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              9,
+              3,
+              1
+            ],
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              9,
+              8,
+              1
+            ],
+            [
+              0,
+              11,
+              1
+            ],
+            [
+              0,
+              7,
+              1
+            ],
+            [
+              10,
+              6,
+              1
+            ],
+            [
+              11,
+              0,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "minus emission",
+          "ordered_seam_and_AB": [
+            [
+              4,
+              3,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              7,
+              10,
+              1
+            ],
+            [
+              8,
+              7,
+              1
+            ],
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              6,
+              2,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              9,
+              1,
+              1
+            ],
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ],
+            [
+              3,
+              9,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              8,
+              6,
+              1
+            ],
+            [
+              4,
+              5,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        },
+        {
+          "emitter": "no emission",
+          "ordered_seam_and_AB": [
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              7,
+              6,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              11,
+              10,
+              1
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              9,
+              3,
+              1
+            ],
+            [
+              5,
+              4,
+              1
+            ],
+            [
+              9,
+              8,
+              1
+            ],
+            [
+              7,
+              8,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              10,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              8,
+              3,
+              1
+            ]
+          ],
+          "recipient": 0,
+          "remote_click": 0
+        }
+      ]
+    }
+  ]
+}

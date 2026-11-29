@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29 Asia/Bangkok",
+  "interpreter": "3.12.6",
+  "scientific_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "pytest": "9.0.2"
+  },
+  "source_environment": "clean temporary packet/source directories, no repository PYTHONPATH, one BLAS thread",
+  "standalone_third_party_dependencies": [],
+  "replays": [
+    {
+      "command": "python3 -B headline.py",
+      "exit_status": 0,
+      "seconds": 2.252,
+      "output": "OW-17 PASS. Eventual exit 1, mean 60/17 cycles."
+    },
+    {
+      "command": "python3 -B headline.py --emit",
+      "exit_status": 0,
+      "seconds": 1.635,
+      "stdout_sha256": "7a1c07913c415b31113eef3d4b7cd618c5960062200a2c1326dc26e49a0b705c"
+    },
+    {
+      "command": "python3 -B headline.py --mutate",
+      "exit_status": 1,
+      "seconds": 0.741,
+      "output": "FAIL: measured complete-sign release differs from the receipt"
+    },
+    {
+      "command": "python3 -B audit_check.py --receipt RECEIPT.json",
+      "exit_status": 0,
+      "seconds": 5.36,
+      "output": "All-sign first exit 1/4, mean 60/17 cycles. Before refusal 1/60.\nEver exterior through second cycle 15/32, already returned 5/64.\nWeak-parity first exits 1/16, 225/2048 and mean 1740/229. Raw-turn census failure 0.093184613312.\nEvery single-sweep gap row, first-exit bin, residual, two-cycle return and mean agrees."
+    },
+    {
+      "command": "python3 -B -m model.candidate_laws.mamenas_visser.openwave.row_17 --check",
+      "exit_status": 0,
+      "seconds": 1.396,
+      "output": "pair records reproduce on both native cycles"
+    },
+    {
+      "command": "python3 -B -m model.candidate_laws.mamenas_visser.openwave.retained_source_check 17",
+      "exit_status": 0,
+      "seconds": 3.196,
+      "output": "OW-17 source and carrier checks passed."
+    },
+    {
+      "command": "python3 -B -m model.candidate_laws.mamenas_visser.openwave.row_17.verify",
+      "exit_status": 0,
+      "seconds": 6.799,
+      "output": "Exact site-word spectra verified. Top cell factors at alternating winding: {1: x, 2: 16*x - 5, 3: 256*x**2 - 160*x + 13, 4: 256*x**2 - 160*x + 13}"
+    }
+  ]
+}

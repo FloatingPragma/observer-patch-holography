@@ -1,0 +1,73 @@
+{
+  "law": "Mamenas\u2013Visser",
+  "criterion": "OW-28",
+  "scope": "Selected material-clock readouts, primary survey likelihoods and original posted posterior draws. An absolute horizon and its area measure remain open.",
+  "bounded_replay": "Verified both material clocks, 78,090 CMB records, all 59,891 published DESI likelihoods and four original Sloan fits.",
+  "wrong_channel_control": "ValueError: original coordinate likelihood CMB row 0, channel 10: measured 254301.295776, expected 0.778132855892",
+  "public_survey_inputs": 54,
+  "sdss_full_chains": 16,
+  "sdss_primary_bytes": 256133855,
+  "original_sdss_rows": 177759,
+  "original_microwave_rows": 78090,
+  "original_desi_joint_rows": 59891,
+  "max_chi2_disagreement": 0.00046124899,
+  "formation_sha256": {
+    "0": "42284d16dc7cc35fd549ed71c90cd22f6f49c46cf093483fc258035131cf5a7f",
+    "1": "edb022b22f5bbd6f357d5206515b45055816069a4ffc4df89af8e7b63c692c15",
+    "2": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+    "6": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+    "12": "9cb4c5c7e1bf139767d667995d3bb1cc49585c1132b91dbaaab512af236cbffb",
+    "13": "fc9303d5488b34aea2faf88ecaf02db0797c3b40474e468b4cccb4b1bf1f8e07"
+  },
+  "level202_separate_study": "../level202_gateway/README.md",
+  "formal_declarations": [
+    "self_word_pass",
+    "thinned_survival",
+    "silent_contact",
+    "no_common_stopping_time",
+    "ancillary_cancels",
+    "stopped_word_odds",
+    "acoustic_scale_freedom",
+    "shape_ratio_does_not_price_scale",
+    "antipodal_terms",
+    "complete_word_floor"
+  ],
+  "lean_warnings_as_errors": "passed",
+  "files_sha256": {
+    "acquire_clock.py": "c9b8c9ffc577288a513c5114f39841a8fde6362fec4195faad21af9bc2dcd03d",
+    "quiet_gates.py": "c702e0afb5319b639f0e25faf70785844afdec742903a351da8be53ee355a39d",
+    "clock_readings.py": "b860e574986c3f597449a691e710717b68273caac4efbd2b41234b2463115536",
+    "sloan_repository.py": "13aace7be1168cc98a615b855421664a8e511b6366018bcaf79110abe53e9976",
+    "acquire_surveys.py": "04414dd49ef82a8b9bd8475ded089b685100637ca03feba5b1927321dd03a385",
+    "acquire_likelihoods.py": "62b309500d6b1c6317e129425c7bb001a1bf597530f4e8b124c189d52ea19d0d",
+    "acquire_forest.py": "098d9528605ca515a7af1042ff7a7b4b8284e718c57e9e116cf725b05e190934",
+    "sky.py": "817859a39225a363d8390e04dd24b7300bc4d3a51c7e5254c34127232cf2c5f5",
+    "check.py": "a229ba7371d45be99db6756b4d6abfdc221a3997c72ee1f451d8908e8efe7080",
+    "plot_surveys.py": "fb705e4cf9b2258e72d585b8cda81d97d57014505a1590e7864251731e27bc17",
+    "sky.json": "6824e715793a556132bedc6b69709ed21a259aa6b830123b20f0de1c2d29aee4",
+    "clock.json": "78413bbe2393957538985e9f7ff66ef21acdd28f495bd6bac12a845cfba626f1",
+    "quiet-gates.json": "c492a007eed4b8dd222081b88095316d9cf10f45d5d2020bfc5d3e9f605fff11",
+    "clock-records.json.gz": "e08b7992f81b39f03577888a71859fea6de2aae47ac3949849ed3531af1b930e",
+    "survey-comparison.svg": "360d9ff8376e032f994acab4b3228aec8a79bfc40add5e6b0a54b1417ad0a53f",
+    "SurveyClocks.lean": "b636c428c4ff5f76a73563ab6a06a0b85517ad25449eff959dd578735783f376",
+    "survey-inputs.json": "adbbce72d4613d1ddcdc4f569a13643b9860102ada1b1d0530628788f1e94da8",
+    "cmb-inputs.json": "2a380c2c9354138215e229a28811b2c66a22bcefcca2b454ca4caa082d146dfa",
+    "sloan-repository.json": "cb57119e4f7f09d03ac9969d63d47420efedf1454bbabe500065b967c6439144",
+    "DESIGN.md": "c1f686ef000834ddad5766137ff2a91bd983cd89972535876d421c44a8643675",
+    "READOUT_BOUND.md": "49e6386eab00310fba508c454c5a95bc5fc57cc9f1ae68fa3bd782a3a1dc2072",
+    "README.md": "6ab92669059574793d18a491b0f34d1a04accab9234755a882b1cd34c8f30e9e",
+    "PROOF.md": "581f008ef8599edbff80b935aeef942e295c596adbd0ed2ed4f2ed5cd7ff3e83",
+    "tables/likelihoods.f32.gz": "e4fcd926d63f5fae52612e9f6591d9f43f0073fb6e1d179006ab7e835b68153a",
+    "tables/desi-lya-2026.json": "bf8b227abc639317caf2c8a766937a76b8a0163c4e76e40059288130e76e2551"
+  },
+  "conditional_horizon_price_conversion": {
+    "level": 202,
+    "units": "Lambda times squared Planck length in units of 1e-122",
+    "complete_record_upper_99_sampling": 2.5485983307177733,
+    "positive_duration_price_lower": 23.267732102930008,
+    "original_joint_central95": [
+      2.88997431615,
+      3.04530232966
+    ]
+  }
+}

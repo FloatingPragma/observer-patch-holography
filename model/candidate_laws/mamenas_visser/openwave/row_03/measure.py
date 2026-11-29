@@ -295,6 +295,8 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--record", action="store_true", help="create a first record, refusing overwrite")
     mode.add_argument("--check", action="store_true", help="replay and compare without writing")
+    mode.add_argument("--check-readings", action="store_true",
+                      help="compare every recorded field except the historical design digest and report both digests")
     mode.add_argument("--read", action="store_true", help="decode the saved receiver/booking records")
     args = parser.parse_args()
     if args.read:
@@ -306,8 +308,14 @@ def main():
         with RECORD.open("x") as out:
             json.dump(records, out, indent=1, allow_nan=False)
             out.write("\n")
-    elif json.loads(RECORD.read_text()) != records:
-        raise SystemExit("OW-03 saved evidence differs from the replay")
+    else:
+        original = json.loads(RECORD.read_text())
+        if args.check_readings:
+            original_design = original.pop("design_sha256")
+            current_design = records.pop("design_sha256")
+            print(f"Recorded design SHA-256: {original_design}\nCurrent design SHA-256:  {current_design}")
+        if original != records:
+            raise SystemExit("OW-03 saved evidence differs from the replay")
     print("OW-03 joint spin records verified on both material preparations, motion control and matched cell.")
 
 

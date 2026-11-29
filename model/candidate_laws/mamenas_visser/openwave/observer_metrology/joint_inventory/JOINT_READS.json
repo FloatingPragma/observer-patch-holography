@@ -1,0 +1,107 @@
+{
+  "law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "physical_edge": [
+    0,
+    1
+  ],
+  "exact_from_native_matrices": {
+    "0": {
+      "trace_both_ends": 1.0,
+      "trace_one_end": 0.574376533733,
+      "joint_echo": 1.0,
+      "joint_echo_changed_relative_phase": 0.5
+    },
+    "1": {
+      "trace_both_ends": 1.0,
+      "trace_one_end": 0.926705465176,
+      "joint_echo": 1.0,
+      "joint_echo_changed_relative_phase": 0.5
+    }
+  },
+  "joint_projector_readout": "yes,complement",
+  "shots_per_bank": 262144,
+  "simulated_banks": {
+    "174391": {
+      "0": {
+        "trace_both_ends": [
+          262144,
+          0
+        ],
+        "trace_one_end": [
+          150417,
+          111727
+        ],
+        "joint_echo": [
+          262144,
+          0
+        ],
+        "joint_echo_changed_relative_phase": [
+          130844,
+          131300
+        ]
+      },
+      "1": {
+        "trace_both_ends": [
+          262144,
+          0
+        ],
+        "trace_one_end": [
+          242904,
+          19240
+        ],
+        "joint_echo": [
+          262144,
+          0
+        ],
+        "joint_echo_changed_relative_phase": [
+          130661,
+          131483
+        ]
+      }
+    },
+    "312197": {
+      "0": {
+        "trace_both_ends": [
+          262144,
+          0
+        ],
+        "trace_one_end": [
+          150286,
+          111858
+        ],
+        "joint_echo": [
+          262144,
+          0
+        ],
+        "joint_echo_changed_relative_phase": [
+          131467,
+          130677
+        ]
+      },
+      "1": {
+        "trace_both_ends": [
+          262144,
+          0
+        ],
+        "trace_one_end": [
+          242972,
+          19172
+        ],
+        "joint_echo": [
+          262144,
+          0
+        ],
+        "joint_echo_changed_relative_phase": [
+          131261,
+          130883
+        ]
+      }
+    }
+  },
+  "simultaneous_99pct_half_width": 0.0039235229,
+  "generator_checks": {
+    "local_triples_checked": 96,
+    "min_nonzero_local_singular": 0.0321947582,
+    "generator_check_within": 1e-12
+  }
+}

@@ -1,0 +1,11 @@
+# Which charge does the conjugate pair carry?
+
+For the entire measured conserved additive one-port charge family, the two same-triplet circular conjugates have **equal charge**. The complete native menu fixes only Q=q₀P₀+q₁P₁, and both preparations have the same sharp sector. Requiring opposite readings in this family forces both readings to zero. The retained pair's entanglement therefore supplies no nonzero opposite-charge assignment. [Preparation and scope](PROTOCOL.md) · [Exact observer probability laws](results.json) · [Finite charge implication](ChargeClosure.lean)
+
+The candidate signed-polarization meter does distinguish the two circular inputs. On the native service (5,0) at contrast √2, its initial minus reading −1 becomes **−0.637261066718**. The complete detector probabilities are 0.670155950148, 0.296949166423 and 0.032894883430 for minus, axial and plus, with zero other-sector probability. Its drift **0.362738933282** rejects that proposed all-input conserved charge on the full menu. Every tested sector meter is invariant. The calculation reports probabilities, without additional random draws.
+
+Across 1,440 retained-sign/product-service branch matrices, the total sector-inventory commutator is exactly zero in the computed block construction. A sector-changing integrity control gives residual one. Retained comparisons may move an individual mark; the all-word invariant is its total inventory. This excludes only the nominated charge attachment. A collective, field-carried or excitation-restricted charge needs its own measured current and source map.
+
+OW-08's primary missing clause is conversion of the same pair into an outgoing energy-carrying disturbance. The official criterion permits a narrower pair claim without an electron assignment or identified photons; positronium multiplicities are a follow-on. A source-only process tensored with an untouched radiation vacuum reproduces all recorded pair correlations and emits no energy into that added channel. Hence these correlations alone cannot discharge the conversion antecedent.
+
+From the RER root, run `OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_08.charge_closure --check`. The exact small-cell result is reproduced independently in the [local review packet](../../../../../../openwave/mamenas_visser/row_08/README.md).

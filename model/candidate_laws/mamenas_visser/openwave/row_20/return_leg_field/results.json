@@ -1,0 +1,1529 @@
+{
+  "schema": "oph.mv.row20.return-leg-field.v1",
+  "sha256": {
+    "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/DESIGN.md": "745465fc59b2146b46c649f1c039a9bc594773b6911f349b3c27a5041cd40f8e",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/__main__.py": "18bd697fe4367a66ed051bb603e24754ce71a4717cee28796ad5aba56d690f9e",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/results.json": "b2c84f0843aa39118a606708d8b6a2332b997d41c7a7f4e27fae97fd8f5958a1",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/return_rod/results.json": "5b61c8254aa509e65524b61b2582349b35c2d51e7fa53082241f40c7d633baaa",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/far_field_audit/audit.py": "a543a5c9acf04ff75626028c52a24a4e7f1a4d177acc4b055003e6a2e0914c4e",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "model/executable_model/carriers/FEDERATION_LEVEL0.npz": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+    "model/executable_model/carriers/FEDERATION_LEVEL1.npz": "c7d4ad87b09d9158a3d9be60c537d1aaecc69e951e6a9979e505e0162e134d4b",
+    "model/executable_model/carriers/FEDERATION_LEVEL2.npz": "e7273bbd0e814abf49f3a333ecfe58a542262aee7d2399db677d15c19fcac673"
+  },
+  "source_port": 0,
+  "definition": "drop is V(from) minus V(to); return clock counts home offers, including arrival",
+  "boards": {
+    "1": {
+      "ports": 12,
+      "home_degree": 5,
+      "uniform_menu_size": 30,
+      "age": 512,
+      "voltage_denominator": 120,
+      "grounded_max_equation_residual": 0.0,
+      "grounded_relative_residual_bound": 0.0,
+      "max_return_time_equation_error_home_offers": 7e-12,
+      "mixing_steps_evaluated": 512,
+      "mixed_oscillation_in_working_precision": 6e-12,
+      "finite_age_drop_error_cap": 7e-12,
+      "shells": {
+        "1": {
+          "receivers": 5,
+          "mean_return_home_offers": 22.0,
+          "mean_return_interval": [
+            21.999999999995,
+            22.000000000005
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "2": {
+          "receivers": 5,
+          "mean_return_home_offers": 28.0,
+          "mean_return_interval": [
+            27.999999999993,
+            28.000000000007
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "3": {
+          "receivers": 1,
+          "mean_return_home_offers": 30.0,
+          "mean_return_interval": [
+            29.999999999993,
+            30.000000000007
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        }
+      },
+      "windows": {
+        "near": {
+          "shells": [
+            1,
+            2,
+            3
+          ],
+          "drops": [
+            {
+              "from": 1,
+              "to": 3,
+              "return_time_drop_in_volts": 0.066666666667,
+              "stationary_voltage_difference": [
+                0.066666666666,
+                0.066666666667
+              ],
+              "predicted_voltage_difference": [
+                0.066666666658,
+                0.066666666675
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.066510472972,
+                    0.06685026487
+                  ],
+                  "direct_sector": [
+                    0.066611917034,
+                    0.066714038967
+                  ],
+                  "shared_blank_clock": [
+                    0.066578571294,
+                    0.066731864437
+                  ],
+                  "shared_blank_sector": [
+                    0.066643068943,
+                    0.066687285347
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.066490661435,
+                    0.066830364639
+                  ],
+                  "direct_sector": [
+                    0.066610896836,
+                    0.066713018762
+                  ],
+                  "shared_blank_clock": [
+                    0.066596585549,
+                    0.066749791
+                  ],
+                  "shared_blank_sector": [
+                    0.066644109536,
+                    0.066688325901
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            },
+            {
+              "from": 2,
+              "to": 3,
+              "return_time_drop_in_volts": 0.016666666667,
+              "stationary_voltage_difference": [
+                0.016666666666,
+                0.016666666667
+              ],
+              "predicted_voltage_difference": [
+                0.016666666658,
+                0.016666666675
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.016501104954,
+                    0.016838228915
+                  ],
+                  "direct_sector": [
+                    0.016616154567,
+                    0.016717362609
+                  ],
+                  "shared_blank_clock": [
+                    0.016578125721,
+                    0.016728088574
+                  ],
+                  "shared_blank_sector": [
+                    0.016646148577,
+                    0.016689638491
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.016489973913,
+                    0.016826972269
+                  ],
+                  "direct_sector": [
+                    0.016611759972,
+                    0.016712968065
+                  ],
+                  "shared_blank_clock": [
+                    0.016595536543,
+                    0.016745477301
+                  ],
+                  "shared_blank_sector": [
+                    0.016647146146,
+                    0.016690636015
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            }
+          ],
+          "old_inverse_hop_and_inverse_round_trip": {
+            "520031": {
+              "inverse_hop_held_residual": [
+                -0.000224762764,
+                0.000225896886
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.004655020411,
+                -0.00423463693
+              ]
+            },
+            "520032": {
+              "inverse_hop_held_residual": [
+                -0.000216382817,
+                0.000234129933
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.004645873345,
+                -0.004225631084
+              ]
+            }
+          }
+        },
+        "far": {
+          "shells": [
+            1,
+            2,
+            3
+          ],
+          "drops": [
+            {
+              "from": 1,
+              "to": 3,
+              "return_time_drop_in_volts": 0.066666666667,
+              "stationary_voltage_difference": [
+                0.066666666666,
+                0.066666666667
+              ],
+              "predicted_voltage_difference": [
+                0.066666666658,
+                0.066666666675
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.066510472972,
+                    0.06685026487
+                  ],
+                  "direct_sector": [
+                    0.066611917034,
+                    0.066714038967
+                  ],
+                  "shared_blank_clock": [
+                    0.066578571294,
+                    0.066731864437
+                  ],
+                  "shared_blank_sector": [
+                    0.066643068943,
+                    0.066687285347
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.066490661435,
+                    0.066830364639
+                  ],
+                  "direct_sector": [
+                    0.066610896836,
+                    0.066713018762
+                  ],
+                  "shared_blank_clock": [
+                    0.066596585549,
+                    0.066749791
+                  ],
+                  "shared_blank_sector": [
+                    0.066644109536,
+                    0.066688325901
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            },
+            {
+              "from": 2,
+              "to": 3,
+              "return_time_drop_in_volts": 0.016666666667,
+              "stationary_voltage_difference": [
+                0.016666666666,
+                0.016666666667
+              ],
+              "predicted_voltage_difference": [
+                0.016666666658,
+                0.016666666675
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.016501104954,
+                    0.016838228915
+                  ],
+                  "direct_sector": [
+                    0.016616154567,
+                    0.016717362609
+                  ],
+                  "shared_blank_clock": [
+                    0.016578125721,
+                    0.016728088574
+                  ],
+                  "shared_blank_sector": [
+                    0.016646148577,
+                    0.016689638491
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.016489973913,
+                    0.016826972269
+                  ],
+                  "direct_sector": [
+                    0.016611759972,
+                    0.016712968065
+                  ],
+                  "shared_blank_clock": [
+                    0.016595536543,
+                    0.016745477301
+                  ],
+                  "shared_blank_sector": [
+                    0.016647146146,
+                    0.016690636015
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            }
+          ],
+          "old_inverse_hop_and_inverse_round_trip": {
+            "520031": {
+              "inverse_hop_held_residual": [
+                -0.000224762764,
+                0.000225896886
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.004655020411,
+                -0.00423463693
+              ]
+            },
+            "520032": {
+              "inverse_hop_held_residual": [
+                -0.000216382817,
+                0.000234129933
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.004645873345,
+                -0.004225631084
+              ]
+            }
+          }
+        }
+      }
+    },
+    "20": {
+      "ports": 240,
+      "home_degree": 5,
+      "uniform_menu_size": 8,
+      "age": 8192,
+      "voltage_denominator": 2400,
+      "grounded_max_equation_residual": 6e-12,
+      "grounded_relative_residual_bound": 2.2e-11,
+      "max_return_time_equation_error_home_offers": 5.3265e-08,
+      "mixing_steps_evaluated": 8192,
+      "mixed_oscillation_in_working_precision": 7.4e-11,
+      "finite_age_drop_error_cap": 1.2e-10,
+      "shells": {
+        "1": {
+          "receivers": 5,
+          "mean_return_home_offers": 477.999999999999,
+          "mean_return_interval": [
+            477.999999989666,
+            478.000000010331
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "2": {
+          "receivers": 7,
+          "mean_return_home_offers": 779.080608566898,
+          "mean_return_interval": [
+            779.080608550058,
+            779.080608583738
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "3": {
+          "receivers": 11,
+          "mean_return_home_offers": 1419.83309269749,
+          "mean_return_interval": [
+            1419.8330926668,
+            1419.833092728181
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "5": {
+          "receivers": 15,
+          "mean_return_home_offers": 1766.32764661039,
+          "mean_return_interval": [
+            1766.327646572211,
+            1766.327646648569
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "6": {
+          "receivers": 26,
+          "mean_return_home_offers": 1917.973542751208,
+          "mean_return_interval": [
+            1917.973542709751,
+            1917.973542792664
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        }
+      },
+      "windows": {
+        "near": {
+          "shells": [
+            1,
+            2,
+            3
+          ],
+          "drops": [
+            {
+              "from": 1,
+              "to": 3,
+              "return_time_drop_in_volts": 0.392430455291,
+              "stationary_voltage_difference": [
+                0.392430455273,
+                0.392430455308
+              ],
+              "predicted_voltage_difference": [
+                0.392430455152,
+                0.392430455429
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.390030423489,
+                    0.394853625076
+                  ],
+                  "direct_sector": [
+                    0.391762045732,
+                    0.393211735824
+                  ],
+                  "shared_blank_clock": [
+                    0.391148672603,
+                    0.393446736622
+                  ],
+                  "shared_blank_sector": [
+                    0.39211530613,
+                    0.39280475859
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.389907562243,
+                    0.394729658339
+                  ],
+                  "direct_sector": [
+                    0.391768422354,
+                    0.393218107146
+                  ],
+                  "shared_blank_clock": [
+                    0.391276477037,
+                    0.393574083106
+                  ],
+                  "shared_blank_sector": [
+                    0.392107878165,
+                    0.392797328237
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            },
+            {
+              "from": 2,
+              "to": 3,
+              "return_time_drop_in_volts": 0.266980201721,
+              "stationary_voltage_difference": [
+                0.266980201701,
+                0.266980201741
+              ],
+              "predicted_voltage_difference": [
+                0.26698020158,
+                0.266980201862
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.264725225963,
+                    0.269516867301
+                  ],
+                  "direct_sector": [
+                    0.266304581553,
+                    0.267745273061
+                  ],
+                  "shared_blank_clock": [
+                    0.265695211731,
+                    0.267964587812
+                  ],
+                  "shared_blank_sector": [
+                    0.266676549837,
+                    0.267357871998
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.264623790887,
+                    0.269414381773
+                  ],
+                  "direct_sector": [
+                    0.266132582504,
+                    0.267573266697
+                  ],
+                  "shared_blank_clock": [
+                    0.26561689425,
+                    0.267885930642
+                  ],
+                  "shared_blank_sector": [
+                    0.266562190936,
+                    0.267243503663
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            }
+          ],
+          "old_inverse_hop_and_inverse_round_trip": {
+            "520031": {
+              "inverse_hop_held_residual": [
+                -0.22855864352,
+                -0.22213613131
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.151671065086,
+                -0.142187049543
+              ]
+            },
+            "520032": {
+              "inverse_hop_held_residual": [
+                -0.228463064102,
+                -0.222042092582
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.151588449955,
+                -0.142106895387
+              ]
+            }
+          }
+        },
+        "far": {
+          "shells": [
+            3,
+            5,
+            6
+          ],
+          "drops": [
+            {
+              "from": 3,
+              "to": 6,
+              "return_time_drop_in_volts": 0.207558520856,
+              "stationary_voltage_difference": [
+                0.207558520825,
+                0.207558520886
+              ],
+              "predicted_voltage_difference": [
+                0.207558520704,
+                0.207558521007
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.205151703226,
+                    0.209817167708
+                  ],
+                  "direct_sector": [
+                    0.206935930688,
+                    0.208340475645
+                  ],
+                  "shared_blank_clock": [
+                    0.206664082054,
+                    0.2088235922
+                  ],
+                  "shared_blank_sector": [
+                    0.207293789718,
+                    0.207942428174
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.20535796291,
+                    0.21002305609
+                  ],
+                  "direct_sector": [
+                    0.206858953821,
+                    0.208263496508
+                  ],
+                  "shared_blank_clock": [
+                    0.206686746113,
+                    0.208846008373
+                  ],
+                  "shared_blank_sector": [
+                    0.207245680124,
+                    0.207894320037
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            },
+            {
+              "from": 5,
+              "to": 6,
+              "return_time_drop_in_volts": 0.063185790059,
+              "stationary_voltage_difference": [
+                0.063185790025,
+                0.063185790092
+              ],
+              "predicted_voltage_difference": [
+                0.063185789904,
+                0.063185790213
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.060723071295,
+                    0.065349374123
+                  ],
+                  "direct_sector": [
+                    0.062536141084,
+                    0.063929463557
+                  ],
+                  "shared_blank_clock": [
+                    0.062233414212,
+                    0.064357281463
+                  ],
+                  "shared_blank_sector": [
+                    0.062912550971,
+                    0.063551038284
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.06100032613,
+                    0.065626436923
+                  ],
+                  "direct_sector": [
+                    0.062460189034,
+                    0.063853513169
+                  ],
+                  "shared_blank_clock": [
+                    0.06226997434,
+                    0.064393787235
+                  ],
+                  "shared_blank_sector": [
+                    0.062889772927,
+                    0.063528263475
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            }
+          ],
+          "old_inverse_hop_and_inverse_round_trip": {
+            "520031": {
+              "inverse_hop_held_residual": [
+                -0.029822704512,
+                -0.024025634526
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.026776387423,
+                -0.020878925308
+              ]
+            },
+            "520032": {
+              "inverse_hop_held_residual": [
+                -0.030117475264,
+                -0.024320723803
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.027072676584,
+                -0.021175543841
+              ]
+            }
+          }
+        }
+      }
+    },
+    "80": {
+      "ports": 960,
+      "home_degree": 5,
+      "uniform_menu_size": 8,
+      "age": 32768,
+      "voltage_denominator": 9600,
+      "grounded_max_equation_residual": 3.8e-11,
+      "grounded_relative_residual_bound": 1.16e-10,
+      "max_return_time_equation_error_home_offers": 1.533329e-06,
+      "mixing_steps_evaluated": 32768,
+      "mixed_oscillation_in_working_precision": 3.05e-10,
+      "finite_age_drop_error_cap": 6.3e-10,
+      "shells": {
+        "1": {
+          "receivers": 5,
+          "mean_return_home_offers": 1918.000000000002,
+          "mean_return_interval": [
+            1917.99999977699,
+            1918.000000223013
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "2": {
+          "receivers": 7,
+          "mean_return_home_offers": 3158.729443620329,
+          "mean_return_interval": [
+            3158.729443253053,
+            3158.729443987605
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "3": {
+          "receivers": 11,
+          "mean_return_home_offers": 5853.281492897303,
+          "mean_return_interval": [
+            5853.281492216722,
+            5853.281493577884
+          ],
+          "largest_difference_from_independent_solve": 1e-12
+        },
+        "8": {
+          "receivers": 25,
+          "mean_return_home_offers": 9052.847077162587,
+          "mean_return_interval": [
+            9052.847076109976,
+            9052.847078215198
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "12": {
+          "receivers": 49,
+          "mean_return_home_offers": 10657.625720109387,
+          "mean_return_interval": [
+            10657.625718870186,
+            10657.625721348588
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "16": {
+          "receivers": 32,
+          "mean_return_home_offers": 11680.014700645552,
+          "mean_return_interval": [
+            11680.014699287476,
+            11680.014702003627
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        }
+      },
+      "windows": {
+        "near": {
+          "shells": [
+            1,
+            2,
+            3
+          ],
+          "drops": [
+            {
+              "from": 1,
+              "to": 3,
+              "return_time_drop_in_volts": 0.40992515551,
+              "stationary_voltage_difference": [
+                0.409925155416,
+                0.409925155605
+              ],
+              "predicted_voltage_difference": [
+                0.409925154785,
+                0.409925156236
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.404771145184,
+                    0.4147208241
+                  ],
+                  "direct_sector": [
+                    0.408378841971,
+                    0.411370502169
+                  ],
+                  "shared_blank_clock": [
+                    0.407753126227,
+                    0.412624152307
+                  ],
+                  "shared_blank_sector": [
+                    0.409294365842,
+                    0.410759684677
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.405518356103,
+                    0.415466373271
+                  ],
+                  "direct_sector": [
+                    0.408229194934,
+                    0.411220792329
+                  ],
+                  "shared_blank_clock": [
+                    0.407674266317,
+                    0.412544964848
+                  ],
+                  "shared_blank_sector": [
+                    0.408999282421,
+                    0.41046458525
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            },
+            {
+              "from": 2,
+              "to": 3,
+              "return_time_drop_in_volts": 0.280682505133,
+              "stationary_voltage_difference": [
+                0.280682505023,
+                0.280682505243
+              ],
+              "predicted_voltage_difference": [
+                0.280682504392,
+                0.280682505874
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.275680045922,
+                    0.285570011424
+                  ],
+                  "direct_sector": [
+                    0.279302479224,
+                    0.282276606663
+                  ],
+                  "shared_blank_clock": [
+                    0.278707164582,
+                    0.283523800661
+                  ],
+                  "shared_blank_sector": [
+                    0.280080123103,
+                    0.281529532512
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.275680447749,
+                    0.285568613857
+                  ],
+                  "direct_sector": [
+                    0.279123399588,
+                    0.282097510813
+                  ],
+                  "shared_blank_clock": [
+                    0.277921002274,
+                    0.282737181775
+                  ],
+                  "shared_blank_sector": [
+                    0.279927093213,
+                    0.281376503724
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            }
+          ],
+          "old_inverse_hop_and_inverse_round_trip": {
+            "520031": {
+              "inverse_hop_held_residual": [
+                -0.244210453251,
+                -0.230958966782
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.165226369301,
+                -0.145555405026
+              ]
+            },
+            "520032": {
+              "inverse_hop_held_residual": [
+                -0.243959626993,
+                -0.23071087869
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.164499210665,
+                -0.144832777309
+              ]
+            }
+          }
+        },
+        "far": {
+          "shells": [
+            8,
+            12,
+            16
+          ],
+          "drops": [
+            {
+              "from": 8,
+              "to": 16,
+              "return_time_drop_in_volts": 0.273663294113,
+              "stationary_voltage_difference": [
+                0.273663293861,
+                0.273663294364
+              ],
+              "predicted_voltage_difference": [
+                0.27366329323,
+                0.273663294995
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.269346473366,
+                    0.278617695697
+                  ],
+                  "direct_sector": [
+                    0.272419406454,
+                    0.27521173807
+                  ],
+                  "shared_blank_clock": [
+                    0.271503749509,
+                    0.27577072497
+                  ],
+                  "shared_blank_sector": [
+                    0.273176850402,
+                    0.274461003549
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.268827191485,
+                    0.278098183932
+                  ],
+                  "direct_sector": [
+                    0.272351541867,
+                    0.27514387543
+                  ],
+                  "shared_blank_clock": [
+                    0.271698118391,
+                    0.275964761741
+                  ],
+                  "shared_blank_sector": [
+                    0.273052207925,
+                    0.274336338419
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            },
+            {
+              "from": 12,
+              "to": 16,
+              "return_time_drop_in_volts": 0.106498852139,
+              "stationary_voltage_difference": [
+                0.106498851868,
+                0.10649885241
+              ],
+              "predicted_voltage_difference": [
+                0.106498851237,
+                0.106498853041
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.101820899578,
+                    0.111003256384
+                  ],
+                  "direct_sector": [
+                    0.105121214487,
+                    0.107887379281
+                  ],
+                  "shared_blank_clock": [
+                    0.104339240391,
+                    0.108525129168
+                  ],
+                  "shared_blank_sector": [
+                    0.105946069253,
+                    0.107206425026
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.101204542588,
+                    0.110386521213
+                  ],
+                  "direct_sector": [
+                    0.105239999962,
+                    0.108006159293
+                  ],
+                  "shared_blank_clock": [
+                    0.104138185824,
+                    0.108323769386
+                  ],
+                  "shared_blank_sector": [
+                    0.105894934842,
+                    0.107155277867
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            }
+          ],
+          "old_inverse_hop_and_inverse_round_trip": {
+            "520031": {
+              "inverse_hop_held_residual": [
+                -0.029550392342,
+                -0.01570375707
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.041996287684,
+                -0.02886232111
+              ]
+            },
+            "520032": {
+              "inverse_hop_held_residual": [
+                -0.028885046185,
+                -0.015038861808
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.041338369224,
+                -0.028204842421
+              ]
+            }
+          }
+        }
+      }
+    },
+    "320": {
+      "ports": 3840,
+      "home_degree": 5,
+      "uniform_menu_size": 8,
+      "age": 131072,
+      "voltage_denominator": 38400,
+      "grounded_max_equation_residual": 3.64e-10,
+      "grounded_relative_residual_bound": 5.94e-10,
+      "max_return_time_equation_error_home_offers": 3.8889989e-05,
+      "mixing_steps_evaluated": 131072,
+      "mixed_oscillation_in_working_precision": 3.49e-10,
+      "finite_age_drop_error_cap": 2.393e-09,
+      "shells": {
+        "1": {
+          "receivers": 5,
+          "mean_return_home_offers": 7677.999999999917,
+          "mean_return_interval": [
+            7677.999995436679,
+            7678.000004563155
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "2": {
+          "receivers": 7,
+          "mean_return_home_offers": 12683.63318232908,
+          "mean_return_interval": [
+            12683.633174790859,
+            12683.633189867303
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "3": {
+          "receivers": 11,
+          "mean_return_home_offers": 23628.557592891877,
+          "mean_return_interval": [
+            23628.557578848788,
+            23628.557606934966
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "16": {
+          "receivers": 51,
+          "mean_return_home_offers": 50066.9401864313,
+          "mean_return_interval": [
+            50066.94015667517,
+            50066.940216187424
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "24": {
+          "receivers": 100,
+          "mean_return_home_offers": 55393.1108997563,
+          "mean_return_interval": [
+            55393.1108668347,
+            55393.1109326779
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        },
+        "32": {
+          "receivers": 104,
+          "mean_return_home_offers": 59386.73362134296,
+          "mean_return_interval": [
+            59386.73358604785,
+            59386.73365663807
+          ],
+          "largest_difference_from_independent_solve": 0.0
+        }
+      },
+      "windows": {
+        "near": {
+          "shells": [
+            1,
+            2,
+            3
+          ],
+          "drops": [
+            {
+              "from": 1,
+              "to": 3,
+              "return_time_drop_in_volts": 0.415379103982,
+              "stationary_voltage_difference": [
+                0.415379103497,
+                0.415379104467
+              ],
+              "predicted_voltage_difference": [
+                0.415379101103,
+                0.415379106861
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.404687261755,
+                    0.425158966418
+                  ],
+                  "direct_sector": [
+                    0.411962104548,
+                    0.418120937834
+                  ],
+                  "shared_blank_clock": [
+                    0.409548975907,
+                    0.419815791645
+                  ],
+                  "shared_blank_sector": [
+                    0.413524899103,
+                    0.416616615425
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.40521150342,
+                    0.425682772723
+                  ],
+                  "direct_sector": [
+                    0.412421364105,
+                    0.418580260358
+                  ],
+                  "shared_blank_clock": [
+                    0.40951564025,
+                    0.41978232684
+                  ],
+                  "shared_blank_sector": [
+                    0.413923199226,
+                    0.417014931377
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            },
+            {
+              "from": 2,
+              "to": 3,
+              "return_time_drop_in_volts": 0.285024073192,
+              "stationary_voltage_difference": [
+                0.285024072629,
+                0.285024073754
+              ],
+              "predicted_voltage_difference": [
+                0.285024070235,
+                0.285024076148
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.275878512927,
+                    0.296238584175
+                  ],
+                  "direct_sector": [
+                    0.281456678265,
+                    0.287581951266
+                  ],
+                  "shared_blank_clock": [
+                    0.280843687066,
+                    0.291008747897
+                  ],
+                  "shared_blank_sector": [
+                    0.283119693436,
+                    0.286180838912
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.275638415152,
+                    0.295996130113
+                  ],
+                  "direct_sector": [
+                    0.281329540702,
+                    0.287454800513
+                  ],
+                  "shared_blank_clock": [
+                    0.27931032195,
+                    0.289474230977
+                  ],
+                  "shared_blank_sector": [
+                    0.283060395268,
+                    0.286121449333
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            }
+          ],
+          "old_inverse_hop_and_inverse_round_trip": {
+            "520031": {
+              "inverse_hop_held_residual": [
+                -0.25673833876,
+                -0.229469047985
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.18129293172,
+                -0.140827028517
+              ]
+            },
+            "520032": {
+              "inverse_hop_held_residual": [
+                -0.256240195206,
+                -0.228974439765
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.180306421636,
+                -0.139846305671
+              ]
+            }
+          }
+        },
+        "far": {
+          "shells": [
+            16,
+            24,
+            32
+          ],
+          "drops": [
+            {
+              "from": 16,
+              "to": 32,
+              "return_time_drop_in_volts": 0.242702954034,
+              "stationary_voltage_difference": [
+                0.24270295234,
+                0.242702955729
+              ],
+              "predicted_voltage_difference": [
+                0.242702949946,
+                0.242702958123
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.233247259817,
+                    0.251752296738
+                  ],
+                  "direct_sector": [
+                    0.239608840969,
+                    0.245182303758
+                  ],
+                  "shared_blank_clock": [
+                    0.23896826272,
+                    0.247465105256
+                  ],
+                  "shared_blank_sector": [
+                    0.241401400948,
+                    0.243960264585
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.233421704485,
+                    0.251925699211
+                  ],
+                  "direct_sector": [
+                    0.239921674059,
+                    0.245494917107
+                  ],
+                  "shared_blank_clock": [
+                    0.238837868345,
+                    0.247333825789
+                  ],
+                  "shared_blank_sector": [
+                    0.241354208351,
+                    0.243912954013
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            },
+            {
+              "from": 24,
+              "to": 32,
+              "return_time_drop_in_volts": 0.104000591708,
+              "stationary_voltage_difference": [
+                0.104000589931,
+                0.104000593485
+              ],
+              "predicted_voltage_difference": [
+                0.104000587537,
+                0.104000595879
+              ],
+              "labs": {
+                "520031": {
+                  "direct_clock": [
+                    0.094631898219,
+                    0.112988725327
+                  ],
+                  "direct_sector": [
+                    0.10085011557,
+                    0.106379915919
+                  ],
+                  "shared_blank_clock": [
+                    0.099550994315,
+                    0.107913647682
+                  ],
+                  "shared_blank_sector": [
+                    0.102597436029,
+                    0.10511657027
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                },
+                "520032": {
+                  "direct_clock": [
+                    0.094426619785,
+                    0.11278275781
+                  ],
+                  "direct_sector": [
+                    0.101307438001,
+                    0.106837152258
+                  ],
+                  "shared_blank_clock": [
+                    0.099317225094,
+                    0.107679065021
+                  ],
+                  "shared_blank_sector": [
+                    0.102834234192,
+                    0.105353331011
+                  ],
+                  "outcome": {
+                    "direct_clock": "encloses_prediction",
+                    "direct_sector": "encloses_prediction",
+                    "shared_blank_clock": "encloses_prediction",
+                    "shared_blank_sector": "encloses_prediction"
+                  }
+                }
+              }
+            }
+          ],
+          "old_inverse_hop_and_inverse_round_trip": {
+            "520031": {
+              "inverse_hop_held_residual": [
+                -0.048298095221,
+                -0.02063306182
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.046116091479,
+                -0.018136894076
+              ]
+            },
+            "520032": {
+              "inverse_hop_held_residual": [
+                -0.047902018074,
+                -0.020238346471
+              ],
+              "inverse_round_trip_held_residual": [
+                -0.045713601966,
+                -0.017735788542
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "reported_interval_outcomes": {
+      "encloses_prediction": 128
+    },
+    "unique_drops_excluding_the_duplicate_cell_near_far_window": 14
+  }
+}

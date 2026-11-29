@@ -1,0 +1,132 @@
+{
+  "schema": "oph.mv.clock_envelope_package_review.v1",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "author_payload_producer": false,
+    "prior_component_reviewer": true,
+    "provided_program_design_feedback": true,
+    "independence": "Independent package execution and adversarial review; prior component involvement disclosed; no independent acquisition or wholly independent design origin claimed."
+  },
+  "payload_manifest_sha256": "77bc66385ebea4aaa6e1aacf97ce35fab355903308c840e9655ef5c847776664",
+  "payload_file_count": 37,
+  "binding_excludes": [
+    "MANIFEST.sha256",
+    "PACKAGE_REVIEW.md",
+    "PACKAGE_REVIEW.json"
+  ],
+  "source_hashes": {
+    "CHECKSHEET.md": "5163309a12f5ec90e98d661fea074f3c9de72bdef6c2f6a07469f0ab8838beef",
+    "README.md": "e741bd3c47668a0bc0e302c43b74c010bcf4a51c9174d49fc32eaa891cc0442b",
+    "SOURCE_MAP.json": "de74c76b30961ce1b3fe1eb870a9affa26f0e3f3b5e4a2a365e58e6f0fb8cd32",
+    "STATUS.json": "1e7233b46d76943ad065738d338723c4454dc050e0d22e5633c499fe3f7e9bda",
+    "THEOREM_CHAIN.md": "fb2ba9f038b4cc8dfde0129e737775c88cbaf0ebe93f1725d11197b7be21ad1d",
+    "dependencies/Lean/Dynamics/StoneConverse.lean": "12894f7096df29168643cc6afb87aaafc1f2ccdee968e9de5738f09ab2305849",
+    "dependencies/Lean/Screen/OPHScreen/ClockedMatterWaveRecords.lean": "3ad86d1c46ba1710d6e1e48531c17aa9c24885742f1ddab2186d84980c10db40",
+    "dependencies/model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/__main__.py": "a6a80fb7a2875028432de42f2bd8d50da1a644bfcca75f1ad022a1151510c864",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/source.py": "06d80763bbc78ea8326ac70f41a0dcf5ee57698307b48beac63a596b23e514bf",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/DESIGN.md": "fee66c3b6ad798dd82855a9e6cbf75ab58aef3a3c817f264b51ce235f59309ef",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/__main__.py": "97b81c4a3f71e7e34ebffae00e1c3ee8a2e30fd671d7f41ab13572e9fd08f5a2",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/DESIGN.md": "dd673044e2b89e39fd3f11b79af29c2b76046352db9ffd31c7850ba943da0d32",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/__main__.py": "06617cdc117bd6b1e831d51467b645ebe1bde6ec0ee09788d338b0d86a326098",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+    "evidence/row_09/envelope_echo/DESIGN.md": "fee66c3b6ad798dd82855a9e6cbf75ab58aef3a3c817f264b51ce235f59309ef",
+    "evidence/row_09/envelope_echo/EchoRecords.lean": "0974883bc40feab4134c33cd6fde401930823fe60a46aeebeb1f91024a1aaf7a",
+    "evidence/row_09/envelope_echo/README.md": "4589095ac56409ba1b86c13752b19ce1db786a330d858b5c943c4d591e7c217a",
+    "evidence/row_09/envelope_echo/REVIEW.json": "eaaf824d7daf267c7de282318ac1a2157223da972ccccbf561e9b089d7391bff",
+    "evidence/row_09/envelope_echo/REVIEW.md": "d8a732e7d4c27d01cbeec4ce38a99cad8d654c91c016d4fcb5254f9095696f01",
+    "evidence/row_09/envelope_echo/__init__.py": "0a420b0386d4dc90db5bb80e9597c59ca31e770d96b810701abfc8cd2c07ce46",
+    "evidence/row_09/envelope_echo/__main__.py": "97b81c4a3f71e7e34ebffae00e1c3ee8a2e30fd671d7f41ab13572e9fd08f5a2",
+    "evidence/row_09/envelope_echo/results.json": "7df341096d660160ef3946b7f68c27551938226e30c5d21da4126c265a541e60",
+    "evidence/row_09/envelope_echo/test_echo.py": "42dbb658b987011f14724324703fcd97f69029f234619d884a8fef54c690e995",
+    "evidence/row_09/guide_energy/DESIGN.md": "dd673044e2b89e39fd3f11b79af29c2b76046352db9ffd31c7850ba943da0d32",
+    "evidence/row_09/guide_energy/GuideEnergy.lean": "be11e66c31295610e9742886b63324e1b59cfcd0ced3e4514d75a95ade4f013b",
+    "evidence/row_09/guide_energy/README.md": "056f3a1fd364f377d2ce20d479a411f0c8f92b245d13f4b679ceb4ee91f2ce67",
+    "evidence/row_09/guide_energy/REVIEW.json": "89ff500d414811e24a3e117eb2d512ef810c6eb72ea62baf359fabff3dd797c5",
+    "evidence/row_09/guide_energy/REVIEW.md": "d99aa8cef264a9be3290d1a575f8b069f1d4e5b3ef20831a6b52011c8c87fc18",
+    "evidence/row_09/guide_energy/__init__.py": "27c6120996bb271862da792caaec436fb44d9a99ec40add368f1993c3ebc4922",
+    "evidence/row_09/guide_energy/__main__.py": "06617cdc117bd6b1e831d51467b645ebe1bde6ec0ee09788d338b0d86a326098",
+    "evidence/row_09/guide_energy/results.json": "d72e7aa3e837d6eb6bc9fe3d6273c4a035aee455616aeff639cb446b1fd64e63",
+    "evidence/row_09/guide_energy/test_guide_energy.py": "a09f9fef1eb0f829fbf863ceec35a73bed3c32e87ca0de3cb4633b28d4efc24e",
+    "headline.py": "f740a63676b4fbdca88bfc0c0eb58a058293831df80bedc4466c32c027f0fe71"
+  },
+  "review_markdown_sha256": "4640d457fbe5747b99f90a82282bdeb3bd49994db7f0add0738c635a25914d9a",
+  "scoped_package_verdict": "PASS",
+  "full_credit_verdict": "HOLD",
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "checks": {
+    "complete_unique_manifest": true,
+    "manifest_digests": true,
+    "source_map_snapshot_identity": true,
+    "bound_component_reviews": 2,
+    "isolated_standard_library_headline_exit": 0,
+    "isolated_require_full_exit": 1,
+    "relative_theorem_chain_links": true
+  },
+  "headline": {
+    "finite_comparisons": 48,
+    "held_moving_comparisons": 36,
+    "uncentered_active_forecast_failures": 22,
+    "guide_original_start_banks": 36
+  },
+  "mutation_tests": [
+    {
+      "mutation": "Unrebound result corruption",
+      "exit": 1,
+      "gate": "Manifest mismatch"
+    },
+    {
+      "mutation": "Result original-start count +1 after test-copy hash rebind",
+      "exit": 1,
+      "gate": "Lost original starts"
+    },
+    {
+      "mutation": "Denominator-preserving envelope quadrature alteration after test-copy hash rebind",
+      "exit": 1,
+      "gate": "Record mismatch"
+    },
+    {
+      "mutation": "Guide spectral-bin allocation alteration after test-copy hash rebind",
+      "exit": 1,
+      "gate": "Conditional denominator mismatch"
+    }
+  ],
+  "findings": [
+    {
+      "id": "P1",
+      "issue": "Original source-relative theorem-chain links did not resolve in extracted packet.",
+      "status": "Verified resolved",
+      "repair": "Packet-scoped chain and copied Lean consumer/Stone snapshots; relative links and final isolated replay checked."
+    }
+  ],
+  "claim_verdicts": [
+    {
+      "claim": "Bounded raw-record replay and exact source integrity",
+      "verdict": "PASS"
+    },
+    {
+      "claim": "Finite source-matched guided envelope implication",
+      "verdict": "PASS within component-reviewed source and apparatus"
+    },
+    {
+      "claim": "Complete generator conserved while internal rung changes",
+      "verdict": "PASS; no net-work inference from internal drift alone"
+    },
+    {
+      "claim": "Physical energy, intrinsic neutrino mass or full rows closed",
+      "verdict": "Not claimed or cleared"
+    }
+  ],
+  "unresolved_local_package_blockers": [],
+  "limitations": [
+    "Recount consumes archived calibration intervals; it does not rederive every native instrument or calibration.",
+    "Mutation tests exercise integrity and record gates, not emergence under changed laws.",
+    "No new producer, Lean or global test reruns required for unchanged component payloads in this bounded audit.",
+    "No outgoing full-row checklist or G6 clearance."
+  ],
+  "upstream_actions": []
+}

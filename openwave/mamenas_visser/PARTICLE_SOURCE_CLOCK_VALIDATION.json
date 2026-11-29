@@ -1,0 +1,78 @@
+{
+  "schema": "oph.mv.particle_source_clock_validation.v1",
+  "checked_at": "2026-11-29T17:56:56.174011+07:00",
+  "law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "component_reviews": {
+    "row_08/observer_time": {
+      "review_sha256": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+      "source_binding": "9ad59540351a0e47299a10306d23a7601a3d591ae37eb025651dc492a96943e2"
+    },
+    "row_08/matched_clock_wire": {
+      "review_sha256": "7dd0c88e05e948005459ea8fa0260bfd72bbcc956d81d4a6149edf703b3d8db0",
+      "source_binding": "2b43b9b1cc37f18ec3ff20718563c1d78692296e4f88f35449c75e0f788dbc99"
+    },
+    "row_08/recipient_chronometry": {
+      "review_sha256": "a644912c0de461f0a6266fca1497e5a946cd3740152126711f1e16ac54b9516f",
+      "source_binding": "2a449ccfe8721b0c29dab2b6905658edfb9059465d5d2f39012183ff15d78c75"
+    },
+    "row_09/positive_branch": {
+      "review_sha256": "f4fcc4fc84fd80f748e81df6301673d6209d189f84b1b287d3647078fbdbb021",
+      "source_binding": "428bb7ee5b5d1dd4999aed6d65deec7812c52ec409e0f193f95a2c515ea98197"
+    },
+    "row_09/envelope_echo": {
+      "review_sha256": "eaaf824d7daf267c7de282318ac1a2157223da972ccccbf561e9b089d7391bff",
+      "source_binding": "98ae8394de4d5547427134840c9c45e6445e081abc990240c3d182b6548489ee"
+    },
+    "row_09/guide_energy": {
+      "review_sha256": "89ff500d414811e24a3e117eb2d512ef810c6eb72ea62baf359fabff3dd797c5",
+      "source_binding": "bb8a55c9983d7e8ac83cb97815297280e0e5bf622929bfbad01b8a01cba2d23d"
+    }
+  },
+  "replays": {
+    "studies": 17,
+    "electron_calibration": 1,
+    "particle_source_audits": 14,
+    "exit_code": 0
+  },
+  "targeted_component_tests_and_lean": {
+    "source": "Each exact component REVIEW.json records its final successful commands; four matched-wire tests rerun after sampler repair.",
+    "status": "PASS"
+  },
+  "atlas": {
+    "dynamic_control_combinations": 52,
+    "http_source_links": 90,
+    "source_paths_checked_by_independent_reviewer": 544,
+    "visual_browser_verification": false
+  },
+  "register_check": "PASS",
+  "docs_policy": "PASS",
+  "private_links": 0,
+  "local_scientific_primary": {
+    "OW-08": "Demonstrated on declared native source/time/wire construction",
+    "OW-09": "Partial"
+  },
+  "open_OW09_interfaces": [
+    "Same-excitation physical electromagnetic current-family attachment",
+    "Same-excitation future-causal physical energy/translation and shared light-reference attachment for a light-mass bound"
+  ],
+  "full_row_G6_clearance": false,
+  "public_source_pin_audit": "COMPLETED: ineligible for filing without the exact public immutable source/preparation/instrument version",
+  "upstream_actions": [],
+  "local_filing_readiness_audit": {
+    "status": "COMPLETED",
+    "assembly": "PASS",
+    "full_filing": "HOLD",
+    "reasons": [
+      "Exact source/preparation/instrument version is local and has no eligible public immutable pin",
+      "OW-09 physical electromagnetic-current family attachment remains conditional",
+      "OW-09 same-excitation future-causal physical mass and shared light-reference attachments remain open"
+    ],
+    "package_manifest_sha256": "677cb247af198e96adcb50ba9087409e54565428e2dc48fe44bd5be64a0bb5ba",
+    "package_review_sha256": "28ba861a8d2554faa2451278604772dda3bd467ec8bc702677798b3e7632a8d2"
+  },
+  "source_clock_archive": {
+    "path": "openwave/mamenas_visser/particle_source_clock_research.tar.gz",
+    "bytes": 851664,
+    "sha256": "cf5f9c3055a6ef70ab07e71b3db8d3777d8e03f8cca21a8702bfd4ad1f0c5a2f"
+  }
+}

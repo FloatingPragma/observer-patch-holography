@@ -1,0 +1,603 @@
+{
+  "frozen_beta_held_ramsey": [
+    {
+      "appointments": 2,
+      "per_analyzer": 33554432,
+      "cosine_sine_hits": [
+        13604809,
+        33253034
+      ],
+      "prediction": [
+        0.405120710864,
+        0.990915390361
+      ],
+      "per_probability_99_radius": 0.0045451811755
+    },
+    {
+      "appointments": 5,
+      "per_analyzer": 33554432,
+      "cosine_sine_hits": [
+        11653311,
+        800852
+      ],
+      "prediction": [
+        0.348372083328,
+        0.0235454115177
+      ],
+      "per_probability_99_radius": 0.0107053207876
+    }
+  ],
+  "one_endpoint_recovery": {
+    "signed_arm_increasing_event": [
+      0.4722289294,
+      0.638898998499
+    ],
+    "minimax_population_tv": 0.0833333333333,
+    "count_witness_half_gap": 0.0833350345492,
+    "half_gap_99": [
+      0.0832254291907,
+      0.0834446399078
+    ]
+  },
+  "native_law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "source_protocol_sha256": "4348aee539ca4efe2aeb88a1577d7434396c6b0e3657f952eb4effb984c1f2fe",
+  "seed": 190127033,
+  "band_lines": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "energy_gap": 0.880436706031,
+  "calibrations": {
+    "endpoint_clock_A": {
+      "ordered_seam": [
+        0,
+        1
+      ],
+      "quadrature_hits": [
+        445887826915,
+        1089610349391
+      ],
+      "reads": 1099511627776,
+      "angle": 0.880436791525,
+      "radius": 3.71832771976e-06,
+      "formula": 0.880436706031
+    },
+    "endpoint_clock_B": {
+      "ordered_seam": [
+        0,
+        1
+      ],
+      "quadrature_hits": [
+        445887591786,
+        1089610374829
+      ],
+      "reads": 1099511627776,
+      "angle": 0.880436997151,
+      "radius": 3.71832771976e-06,
+      "formula": 0.880436706031
+    },
+    "filter_A": {
+      "attempted": [
+        33552351,
+        33556513
+      ],
+      "rejected_minus": [
+        0,
+        16780493
+      ],
+      "accepted_lines": [
+        33552351,
+        16776020
+      ],
+      "log_odds": 0.6931564497,
+      "odds_99": [
+        0.691545961123,
+        0.69476780331
+      ]
+    },
+    "filter_B": {
+      "attempted": [
+        33557554,
+        33551310
+      ],
+      "rejected_minus": [
+        0,
+        16778229
+      ],
+      "accepted_lines": [
+        33557554,
+        16773081
+      ],
+      "log_odds": 0.693486714666,
+      "odds_99": [
+        0.691876085197,
+        0.695098209701
+      ]
+    },
+    "inverse_temperature": 0.787287010688,
+    "inverse_temperature_99": [
+      0.785454500769,
+      0.789120518595
+    ],
+    "held_B_log_odds_prediction": [
+      0.691540281478,
+      0.694773833991
+    ]
+  },
+  "reference": [
+    {
+      "raw_record_counts": [
+        [
+          59652130,
+          59651408
+        ],
+        [
+          29818337,
+          29823088
+        ],
+        [
+          59664131,
+          0
+        ],
+        [
+          14909498,
+          14916864
+        ]
+      ],
+      "gauge": 2.19748695787,
+      "gauge_99": [
+        2.19609251602,
+        2.19888334691
+      ],
+      "bulk_largest_abs": 0.00052529487503,
+      "bulk_largest_uncertainty": 0.00631854371483,
+      "centered_collar": -0.693607479222,
+      "collar_99": [
+        -0.695701011393,
+        -0.691515407888
+      ],
+      "finite_supported": 7
+    },
+    {
+      "raw_record_counts": [
+        [
+          29821188,
+          29830686,
+          29824508,
+          29824834
+        ],
+        [
+          14908124,
+          14915581,
+          14917630,
+          14910841
+        ],
+        [
+          59655070,
+          0,
+          0,
+          0
+        ],
+        [
+          7456426,
+          7455143,
+          7457168,
+          7458257
+        ]
+      ],
+      "gauge": 2.89070419845,
+      "gauge_99": [
+        2.88791706151,
+        2.89349912524
+      ],
+      "bulk_largest_abs": 0.000637435708876,
+      "bulk_largest_uncertainty": 0.0105415766949,
+      "centered_collar": -1.38667284148,
+      "collar_99": [
+        -1.39016501725,
+        -1.38318796906
+      ],
+      "finite_supported": 13
+    }
+  ],
+  "action_fluctuations": {
+    "ordinary": {
+      "rows_per_arm": 536870912,
+      "counts": [
+        [
+          [
+            130473755,
+            130486716
+          ],
+          [
+            59655491,
+            59649813
+          ],
+          [
+            96942494,
+            0
+          ],
+          [
+            29832806,
+            29829837
+          ]
+        ],
+        [
+          [
+            108109781,
+            108125577
+          ],
+          [
+            59655190,
+            59654064
+          ],
+          [
+            141672989,
+            0
+          ],
+          [
+            29835374,
+            29817937
+          ]
+        ]
+      ],
+      "mean_booked_action_line_units": 0.499544419348,
+      "mean_99": [
+        0.494283362139,
+        0.504805476558
+      ],
+      "second_moment_line_units": -0.500076390803,
+      "second_moment_99": [
+        -0.502706919408,
+        -0.497445862198
+      ],
+      "endpoint_energy_product_line_units": -8.82893800735e-05,
+      "ordinary_clock_scaled_mean": 0.439817388515,
+      "ordinary_clock_scaled_second_moment": -0.387643868782,
+      "collar_prediction_nats_from_action_variance": null,
+      "collar_prediction_99_nats": null
+    },
+    "fixed_inventories": {
+      "rows_per_arm": 536870912,
+      "counts": [
+        [
+          [
+            108113850,
+            108110952
+          ],
+          [
+            70837799,
+            70834546
+          ],
+          [
+            141690724,
+            0
+          ],
+          [
+            18641228,
+            18641813
+          ]
+        ],
+        [
+          [
+            130486991,
+            130504745
+          ],
+          [
+            48455606,
+            48477298
+          ],
+          [
+            96913194,
+            0
+          ],
+          [
+            41013176,
+            41019902
+          ]
+        ]
+      ],
+      "mean_booked_action_line_units": -0.000351011753082,
+      "mean_99": [
+        -0.00561206896263,
+        0.00491004545646
+      ],
+      "second_moment_line_units": 1.00072954595,
+      "second_moment_99": [
+        0.998099017346,
+        1.00336007456
+      ],
+      "endpoint_energy_product_line_units": 1.0000044331,
+      "ordinary_clock_scaled_mean": -0.000309043733849,
+      "ordinary_clock_scaled_second_moment": 0.775734827581,
+      "collar_prediction_nats_from_action_variance": 0.693652863279,
+      "collar_prediction_99_nats": [
+        0.691829519793,
+        0.695476206765
+      ]
+    }
+  },
+  "held_variations": {
+    "native": {
+      "pair_word_banks": [
+        [
+          [
+            108130993,
+            108112680
+          ],
+          [
+            70842133,
+            70836761
+          ],
+          [
+            141666042,
+            0
+          ],
+          [
+            18648363,
+            18633940
+          ]
+        ],
+        [
+          [
+            130484636,
+            130493504
+          ],
+          [
+            48465025,
+            48466241
+          ],
+          [
+            96933358,
+            0
+          ],
+          [
+            41005002,
+            41023146
+          ]
+        ]
+      ],
+      "rows_per_arm": 536870912,
+      "measured_modular_change": 0.693239404706,
+      "modular_change_99": [
+        0.683996222468,
+        0.702482586944
+      ],
+      "estimated_ordinary_change_nats": 0.000176282285004,
+      "ordinary_line_slope": 0.000254318118095,
+      "ordinary_line_99": [
+        -0.00500673909145,
+        0.00551537532764
+      ],
+      "collar_from_terminal_lines": 0.69304556683,
+      "exterior_word_banks": [
+        [
+          303833614,
+          54064900,
+          143551024,
+          35421374
+        ],
+        [
+          292649201,
+          65249263,
+          154734969,
+          24237479
+        ]
+      ],
+      "exterior_coincidence_slope": -0.999941289425,
+      "exterior_collar_slope_if_native": 0.69310648549,
+      "exterior_collar_99_if_native": [
+        0.689459798519,
+        0.696753172462
+      ]
+    },
+    "independent_mark": {
+      "pair_word_banks": [
+        [
+          [
+            132142028,
+            84095555
+          ],
+          [
+            86576129,
+            55088672
+          ],
+          [
+            86577928,
+            55110974
+          ],
+          [
+            22782346,
+            14497280
+          ]
+        ],
+        [
+          [
+            159490678,
+            101507178
+          ],
+          [
+            59238343,
+            37693487
+          ],
+          [
+            59230492,
+            37695849
+          ],
+          [
+            50119675,
+            31895210
+          ]
+        ]
+      ],
+      "rows_per_arm": 536870912,
+      "measured_modular_change": -0.000395190782395,
+      "modular_change_99": [
+        -0.00523083755089,
+        0.0044404559861
+      ],
+      "estimated_ordinary_change_nats": -0.000387548345675,
+      "ordinary_line_slope": -0.000559106469154,
+      "ordinary_line_99": [
+        -0.0058201636787,
+        0.00470195074039
+      ],
+      "collar_from_terminal_lines": 0.69350845259,
+      "exterior_word_banks": [
+        [
+          303869067,
+          54055393,
+          143530593,
+          35415859
+        ],
+        [
+          292679408,
+          65251196,
+          154702836,
+          24237472
+        ]
+      ],
+      "exterior_coincidence_slope": -0.999929577112,
+      "exterior_collar_slope_if_native": 0.693098367134,
+      "exterior_collar_99_if_native": [
+        0.689451680162,
+        0.696745054105
+      ],
+      "native_functional_applied_to_sham": "Same source occupancy change, but native log-odds coefficient is absent in this sham."
+    }
+  },
+  "endpoint_preserving_amplitude": 0.0416666666667,
+  "dense_sparse": {
+    "held_pair_reference_words": [
+      [
+        59668947,
+        59646115,
+        59647709,
+        59651487
+      ],
+      [
+        29836166,
+        29823195,
+        29815621,
+        29829237
+      ],
+      [
+        119302307,
+        0,
+        0,
+        0
+      ],
+      [
+        14909739,
+        14916036,
+        14909505,
+        14914848
+      ]
+    ],
+    "exterior_counts": [
+      298295164,
+      59634691,
+      149118947,
+      29822110
+    ],
+    "mean_delta_from_exterior": 0.154090675757,
+    "mean_delta_99": [
+      0.152699712855,
+      0.155485384611
+    ],
+    "exact_mean_delta": 0.154032706791,
+    "raw_entropy_difference_dense_minus_sparse": 0.539114473769,
+    "coincidence_from_held_interior": 0.222217863426,
+    "hidden_mark_recovery": {
+      "alternating_fair_guess_minus": [
+        [
+          29830180,
+          29824108,
+          29823260,
+          29822788
+        ],
+        [
+          14922367,
+          14910872,
+          14910312,
+          14914449
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7456002,
+          7458630,
+          7454133,
+          7455825
+        ]
+      ],
+      "marginal_recovery_tv": 0,
+      "witness_errors_fair": 208790500,
+      "witness_errors_always_positive": 208780918,
+      "rows": 536870912,
+      "optimal_error": 0.388888888889,
+      "count_99": [
+        0.388793006672,
+        0.389012217389
+      ]
+    },
+    "omitted_digits": 1
+  },
+  "literal": {
+    "attempts": 131072,
+    "eligible": 73944,
+    "excluded": 57128,
+    "pair_words": [
+      [
+        8209,
+        8173,
+        8228,
+        8200
+      ],
+      [
+        4152,
+        4135,
+        4129,
+        4078
+      ],
+      [
+        16595,
+        0,
+        0,
+        0
+      ],
+      [
+        2022,
+        1989,
+        2007,
+        2027
+      ]
+    ],
+    "terminal_label_misses": 0,
+    "exterior_counts": [
+      41051,
+      8182,
+      20619,
+      4092
+    ],
+    "six_level_projector_max_error": 1.11022302463e-15
+  }
+}
