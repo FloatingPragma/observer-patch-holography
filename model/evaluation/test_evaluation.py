@@ -276,6 +276,15 @@ def test_every_existing_law_has_an_explicit_assessment_for_each_required_id():
         assert len(particles) == len({r['id'] for r in particles}) == 17
 
 
+def test_mamenas_visser_package_and_historical_id_recover_the_same_evidence():
+    result = ev.evaluate('mamenas_visser')
+    assert result == ev.evaluate('n4_register')
+    assert result['measurement']['value'] == 67509 / 200000
+    row = ev.criterion(result, 'OW-04')
+    assert row['status'] == 'demonstrated'
+    assert row['demonstrated_measurement']['source'] == 'model/candidate_laws/mamenas_visser/openwave/row_04/README.md'
+
+
 def test_readout_matches_the_original_measurement_and_scope_is_preserved():
     result = ev.evaluate('interval_echo')
     rows = {r['id']: r for group in result['requirements'] for r in group['criteria']}
@@ -306,17 +315,24 @@ def test_openwave_rows_distinguish_free_stability_from_electron_identity_and_dri
     result = ev.evaluate('interval_echo')
     scorecard = ev.report.scorecard([result])
     ledger = ev.report.evidence_ledger([result])
-    for key in ('OW-04', 'OW-19', 'OW-30'):
+    for key in ('OW-04', 'OW-09', 'OW-19', 'OW-30'):
         row = ev.criterion(result, key)
         measurement = row['demonstrated_measurement']
         assert measurement['source'] in row['evidence']
         link = f"[{measurement['label']}]({ev.report.local_link(measurement['source'])})"
         assert measurement['kind'] == 'mixed'
-        expected_grade = 'partial' if key == 'OW-30' else 'demonstrated'
+        expected_grade = 'partial' if key in ('OW-09', 'OW-30') else 'demonstrated'
         assert row['status'] == expected_grade
         assert ev.criterion(result, 'SM-e')['status'] == 'open'
+        if key == 'OW-09':
+            assert measurement['source'].endswith('guard_echo/short/README.md')
+            assert any(path.endswith('critical_emission/charge_current/compact.py') for path in row['evidence'])
+            assert any(path.endswith('passive_signed_release/results.json') for path in row['evidence'])
         if key == 'OW-30':
-            assert measurement['source'].endswith('submission/row_30_confirmation/README.md')
+            assert measurement['source'].endswith('row_30_native_wall/clocked_guard/README.md')
+            assert any(path.endswith('clocked_guard/prism_counts.npz') for path in row['evidence'])
+            assert any(path.endswith('clocked_guard/REFINEMENT.md') for path in row['evidence'])
+            assert any(path.endswith('submission/row_30_confirmation/README.md') for path in row['evidence'])
             assert any(path.endswith('row_30_collective/sharp_growth/README.md') for path in row['evidence'])
             assert any(path.endswith('row_30_cautions/README.md') for path in row['evidence'])
             assert any(path.endswith('polar_recoil/counts.json') for path in row['evidence'])

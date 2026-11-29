@@ -1,0 +1,9 @@
+# Uniform native action and the held modular source
+
+Use exactly the frozen eighty-cell vacancy, parked source, sharp port5 launch and quarter-time appointment. The comparison source is the fixed reference-only complete-output modular score already calibrated on that construction. Retain its readout normalization and its rare-output envelope; do not replace it with the parked logarithm.
+
+First test the actual uniform action family: multiply every native contact action by one common positive scale, retaining the independently specified site and parked terms as stated. Sum the contact works rather than choosing collar-dependent spatial weights. Exchange-only versus whole-contact scaling is distinguished by the outside-referenced material clocks. A global rescaling of every action term is also a matched clock-rescaling control, not an independently proved proper spatial dilation.
+
+For the permissive finite class, allow globally common exchange, contact-diagonal, site-reference and parked-energy coefficients, with no spatially fitted functions. Derive their source-response span from the exact native decomposition and energy conservation. Obtain all ordinary calibration coefficients from parity and one-head Pauli preparation variations only, before reading the collar. Use additional ordinary variations as held calibration checks. If that full finite class cannot reproduce the measured modular derivative, exhibit a bounded linear witness rather than fitting more coefficients.
+
+The native isolated seam and site meters define action-work observables. Their sum does not by itself identify a common proper volume or a stress on shrinking observer balls. Any new source information or a different metric action is a different explicit construction. No microscopic generator or commuting-modular-charge premise is added to the Einstein theorem.

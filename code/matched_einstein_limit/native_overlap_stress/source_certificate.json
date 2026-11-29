@@ -1,0 +1,220 @@
+{
+  "scope": "certified stationary-source neighborhood, exact source directions and volume adjustment, finite windows only",
+  "numerical_hypotheses": "IEEE binary64 limb arithmetic; absolute complex sinc/exp evaluation error<=1e-13, as declared in results.json",
+  "reference_log_interval_certificates": [
+    {
+      "exponential_residual_F_upper": 2.335702440182446e-16,
+      "log_operator_error_upper": 1.22931707378025e-14,
+      "matrix_log_allowance_verified": 1e-10
+    },
+    {
+      "exponential_residual_F_upper": 1.9992063069691977e-16,
+      "log_operator_error_upper": 1.0522138457732729e-14,
+      "matrix_log_allowance_verified": 1e-10
+    }
+  ],
+  "source_HS_radius": 2e-07,
+  "minimum_reference_eigenvalue_lower": 0.019,
+  "source_direction_trace_norm_upper": {
+    "ordinary": 999,
+    "pairing": 299
+  },
+  "tracers": {
+    "-1": [
+      {
+        "window": 16,
+        "ordinary_reading_slope": [
+          -3.036722216202,
+          -2.95921167454
+        ],
+        "pairing_reading_slope": [
+          -0.801382202636,
+          -0.773056691484
+        ],
+        "common_gain_cross_residual": [
+          0.35566275772800005,
+          0.385376699459
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 1.2122799784252643e-05,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      },
+      {
+        "window": 256,
+        "ordinary_reading_slope": [
+          -1.694583483168,
+          -1.635583639361
+        ],
+        "pairing_reading_slope": [
+          -0.436749218519,
+          -0.416434152349
+        ],
+        "common_gain_cross_residual": [
+          0.199109552956,
+          0.22117492076700002
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 1.2144503295054178e-05,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      },
+      {
+        "window": 4096,
+        "ordinary_reading_slope": [
+          3.119198873298,
+          3.188159109746
+        ],
+        "pairing_reading_slope": [
+          0.971529285417,
+          0.996023632401
+        ],
+        "common_gain_cross_residual": [
+          -0.33911880063,
+          -0.312930697131
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 1.249175946787876e-05,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      },
+      {
+        "window": 65536,
+        "ordinary_reading_slope": [
+          3.239938559912,
+          3.321850431306
+        ],
+        "pairing_reading_slope": [
+          1.004442561685,
+          1.033040045699
+        ],
+        "common_gain_cross_residual": [
+          -0.356543704139,
+          -0.32567366502600004
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 1.8047858233072044e-05,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      },
+      {
+        "window": 1048576,
+        "ordinary_reading_slope": [
+          3.199493019438,
+          3.459723515928
+        ],
+        "pairing_reading_slope": [
+          0.992163116707,
+          1.074220343931
+        ],
+        "common_gain_cross_residual": [
+          -0.393438253476,
+          -0.29946501737500003
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 0.00010694543847616462,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      }
+    ],
+    "1": [
+      {
+        "window": 16,
+        "ordinary_reading_slope": [
+          1.237037194599,
+          1.2779974855290002
+        ],
+        "pairing_reading_slope": [
+          0.47143881017800005,
+          0.484130432595
+        ],
+        "common_gain_cross_residual": [
+          -0.10236778449400001,
+          -0.08761200745099999
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 1.212280316147941e-05,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      },
+      {
+        "window": 256,
+        "ordinary_reading_slope": [
+          8.272971633662,
+          8.4153275007
+        ],
+        "pairing_reading_slope": [
+          2.545516784849,
+          2.60150741753
+        ],
+        "common_gain_cross_residual": [
+          -0.902857485444,
+          -0.846447673488
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 1.2144556438045882e-05,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      },
+      {
+        "window": 4096,
+        "ordinary_reading_slope": [
+          4.663909860163,
+          4.754915903983
+        ],
+        "pairing_reading_slope": [
+          1.45833452779,
+          1.492292838907
+        ],
+        "common_gain_cross_residual": [
+          -0.50193696048,
+          -0.466669195638
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 1.2492608863109436e-05,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      },
+      {
+        "window": 65536,
+        "ordinary_reading_slope": [
+          0.829502671399,
+          0.8769530358109999
+        ],
+        "pairing_reading_slope": [
+          0.301686370676,
+          0.31552299995899996
+        ],
+        "common_gain_cross_residual": [
+          -0.07917434797400001,
+          -0.06248057247
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 1.8061447664126274e-05,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      },
+      {
+        "window": 1048576,
+        "ordinary_reading_slope": [
+          -0.298202187354,
+          -0.07065227583
+        ],
+        "pairing_reading_slope": [
+          -0.035578742385,
+          0.032424080364999996
+        ],
+        "common_gain_cross_residual": [
+          0.001757496307,
+          0.08220138060400001
+        ],
+        "source_assignment": "excluded for this finite waiting average",
+        "finite_window_operator_error_upper": 0.0001071628684803957,
+        "native_reference_log_error_upper": 1.0526526593964146e-05
+      }
+    ]
+  },
+  "sha256": {
+    "code/matched_einstein_limit/native_overlap_stress/source_certificate.py": "42ae67c50d33ff72d0d12d32fbbef9db9a0ba8609da276d68157065c2d0627c0",
+    "code/matched_einstein_limit/native_overlap_stress/measure.py": "1cc91e5fca0874b70bb3ddec0ad75a589b6cd823eff44adeb44d8d5cef90e4d6",
+    "code/matched_einstein_limit/native_overlap_stress/spectral_certificate.py": "0f715f199f1b84d9f620cf4a7f7c59084504d8acc8aa704fe0ea097bbbc8eeb9",
+    "code/matched_einstein_limit/native_overlap_stress/results.json": "ee2a83d3ee6ec6682d708fa717a4b9a8edd907d3b8ef9ab05a31fd502bbe4037",
+    "code/matched_einstein_limit/native_overlap_stress/effects.npz": "6f98b01fb52b3e67f7ff215a34170da3fa5790f71d0f52cd20e063d3ae9a41be",
+    "code/matched_einstein_limit/source_implication/common_front/certificate.py": "a64e36591d9bbb236971bc63b163797e3f95f4b109410cbede3f2325f6c9f515",
+    "code/matched_einstein_limit/source_implication/action_response/measure.py": "40a9666bbe3ca150e72a533f3a1705c82af2d5ee3fe949bf65e89697b0d75311",
+    "code/matched_einstein_limit/source_implication/full_algebra/certificate.json": "447083323e4a29af6ad65d988350c15dc73c104b50276d6c306927040fe903ab",
+    "code/matched_einstein_limit/source_implication/full_algebra/native_precision.py": "bc997254cfc089bcb117dbff66727d3e65567b1674091d30c6889d6457343222",
+    "code/matched_einstein_limit/source_implication/signed_transfers.json": "c9fb047ddf4a91963621897872c9f39848934e25eeaa1731ad857be924ae4b2a"
+  }
+}

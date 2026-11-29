@@ -7,9 +7,135 @@
     "https://pdg.lbl.gov/2026/listings/contents_listings.html",
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
     "code/defect_particle_classes/PROOF.md",
-    "claims/physical_identification_registry.json"
+    "claims/physical_identification_registry.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+    "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
   ],
   "observations": {
+    "n4_register": {
+      "u": {
+        "note": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The up, charm and top hypotheses share the same local triplet. An electrically calibrated positive two-thirds source and an up/down weak tag would select the light channel.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "d": {
+        "note": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The down, strange and bottom hypotheses share this triplet. A negative one-third electric response and the light up/down weak doublet would select down.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "s": {
+        "note": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no strangeness discriminator. A colour-singlet final state with a measured strangeness-changing transition would select strange.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "c": {
+        "note": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no charm discriminator. A charm-tagged hadron and its measured weak transition would select charm.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "b": {
+        "note": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no bottom discriminator. A bottom-tagged hadron and its weak decay would select bottom.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "t": {
+        "note": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The same triplet supplies the top lead. A heavy production line with correlated W and bottom decay tags would select top.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "e": {
+        "note": "A first-sector excitation on two supplied rails has a massive Dirac dispersion when coherent spatial transfers are supplied. An electron assignment needs the same carrier to yield electric charge, spin and exchange and a light mass in calibrated units.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+          "model/experiments/mamenas_visser/defect_field.json"
+        ]
+      },
+      "mu": {
+        "note": "The middle local phase mode is a muon hypothesis only under an assigned frequency dictionary. One booked triplet has equally spaced phases, while the observed charged leptons have unequal mass gaps. A heavier free charged track and a muon-tagged leptonic decay would distinguish it.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+          "model/experiments/mamenas_visser/defect_field.json"
+        ]
+      },
+      "tau": {
+        "note": "The upper local phase mode shares the same spacing test as the two lower modes. A tau assignment requires a distinct rest line with a tau-tagged weak decay and lifetime on the same electrically calibrated excitation.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+          "model/experiments/mamenas_visser/defect_field.json"
+        ]
+      },
+      "nu-e": {
+        "note": "Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A electron-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "nu-mu": {
+        "note": "Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A muon-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "nu-tau": {
+        "note": "Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A tau-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "photon": {
+        "note": "Two circular preparations are locally distinguishable with certainty. On a real background their complete adaptive SWAP-booking laws agree, and every distant receiver with the same marginal has the same output under these coupled bookings. Photon identification requires transverse quantum transfer, massless dispersion and an electromagnetic current.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "gluon": {
+        "note": "The eight conventional traceless triplet probes split into three real-rotation generators and five complementary directions in the supplied frame. The common two-triplet contraction distinguishes the native rotations from a complex colour phase. An octet gauge interaction requires colour-singlet production or scattering records.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "W": {
+        "note": "A sector-flip detector returns zero in each direction on opposite-sector endpoints. A quarter-swap control transfers the label. Identifying either W sign requires a charged weak transition and a massive vector resonance with the corresponding conjugate channel.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "Z": {
+        "note": "A rotating local triplet supplies a vector-polarization probe. The protected sharp labels and fixed-booking transfer test give a stationary alternative. A calibrated neutral-current resonance with a mass, width and spin-one angular response would distinguish the Z.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      },
+      "H": {
+        "note": "A sector-uniform exception and a pure same-sector mode both give squared contrast two thirds against the same reference, while their sector outcomes are opposite. A spin-zero resonance and common couplings across independent production or decay channels would distinguish a Higgs excitation.",
+        "evidence": [
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+        ]
+      }
+    },
     "interval_echo": {
       "e": {
         "note": "Two independent sources and two detectors identify the same charged winding state in free flight and at one resolved energy. Its contact charge is signed, its addressed winding rotation is orbital, and its clock line depends on the guide. A separate spinor shell requires repeated monitoring of prepared material heads. Intrinsic electron spin, electric flux and physical rest mass remain open. The lowest propagating band carries the winding code near a common guide threshold of 16 native units. After free flight a single negative charge carries three coherent winding amplitudes. Independent local phase and arm conventions reproduce ninety complete source and receiver banks. The conjugate windings have identical energy spectra. One terminal instrument couples each of the three arriving winding states to the same net-neutral pair, records donor compensation, and preserves the unknown winding. The full pulse gives conditional Schmidt-number-three fidelity lower bounds above 0.733 for both charge signs. A joint audit binds charge, recoil, winding, and stationary current to the same three lengths. It finds an idle enclosing boundary, orbital dispersion, and zero stationary bond current on the isolated lines. In the matched exchange test, vacancy centres move and the winding labels stay at the original hubs.",
@@ -81,13 +207,15 @@
           "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/COLLECTOR.md",
           "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/collected.json",
           "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/README.md",
-          "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json"
+          "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json",
+          "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/README.md",
+          "model/experiments/interval_echo_defect_catalogue/particle_search/guide_coincidences.json"
         ],
         "additional_comparisons": [
           {
             "law": "Periodic repulsive Weyl contact ring",
             "label": "Signed material arrival and local spin on the same trial",
-            "finding": "After free flight on eight sites, a common two-site gate reads one added or missing unit and recovers spin entangled with the source reference. For either sign and one fixed neighbor the gate accepts about 0.099872% of original starts. The conditional Bell overlap is 0.7348755 to 0.7349713, compared with 0.18035 parked and 0.47919 with the two energies resolved. The source supplies spinors and fermionic occupation. Electric charge, calibrated rest mass and lepton family require measurements on this branch.",
+            "finding": "After free flight on eight sites, a common two-site gate reads one added or missing unit and recovers spin entangled with the source reference. For either sign and one fixed neighbor the gate accepts about 0.099872% of original starts. The conditional Bell overlap is 0.7348755 to 0.7349713, compared with 0.18035 parked and 0.47919 with the two energies resolved. The source supplies spinors and fermionic occupation. Electric charge, calibrated rest mass and lepton family require measurements on this branch. On the same gate an extra hole and double occupancy occur on 8.154% of arrivals. The spin-reference Bell overlaps are 0.7274 with one charge defect and 0.8198 with additional pairs. The unpumped host also exhibits pair interference. With exactly one extra pair, adjacency to the marked charge is 41.84% on arrival, 28.82% under a separation-matched spectator control and 51.59% with the flight bypassed. After a complete charge read the three-site pattern can reappear four positions away. The third position retains memory at the later measured wait, and the spin-reference Bell overlap on these translated events is 0.4154.",
             "source": "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md"
           }
         ],

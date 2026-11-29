@@ -23,7 +23,7 @@ python -m pytest -q model/evaluation
 
 ## What is executed
 
-On every evaluation the common harness constructs each candidate’s cell generator and checks hermiticity, native coupling supports, the action of the 60 proper rotations, and the multiplicity of the first nonconstant response level. It builds the candidate on the 20-, 80- and 320-cell federations where implemented and validates basis coverage and coupling locality. It checks parameter declarations and reads the headline numerical quantities from the measured files. The JSON receipts retain the numerical values, standard errors when supplied, and exact source pointers.
+For generator laws the common harness constructs the cell generator and checks hermiticity, native coupling supports, the action of the 60 proper rotations, and the multiplicity of the first nonconstant response level. It builds these laws on the 20-, 80- and 320-cell federations where implemented and validates basis coverage and coupling locality. For a discrete seam law it checks Kraus completeness in both directions of all 30 cell seams at five contrasts across the declared range. It checks parameter declarations and reads the headline numerical quantities from the measured files. The JSON receipts retain the numerical values, standard errors when supplied, and exact source pointers.
 
 A candidate can deposit measured premise assessments in `premise_results.json` beside its law module. Each entry gives the premise ID, status, evidence paths relative to the candidate, and scope in the same format as `PREMISES`. To revise an existing law-module assessment, include `supersedes_sha256` with the SHA-256 of the prior entry serialized as compact, key-sorted JSON (ASCII escaping, UTF-8 bytes). The evaluator retains the earlier evidence and scope and rejects ambiguous or stale revisions. This allows a run to pin the law module while subsequent measurements grade its premises.
 
@@ -38,6 +38,7 @@ python -m model run --law interval_echo --full
 python -m model run --law contrast_memory_spherical_v1
 python -m model run --law scalar_channel --extended
 python -m model run --law private_record_walk --check
+python -m model run --law mamenas_visser
 python -m model.experiments.cage
 python -m model.evaluation.repair_band
 python -m model.evaluation.patch_spatial_readout

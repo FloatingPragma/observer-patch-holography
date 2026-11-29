@@ -1,0 +1,867 @@
+{
+  "scope": "Bare identical single-exception guided exchange on the same ordinary-mass reference material. No imposed spinor, permutation sign, magnetic dressing or controlled-exchange oracle.",
+  "mass_attachment": {
+    "rows": [
+      {
+        "charge": -1,
+        "existing_mass_source_winding0_fidelity": 0.9999999999999987,
+        "source_frequency": 16,
+        "kinetic_mass": 1,
+        "free_rest_eigenspace_dimension": 1,
+        "guide_cycle_identity": "The honest15-address cyclic permutation has T^15=I. It is an orbital return, not a supplied3D spin rotation."
+      },
+      {
+        "charge": 1,
+        "existing_mass_source_winding0_fidelity": 0.9999999999999987,
+        "source_frequency": 16,
+        "kinetic_mass": 1,
+        "free_rest_eigenspace_dimension": 1,
+        "guide_cycle_identity": "The honest15-address cyclic permutation has T^15=I. It is an orbital return, not a supplied3D spin rotation."
+      }
+    ],
+    "exact_free_band": "E(q)=2\u03ba+1\u2212cos(q)=2\u03ba+p\u00b2/2, p=2sin(q/2)",
+    "same_material": "The source, routing and storage use the same single load exception as the published ordinary rest/recoil reference. Two such exceptions are supplied for exchange; this is not an independent two-particle energy or binding measurement.",
+    "no_spin_assignment": "A cyclic guide return is not a physical3D2\u03c0 rotation. No spin-half degree of freedom is added to the bare positional sector."
+  },
+  "shots_per_panel": 67108864,
+  "independent_detector_panels": 48,
+  "simultaneous_confidence": "At least99% from .005 clock risk plus .005 original-start score risk, conditional on the supplied repeated-pulse calibration windows.",
+  "score_sampling_radius": 0.0005421534271427194,
+  "readouts": [
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "exchange",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 0.4999876469373703,
+      "nominal_score": "1/2",
+      "pulse_state_norm_error_upper": 0.027384300339384108,
+      "total_score_error_upper": 0.055310754105910936,
+      "score_interval": [
+        0.4446768928314594,
+        0.5552984010432812
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "exchange",
+      "orientation": 0,
+      "phase_quarters": 1,
+      "measured_score": -2.8818845748901367e-05,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.029903254479442868,
+      "total_score_error_upper": 0.06034866238602846,
+      "score_interval": [
+        -0.06037748123177736,
+        0.060319843540279555
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "exchange",
+      "orientation": 0,
+      "phase_quarters": 2,
+      "measured_score": -0.499869629740715,
+      "nominal_score": "-1/2",
+      "pulse_state_norm_error_upper": 0.028771799041148242,
+      "total_score_error_upper": 0.058085751509439204,
+      "score_interval": [
+        -0.5579553812501542,
+        -0.44178387823127585
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "exchange",
+      "orientation": 0,
+      "phase_quarters": 3,
+      "measured_score": 8.627772331237793e-06,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.028404332579954786,
+      "total_score_error_upper": 0.057350818587052294,
+      "score_interval": [
+        -0.057342190814721056,
+        0.05735944635938353
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "exchange",
+      "orientation": 1,
+      "phase_quarters": 0,
+      "measured_score": 0.5000121742486954,
+      "nominal_score": "1/2",
+      "pulse_state_norm_error_upper": 0.027384300339384108,
+      "total_score_error_upper": 0.055310754105910936,
+      "score_interval": [
+        0.44470142014278446,
+        0.5553229283546063
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "exchange",
+      "orientation": 1,
+      "phase_quarters": 1,
+      "measured_score": 3.650784492492676e-05,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.029903254479442868,
+      "total_score_error_upper": 0.06034866238602846,
+      "score_interval": [
+        -0.06031215454110353,
+        0.06038517023095338
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "exchange",
+      "orientation": 1,
+      "phase_quarters": 2,
+      "measured_score": -0.5000236183404922,
+      "nominal_score": "-1/2",
+      "pulse_state_norm_error_upper": 0.028771799041148242,
+      "total_score_error_upper": 0.058085751509439204,
+      "score_interval": [
+        -0.5581093698499314,
+        -0.44193786683105307
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "exchange",
+      "orientation": 1,
+      "phase_quarters": 3,
+      "measured_score": -4.4792890548706055e-05,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.028404332579954786,
+      "total_score_error_upper": 0.057350818587052294,
+      "score_interval": [
+        -0.057395611477601,
+        0.05730602569650359
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.007824085811252603,
+      "total_score_error_upper": 0.016190325049647927,
+      "score_interval": [
+        0.9838096749503521,
+        1.016190325049648
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 1,
+      "measured_score": -0.0001163184642791748,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.010343039951311363,
+      "total_score_error_upper": 0.021228233329765447,
+      "score_interval": [
+        -0.02134455179404462,
+        0.021111914865486272
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 2,
+      "measured_score": -1.0,
+      "nominal_score": "-1",
+      "pulse_state_norm_error_upper": 0.009211584513016737,
+      "total_score_error_upper": 0.018965322453176194,
+      "score_interval": [
+        -1.0189653224531763,
+        -0.9810346775468238
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 3,
+      "measured_score": 0.00014087557792663574,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.008844118051823282,
+      "total_score_error_upper": 0.018230389530789284,
+      "score_interval": [
+        -0.018089513952862648,
+        0.01837126510871592
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "retraced",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.046944514867515615,
+      "total_score_error_upper": 0.09443118316217394,
+      "score_interval": [
+        0.9055688168378261,
+        1.094431183162174
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": -1,
+      "kind": "retraced",
+      "orientation": 1,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.046944514867515615,
+      "total_score_error_upper": 0.09443118316217394,
+      "score_interval": [
+        0.9055688168378261,
+        1.094431183162174
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "exchange",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 0.5000600963830948,
+      "nominal_score": "1/2",
+      "pulse_state_norm_error_upper": 0.027384300339384108,
+      "total_score_error_upper": 0.055310754105910936,
+      "score_interval": [
+        0.4447493422771839,
+        0.5553708504890057
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "exchange",
+      "orientation": 0,
+      "phase_quarters": 1,
+      "measured_score": -1.1116266250610352e-05,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.04986679013540652,
+      "total_score_error_upper": 0.10027573369795575,
+      "score_interval": [
+        -0.10028684996420636,
+        0.10026461743170514
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "exchange",
+      "orientation": 0,
+      "phase_quarters": 2,
+      "measured_score": -0.49984216690063477,
+      "nominal_score": "-1/2",
+      "pulse_state_norm_error_upper": 0.03873511403920272,
+      "total_score_error_upper": 0.07801238150554815,
+      "score_interval": [
+        -0.5778545484061829,
+        -0.42182978539508664
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "exchange",
+      "orientation": 0,
+      "phase_quarters": 3,
+      "measured_score": 0.000199243426322937,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.035495279363374495,
+      "total_score_error_upper": 0.0715327121538917,
+      "score_interval": [
+        -0.07133346872756877,
+        0.07173195558021464
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "exchange",
+      "orientation": 1,
+      "phase_quarters": 0,
+      "measured_score": 0.49998584389686584,
+      "nominal_score": "1/2",
+      "pulse_state_norm_error_upper": 0.027384300339384108,
+      "total_score_error_upper": 0.055310754105910936,
+      "score_interval": [
+        0.44467508979095494,
+        0.5552965980027768
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "exchange",
+      "orientation": 1,
+      "phase_quarters": 1,
+      "measured_score": 7.003545761108398e-07,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.04986679013540652,
+      "total_score_error_upper": 0.10027573369795575,
+      "score_interval": [
+        -0.10027503334337964,
+        0.10027643405253187
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "exchange",
+      "orientation": 1,
+      "phase_quarters": 2,
+      "measured_score": -0.49999839067459106,
+      "nominal_score": "-1/2",
+      "pulse_state_norm_error_upper": 0.03873511403920272,
+      "total_score_error_upper": 0.07801238150554815,
+      "score_interval": [
+        -0.5780107721801392,
+        -0.42198600916904294
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "exchange",
+      "orientation": 1,
+      "phase_quarters": 3,
+      "measured_score": 5.5283308029174805e-05,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.035495279363374495,
+      "total_score_error_upper": 0.0715327121538917,
+      "score_interval": [
+        -0.07147742884586253,
+        0.07158799546192088
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.007824085811252603,
+      "total_score_error_upper": 0.016190325049647927,
+      "score_interval": [
+        0.9838096749503521,
+        1.016190325049648
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 1,
+      "measured_score": 3.3974647521972656e-06,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.030306575607275017,
+      "total_score_error_upper": 0.061155304641692755,
+      "score_interval": [
+        -0.06115190717694056,
+        0.06115870210644495
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 2,
+      "measured_score": -1.0,
+      "nominal_score": "-1",
+      "pulse_state_norm_error_upper": 0.019174899511071212,
+      "total_score_error_upper": 0.038891952449285144,
+      "score_interval": [
+        -1.0388919524492852,
+        -0.9611080475507149
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 3,
+      "measured_score": 9.85860824584961e-05,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.015935064835242988,
+      "total_score_error_upper": 0.0324122830976287,
+      "score_interval": [
+        -0.0323136970151702,
+        0.03251086918008719
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "retraced",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.046944514867515615,
+      "total_score_error_upper": 0.09443118316217394,
+      "score_interval": [
+        0.9055688168378261,
+        1.094431183162174
+      ]
+    },
+    {
+      "category": "pair",
+      "charge": 1,
+      "kind": "retraced",
+      "orientation": 1,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.046944514867515615,
+      "total_score_error_upper": 0.09443118316217394,
+      "score_interval": [
+        0.9055688168378261,
+        1.094431183162174
+      ]
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.005216057207501735,
+      "total_score_error_upper": 0.010974267842146189,
+      "score_interval": [
+        0.9890257321578538,
+        1.0109742678421463
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 1,
+      "measured_score": -0.0001430213451385498,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.007735011347560496,
+      "total_score_error_upper": 0.016012176122263713,
+      "score_interval": [
+        -0.016155197467402262,
+        0.015869154777125163
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 2,
+      "measured_score": -1.0,
+      "nominal_score": "-1",
+      "pulse_state_norm_error_upper": 0.006603555909265869,
+      "total_score_error_upper": 0.013749265245674457,
+      "score_interval": [
+        -1.0137492652456745,
+        -0.9862507347543256
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "closed_exchange",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.026080286037508674,
+      "total_score_error_upper": 0.05270272550216007,
+      "score_interval": [
+        0.94729727449784,
+        1.0527027255021602
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "closed_exchange",
+      "orientation": 1,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.026080286037508674,
+      "total_score_error_upper": 0.05270272550216007,
+      "score_interval": [
+        0.94729727449784,
+        1.0527027255021602
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.005216057207501735,
+      "total_score_error_upper": 0.010974267842146189,
+      "score_interval": [
+        0.9890257321578538,
+        1.0109742678421463
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 1,
+      "measured_score": 5.951523780822754e-05,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.007735011347560496,
+      "total_score_error_upper": 0.016012176122263713,
+      "score_interval": [
+        -0.015952660884455485,
+        0.01607169136007194
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 2,
+      "measured_score": -1.0,
+      "nominal_score": "-1",
+      "pulse_state_norm_error_upper": 0.006603555909265869,
+      "total_score_error_upper": 0.013749265245674457,
+      "score_interval": [
+        -1.0137492652456745,
+        -0.9862507347543256
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "closed_exchange",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.026080286037508674,
+      "total_score_error_upper": 0.05270272550216007,
+      "score_interval": [
+        0.94729727449784,
+        1.0527027255021602
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": -1,
+      "kind": "closed_exchange",
+      "orientation": 1,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.026080286037508674,
+      "total_score_error_upper": 0.05270272550216007,
+      "score_interval": [
+        0.94729727449784,
+        1.0527027255021602
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.005216057207501735,
+      "total_score_error_upper": 0.010974267842146189,
+      "score_interval": [
+        0.9890257321578538,
+        1.0109742678421463
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 1,
+      "measured_score": -0.00019249320030212402,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.027698547003524147,
+      "total_score_error_upper": 0.055939247434191014,
+      "score_interval": [
+        -0.05613174063449314,
+        0.05574675423388889
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 2,
+      "measured_score": -1.0,
+      "nominal_score": "-1",
+      "pulse_state_norm_error_upper": 0.016566870907320345,
+      "total_score_error_upper": 0.03367589524178341,
+      "score_interval": [
+        -1.0336758952417835,
+        -0.9663241047582166
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "closed_exchange",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.026080286037508674,
+      "total_score_error_upper": 0.05270272550216007,
+      "score_interval": [
+        0.94729727449784,
+        1.0527027255021602
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "closed_exchange",
+      "orientation": 1,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.026080286037508674,
+      "total_score_error_upper": 0.05270272550216007,
+      "score_interval": [
+        0.94729727449784,
+        1.0527027255021602
+      ],
+      "origin": 14,
+      "storage": 22
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.005216057207501735,
+      "total_score_error_upper": 0.010974267842146189,
+      "score_interval": [
+        0.9890257321578538,
+        1.0109742678421463
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 1,
+      "measured_score": 0.00011879205703735352,
+      "nominal_score": "0",
+      "pulse_state_norm_error_upper": 0.027698547003524147,
+      "total_score_error_upper": 0.055939247434191014,
+      "score_interval": [
+        -0.05582045537715366,
+        0.05605803949122837
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "idle",
+      "orientation": 0,
+      "phase_quarters": 2,
+      "measured_score": -1.0,
+      "nominal_score": "-1",
+      "pulse_state_norm_error_upper": 0.016566870907320345,
+      "total_score_error_upper": 0.03367589524178341,
+      "score_interval": [
+        -1.0336758952417835,
+        -0.9663241047582166
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "closed_exchange",
+      "orientation": 0,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.026080286037508674,
+      "total_score_error_upper": 0.05270272550216007,
+      "score_interval": [
+        0.94729727449784,
+        1.0527027255021602
+      ],
+      "origin": 24,
+      "storage": 34
+    },
+    {
+      "category": "single",
+      "charge": 1,
+      "kind": "closed_exchange",
+      "orientation": 1,
+      "phase_quarters": 0,
+      "measured_score": 1.0,
+      "nominal_score": "1",
+      "pulse_state_norm_error_upper": 0.026080286037508674,
+      "total_score_error_upper": 0.05270272550216007,
+      "score_interval": [
+        0.94729727449784,
+        1.0527027255021602
+      ],
+      "origin": 24,
+      "storage": 34
+    }
+  ],
+  "exchange_phase_quadratures": [
+    {
+      "charge": -1,
+      "orientation": 0,
+      "exchange_phase_real_interval": [
+        0.8864607710627352,
+        1.1132537822934354
+      ],
+      "exchange_phase_imag_interval": [
+        -0.11773692759116089,
+        0.11766203435500061
+      ],
+      "native_exact_phase": "1",
+      "negative_exchange_phase_excluded": true
+    },
+    {
+      "charge": -1,
+      "orientation": 1,
+      "exchange_phase_real_interval": [
+        0.8866392869738375,
+        1.1134322982045377
+      ],
+      "exchange_phase_imag_interval": [
+        -0.11761818023760712,
+        0.11778078170855438
+      ],
+      "native_exact_phase": "1",
+      "negative_exchange_phase_excluded": true
+    },
+    {
+      "charge": 1,
+      "orientation": 0,
+      "exchange_phase_real_interval": [
+        0.8665791276722705,
+        1.1332253988951886
+      ],
+      "exchange_phase_imag_interval": [
+        -0.1715980861592739,
+        0.172018805544421
+      ],
+      "native_exact_phase": "1",
+      "negative_exchange_phase_excluded": true
+    },
+    {
+      "charge": 1,
+      "orientation": 1,
+      "exchange_phase_real_interval": [
+        0.8666610989599979,
+        1.133307370182916
+      ],
+      "exchange_phase_imag_interval": [
+        -0.1717538628983944,
+        0.17186302880530052
+      ],
+      "native_exact_phase": "1",
+      "negative_exchange_phase_excluded": true
+    }
+  ],
+  "exact_nominal_probability_scope": "Gaussian-rational native quarter/half/inverse pulses and native zero-reference phases. No propagation rounding error; clock uncertainty is carried separately.",
+  "protected_material_identity": "The signed exception is the same native load-sector material as the measured E(q)=2\u03ba+p\u00b2/2 guide. Exchange uses two copies and controlled localized packets; it supplies no new two-particle free energy selection.",
+  "spin_scope": "No physical3D rotation is implemented by a guide circuit. The result reads positive guided exchange holonomy and does not establish spin1/2, three-dimensional statistics or a Standard-Model particle identity.",
+  "relation_to_previous": "Bare-federation template rotations and guided packet exchanges are already tested in interval_echo_angular/charged_orientation. This adds an explicit phase interferometer attached to the catalogue ordinary-mass guide and its actual stores.",
+  "calibration_sha256": "6ba8c16554062da0298447a322ed4532636671e3b5a7f0223ade20f609e0d0fd",
+  "source_sha256": {
+    "model/experiments/interval_echo_defect_catalogue/guide_exchange/measure.py": "c0cf2a0237a3ca01d0cb08a0b443d6b9654fbeb05f73e4a93c9775e70368cb15",
+    "model/candidate_laws/contrast_memory_spherical_v1/law.py": "218a99ebc1e921065a818b77f00608818fdacf80782406466787b2891b1d017f",
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/conjugate_flight/measure.py": "5d2fdc458f41a4ffd86c737892994d654e83bc9c4efb0a0df5a17b82fc7c94c8",
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/conjugate_flight/pulses.py": "0282a1b77e7098a31c9205c06b7a5fa480c5f0b527d48d7d47e76d53c48f6bb7",
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/conjugate_flight/pulses.json": "4d9e45d4c9abeb647caedffb911a249eefdf351e50f4d7fd2260590835b983f6",
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.py": "f8e13d6736164883420af87130af4bef428260d54988b3bd20af54db7e35c67c",
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json": "2985735e606975df33df5dea6efda9f16ac1099a3021873cdf17c1a6419db49d",
+    "model/experiments/interval_echo_gauge/flag_measure/measure.py": "7753dd87fb65d785df7059d2e1c6221fe7ee268232fe31eafffb3cc9ec7acc7c",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "model/executable_model/carriers/FEDERATION_LEVEL0.npz": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b"
+  }
+}

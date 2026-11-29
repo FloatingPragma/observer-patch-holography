@@ -1,0 +1,261 @@
+{
+  "scope": "Fixed vacancy launch5, eighty-cell native source, exposure1/4, p2^-12 waiting meter and its complete output records; no proper-ball identification is claimed.",
+  "entropy_convention": "Fair bank is an independent conditioned setting. Receiver/complement, parity, accepted head quantum output, outside and overflow are outcomes included in the classical-quantum entropy. Terminal Pauli settings provide independent tomography. The classical pointer entropy is separate.",
+  "acquisition": "Reused synthetic source/reference cohorts; no physical laboratory or prospective acquisition is claimed.",
+  "source_dominance": {
+    "relative_source_direction_bound": 2,
+    "source_HS_radius": 2.00001e-07,
+    "source_minimum_eigenvalue_lower": 0.019,
+    "proof": "Exact principal minors of 3*reference-stock, with 10*r source-neighborhood margin; exact principal minors also certify the reference floor 0.019. CP maps preserve the resulting order bounds."
+  },
+  "numerical_channel_budgets": [
+    {
+      "output_head_HS_error_upper": 4.219485797094325e-07,
+      "short_flag_probability_error_upper": 7.001122926699773e-09,
+      "matrix_arithmetic": 4.1909515857696533e-07,
+      "geometric_kernel_library_allowance": 1e-12
+    },
+    {
+      "output_head_HS_error_upper": 4.220579577753776e-07,
+      "short_flag_probability_error_upper": 7.001539536111413e-09,
+      "matrix_arithmetic": 4.1909515857696533e-07,
+      "geometric_kernel_library_allowance": 1e-12
+    }
+  ],
+  "cq_entropy_slope_intervals": {
+    "ordinary_dephased": [
+      0.4074844431997873,
+      0.4087909335098209
+    ],
+    "collar_product": [
+      0.033892019106043385,
+      0.035318065607526865
+    ]
+  },
+  "classical_entropy_slope_intervals": {
+    "ordinary_dephased": [
+      0.4077435327664844,
+      0.4080903100593402
+    ],
+    "collar_product": [
+      0.0018158423665287967,
+      0.0022643170574095694
+    ]
+  },
+  "stable_head_blocks": [
+    {
+      "bank": 0,
+      "flag": "unflagged",
+      "parity": 0,
+      "stock": "ordinary_dephased",
+      "head_entropy_slope_center": -0.18748138294382344,
+      "head_entropy_slope_halfwidth": 2.1683957250428764e-05,
+      "raw_tomographic_minimum_eigenvalue": 0.022764216932507533,
+      "exact_tomographic_eigenvalue_floor": 0.022,
+      "reference_HS_halfwidth": 1.3505917127000232e-06,
+      "independent_log_numerical_error_upper": 9.630832430972639e-14
+    },
+    {
+      "bank": 0,
+      "flag": "unflagged",
+      "parity": 0,
+      "stock": "collar_product",
+      "head_entropy_slope_center": 0.02729845215607326,
+      "head_entropy_slope_halfwidth": 5.229459478057162e-05,
+      "raw_tomographic_minimum_eigenvalue": 0.022764216932507533,
+      "exact_tomographic_eigenvalue_floor": 0.022,
+      "reference_HS_halfwidth": 1.3505917127000232e-06,
+      "independent_log_numerical_error_upper": 9.630832430972639e-14
+    },
+    {
+      "bank": 0,
+      "flag": "unflagged",
+      "parity": 1,
+      "stock": "ordinary_dephased",
+      "head_entropy_slope_center": 0.2695697968862725,
+      "head_entropy_slope_halfwidth": 2.07190134972861e-05,
+      "raw_tomographic_minimum_eigenvalue": 0.005143198174952192,
+      "exact_tomographic_eigenvalue_floor": 0.005,
+      "reference_HS_halfwidth": 6.729089346098304e-07,
+      "independent_log_numerical_error_upper": 4.733934428061602e-14
+    },
+    {
+      "bank": 0,
+      "flag": "unflagged",
+      "parity": 1,
+      "stock": "collar_product",
+      "head_entropy_slope_center": 0.007267712007173872,
+      "head_entropy_slope_halfwidth": 2.584163597350856e-05,
+      "raw_tomographic_minimum_eigenvalue": 0.005143198174952192,
+      "exact_tomographic_eigenvalue_floor": 0.005,
+      "reference_HS_halfwidth": 6.729089346098304e-07,
+      "independent_log_numerical_error_upper": 4.733934428061602e-14
+    },
+    {
+      "bank": 1,
+      "flag": "complement",
+      "parity": 0,
+      "stock": "ordinary_dephased",
+      "head_entropy_slope_center": -0.1874882775496075,
+      "head_entropy_slope_halfwidth": 2.168456353505871e-05,
+      "raw_tomographic_minimum_eigenvalue": 0.022765529171204814,
+      "exact_tomographic_eigenvalue_floor": 0.022,
+      "reference_HS_halfwidth": 1.3506366191710342e-06,
+      "independent_log_numerical_error_upper": 4.748135205459194e-14
+    },
+    {
+      "bank": 1,
+      "flag": "complement",
+      "parity": 0,
+      "stock": "collar_product",
+      "head_entropy_slope_center": 0.027299020944070967,
+      "head_entropy_slope_halfwidth": 5.2296121451955496e-05,
+      "raw_tomographic_minimum_eigenvalue": 0.022765529171204814,
+      "exact_tomographic_eigenvalue_floor": 0.022,
+      "reference_HS_halfwidth": 1.3506366191710342e-06,
+      "independent_log_numerical_error_upper": 4.748135205459194e-14
+    },
+    {
+      "bank": 1,
+      "flag": "complement",
+      "parity": 1,
+      "stock": "ordinary_dephased",
+      "head_entropy_slope_center": 0.2695818960498705,
+      "head_entropy_slope_halfwidth": 2.0719665187673345e-05,
+      "raw_tomographic_minimum_eigenvalue": 0.0051435438803878325,
+      "exact_tomographic_eigenvalue_floor": 0.005,
+      "reference_HS_halfwidth": 6.729207716000204e-07,
+      "independent_log_numerical_error_upper": 4.658571350289476e-14
+    },
+    {
+      "bank": 1,
+      "flag": "complement",
+      "parity": 1,
+      "stock": "collar_product",
+      "head_entropy_slope_center": 0.0072678096197158655,
+      "head_entropy_slope_halfwidth": 2.584221266269909e-05,
+      "raw_tomographic_minimum_eigenvalue": 0.0051435438803878325,
+      "exact_tomographic_eigenvalue_floor": 0.005,
+      "reference_HS_halfwidth": 6.729207716000204e-07,
+      "independent_log_numerical_error_upper": 4.658571350289476e-14
+    }
+  ],
+  "whole_receiving_outcome_bound": {
+    "observed_receiving_flag_mass": 4.720763515783178e-05,
+    "native_mass_upper": 4.7243356044739517e-05,
+    "cq_dimension": 12,
+    "whole_receiving_entropy_derivative_halfwidth_per_bank_average": 0.0005879485348680538,
+    "principle": "|Tr dR*(-log R)|<=2*S(R)<=2*M*log(12/M); this retains every receiving outcome without logging unstable conditional blocks."
+  },
+  "regional_statistic_intervals": {
+    "ordinary_dephased": {
+      "producer_numerical_halfwidth": 8.08417965302031e-07,
+      "simultaneous_acquisition_halfwidth": 9.25077743310305e-07,
+      "input_source_calibration_halfwidth": 2.6124639471472295e-10,
+      "combined_interval": [
+        -1.4294469123714737e-05,
+        -1.082695521370064e-05
+      ]
+    },
+    "collar_product": {
+      "producer_numerical_halfwidth": 5.268603778127766e-07,
+      "simultaneous_acquisition_halfwidth": 9.25077743310305e-07,
+      "input_source_calibration_halfwidth": 8.893625824996509e-10,
+      "combined_interval": [
+        -5.047693420190418e-06,
+        -2.1420384527792556e-06
+      ]
+    }
+  },
+  "same_preparation_parked_energy": {
+    "observable": "Parked energy E=16*I+P_odd, hence only parity differences enter.",
+    "units": "One independently specified native parked reversal-write energy gap; no proper-frame rest-mass, SI or gravitational calibration is inferred.",
+    "record_mean_odd_fraction": {
+      "reference": 0.20243683599038487,
+      "ordinary_dephased": 0.4999999998544706,
+      "collar_product": 0.20243683600017565
+    },
+    "contrasts": {
+      "ordinary_dephased": {
+        "measured_energy_contrast": 0.2975631638640857,
+        "same_preparation_energy_contrast_interval": [
+          0.2975627215255082,
+          0.2975636062026632
+        ],
+        "simultaneous_count_halfwidth": 4.2335577468546926e-08,
+        "source_calibration_halfwidth": 4.00002e-07
+      },
+      "collar_product": {
+        "measured_energy_contrast": 9.7907792984131e-12,
+        "same_preparation_energy_contrast_interval": [
+          -4.232678668924852e-08,
+          4.2346368247845347e-08
+        ],
+        "simultaneous_count_halfwidth": 4.2335577468546926e-08,
+        "source_calibration_halfwidth": 0
+      }
+    },
+    "exact_collar_contrast": 0,
+    "exact_reason": "The collar stock is the product of each parity-resolved left marginal and the common normalized right marginal, so it preserves each parity trace. Native flight and both complete banks retain the same parity flag."
+  },
+  "cq_comparison": {
+    "ordinary_frozen_gain_center": -32493.196474288405,
+    "ordinary_calibration_gain_interval": [
+      -37756.776992292136,
+      -28506.441174814743
+    ],
+    "held_entropy_prediction": [
+      0.06106189314740411,
+      0.1905846347923994
+    ],
+    "held_observed_entropy": [
+      0.033892019106043385,
+      0.035318065607526865
+    ],
+    "held_prediction_minus_observation": [
+      0.025743827540877246,
+      0.156692615685356
+    ],
+    "cross_residual": [
+      -1.696504932332129e-06,
+      -3.6799334792360136e-07
+    ],
+    "verdict": "This fixed statistic is excluded as a single-gain first-law source on this complete instrument output."
+  },
+  "classical_comparison": {
+    "ordinary_frozen_gain_center": -32475.620485050964,
+    "ordinary_calibration_gain_interval": [
+      -37692.06595981323,
+      -28524.56633668361
+    ],
+    "held_entropy_prediction": [
+      0.0611007179410901,
+      0.19025799333954227
+    ],
+    "held_observed_entropy": [
+      0.0018158423665287967,
+      0.0022643170574095694
+    ],
+    "held_prediction_minus_observation": [
+      0.05883640088468053,
+      0.18844215097201347
+    ],
+    "cross_residual": [
+      -2.040255728936577e-06,
+      -8.410341158108627e-07
+    ],
+    "verdict": "This fixed statistic is excluded as a single-gain first-law source on this complete instrument output."
+  },
+  "numerical_assumptions": "Inherited certified dyadic spectral error, IEEE binary64 basic arithmetic, and geometric-kernel absolute library error<=1e-12. No exact spectral-gap assumption.",
+  "what_is_not_inferred": "The result rejects this entropy-source representation only. It does not reject general overlap stress, add native-energy/conservation premises, or withhold the complete spherical Einstein chain.",
+  "source_hashes": {
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/regional_records.py": "0120feb2ec3ea5d33b20bcacd25cb50f560c5b521af4b799340e349b7d8d9c31",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/REGIONAL_RECORDS_DESIGN.md": "e796c82c8a5191d2e2788231febc153975772498c470bdb9a1be5787ac6f0a40",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/q_effects.json": "4c7a9875148b117f30f36c82310c5377cc68c303ff7bcc607a1999c81885d9fd",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/meter.json": "4d6a93fea4b9a9cd901b4f30e3575ab4e929cd24cf5f4d24f073799f3666e187",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/calibration.json": "a09c1d712101ca0c03f70fedafc87b00566ce4c06ccd872e1a5930651d57b55b",
+    "code/matched_einstein_limit/native_overlap_stress/measure.py": "1cc91e5fca0874b70bb3ddec0ad75a589b6cd823eff44adeb44d8d5cef90e4d6",
+    "code/matched_einstein_limit/source_implication/common_front/certificate.py": "a64e36591d9bbb236971bc63b163797e3f95f4b109410cbede3f2325f6c9f515",
+    "code/matched_einstein_limit/source_implication/signed_transfers.py": "816d4762257604f4259772dcfda4281c53eec72c658a9f3c3d911eba9a562897"
+  }
+}

@@ -500,7 +500,7 @@
   {
    "id": "PR-23",
    "name": "modular first law for regional entropy",
-   "statement": "The finite first-law pairings satisfy the typed modular flow package: the entropy differential equals the modular pairing, the modular generator splits as 2*pi times the bulk pairing plus the central pairing, and the central pairing equals the edge differential. The continuum diamond-kernel identification reads the bulk entropy variation as the modular charge of the same symmetric regional stress that governs matter propagation, with its energy scale fixed independently of the area response.",
+   "statement": "The finite first-law pairings satisfy the typed modular flow package: the entropy differential equals the modular pairing, the modular generator splits as 2*pi times the bulk pairing plus the central pairing, and the central pairing equals the edge differential. The continuum diamond-kernel identification reads the bulk entropy variation as the modular charge of the same symmetric regional stress that governs matter propagation, with its energy scale fixed independently of the area response. A stationary ordinary contact-marker reference on the free fixed-double sector has an exact regional modular derivative. After the measured exterior-stock and crossing-contact corrections it gives the action of the native contact clock, with the likelihood gain calibrated by an independent ordinary exchange. Its attachment to the proper-ball kernel still requires a physical clock and geometry identification.",
    "type": "structural_rule",
    "role": "law",
    "status": "partial",
@@ -5382,7 +5382,7 @@
     {
      "id": "OW-04",
      "title": "Particle stability (Derrick escape)",
-     "requires": "Release the prepared particle state and measure its persistence under free evolution. Identify the excitation and the domain of the measurement. The separate SM-e entry assesses its identification as an electron. Identify the electron-sector preparation, control the calibration choice, and address free physical stability on that sector.",
+     "requires": "Release the prepared excitation and measure its persistence in free evolution at a stated scope, with the decisive preparation or law choice fixed independently of the persistence target.",
      "domain": "PARTICLE - ELECTRON",
      "regime": "dynamic",
      "upstream_number": 4,
@@ -5392,7 +5392,10 @@
       "https://github.com/openwave-labs/openwave/pull/745#pullrequestreview-6005365373",
       "https://github.com/openwave-labs/openwave/pull/746",
       "https://github.com/openwave-labs/openwave/pull/749",
-      "https://github.com/openwave-labs/openwave/pull/749#pullrequestreview-6060088147"
+      "https://github.com/openwave-labs/openwave/pull/749#pullrequestreview-6060088147",
+      "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L104",
+      "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L438",
+      "https://github.com/openwave-labs/openwave/pull/754"
      ],
      "status": "demonstrated",
      "demonstrated_measurement": {
@@ -5400,7 +5403,7 @@
       "source": "openwave/interval_echo/row_04/spectroscopy_release/METHOD_NOTE.md",
       "kind": "mixed"
      },
-     "note": "A five-query signed-history detector on the spectroscopy guide defines an effect conserved by free evolution at every time. All 32 calibrated launches have signed weight above 0.9999994989 at a fresh first read after the numerical allowance. The signed-click probability is one eighth of that projector weight. Removing a physical tip reference during flight preserves the launch calibration and lowers every return below 0.515 at exposure 37. The independently specified spectroscopy material differs from the submitted two-load preparation, whose eleven written memories were selected for persistence. Its local all-time bound applies to the nominated first reading. Repeated destructive readings and particle species are separate tests.",
+     "note": "A five-query signed-history detector on the spectroscopy guide defines an effect conserved by free evolution at every time. All 32 calibrated launches have signed weight above 0.9999994989 at a fresh first read after the numerical allowance. The signed-click probability is one eighth of that projector weight. Removing a physical tip reference during flight preserves the launch calibration and lowers every return below 0.515 at exposure 37. The independently specified spectroscopy material differs from the submitted two-load preparation, whose eleven written memories were selected for persistence. Its local all-time bound applies to the nominated first reading. Repeated destructive readings and particle species are separate tests. Independent direct signed and tip reads through exposure 65,536 agree with the all-time first-read bound.",
      "evidence": [
       "model/candidate_laws/interval_echo/openwave/row_04/README.md",
       "model/candidate_laws/interval_echo/openwave/row_04/results.json",
@@ -5442,11 +5445,14 @@
       "model/candidate_laws/interval_echo/openwave/row_04_spectral/provenance/terminal.json",
       "openwave/interval_echo/row_04/spectroscopy_release/METHOD_NOTE.md",
       "openwave/interval_echo/preparation/acceptance_review/reference_control.py",
-      "openwave/interval_echo/preparation/acceptance_review/reference_control.json"
+      "openwave/interval_echo/preparation/acceptance_review/reference_control.json",
+      "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/audit_window.py",
+      "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/WINDOW.json"
      ],
      "filing": {
       "official_status": "⚠️ Partial",
-      "decision": "https://github.com/openwave-labs/openwave/pull/749#pullrequestreview-6060088147",
+      "decision": "https://github.com/openwave-labs/openwave/pull/754",
       "resubmission": "HOLD",
       "review": "openwave/interval_echo/preparation/row_04/PROVENANCE.md"
      },
@@ -5913,8 +5919,8 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10",
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L444"
      ],
-     "status": "demonstrated",
-     "note": "On the powered 23- and 45-dimer guides, a parent falls to its lower level, a distant absorber fires and the guide returns to vacuum on 28,871 and 8,608 of 67,108,864 original starts. Cold-parent and severed-link controls give zero. The tagged low mode has ordinary cycle-averaged contact energy 0.066486 and 0.033796 in the common clock convention, below the calibrated light cutoff. Signed interface probes resolve both charge signs with compensation before absorption. The guarded absorber rejects either charged branch, so the charge of a freely emitted light daughter needs an independent reading. On a separate passive guide, one cold calorimeter receives a positive energy quantum as the source falls.",
+     "status": "partial",
+     "note": "The 23/45-dimer native guide joins the lower parent, independently balanced charge, light absorption and complete vacuum. The independently calibrated ordinary energies 0.016019 and 0.008272 are below 0.024145. The narrow clock gives lower excesses of 0.00079025 and 0.00020282 per original rail-and-exchange launch. Reading all four broad-clock labels against one incident amplitude gives a positive lower source excess in every one of 16 settings, with a minimum of 1.4344e-8 after herald allowances. The parent-omission control is inconclusive in all 16. An independently calibrated higher-resolution receiver also resolves the source on 21 dimers. An instrument confined to the reservoir registers one excitation before reading the lower parent, then joins it to independent charge balance and absorption with the source link closed. The isolated reservoir energies are 0.016731 and 0.008458. The powered guide supplies its inventory and clock. The 45-dimer higher distal sign alone is inconclusive. A separately released six/eight-dimer passive guide has joint lower-remnant and neutral-light probabilities 0.012872 and 0.011724.",
      "evidence": [
       "model/candidate_laws/interval_echo/SPEC.md",
       "model/candidate_laws/interval_echo/openwave/row_09_neutral/README.md",
@@ -6027,7 +6033,72 @@
       "model/candidate_laws/interval_echo/openwave/row_09_neutral/bare_neutral_bound/README.md",
       "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/README.md",
       "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/results.json",
-      "openwave/interval_echo/preparation/row_09/science_gate/INTERFACE.md"
+      "openwave/interval_echo/preparation/row_09/science_gate/INTERFACE.md",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/pinned_aperture.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/pinned_aperture.json",
+      "Lean/SourceLaw/IntervalEchoHeadCharge.lean",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/PROTOCOL.md",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/measure.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/results.json",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/test_measure.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/audit.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/receipt.json",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/PROTOCOL.md",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/measure.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/results.json",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/test_measure.py",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.md",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.py",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.json",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/measure.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/compact.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/results.json",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/PROTOCOL.md",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/measure.py",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/results.json",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parity.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/measure.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/results.json",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/ReceiverBound.lean",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/short_echo_audit.py",
+      "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/short_echo_audit.json",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/FAR_PROTOCOL.md",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.py",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.json",
+      "openwave/interval_echo/row_09/README.md",
+      "openwave/interval_echo/row_09/CHECKLIST.md",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parent_preparation/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parent_preparation/records.json",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parent_preparation/ParentRead.lean",
+      "openwave/interval_echo/row_09/confirmation/README.md",
+      "openwave/interval_echo/row_09/confirmation/development.json",
+      "openwave/interval_echo/row_09/development_headline/README.md",
+      "openwave/interval_echo/row_09/clock_resolution/README.md",
+      "openwave/interval_echo/row_09/full_band/README.md",
+      "openwave/interval_echo/row_09/full_band/read.py",
+      "openwave/interval_echo/row_09/full_band/calibrate.py",
+      "openwave/interval_echo/row_09/full_band/FullBand.lean",
+      "openwave/interval_echo/row_09/full_band/results.json",
+      "openwave/interval_echo/row_09/local_research/README.md",
+      "openwave/interval_echo/row_09/local_research/results.json",
+      "openwave/interval_echo/row_09/local_research/records.json.gz",
+      "openwave/interval_echo/row_09/local_research/clock.py",
+      "openwave/interval_echo/row_09/local_research/run.py",
+      "openwave/interval_echo/review_09_30_local/bath_only.py",
+      "openwave/interval_echo/review_09_30_local/bath_only.json",
+      "openwave/interval_echo/review_09_30_local/BathRead.lean",
+      "openwave/interval_echo/review_09_30_local/full_band_audit.py",
+      "openwave/interval_echo/review_09_30_local/full_band_audit.json",
+      "openwave/interval_echo/review_09_30_local/README.md",
+      "openwave/interval_echo/row_09/local_research/certify_parent.py",
+      "openwave/interval_echo/row_09/local_research/herald.py",
+      "openwave/interval_echo/row_09/local_research/herald.json"
      ],
      "comparison": {
       "law": "Written-field Laplacian extension",
@@ -6035,8 +6106,8 @@
       "source": "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/README.md"
      },
      "demonstrated_measurement": {
-      "label": "Remote light-mode absorption and an independent ordinary-energy reading",
-      "source": "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/README.md",
+      "label": "One guided light excitation with an independently balanced charge read on the lower-parent branch",
+      "source": "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/README.md",
       "kind": "mixed"
      },
      "filing": {
@@ -6044,9 +6115,15 @@
       "decision": "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L444",
       "stage_label": "Full-credit submission",
       "resubmission": "HOLD",
-      "review": "openwave/interval_echo/preparation/row_09/science_gate/README.md"
+      "review": "openwave/interval_echo/row_09/CHECKLIST.md"
      },
      "additional_comparisons": [
+      {
+       "law": "Interval Echo with a static guarded guide and signed terminal aperture",
+       "label": "Passive light release and independent charge balance",
+       "finding": "Initially upper sources on six and eight dimers give joint lower remnant, zero regional charge and positive light probabilities of 0.012872 and 0.011724. Leaving the mouth open through flight erases the contrast.",
+       "source": "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/README.md"
+      },
       {
        "law": "Interval Echo with the receiving calorimeter removed",
        "label": "Energy in the downstream guide before capture",
@@ -7647,8 +7724,8 @@
      ],
      "status": "partial",
      "demonstrated_measurement": {
-      "label": "Spatially held dispersion and 22 predicted frequencies on three prepared strands",
-      "source": "model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md",
+      "label": "Twelve long waves on 320- and 768-dimer prisms meet a signed finite-size bound with independent clock and spatial records",
+      "source": "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/README.md",
       "kind": "mixed"
      },
      "filing": {
@@ -7656,9 +7733,9 @@
       "decision": "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L467",
       "stage_label": "Full-credit submission",
       "resubmission": "HOLD",
-      "review": "model/candidate_laws/interval_echo/openwave/row_30_native_wall/SUBMISSION.md"
+      "review": "openwave/interval_echo/row_30/CHECKLIST.md"
      },
-     "note": "On prepared strands of the 20-, 80- and 320-cell boards, spatial scans on one set of appointments predict the held scans on every board. Imposing launch wavelengths fails that control. Two independently measured couplings predict 22 lattice frequencies within 0.000575 dimer-clock units. Fourteen lines with ordinary wave number at most 0.50 agree with the continuum Klein–Gordon relation within 0.003165, and the matched lattice tangent also fits the 0.0048 absolute tolerance. On separate sharp-repair materials the two uniform configurations pass and all 30 mixed configurations fail the same-control spatial test on six dimers. The prepared-strand result leaves free material formation and a full relativistic dispersion to independent measurement.",
+     "note": "Five long waves at 45 dimers and ten at 180 meet the finite prediction on the first prism family. A distinct convergence schedule tested at 320 and 768 dimers yields 20 native clock and spatial lines, including seven and five long waves. All twelve long waves meet the finite correction and exclude the calibrated parabolic frequency tangent. Subtracting the local linear detuning leaves a signed squared-frequency remainder of order 1/L² relative to the measured gap at each scale. The moving changed-contact control misses all ten native forecasts. An independently measured critical speed and converging local gap imply a common limiting shell on the specified coherent guard and shared units. An alternating bounded gap gives two rest frequencies at the same limiting speed. A separate fixed half-duty guide excludes transferring the full-duty speed unchanged.",
      "evidence": [
       "model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md",
       "model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/PACKAGE.json",
@@ -7832,7 +7909,67 @@
       "model/candidate_laws/interval_echo/openwave/row_30_native_wall/README.md",
       "model/candidate_laws/interval_echo/openwave/row_30_native_wall/records.json",
       "model/candidate_laws/interval_echo/openwave/row_30_native_wall/band_bound.py",
-      "model/candidate_laws/interval_echo/openwave/row_30_collective/electric_guide/PASSIVE_NETWORK.md"
+      "model/candidate_laws/interval_echo/openwave/row_30_collective/electric_guide/PASSIVE_NETWORK.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/low_wave_secants.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/low_wave_secants.json",
+      "Lean/Screen/OPHScreen/WallDispersionRecords.lean",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/LONG_WAVE_PROTOCOL.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave.json",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave_scout.npz",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave_operator.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound_bulk.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound.json",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/MOBILE_CONTROL_PROTOCOL.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control_audit.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control.json",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control_scout.npz",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/verify.py",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/receipt.json",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/recurrence.py",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/wave_receipt.json",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/WAVE_PROTOCOL.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PROTOCOL.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/acquire.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/read.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/receipt.json",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/counts.npz",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/refinement.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/refinement.json",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/mode_waves.py",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/mode_waves.json",
+      "Lean/Screen/OPHScreen/ClockedMatterWaveRecords.lean",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/REFINEMENT.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PRISM_READOUT.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_readout.py",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_counts.npz",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_lines.json",
+      "openwave/interval_echo/row_30/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_readout_audit.py",
+      "openwave/interval_echo/row_30/CHECKLIST.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/source_preparation/README.md",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/source_preparation/records.json",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/source_preparation/TwoSign.lean",
+      "openwave/interval_echo/row_30/confirmation/README.md",
+      "openwave/interval_echo/row_30/confirmation/development.json",
+      "openwave/interval_echo/row_30/development_headline/README.md",
+      "openwave/interval_echo/row_30/local_research/README.md",
+      "openwave/interval_echo/row_30/local_research/records.json",
+      "openwave/interval_echo/row_30/local_research/counts.npz",
+      "openwave/interval_echo/row_30/local_research/material.py",
+      "openwave/interval_echo/row_30/local_research/run.py",
+      "openwave/interval_echo/row_30/local_research/check_counts.py",
+      "openwave/interval_echo/row_30/local_research/AngleRemainder.lean",
+      "openwave/interval_echo/row_30/local_research/PrismRefinement.lean",
+      "openwave/interval_echo/review_09_30_local/ROW30_LIMIT.md",
+      "openwave/interval_echo/review_09_30_local/prism_audit.py",
+      "openwave/interval_echo/review_09_30_local/prism_audit.json"
      ],
      "comparison": {
       "law": "Directed ring extension",
@@ -7840,6 +7977,12 @@
       "source": "model/candidate_laws/interval_echo/openwave/electron_field/README.md#rest-energy-and-the-other-openwave-observables"
      },
      "additional_comparisons": [
+      {
+       "law": "Fixed swapped electrical guide at independently calibrated full and half duty",
+       "label": "Seventeen independently measured frequencies and a fixed-speed exclusion",
+       "finding": "All 17 clock and spatial observations meet their finite predictions. All ten low half-duty lines exclude the unchanged critical reference speed even with its fourth-order allowance. The mobile changed contact misses all seven native predictions.",
+       "source": "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PROTOCOL.md"
+      },
       {
        "law": "Interval Echo polar rings",
        "finding": "Across 44 adjacent-mode beats, the measured speed rises and falls on each full momentum ray, excluding a single continuum Klein–Gordon branch there.",
@@ -8011,7 +8154,9 @@
     "https://pdg.lbl.gov/2026/listings/contents_listings.html",
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
     "code/defect_particle_classes/PROOF.md",
-    "claims/physical_identification_registry.json"
+    "claims/physical_identification_registry.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+    "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
    ],
    "criteria": [
     {
@@ -8023,7 +8168,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "A static signed-field receiver measures the positive wall at +0.66640 ordinary units. Four-hop material records exclude an independent exact colour triplet in the tested intact written-cell component. A remote polarization guide also gives +0.6656 on a parked three-wall preparation. The exact compact orbital triplet carries a whole material unit. Electric charge and light up flavour are unassigned.  The prepared −1/3 window gives −0.3336; late nominal −1/3 and +2/3 means on the 18-site route are −0.07405 and +0.47191.",
@@ -8045,7 +8192,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "A static signed-field receiver measures the negative wall at −0.33360 ordinary units. Four-hop material records exclude an independent exact colour triplet in the tested intact written-cell component. A remote polarization guide also gives −0.3307 on a parked three-wall preparation. The exact compact orbital triplet carries a whole material unit. Electric charge and light down flavour are unassigned.  The prepared −1/3 window gives −0.3336; late nominal −1/3 and +2/3 means on the 18-site route are −0.07405 and +0.47191.",
@@ -8067,7 +8216,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "Neutral vacancy pairs can accompany the −⅓ wall with the same charge. At least five vacancy counts are available on the prepared string. A strangeness-selective transition is unresolved.",
@@ -8088,7 +8239,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "A stationary state on the finite belt gives a +⅔ wall with a vacancy in its core. The same charge occurs at five vacancy counts on a longer string. A charm-selective production or weak transition is unresolved.",
@@ -8109,7 +8262,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "The −⅓ material wall has no independent bottom-flavoured production or decay record.",
@@ -8130,7 +8285,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "The +⅔ material wall has no heavy resonance with a resolved top-like weak decay.",
@@ -8151,7 +8308,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "The freely released bare pair responds to the centre of the tested local SU(3) current. Its terminal records also distinguish all five alternative port-label permutations. On a unit-filled background an independently prepared signed defect transports two coherent orbital modes through two cell boundaries. A controlled full turn and opposite orders of perpendicular half-turns give the ordinary positive relative phase. Filtering the local colour band at both endpoints retains coherent transfer, but the leading arrival from a localized launch has one quarter of its weight in that band. The compact 35-unit vacancy can release charge after a phase pulse, but its one-vacancy spectrum excludes the anchored relativistic recoil. A repulsively bound two-vacancy and one-excess cluster rearranges inside its home cell. Its upper-band energy above the uniform host also fails this recoil test. A physical colour-singlet assignment, signed electromagnetic response, spatial spin half and an electron–positron identification require further evidence on the same excitation. Two independent sources and two detectors identify the same charged winding state in free flight and at one resolved energy. Its contact charge is signed, its addressed winding rotation is orbital, and its clock line depends on the guide. A separate spinor shell requires repeated monitoring of prepared material heads. Intrinsic electron spin, electric flux and physical rest mass remain open. The lowest propagating band carries the winding code near a common guide threshold of 16 native units. After free flight a single negative charge carries three coherent winding amplitudes. Independent local phase and arm conventions reproduce ninety complete source and receiver banks. The conjugate windings have identical energy spectra. One terminal instrument couples each of the three arriving winding states to the same net-neutral pair, records donor compensation, and preserves the unknown winding. The full pulse gives conditional Schmidt-number-three fidelity lower bounds above 0.733 for both charge signs. A joint audit binds charge, recoil, winding, and stationary current to the same three lengths. It finds an idle enclosing boundary, orbital dispersion, and zero stationary bond current on the isolated lines. In the matched exchange test, vacancy centres move and the winding labels stay at the original hubs.",
@@ -8228,7 +8387,9 @@
       "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/COLLECTOR.md",
       "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/collected.json",
       "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/README.md",
-      "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json"
+      "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/README.md",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/guide_coincidences.json"
      ],
      "comparison": {
       "law": "Written-field Laplacian extension",
@@ -8240,7 +8401,7 @@
       {
        "law": "Periodic repulsive Weyl contact ring",
        "label": "Signed material arrival and local spin on the same trial",
-       "finding": "After free flight on eight sites, a common two-site gate reads one added or missing unit and recovers spin entangled with the source reference. For either sign and one fixed neighbor the gate accepts about 0.099872% of original starts. The conditional Bell overlap is 0.7348755 to 0.7349713, compared with 0.18035 parked and 0.47919 with the two energies resolved. The source supplies spinors and fermionic occupation. Electric charge, calibrated rest mass and lepton family require measurements on this branch.",
+       "finding": "After free flight on eight sites, a common two-site gate reads one added or missing unit and recovers spin entangled with the source reference. For either sign and one fixed neighbor the gate accepts about 0.099872% of original starts. The conditional Bell overlap is 0.7348755 to 0.7349713, compared with 0.18035 parked and 0.47919 with the two energies resolved. The source supplies spinors and fermionic occupation. Electric charge, calibrated rest mass and lepton family require measurements on this branch. On the same gate an extra hole and double occupancy occur on 8.154% of arrivals. The spin-reference Bell overlaps are 0.7274 with one charge defect and 0.8198 with additional pairs. The unpumped host also exhibits pair interference. With exactly one extra pair, adjacency to the marked charge is 41.84% on arrival, 28.82% under a separation-matched spectator control and 51.59% with the flight bypassed. After a complete charge read the three-site pattern can reappear four positions away. The third position retains memory at the later measured wait, and the spin-reference Bell overlap on these translated events is 0.4154.",
        "source": "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md"
       }
      ]
@@ -8254,7 +8415,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "A distinct muon rest branch and a weak decay channel require measurements on Interval Echo. Three mobile bound cores have incompatible rest and recoil hierarchies. A separate localized charged orbital demonstrably loses one native unit as a stocked neutral pair gains one unit in another owner. The emitting orbital lacks a physical muon mass and weak-flavor tag. The eight periodic guides with a common positive light threshold miss at least one of the two laboratory ratios by 29.2% or more across every triple of band minima. Every matched-host formation energy of the three-arm doublet apparatus lies between 8 and 27, excluding the laboratory hierarchy throughout that sector. On a twelve-port native vacancy, a common periodic drive produces three resolved clock rates. Their ratios approach 1, 206.770316 and 3477.472837 in the weak-drive limit at the programmed register phase. All three encoded states couple out during unforced evolution.",
@@ -8293,7 +8456,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "A third charged-lepton mass and weak daughter tags require measurements on Interval Echo. The heaviest bound core measures 147.05535 against the 16-unit vacancy. The one-defect ceiling and the mobile passive charge-conjugate floor limit the heavy-to-light ratio to 24.75 on the specified host. A tau rest-mass and flavor assignment remains open. The eight periodic guides with a common positive light threshold miss at least one of the two laboratory ratios by 29.2% or more across every triple of band minima. Every matched-host formation energy of the three-arm doublet apparatus lies between 8 and 27, excluding the laboratory hierarchy throughout that sector. On a twelve-port native vacancy, a common periodic drive produces three resolved clock rates. Their ratios approach 1, 206.770316 and 3477.472837 in the weak-drive limit at the programmed register phase. All three encoded states couple out during unforced evolution.",
@@ -8332,7 +8497,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered. At full conversion all 2,493,659 neutral detections resolve opposite charges on the two measured ports. A remote observer can compare joint signed arrivals after free flight on the prepared route. A calibrated negative or positive weak daughter sorts the neutral inputs of the declared exterior doublet. An explicit pair of charged constituents gives exactly the same total gauge currents as the direct doublet. An independently identified charged partner at production and detection is still needed for a flavour assignment. At two distant receivers, an inverse native ladder gives a signed daughter and a compensating donor read on the same projected neutral arrival. The two material orders respond to opposite fixed analyzer settings. A remote clock and signed coincidence on a driven neutral pair resolve energies near 49 and 50 on its filled guide. This source excludes a light pair in its charge sector and supplies no flavour identification. After free neutral release, the same local three-port receiver distinguishes three addressed-arm preparations. Measured source-direction weights and four calibrated transport responses explain the three distributions. The two conjugate winding inputs have exactly the same remote readout.",
@@ -8360,7 +8527,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered. At full conversion all 2,493,659 neutral detections resolve opposite charges on the two measured ports. A remote observer can compare joint signed arrivals after free flight on the prepared route. A calibrated negative or positive weak daughter sorts the neutral inputs of the declared exterior doublet. An explicit pair of charged constituents gives exactly the same total gauge currents as the direct doublet. An independently identified charged partner at production and detection is still needed for a flavour assignment. At two distant receivers, an inverse native ladder gives a signed daughter and a compensating donor read on the same projected neutral arrival. The two material orders respond to opposite fixed analyzer settings. A remote clock and signed coincidence on a driven neutral pair resolve energies near 49 and 50 on its filled guide. This source excludes a light pair in its charge sector and supplies no flavour identification. After free neutral release, the same local three-port receiver distinguishes three addressed-arm preparations. Measured source-direction weights and four calibrated transport responses explain the three distributions. The two conjugate winding inputs have exactly the same remote readout.",
@@ -8388,7 +8557,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered. At full conversion all 2,493,659 neutral detections resolve opposite charges on the two measured ports. A remote observer can compare joint signed arrivals after free flight on the prepared route. A calibrated negative or positive weak daughter sorts the neutral inputs of the declared exterior doublet. An explicit pair of charged constituents gives exactly the same total gauge currents as the direct doublet. An independently identified charged partner at production and detection is still needed for a flavour assignment. At two distant receivers, an inverse native ladder gives a signed daughter and a compensating donor read on the same projected neutral arrival. The two material orders respond to opposite fixed analyzer settings. A remote clock and signed coincidence on a driven neutral pair resolve energies near 49 and 50 on its filled guide. This source excludes a light pair in its charge sector and supplies no flavour identification. After free neutral release, the same local three-port receiver distinguishes three addressed-arm preparations. Measured source-direction weights and four calibrated transport responses explain the three distributions. The two conjugate winding inputs have exactly the same remote readout.",
@@ -8416,7 +8587,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "A scalar material load carries a message to an independent receiver. Its orbital angular patterns and single-load clicks give concrete alternatives to intrinsic vector polarization. A charged dipole writes a neutral mark. Uniform material makes all free memory terms independent, so a calibrated distant receiver cannot see that mark. Preparing a neutral excess–vacancy pair on blank seams costs at least 80 native units above the unit-filled reference.",
@@ -8450,7 +8623,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -8465,7 +8640,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -8480,7 +8657,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -8495,7 +8674,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",

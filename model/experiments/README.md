@@ -7,6 +7,11 @@ evaluation of a candidate only through the evidence the candidate cites.
 
 | Experiment | Law | What it asks |
 | --- | --- | --- |
+| [Observer defect catalogue](interval_echo_defect_catalogue/README.md) | Interval Echo and its contrast-memory sector | Which local shapes survive exchange, which modes stay confined, and which moving defects can observers distinguish by repair cost, recoil and position? |
+| [Mamenas-Visser seam and observer clock](mamenas_visser/README.md) | Mamenas-Visser law and the Interval Echo tick source | Can a measured seam contrast predict a detector click, and does a separately read phase hand follow the accepted tick history? |
+| [Protected sector defect catalogue](mamenas_visser_defect_catalogue/README.md) | Mamenas-Visser law | Which sector shapes can observers distinguish and can an addressed seam carry a defect or its phase to the receiver? |
+| [Defects, field excitations and Standard Model particles](mamenas_visser_defect_catalogue/particle_search/README.md) | Mamenas-Visser law | Which defect can enter a clocked relativistic field, and which colour, mass and transfer records distinguish the 17 particle hypotheses? |
+| [Accepted ticks, scalar field and modular time](mamenas_visser/CLOCK_FIELD.md) | Interval Echo and Mamenas-Visser law | Which field readings improve under synchronized service, and which reference measurements align the two clocks with one modular parameter? |
 | [material_inertia](material_inertia/README.md) | contrast-memory reference | what one measured binding energy predicts about the motion of clusters, and whether their rest energy and inertia share one dictionary |
 | [interval_echo_clock](interval_echo_clock/README.md) | Interval Echo | two material hands at a local reunion, with raw and accepted repair-event controls |
 | [interval_echo_optics](interval_echo_optics/README.md) | Interval Echo | held journeys along three physical home links per board and the paired interval-capacity control |

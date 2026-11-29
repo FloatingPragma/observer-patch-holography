@@ -1,0 +1,751 @@
+{
+  "schema": "oph.n4_register.defect_field.v1",
+  "law": "n4_register",
+  "seed": 430117,
+  "shots_per_field_bank": 262144,
+  "clock_source": "field_clock.json",
+  "axes": "Three supplied periodic spatial axes, two first-sector registers per station",
+  "mass_input": "One radian per chart time from the booked Mamenas-Visser rest rotation",
+  "spatial_control": "Three supplied coherent conditional translations per accepted tick; reverse the factor order at every even tick",
+  "defect_readout": "One orthogonal first-sector mode against the axial vacuum",
+  "real_space": {
+    "size": 8,
+    "corner": [
+      1,
+      1,
+      1
+    ],
+    "clock_seed": 31,
+    "released_bits": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "phase_radians_per_tick": 0.25,
+    "phase_shots_per_quadrature": 16000000,
+    "hand_at_fourth_tick": {
+      "quadratures": [
+        {
+          "born_probability": 0.77015115293369,
+          "yes": 12324247,
+          "no": 3675753
+        },
+        {
+          "born_probability": 0.92073549240419,
+          "yes": 14732668,
+          "no": 1267332
+        }
+      ],
+      "angle": 0.9998684866189063
+    },
+    "booked_contrast": 0.478326154616,
+    "independent_stock_calibration": {
+      "swap_records": {
+        "aa": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        },
+        "bb": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        },
+        "ab": {
+          "born_probability": 0.9428010224526604,
+          "yes": 247176,
+          "no": 14968
+        }
+      },
+      "raw_phi": 0.2283935546875,
+      "phi_estimate": 0.2283935546875,
+      "phi_interval": [
+        0.21281993207594904,
+        0.24396717729905096
+      ],
+      "alpha": 0.01
+    },
+    "panels": [
+      {
+        "coherent_routing": false,
+        "readings": [
+          {
+            "ticks": 1,
+            "opportunities": 4,
+            "home_corner_elsewhere": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "counts": [
+              262144,
+              0,
+              0
+            ]
+          },
+          {
+            "ticks": 2,
+            "opportunities": 8,
+            "home_corner_elsewhere": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "counts": [
+              262144,
+              0,
+              0
+            ]
+          },
+          {
+            "ticks": 3,
+            "opportunities": 10,
+            "home_corner_elsewhere": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "counts": [
+              262144,
+              0,
+              0
+            ]
+          },
+          {
+            "ticks": 4,
+            "opportunities": 17,
+            "home_corner_elsewhere": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "counts": [
+              262144,
+              0,
+              0
+            ]
+          }
+        ],
+        "one_tick_corner_interval_joint_99pct": [
+          0.0,
+          2.2855362237170747e-05
+        ],
+        "source_off_corner": {
+          "born_probability": 0.0,
+          "yes": 0,
+          "no": 262144
+        },
+        "coherent_return_after_inverse": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        },
+        "return_with_intermediate_position_read": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        }
+      },
+      {
+        "coherent_routing": true,
+        "readings": [
+          {
+            "ticks": 1,
+            "opportunities": 4,
+            "home_corner_elsewhere": [
+              0.0,
+              0.125,
+              0.875
+            ],
+            "counts": [
+              0,
+              32924,
+              229220
+            ]
+          },
+          {
+            "ticks": 2,
+            "opportunities": 8,
+            "home_corner_elsewhere": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "counts": [
+              0,
+              0,
+              262144
+            ]
+          },
+          {
+            "ticks": 3,
+            "opportunities": 10,
+            "home_corner_elsewhere": [
+              0.0,
+              0.082882358824,
+              0.917117641176
+            ],
+            "counts": [
+              0,
+              21488,
+              240656
+            ]
+          },
+          {
+            "ticks": 4,
+            "opportunities": 17,
+            "home_corner_elsewhere": [
+              0.663058870592,
+              0.0,
+              0.336941129408
+            ],
+            "counts": [
+              173571,
+              0,
+              88573
+            ]
+          }
+        ],
+        "one_tick_corner_interval_joint_99pct": [
+          0.12378432627227996,
+          0.12742183984483157
+        ],
+        "source_off_corner": {
+          "born_probability": 0.0,
+          "yes": 0,
+          "no": 262144
+        },
+        "coherent_return_after_inverse": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        },
+        "return_with_intermediate_position_read": {
+          "born_probability": 0.455865540825,
+          "yes": 119568,
+          "no": 142576
+        }
+      }
+    ]
+  },
+  "fourier_refinements": [
+    {
+      "size": 16,
+      "accepted_ticks": 8,
+      "phase_time": 0.9996757329468317,
+      "phase_time_interval": [
+        0.9954287832930535,
+        1.0039468735892
+      ],
+      "modes": [
+        {
+          "indices": [
+            0,
+            0,
+            0
+          ],
+          "positive_frequency": 1.0,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "continuum_return_at_one": 1.0,
+          "continuum_from_phase": 1.0,
+          "clock_probability_allowance": 0.004271140642,
+          "operator_error_at_one": 0.0,
+          "product_error_bound": 0.020833333333
+        },
+        {
+          "indices": [
+            1,
+            0,
+            0
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.985931246495,
+            "yes": 258533,
+            "no": 3611
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978567635006,
+          "clock_probability_allowance": 0.014081559075,
+          "operator_error_at_one": 0.034037655596,
+          "product_error_bound": 1.113291217865
+        },
+        {
+          "indices": [
+            0,
+            1,
+            0
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.985931246495,
+            "yes": 258566,
+            "no": 3578
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978567635006,
+          "clock_probability_allowance": 0.014081559075,
+          "operator_error_at_one": 0.034037655596,
+          "product_error_bound": 1.113291217865
+        },
+        {
+          "indices": [
+            0,
+            0,
+            1
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.985931246495,
+            "yes": 258307,
+            "no": 3837
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978567635006,
+          "clock_probability_allowance": 0.014081559075,
+          "operator_error_at_one": 0.034037655596,
+          "product_error_bound": 1.113291217865
+        },
+        {
+          "indices": [
+            1,
+            -1,
+            1
+          ],
+          "positive_frequency": 5.532523222117,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.037783063869,
+            "yes": 10064,
+            "no": 252080
+          },
+          "continuum_return_at_one": 0.549909381557,
+          "continuum_from_phase": 0.54817795139,
+          "clock_probability_allowance": 0.023630184789,
+          "operator_error_at_one": 0.677438266343,
+          "product_error_bound": 13.565282218004
+        }
+      ]
+    },
+    {
+      "size": 32,
+      "accepted_ticks": 16,
+      "phase_time": 0.9997069463355034,
+      "phase_time_interval": [
+        0.995460223943229,
+        1.0039778566137625
+      ],
+      "modes": [
+        {
+          "indices": [
+            0,
+            0,
+            0
+          ],
+          "positive_frequency": 1.0,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "continuum_return_at_one": 1.0,
+          "continuum_from_phase": 1.0,
+          "clock_probability_allowance": 0.004270910278,
+          "operator_error_at_one": 0.0,
+          "product_error_bound": 0.005208333333
+        },
+        {
+          "indices": [
+            1,
+            0,
+            0
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.980216307261,
+            "yes": 257036,
+            "no": 5108
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978539255223,
+          "clock_probability_allowance": 0.014080799585,
+          "operator_error_at_one": 0.008246038046,
+          "product_error_bound": 0.278322804466
+        },
+        {
+          "indices": [
+            0,
+            1,
+            0
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.980216307261,
+            "yes": 256979,
+            "no": 5165
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978539255223,
+          "clock_probability_allowance": 0.014080799585,
+          "operator_error_at_one": 0.008246038046,
+          "product_error_bound": 0.278322804466
+        },
+        {
+          "indices": [
+            0,
+            0,
+            1
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.980216307261,
+            "yes": 256914,
+            "no": 5230
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978539255223,
+          "clock_probability_allowance": 0.014080799585,
+          "operator_error_at_one": 0.008246038046,
+          "product_error_bound": 0.278322804466
+        },
+        {
+          "indices": [
+            1,
+            -1,
+            1
+          ],
+          "positive_frequency": 5.532523222117,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.396710917504,
+            "yes": 103389,
+            "no": 158755
+          },
+          "continuum_return_at_one": 0.549909381557,
+          "continuum_from_phase": 0.548344634065,
+          "clock_probability_allowance": 0.023628910294,
+          "operator_error_at_one": 0.162195086196,
+          "product_error_bound": 3.391320554501
+        }
+      ]
+    },
+    {
+      "size": 64,
+      "accepted_ticks": 32,
+      "phase_time": 0.9998321629509097,
+      "phase_time_interval": [
+        0.9955834598555454,
+        1.004105074531875
+      ],
+      "modes": [
+        {
+          "indices": [
+            0,
+            0,
+            0
+          ],
+          "positive_frequency": 1.0,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "continuum_return_at_one": 1.0,
+          "continuum_from_phase": 1.0,
+          "clock_probability_allowance": 0.004272911581,
+          "operator_error_at_one": 7e-12,
+          "product_error_bound": 0.001302083333
+        },
+        {
+          "indices": [
+            1,
+            0,
+            0
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.97875870344,
+            "yes": 256567,
+            "no": 5577
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978425221817,
+          "clock_probability_allowance": 0.014087397697,
+          "operator_error_at_one": 0.002045572481,
+          "product_error_bound": 0.069580701117
+        },
+        {
+          "indices": [
+            0,
+            1,
+            0
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.97875870344,
+            "yes": 256531,
+            "no": 5613
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978425221817,
+          "clock_probability_allowance": 0.014087397697,
+          "operator_error_at_one": 0.002045572481,
+          "product_error_bound": 0.069580701117
+        },
+        {
+          "indices": [
+            0,
+            0,
+            1
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.97875870344,
+            "yes": 256580,
+            "no": 5564
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978425221817,
+          "clock_probability_allowance": 0.014087397697,
+          "operator_error_at_one": 0.002045572481,
+          "product_error_bound": 0.069580701117
+        },
+        {
+          "indices": [
+            1,
+            -1,
+            1
+          ],
+          "positive_frequency": 5.532523222117,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.512082489967,
+            "yes": 133835,
+            "no": 128309
+          },
+          "continuum_return_at_one": 0.549909381557,
+          "continuum_from_phase": 0.54901326496,
+          "clock_probability_allowance": 0.023639982548,
+          "operator_error_at_one": 0.039790047796,
+          "product_error_bound": 0.847830138625
+        }
+      ]
+    },
+    {
+      "size": 128,
+      "accepted_ticks": 64,
+      "phase_time": 1.0000487290474174,
+      "phase_time_interval": [
+        0.9957993438155633,
+        1.004322327044985
+      ],
+      "modes": [
+        {
+          "indices": [
+            0,
+            0,
+            0
+          ],
+          "positive_frequency": 1.0,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "continuum_return_at_one": 1.0,
+          "continuum_from_phase": 1.0,
+          "clock_probability_allowance": 0.004273597998,
+          "operator_error_at_one": 1e-12,
+          "product_error_bound": 0.000325520833
+        },
+        {
+          "indices": [
+            1,
+            0,
+            0
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.978393637063,
+            "yes": 256363,
+            "no": 5781
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978227301663,
+          "clock_probability_allowance": 0.01408966075,
+          "operator_error_at_one": 0.000510405148,
+          "product_error_bound": 0.017395175279
+        },
+        {
+          "indices": [
+            0,
+            1,
+            0
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.978393637063,
+            "yes": 256507,
+            "no": 5637
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978227301663,
+          "clock_probability_allowance": 0.01408966075,
+          "operator_error_at_one": 0.000510405148,
+          "product_error_bound": 0.017395175279
+        },
+        {
+          "indices": [
+            0,
+            0,
+            1
+          ],
+          "positive_frequency": 3.296908309476,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.978393637063,
+            "yes": 256587,
+            "no": 5557
+          },
+          "continuum_return_at_one": 0.978271912091,
+          "continuum_from_phase": 0.978227301663,
+          "clock_probability_allowance": 0.01408966075,
+          "operator_error_at_one": 0.000510405148,
+          "product_error_bound": 0.017395175279
+        },
+        {
+          "indices": [
+            1,
+            -1,
+            1
+          ],
+          "positive_frequency": 5.532523222117,
+          "native_return": {
+            "born_probability": 1.0,
+            "yes": 262144,
+            "no": 0
+          },
+          "routed_return": {
+            "born_probability": 0.540510239935,
+            "yes": 141833,
+            "no": 120311
+          },
+          "continuum_return_at_one": 0.549909381557,
+          "continuum_from_phase": 0.550169534432,
+          "clock_probability_allowance": 0.023643780164,
+          "operator_error_at_one": 0.009896543188,
+          "product_error_bound": 0.211957534656
+        }
+      ]
+    }
+  ]
+}

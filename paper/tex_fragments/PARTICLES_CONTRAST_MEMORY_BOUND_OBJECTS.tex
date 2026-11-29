@@ -389,44 +389,29 @@ An enclosing electromagnetic flux that gives the same charge on
 different surfaces requires its own readout
 (\path{openwave/row_01_charge/}).
 
-\paragraph{A light mode read with parent decay.}
-An excited balanced dimer contacts a cold, periodically driven
-guide. The parent-ground, distal-absorption and guide-vacuum
-records coincide on 28,871 and 8,608 of 67,108,864 simulated
-starts on 23 and 45 dimers. The ground-parent and cut-link
-controls give zero. If \(p\) is a lower bound on this joint
-probability and \(\epsilon\) bounds the bright-only contribution,
-the detector's contraction and the triangle inequality give a
-lowest-mode contribution of at least
-\((\sqrt p-\sqrt\epsilon)^2\). Both positive bounds follow on
-the original-start denominator.
+\paragraph{Ordinary energy and the guide clock.}
+On a powered guide the phase advance per period and the ordinary
+energy averaged over that period are separate readings. Let \(U_s\)
+be the period operator with every active native generator scaled by
+\(s\) at fixed dwell times. The one-period integral of contact
+energy is the expectation of \(iU^\dagger\partial_sU_s\) at \(s=1\).
+The reference is the matched cold guide. The two native guards
+implement the same orientation rotation per period with different
+physical calendars. In the guard with two full dimer swaps, the
+lowest mode has ordinary energies \(0.61971\) and \(0.60459\)
+on 23 and 45 dimers. Both exceed the parent-based cutoff of
+\(0.09423\). The shorter guard uses two local end corrections
+and permits the positive light comparison. Every phase wait enters
+its clock.%
+\footnote{\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo}{Native guard implementation and contact-energy comparisons}.}
 
-An independent contact clock measures ordinary energy above the
-coupled guide vacuum on admitted samples of this mode. Its cycle
-averages lie in \([0.06640310,0.06658988]\) and
-\([0.03360267,0.03395899]\) at simultaneous \(99\%\) coverage. A phase
-derivative gives the same mean within the meter errors. Halving
-the common link duty lifts both averages above \(0.49\), against
-an independent light cutoff near \(0.097\). These are low energies
-of the mode under a schedule that does work at individual switches.
-
-The amount guard fixes each accepted dimer's signed load relative to
-unit filling. Opening one native dwell before absorption gives the
-receiver and its neighbour the opposite signed reads \((+2,-2)\) or
-\((-2,+2)\). The guarded absorber gives precisely zero direct
-vacuum tags on either charged branch. A compensating swap applied
-after recording the two signs allows both branches to pass the same
-tag. The two records establish zero net charge at the interface.
-Charge identification on a larger aperture requires accounting for
-the parent, remaining material and detector exchange on the same
-decay record.
-
-When the drive and guards are removed, the full 320-owner release
-places at most \(1.106\times10^{-4}\) and \(4.759\times10^{-5}\) of
-the released balanced stock within \(0.1\) of the ordinary sector
-ground. The low driven energy and the guarded tag establish a product
-in the specified material. The static bounds exclude transferring the
-measured guided yields to the unrestricted host's near-ground band
+The same material mode can be compared in space and time.
+Independent clock and spatial banks on the short calendar agree with
+the finite sine dispersion fixed by the local pulse angles.
+Half link duty preserves motion and shifts the lines beyond the
+full-duty prediction. A separate static release into the unrestricted
+host bounds that stock's overlap with its near-ground band. Each
+dispersion and energy implication uses its own material and clock
 \cite{ophmodel}.
 
 \paragraph{Two signed walls and a separate orbital colour measurement.}
@@ -466,7 +451,50 @@ decay on these sources requires a measured decay channel \cite{ophmodel}.
 \subsection{The catalogue of objects}
 \label{sec:cms-catalogue}
 
-An object is a set of $N$ unit loads. Its cost in $C$ is
+Two calibrated oriented charts on a single cell identify $9{,}099$ shapes
+among all $3^{12}=531{,}441$ local load records. Each of the 60 rotations fixes
+the words constant on its cycles, giving $(3^{12}+15\cdot3^6+44\cdot3^4)/60$.
+Neighbor exchanges preserve the 91 possible triples of counts of loads
+zero, one and two. They generate every permutation within each triple.
+Exactly nine shapes occupy their whole permutation class and so persist
+for every preparation of that shape. Three are uniform. Each of the
+other six has one exceptional port on a uniform background.
+If $B$ seams join unequal loads, a sharp word has energy variance $B/4$
+because exchange gives $B$ distinct words with amplitude $-1/2$.
+At the native mismatch cost, the 9,099 shapes have 452 distinct mean
+formation energies. Only 78 energies identify a unique shape, including
+all nine exchange-protected shapes. At 523 exchange units, 128 shapes
+share one reading.
+Two unit loads separated by two or three edges have the same mean
+energy 101. Two observers in rotated charts distinguished the original
+separations in every one of their 65,536 trials per source.
+
+On the separate 15-port guide where the rest and recoil meters weigh
+one exception, the same source also has a measurable velocity. A
+half exchange from either end and a fair mixture of the two sharp
+positions all put the exception at the same two ports with equal
+probability. A local current measurement distinguishes the three
+preparations. It predicts a mean displacement of \(+t/2,-t/2,0\)
+up to \(0.00191\) guide steps from the closing chart cut. Two
+independently oriented charts count every final port. Across both
+charges and calibrated material costs their velocity estimates lie
+within \(0.00040\) of \(+1/2,-1/2,0\) guide steps per exchange time.
+Each terminal detection has one position. These velocities refer
+to the means of independent preparations.%
+\footnote{\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/experiments/interval_echo_defect_catalogue/motion}{Native pulse, local current, held positions, clock readings and simultaneous error bounds}.}
+
+Two identical exceptions on this same mass guide can also exchange
+around the ring. Each has an independent storage arm. A collision-free
+sequence of 15 native contacts exchanges the two localized loads.
+The observers first calibrate the phases of single closed paths, then
+recombine the two loads and count the six possible pair outcomes.
+The measured real exchange phase is positive for both signs and
+orientations, in agreement with the exact value \(+1\). The experiment
+identifies the phase of this guided exchange. A spin assignment would
+require the response to rotations of the same excitation in space.%
+\footnote{\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/experiments/interval_echo_defect_catalogue/guide_exchange}{Exchange paths, independently calibrated storage references and complete counts}.}
+
+For a set of $N$ unit loads the squared mismatch is
 \[
  C=6N-2\,(\text{number of agreed seams}).
 \]
@@ -1062,6 +1090,22 @@ are 0.1213, 0.2316 and 0.3139. With any zero-contrast ordinary-seam
 mask, positive single-vacancy energies lie between
 $(19-\sqrt{297})/4$ and 54 above filling, a ratio below 122.289.
 
+\paragraph{Weighing a maintained mismatch.}
+A vacancy is one missing load in the filled material. Two isolated storage
+ports with five and six contacts let an observer measure the signed transfer
+frequencies $d_-$ for a vacancy and $d_+$ for an extra load. For the squared
+disagreement law their mean is exactly the energy $\kappa$ of one unit
+of squared mismatch at any reference filling. Five mismatched contacts
+on the compact vacancy cost $5\kappa$. Exchange supplies three more
+units. Relative to the six-contact port the energy is therefore
+$3+5\kappa+d_-$, or $3+4\kappa$ at the native reference.
+On 20 cells the storage readings predict $34.99235$ exchange units
+(propagated calibration error $0.01367$). An independent source
+comparison gives $34.99430\pm0.00474$ (one fitted standard error).
+The 35-unit component stays in its original cell after release.
+Calling it an electron at rest would require an energy $35\sqrt2$
+at $p=m_e c$, inside a proven gap on all three tested boards.
+
 \paragraph{A family field relative to an oriented face.}
 Keep a face orientation as part of the observers' record. Its threefold
 rotation splits the actual rank-three port band into three characters.
@@ -1111,6 +1155,16 @@ and reverses the coordinate current ($\pm0.4067$). At $p=2\sin(k/2)$
 the first two recoils give disjoint 99\% intervals $[16.021,16.065]$
 and $[16.156,16.179]$ for $c^2$ in $E^2=E(0)^2+c^2p^2$.
 
+With addressed gates and a six-contact store at each of two launch
+sites, independent clocks measure the entire transfer frequency.
+The two mismatches at rest give $E(0)=2\kappa$. Local calibration
+predicts $15.99741$ exchange units. The two vacancy readers find
+$16.00211\pm0.00191$ and $15.99783\pm0.00186$. Halving the
+mismatch coefficient during free waits gives $7.99963\pm0.00117$
+with the same pulses. The dispersion $E(p)=2\kappa+p^2/2$ fixes the
+kinetic mass to one in route units. The second kick in the changed
+guide gives $1.0025\pm0.0046$ (fitted standard errors).
+
 On a 48-cell ring an even, magnitude-two side contact per middle port
 raises either sign's energy there by 32. The three band minima are
 $16.484623$, $17.484135$ and $49.015377$; the middle minimum is at
@@ -1127,12 +1181,13 @@ A single vacancy cannot reach the muon ratio at light energy 16 or 35.
 A compiled Dirac field supplies spin, fermion statistics and kinetic
 hopping. The separate first-order guide installs the cyclic mass operator.
 Its three intensities are the Koide--Brannen phase formula with
-$\delta=2/9$ radians supplied by the pulse convention. With an electron
-anchor the middle-line ratio misses the measured muon ratio and the
-heavy-line ratio is compatible with the tau uncertainty
-\cite{codataLepton2022,pdgLepton2026}. The acquired clicks test that
-programmed phase and its readout. They do not identify muon or tau mass
-eigenstates of the native free law.
+$\delta=2/9$ radians supplied by the pulse convention. Using the measured
+muon energy to set the scale gives $0.51099393$ MeV for the light line,
+$5.025$ eV below the measured electron rest energy. With the electron
+anchor the heavy line agrees within the tau uncertainty
+\cite{codataLepton2022,pdgLepton2026}. The acquired clicks test the
+programmed phase and its readout. A native particle assignment requires
+the same mass ratios in the free motion of identified charges.
 
 \paragraph{What travels with the charge?}
 A vacancy loop around an orbital degeneracy gives $99.816\%$ dark
@@ -1583,7 +1638,10 @@ arrivals. Their measured zero-momentum energies are 16.00000000,
 82.04665460 and 147.05535129; the first common momentum step costs
 0.08645454, 0.00009015 and 0.0000000940. Formation-energy ratios
 $1:5.128:9.191$ and inverse recoils $1:959:920{,}000$ give
-different measures of the mobile charges.
+different measures of the mobile charges. The ratio of heavy--light
+to middle--light energy spacings is $1.98428$, compared with $16.89456$
+for the measured charged leptons. Both a common offset and the energy
+unit cancel in this comparison \cite{codataLepton2022,pdgLepton2026}.
 
 The exact intensity gap ratio $(P_h-P_l)/(P_m-P_l)$ at $2/9$ is a
 nonconstant algebraic-coefficient rational function of $e^{2i/9}$,

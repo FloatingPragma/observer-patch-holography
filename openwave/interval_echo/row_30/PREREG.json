@@ -1,0 +1,99 @@
+{
+  "status": "Local terms and executable frozen. Owner release and public task registration precede prospective collection.",
+  "official_task_id": null,
+  "public_preregistration_commit": null,
+  "prospective_execution": false,
+  "official_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+  "official_m10_4_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "author_public_base": "d1108910a827557d95858d0decd79e579af49b34",
+  "plan": {
+    "construction": "native two-ring prism, both swapped-guard schedules fully timed",
+    "prior_native_scales": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "prior_direct_counted_length": 180,
+    "held_scale_and_length": [
+      [
+        3,
+        144
+      ],
+      [
+        6,
+        576
+      ]
+    ],
+    "fresh_critical_reference_length": 64,
+    "control": "same calendar, change only the unlike-contact term",
+    "seed_rule": "30831700+100000*t+1000*a+b, with the scale and catalogued arm/bank indices in the task",
+    "simulated_trials": {
+      "scout": 524288,
+      "ruler": 1073741824,
+      "each_held_comparison": 4503599627370496
+    },
+    "proposed_familywise_confidence": 0.99,
+    "scout_phase_offsets_above_gap": [
+      0.0002,
+      0.08
+    ],
+    "scaled_offset_units": "divide both offsets by L; use lower / upper isolated gap endpoints respectively",
+    "centering": {
+      "half_width": 1e-05,
+      "grid_points": 401,
+      "selection": "first maximum in ascending order in fresh zero-delay bank"
+    },
+    "timer_size": 67108864,
+    "changed_source_signed_mean_error": 4.656612873077393e-10,
+    "bank_order": [
+      "scout",
+      "ruler",
+      "clock",
+      "coupling",
+      "handoff",
+      "centering",
+      "time",
+      "even",
+      "odd"
+    ]
+  },
+  "exact_terms_and_gates": {
+    "TASK_DRAFT.md": "f0fd3e06ba57d62bddea2e60e996ab93025dca88c8bcaf5be4c486e5d100b637",
+    "PIN.md": "54c392d3bc3a9864faec474bc3b4a65399a63dd6f9c343d6aabb3d535da68524",
+    "DESIGN.md": "4c85af820d732bb6061890f97174320dd966ecc399930fec4498d4e4deb308d6",
+    "CLAUSES.md": "054186111e70f7171c642e1b8d8fd96c69d1fb788c0ecc7cb2bd877d1f825fd0",
+    "CONTROLS.md": "bbe4ef232856f73ce6237908db5105b2990e59d26121586d7ccd75f945c45348"
+  },
+  "local_predecessor_source_sha256": {
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PROTOCOL.md": "708de00fc9fe2cc624232b0ea4b7f9110b7a4e1673a9b58c406a93f3df9f82de",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PRISM_READOUT.md": "0dea4496a4099eb2d0a60f712706d55b803f553e41e559b94c9d15bd33b908b0",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/acquire.py": "c2fa00655f5e906a51e12ff6ac35fcd082de078e1916e2c8d1418700c7419d33",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/read.py": "a17ca2d43d525ec39208aad4ecfd650ef9c3cee4f4b794a65e3f62bf3e103980",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/refinement.py": "021bcf579098e665bf5b5c6404ade9bafa3f8c5e45c879822e42828f09b07542",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_readout.py": "a33a6318b32575e5c9b6dca061c432eeddd6ee322b03811421328445420ea798",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/REFINEMENT.md": "69abb17aa81762ebb774d6390c73480e57740e682921af8fd754a0bc2c51c71b",
+    "Lean/Screen/OPHScreen/ClockedMatterWaveRecords.lean": "3ad86d1c46ba1710d6e1e48531c17aa9c24885742f1ddab2186d84980c10db40"
+  },
+  "planned_confirmation_source": {
+    "location": "openwave/interval_echo/row_30/confirmation/",
+    "source_files": {
+      "__init__.py": "c020dfec8762f2a9f7196c15f1438ca0bf51fe44255680e1428d654928ed42e2",
+      "adversarial.py": "79153edbce5e450c7f62cca3d0cbbf8de178b6cf4ebf7dab298e016e9bc308e1",
+      "finite_source.py": "512efba2c9655c75eb3fc78e56626d93e81ce5b795f84860c7b23338be153cb6",
+      "pipeline.py": "87a06ec10c5abfceecb72ccbd6b31ef7eb115c0a0516b0e7de2e18abfa769334",
+      "power.py": "22a96a44ad9bb192a700923c3f686c88e73588d16ebeb00804f8d98f2a378aa4",
+      "reader.py": "3986ebe16347fac9aedcc60813f7effae0bf6cdeb4c18d86f07db7a248c18d8a",
+      "run.py": "4eb07221a8a3b2c14fbabc455327554ad8e563e13de8d2e8f5f44a2a792b915f",
+      "terms.py": "2982da688ab26555baee2547270a0345cc4e4624fcc568a57e58640c920a4406"
+    },
+    "development_receipt_sha256": "0791ecc57e34195de185dce8752d82703f1d96991553b5f0c7687c44cfd6b72e",
+    "public_registration_required": true
+  },
+  "preparation_measurement_sha256": {
+    "README.md": "ef6e98a362c55b88c1c372399b9e15b1449bf4b5e0568a1a5378b1a04a0183d7",
+    "TwoSign.lean": "617c630d1c7fe2cc902d30e4c75492cf5612c9b29ed3e9db35c7873334a95e91",
+    "read.py": "091e1c83d567c33552581f0510718579214ce0de5b985e021c59572322c64904",
+    "records.json": "235264b964f10d40b64f1d75d99d3d28450b6ea89aaeec0b5df67ac1d6ee5268"
+  }
+}

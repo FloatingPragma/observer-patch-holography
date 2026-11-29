@@ -2664,7 +2664,9 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/intact.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/README.md",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
-    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json"
+    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2699,7 +2701,9 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/intact.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/README.md",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
-    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json"
+    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2734,7 +2738,9 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/intact.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/README.md",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
-    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json"
+    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2769,7 +2775,9 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/intact.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/README.md",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
-    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json"
+    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2804,7 +2812,9 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/intact.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/README.md",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
-    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json"
+    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2839,7 +2849,9 @@
     "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/intact.json",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/README.md",
     "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json",
-    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json"
+    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/polarization.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -2854,7 +2866,7 @@
    "category": "Particle Catalogue",
    "status": "Partial",
    "what": "The electron is the stable lightest charged lepton with charge -1 and spin 1/2; the positron is its antiparticle with charge +1.",
-   "why": "Distant receivers on the interacting ring read either material sign and recover entangled spin in the same trial, while electric charge, calibrated rest mass and the lightest charged-lepton assignment require measurements on this branch.",
+   "why": "Receivers on the interacting ring recover spin entangled with the source alongside either signed charge, with or without extra resolved pairs, while its electric charge and physical rest mass require calibration on this carrier.",
    "premises": [
     "PR-59",
     "PR-47",
@@ -2889,7 +2901,8 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/endpoint_arrival/EndpointAdmission.lean",
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/SharedArrivalRecords.lean",
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/HalfBeat.lean",
-    "Lean/ObserverPatchHolography/ChargedSpinTransport.lean"
+    "Lean/ObserverPatchHolography/ChargedSpinTransport.lean",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/JointRecords.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -3002,7 +3015,18 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/flux_continuation/results.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/endpoint_recoil/low_branch/results.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/orthogonal_low_cluster/results.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/material_spin_band/low_window/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/material_spin_band/low_window/results.json",
+    "model/experiments/interval_echo_defect_catalogue/README.md",
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json",
+    "model/experiments/interval_echo_defect_catalogue/motion/README.md",
+    "model/experiments/interval_echo_defect_catalogue/guide_exchange/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/shared_recoil.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/port_resolution.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/guide_coincidences.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/spatial.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/time_read.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3083,7 +3107,12 @@
     "model/experiments/interval_echo_lepton_register/phase_feedback/README.md",
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md",
     "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/cyclic_charge/neutral_ladder/results.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/shared_report.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/shared_report.json",
+    "model/experiments/interval_echo_defect_catalogue/README.md",
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json",
+    "model/experiments/interval_echo_defect_catalogue/motion/README.md",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/shared_recoil.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3162,7 +3191,12 @@
     "model/experiments/interval_echo_lepton_register/phase_feedback/README.md",
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md",
     "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/cyclic_charge/neutral_ladder/results.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/shared_report.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/shared_report.json",
+    "model/experiments/interval_echo_defect_catalogue/README.md",
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json",
+    "model/experiments/interval_echo_defect_catalogue/motion/README.md",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/shared_recoil.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3213,7 +3247,8 @@
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/mixture.json",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/audit.py",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/counts.json",
-    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json"
+    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3264,7 +3299,8 @@
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/mixture.json",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/audit.py",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/counts.json",
-    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json"
+    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3315,7 +3351,8 @@
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/mixture.json",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/audit.py",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/counts.json",
-    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json"
+    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/translated_pairs/second_counts.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3358,7 +3395,9 @@
     "model/candidate_laws/interval_echo/openwave/photon_identity/quantum_transfer/results.json",
     "model/experiments/interval_echo_message/README.md",
     "code/electromagnetism/seam_maxwell_continuum.py",
-    "code/electromagnetism/runtime/seam_maxwell_continuum_receipt.json"
+    "code/electromagnetism/runtime/seam_maxwell_continuum_receipt.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/gauge_bosons/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/gauge_bosons/detector_audit.json"
    ],
    "papers": [
     "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf",
@@ -3489,7 +3528,9 @@
     "model/experiments/interval_echo_gauge/scalar_grammar/results.json",
     "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/README.md",
     "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/apparatus.py",
-    "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/results.json"
+    "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/higgs/results.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/higgs/source_read.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
@@ -3812,7 +3853,7 @@
    "category": "Particle Masses",
    "status": "Partial",
    "what": "The electron mass is the rest energy of the lightest charged lepton; it sets the size of atoms and the energy scale of chemistry.",
-   "why": "The laboratory reconstruction uses measured inputs, while the model has yet to produce a calibrated rest energy of an identified electron.",
+   "why": "Local storage predicts compact and moving formation energies, while measured guide recoil and the calibrated family field leave the physical electron mass conditional on its identification and an independent energy scale.",
    "premises": [
     "PR-15",
     "PR-47"
@@ -3829,6 +3870,8 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/README.md",
     "model/candidate_laws/interval_echo/openwave/electron_field/replay.py",
     "model/experiments/interval_echo_lepton_register/pole_meter/README.md",
+    "model/experiments/interval_echo_lepton_register/pole_meter/repair_energy.json",
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/arrival_spin/anchor_spectrum.json",
     "model/experiments/interval_echo_gauge/arrival_ladder/spin_transfer/README.md",
     "model/experiments/interval_echo_lepton_register/pole_meter/magnetic/README.md",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/lightest/README.md",
@@ -3853,7 +3896,9 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_recoil/fresh_kick/propagation/results.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_recoil/fresh_kick/propagation/pole_clock/records.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/collected.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json",
+    "model/experiments/interval_echo_defect_catalogue/README.md",
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json"
    ],
    "papers": [
     "docs/EMPIRICAL_STATUS.md",
@@ -5086,7 +5131,9 @@
    "model": [
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/collar_abundance.json",
     "code/cosmology/paid_trail_bao/astronomical_budget.py",
-    "code/cosmology/paid_trail_bao/astronomical_budget.json"
+    "code/cosmology/paid_trail_bao/astronomical_budget.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/README.md",
+    "code/cosmology/collective_lensing/growth_history/results.json"
    ],
    "papers": [
     "cosmology/oph_dark_matter_paper.pdf",
@@ -5137,7 +5184,7 @@
    "category": "Dark Sector",
    "status": "Partial",
    "what": "Galaxies, lensing and cosmic structure require more gravitating mass than luminous matter provides; the unseen component is called dark matter.",
-   "why": "The counted spherical source produces attraction at ordinary G, while 23 of 136 galaxies exclude all three-tracer rescalings at five quoted speed errors and the native overlap charge still needs a measured stress and radial distribution.",
+   "why": "The overlap increases arrivals for matched probe signs and redistributes distant exits as two ordinary launches predict, while its excess flux through any enclosing surface is zero and its monopole assignment misses 29 of 40 lensing bins simultaneously.",
    "premises": [
     "PR-134",
     "PR-100",
@@ -5148,6 +5195,8 @@
     "PR-138"
    ],
    "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/LoadedEndpoint.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/ExteriorMaterialField.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/SourceApertures.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean",
@@ -5165,9 +5214,28 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/ReceiverGravity.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/ContactCensus.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/ReferenceArrival.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/GravityCalibration.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/GravityCalibration.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/SphericalDust.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapPopulation.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapStress.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/RelayPopulation.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/FullRelayRange.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/PublishedSourcePopulation.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/ConfirmedVisits.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/ExtendedSources.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/DirectionalSources.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/OrdinaryPassage.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/SharedApertures.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/TaggedClockCurrent.lean"
    ],
    "model": [
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/exterior_field/analysis.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/analysis.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/position_records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/README.md",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/analysis.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/clock_and_range/lensing.json",
     "model/experiments/interval_echo_shell_flux/product_address/green_response/material_recoil/overlap_source/native_boundary/stock/aperture/record_density.json",
     "model/experiments/interval_echo_shell_flux/product_address/green_response/material_recoil/overlap_source/native_boundary/stock/aperture/record_receiver.json",
     "model/experiments/interval_echo_shell_flux/product_address/green_response/material_recoil/overlap_source/native_boundary/stock/aperture/source_dwell.json",
@@ -5458,7 +5526,63 @@
     "code/cosmology/rar_deep_regime/finite_halo/tracer_shapes.py",
     "code/cosmology/rar_deep_regime/finite_halo/orbit_certificates.json",
     "code/cosmology/paid_trail_bao/astronomical_budget.py",
-    "code/cosmology/paid_trail_bao/astronomical_budget.json"
+    "code/cosmology/paid_trail_bao/astronomical_budget.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/reference_comparison.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/reference_comparison.json",
+    "code/cosmology/native_overlap_population/README.md",
+    "code/cosmology/native_overlap_population/results.json",
+    "code/cosmology/native_overlap_population/modular_results.json",
+    "code/matched_einstein_limit/native_overlap_stress/source_certificate.json",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/premises.json",
+    "code/matched_einstein_limit/record_masses/README.md",
+    "code/cosmology/curved_joint_budget/PROOF.md",
+    "code/cosmology/curved_joint_budget/cap_1.json",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/regional_records.json",
+    "code/matched_einstein_limit/record_masses/relay_population/README.md",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/modular_score/results.json",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/strain_work/results.json",
+    "code/matched_einstein_limit/native_common_geometry/screen_rulers/results.json",
+    "code/cosmology/collective_lensing/results.json",
+    "code/cosmology/collective_lensing/witness_records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/README.md",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/correlation.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/galaxies.json",
+    "code/matched_einstein_limit/record_masses/relay_population/full_network/results.json",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/calibration.json",
+    "code/cosmology/collective_lensing/growth_history/results.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/analysis.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/native.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/transfer.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/forecasts.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/disk_bounds.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/proof_bounds.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/replay.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/analysis.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/disk_gravity/radio.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/disk_gravity/radio_maps.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/disk_gravity/radio_scores.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/disk_gravity/common_scales.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/disk_gravity/joint_limits.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/disk_gravity/radio_direction_limits.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/algebra.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/measure.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/ordinary_control.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/ordinary.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/analysis.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/acquire.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/analysis.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/balls.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/interventions.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/interventions.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/passive.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/passive.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/readers.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/confirmed_visits/extended_sources/ordinary_passage/common_geometry/replay.py"
    ],
    "papers": [
     "openwave/interval_echo/row_19/selected_collar/reference_read.json",
@@ -5699,7 +5823,8 @@
     "code/cosmology/rar_deep_regime/merger_peak/README.md",
     "code/cosmology/rar_deep_regime/merger_peak/results.json",
     "code/cosmology/rar_deep_regime/double_ring_pressure/resolved_kinematics/slit_anisotropy/README.md",
-    "code/cosmology/rar_deep_regime/double_ring_pressure/resolved_kinematics/slit_anisotropy/results.json"
+    "code/cosmology/rar_deep_regime/double_ring_pressure/resolved_kinematics/slit_anisotropy/results.json",
+    "code/cosmology/collective_lensing/growth_history/results.json"
    ],
    "papers": [
     "cosmology/oph_dark_matter_paper.pdf",
@@ -5804,7 +5929,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "A recovery must select the electron state dynamically and let its energy fix a second, independently measured quantity such as inertia.",
+   "why": "Local storage predicts both resting transfers, while measured recoil excludes the tested electron assignments and a physical charged spin carrier with matching rest and recoil remains to be identified.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -5834,6 +5959,8 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/arrival_spin/DESIGN.md",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/excited_bounds.json",
     "model/experiments/interval_echo_lepton_register/pole_meter/README.md",
+    "model/experiments/interval_echo_lepton_register/pole_meter/repair_energy.json",
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/arrival_spin/anchor_spectrum.json",
     "model/experiments/interval_echo_gauge/arrival_ladder/spin_transfer/README.md",
     "model/experiments/interval_echo_lepton_register/pole_meter/magnetic/README.md",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/lightest/README.md",
@@ -5868,7 +5995,9 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_recoil/fresh_kick/propagation/results.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_recoil/fresh_kick/propagation/pole_clock/records.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/collected.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json",
+    "model/experiments/interval_echo_defect_catalogue/README.md",
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -5953,7 +6082,7 @@
    "category": "OpenWave Recovery",
    "status": "Demonstrated",
    "what": "Particles persist under free evolution, while localized configurations in many classical field theories collapse or disperse, as Derrick's theorem shows.",
-   "why": "The prepared excitation persists through free evolution up to a first read on each fresh run, while OpenWave grades the submitted row Partial.",
+   "why": "The independently specified spectroscopy load has signed-history weight above 0.9999994989 at a fresh first read after every free exposure, while the adopted two-load OpenWave cell is Partial.",
    "premises": [],
    "lean": [],
    "model": [
@@ -5988,7 +6117,10 @@
     "model/candidate_laws/interval_echo/observations.py",
     "model/candidate_laws/interval_echo/openwave/row_04_spectral/DONOR_CLOCK_GATE.md",
     "model/candidate_laws/interval_echo/openwave/row_04_spectral/provenance/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_04_spectral/provenance/terminal.json"
+    "model/candidate_laws/interval_echo/openwave/row_04_spectral/provenance/terminal.json",
+    "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/audit_window.py",
+    "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/WINDOW.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -6266,13 +6398,18 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Neutrinos are light, electrically neutral particles released in weak decays.",
-   "why": "Observers tag a light emitted mode on powered guides, and signed probes show that the absorber selects balanced charge, leaving neutrality of the freely released daughter unresolved.",
+   "why": "The full clock resolves light emission in sixteen guide comparisons, and an independent detector records one reservoir excitation before the parent read on the same history as charge balance and absorption in the powered material.",
    "premises": [],
    "lean": [
     "Lean/Screen/ReleasedWingEnergy.lean",
     "model/candidate_laws/interval_echo/openwave/row_09_neutral/charge_profile/ChargeRecords.lean",
     "code/a5_closure/neutral_observer/NeutralProjectors.lean",
-    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/charged_tags/ChargedTags.lean"
+    "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/charged_tags/ChargedTags.lean",
+    "Lean/SourceLaw/IntervalEchoHeadCharge.lean",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/ReceiverBound.lean",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parent_preparation/ParentRead.lean",
+    "openwave/interval_echo/row_09/full_band/FullBand.lean",
+    "openwave/interval_echo/review_09_30_local/BathRead.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6389,11 +6526,70 @@
     "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/results.json",
     "model/candidate_laws/interval_echo/openwave/row_09_neutral/bare_neutral_bound/README.md",
     "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/results.json"
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/results.json",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/pinned_aperture.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/pinned_aperture.json",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/PROTOCOL.md",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/measure.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/results.json",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/test_measure.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/audit.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/receipt.json",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/PROTOCOL.md",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/measure.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/results.json",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/test_measure.py",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.md",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.py",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.json",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/measure.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/compact.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/results.json",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/PROTOCOL.md",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/measure.py",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/results.json",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parity.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/measure.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/results.json",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/short_echo_audit.py",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/short_echo_audit.json",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/FAR_PROTOCOL.md",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.py",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
+    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
+    "flagship/from_observer_consensus_to_standard_physics.pdf",
+    "openwave/interval_echo/row_09/README.md",
+    "openwave/interval_echo/row_09/parent_preparation/README.md",
+    "openwave/interval_echo/row_09/parent_preparation/read.py",
+    "openwave/interval_echo/row_09/parent_preparation/records.json",
+    "openwave/interval_echo/row_09/confirmation/README.md",
+    "openwave/interval_echo/row_09/development_headline/README.md",
+    "openwave/interval_echo/row_09/clock_resolution/README.md",
+    "openwave/interval_echo/row_09/full_band/README.md",
+    "openwave/interval_echo/row_09/local_research/README.md",
+    "openwave/interval_echo/row_09/full_band/read.py",
+    "openwave/interval_echo/row_09/full_band/calibrate.py",
+    "openwave/interval_echo/row_09/full_band/results.json",
+    "openwave/interval_echo/row_09/local_research/results.json",
+    "openwave/interval_echo/row_09/local_research/records.json.gz",
+    "openwave/interval_echo/row_09/local_research/clock.py",
+    "openwave/interval_echo/row_09/local_research/run.py",
+    "openwave/interval_echo/review_09_30_local/bath_only.py",
+    "openwave/interval_echo/review_09_30_local/bath_only.json",
+    "openwave/interval_echo/review_09_30_local/full_band_audit.py",
+    "openwave/interval_echo/review_09_30_local/full_band_audit.json",
+    "openwave/interval_echo/review_09_30_local/README.md",
+    "openwave/interval_echo/row_09/local_research/certify_parent.py",
+    "openwave/interval_echo/row_09/local_research/herald.json"
    ]
   },
   {
@@ -6772,11 +6968,17 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "A dark-matter particle would be a stable, electrically neutral, massive excitation that emits no light.",
-   "why": "The polar ring has a mobile excitation with neutral internal charge and measured rest cost. The distinct overlap-gravity explanation requires an independently measured stress with sufficient abundance and radial reach.",
+   "why": "Observers weigh the spherical source correlation and resolve a native relay response, while an identified stable neutral particle, the proper stress and an independent astronomical distribution remain open.",
    "premises": [],
    "lean": [
     "model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/Charge.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/GravityCalibration.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/GravityCalibration.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/SphericalDust.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapPopulation.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapStress.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/RelayPopulation.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/FullRelayRange.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/PublishedSourcePopulation.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6858,7 +7060,31 @@
     "code/cosmology/rar_deep_regime/finite_halo/tracer_shapes.py",
     "code/cosmology/rar_deep_regime/finite_halo/orbit_certificates.json",
     "code/cosmology/paid_trail_bao/astronomical_budget.py",
-    "code/cosmology/paid_trail_bao/astronomical_budget.json"
+    "code/cosmology/paid_trail_bao/astronomical_budget.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/reference_comparison.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/reference_comparison.json",
+    "code/cosmology/native_overlap_population/README.md",
+    "code/cosmology/native_overlap_population/results.json",
+    "code/cosmology/native_overlap_population/modular_results.json",
+    "code/matched_einstein_limit/native_overlap_stress/source_certificate.json",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/premises.json",
+    "code/matched_einstein_limit/record_masses/README.md",
+    "code/cosmology/curved_joint_budget/PROOF.md",
+    "code/cosmology/curved_joint_budget/cap_1.json",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/regional_records.json",
+    "code/matched_einstein_limit/record_masses/relay_population/README.md",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/modular_score/results.json",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/strain_work/results.json",
+    "code/matched_einstein_limit/native_common_geometry/screen_rulers/results.json",
+    "code/cosmology/collective_lensing/results.json",
+    "code/cosmology/collective_lensing/witness_records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/README.md",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/records.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/correlation.json",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/galaxies.json",
+    "code/matched_einstein_limit/record_masses/relay_population/full_network/results.json",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/calibration.json",
+    "code/cosmology/collective_lensing/growth_history/results.json"
    ],
    "papers": [
     "openwave/interval_echo/row_19/DECISION.md",
@@ -7187,11 +7413,12 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Gravity bends light, slows clocks and delays signals, observed as light deflection, gravitational redshift and Shapiro delay.",
-   "why": "A common spherical exterior predicts the held ray and clock measurements. On the native ring two unchanged exact clock phases exclude a common elapsed-time explanation for the change in material transmission.",
+   "why": "A prescribed spherical exterior predicts held rays and clocks, while complete native timing records predict two material images without establishing a proper metric or physical Newton coupling.",
    "premises": [],
    "lean": [
     "code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/range_contraction/RangeContraction.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonGeometry.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7261,7 +7488,11 @@
     "model/candidate_laws/interval_echo_published_records/spherical_dust/null_beam.json",
     "model/experiments/interval_echo_einstein_station/critical_exchange/neutral_cell/README.md",
     "model/candidate_laws/interval_echo/openwave/row_27_metric/parked_signals/two_frequency/replay.py",
-    "model/candidate_laws/interval_echo/openwave/row_27_metric/parked_signals/two_frequency/results.json"
+    "model/candidate_laws/interval_echo/openwave/row_27_metric/parked_signals/two_frequency/results.json",
+    "code/matched_einstein_limit/native_common_geometry/README.md",
+    "code/matched_einstein_limit/native_common_geometry/measure.py",
+    "code/matched_einstein_limit/native_common_geometry/results.json",
+    "code/matched_einstein_limit/native_common_geometry/pixel_effects.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -7360,12 +7591,17 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Free matter waves obey the Klein-Gordon relation, frequency squared equals wave number squared plus mass squared in natural units.",
-   "why": "On prepared one-dimensional strands, independently measured wave numbers and couplings predict 22 lattice frequencies, with a bounded long-wavelength comparison and an unresolved transfer to unprepared material.",
+   "why": "Independent clock and fringe readings resolve twelve long waves on the 320- and 768-dimer guarded prisms within the signed finite-size bound, while a bounded alternating gap yields two limiting rest frequencies at the same speed.",
    "premises": [],
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_30_collective/committed_heads/during_flight/array/SpatialPair.lean",
     "model/candidate_laws/interval_echo/openwave/row_30_collective/pinned_pair/PhaseRead.lean",
-    "model/candidate_laws/interval_echo/openwave/row_30_collective/beat_speed/Curvature.lean"
+    "model/candidate_laws/interval_echo/openwave/row_30_collective/beat_speed/Curvature.lean",
+    "Lean/Screen/OPHScreen/WallDispersionRecords.lean",
+    "Lean/Screen/OPHScreen/ClockedMatterWaveRecords.lean",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/source_preparation/TwoSign.lean",
+    "openwave/interval_echo/row_30/local_research/AngleRemainder.lean",
+    "openwave/interval_echo/row_30/local_research/PrismRefinement.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7490,10 +7726,65 @@
     "model/candidate_laws/interval_echo/openwave/row_30_native_wall/README.md",
     "model/candidate_laws/interval_echo/openwave/row_30_native_wall/records.json",
     "model/candidate_laws/interval_echo/openwave/row_30_native_wall/band_bound.py",
-    "model/candidate_laws/interval_echo/openwave/row_30_collective/electric_guide/PASSIVE_NETWORK.md"
+    "model/candidate_laws/interval_echo/openwave/row_30_collective/electric_guide/PASSIVE_NETWORK.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/low_wave_secants.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/low_wave_secants.json",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/LONG_WAVE_PROTOCOL.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave.json",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave_scout.npz",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave_operator.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound_bulk.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound.json",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/MOBILE_CONTROL_PROTOCOL.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control_audit.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control.json",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control_scout.npz",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/verify.py",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/receipt.json",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/recurrence.py",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/wave_receipt.json",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/WAVE_PROTOCOL.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PROTOCOL.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/README.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/acquire.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/read.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/receipt.json",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/counts.npz",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/refinement.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/refinement.json",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/mode_waves.py",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/mode_waves.json",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/REFINEMENT.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PRISM_READOUT.md",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_readout.py",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_counts.npz",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_lines.json",
+    "model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/prism_readout_audit.py"
    ],
    "papers": [
-    "paper/executable_observer_construction.pdf"
+    "paper/executable_observer_construction.pdf",
+    "flagship/from_observer_consensus_to_standard_physics.pdf",
+    "openwave/interval_echo/row_30/README.md",
+    "openwave/interval_echo/row_30/source_preparation/README.md",
+    "openwave/interval_echo/row_30/source_preparation/read.py",
+    "openwave/interval_echo/row_30/source_preparation/records.json",
+    "openwave/interval_echo/row_30/confirmation/README.md",
+    "openwave/interval_echo/row_30/development_headline/README.md",
+    "openwave/interval_echo/row_30/local_research/README.md",
+    "openwave/interval_echo/row_30/local_research/records.json",
+    "openwave/interval_echo/row_30/local_research/counts.npz",
+    "openwave/interval_echo/row_30/local_research/material.py",
+    "openwave/interval_echo/row_30/local_research/run.py",
+    "openwave/interval_echo/row_30/local_research/check_counts.py",
+    "openwave/interval_echo/review_09_30_local/prism_audit.py",
+    "openwave/interval_echo/review_09_30_local/prism_audit.json",
+    "openwave/interval_echo/review_09_30_local/ROW30_LIMIT.md"
    ]
   },
   {
@@ -8258,7 +8549,8 @@
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/RegisterSurface.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/Composition.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/RegionalMoments.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/RegionalMoments.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/RegionalModularReference.lean"
    ],
    "model": [
     "model/experiments/interval_echo_einstein_station/PAIR.md",
@@ -8278,10 +8570,12 @@
     "model/candidate_laws/interval_echo_published_records/spherical_dust/endpoint_counts.json",
     "model/candidate_laws/interval_echo_partition_repair/published_strings/counted_tower/README.md",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md",
-    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/modular_reader.py"
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/modular_reader.py",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/regional_reference/README.md",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population/coverage/release/regional_reference/analysis.json"
    ],
    "papers": [],
-   "statement": "The finite first-law pairings satisfy the typed modular flow package: the entropy differential equals the modular pairing, the modular generator splits as 2*pi times the bulk pairing plus the central pairing, and the central pairing equals the edge differential. The continuum diamond-kernel identification reads the bulk entropy variation as the modular charge of the same symmetric regional stress that governs matter propagation, with its energy scale fixed independently of the area response.",
+   "statement": "The finite first-law pairings satisfy the typed modular flow package: the entropy differential equals the modular pairing, the modular generator splits as 2*pi times the bulk pairing plus the central pairing, and the central pairing equals the edge differential. The continuum diamond-kernel identification reads the bulk entropy variation as the modular charge of the same symmetric regional stress that governs matter propagation, with its energy scale fixed independently of the area response. A stationary ordinary contact-marker reference on the free fixed-double sector has an exact regional modular derivative. After the measured exterior-stock and crossing-contact corrections it gives the action of the native contact clock, with the likelihood gain calibrated by an independent ordinary exchange. Its attachment to the proper-ball kernel still requires a physical clock and geometry identification.",
    "premise_kind": "derivable"
   },
   {

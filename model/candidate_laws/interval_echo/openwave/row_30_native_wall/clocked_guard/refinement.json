@@ -1,0 +1,1016 @@
+{
+  "scope": "Local clock and angle count benches on a new prism-family design. Frequency lines follow from the exact open normal form on that design.",
+  "reference_clock": 6.800884388581992,
+  "reference_speed_exact": 0.01833213539029485,
+  "reference_speed_independent_count_interval": [
+    0.018279310585442878,
+    0.018384688230718472
+  ],
+  "reference_mass_exact": 0.00918998124786995,
+  "local_trials": 281474976710656,
+  "source_count_receipt_sha256": "bee92707aa5d3ab939beb89470f88f9f33a40fcb47132761787dc4ec7236a776",
+  "panels": [
+    {
+      "ruler_scale": 1,
+      "dimers": 45,
+      "carrier_cells": 48,
+      "local_benches": {
+        "clock": [
+          6.800876443280974,
+          6.800892602442052
+        ],
+        "local_angles": [
+          [
+            0.12499953221440473,
+            0.12500048275329823
+          ],
+          [
+            0.062499411100159295,
+            0.0625003616390592
+          ]
+        ],
+        "macro_gap_numerator": [
+          0.06249917057534553,
+          0.06250107165313892
+        ],
+        "phase_gap_in_raw_clock": 0.009189981247519591,
+        "complete_clock_and_coupling_counts": {
+          "prism_1_45_coupling": [
+            [
+              140188458710727,
+              549041976769,
+              549039462895,
+              140188436560265
+            ],
+            [
+              61595537011730,
+              79141947120372,
+              79141951043755,
+              61595541534799
+            ],
+            [
+              140600095330369,
+              137394488387,
+              137394492899,
+              140600092399001
+            ],
+            [
+              74763912638545,
+              65973578934555,
+              65973557960458,
+              74763927177098
+            ]
+          ],
+          "prism_1_45_clock": [
+            [
+              [
+                140188453096123,
+                549039530027,
+                549039661789,
+                140188444422717
+              ],
+              [
+                61595547783862,
+                79141949177201,
+                79141942412323,
+                61595537337270
+              ]
+            ],
+            [
+              [
+                140737490767864,
+                8134111,
+                8131742,
+                140737469676939
+              ],
+              [
+                70334912586530,
+                70402571734920,
+                70402580475438,
+                70334911913768
+              ]
+            ],
+            [
+              [
+                140401963273610,
+                335537363942,
+                335536886058,
+                140401939187046
+              ],
+              [
+                63505069295514,
+                77232425397495,
+                77232405655996,
+                63505076361651
+              ]
+            ],
+            [
+              [
+                120126958669764,
+                20610528168228,
+                20610530391243,
+                120126959481421
+              ],
+              [
+                20610524213998,
+                120126963937838,
+                120126961194639,
+                20610527364181
+              ]
+            ]
+          ]
+        }
+      },
+      "clock_drift_bound": 4.444982820763696e-10,
+      "speed_squared_drift_bound": 0.00016869091679295927,
+      "macro_mass_squared_drift_bound": 1.1039869526801642e-14,
+      "k_mesh_bound": 0.20488647740802998,
+      "model_lines": [
+        {
+          "ordinary_macro_k": 0.06685424503452032,
+          "macro_omega": 0.009230842916365946,
+          "squared_reference_bound": 7.542462161175954e-07
+        },
+        {
+          "ordinary_macro_k": 0.1337454759569209,
+          "macro_omega": 0.00935226724319351,
+          "squared_reference_bound": 3.022064467571818e-06
+        },
+        {
+          "ordinary_macro_k": 0.20070698936497589,
+          "macro_omega": 0.009550905016443841,
+          "squared_reference_bound": 6.818482232593461e-06
+        },
+        {
+          "ordinary_macro_k": 0.2677655664870586,
+          "macro_omega": 0.009821582522181403,
+          "squared_reference_bound": 1.2167907883538038e-05
+        },
+        {
+          "ordinary_macro_k": 0.3349400220916608,
+          "macro_omega": 0.01015780852292974,
+          "squared_reference_bound": 1.9103375942614824e-05
+        },
+        {
+          "ordinary_macro_k": 0.40224115008236544,
+          "macro_omega": 0.010552317788819106,
+          "squared_reference_bound": 2.766579394894773e-05
+        },
+        {
+          "ordinary_macro_k": 0.4696727104732384,
+          "macro_omega": 0.010997562081382506,
+          "squared_reference_bound": 3.790333130342745e-05
+        }
+      ]
+    },
+    {
+      "ruler_scale": 2,
+      "dimers": 180,
+      "carrier_cells": 184,
+      "local_benches": {
+        "clock": [
+          6.800876387162655,
+          6.800892546324165
+        ],
+        "local_angles": [
+          [
+            0.12499953959518317,
+            0.12500049013407294
+          ],
+          [
+            0.09374950633743637,
+            0.09375045687632824
+          ]
+        ],
+        "macro_gap_numerator": [
+          0.06249816543770986,
+          0.06250196759327314
+        ],
+        "phase_gap_in_raw_clock": 0.004594990623819233,
+        "complete_clock_and_coupling_counts": {
+          "prism_2_180_coupling": [
+            [
+              140188451080624,
+              549039911571,
+              549041107580,
+              140188444610881
+            ],
+            [
+              61595525019930,
+              79141944820026,
+              79141954443861,
+              61595552426839
+            ],
+            [
+              140428483665250,
+              309011430541,
+              309011119195,
+              140428470495670
+            ],
+            [
+              76956140181622,
+              63781322765988,
+              63781347527651,
+              76956166235395
+            ]
+          ],
+          "prism_2_180_clock": [
+            [
+              [
+                140188438069107,
+                549040910276,
+                549039784151,
+                140188457947122
+              ],
+              [
+                61595545004744,
+                79141947634068,
+                79141952182156,
+                61595531889688
+              ]
+            ],
+            [
+              [
+                140737457811749,
+                18305683,
+                18297842,
+                140737482295382
+              ],
+              [
+                70318006010142,
+                70419486544871,
+                70419488175072,
+                70317995980571
+              ]
+            ],
+            [
+              [
+                140403592356017,
+                333888217784,
+                333888253477,
+                140403607883378
+              ],
+              [
+                63521899887316,
+                77215580435577,
+                77215593795363,
+                63521902592400
+              ]
+            ],
+            [
+              [
+                120126965354506,
+                20610531408028,
+                20610530889724,
+                120126949058398
+              ],
+              [
+                20610527231960,
+                120126955914432,
+                120126959413477,
+                20610534150787
+              ]
+            ]
+          ]
+        }
+      },
+      "clock_drift_bound": 2.222491410381848e-10,
+      "speed_squared_drift_bound": 8.429069759680745e-05,
+      "macro_mass_squared_drift_bound": 5.519934763400821e-15,
+      "k_mesh_bound": 0.10414119293667823,
+      "model_lines": [
+        {
+          "ordinary_macro_k": 0.03415030901343709,
+          "macro_omega": 0.009205980865457498,
+          "squared_reference_bound": 9.831076982567159e-08
+        },
+        {
+          "ordinary_macro_k": 0.06830509080441353,
+          "macro_omega": 0.009253817490613709,
+          "squared_reference_bound": 3.9338192200591184e-07
+        },
+        {
+          "ordinary_macro_k": 0.10246863991291444,
+          "macro_omega": 0.009333012237562693,
+          "squared_reference_bound": 8.856272025914083e-07
+        },
+        {
+          "ordinary_macro_k": 0.13664491166528767,
+          "macro_omega": 0.009442792104989203,
+          "squared_reference_bound": 1.5757270913487594e-06
+        },
+        {
+          "ordinary_macro_k": 0.1708373926987792,
+          "macro_omega": 0.009582124853927941,
+          "squared_reference_bound": 2.4646163885691488e-06
+        },
+        {
+          "ordinary_macro_k": 0.20504901199942135,
+          "macro_omega": 0.009749762713355216,
+          "squared_reference_bound": 3.553468989089635e-06
+        },
+        {
+          "ordinary_macro_k": 0.23928209536752854,
+          "macro_omega": 0.009944290902148427,
+          "squared_reference_bound": 4.843681474538634e-06
+        },
+        {
+          "ordinary_macro_k": 0.27353836061529463,
+          "macro_omega": 0.010164177060088018,
+          "squared_reference_bound": 6.336857031889168e-06
+        },
+        {
+          "ordinary_macro_k": 0.3078189466756762,
+          "macro_omega": 0.010407818265170768,
+          "squared_reference_bound": 8.034790890027241e-06
+        },
+        {
+          "ordinary_macro_k": 0.34212446758409754,
+          "macro_omega": 0.01067358318422852,
+          "squared_reference_bound": 9.939458053271822e-06
+        },
+        {
+          "ordinary_macro_k": 0.37645508187789856,
+          "macro_omega": 0.01095984785650902,
+          "squared_reference_bound": 1.2053003697838872e-05
+        },
+        {
+          "ordinary_macro_k": 0.41081056889101086,
+          "macro_omega": 0.011265024484553028,
+          "squared_reference_bound": 1.4377736251714864e-05
+        },
+        {
+          "ordinary_macro_k": 0.445190405131952,
+          "macro_omega": 0.011587583305492373,
+          "squared_reference_bound": 1.6916122932784753e-05
+        },
+        {
+          "ordinary_macro_k": 0.47959383590424204,
+          "macro_omega": 0.011926068102409081,
+          "squared_reference_bound": 1.9670787377056597e-05
+        }
+      ]
+    },
+    {
+      "ruler_scale": 4,
+      "dimers": 720,
+      "carrier_cells": 724,
+      "local_benches": {
+        "clock": [
+          6.800875527868782,
+          6.800891687029338
+        ],
+        "local_angles": [
+          [
+            0.12499957575175229,
+            0.12500052629062536
+          ],
+          [
+            0.10937449099093927,
+            0.10937544152984013
+          ]
+        ],
+        "macro_gap_numerator": [
+          0.06249653688764861,
+          0.06250414119874437
+        ],
+        "phase_gap_in_raw_clock": 0.0022974953119344462,
+        "complete_clock_and_coupling_counts": {
+          "prism_4_720_coupling": [
+            [
+              140188436966906,
+              549038773012,
+              549040428901,
+              140188460541837
+            ],
+            [
+              61595533485483,
+              79141951953648,
+              79141952667183,
+              61595538604342
+            ],
+            [
+              140317005040063,
+              420487454411,
+              420488417728,
+              140316995798454
+            ],
+            [
+              78049991618658,
+              62687490075608,
+              62687513162950,
+              78049981853440
+            ]
+          ],
+          "prism_4_720_clock": [
+            [
+              [
+                140188448269531,
+                549041321248,
+                549041177408,
+                140188445942469
+              ],
+              [
+                61595538884559,
+                79141953201523,
+                79141936450665,
+                61595548173909
+              ]
+            ],
+            [
+              [
+                140737448270622,
+                24897331,
+                24903115,
+                140737478639588
+              ],
+              [
+                70309547116773,
+                70427933861395,
+                70427951691897,
+                70309544040591
+              ]
+            ],
+            [
+              [
+                140404415589488,
+                333066566772,
+                333065562400,
+                140404428991996
+              ],
+              [
+                63530323548514,
+                77207166299470,
+                77207171586607,
+                63530315276065
+              ]
+            ],
+            [
+              [
+                120126968469206,
+                20610516877592,
+                20610524618989,
+                120126966744869
+              ],
+              [
+                20610529676571,
+                120126956770429,
+                120126963692777,
+                20610526570879
+              ]
+            ]
+          ]
+        }
+      },
+      "clock_drift_bound": 1.111245705190924e-10,
+      "speed_squared_drift_bound": 4.2131670293867496e-05,
+      "macro_mass_squared_drift_bound": 2.7599673817004104e-15,
+      "k_mesh_bound": 0.05228725637042651,
+      "model_lines": [
+        {
+          "ordinary_macro_k": 0.017262045366058854,
+          "macro_omega": 0.009194750427581411,
+          "squared_reference_bound": 1.2554461325604639e-08
+        },
+        {
+          "ordinary_macro_k": 0.034524458016280485,
+          "macro_omega": 0.00920904346565108,
+          "squared_reference_bound": 5.022057188946946e-08
+        },
+        {
+          "ordinary_macro_k": 0.05178760076225228,
+          "macro_omega": 0.009232817074546174,
+          "squared_reference_bound": 1.1300652029720756e-07
+        },
+        {
+          "ordinary_macro_k": 0.06905182760614843,
+          "macro_omega": 0.009265999824368204,
+          "squared_reference_bound": 2.0092588786976683e-07
+        },
+        {
+          "ordinary_macro_k": 0.08631747966458513,
+          "macro_omega": 0.009308493190552321,
+          "squared_reference_bound": 3.1399756136201487e-07
+        },
+        {
+          "ordinary_macro_k": 0.10358488146812138,
+          "macro_omega": 0.009360172970812092,
+          "squared_reference_bound": 4.522456119125104e-07
+        },
+        {
+          "ordinary_macro_k": 0.1208543377283461,
+          "macro_omega": 0.009420891024804215,
+          "squared_reference_bound": 6.156991475774485e-07
+        },
+        {
+          "ordinary_macro_k": 0.13812613064184304,
+          "macro_omega": 0.009490477281667707,
+          "squared_reference_bound": 8.043921448191016e-07
+        },
+        {
+          "ordinary_macro_k": 0.15540051777464067,
+          "macro_omega": 0.009568741955131348,
+          "squared_reference_bound": 1.0183632647717127e-06
+        },
+        {
+          "ordinary_macro_k": 0.17267773054390434,
+          "macro_omega": 0.009655477903492308,
+          "squared_reference_bound": 1.2576556602189141e-06
+        },
+        {
+          "ordinary_macro_k": 0.18995797329017222,
+          "macro_omega": 0.009750463072314445,
+          "squared_reference_bound": 1.522316779041527e-06
+        },
+        {
+          "ordinary_macro_k": 0.20724142291083508,
+          "macro_omega": 0.009853462960824021,
+          "squared_reference_bound": 1.8123981694364685e-06
+        },
+        {
+          "ordinary_macro_k": 0.22452822900914332,
+          "macro_omega": 0.009964233058237537,
+          "squared_reference_bound": 2.127955291577689e-06
+        },
+        {
+          "ordinary_macro_k": 0.24181851449904804,
+          "macro_omega": 0.010082521203066606,
+          "squared_reference_bound": 2.4690473395999e-06
+        },
+        {
+          "ordinary_macro_k": 0.25911237659828146,
+          "macro_omega": 0.010208069826249664,
+          "squared_reference_bound": 2.8357370769479493e-06
+        },
+        {
+          "ordinary_macro_k": 0.2764098881379887,
+          "macro_omega": 0.010340618047203516,
+          "squared_reference_bound": 3.228090687282583e-06
+        },
+        {
+          "ordinary_macro_k": 0.29371109911648974,
+          "macro_omega": 0.010479903600085508,
+          "squared_reference_bound": 3.6461776423095015e-06
+        },
+        {
+          "ordinary_macro_k": 0.3110160384283863,
+          "macro_omega": 0.010625664575331071,
+          "squared_reference_bound": 4.090070587177305e-06
+        },
+        {
+          "ordinary_macro_k": 0.32832471570509797,
+          "macro_omega": 0.010777640968574285,
+          "squared_reference_bound": 4.55984524344684e-06
+        },
+        {
+          "ordinary_macro_k": 0.3456371232100079,
+          "macro_omega": 0.010935576035191803,
+          "squared_reference_bound": 5.0555803291162574e-06
+        },
+        {
+          "ordinary_macro_k": 0.36295323773942534,
+          "macro_omega": 0.011099217453830836,
+          "squared_reference_bound": 5.577357494785257e-06
+        },
+        {
+          "ordinary_macro_k": 0.380273022488894,
+          "macro_omega": 0.011268318306367077,
+          "squared_reference_bound": 6.125261274751974e-06
+        },
+        {
+          "ordinary_macro_k": 0.3975964288525031,
+          "macro_omega": 0.011442637884826771,
+          "squared_reference_bound": 6.699379051644902e-06
+        },
+        {
+          "ordinary_macro_k": 0.4149233981305982,
+          "macro_omega": 0.011621942337981396,
+          "squared_reference_bound": 7.299801033091132e-06
+        },
+        {
+          "ordinary_macro_k": 0.4322538631283272,
+          "macro_omega": 0.011806005171691907,
+          "squared_reference_bound": 7.926620238894326e-06
+        },
+        {
+          "ordinary_macro_k": 0.44958774963353887,
+          "macro_omega": 0.011994607617763725,
+          "squared_reference_bound": 8.579932497221943e-06
+        },
+        {
+          "ordinary_macro_k": 0.4669249777677495,
+          "macro_omega": 0.012187538886199674,
+          "squared_reference_bound": 9.259836448370798e-06
+        },
+        {
+          "ordinary_macro_k": 0.48426546320828284,
+          "macro_omega": 0.012384596315428124,
+          "squared_reference_bound": 9.966433554783487e-06
+        }
+      ]
+    },
+    {
+      "ruler_scale": 8,
+      "dimers": 2880,
+      "carrier_cells": 2884,
+      "local_benches": {
+        "clock": [
+          6.800875727026566,
+          6.800891886187876
+        ],
+        "local_angles": [
+          [
+            0.12499966820188782,
+            0.125000618740758
+          ],
+          [
+            0.11718694635740814,
+            0.11718789689630954
+          ]
+        ],
+        "macro_gap_numerator": [
+          0.06249417044462624,
+          0.06250937906679876
+        ],
+        "phase_gap_in_raw_clock": 0.0011487476559749335,
+        "complete_clock_and_coupling_counts": {
+          "prism_8_2880_coupling": [
+            [
+              140188458341381,
+              549039647750,
+              549040749474,
+              140188437972051
+            ],
+            [
+              61595540835181,
+              79141955147645,
+              79141962436505,
+              61595518291325
+            ],
+            [
+              140254844773730,
+              482630805803,
+              482631882960,
+              140254869248163
+            ],
+            [
+              78596223550711,
+              62141275178042,
+              62141272745608,
+              78596205236295
+            ]
+          ],
+          "prism_8_2880_clock": [
+            [
+              [
+                140188449104578,
+                549040325742,
+                549038560765,
+                140188448719571
+              ],
+              [
+                61595528242685,
+                79141949746057,
+                79141951957560,
+                61595546764354
+              ]
+            ],
+            [
+              [
+                140737487074714,
+                28585137,
+                28593287,
+                140737432457518
+              ],
+              [
+                70305317919501,
+                70432167533509,
+                70432177537341,
+                70305313720305
+              ]
+            ],
+            [
+              [
+                140404832674947,
+                332655735615,
+                332655847834,
+                140404832452260
+              ],
+              [
+                63534531906511,
+                77202949128597,
+                77202957959906,
+                63534537715642
+              ]
+            ],
+            [
+              [
+                120126959751225,
+                20610523375223,
+                20610532991679,
+                120126960592529
+              ],
+              [
+                20610527884202,
+                120126950585621,
+                120126965786060,
+                20610532454773
+              ]
+            ]
+          ]
+        }
+      },
+      "clock_drift_bound": 5.55622852595462e-11,
+      "speed_squared_drift_bound": 2.1062416251267124e-05,
+      "macro_mass_squared_drift_bound": 1.3799836908502052e-15,
+      "k_mesh_bound": 0.026170851678637638,
+      "model_lines": [
+        {
+          "ordinary_macro_k": 0.00867856136526622,
+          "macro_omega": 0.00919127264308365,
+          "squared_reference_bound": 1.5863707650766105e-09
+        },
+        {
+          "ordinary_macro_k": 0.017357148755697285,
+          "macro_omega": 0.009195145754716477,
+          "squared_reference_bound": 6.34552649535273e-09
+        },
+        {
+          "ordinary_macro_k": 0.02603578811018835,
+          "macro_omega": 0.00920159736448288,
+          "squared_reference_bound": 1.427761120303991e-08
+        },
+        {
+          "ordinary_macro_k": 0.03471450519366347,
+          "macro_omega": 0.00921062212345925,
+          "squared_reference_bound": 2.5382862297191653e-08
+        },
+        {
+          "ordinary_macro_k": 0.043393325514043214,
+          "macro_omega": 0.009222212574019088,
+          "squared_reference_bound": 3.966161150307415e-08
+        },
+        {
+          "ordinary_macro_k": 0.05207227423857411,
+          "macro_omega": 0.00923635918034348,
+          "squared_reference_bound": 5.7114284221561276e-08
+        },
+        {
+          "ordinary_macro_k": 0.06075137611495766,
+          "macro_omega": 0.009253050367151522,
+          "squared_reference_bound": 7.774139872069548e-08
+        },
+        {
+          "ordinary_macro_k": 0.06943065539369792,
+          "macro_omega": 0.009272272566281888,
+          "squared_reference_bound": 1.0154356516106637e-07
+        },
+        {
+          "ordinary_macro_k": 0.07811013575727424,
+          "macro_omega": 0.009294010270703307,
+          "squared_reference_bound": 1.2852148447638877e-07
+        },
+        {
+          "ordinary_macro_k": 0.08678984025022013,
+          "macro_omega": 0.009318246095448823,
+          "squared_reference_bound": 1.5867594710489326e-07
+        },
+        {
+          "ordinary_macro_k": 0.09546979121757439,
+          "macro_omega": 0.009344960844944178,
+          "squared_reference_bound": 1.9200783160364357e-07
+        },
+        {
+          "ordinary_macro_k": 0.10415001024655221,
+          "macro_omega": 0.009374133586128326,
+          "squared_reference_bound": 2.2851810314434914e-07
+        },
+        {
+          "ordinary_macro_k": 0.11283051811411486,
+          "macro_omega": 0.009405741726745779,
+          "squared_reference_bound": 2.6820781191137917e-07
+        },
+        {
+          "ordinary_macro_k": 0.12151133474076736,
+          "macro_omega": 0.009439761098160493,
+          "squared_reference_bound": 3.11078091418486e-07
+        },
+        {
+          "ordinary_macro_k": 0.1301924791500824,
+          "macro_omega": 0.009476166042020721,
+          "squared_reference_bound": 3.5713015675714285e-07
+        },
+        {
+          "ordinary_macro_k": 0.13887396943431396,
+          "macro_omega": 0.009514929500099212,
+          "squared_reference_bound": 4.063653027929958e-07
+        },
+        {
+          "ordinary_macro_k": 0.1475558227260033,
+          "macro_omega": 0.00955602310663254,
+          "squared_reference_bound": 4.5878490232512775e-07
+        },
+        {
+          "ordinary_macro_k": 0.15623805517552328,
+          "macro_omega": 0.009599417282492643,
+          "squared_reference_bound": 5.14390404222843e-07
+        },
+        {
+          "ordinary_macro_k": 0.1649206819348742,
+          "macro_omega": 0.009645081330542475,
+          "squared_reference_bound": 5.731833315570783e-07
+        },
+        {
+          "ordinary_macro_k": 0.173603717146854,
+          "macro_omega": 0.009692983531545588,
+          "squared_reference_bound": 6.351652797357749e-07
+        },
+        {
+          "ordinary_macro_k": 0.18228717393983956,
+          "macro_omega": 0.009743091240034207,
+          "squared_reference_bound": 7.003379146585395e-07
+        },
+        {
+          "ordinary_macro_k": 0.1909710644281062,
+          "macro_omega": 0.009795370979574317,
+          "squared_reference_bound": 7.687029709041542e-07
+        },
+        {
+          "ordinary_macro_k": 0.19965539971635582,
+          "macro_omega": 0.00984978853689752,
+          "squared_reference_bound": 8.402622499537093e-07
+        },
+        {
+          "ordinary_macro_k": 0.20834018990985248,
+          "macro_omega": 0.009906309054427926,
+          "squared_reference_bound": 9.15017618472238e-07
+        },
+        {
+          "ordinary_macro_k": 0.21702544412771127,
+          "macro_omega": 0.009964897120753841,
+          "squared_reference_bound": 9.929710066405798e-07
+        },
+        {
+          "ordinary_macro_k": 0.22571117052154452,
+          "macro_omega": 0.010025516858669346,
+          "squared_reference_bound": 1.0741244065663864e-06
+        },
+        {
+          "ordinary_macro_k": 0.23439737629586282,
+          "macro_omega": 0.010088132010420055,
+          "squared_reference_bound": 1.1584798707522373e-06
+        },
+        {
+          "ordinary_macro_k": 0.24308406773327013,
+          "macro_omega": 0.0101527060198785,
+          "squared_reference_bound": 1.2460395106564283e-06
+        },
+        {
+          "ordinary_macro_k": 0.251771250221121,
+          "macro_omega": 0.010219202111377466,
+          "squared_reference_bound": 1.336805495323225e-06
+        },
+        {
+          "ordinary_macro_k": 0.2604589282813995,
+          "macro_omega": 0.010287583365009961,
+          "squared_reference_bound": 1.4307800501055983e-06
+        },
+        {
+          "ordinary_macro_k": 0.26914710560227123,
+          "macro_omega": 0.010357812788224367,
+          "squared_reference_bound": 1.5279654554710653e-06
+        },
+        {
+          "ordinary_macro_k": 0.2778357850711474,
+          "macro_omega": 0.01042985338359374,
+          "squared_reference_bound": 1.628364045892991e-06
+        },
+        {
+          "ordinary_macro_k": 0.2865249688093844,
+          "macro_omega": 0.010503668212679656,
+          "squared_reference_bound": 1.7319782088327044e-06
+        },
+        {
+          "ordinary_macro_k": 0.29521465820779963,
+          "macro_omega": 0.01057922045593895,
+          "squared_reference_bound": 1.838810383806421e-06
+        },
+        {
+          "ordinary_macro_k": 0.30390485396274614,
+          "macro_omega": 0.010656473468658762,
+          "squared_reference_bound": 1.948863061535748e-06
+        },
+        {
+          "ordinary_macro_k": 0.31259555611277173,
+          "macro_omega": 0.010735390832937577,
+          "squared_reference_bound": 2.0621387831835884e-06
+        },
+        {
+          "ordinary_macro_k": 0.32128676407553075,
+          "macro_omega": 0.010815936405753627,
+          "squared_reference_bound": 2.178640139672462e-06
+        },
+        {
+          "ordinary_macro_k": 0.3299784766842967,
+          "macro_omega": 0.010898074363182348,
+          "squared_reference_bound": 2.2983697710768526e-06
+        },
+        {
+          "ordinary_macro_k": 0.33867069222439905,
+          "macro_omega": 0.01098176924085381,
+          "squared_reference_bound": 2.421330366093232e-06
+        },
+        {
+          "ordinary_macro_k": 0.3473634084691459,
+          "macro_omega": 0.011066985970751909,
+          "squared_reference_bound": 2.5475246615811884e-06
+        },
+        {
+          "ordinary_macro_k": 0.35605662271520006,
+          "macro_omega": 0.011153689914475398,
+          "squared_reference_bound": 2.676955442173921e-06
+        },
+        {
+          "ordinary_macro_k": 0.36475033181675787,
+          "macro_omega": 0.011241846893086858,
+          "squared_reference_bound": 2.809625539946718e-06
+        },
+        {
+          "ordinary_macro_k": 0.3734445322194489,
+          "macro_omega": 0.011331423213700901,
+          "squared_reference_bound": 2.9455378341549264e-06
+        },
+        {
+          "ordinary_macro_k": 0.3821392199926416,
+          "macro_omega": 0.01142238569294803,
+          "squared_reference_bound": 3.0846952510195124e-06
+        },
+        {
+          "ordinary_macro_k": 0.39083439086114913,
+          "macro_omega": 0.011514701677478931,
+          "squared_reference_bound": 3.2271007635726285e-06
+        },
+        {
+          "ordinary_macro_k": 0.39953004023512567,
+          "macro_omega": 0.011608339061654795,
+          "squared_reference_bound": 3.372757391541266e-06
+        },
+        {
+          "ordinary_macro_k": 0.4082261632395217,
+          "macro_omega": 0.011703266302597857,
+          "squared_reference_bound": 3.5216682012880796e-06
+        },
+        {
+          "ordinary_macro_k": 0.41692275474174445,
+          "macro_omega": 0.011799452432747883,
+          "squared_reference_bound": 3.673836305784412e-06
+        },
+        {
+          "ordinary_macro_k": 0.42561980937813254,
+          "macro_omega": 0.011896867070089736,
+          "squared_reference_bound": 3.8292648646219606e-06
+        },
+        {
+          "ordinary_macro_k": 0.4343173215791637,
+          "macro_omega": 0.01199548042620774,
+          "squared_reference_bound": 3.987957084058619e-06
+        },
+        {
+          "ordinary_macro_k": 0.44301528559352155,
+          "macro_omega": 0.01209526331232165,
+          "squared_reference_bound": 4.149916217097662e-06
+        },
+        {
+          "ordinary_macro_k": 0.45171369551067186,
+          "macro_omega": 0.012196187143449482,
+          "squared_reference_bound": 4.315145563590725e-06
+        },
+        {
+          "ordinary_macro_k": 0.460412545282082,
+          "macro_omega": 0.012298223940843143,
+          "squared_reference_bound": 4.4836484703634004e-06
+        },
+        {
+          "ordinary_macro_k": 0.4691118287415333,
+          "macro_omega": 0.012401346332841331,
+          "squared_reference_bound": 4.655428331368987e-06
+        },
+        {
+          "ordinary_macro_k": 0.47781153962386796,
+          "macro_omega": 0.012505527554265716,
+          "squared_reference_bound": 4.830488587854749e-06
+        },
+        {
+          "ordinary_macro_k": 0.48651167158259884,
+          "macro_omega": 0.012610741444492838,
+          "squared_reference_bound": 5.008832728545574e-06
+        },
+        {
+          "ordinary_macro_k": 0.49521221820652345,
+          "macro_omega": 0.01271696244432491,
+          "squared_reference_bound": 5.190464289845101e-06
+        }
+      ]
+    }
+  ]
+}

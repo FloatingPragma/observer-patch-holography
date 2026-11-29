@@ -1,0 +1,125 @@
+{
+  "source_receipt_sha256": "e60c0213897e827c157302058ebcdecf7bb0986ffbbd032066e1bdc912cb1098",
+  "shots_per_source": 4194304,
+  "seed": 708402,
+  "source_discrimination": {
+    "squared_overlap": "41/50",
+    "equal_prior_optimum": "1/2 + 3 sqrt(2)/20",
+    "banks": {
+      "bypass": {
+        "port_counts": {
+          "radial": [
+            0,
+            2987208,
+            1207096
+          ],
+          "phase": [
+            0,
+            1208195,
+            2986109
+          ]
+        },
+        "correct_per_balanced_trial": 0.712074875831604,
+        "exact_probability": 0.7121320343559643,
+        "simultaneous_99_interval": [
+          0.7114772813823343,
+          0.7126724702808737
+        ]
+      },
+      "published_vacuum": {
+        "port_counts": {
+          "radial": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1887857,
+              1886789
+            ],
+            [
+              0,
+              209580,
+              210078
+            ]
+          ],
+          "phase": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1887500,
+              1887024
+            ],
+            [
+              0,
+              209872,
+              209908
+            ]
+          ]
+        },
+        "correct_per_balanced_trial": 0.5000077486038208,
+        "exact_probability": 0.5,
+        "simultaneous_99_interval": [
+          0.49941015415455114,
+          0.5006053430530905
+        ]
+      }
+    }
+  },
+  "phase_veto_at_wait_64": {
+    "conditional_far_probability": 0.0007343471736620427,
+    "arms": {
+      "radial": {
+        "herald_probability": 0.18,
+        "remote_per_start": 0.00013218249125916768,
+        "original_start_counts": [
+          3440188,
+          365,
+          35,
+          173,
+          753543
+        ],
+        "remote_interval_99": [
+          0.00012046701353778564,
+          0.00015422346723252013
+        ]
+      },
+      "phase": {
+        "herald_probability": 0,
+        "remote_per_start": 0.0,
+        "original_start_counts": [
+          4194304,
+          0,
+          0,
+          0,
+          0
+        ],
+        "remote_interval_99": [
+          0,
+          1.525150263446875e-06
+        ]
+      },
+      "shell": {
+        "herald_probability": 0.1,
+        "remote_per_start": 7.343471736620428e-05,
+        "original_start_counts": [
+          3774576,
+          172,
+          15,
+          95,
+          419446
+        ],
+        "remote_interval_99": [
+          5.608565728968336e-05,
+          7.985133444377713e-05
+        ]
+      }
+    }
+  }
+}

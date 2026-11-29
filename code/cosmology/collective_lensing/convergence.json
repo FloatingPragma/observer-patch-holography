@@ -1,0 +1,52 @@
+{
+  "sha256": {
+    "code/cosmology/collective_lensing/convergence.py": "faa861117b4f628f8aca53638d454d22d397652a0097fa1129d6d6d6ef712d66",
+    "code/cosmology/collective_lensing/measure.py": "cb3466ffa0d8a08ec547bdff19c09e87671f0ddead9d7f240c134c2e65ffeff3"
+  },
+  "coarse": [
+    256,
+    48
+  ],
+  "fine": [
+    512,
+    96
+  ],
+  "comparisons": {
+    "frozen": {
+      "max_relative_prediction_change": 3.0296706057738006e-07,
+      "max_profiled_distance_change": 7.691196969972225e-06,
+      "max_support_bound_change": 2.1355344870244153e-06,
+      "radius_change_mpc": 3.460155539869447e-08
+    },
+    "growth": {
+      "max_relative_prediction_change": 8.797317222111174e-06,
+      "max_profiled_distance_change": 0.00022961550303080003,
+      "max_support_bound_change": 6.668119362984726e-05,
+      "radius_change_mpc": 2.641754441867761e-07
+    }
+  },
+  "line_of_sight_refinement": {
+    "coarse": [
+      512,
+      96
+    ],
+    "fine": [
+      1024,
+      96
+    ],
+    "comparisons": {
+      "frozen": {
+        "max_relative_prediction_change": 9.282501984991282e-09,
+        "max_profiled_distance_change": 9.293578386859735e-07,
+        "max_support_bound_change": 6.449243983297492e-08,
+        "radius_change_mpc": 1.5325085200856847e-08
+      },
+      "growth": {
+        "max_relative_prediction_change": 2.6990507933707115e-07,
+        "max_profiled_distance_change": 2.7345663966116263e-05,
+        "max_support_bound_change": 1.9813417679870327e-06,
+        "radius_change_mpc": 2.987886205119139e-08
+      }
+    }
+  }
+}

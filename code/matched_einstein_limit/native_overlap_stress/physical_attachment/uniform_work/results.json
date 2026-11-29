@@ -1,0 +1,194 @@
+{
+  "scope": "Same80-cell source, sharp vacancy launch5, quarter-time global native action observables and frozen complete-output score.",
+  "finite_identity": "For common exchange/contact-diagonal/site/parked coefficients, the normalized source response lies in span{exchange,site,P_odd}. Conservation compresses total excitation action to scalar launch energy; every fully uniform total-action collar response is exactly0.",
+  "certificates": [
+    {
+      "integer_bits": 160,
+      "limb_bits": 30,
+      "limb_count": 8,
+      "degree": 64,
+      "twice_H_row_sum": 41,
+      "full_four_column_operator_error_upper": 5.151103988202466e-42,
+      "physical_reference_offset": "73/2",
+      "exchange_norm_upper": 6.5,
+      "site_norm_upper": 8
+    },
+    {
+      "integer_bits": 160,
+      "limb_bits": 30,
+      "limb_count": 8,
+      "degree": 64,
+      "twice_H_row_sum": 43,
+      "full_four_column_operator_error_upper": 3.032166921435496e-41,
+      "physical_reference_offset": "73/2",
+      "exchange_norm_upper": 7.0,
+      "site_norm_upper": 8
+    }
+  ],
+  "action_responses": {
+    "exchange": {
+      "ordinary_dephased": 0.00025995275877422936,
+      "collar_product": -6.474930099184696e-06
+    },
+    "site": {
+      "ordinary_dephased": 7.611273417776649e-05,
+      "collar_product": 1.5414386910003393e-06
+    },
+    "contact_diagonal": {
+      "ordinary_dephased": -0.0003360654929519959,
+      "collar_product": 4.933491408184357e-06
+    },
+    "all_contacts": {
+      "ordinary_dephased": -7.611273417776649e-05,
+      "collar_product": -1.5414386910003393e-06
+    }
+  },
+  "parked_ordinary_response": 0.29756316396213695,
+  "frozen_score_responses": {
+    "ordinary_dephased": 0.40813768972634684,
+    "collar_product": 0.03460504056304036
+  },
+  "complete_collar_entropy_interval": [
+    0.033888257191352245,
+    0.0353218256027909
+  ],
+  "ordinary_controls": [
+    "parity_energy",
+    "parity0_one_head_axis1",
+    "parity0_one_head_axis2",
+    "parity0_one_head_axis3",
+    "parity0_one_head_axis4",
+    "parity0_one_head_axis8",
+    "parity0_one_head_axis12",
+    "parity1_one_head_axis1",
+    "parity1_one_head_axis2",
+    "parity1_one_head_axis3",
+    "parity1_one_head_axis4",
+    "parity1_one_head_axis8",
+    "parity1_one_head_axis12"
+  ],
+  "ordinary_action_response_matrix": [
+    [
+      0.000896171372095635,
+      0.00027383094587135636,
+      1.0
+    ],
+    [
+      -2.302758921719989e-07,
+      4.2078920741301097e-07,
+      0.0
+    ],
+    [
+      -5.778534295572194e-07,
+      7.469392076930948e-08,
+      0.0
+    ],
+    [
+      0.0002504967250162054,
+      -4.384940963158581e-05,
+      0.0
+    ],
+    [
+      0.08410969241376505,
+      -0.05929206651167187,
+      0.0
+    ],
+    [
+      -0.045236841432444934,
+      0.021608644881205143,
+      0.0
+    ],
+    [
+      -0.0914803315227955,
+      0.004337493037868758,
+      0.0
+    ],
+    [
+      -2.2574838518292151e-07,
+      4.1736132129001556e-07,
+      0.0
+    ],
+    [
+      -5.77811066627568e-07,
+      7.422301100964028e-08,
+      0.0
+    ],
+    [
+      0.0002473798382310362,
+      -4.3091771190118416e-05,
+      0.0
+    ],
+    [
+      0.08459722817623018,
+      -0.06477304369994706,
+      0.0
+    ],
+    [
+      -0.044460743062043735,
+      0.021166036981840868,
+      0.0
+    ],
+    [
+      -0.11030377261416642,
+      0.008090571189589672,
+      0.0
+    ]
+  ],
+  "ordinary_score_response": [
+    1.3724797879481025,
+    -0.006687248998657124,
+    -0.0026258309454880117,
+    -0.01412960856831419,
+    -0.0034028111209523405,
+    0.0052277615187902825,
+    0.01288837186084879,
+    -0.006766183541714597,
+    -0.0022657512448573565,
+    -0.025302785956317964,
+    -0.01743148439188423,
+    0.0003982639825119993,
+    0.03515493693887617
+  ],
+  "calibration_indices": [
+    0,
+    10,
+    12
+  ],
+  "calibration_weights": [
+    -0.3306458102812972,
+    -0.16272563498518744,
+    1.3728206625721253
+  ],
+  "ordinary_held_residuals": [
+    2.220446049250313e-16,
+    -0.0066872566652251084,
+    -0.002626009855687765,
+    -0.01405391829872442,
+    0.014759367107011905,
+    -0.006213330111743503,
+    -0.016653395171476598,
+    -0.006766190269086311,
+    -0.002265930217679074,
+    -0.025228002985088354,
+    3.469446951953614e-18,
+    -0.010858237624955998,
+    0.0
+  ],
+  "largest_ordinary_residual": 0.025228002985088354,
+  "held_collar_prediction": 1.8900769193759176e-06,
+  "score_effect_operator_errors": [
+    2.4403200083640703e-06,
+    2.4626651243560264e-06
+  ],
+  "source_hashes": {
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/experiment.py": "515144447d4db11cb61c254cc3d85ca61547a4ca0852a6a6003b0a79227dd3fa",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/DESIGN.md": "2f7378b815a2c9d7b1e794055791cca7d160d8cf2e35d258e391859175cb4d87",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/modular_score/results.json": "05e7ac3715105744b7069fba527850e72bb79c3a5109f467865e8cdde12535a1",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/generate.py": "e6a181e3edf7ced0a0cb9654d10bf772706de52d1495e8a0177609ae47a4db07",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/regional_records.py": "0120feb2ec3ea5d33b20bcacd25cb50f560c5b521af4b799340e349b7d8d9c31",
+    "code/matched_einstein_limit/source_implication/full_algebra/native_precision.py": "bc997254cfc089bcb117dbff66727d3e65567b1674091d30c6889d6457343222",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/score_effects.json": "4b6b0bb89e2df0d8cf6c9286daba8f3d272a3d138e6d56c9471d3d9708601134",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/strain_work/experiment.py": "6208edee81b569d55961ff99372449be0118c4dd046c74afc223d7568a3b3fcf",
+    "code/matched_einstein_limit/source_implication/directional_stress/bridge.py": "01cc15d82b11c688420507daf96c20809d980d2d90acadca2020eac6262e7d84"
+  }
+}

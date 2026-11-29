@@ -1,0 +1,514 @@
+{
+  "schema": "oph.native-selected-transport.v1",
+  "rule": "Geometric forward wait; inverse return-channel calibration; finite complete timeout outcome.",
+  "added_selection": "Minimum Hilbert\u2013Schmidt norm using the tracial inner product; no normalized-state or nontracial maximum-entropy selection is established.",
+  "baseline_operator": "Original parked full-head or collar logarithm, fixed separately. No evolved-reference substitution.",
+  "records": {
+    "full": {
+      "-1": [
+        {
+          "power": 4,
+          "success_probability": 0.0625,
+          "nominal_parked_compression_residual": 1.862182110470881e-15,
+          "native_parked_compression_error_upper": 3.605888904256316e-07,
+          "analyzer_HS_norms": [
+            3.9204309057180637,
+            6.881372757294247
+          ],
+          "analyzer_minimum_eigenvalues": [
+            1.3383154799604149,
+            2.7927438662428505
+          ],
+          "initial_current_slope": {
+            "ordinary": 7.205321190712627e-06,
+            "pairing": 1.2427851680810012e-05,
+            "reference": -0.00020994498539853251
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -1.5317184538195915e-05,
+              2.972782691962117e-05
+            ],
+            "pairing": [
+              5.735971563549946e-06,
+              1.9119731798070076e-05
+            ],
+            "reference": [
+              -0.00021000674943702838,
+              -0.00020988322136003665
+            ]
+          },
+          "held_per_ordinary_ratio": 1.7248157787648688,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 5.551617242831049e-07,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        },
+        {
+          "power": 12,
+          "success_probability": 0.000244140625,
+          "nominal_parked_compression_residual": 1.8273770211214493e-15,
+          "native_parked_compression_error_upper": 1.7267555218197888e-06,
+          "analyzer_HS_norms": [
+            17.911856822901196,
+            31.21240473742005
+          ],
+          "analyzer_minimum_eigenvalues": [
+            5.64018348731821,
+            12.1117556215322
+          ],
+          "initial_current_slope": {
+            "ordinary": -0.014072154912283759,
+            "pairing": -0.004172360976864895,
+            "reference": -0.0013588840679785907
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -0.014178116096035673,
+              -0.013966193728531844
+            ],
+            "pairing": [
+              -0.004203844132029307,
+              -0.004140877821700484
+            ],
+            "reference": [
+              -0.001359174656129904,
+              -0.0013585934798272775
+            ]
+          },
+          "held_per_ordinary_ratio": 0.2964976581676762,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 0.00023293128945227315,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        },
+        {
+          "power": 20,
+          "success_probability": 9.5367431640625e-07,
+          "nominal_parked_compression_residual": 6.185090080631961e-16,
+          "native_parked_compression_error_upper": 2.894294200451547e-05,
+          "analyzer_HS_norms": [
+            21.408454238457836,
+            36.02745704487911
+          ],
+          "analyzer_minimum_eigenvalues": [
+            5.135154148299007,
+            11.612856131893421
+          ],
+          "initial_current_slope": {
+            "ordinary": -0.006156214747276932,
+            "pairing": -0.0016795699566898876,
+            "reference": -0.001349701211075408
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -0.007919336232549638,
+              -0.004393093262004225
+            ],
+            "pairing": [
+              -0.002203428078799337,
+              -0.0011557118345804382
+            ],
+            "reference": [
+              -0.0013545361459887002,
+              -0.0013448662761621159
+            ]
+          },
+          "held_per_ordinary_ratio": 0.27282510855112857,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 0.00011145188677821079,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        }
+      ],
+      "1": [
+        {
+          "power": 4,
+          "success_probability": 0.0625,
+          "nominal_parked_compression_residual": 5.208953205330395e-16,
+          "native_parked_compression_error_upper": 3.5720815340053343e-07,
+          "analyzer_HS_norms": [
+            3.8844426214061296,
+            6.816849669930668
+          ],
+          "analyzer_minimum_eigenvalues": [
+            1.3280989344082301,
+            2.755782232466307
+          ],
+          "initial_current_slope": {
+            "ordinary": -5.401884514981755e-05,
+            "pairing": -2.5675399426766714e-05,
+            "reference": -0.00015286528880903248
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -7.548946957452082e-05,
+              -3.254822072511428e-05
+            ],
+            "pairing": [
+              -3.205474489659306e-05,
+              -1.9296053956940366e-05
+            ],
+            "reference": [
+              -0.00015292416866898365,
+              -0.00015280640894908132
+            ]
+          },
+          "held_per_ordinary_ratio": 0.4753044859725853,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 2.611784507008659e-07,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        },
+        {
+          "power": 12,
+          "success_probability": 0.000244140625,
+          "nominal_parked_compression_residual": 6.600133114937644e-16,
+          "native_parked_compression_error_upper": 1.6240969524751736e-06,
+          "analyzer_HS_norms": [
+            16.74663444969654,
+            29.352218920390026
+          ],
+          "analyzer_minimum_eigenvalues": [
+            5.653194545574551,
+            11.785364900919886
+          ],
+          "initial_current_slope": {
+            "ordinary": -0.0020683647966671884,
+            "pairing": -0.0006222252818092236,
+            "reference": -0.00014041606908844314
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -0.0021656601480742367,
+              -0.00197106944526014
+            ],
+            "pairing": [
+              -0.0006511336473244698,
+              -0.0005933169162939775
+            ],
+            "reference": [
+              -0.00014068288533914018,
+              -0.0001401492528377461
+            ]
+          },
+          "held_per_ordinary_ratio": 0.3008295648871185,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 3.364972395855225e-05,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        },
+        {
+          "power": 20,
+          "success_probability": 9.5367431640625e-07,
+          "nominal_parked_compression_residual": 9.42698130572635e-16,
+          "native_parked_compression_error_upper": 2.6389833629726278e-05,
+          "analyzer_HS_norms": [
+            19.798114559212102,
+            32.759927968720646
+          ],
+          "analyzer_minimum_eigenvalues": [
+            5.600493936769728,
+            11.869418783694465
+          ],
+          "initial_current_slope": {
+            "ordinary": -0.025360360447519992,
+            "pairing": -0.007507798249361964,
+            "reference": -5.30960542213568e-05
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -0.026977883226279625,
+              -0.02374283766876036
+            ],
+            "pairing": [
+              -0.007988396142542332,
+              -0.0070272003561815954
+            ],
+            "reference": [
+              -5.7532425099237425e-05,
+              -4.865968334347618e-05
+            ]
+          },
+          "held_per_ordinary_ratio": 0.2960446191172396,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 0.00042053379207543666,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        }
+      ]
+    },
+    "collar": {
+      "-1": [
+        {
+          "power": 4,
+          "success_probability": 0.0625,
+          "nominal_parked_compression_residual": 2.4904390790152536e-16,
+          "native_parked_compression_error_upper": 6.113231486164798e-08,
+          "analyzer_HS_norms": [
+            1.111275820989104,
+            1.166631190554538
+          ],
+          "analyzer_minimum_eigenvalues": [
+            -0.41216151912107163,
+            -0.439728242009644
+          ],
+          "initial_current_slope": {
+            "ordinary": -4.458586944912333e-05,
+            "pairing": -4.044211143817912e-05,
+            "reference": 2.8034136103002142e-05
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -5.0164058252592836e-05,
+              -3.900768064565382e-05
+            ],
+            "pairing": [
+              -4.209950205568234e-05,
+              -3.878472082067591e-05
+            ],
+            "reference": [
+              2.801879852385102e-05,
+              2.8049473682153264e-05
+            ]
+          },
+          "held_per_ordinary_ratio": 0.907061181891437,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": -1.0459495142504637e-06,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        },
+        {
+          "power": 12,
+          "success_probability": 0.000244140625,
+          "nominal_parked_compression_residual": 7.674476461491906e-17,
+          "native_parked_compression_error_upper": 3.3595153759536496e-07,
+          "analyzer_HS_norms": [
+            5.750440381517273,
+            6.072576713833705
+          ],
+          "analyzer_minimum_eigenvalues": [
+            -2.246257593974839,
+            -2.377560342456769
+          ],
+          "initial_current_slope": {
+            "ordinary": -0.003939339808404169,
+            "pairing": -0.0012630019218979383,
+            "reference": 2.4112884455965683e-05
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -0.003969161150913447,
+              -0.003909518465894891
+            ],
+            "pairing": [
+              -0.0012718624346311717,
+              -0.001254141409164705
+            ],
+            "reference": [
+              2.4030891862469986e-05,
+              2.419487704946138e-05
+            ]
+          },
+          "held_per_ordinary_ratio": 0.32061258569353573,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 5.898106729883146e-05,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        },
+        {
+          "power": 20,
+          "success_probability": 9.5367431640625e-07,
+          "nominal_parked_compression_residual": 4.527645761082331e-16,
+          "native_parked_compression_error_upper": 6.074104440371689e-06,
+          "analyzer_HS_norms": [
+            7.254340771477078,
+            7.560894699848551
+          ],
+          "analyzer_minimum_eigenvalues": [
+            -2.7613121058130754,
+            -2.9301864689162724
+          ],
+          "initial_current_slope": {
+            "ordinary": -0.013412108429192939,
+            "pairing": -0.004011529625992923,
+            "reference": -5.584793453885199e-05
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -0.01393789026812666,
+              -0.012886326590259218
+            ],
+            "pairing": [
+              -0.004167749841480335,
+              -0.003855309410505511
+            ],
+            "reference": [
+              -5.729334809718095e-05,
+              -5.440252098052302e-05
+            ]
+          },
+          "held_per_ordinary_ratio": 0.29909761371011473,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 0.00021972059680322025,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        }
+      ],
+      "1": [
+        {
+          "power": 4,
+          "success_probability": 0.0625,
+          "nominal_parked_compression_residual": 2.3307720581702703e-16,
+          "native_parked_compression_error_upper": 6.05959127416215e-08,
+          "analyzer_HS_norms": [
+            1.1012092114464396,
+            1.1563936121082978
+          ],
+          "analyzer_minimum_eigenvalues": [
+            -0.4073694581677927,
+            -0.43728961998651245
+          ],
+          "initial_current_slope": {
+            "ordinary": -1.709925126821372e-05,
+            "pairing": -2.4910130084397603e-05,
+            "reference": 9.420070070760005e-06
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -2.2418787392776886e-05,
+              -1.1779715143650556e-05
+            ],
+            "pairing": [
+              -2.6490669857928836e-05,
+              -2.332959031086637e-05
+            ],
+            "reference": [
+              9.405443623144986e-06,
+              9.434696518375025e-06
+            ]
+          },
+          "held_per_ordinary_ratio": 1.4567965400159797,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": -1.0171461799483507e-06,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        },
+        {
+          "power": 12,
+          "success_probability": 0.000244140625,
+          "nominal_parked_compression_residual": 9.477792379748574e-17,
+          "native_parked_compression_error_upper": 2.826971536953705e-07,
+          "analyzer_HS_norms": [
+            4.855895380544653,
+            5.109170811127843
+          ],
+          "analyzer_minimum_eigenvalues": [
+            -1.8136665994474512,
+            -1.949786565047409
+          ],
+          "initial_current_slope": {
+            "ordinary": -0.0015201013966197414,
+            "pairing": -0.0004685504251157769,
+            "reference": 7.44859384464419e-06
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -0.0015447719516411712,
+              -0.0014954308415983117
+            ],
+            "pairing": [
+              -0.0004758805366894204,
+              -0.0004612203135421334
+            ],
+            "reference": [
+              7.3807615813366575e-06,
+              7.5164261079517225e-06
+            ]
+          },
+          "held_per_ordinary_ratio": 0.3082362967086902,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 2.399232884874762e-05,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        },
+        {
+          "power": 20,
+          "success_probability": 9.5367431640625e-07,
+          "nominal_parked_compression_residual": 2.723400896983869e-16,
+          "native_parked_compression_error_upper": 4.994069547994588e-06,
+          "analyzer_HS_norms": [
+            6.179363799877833,
+            6.199560063755635
+          ],
+          "analyzer_minimum_eigenvalues": [
+            -2.2564680240112898,
+            -2.3241948661005076
+          ],
+          "initial_current_slope": {
+            "ordinary": -0.03124310592681489,
+            "pairing": -0.009286829208480727,
+            "reference": 1.3842104118738688e-05
+          },
+          "frozen_operator_error_intervals": {
+            "ordinary": [
+              -0.03168652603257212,
+              -0.030799685821057663
+            ],
+            "pairing": [
+              -0.009418578124673494,
+              -0.00915508029228796
+            ],
+            "reference": [
+              1.262283871514065e-05,
+              1.5061369522336726e-05
+            ]
+          },
+          "held_per_ordinary_ratio": 0.2972441097960801,
+          "reciprocal_ruler_ratio_enclosure": [
+            0.5413388426841946,
+            0.5569545566693137
+          ],
+          "current_ruler_cross_residual_nominal": 0.0005156275118936673,
+          "source_scope": "Frozen calibrated reference and source tangents; these are not evolved-reference entropy readings."
+        }
+      ]
+    }
+  },
+  "no_wait_control": {
+    "success_probability": 1,
+    "crossing_block_zero": true,
+    "initial_current_slope": 0,
+    "meaning": "Turning off the waiting service changes transport while preserving parked compression."
+  },
+  "Einstein_scope": "No proper-ball kernel, responsive proper area, common shrinking-family bound or physical Newton constant is established by this optional transport test.",
+  "source_hashes": {
+    "code/matched_einstein_limit/native_common_geometry/metric_test/measure.py": "59b18fcad73192d1d5e5355c8540498834676574fb213b8012b06ada2a983ade",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/generate.py": "e6a181e3edf7ced0a0cb9654d10bf772706de52d1495e8a0177609ae47a4db07",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/calibration.json": "a09c1d712101ca0c03f70fedafc87b00566ce4c06ccd872e1a5930651d57b55b",
+    "code/matched_einstein_limit/native_overlap_stress/measure.py": "1cc91e5fca0874b70bb3ddec0ad75a589b6cd823eff44adeb44d8d5cef90e4d6",
+    "code/matched_einstein_limit/source_implication/common_front/certificate.json": "a0f1fe6a9dedba4539d05451ab7191d714a1f69454ff743521e484abf789ccbe"
+  }
+}

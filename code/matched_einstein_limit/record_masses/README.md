@@ -34,6 +34,8 @@ Within the occupied guide sector a change of contrast from eight to four adds a 
 
 ## Active mass without input radius labels
 
+On a separate 960-position material, an ordinary stock can mimic the zero-addition release of eight repaired overlap chains. Two known ordinary additions measure the repaired share, and independent source readings forecast the held release on a 121-contact circuit. This gives an operational way to distinguish a repaired population from the stock that mimics its initial ruler. Its active gravitational mass still requires the source-to-geometry identification. [Measured population, finite identities and unrestricted control](relay_population/README.md)
+
 The spherical published-records comparison supplies pressureless source matter, a radial flow law and a common relativistic clock and ray action. Each stationary mirror records the arrival spacing of two pulses from the inner emitter, which also records a round-trip proper duration \(D_j\). Let \(y_j\) be the squared ratio of received to emitted spacings. With \(x=1-2\mu/R_0\), propagation in the stipulated exterior gives
 \[
  R_j=\frac{2\mu}{1-xy_j},\qquad
@@ -51,6 +53,8 @@ The emitter has \(y_0=1\). Distinct positive lapse gradients give \(1<y_1<y_2\).
 The two probe preparations carry different declared inertias, one and three. Both give the listed acceleration ratios from held area-radius displacements and the probe's own short-time readings. A common source coupling predicts a ratio of one. The independent active mass unit supplied by the ordinary posting gives \(G\simeq0.25\) and a held active mass \(0.57575758\) in that convention. With a flat source the clock gradient vanishes and this radius-free inverse has no resolved positive mass scale at finite precision.
 
 The separate regional read in this comparison uses an exact four-word census with a faithful blank reference. One endpoint alone is always fair and gives zero modular excess. Reading both ends yields the values in the table. Calibrating the single-pair score on the ordinary case predicts a held \(\mu=0.1439393940\); the light-insensitive control returns the same score and a different clock field. This particular sign law encodes the mass count as a constitutive input. It tests what observers can infer when that law is supplied. [Source laws and independent material readings](../../../model/candidate_laws/interval_echo_published_records/spherical_dust/README.md)
+
+The absolute ordinary mass unit cancels from the comparison of active source weights. Write μ₀ for an ordinary-only mass length at post rate t₀, and μ for a held length with post rate t and positive coincidence rate c. If both stocks enter an additive active source, the ratio of their per-post masses is (t₀ μ/μ₀ − t)/c. Across eight spherical preparations, the two separate inversions recover unit relative weight within 3.64 × 10⁻¹² (clock) and 5.69 × 10⁻⁹ (free release). When only light is blind to coincidences its inferred relative weight is within 5.76 × 10⁻¹² of zero. This is an active-mass measurement in the source’s ordinary units. The prepared guide separately measures its reference energy and longitudinal inertia. [Ordinary and held clock and trajectory records](../../../model/candidate_laws/interval_echo_published_records/spherical_dust/reference_comparison.json)
 
 ## Entropy stationarity at fixed proper volume
 

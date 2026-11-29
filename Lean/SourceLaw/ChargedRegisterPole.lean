@@ -152,6 +152,40 @@ theorem passive_ratio_ceiling {light heavy : ℝ} (gap : 1/3 ≤ light)
 #print axioms passive_transport_gap
 #print axioms passive_ratio_ceiling
 
+/-- The mean of the two signed storage shifts measures the local square-contrast
+coefficient for any common reference. On a degree-five compact exchange line,
+that calibration predicts the vacancy's transfer to a degree-six storage port. -/
+theorem compact_repair_from_storage (k ref exchange minus plus : ℝ)
+    (hm : minus = k*((0-ref)^2-(1-ref)^2))
+    (hp : plus = k*((2-ref)^2-(1-ref)^2)) :
+    (minus+plus)/2 = k ∧
+    exchange + 5*((minus+plus)/2) + minus =
+      exchange + (4+2*ref)*k := by
+  rw [hm,hp]
+  constructor <;> ring
+
+assert_no_sorry compact_repair_from_storage
+#print axioms compact_repair_from_storage
+
+/-- On a cycle with two active neighbours, a winding with successive
+amplitudes multiplied by z has this frequency relative to an isolated port.
+The seam mismatch contributes the same energy at every momentum. -/
+theorem guided_winding_energy (k z a : ℂ) :
+    2*k*a + (2*a - z⁻¹*a - z*a)/2 =
+      (2*k + 1 - (z + z⁻¹)/2)*a := by ring
+
+/-- The finite recoil ratio on the mobile band is unity in lattice units
+at every nonzero lattice momentum, for every mismatch coefficient. -/
+theorem guided_recoil_mass (k p : ℝ) (hp : p ≠ 0) :
+    p^2 / (2 * ((2*k + p^2/2) - 2*k)) = 1 := by
+  rw [show 2 * ((2*k + p^2/2) - 2*k) = p^2 by ring]
+  exact div_self (pow_ne_zero 2 hp)
+
+assert_no_sorry guided_winding_energy
+assert_no_sorry guided_recoil_mass
+#print axioms guided_winding_energy
+#print axioms guided_recoil_mass
+
 #print axioms recoil_order
 #print axioms insertion_ceiling
 #print axioms conjugate_detuning_variance

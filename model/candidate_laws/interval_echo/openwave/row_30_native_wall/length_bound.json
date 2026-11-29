@@ -1,0 +1,298 @@
+{
+  "inputs": {
+    "certificate": "Ungated released electric neutral wall, second-order bulk reference",
+    "regime": "Local development comparison, no new prospective selection",
+    "prefix_dimers": [
+      18,
+      20
+    ],
+    "route": "First ports of the native 320-owner inherited electric response route",
+    "degree_repeat": [
+      6,
+      6,
+      5,
+      5
+    ],
+    "ordinary_stock": "Half occupied by load 2 and half by load 0",
+    "interior_contact": "Every native blank contact free; reference load zero",
+    "wave_parked_boundary_loads": [
+      2,
+      2
+    ],
+    "host_parked_boundary_loads": [
+      2,
+      0
+    ],
+    "wave_retained_maximum_equal_bonds": 5,
+    "host_retained_maximum_equal_bonds": 4,
+    "contrast": 8,
+    "isolated_unlike_contact_cost": "65/2",
+    "exchange_magnitude": "1/2",
+    "degree_five_private_load_cost_increment": "32",
+    "frequency_units": "Matched host minus wall eigenfrequency per native exchange exposure",
+    "wave_number_units": "Radians per one-wall displacement (two ports)",
+    "maximum_resolved_wave_number": "1/2",
+    "virtual_exchange_weights_for_costs_33_65_97": [
+      "1/132",
+      "1/260",
+      "1/388"
+    ],
+    "bulk_rest_frequency": "4159/132",
+    "bulk_frequency_curvature": "67/130",
+    "bulk_squared_frequency_slope": "278653/8580",
+    "dyadic_denominators": {
+      "vector": 67108864,
+      "energy": 16777216,
+      "square_root": 1099511627776
+    },
+    "source_sha256": {
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound.py": "abffa8bb80f1f92b0be3395919859a838d2a265ec62637dfd4bb3e7780805c16",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound_bulk.py": "4f3695c42401e53c97c2f15a8bdc804b2868afa5a35351f4293b8c311a298763",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/long_wave_operator.py": "e3741f12ed45cb976bd58048a374c286e464c5ca848bc2e433051cc77f248d3e",
+      "model/candidate_laws/interval_echo/openwave/row_30_native_wall/measure.py": "0fa5fc63369697649238fb0f20eaf99a4f79acd4c41bfb899237e4f150d5ea60",
+      "model/candidate_laws/interval_echo/openwave/row_20_electric/experiment.py": "97f1fac5f4a73c93f3573536d10e09046f4f78e92dcc198b166cdec3b48ec3bd",
+      "model/candidate_laws/contrast_memory_spherical_v1/law.py": "218a99ebc1e921065a818b77f00608818fdacf80782406466787b2891b1d017f",
+      "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+    }
+  },
+  "arithmetic": "Integer dyadic enclosure and rational interval arithmetic",
+  "creation_environment": {
+    "python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1"
+  },
+  "runs": [
+    {
+      "physical_structure": {
+        "dimers": 18,
+        "ports_with_parked_endpoints": [
+          0,
+          1,
+          38,
+          39,
+          42,
+          44,
+          22,
+          12,
+          17,
+          13,
+          146,
+          147,
+          150,
+          152,
+          82,
+          72,
+          77,
+          73,
+          86,
+          87,
+          90,
+          92,
+          58,
+          48,
+          53,
+          49,
+          1202,
+          1204,
+          1205,
+          1200,
+          1238,
+          1239,
+          1244,
+          1237,
+          1222,
+          1212,
+          1217,
+          1213
+        ],
+        "isolated_wave_lines": 19,
+        "retained_words_host": 23734,
+        "retained_words_wave": 134710,
+        "crossing_words_host": 419433,
+        "crossing_words_wave": 1922199,
+        "wave_diagonal_reference": "1458",
+        "host_diagonal_reference": "2981/2"
+      },
+      "low_lines": [
+        {
+          "wave_number": [
+            "0.15707703",
+            "0.15710093"
+          ],
+          "frequency": [
+            "31.52032901",
+            "31.52033598"
+          ],
+          "boundary_correction": [
+            "0.00006378",
+            "0.00006707"
+          ],
+          "beyond_second_order": [
+            "0.00012822",
+            "0.00013675"
+          ],
+          "vector_error_upper": "0.00060781",
+          "frequency_squared_error_upper": "0.00639447"
+        },
+        {
+          "wave_number": [
+            "0.31416740",
+            "0.31418656"
+          ],
+          "frequency": [
+            "31.55788875",
+            "31.55789572"
+          ],
+          "boundary_correction": [
+            "0.00025158",
+            "0.00025798"
+          ],
+          "beyond_second_order": [
+            "0.00014873",
+            "0.00015733"
+          ],
+          "vector_error_upper": "0.00060864",
+          "frequency_squared_error_upper": "0.03562731"
+        },
+        {
+          "wave_number": [
+            "0.47125517",
+            "0.47127098"
+          ],
+          "frequency": [
+            "31.61937988",
+            "31.61938686"
+          ],
+          "boundary_correction": [
+            "0.00054400",
+            "0.00055257"
+          ],
+          "beyond_second_order": [
+            "0.00017605",
+            "0.00018445"
+          ],
+          "vector_error_upper": "0.00055975",
+          "frequency_squared_error_upper": "0.16926493"
+        }
+      ]
+    },
+    {
+      "physical_structure": {
+        "dimers": 20,
+        "ports_with_parked_endpoints": [
+          0,
+          1,
+          38,
+          39,
+          42,
+          44,
+          22,
+          12,
+          17,
+          13,
+          146,
+          147,
+          150,
+          152,
+          82,
+          72,
+          77,
+          73,
+          86,
+          87,
+          90,
+          92,
+          58,
+          48,
+          53,
+          49,
+          1202,
+          1204,
+          1205,
+          1200,
+          1238,
+          1239,
+          1244,
+          1237,
+          1222,
+          1212,
+          1217,
+          1213,
+          1310,
+          1311,
+          1314,
+          1316
+        ],
+        "isolated_wave_lines": 21,
+        "retained_words_host": 36501,
+        "retained_words_wave": 231441,
+        "crossing_words_host": 770382,
+        "crossing_words_wave": 4025478,
+        "wave_diagonal_reference": "1620",
+        "host_diagonal_reference": "3305/2"
+      },
+      "low_lines": [
+        {
+          "wave_number": [
+            "0.14278899",
+            "0.14282608"
+          ],
+          "frequency": [
+            "31.51814418",
+            "31.51815430"
+          ],
+          "boundary_correction": [
+            "0.00004736",
+            "0.00005120"
+          ],
+          "beyond_second_order": [
+            "0.00012498",
+            "0.00013788"
+          ],
+          "vector_error_upper": "0.00081262",
+          "frequency_squared_error_upper": "0.00693083"
+        },
+        {
+          "wave_number": [
+            "0.28560048",
+            "0.28562827"
+          ],
+          "frequency": [
+            "31.54925977",
+            "31.54926989"
+          ],
+          "boundary_correction": [
+            "0.00018903",
+            "0.00019649"
+          ],
+          "beyond_second_order": [
+            "0.00014279",
+            "0.00015576"
+          ],
+          "vector_error_upper": "0.00081357",
+          "frequency_squared_error_upper": "0.02301324"
+        },
+        {
+          "wave_number": [
+            "0.42840925",
+            "0.42843056"
+          ],
+          "frequency": [
+            "31.60035865",
+            "31.60036878"
+          ],
+          "boundary_correction": [
+            "0.00041314",
+            "0.00042287"
+          ],
+          "beyond_second_order": [
+            "0.00016785",
+            "0.00018031"
+          ],
+          "vector_error_upper": "0.00072658",
+          "frequency_squared_error_upper": "0.11546609"
+        }
+      ]
+    }
+  ]
+}

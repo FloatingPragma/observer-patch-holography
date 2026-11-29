@@ -1,0 +1,220 @@
+\section{Clock-pair refinement on the spherical material}
+\label{app:clock-pair-refinement}
+
+This appendix supplies the analytic regional estimates used in
+Theorem~\ref{thm:spherical-record-realization}. Fix a finite spacetime
+window in the regular homogeneous interior, with a buffer around the
+surveyed apertures. The optical metric, pressureless source action and
+clock rule are those of Section~\ref{sec:worked-gravity}. Constants in
+the estimates are uniform on a compact set of events and a bounded
+boost range. Write $R$ for the small proper-ball radius.
+
+\subsection{A finite normalized source at every cutoff}
+
+Use permanent separation bands $(D/2,D]$ with $D=D_0 2^{-j}$.
+In one band assign a spatial grid of mesh $h_D\le D^2$, positive
+separation weights $q_d$ with mesh at most $D^2$, and positive normalized
+angular weights $q_n$ on a partition of angular diameter at most $D$.
+Each service has a distinct address $(D,x,d,n)$ and endpoints $x,x+dn$.
+For independently counted comoving density $\rho_0$, its entropy exposure is
+\[
+ w=\frac{8\pi\rho_0}{15}\,h_D^3q_dq_n.
+\]
+A rational rounding with error $O(h_D^3q_dq_nD)$ is sufficient. The
+clock grid, scales, tickets and program of an enrolled service are fixed.
+For the implemented band $h_D=D^2/8$, the separation spacing is $D^2/8$,
+and the cosine and azimuth grids have $O(D^{-2})$ bins. Even at a pole
+the angular diameter is $O(D)$; an individual angular weight is $O(D^4)$.
+Thus a service has $w=O(D^8)$.
+
+Here is a finite clock law realizing the required correlation.
+A fine integer clock has a uniformly chosen block subphase. A fair sign
+table is constant within each block and independent between blocks.
+One half of the pair law uses a shared constant sign. One quarter uses
+independent fine-tick signs. The remaining quarter uses block tables.
+A finite class with offset $m$ shares a table with that shift between
+endpoints, with a sign chosen opposite to the sign of $w$; the remaining
+weight uses independent block tables. Each endpoint's own table history
+has the same law in the shared and independent classes.
+
+Let $b$ be the lag mesh, $S$ the block size in fine ticks and $a_i$ the
+local clock scale, bounded by $a_{\max}$. The offset class has probability
+\[
+ p_m=\frac{|w|a_{\max}}{\kappa}F(mb),\qquad
+ F(z)=\frac1{1-z^2},\qquad \kappa=\tfrac12\log3,
+\]
+up to independently specified dyadic rounding. Independent local sign gates have means
+$\sqrt{a_i/a_{\max}}$ and multiply the selected table sign. The finite
+ticket implementation rounds these gate means down. Choose $B_D\asymp D^{-1}$ lag
+bins with largest allowed offset $B_D-1$ and $b\asymp B_D^{-1}$.
+There are at most $2B_D$ offset classes and $F(mb)\le B_D$ on this grid.
+Their total allocation is $O(B_D^2w)=O(D^6)$, so a fine enough band fits
+inside the available quarter. The finitely many coarser grids are chosen
+to pass the same explicit capacity bound. All class weights are
+nonnegative and sum to one.
+
+On a compact lag interval $|z|\le v_*<1$, the difference of block
+indices selects at most two successive offsets. If its fine-tick lag
+is $Sq+s$, $0\le s<S$, their probabilities are $1-s/S$ and $s/S$.
+Consequently the lag interpolation error is bounded by a constant
+times $b(1+1/S)$. Taking ticket precision with inverse
+$O(|w|b^2)$ controls the class and gate rounding. For
+$z=(\eta_B-\eta_A)/d$ the correlation therefore satisfies
+\[
+ c-c_0=-\frac{w\sqrt{a_Aa_B}}{\kappa(1-z^2)}+O(|w|D),
+ \qquad c_0=\tfrac12.
+\]
+An independent conformal stamp error $e$ contributes $O(|w|e/d)$.
+The fine-tick independent class gives positive support to every finite
+endpoint history. On a fixed configured clock program, the sourced and reference rails
+have the same endpoint-history law, including repeated queries and scale
+settings: each endpoint sees the same mixture of constant, fine-tick and
+block signs with the same local gates. Disabling shared lag changes only
+joint comparisons. Comparing separately configured programs requires
+matching their gate precision as well.
+
+Preassign the finitely many sign and gate entries required in a finite
+clock window. Drawing an unused entry on demand gives the same law.
+Refinement appends new independent bands while retaining all enrolled
+entries and programs. Projection deletes the added services. The full
+law of every old physical query, including adaptive queries, is preserved.
+This is a projective construction of the specified source, blank and
+admitted stocks.
+
+\subsection{One regional observable and compatible restrictions}
+
+A service has the two-sign law
+\[
+ P_c(a,b)=\frac{1+cab}{4},\qquad a,b\in\{-1,1\}.
+\]
+Each sign alone is fair. Condition on the prepared stock, clock settings
+and geometric mask, independently of the sign tape. To compare masks,
+keep a two-slot public register per service. Copy the physically observed
+coordinates and draw any missing coordinate from the conditional blank
+law $P_{c_0}$. An empty service draws the blank pair. A singleton retains
+its physical sign. A complete service retains both physical signs.
+With $N$ services, independence gives the exact identities
+\[
+ \begin{aligned}
+ S_{\rm pub}&=NH(P_{c_0})+
+     \sum_{\rm complete}\{H(P_c)-H(P_{c_0})\},\\
+ D_{\rm pub}&=\sum_{\rm complete}D(P_c\Vert P_{c_0}).
+ \end{aligned}
+\]
+The blank entropy is independent of the mask. On nested observed sets,
+discard the extra coordinates and complete from $P_{c_0}$ again.
+Restricting in two stages gives the direct restriction, because the
+retained physical coordinates are identical and the final conditional
+blank draw depends only on them. Deleting new services commutes with
+this operation. Shared physical tape entries agree across observers.
+Completed partners are explicitly apparatus outputs with this stochastic
+restriction law. A physical partner in a larger aperture carries its
+actual correlation $c$, whereas the completed partner has correlation
+$c_0$. These have distinct meanings in the instrument.
+
+For $\delta=c-c_0$, direct evaluation gives
+\[
+ H(P_c)-H(P_{c_0})=-\kappa\delta-D(P_c\Vert P_{c_0}),\qquad
+ 0\le D(P_c\Vert P_{c_0})\le\frac{\delta^2}{1-c_0^2}.
+\]
+The bound follows by summing $(P_c-P_{c_0})^2/P_{c_0}$ and using
+relative entropy bounded by the chi-squared divergence. Every service
+contributes its unconditional weight.
+
+The same register permits an operational modular-phase measurement.
+The blank weights are $3/8,1/8,1/8,3/8$, so $K_0=-\log P_{c_0}$ has
+parity gap $g=\log3$. At the calibrated time $t=\pi/(2g)$,
+$U=\exp(itK_0)$ has relative phases $1,i,i,1$. If $X$ flips the first
+record slot, the imaginary Ramsey reading of $XUXU^\dagger$ is $c$.
+Subtracting the blank gives $\delta$, hence the measured modular contrast
+$-\kappa\delta$. This is the same leading term in the entropy identity.
+The phase gate and its ordinary clock calibration are declared parts of
+the source instrument.
+
+\subsection{Proper-ball coverage and the fourth-order coefficient}
+
+A regular moving rest slice is a smooth graph $\eta(x)$ with bounded
+second derivatives and $|\nabla\eta|\le v_*<1$ locally. Its projected
+proper ball $E_R$ has diameter $O(R)$, volume $O(R^3)$ and boundary area
+$O(R^2)$. Its boundary tube of width $s\le cR$ has volume $O(R^2s)$.
+Only separations $d\le CR$ can place both endpoints inside the ball.
+For a unit direction $n$, put
+\[
+ z=\frac{\eta(x+dn)-\eta(x)}d,\qquad
+ f(x,d,n)=\frac{\sqrt{a(x)a(x+dn)}}{1-z^2}.
+\]
+The integral mean-value formula for $z$ bounds its derivatives uniformly
+as $d\downarrow0$. The same holds for $f$ on the admitted lag range.
+A clock precision $e=O(Rd_{\min})$ makes the additional lag error $O(R)$
+for every included service.
+
+At fixed $d,n$, cubes meeting either boundary of
+$E_R\cap(E_R-dn)$ cost $O(R^2h_D)$ in the spatial quadrature.
+Interior Lipschitz error costs $O(R^3h_D)$. A separation change $s$
+changes the integral by $O((R^2+R^3)|s|)$. Rotating by angle $\alpha$
+moves an endpoint by at most $d\alpha$ and changes $f$ by $O(\alpha)$.
+The error is $O((R^2d+R^3)\alpha)$. Each band has total separation
+weight $O(D)$. Summing the spatial and separation errors gives
+$O(R^2\sum_{D\le CR}D^3)=O(R^5)$. Angular and lag errors sum to
+$O(\sum(R^2D^3+R^3D^2))=O(R^5)$. Omitted separations below
+$d_{\rm cut}\le R^2$ cost $O(R^3d_{\rm cut})=O(R^5)$.
+All cutoffs remain finite.
+
+Let $a_0$ be the local scale and
+$\gamma=(1-|v|^2)^{-1/2}$. The tangent projected ball is $LB_R$, where
+\[
+ \det L=\gamma/a_0^3,\qquad
+ |L^{-1}n|=a_0\sqrt{1-(v\cdot n)^2}.
+\]
+The true boundary differs by $O(R^2)$, while lag and scale differ from
+their tangent values by $O(R)$. The induced integral error is $O(R^5)$.
+The overlap volume of two Euclidean balls at separation $s\le2R$ is
+$4\pi R^3/3-\pi R^2s+\pi s^3/12$. Its separation integral is
+$\pi R^4$. Substituting $s=d|L^{-1}n|$ and averaging directions gives
+\[
+ \gamma\int_0^1\frac{d\mu}{(1-|v|^2\mu^2)^{3/2}}=\gamma^2.
+\]
+Combining the spatial Jacobian, line length and clock weights yields
+\[
+ \Delta S_{\rm pub}=
+ \frac{8\pi\rho_0}{15}\frac{\pi R^4\gamma^2}{a_0^3}+O(R^5)
+ =2\pi C_R T_{uu}+O(R^5),\qquad
+ T_{uu}=\frac{\rho_0\gamma^2}{a_0^3}.
+\]
+Tagged shell masses and transported clocks supply this stress independently.
+The equal-volume stop changes the leading fourth power by $O(R^6)$.
+
+\subsection{Relative entropy and the two refinement limits}
+
+There are $O(R^3/h_D^3)$ complete anchors at fixed separation and
+direction. Their absolute shifts sum to
+$O(R^3\sum_{D\le CR}D)=O(R^4)$ over the bands, while the largest
+individual shift is $O(R^8)$. Therefore
+\[
+ D_{\rm pub}\le\frac{1}{1-c_0^2}\sum\delta^2=O(R^{12}).
+\]
+This controls the nonlinear remainder of the same observable uniformly
+in the number of added finer bands.
+
+At fixed physical aperture, the old joint laws survive and new divergence
+contributions are nonnegative. For shrinking balls, an old band wider than
+the ball has no complete pair, so its sourced and blank regional laws agree.
+The shrinking regional divergence divided by $R^4$ tends to zero.
+Keeping the physical aperture fixed is a different limit with the old
+nonzero correlations retained.
+
+The smooth metric supplies
+$a_u=-C_R G_{uu}+O(R^6)$ at matched proper volume. The independently
+computed shell curvature is $G_{uu}=2\pi T_{uu}$ at the specified
+$G_N=1/4$. Combining it with the entropy estimate gives stationarity
+error $O(R^5)$. The three normalized errors therefore vanish on the
+same family, establishing Theorem~\ref{thm:spherical-record-realization}
+and allowing Corollary~\ref{thm:record-einstein-limit} to apply. The finite
+sampling experiments test enrolled instances of these estimates; this
+uniform analytic construction supplies the refinement statement.
+
+Along a smooth path of admitted stocks, take finite preparation increments
+$\sqrt R$. Differencing the uniform normalized residuals and dividing by
+this increment leaves $O(\sqrt R)$. This supplies the continuum first
+variation, one-sided at a boundary of the admitted stocks. Differentiating
+a fixed finite ticket count at a jump would be a different procedure.

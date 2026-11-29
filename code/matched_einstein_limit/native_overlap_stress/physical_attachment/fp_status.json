@@ -1,0 +1,438 @@
+{
+  "numpy_version": "2.3.5",
+  "blas_name": "accelerate",
+  "limb_products": [
+    {
+      "case": "identity_high",
+      "invalid_flag_primed": false,
+      "fenv_cleared": false,
+      "clear_return": null,
+      "raw_flags_before": 16,
+      "raw_flags_after": 16,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "identity_high",
+      "invalid_flag_primed": false,
+      "fenv_cleared": true,
+      "clear_return": 0,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "identity_high",
+      "invalid_flag_primed": true,
+      "fenv_cleared": false,
+      "clear_return": null,
+      "raw_flags_before": 1,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "identity_high",
+      "invalid_flag_primed": true,
+      "fenv_cleared": true,
+      "clear_return": 0,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "zero_limbs",
+      "invalid_flag_primed": false,
+      "fenv_cleared": false,
+      "clear_return": null,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "zero_limbs",
+      "invalid_flag_primed": false,
+      "fenv_cleared": true,
+      "clear_return": 0,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "zero_limbs",
+      "invalid_flag_primed": true,
+      "fenv_cleared": false,
+      "clear_return": null,
+      "raw_flags_before": 1,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "zero_limbs",
+      "invalid_flag_primed": true,
+      "fenv_cleared": true,
+      "clear_return": 0,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "mixed_limbs",
+      "invalid_flag_primed": false,
+      "fenv_cleared": false,
+      "clear_return": null,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "mixed_limbs",
+      "invalid_flag_primed": false,
+      "fenv_cleared": true,
+      "clear_return": 0,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "mixed_limbs",
+      "invalid_flag_primed": true,
+      "fenv_cleared": false,
+      "clear_return": null,
+      "raw_flags_before": 1,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "mixed_limbs",
+      "invalid_flag_primed": true,
+      "fenv_cleared": true,
+      "clear_return": 0,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "signed_integers",
+      "invalid_flag_primed": false,
+      "fenv_cleared": false,
+      "clear_return": null,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "signed_integers",
+      "invalid_flag_primed": false,
+      "fenv_cleared": true,
+      "clear_return": 0,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "signed_integers",
+      "invalid_flag_primed": true,
+      "fenv_cleared": false,
+      "clear_return": null,
+      "raw_flags_before": 1,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    },
+    {
+      "case": "signed_integers",
+      "invalid_flag_primed": true,
+      "fenv_cleared": true,
+      "clear_return": 0,
+      "raw_flags_before": 0,
+      "raw_flags_after": 0,
+      "warnings": [],
+      "all_outputs_finite": true,
+      "all_outputs_equal_exact_python_integer_product": true
+    }
+  ],
+  "unmodified_gram_update_trace": [
+    {
+      "limbs": [
+        0,
+        0
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        0,
+        1
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        0,
+        2
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        0,
+        3
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        1,
+        1
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        1,
+        2
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        1,
+        3
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        2,
+        2
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        2,
+        3
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        3,
+        3
+      ],
+      "clear_before_each_product": false,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        0,
+        0
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        0,
+        1
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        0,
+        2
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        0,
+        3
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        1,
+        1
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        1,
+        2
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        1,
+        3
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        2,
+        2
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        2,
+        3
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    },
+    {
+      "limbs": [
+        3,
+        3
+      ],
+      "clear_before_each_product": true,
+      "flags_before": 0,
+      "flags_after_product": 0,
+      "flags_after_compensated_update": 0,
+      "warnings": [],
+      "finite_exact_integer_result": true
+    }
+  ],
+  "unmodified_frozen_certificate": {
+    "warnings": [],
+    "all_bound_values_finite": true,
+    "spectral_bound": {
+      "dyadic_grid_bits": 52,
+      "orthogonality_F_upper": 1e-290,
+      "spectral_residual_F_upper": 1e-290,
+      "unitary_generator_error_upper": 7.000000000000001e-290,
+      "native_H_norm_upper": 3.0,
+      "eigenvalue_abs_upper": 3.0,
+      "integer_limb_products_exact": true
+    }
+  },
+  "interpretation": "Any recorded warning with finite exact-oracle agreement concerns floating exception status, not nonfinite input or an incorrect tested product. The cause of the library status flag is not inferred from this finite test. The frozen source package is unchanged."
+}

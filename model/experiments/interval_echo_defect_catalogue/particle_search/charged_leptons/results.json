@@ -1,0 +1,275 @@
+{
+  "input_sha256": {
+    "records.json": "ed8f8632ca659776437287800b1967fc3731ee37e1c24e14da8ed1738f493cbc",
+    "car.py": "8910ca291d566b5f9857a2bd1aa5a7441317340e07b795d8d561d9fb6780fd0d",
+    "measure.py": "f89510c87673ccebdabc5a3a1043425ca7bd127d24b2661541990e784919d8df",
+    "anchor_spectrum.json": "c123e168aa967b551f401d0432ce1ec4e5bed38d96e05edf43e9fb9789237fe1"
+  },
+  "energy_range": {
+    "fock_words_per_sign": 11440,
+    "spin_projection_block": 3920,
+    "corrected_transfer_minimum": [
+      0.395474288,
+      0.39547429
+    ],
+    "corrected_transfer_maximum": [
+      3.77848336,
+      3.778483361
+    ],
+    "maximum_heavy_over_light": [
+      9.5543084,
+      9.5543086
+    ]
+  },
+  "empirical_pairs": {
+    "source": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf",
+    "masses_MeV": {
+      "electron": {
+        "mass": 0.51099895069,
+        "reported_uncertainty": 1.6e-10
+      },
+      "muon": {
+        "mass": 105.6583755,
+        "reported_uncertainty": 2.3e-06
+      },
+      "tau": {
+        "mass": 1776.93,
+        "reported_uncertainty": 0.09
+      }
+    },
+    "reported_mass_ratio_boxes": {
+      "muon/electron": [
+        206.7682781,
+        206.7682873
+      ],
+      "tau/electron": [
+        3477.1891352,
+        3477.5413887
+      ],
+      "tau/muon": [
+        16.8168396,
+        16.8185441
+      ]
+    }
+  },
+  "simulated_original_starts_per_bank": 134217728,
+  "count_order": [
+    "ground_refusal",
+    "pump_refusal",
+    "window_refusal",
+    "final_refusal",
+    "plus_port",
+    "minus_port"
+  ],
+  "source_off_ground_return": 0,
+  "sign_banks": {
+    "1": {
+      "parked_coherent_ports_per_start": [
+        [
+          2.64500186e-05,
+          2.64500957e-05
+        ],
+        [
+          1.0383939e-06,
+          1.0384649e-06
+        ]
+      ],
+      "wait_149": {
+        "coherent": {
+          "counts": [
+            114700638,
+            14638754,
+            3966031,
+            890047,
+            6283,
+            15975
+          ],
+          "port_laws_per_start": [
+            [
+              4.69381897e-05,
+              4.69382945e-05
+            ],
+            [
+              0.0001204519316,
+              0.0001204527129
+            ]
+          ],
+          "simultaneous_99_percent": [
+            [
+              4.486381e-05,
+              4.881828e-05
+            ],
+            [
+              0.00011590138,
+              0.0001222027
+            ]
+          ]
+        },
+        "random_arm_phase": {
+          "counts": [
+            114692402,
+            14644060,
+            3968481,
+            890365,
+            11234,
+            11186
+          ],
+          "port_laws_per_start": [
+            [
+              8.369506065e-05,
+              8.36955037e-05
+            ],
+            [
+              8.369506065e-05,
+              8.36955037e-05
+            ]
+          ],
+          "simultaneous_99_percent": [
+            [
+              8.108618e-05,
+              8.637151e-05
+            ],
+            [
+              8.07342e-05,
+              8.600824e-05
+            ]
+          ]
+        },
+        "reversed_hopping": {
+          "counts": [
+            114692448,
+            14643045,
+            3969547,
+            890275,
+            16068,
+            6345
+          ],
+          "port_laws_per_start": [
+            [
+              0.0001204519316,
+              0.0001204527129
+            ],
+            [
+              4.69381897e-05,
+              4.69382945e-05
+            ]
+          ],
+          "simultaneous_99_percent": [
+            [
+              0.00011658514,
+              0.00012290475
+            ],
+            [
+              4.531603e-05,
+              4.928993e-05
+            ]
+          ]
+        }
+      }
+    },
+    "-1": {
+      "parked_coherent_ports_per_start": [
+        [
+          1.0384062e-06,
+          1.0384525e-06
+        ],
+        [
+          2.64500307e-05,
+          2.64500836e-05
+        ]
+      ],
+      "wait_149": {
+        "coherent": {
+          "counts": [
+            114696292,
+            14639640,
+            3969475,
+            889631,
+            16382,
+            6308
+          ],
+          "port_laws_per_start": [
+            [
+              0.0001204520648,
+              0.0001204525797
+            ],
+            [
+              4.69382059e-05,
+              4.69382784e-05
+            ]
+          ],
+          "simultaneous_99_percent": [
+            [
+              0.00011889407,
+              0.00012527478
+            ],
+            [
+              4.504616e-05,
+              4.900845e-05
+            ]
+          ]
+        },
+        "random_arm_phase": {
+          "counts": [
+            114691561,
+            14642841,
+            3970744,
+            890201,
+            11212,
+            11169
+          ],
+          "port_laws_per_start": [
+            [
+              8.369513535000001e-05,
+              8.369542905e-05
+            ],
+            [
+              8.369513535000001e-05,
+              8.369542905e-05
+            ]
+          ],
+          "simultaneous_99_percent": [
+            [
+              8.092493e-05,
+              8.620494e-05
+            ],
+            [
+              8.060961e-05,
+              8.587951e-05
+            ]
+          ]
+        },
+        "reversed_hopping": {
+          "counts": [
+            114692029,
+            14642717,
+            3968846,
+            891510,
+            6378,
+            16248
+          ],
+          "port_laws_per_start": [
+            [
+              4.69382059e-05,
+              4.69382784e-05
+            ],
+            [
+              0.0001204520648,
+              0.0001204525797
+            ]
+          ],
+          "simultaneous_99_percent": [
+            [
+              4.555677e-05,
+              4.954093e-05
+            ],
+            [
+              0.00011790875,
+              0.00012426334
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

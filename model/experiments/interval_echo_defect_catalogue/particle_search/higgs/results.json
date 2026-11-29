@@ -1,0 +1,556 @@
+{
+  "shell_receipt_sha256": "9933068115306da464538dd05c94708cf33af7132ff57d336141f01a0c58dde5",
+  "single_frame_energy": {
+    "radii": [
+      "0",
+      "1/2",
+      "1",
+      "3/2"
+    ],
+    "weights": [
+      "-4/13",
+      "15/13",
+      "-24/13",
+      "1"
+    ],
+    "shell_combination": "297/104",
+    "sampled": 2.875911879838857,
+    "simultaneous_99_interval": [
+      2.3718687568857035,
+      3.413521022856205
+    ],
+    "minimum_uniform_error": "297/448"
+  },
+  "source_settings": {
+    "radial": {
+      "lower_component": [
+        0.5,
+        0.0
+      ],
+      "quartic": "27/32",
+      "herald_probability": "1/10",
+      "energy_weights_at_16_and_35_over_2": [
+        "3/5",
+        "2/5"
+      ],
+      "energy_analyzer_port_counts": [
+        2516535,
+        419135,
+        1258634
+      ]
+    },
+    "phase": {
+      "lower_component": [
+        0.8,
+        0.6
+      ],
+      "quartic": "0",
+      "herald_probability": "1/10",
+      "energy_weights_at_16_and_35_over_2": [
+        "3/5",
+        "2/5"
+      ],
+      "energy_analyzer_port_counts": [
+        2517272,
+        1048659,
+        628373
+      ]
+    },
+    "shell": {
+      "lower_component": [
+        1.0,
+        0.0
+      ],
+      "quartic": "0",
+      "herald_probability": "0",
+      "energy_weights_at_16_and_35_over_2": [
+        "2/3",
+        "1/3"
+      ],
+      "energy_analyzer_port_counts": [
+        2795409,
+        1049055,
+        349840
+      ]
+    }
+  },
+  "vacuum_return_at_two_pi_over_three": "1/9",
+  "free_release": {
+    "parked_standards": [
+      48,
+      82,
+      170,
+      226
+    ],
+    "open_ports": 236,
+    "shots_per_bank": 4194304,
+    "bins": [
+      "source refusal",
+      "000101",
+      "010001",
+      "010100",
+      "herald and empty receiver 010101"
+    ],
+    "banks": [
+      {
+        "flight": "native",
+        "wait": 0,
+        "sources": {
+          "radial": {
+            "counts": [
+              3775260,
+              0,
+              0,
+              0,
+              419044
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "phase": {
+            "counts": [
+              3774405,
+              0,
+              0,
+              0,
+              419899
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      },
+      {
+        "flight": "native",
+        "wait": 16,
+        "sources": {
+          "radial": {
+            "counts": [
+              3774455,
+              0,
+              0,
+              0,
+              419849
+            ],
+            "remote_per_start": 2.2140010359116928e-10,
+            "remote_given_herald": 2.214001035911689e-09,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "phase": {
+            "counts": [
+              3774141,
+              0,
+              0,
+              0,
+              420163
+            ],
+            "remote_per_start": 2.214001035911787e-10,
+            "remote_given_herald": 2.2140010359116893e-09,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      },
+      {
+        "flight": "native",
+        "wait": 64,
+        "sources": {
+          "radial": {
+            "counts": [
+              3774107,
+              228,
+              10,
+              176,
+              419783
+            ],
+            "remote_per_start": 0.0001002527212199371,
+            "remote_given_herald": 0.0010025272121993692,
+            "remote_interval_99": [
+              8.235531334007998e-05,
+              0.00011716917821829153
+            ]
+          },
+          "phase": {
+            "counts": [
+              3774428,
+              250,
+              7,
+              164,
+              419455
+            ],
+            "remote_per_start": 0.00010025272121994133,
+            "remote_given_herald": 0.0010025272121993692,
+            "remote_interval_99": [
+              8.387891977345434e-05,
+              0.00011898326434067887
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      },
+      {
+        "flight": "half_exchange",
+        "wait": 0,
+        "sources": {
+          "radial": {
+            "counts": [
+              3775036,
+              0,
+              0,
+              0,
+              419268
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "phase": {
+            "counts": [
+              3775269,
+              0,
+              0,
+              0,
+              419035
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      },
+      {
+        "flight": "half_exchange",
+        "wait": 16,
+        "sources": {
+          "radial": {
+            "counts": [
+              3775075,
+              0,
+              0,
+              0,
+              419229
+            ],
+            "remote_per_start": 4.164276631004513e-16,
+            "remote_given_herald": 4.164276631004506e-15,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "phase": {
+            "counts": [
+              3774875,
+              0,
+              0,
+              0,
+              419429
+            ],
+            "remote_per_start": 4.1642766310046896e-16,
+            "remote_given_herald": 4.164276631004506e-15,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      },
+      {
+        "flight": "half_exchange",
+        "wait": 64,
+        "sources": {
+          "radial": {
+            "counts": [
+              3774945,
+              0,
+              1,
+              1,
+              419357
+            ],
+            "remote_per_start": 6.287303288397753e-07,
+            "remote_given_herald": 6.287303288397742e-06,
+            "remote_interval_99": [
+              4.613517415427537e-09,
+              3.1505741120739803e-06
+            ]
+          },
+          "phase": {
+            "counts": [
+              3774703,
+              1,
+              1,
+              0,
+              419599
+            ],
+            "remote_per_start": 6.287303288398023e-07,
+            "remote_given_herald": 6.2873032883977455e-06,
+            "remote_interval_99": [
+              4.613517415427537e-09,
+              3.1505741120739803e-06
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      },
+      {
+        "flight": "cut_between_cells",
+        "wait": 0,
+        "sources": {
+          "radial": {
+            "counts": [
+              3774214,
+              0,
+              0,
+              0,
+              420090
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "phase": {
+            "counts": [
+              3774566,
+              0,
+              0,
+              0,
+              419738
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      },
+      {
+        "flight": "cut_between_cells",
+        "wait": 16,
+        "sources": {
+          "radial": {
+            "counts": [
+              3775069,
+              0,
+              0,
+              0,
+              419235
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "phase": {
+            "counts": [
+              3774357,
+              0,
+              0,
+              0,
+              419947
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      },
+      {
+        "flight": "cut_between_cells",
+        "wait": 64,
+        "sources": {
+          "radial": {
+            "counts": [
+              3775602,
+              0,
+              0,
+              0,
+              418702
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "phase": {
+            "counts": [
+              3774537,
+              0,
+              0,
+              0,
+              419767
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": 0.0,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          },
+          "shell": {
+            "counts": [
+              4194304,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote_per_start": 0.0,
+            "remote_given_herald": null,
+            "remote_interval_99": [
+              0,
+              2.04900848896689e-06
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "effects": [
+    {
+      "real": [
+        [
+          0.9490514511492071,
+          -0.003445864858132344,
+          0.01202834185338104,
+          -0.0014289030262964889
+        ],
+        [
+          -0.003445864858132344,
+          1.1123337835802616,
+          -0.000973169863191957,
+          -0.015431152974333381
+        ],
+        [
+          0.01202834185338104,
+          -0.000973169863191957,
+          1.0853158031510985,
+          -0.00324138414052478
+        ],
+        [
+          -0.0014289030262964889,
+          -0.015431152974333381,
+          -0.00324138414052478,
+          0.9502926878566724
+        ]
+      ],
+      "imag": [
+        [
+          0.0,
+          0.0018908922869681696,
+          -0.0016198043891682634,
+          0.00014782789116637277
+        ],
+        [
+          -0.0018908922869681696,
+          0.0,
+          0.00027432936539464875,
+          -0.003607957129622019
+        ],
+        [
+          0.0016198043891682634,
+          -0.00027432936539464875,
+          0.0,
+          0.0007349386585198419
+        ],
+        [
+          -0.00014782789116637277,
+          0.003607957129622019,
+          -0.0007349386585198419,
+          0.0
+        ]
+      ]
+    },
+    {
+      "real": [
+        [
+          2.325347349829338,
+          -0.003477174505096792,
+          0.006319219485633374,
+          -0.0014921374431510553
+        ],
+        [
+          -0.003477174505096792,
+          2.503264025874363,
+          -0.001041182838975118,
+          -0.023750703877517605
+        ],
+        [
+          0.006319219485633374,
+          -0.001041182838975118,
+          2.442806302979169,
+          -0.003289009036617805
+        ],
+        [
+          -0.0014921374431510553,
+          -0.023750703877517605,
+          -0.003289009036617805,
+          2.3154951988467802
+        ]
+      ],
+      "imag": [
+        [
+          0.0,
+          0.0015988642095918551,
+          0.0004656849308417833,
+          0.00016539860069442942
+        ],
+        [
+          -0.0015988642095918551,
+          0.0,
+          0.00028102310533078645,
+          -0.0008639489133537826
+        ],
+        [
+          -0.0004656849308417833,
+          -0.00028102310533078645,
+          0.0,
+          0.0006668870352655015
+        ],
+        [
+          -0.00016539860069442942,
+          0.0008639489133537826,
+          -0.0006668870352655015,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "spectral_certificate": {
+        "dyadic_grid_bits": 52,
+        "orthogonality_F_upper": 5.217339342506805e-13,
+        "spectral_residual_F_upper": 3.270877139310051e-12,
+        "unitary_generator_error_upper": 2.205949121935612e-11,
+        "native_H_norm_upper": 20.5,
+        "eigenvalue_abs_upper": 15.511868974998656,
+        "integer_limb_products_exact": true
+      },
+      "source_effect_operator_error_upper": 2.4403200083640703e-06
+    },
+    {
+      "spectral_certificate": {
+        "dyadic_grid_bits": 52,
+        "orthogonality_F_upper": 5.206193384478899e-13,
+        "spectral_residual_F_upper": 3.276061988368471e-12,
+        "unitary_generator_error_upper": 2.291054357548157e-11,
+        "native_H_norm_upper": 21.5,
+        "eigenvalue_abs_upper": 16.21370008200025,
+        "integer_limb_products_exact": true
+      },
+      "source_effect_operator_error_upper": 2.4626651243560264e-06
+    }
+  ],
+  "source_hashes": {
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/experiment.py": "515144447d4db11cb61c254cc3d85ca61547a4ca0852a6a6003b0a79227dd3fa",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/DESIGN.md": "2f7378b815a2c9d7b1e794055791cca7d160d8cf2e35d258e391859175cb4d87",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/modular_score/results.json": "05e7ac3715105744b7069fba527850e72bb79c3a5109f467865e8cdde12535a1",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/generate.py": "e6a181e3edf7ced0a0cb9654d10bf772706de52d1495e8a0177609ae47a4db07",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/regional_records.py": "0120feb2ec3ea5d33b20bcacd25cb50f560c5b521af4b799340e349b7d8d9c31",
+    "code/matched_einstein_limit/source_implication/full_algebra/native_precision.py": "bc997254cfc089bcb117dbff66727d3e65567b1674091d30c6889d6457343222"
+  }
+}

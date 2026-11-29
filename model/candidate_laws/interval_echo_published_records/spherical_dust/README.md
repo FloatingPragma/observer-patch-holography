@@ -14,6 +14,61 @@ The 81-word overlap instrument tests a different source identification. One chan
 
 The source-word census and the ordinary release calibration give the rest-frame component of the Einstein tensor independently of the rods. The limiting value is 19/22 in source units. Across all ten reconstructed components the largest absolute difference is 0.00002094 at radius 1/512, 0.000001309 at 1/2048 and 0.00000008179 at 1/8192. The all-scales statement uses the shell and refinement proofs above. [Numerical comparison](../../../../openwave/interval_echo/row_19/selected_collar/dust_source_read.json)
 
+### Reading the source with one reference comparison per address pair
+
+Fix the uniform reference lottery on the 33 posted words of the 80-cell,
+three-bit, seed-31 journey. A second journey supplies the source. Each
+station records its own post frequency, and the two stations compare
+their source bits with the bits at the same independently selected
+reference address. They publish whether both comparisons agree.
+Enumerate every pair of source and reference addresses with equal weight.
+This measures the product of the two separately controlled address
+lotteries, including all mismatches and quiet services. It requires no
+independence of successive services in either journey.
+
+Let `t` and `h` denote the two source frequencies and `u` the complete
+match frequency. The four reference counts, in lexicographic order, are
+12, 10, 3 and 8. Expanding by source word gives the coincidence frequency
+`c = (33u - 12 + 9t + 2h)/7` for any source lottery. The ordinary
+and coincidence action masses on this material are therefore `t` and
+`c`. Their sum predicts an exterior mass length using the gain measured
+on the original ordinary stock. The clock and release each retain their
+own ordinary calibration. At fixed singles the full modular reading
+changes by `log(5/16) Δc`. If the singles change, their measured
+contributions to the modular reading must also be included.
+
+The acquisition uses the original service schedule, fixed terminal
+analyzer zero and all eight consecutive native seeds 2026112801–2026112808
+at width three on the 80-cell carrier. Predict the two exterior mass
+readings from the comparisons before running the exterior instruments.
+The check uses a tolerance of `1e-8` in mass length on each arm,
+including the short-release reduction and tick rounding. As a changed
+material law, blind the optical response to coincidence mass while keeping
+the massive probes, all source words, routes and clocks' output formats.
+The two inferred masses should then differ by the ordinarily calibrated
+coincidence mass length to the same tolerance. An independent fair pair
+as the comparison reference gives a match rate of exactly one quarter for
+every source. This controls the information provided by the reference.
+These are finite simulated journeys and exhaustive address censuses on a
+declared spherical material. The experiment predicts the response to an
+observed source realization. The probability of that realization in an
+astronomical population requires its own source law.
+
+The single-post counts can themselves force some extra mass. For a
+common service list of weight one, any pairing obeys
+\(\max(0,t+h-1)\le c\le\min(t,h)\). The four probabilities realizing
+any \(c\) in this interval are \((1-t-h+c,h-c,t-c,c)\). When all four
+published words occur, an address lottery can realize either endpoint
+while retaining the two original single rates. Weight each actual
+same-service address by the desired probability of its word divided
+by the number of such addresses. This intervention changes only the
+preparation of the spherical material downstream of publication.
+Apply the lower endpoint to all eight known word streams and measure
+both exterior mass lengths with the original ordinary calibration.
+The same \(\,10^{-8}\,\) tolerance applies. This endpoint comparison
+is a retrospective test. A positive lower endpoint forces attraction
+on this material even for the least coincident compatible preparation.
+
 ## A single line of material memories
 
 The fixed survey uses the blank, ordinary and held address lotteries. Ten observer velocities cross the same interior event. Each observer receives a local clock stamp and four beacon emissions to locate a rod endpoint. Separate dust weighings set the pulse on material memories shared across the balls. The three volume targets have flat reference radii 1/512, 1/2048 and 1/8192. Independently halve the coincidence response in the radial pull, then blind only the material pulse to coincidences. Both changes keep the published masses, clock format and routes. Either control should leave a nonzero fourth-order entropy–area residual. [Finite clock surveys](survey.py) · [Full common-source proof](PROOF.md) · [Observer records](results.json)

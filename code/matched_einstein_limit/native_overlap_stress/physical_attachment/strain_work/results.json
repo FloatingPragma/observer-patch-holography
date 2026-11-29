@@ -1,0 +1,445 @@
+{
+  "scope": "Same80-cell vacancy source, sharp launch5, exposure1/4; interrupted bridge(1,38) fixed-material operational strain.",
+  "action_law": "H_e(s)=s*(P_minus+8D), length_reading=1/s, outside-referenced material index8.",
+  "certificates": [
+    {
+      "twice_H_row_sum": 41,
+      "degree": 64,
+      "integer_limb_bits": 30,
+      "fixed_limb_count": 14,
+      "unitary_operator_tail_upper": 1.1926109887928984e-42,
+      "independent_expm_control_passed": true
+    },
+    {
+      "twice_H_row_sum": 43,
+      "degree": 64,
+      "integer_limb_bits": 30,
+      "fixed_limb_count": 14,
+      "unitary_operator_tail_upper": 2.6363176214945393e-41,
+      "independent_expm_control_passed": true
+    }
+  ],
+  "outcome_order": [
+    "outside",
+    "symmetric",
+    "antisymmetric"
+  ],
+  "outcome_populations": {
+    "reference": [
+      0.9888747510221945,
+      0.005759499903040725,
+      0.005365749074764807
+    ],
+    "ordinary_dephased": [
+      0.9888650196012692,
+      0.005765377557905022,
+      0.005369602840825873
+    ],
+    "collar_product": [
+      0.9888745583511148,
+      0.0057615803437152556,
+      0.005363861305169949
+    ]
+  },
+  "work_reference_means": {
+    "reference": 0.09436774089720906,
+    "ordinary_dephased": 0.09444944603067303,
+    "collar_product": 0.09436739449625159
+  },
+  "certified_population_work_intervals": {
+    "ordinary_dephased": [
+      8.170413209717986e-05,
+      8.17061348307441e-05
+    ],
+    "collar_product": [
+      -3.4648162660053443e-07,
+      -3.46320288344643e-07
+    ]
+  },
+  "work_slope_intervals": {
+    "ordinary_dephased": [
+      8.165134069830272e-05,
+      8.174703486108169e-05
+    ],
+    "collar_product": [
+      -3.487819133175809e-07,
+      -3.4410534234870496e-07
+    ]
+  },
+  "acquisition": {
+    "trials_per_direction": 295147905179352825856,
+    "seed": 5183940,
+    "coverage": 0.995,
+    "all_outcome_order": [
+      "outside",
+      "symmetric",
+      "antisymmetric"
+    ],
+    "records": {
+      "reference": {
+        "stretch": {
+          "counts": [
+            291864311249154065128,
+            1699904329830323116,
+            1583689600368437612
+          ],
+          "released_work_mean": 0.023591935223996763,
+          "sampling_halfwidth": 2.5836128323374586e-10
+        },
+        "compression": {
+          "counts": [
+            291864311245080292160,
+            1699904335354024880,
+            1583689598918508816
+          ],
+          "released_work_mean": -0.031455913667164784,
+          "sampling_halfwidth": 3.444817109783278e-10
+        }
+      },
+      "ordinary_dephased": {
+        "stretch": {
+          "counts": [
+            291861439042523155496,
+            1701639109090545804,
+            1584827027739124556
+          ],
+          "released_work_mean": 0.023612361491636466,
+          "sampling_halfwidth": 2.5836128323374586e-10
+        },
+        "compression": {
+          "counts": [
+            291861439041533824368,
+            1701639108087824320,
+            1584827029731177168
+          ],
+          "released_work_mean": -0.031483148666703695,
+          "sampling_halfwidth": 3.444817109783278e-10
+        }
+      },
+      "collar_product": {
+        "stretch": {
+          "counts": [
+            291864254382431096152,
+            1700518368517941836,
+            1583132428403787868
+          ],
+          "released_work_mean": 0.023591848624889077,
+          "sampling_halfwidth": 2.5836128323374586e-10
+        },
+        "compression": {
+          "counts": [
+            291864254382880995976,
+            1700518369896717216,
+            1583132426575112664
+          ],
+          "released_work_mean": -0.031455798160388654,
+          "sampling_halfwidth": 3.444817109783278e-10
+        }
+      }
+    },
+    "work_estimates": {
+      "reference": 0.09436774095627692,
+      "ordinary_dephased": 0.09444944598572598,
+      "collar_product": 0.09436739448904753
+    },
+    "source_contrast_sampling_halfwidth": 2.066890265869967e-09,
+    "provenance": "Independent synthetic count cohorts from exact native contact probabilities; no physical acquisition claimed."
+  },
+  "independent_material_calibration": {
+    "trials_per_setting": 4294967296,
+    "coverage": 0.995,
+    "frequency_alias_ranges": {
+      "outside_dwell": [
+        0,
+        16
+      ],
+      "exchange": [
+        0,
+        2
+      ]
+    },
+    "records": {
+      "fixed_material/1.0": {
+        "outside_dwell": {
+          "plus": 3666025764,
+          "minus": 628941532,
+          "exposure": 0.09817477042468103,
+          "frequency_interval": [
+            7.998792689878858,
+            8.000645553804208
+          ]
+        },
+        "exchange": {
+          "plus": 3666031323,
+          "minus": 628935973,
+          "exposure": 0.7853981633974483,
+          "frequency_interval": [
+            0.9998444245352636,
+            1.0000760333756407
+          ]
+        },
+        "material_index_interval": [
+          7.998184560907695,
+          8.00189045162999
+        ],
+        "endpoint_flip": {
+          "opposite_endpoint": 987200953,
+          "same_endpoint": 3307766343,
+          "exposure": 1.0,
+          "frequency_interval": [
+            0.9999278167497108,
+            1.0000806705084013
+          ]
+        }
+      },
+      "exchange_only/1.0": {
+        "outside_dwell": {
+          "plus": 3665992899,
+          "minus": 628974397,
+          "exposure": 0.09817477042468103,
+          "frequency_interval": [
+            7.9990131680790935,
+            8.000865991901208
+          ]
+        },
+        "exchange": {
+          "plus": 3665973851,
+          "minus": 628993445,
+          "exposure": 0.7853981633974483,
+          "frequency_interval": [
+            0.9998926189169305,
+            1.0001242189912483
+          ]
+        },
+        "material_index_interval": [
+          7.998019662144678,
+          8.001725225822382
+        ],
+        "endpoint_flip": {
+          "opposite_endpoint": 987217461,
+          "same_endpoint": 3307749835,
+          "exposure": 1.0,
+          "frequency_interval": [
+            0.9999369525017943,
+            1.000089805363909
+          ]
+        }
+      },
+      "fixed_material/0.75": {
+        "outside_dwell": {
+          "plus": 3933057966,
+          "minus": 361909330,
+          "exposure": 0.09817477042468103,
+          "frequency_interval": [
+            5.99876170093605,
+            6.00111990487834
+          ]
+        },
+        "exchange": {
+          "plus": 3933029309,
+          "minus": 361937987,
+          "exposure": 0.7853981633974483,
+          "frequency_interval": [
+            0.7498758000628486,
+            0.7501705649613583
+          ]
+        },
+        "material_index_interval": [
+          7.996530364058005,
+          8.00281847257289
+        ],
+        "endpoint_flip": {
+          "opposite_endpoint": 576178605,
+          "same_endpoint": 3718788691,
+          "exposure": 1.0,
+          "frequency_interval": [
+            0.7498952885388039,
+            0.7500839864112784
+          ]
+        }
+      },
+      "exchange_only/0.75": {
+        "outside_dwell": {
+          "plus": 3665983864,
+          "minus": 628983432,
+          "exposure": 0.09817477042468103,
+          "frequency_interval": [
+            7.999073779460438,
+            8.000926592258278
+          ]
+        },
+        "exchange": {
+          "plus": 3933021073,
+          "minus": 361946223,
+          "exposure": 0.7853981633974483,
+          "frequency_interval": [
+            0.7498845906682773,
+            0.75017935252174
+          ]
+        },
+        "material_index_interval": [
+          10.662881819622765,
+          10.669543942926023
+        ],
+        "endpoint_flip": {
+          "opposite_endpoint": 576211746,
+          "same_endpoint": 3718755550,
+          "exposure": 1.0,
+          "frequency_interval": [
+            0.7499179310716495,
+            0.7501066243583348
+          ]
+        }
+      },
+      "fixed_material/1.3333333333333333": {
+        "outside_dwell": {
+          "plus": 3221273026,
+          "minus": 1073694270,
+          "exposure": 0.09817477042468103,
+          "frequency_interval": [
+            10.665649778309469,
+            10.667162615986907
+          ]
+        },
+        "exchange": {
+          "plus": 3221227374,
+          "minus": 1073739922,
+          "exposure": 0.7853981633974483,
+          "frequency_interval": [
+            1.333237478143036,
+            1.3334265801743437
+          ]
+        },
+        "material_index_interval": [
+          7.998677945144118,
+          8.000947161224703
+        ],
+        "endpoint_flip": {
+          "opposite_endpoint": 1642385791,
+          "same_endpoint": 2652581505,
+          "exposure": 1.0,
+          "frequency_interval": [
+            1.333301174589094,
+            1.3334335094787546
+          ]
+        }
+      },
+      "exchange_only/1.3333333333333333": {
+        "outside_dwell": {
+          "plus": 3666002688,
+          "minus": 628964608,
+          "exposure": 0.09817477042468103,
+          "frequency_interval": [
+            7.998947498074595,
+            8.00080033384129
+          ]
+        },
+        "exchange": {
+          "plus": 3221235982,
+          "minus": 1073731314,
+          "exposure": 0.7853981633974483,
+          "frequency_interval": [
+            1.3332315846694889,
+            1.3334206872061343
+          ]
+        },
+        "material_index_interval": [
+          5.9988176085931935,
+          6.001058200121104
+        ],
+        "endpoint_flip": {
+          "opposite_endpoint": 1642329795,
+          "same_endpoint": 2652637501,
+          "exposure": 1.0,
+          "frequency_interval": [
+            1.333274346273162,
+            1.3334066820220167
+          ]
+        }
+      }
+    },
+    "reference_normalized_length_intervals": {
+      "fixed_material/1.0": [
+        0.9998471585711052,
+        1.0001528647929683
+      ],
+      "exchange_only/1.0": [
+        0.999838025931942,
+        1.0001437270682392
+      ],
+      "fixed_material/0.75": [
+        1.3330878073184735,
+        1.3336270887327375
+      ],
+      "exchange_only/0.75": [
+        1.3330475752098325,
+        1.3335868220663343
+      ],
+      "fixed_material/1.3333333333333333": [
+        0.7498895217809453,
+        0.7500785940705507
+      ],
+      "exchange_only/1.3333333333333333": [
+        0.7499046091724928,
+        0.7500936872473989
+      ]
+    },
+    "assumptions": "Coherent outside rail, swap-symmetric isolated blank two-port contact, spectator head factors, fixed native exchange clock and no hidden levels."
+  },
+  "common_geometric_calibration": {
+    "two_sided_scale_difference": [
+      0.5830554913606095,
+      0.5836949690084129
+    ],
+    "work_factor": [
+      0.9993804372251517,
+      1.0004765274942498
+    ],
+    "scope": "The same positive clock/ruler factor multiplies both work arms and cancels in their exact ordinary-normalized ratio; displayed intervals conservatively propagate it separately."
+  },
+  "coverage": "The new work/material counts jointly have coverage>=0.99. Combining with the separately frozen0.99 modular-score envelope gives>=0.98 by a union bound; all population/source bounds are deterministic conditional on their stated preparation domain.",
+  "ordinary_only_gain": [
+    4984.627125405072,
+    5006.615929565817
+  ],
+  "held_modular_prediction": [
+    -0.0017462170841584983,
+    -0.0017152368224698687
+  ],
+  "held_modular_observed": [
+    0.033888257191352245,
+    0.0353218256027909
+  ],
+  "prediction_minus_observed": [
+    -0.0370680426869494,
+    -0.0356034940138221
+  ],
+  "source_error_halfwidths": {
+    "ordinary": 1.0003667821016356e-09,
+    "collar": 7.966912794567933e-11
+  },
+  "forward_reverse": {
+    "stretch_scale": "3/4",
+    "compression_scale": "4/3",
+    "released_work_scores_stretch": [
+      0,
+      2,
+      "9/4"
+    ],
+    "released_work_scores_compression": [
+      0,
+      "-8/3",
+      -3
+    ],
+    "exact_difference_normalization": "7/12"
+  },
+  "lapse_strain_identity": "H(1,1/s)=H(s,1)=s*b for all source preparations and all measurement histories using this same action. Operational first-arrival length1/s is measured; decomposition into proper length and local lapse is not selected by these contact records alone.",
+  "source_hashes": {
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/strain_work/experiment.py": "6208edee81b569d55961ff99372449be0118c4dd046c74afc223d7568a3b3fcf",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/strain_work/DESIGN.md": "10da715048fd4b3aa44ff69b55fb6f2801ff13f7ecb88657d8e27375286770b2",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/modular_score/results.json": "05e7ac3715105744b7069fba527850e72bb79c3a5109f467865e8cdde12535a1",
+    "code/matched_einstein_limit/source_implication/full_algebra/native_precision.py": "bc997254cfc089bcb117dbff66727d3e65567b1674091d30c6889d6457343222",
+    "code/matched_einstein_limit/source_implication/common_front/certificate.py": "a64e36591d9bbb236971bc63b163797e3f95f4b109410cbede3f2325f6c9f515",
+    "code/matched_einstein_limit/source_implication/directional_stress/traction/strain.py": "e8be21f053373cae634a64618d2bea5dea63e51e87813acb1fc869ae89f73e5f"
+  }
+}

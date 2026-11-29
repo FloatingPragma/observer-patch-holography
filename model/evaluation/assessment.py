@@ -20,6 +20,8 @@ READOUTS = {
     "interval_echo_partition_repair": ("Entropy slope in nats at fixed volume and aperture under the biased-word control",
                                        "model/candidate_laws/interval_echo_partition_repair/regional_results.json",
                                        "changed_law/biased_pair_fixed_area_entropy_slope_nats", None),
+    "n4_register": ("Held detector click fraction at the supplied contrast on seam (0,1)",
+                    "model/experiments/mamenas_visser/results.json", "commutator_click/held_full/frequency", None),
     "private_record_walk": ("Home-pair probability with eight sharp comparison signs at exposure 37",
                             "model/candidate_laws/private_record_walk/results.json",
                             "appointments/37/sharp_home", None),

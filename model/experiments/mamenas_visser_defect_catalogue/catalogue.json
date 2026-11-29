@@ -1,0 +1,1501 @@
+{
+  "schema": "oph.n4_register.protected_defect_catalogue.v1",
+  "candidate": "n4_register",
+  "shots_per_bank": 65536,
+  "seed": 140705,
+  "sharp_cell": {
+    "total_words": 4096,
+    "proper_rotations": 60,
+    "shapes": 96,
+    "protected_shapes": 96,
+    "rotations_by_fixed_words": {
+      "16": 44,
+      "64": 15,
+      "4096": 1
+    },
+    "shape_counts_by_second_sector_ports": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 5,
+      "4": 12,
+      "5": 14,
+      "6": 24,
+      "7": 14,
+      "8": 12,
+      "9": 5,
+      "10": 3,
+      "11": 1,
+      "12": 1
+    },
+    "shapes_protected_under_arbitrary_endpoint_swaps": 4,
+    "hidden_orientation_apertures": [
+      {
+        "ports": 1,
+        "record_classes": 13,
+        "resolved_shapes": 4
+      },
+      {
+        "ports": 2,
+        "record_classes": 64,
+        "resolved_shapes": 44
+      },
+      {
+        "ports": 3,
+        "record_classes": 82,
+        "resolved_shapes": 68
+      },
+      {
+        "ports": 4,
+        "record_classes": 96,
+        "resolved_shapes": 96
+      }
+    ],
+    "four_port_witness": {
+      "words": [
+        "111010000000",
+        "110110000000"
+      ],
+      "identical_histograms_through_ports": 3,
+      "deciding_port_banks": [
+        {
+          "ports": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "counts": [
+            {
+              "0000": 10,
+              "0001": 8,
+              "0010": 4,
+              "0011": 2,
+              "0100": 4,
+              "0101": 4,
+              "0110": 8,
+              "1000": 8,
+              "1001": 4,
+              "1010": 4,
+              "1100": 2,
+              "1111": 2
+            },
+            {
+              "0000": 8,
+              "0001": 10,
+              "0010": 6,
+              "0100": 6,
+              "0101": 2,
+              "0110": 6,
+              "0111": 2,
+              "1000": 10,
+              "1001": 2,
+              "1010": 2,
+              "1011": 2,
+              "1101": 2,
+              "1110": 2
+            }
+          ]
+        },
+        {
+          "ports": [
+            1,
+            0,
+            3,
+            6
+          ],
+          "counts": [
+            {
+              "0000": 10,
+              "0001": 8,
+              "0010": 4,
+              "0011": 2,
+              "0100": 4,
+              "0101": 4,
+              "0110": 8,
+              "1000": 8,
+              "1001": 4,
+              "1010": 4,
+              "1100": 2,
+              "1111": 2
+            },
+            {
+              "0000": 8,
+              "0001": 10,
+              "0010": 6,
+              "0100": 6,
+              "0101": 2,
+              "0110": 6,
+              "0111": 2,
+              "1000": 10,
+              "1001": 2,
+              "1010": 2,
+              "1011": 2,
+              "1101": 2,
+              "1110": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "shapes": [
+    {
+      "word": "000000000000",
+      "orientations": 1,
+      "second_sector_ports": 0,
+      "components_by_sector": [
+        1,
+        0
+      ],
+      "unlike_seams": 0,
+      "swaps_changing_shape": 0,
+      "ports_resolving_hidden_orientation": 1
+    },
+    {
+      "word": "100000000000",
+      "orientations": 12,
+      "second_sector_ports": 1,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 5,
+      "swaps_changing_shape": 0,
+      "ports_resolving_hidden_orientation": 1
+    },
+    {
+      "word": "110000000000",
+      "orientations": 30,
+      "second_sector_ports": 2,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 8,
+      "swaps_changing_shape": 4,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101000000000",
+      "orientations": 30,
+      "second_sector_ports": 2,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 10,
+      "swaps_changing_shape": 6,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "011000000000",
+      "orientations": 6,
+      "second_sector_ports": 2,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 10,
+      "swaps_changing_shape": 10,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111000000000",
+      "orientations": 60,
+      "second_sector_ports": 3,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 13,
+      "swaps_changing_shape": 8,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111100000000",
+      "orientations": 15,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "110010000000",
+      "orientations": 60,
+      "second_sector_ports": 3,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 13,
+      "swaps_changing_shape": 11,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111010000000",
+      "orientations": 30,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "110110000000",
+      "orientations": 30,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "001110000000",
+      "orientations": 20,
+      "second_sector_ports": 3,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 9,
+      "swaps_changing_shape": 9,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101110000000",
+      "orientations": 60,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111110000000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "100011000000",
+      "orientations": 60,
+      "second_sector_ports": 3,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 11,
+      "swaps_changing_shape": 8,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "110011000000",
+      "orientations": 60,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 12,
+      "swaps_changing_shape": 10,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101011000000",
+      "orientations": 60,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "011011000000",
+      "orientations": 30,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111011000000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "100111000000",
+      "orientations": 30,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "110111000000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111111000000",
+      "orientations": 30,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "100010100000",
+      "orientations": 20,
+      "second_sector_ports": 3,
+      "components_by_sector": [
+        1,
+        3
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "110010100000",
+      "orientations": 30,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        3
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101010100000",
+      "orientations": 60,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "011010100000",
+      "orientations": 60,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111010100000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 19,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "001110100000",
+      "orientations": 30,
+      "second_sector_ports": 4,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 10,
+      "swaps_changing_shape": 10,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101110100000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111110100000",
+      "orientations": 30,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111101100000",
+      "orientations": 10,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "110011100000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 15,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "101011100000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 17,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "011011100000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111011100000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "010111100000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 17,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "110111100000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "001111100000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 13,
+      "swaps_changing_shape": 13,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101111100000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "011111100000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111111100000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "110011110000",
+      "orientations": 30,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "101011110000",
+      "orientations": 30,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "011011110000",
+      "orientations": 10,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111011110000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111111110000",
+      "orientations": 15,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "110011001000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 13,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "101011001000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 19,
+      "swaps_changing_shape": 15,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111011001000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "010111001000",
+      "orientations": 12,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 15,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "110111001000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "101111001000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111111001000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 15,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111010101000",
+      "orientations": 30,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 20,
+      "swaps_changing_shape": 20,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "001110101000",
+      "orientations": 60,
+      "second_sector_ports": 5,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 11,
+      "swaps_changing_shape": 9,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101110101000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "011110101000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111110101000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 17,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "101011101000",
+      "orientations": 30,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 20,
+      "swaps_changing_shape": 20,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111011101000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 19,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "001111101000",
+      "orientations": 60,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "101111101000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 17,
+      "swaps_changing_shape": 17,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "011111101000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111111101000",
+      "orientations": 60,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "110100111000",
+      "orientations": 30,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 12,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "011100111000",
+      "orientations": 30,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 12,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111100111000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 13,
+      "swaps_changing_shape": 13,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "110110111000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111110111000",
+      "orientations": 30,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111001111000",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111101111000",
+      "orientations": 30,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111011111000",
+      "orientations": 30,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "110111111000",
+      "orientations": 60,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "101111111000",
+      "orientations": 30,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 16,
+      "ports_resolving_hidden_orientation": 4
+    },
+    {
+      "word": "111111111000",
+      "orientations": 60,
+      "second_sector_ports": 9,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 13,
+      "swaps_changing_shape": 8,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "110011001100",
+      "orientations": 20,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 12,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101011001100",
+      "orientations": 20,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 18,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111011001100",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 13,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "010111001100",
+      "orientations": 12,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 10,
+      "swaps_changing_shape": 10,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "110111001100",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 11,
+      "swaps_changing_shape": 9,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111111001100",
+      "orientations": 60,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 12,
+      "swaps_changing_shape": 10,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101010101100",
+      "orientations": 12,
+      "second_sector_ports": 6,
+      "components_by_sector": [
+        2,
+        2
+      ],
+      "unlike_seams": 20,
+      "swaps_changing_shape": 20,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111010101100",
+      "orientations": 60,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 19,
+      "swaps_changing_shape": 15,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101110101100",
+      "orientations": 12,
+      "second_sector_ports": 7,
+      "components_by_sector": [
+        1,
+        2
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 15,
+      "ports_resolving_hidden_orientation": 3
+    },
+    {
+      "word": "111110101100",
+      "orientations": 60,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 14,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111011101100",
+      "orientations": 60,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 16,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "011111101100",
+      "orientations": 30,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 10,
+      "swaps_changing_shape": 10,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111111101100",
+      "orientations": 60,
+      "second_sector_ports": 9,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 11,
+      "swaps_changing_shape": 8,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "101011111100",
+      "orientations": 30,
+      "second_sector_ports": 8,
+      "components_by_sector": [
+        3,
+        1
+      ],
+      "unlike_seams": 18,
+      "swaps_changing_shape": 14,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111011111100",
+      "orientations": 60,
+      "second_sector_ports": 9,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 13,
+      "swaps_changing_shape": 11,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "110111111100",
+      "orientations": 20,
+      "second_sector_ports": 9,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 9,
+      "swaps_changing_shape": 9,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111111111100",
+      "orientations": 30,
+      "second_sector_ports": 10,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 8,
+      "swaps_changing_shape": 4,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111111101010",
+      "orientations": 20,
+      "second_sector_ports": 9,
+      "components_by_sector": [
+        3,
+        1
+      ],
+      "unlike_seams": 15,
+      "swaps_changing_shape": 12,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111111111010",
+      "orientations": 30,
+      "second_sector_ports": 10,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 10,
+      "swaps_changing_shape": 6,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111111110110",
+      "orientations": 6,
+      "second_sector_ports": 10,
+      "components_by_sector": [
+        2,
+        1
+      ],
+      "unlike_seams": 10,
+      "swaps_changing_shape": 10,
+      "ports_resolving_hidden_orientation": 2
+    },
+    {
+      "word": "111111111110",
+      "orientations": 12,
+      "second_sector_ports": 11,
+      "components_by_sector": [
+        1,
+        1
+      ],
+      "unlike_seams": 5,
+      "swaps_changing_shape": 0,
+      "ports_resolving_hidden_orientation": 1
+    },
+    {
+      "word": "111111111111",
+      "orientations": 1,
+      "second_sector_ports": 12,
+      "components_by_sector": [
+        0,
+        1
+      ],
+      "unlike_seams": 0,
+      "swaps_changing_shape": 0,
+      "ports_resolving_hidden_orientation": 1
+    }
+  ],
+  "local_kraus_audit": {
+    "oriented_seams": 60,
+    "contrasts": [
+      0.0,
+      0.25,
+      0.75,
+      1.0,
+      1.4142135623730951
+    ],
+    "max_pullback_error_below": 1e-13,
+    "fixed_single_port_effect_dimensions_at_contrasts_0_and_0_25": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "two_distance_records": [
+    {
+      "charted_pair": [
+        0,
+        2
+      ],
+      "distance": 2,
+      "unequal_seams": 10,
+      "sum_of_squared_mismatches": "20/3",
+      "after_full_sweeps": 8,
+      "charts": [
+        {
+          "physical_word": "101000000000",
+          "physical_pair": [
+            0,
+            2
+          ],
+          "original_word_read": {
+            "probability": 1.0,
+            "hits": 65536,
+            "misses": 0
+          }
+        },
+        {
+          "physical_word": "010100000000",
+          "physical_pair": [
+            1,
+            3
+          ],
+          "original_word_read": {
+            "probability": 1.0,
+            "hits": 65536,
+            "misses": 0
+          }
+        }
+      ]
+    },
+    {
+      "charted_pair": [
+        0,
+        3
+      ],
+      "distance": 3,
+      "unequal_seams": 10,
+      "sum_of_squared_mismatches": "20/3",
+      "after_full_sweeps": 8,
+      "charts": [
+        {
+          "physical_word": "100100000000",
+          "physical_pair": [
+            0,
+            3
+          ],
+          "original_word_read": {
+            "probability": 1.0,
+            "hits": 65536,
+            "misses": 0
+          }
+        },
+        {
+          "physical_word": "011000000000",
+          "physical_pair": [
+            1,
+            2
+          ],
+          "original_word_read": {
+            "probability": 1.0,
+            "hits": 65536,
+            "misses": 0
+          }
+        }
+      ]
+    }
+  ],
+  "position_transfer": {
+    "ordered_seam": [
+      0,
+      1
+    ],
+    "launch_word": "10",
+    "mamenas_visser_contrast_squared": "2/3",
+    "mamenas_visser_record": {
+      "00": {
+        "probability": 0.0,
+        "count": 0
+      },
+      "01": {
+        "probability": 0.0,
+        "count": 0
+      },
+      "10": {
+        "probability": 1.0,
+        "count": 65536
+      },
+      "11": {
+        "probability": 0.0,
+        "count": 0
+      }
+    },
+    "swap_control_probability": 0.25,
+    "swap_control_record": {
+      "00": {
+        "probability": 0.0,
+        "count": 0
+      },
+      "01": {
+        "probability": 0.25,
+        "count": 16381
+      },
+      "10": {
+        "probability": 0.75,
+        "count": 49155
+      },
+      "11": {
+        "probability": 0.0,
+        "count": 0
+      }
+    },
+    "interval_echo_addressed_exposure": "pi/2",
+    "interval_echo_record": {
+      "00": {
+        "probability": 0.0,
+        "count": 0
+      },
+      "01": {
+        "probability": 0.5,
+        "count": 32790
+      },
+      "10": {
+        "probability": 0.5,
+        "count": 32746
+      },
+      "11": {
+        "probability": 0.0,
+        "count": 0
+      }
+    }
+  },
+  "phase_transfer": {
+    "booked_contrast_squared_both_launches": "2/3",
+    "phase_per_contact": 0.448296427778,
+    "cohorts": [
+      {
+        "launch_relative_sign": 1,
+        "source_quadrature": {
+          "probability": 0.716715463507,
+          "hits": 47027,
+          "misses": 18509
+        },
+        "receiver_quadrature": {
+          "probability": 0.333333333333,
+          "hits": 21883,
+          "misses": 43653
+        },
+        "receiver_quadrature_with_swap": {
+          "probability": 0.429178865877,
+          "hits": 28171,
+          "misses": 37365
+        }
+      },
+      {
+        "launch_relative_sign": -1,
+        "source_quadrature": {
+          "probability": 0.283284536493,
+          "hits": 18545,
+          "misses": 46991
+        },
+        "receiver_quadrature": {
+          "probability": 0.333333333333,
+          "hits": 21683,
+          "misses": 43853
+        },
+        "receiver_quadrature_with_swap": {
+          "probability": 0.320821134123,
+          "hits": 21008,
+          "misses": 44528
+        }
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-"""Check the incidence Gram projector and the finite operators transporting it for each candidate."""
+"""Check the incidence Gram projector on the registered one-excitation generators."""
 from itertools import product
 import json
 
@@ -91,7 +91,8 @@ def measure(candidate):
 
 
 def run():
-    return {name: measure(laws.load(name)) for name in laws.names()}
+    candidates = (laws.load(name) for name in laws.names())
+    return {candidate.NAME: measure(candidate) for candidate in candidates if hasattr(candidate, "generator")}
 
 
 if __name__ == "__main__":

@@ -1,0 +1,165 @@
+{
+  "charge": -1,
+  "launch_port": 5,
+  "receiving_ports": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "flight": 0.25,
+  "power": 12,
+  "effect": {
+    "real": [
+      [
+        [
+          -4.5580252108641384e-05,
+          1.068859946123219e-05,
+          4.041145426963064e-05,
+          -1.763205605486442e-05
+        ],
+        [
+          1.068859946123219e-05,
+          -3.4159412338920254e-05,
+          -1.1594333047288982e-05,
+          1.5941331451840318e-05
+        ],
+        [
+          4.041145426963064e-05,
+          -1.1594333047288982e-05,
+          -7.245538276846919e-05,
+          -2.951190017661557e-06
+        ],
+        [
+          -1.763205605486442e-05,
+          1.5941331451840318e-05,
+          -2.951190017661557e-06,
+          -2.9018123669381663e-05
+        ]
+      ],
+      [
+        [
+          -9.907786308635647e-05,
+          2.610460586959898e-05,
+          8.471421241603688e-05,
+          -3.5649580988741895e-05
+        ],
+        [
+          2.610460586959898e-05,
+          -6.157753346903434e-05,
+          -3.0385001550912327e-05,
+          3.401688682544337e-05
+        ],
+        [
+          8.471421241603688e-05,
+          -3.0385001550912327e-05,
+          -0.00012798126066680102,
+          1.4841689827189413e-06
+        ],
+        [
+          -3.5649580988741895e-05,
+          3.401688682544337e-05,
+          1.4841689827189413e-06,
+          -6.142555755100838e-05
+        ]
+      ]
+    ],
+    "imag": [
+      [
+        [
+          0.0,
+          -1.861285423580666e-06,
+          5.848217335275987e-06,
+          -5.7381591889574184e-06
+        ],
+        [
+          1.861285423580666e-06,
+          0.0,
+          -9.491264181736186e-06,
+          3.7321620573522144e-06
+        ],
+        [
+          -5.848217335275987e-06,
+          9.491264181736186e-06,
+          0.0,
+          -3.515802343191328e-06
+        ],
+        [
+          5.7381591889574184e-06,
+          -3.7321620573522144e-06,
+          3.515802343191328e-06,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          -1.6971132644822498e-06,
+          1.4015303241704988e-05,
+          -1.1970776202642409e-05
+        ],
+        [
+          1.6971132644822498e-06,
+          0.0,
+          -1.7173573276284967e-05,
+          6.622706146469305e-06
+        ],
+        [
+          -1.4015303241704988e-05,
+          1.7173573276284967e-05,
+          0.0,
+          -4.693299619579827e-06
+        ],
+        [
+          1.1970776202642409e-05,
+          -6.622706146469305e-06,
+          4.693299619579827e-06,
+          0.0
+        ]
+      ]
+    ]
+  },
+  "sectors": [
+    {
+      "source_effect_operator_norm_upper": 0.00010957318155418071,
+      "producer_native_operator_error_upper": 9.894164277391692e-07,
+      "spectral_certificate": {
+        "dyadic_grid_bits": 52,
+        "orthogonality_F_upper": 5.217339342506805e-13,
+        "spectral_residual_F_upper": 3.270877139310051e-12,
+        "unitary_generator_error_upper": 2.205949121935612e-11,
+        "native_H_norm_upper": 20.5,
+        "eigenvalue_abs_upper": 15.511868974998656,
+        "integer_limb_products_exact": true
+      }
+    },
+    {
+      "source_effect_operator_norm_upper": 0.00022207142645718338,
+      "producer_native_operator_error_upper": 1.7273780656978509e-06,
+      "spectral_certificate": {
+        "dyadic_grid_bits": 52,
+        "orthogonality_F_upper": 5.206193384478899e-13,
+        "spectral_residual_F_upper": 3.276061988368471e-12,
+        "unitary_generator_error_upper": 2.291054357548157e-11,
+        "native_H_norm_upper": 21.5,
+        "eigenvalue_abs_upper": 16.21370008200025,
+        "integer_limb_products_exact": true
+      }
+    }
+  ],
+  "source_hashes": {
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/q_effects.py": "af33e072de57f79cfba78c6a50abbfeaf98039fb6aecbc265a0e7f556612824a",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/calibration.json": "a09c1d712101ca0c03f70fedafc87b00566ce4c06ccd872e1a5930651d57b55b",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/meter.json": "4d6a93fea4b9a9cd901b4f30e3575ab4e929cd24cf5f4d24f073799f3666e187",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/generate.py": "e6a181e3edf7ced0a0cb9654d10bf772706de52d1495e8a0177609ae47a4db07",
+    "code/matched_einstein_limit/native_overlap_stress/measure.py": "1cc91e5fca0874b70bb3ddec0ad75a589b6cd823eff44adeb44d8d5cef90e4d6"
+  }
+}

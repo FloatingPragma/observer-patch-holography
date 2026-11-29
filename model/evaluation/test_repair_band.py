@@ -9,10 +9,11 @@ from model.executable_model import cell, laws
 from . import repair_band
 
 
-def test_archive_covers_the_registered_response_of_every_candidate():
+def test_archive_covers_every_registered_generator_response():
     measured = repair_band.run()
     saved = json.loads(Path(repair_band.__file__).with_suffix(".json").read_text())
-    assert set(measured) == set(saved) == set(laws.names())
+    generator_laws = {name for name in laws.names() if hasattr(laws.load(name), "generator")}
+    assert set(measured) == set(saved) == generator_laws
     for name, row in measured.items():
         archived = saved[name].copy()
         errors = archived.pop("frobenius_errors")

@@ -12,6 +12,8 @@ import LabeledEventReadout
 import BaryonDimensionSix
 import NeutralClusterEnergy
 import ReleasedWingEnergy
+import OPHScreen.WallDispersionRecords
+import OPHScreen.ClockedMatterWaveRecords
 import EndpointGroundWork
 import RoutedAttemptBudget
 import BipoSHInverseBoundary

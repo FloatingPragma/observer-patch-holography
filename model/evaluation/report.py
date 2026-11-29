@@ -4,6 +4,8 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
+from model.executable_model.laws import package_name
+
 from .assessment import ROOT, SHORT, STATUS, DECISIONS, EVIDENCE_KINDS, comparison_studies
 
 HERE = Path(__file__).resolve().parent
@@ -14,6 +16,7 @@ CHECKS = {
     'rotations': 'All 60 proper rotations preserve the generator',
     'rank_three_response': 'First distinct cell response level above the ground level has multiplicity three',
     'federation': 'Registered generator and basis cover native 20-, 80- and 320-cell boards',
+    'seam_cptp': 'Declared discrete seam channels have complete Kraus families on the cell',
     'parameters': 'Parameter declarations pass the provenance and vocabulary screen',
 }
 GRADES = {**STATUS, 'pass': 'Pass', 'fail': 'Fail', 'fulfilled': 'Demonstrated', 'fails': 'Counterexample'}
@@ -84,7 +87,7 @@ def measured(result, directory):
 def candidate_table(results, directory):
     lines = table('Candidate', 'Role', 'Example on its stated apparatus', 'Reason for its role')
     for r in results:
-        doc = f"model/candidate_laws/{r['candidate']}/README.md"
+        doc = f"model/candidate_laws/{package_name(r['candidate'])}/README.md"
         name = f"[{short(r)}]({local_link(doc, directory)})"
         lines.append(table_row(name, r['role'], measured(r, directory), DECISIONS.get(r['candidate'], r['summary'])))
     return '\n'.join(lines)
@@ -104,7 +107,7 @@ def scorecard(results):
              'Roles reflect the current investigation of patch clocks and bound matter on the spherical federation. Several rows use the same experiment at different scopes. Adding their grades would count the same evidence several times.', '',
              'The signed-defect experiment tests whether a transported orbital qubit acquires spinorial rotation and exchange phases. The gravity experiment tests how a second probe and an equal-energy seam source respond to a calibration on ordinary matter. The semiclassical comparison uses supplied Einstein evolution. [Matter and its controls](EVIDENCE.md#ft-matter) · [Universal coupling and its controls](EVIDENCE.md#g6) · [Ten timelike observers](EVIDENCE.md#g5) · [Optional light-ray comparisons](null_direction_comparisons.json)', '',
              '## Common carrier and parameter checks', '',
-             'These checks execute on the exposed generator, native register basis, declared rotations and parameter descriptions. A candidate that reuses a generator inherits its operator checks. Extra processes require separate tests. The multiplicity is a finite spectrum calculation. Uniform hopping on the icosahedron already has a triplet, and sharp port probabilities cannot distinguish H from −H*. Observer reconstruction is scored separately below.', '',
+             'The harness checks the exposed generator, native register basis and rotations, or the discrete seam channels on the cell. It checks parameter provenance for every candidate. Extra processes require separate tests. The multiplicity is a finite spectrum calculation. Uniform hopping on the icosahedron already has a triplet, and sharp port probabilities cannot distinguish H from −H*. Observer reconstruction is scored separately below.', '',
              *table('What is checked', *names)]
     for key, title in CHECKS.items():
         lines.append(table_row(title, *(GRADES.get(r['checks'].get(key, {}).get('status'), 'Unmeasured') for r in results)))
@@ -185,7 +188,7 @@ def evidence_ledger(results):
         lines.extend(['### JOINT-' + key, '', definition['requirement'], ''])
         for r in results:
             case = r['joint'][key]
-            sources = [os.path.normpath(f"model/candidate_laws/{r['candidate']}/{s}") for s in case['evidence']]
+            sources = [os.path.normpath(f"model/candidate_laws/{package_name(r['candidate'])}/{s}") for s in case['evidence']]
             note = case['note'] or 'No joint realization is registered.'
             lines.append(f"- **{short(r)} · {GRADES[case['status']]}.** {note} {links(sources)}".rstrip())
         lines.append('')

@@ -1,0 +1,13 @@
+# Positive growth histories and the ACT angular shape
+
+Keep the parent package's source sizes, mean-calibrated count moments, ten ACT-only bands and full lens-only covariance fixed. Read its inputs without changing its source or receipts. The target is the family of nonnegative scale-independent source-power histories, rather than one prescribed growth curve. Every fitted history is a retrospective compatibility witness or sensitivity calculation. It is not an independent prediction from OPH records.
+
+Under the declared Limber mapping a history gives a positive mixture of the band windows W_b(theta), where theta=L/chi, L is the comoving side of a source pool and chi is comoving distance. Allow all positive amplitudes and the complete low-redshift tail. Separate that shape-only cone from the narrower fixed-mean density family rho(x,z)=rho_bar(z)[1+g(z)delta(x,0)]. A quiet parent pool has delta=-1, so this latter family requires 0<=g<=1. Positivity of the power spectrum alone does not impose this density constraint.
+
+Search for an explicit finite sum of broad, positive radial bumps with no multipole-dependent amplitudes. Declare the bump shape and preserve its full support. Compute the implied redshift history for every admitted source size. Retain its maximum multiplier, redshift support, finite-source counts and any conflict with the parent source's weak-field or covariance regime. A scalar growth history does not provide a nonlinear source-formation model.
+
+For exclusions, distinguish sampled numerical optimization from a continuum statement. Test a source-window dual on its complete angular interval with exact rational Taylor bounds for the cube orientation average. Bound any redshift-cut conversion by rational FLRW distance integrals. Also derive source-support and fixed-mean multiplier inequalities that do not require a chosen growth curve. Give the low-redshift fraction required by the same covariance region, with all admitted profiles and normalization assumptions stated.
+
+Use the published Gaussian compression as a conditional mean-vector comparison. A rational covariance-distance threshold of 19 is used for certificates and is more conservative than the nominal ten-dimensional 95% threshold. No alternate-sky coverage is claimed without its sampling covariance and reconstruction response. The sparse and compact parent populations retain their domain limitations.
+
+The source projection is Limber. Do not present narrow radial atoms as a physical forecast. Test the broad witness with a non-Limber or controlled projection check, and compare against the supplied CAMB lensing reference. An untested low-redshift or unequal-time assumption is stated rather than hidden inside a fitted history.

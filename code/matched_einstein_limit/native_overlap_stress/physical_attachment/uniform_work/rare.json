@@ -1,0 +1,51 @@
+{
+  "scope": "Complete receiving-flag entropy contribution on the same channel, with source-local norm and independently certified native reference support; no outcome is postselected.",
+  "bound": "For direction D, rare entropy derivative magnitude<=sum_b c_b*||D_b||op + c_over*sum_b||D_b||1. The fair bank factor1/2 is already in c_b.",
+  "sectors": [
+    {
+      "source_operator_norm_entropy_coefficient": 0.0019113549075293662,
+      "receiving_map_trace_upper": 0.00019084798605969704,
+      "receiving_map_trace_lower": 0.00019084798605950614,
+      "receiving_input_operator_error_upper": 4.5242696125749187e-10,
+      "conditional_head_HS_error_upper": 9.302839475652993e-11,
+      "reference_head_eigenvalue_lower": 1.9999789472631576e-09,
+      "reference_outside_probability_lower": 1.8844283962047e-05,
+      "reference_log_operator_norm_upper": 20.030129182830322,
+      "exact_flight_certificate": {
+        "integer_bits": 160,
+        "limb_bits": 30,
+        "limb_count": 8,
+        "degree": 64,
+        "twice_H_row_sum": 41,
+        "full_four_column_operator_error_upper": 5.151103988202466e-42
+      }
+    },
+    {
+      "source_operator_norm_entropy_coefficient": 0.0020379929744661894,
+      "receiving_map_trace_upper": 0.00019032057059235338,
+      "receiving_map_trace_lower": 0.000190320570592163,
+      "receiving_input_operator_error_upper": 4.5262220248930034e-10,
+      "conditional_head_HS_error_upper": 9.28147718664134e-11,
+      "reference_head_eigenvalue_lower": 4.999947368157894e-10,
+      "reference_outside_probability_lower": 4.731889940149425e-06,
+      "reference_log_operator_norm_upper": 21.4164235439516,
+      "exact_flight_certificate": {
+        "integer_bits": 160,
+        "limb_bits": 30,
+        "limb_count": 8,
+        "degree": 64,
+        "twice_H_row_sum": 43,
+        "full_four_column_operator_error_upper": 3.032166921435496e-41
+      }
+    }
+  ],
+  "overflow_per_source_trace_norm_upper": 2.4359389100540815e-26,
+  "numerical_assumptions": "Inherited IEEE basic arithmetic and geometric-kernel absolute library allowance1e-12. Input-map dense products have inner lengths3840/48, at most4 source columns and receiver Frobenius norm<=sqrt48; the1024*u*3840 allowance encloses their normwise forward error, plus certified polar, phase and quarter-time generator errors.",
+  "source_hashes": {
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/rare_envelope.py": "8cfa33854c43813c0817747431e86f10e3b469cd973ecaffbe56a3dfc6568d7a",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/experiment.py": "515144447d4db11cb61c254cc3d85ca61547a4ca0852a6a6003b0a79227dd3fa",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/meter.json": "4d6a93fea4b9a9cd901b4f30e3575ab4e929cd24cf5f4d24f073799f3666e187",
+    "code/matched_einstein_limit/native_common_geometry/metric_test/calibration.json": "a09c1d712101ca0c03f70fedafc87b00566ce4c06ccd872e1a5930651d57b55b",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/modular_score/results.json": "05e7ac3715105744b7069fba527850e72bb79c3a5109f467865e8cdde12535a1"
+  }
+}

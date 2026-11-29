@@ -267,6 +267,68 @@ theorem coincidence_mass_le_ordinary {ι : Type*} (sites : Finset ι)
   intro i hi
   exact mul_le_of_le_one_right (mul_nonneg (hw i hi) (hl i hi)) (hr i hi)
 
+/-- A comparison of two independent word lotteries measures their match
+probability. Together with the two singles this determines the source's
+coincidence frequency when the reference has nonzero mixed contrast. -/
+theorem coincidence_from_reference_match
+    (a b c d q00 q01 q10 q11 : ℝ) (norm : a + b + c + d = 1)
+    (resolved : q00 - q01 - q10 + q11 ≠ 0) :
+    let traveller := c + d
+    let home := b + d
+    let matched := a*q00 + b*q01 + c*q10 + d*q11
+    (matched - q00 - (q10-q00)*traveller - (q01-q00)*home) /
+      (q00-q01-q10+q11) = d := by
+  dsimp
+  apply (div_eq_iff resolved).2
+  linear_combination q00 * norm
+
+/-- Error in total counted mass when the reference census is (12,10,3,8)/33.
+The error bounds apply to the shared record frequencies, however acquired. -/
+theorem reference_match_mass_error (du dt dh eu et eh : ℝ)
+    (hu : |du| ≤ eu) (ht : |dt| ≤ et) (hh : |dh| ≤ eh) :
+    |(33*du + 16*dt + 2*dh)/7| ≤ (33*eu + 16*et + 2*eh)/7 := by
+  rw [abs_le] at hu ht hh ⊢
+  constructor <;> linarith [hu.1, hu.2, ht.1, ht.2, hh.1, hh.2]
+
+/-- Two single rates on the same service constrain their coincidence rate.
+Conversely the four displayed word probabilities realize every rate in this
+interval. This concerns address lotteries on the four binary words. -/
+theorem feasible_coincidence_iff (t h c : ℝ) :
+    (0 ≤ 1-t-h+c ∧ 0 ≤ h-c ∧ 0 ≤ t-c ∧ 0 ≤ c) ↔
+      (max 0 (t+h-1) ≤ c ∧ c ≤ min t h) := by
+  rw [max_le_iff, le_min_iff]
+  constructor
+  · rintro ⟨a, b, d, e⟩
+    exact ⟨⟨e, by linarith⟩, ⟨by linarith, by linarith⟩⟩
+  · rintro ⟨⟨a, b⟩, c', d⟩
+    exact ⟨by linarith, by linarith, by linarith, a⟩
+
+/-- The established lower source bound transfers at a positive ordinary
+coupling into the spherical exterior's inward acceleration magnitude. -/
+theorem minimum_coincidence_pull (t h c gain radius : ℝ)
+    (bound : max 0 (t+h-1) ≤ c) (hg : 0 < gain) (hr : 0 < radius) :
+    gain * max 0 (t+h-1) / radius^2 ≤ gain*c / radius^2 := by
+  exact div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left bound hg.le) (pow_pos hr 2).le
+
+assert_no_sorry coincidence_from_reference_match
+assert_no_sorry reference_match_mass_error
+assert_no_sorry feasible_coincidence_iff
+assert_no_sorry minimum_coincidence_pull
+/-- Two exterior mass lengths and the source frequencies identify the ratio of
+the two active mass weights even if the common coupling and mass unit are unknown. -/
+theorem relative_active_mass (gain ordinary extra t0 t c : ℝ)
+    (hg : gain ≠ 0) (ho : ordinary ≠ 0) (ht : t0 ≠ 0) (hc : c ≠ 0) :
+    (t0 * (gain * (ordinary*t + extra*c)) / (gain*ordinary*t0) - t) / c =
+      extra / ordinary := by
+  field_simp
+  <;> ring
+
+assert_no_sorry relative_active_mass
+#print axioms relative_active_mass
+#print axioms coincidence_from_reference_match
+#print axioms reference_match_mass_error
+#print axioms feasible_coincidence_iff
+#print axioms minimum_coincidence_pull
 assert_no_sorry coincidence_mass_le_ordinary
 assert_no_sorry two_observer_dust_vacuum
 assert_no_sorry RegularShell.energy_slope

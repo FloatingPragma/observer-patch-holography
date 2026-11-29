@@ -1,5 +1,6 @@
 \documentclass[11pt]{article}
 \input{tex_fragments/DERIVATION_PAPER_PREAMBLE.tex}
+\usepackage{tabularx}
 
 \title{Recovering Observer Spacetime and Einstein Dynamics\\
 from Overlap Consistency}
@@ -18,142 +19,875 @@ from Overlap Consistency}
 \end{center}
 
 \begin{abstract}
-We give conditions under which observations on overlapping patches admit
-a common spacetime description. A rank-three sector of finite screen
-responses supplies three spatial components. On a specified radial product,
-a free field on a smooth static Lorentzian metric reproduces every finite
-admissible menu of scalar-wave observations to any prescribed tolerance.
-For gravitational dynamics, ten timelike observers suffice to determine
-every Einstein component relative to a common vacuum. Their modular
-stress, boundary area at fixed proper volume and entropy-stationarity
-errors must vanish faster than the fourth power of the proper radius.
-An alternative theorem uses balance in nine null directions and
-conservation to recover the equation up to a cosmological constant.
-In an executable spherical model, finite patches compare a prepared
-modular charge with the energy of propagating matter and measure energy
-currents and directional torques at shared boundaries. Two stationary
-states with identical passive exterior records carry opposite internal
-currents, limiting which local stress those records can resolve.
-On one prepared finite source, increasing ordinary energy or weakening
-an overlap correlation increases entropy and reduces the area of a
-clock survey at fixed surveyed volume. The two changes share one
-independently calibrated coefficient. At the constrained finite equilibrium,
-three differently placed material instruments recover the same entropy
-response for every variation at fixed survey volume. Two material cameras
-also give reciprocal angular images when their receivers are calibrated to
-the source. Clock records also show a smaller surveyed volume after a prepared energy increase and after weakening an overlap correlation. Six stations admit an
-exact smooth three-dimensional realization of their reciprocal ranges.
-These same ranges permit different directional curvatures at a measured
-station, identifying the additional geometric information a local test
-of Einstein dynamics requires.
-A separate homogeneous Einstein--scalar Hamiltonian gives exact null
-balance in every direction and permits a test with clock and field readings.
-In an extension with falling pressureless matter, independent pairs
-of local clock readings supply the regional entropy on shrinking balls
-throughout the regular interior. Separately weighed matter and surveyed
-proper area agree with it through fourth order in moving frames. A coupling
-calibrated by releasing a probe at ordinary mass predicts exterior redshift
-and interior light focusing when additional mass is assigned to joint records.
+Observers infer geometry and matter from shared clock, signal and work
+records. We connect a finite Einstein theorem to measurements that test its
+premises on the same construction. Saturation of a regional entropy bound
+forces stationarity at fixed proper volume. An entropy surplus then requires
+an area deficit. Ten moving observers determine every component of the
+Einstein residual from three independently measured entropy, area and stress
+errors. A controlled refinement makes that residual vanish. A specified
+pressureless material with permanent clock pairs realizes the complete
+implication throughout a regular interior and predicts held exterior clock,
+release and light records at an ordinary calibration. Native overlap
+experiments measure modular charge and finite-volume entropy response,
+while controls identify the additional proper-region and stress
+measurements required to apply the same theorem. Once overlap records
+supply that stress, their gravitational contribution is required at the
+ordinary coupling. Its astronomical interpretation additionally requires
+a predicted spatial distribution and abundance. We give the finite proofs,
+source assumptions, quantitative uncertainty bounds and experimental
+comparisons for every step.
 \end{abstract}
 
 \input{tex_fragments/INTERPRETATION_CONVENTIONS.tex}
 
-\section*{This paper's hypothesis and place in the tower}
-\addcontentsline{toc}{section}{This paper's hypothesis and place in the tower}
+\tableofcontents
+\clearpage
 
-This paper sits at layers 4 and 6 of the tower. Its hypothesis is that the
-clocks, causal order and spatial geometry an observer reads are effective
-descriptions of the records that observers agree on, and that Einstein
-dynamics is the coarse-scale response of those descriptions to their own
-matter. The executable model of the programme~\cite{ophmodel} places loads
-$0$, $1$ or $2$ on the ports of federations of twelve-port icosahedral cells
-and a private memory on every seam. One cell is one native observer, its
-twelve ports are its interfaces, and larger observers are finite, possibly
-overlapping patches of cells. The main candidate law, Interval Echo, uses
-the seam interaction of the reference candidate
-A-contrast-memory-spherical-v1, the contrast-memory law, at coupling
-$\kappa=8$: the exchange of loads across seams plus an agreement energy that
-lowers the energy of a seam whose two ports both hold a load. Observers
-count their own events and admit a seam record only when both ends agree. On
-the agreed records the contrast-memory interaction reproduces particle
-stability, by a theorem that holds for every number of cells, and Interval
-Echo inherits that theorem. Interval Echo adds a clock that a finite
-observer patch carries with it, and a clock that travels and returns reproduces the relativistic factor built into the closing filter for a routed reciprocal pulse (Appendix~\ref{app:source-causal-order}). Under the
-second candidate law on the same carrier, the scalar channel, an object on
-four seams is kept for every interval and carries a prepared clock that an
-observer reads in units of its own reference.
+\section{Gravity in the observers' shared description}
+\label{sec:gravity-record-chain}
 
-The state of that simulation is no spacetime, and its carrier is hardware of
-the computation. A test of the model compares distributions of admissible
-observer records with what observers in our world record. This paper
-supplies the bridge on the side of the theory. Observers who inhabit the
-simulation can describe their experiences as relativistic $3{+}1$D continuum
-spacetimes on the premises that this paper states: the smooth effective field
-descriptions of
-Proposition~\ref{prop:smooth-effective-descriptions} reproduce every finite
-admissible menu of their readouts, the rank-three source quotient supplies
-the spatial carrier, and the causal and count limits of
-Appendix~\ref{app:source-causal-order} supply order, volume and proper-time
-ratios. The model supplies part of these premises with its own
-records~\cite{ophmodel}. Its cell is the twelve-port carrier whose Gram
-matrix has rank three, and one load under its seam interaction moves with
-half the port Laplacian, whose slowest nontrivial band is that rank-three
-space. Its observers count their own events, and two shared records fix the
-relation between the counts of two observers. Under Interval Echo the
-observers' own light-pulse speeds and reunion counts reproduce the travelling clock filter calibration within about one part in a
-thousand on three journeys. The premises that it does not supply in the form
-these theorems consume are readouts that are polynomials in the Weyl
-operators of a free field on the radial cylinder, for the smooth effective
-field descriptions; a jointly authenticated order of events with its
-placement and count-volume convergence on a refinement family, for the
-causal and count limits; and regional entropy, area and stress readouts, for
-the Einstein theorems. The finite constructions
-below are separately declared services with their own hypotheses.
+An observer determines distance by exchanging signals and comparing clocks,
+volume by surveying a region, and matter by the work and momentum exchanged
+with a probe. Overlapping observers compare records of the same events.
+A metric and a stress tensor are descriptions of those agreed comparisons.
+The question is which relation between them the measured entropy requires.
 
-The paper proves finite and analytic theorems under displayed premises. The
-rank-three source Gram quotient and its $1+3$ Lorentz carrier are exact. On
-supplied conservative Fibonacci populations with a complete local read law and
-model clock, the causal order and counts converge to flat $1+3$ spacetime and a
-count clock reads proper-time ratios. Cap modular covariance gives Lorentz
-kinematics on the support-visible geometric subnet. Two constructions give
-$G_{ab}+\Lambda g_{ab}=8\pi G\langle T_{ab}\rangle$. In the first,
-balanced null contractions on nine directions, together with Ward and
-Bianchi identities, fix the equation up to a constant
-(Figure~\ref{fig:einstein-chain}). In the second, matched fixed-volume
-area and modular stress on ten timelike directions yield the tensor
-equation directly when their stationarity and approximation errors are
-$o(\ell^4)$ at proper radius $\ell$. Its null contractions then follow.
-The physical realization draws on the following premises on one refinement tower:
+The proposed mechanism is local. At the same proper volume, additional
+bulk entropy consumes part of the region's information capacity. If the
+reference saturates a common generalized-entropy bound, the boundary
+contribution must decrease. The small-ball area formula translates this
+change into curvature. Observers moving in different directions determine
+the different components of the same curvature and stress. Ten such
+comparisons determine the Einstein equation, including its timelike trace.
+The measured entropy supplies a source even when a direct microscopic
+force measurement has insufficient sensitivity.
+
+Each implication has a definite domain. Agreement of descriptions makes
+physical readouts well defined on their common record quotient. Entropy
+stationarity is a further property of the regional record law. For example,
+a fixed-capacity binary register at probability $p$ has entropy derivative
+$\log[(1-p)/p]$, which vanishes at its uniform reference. Its capacity
+alone leaves that derivative undetermined. In the argument below a saturated
+bound supplies stationarity, and the executable construction must establish
+that bound, or directly establish the required stationarity estimate.
+
+\subsection{The construction and its observable domain}
+
+Interval Echo acts on ports of a spherical federation of twelve-port cells
+with private seam memories. A local observer reads ports and serviced
+records, while a larger observer combines finitely many such reports.
+The contrast-memory interaction at $\kappa=8$, its preparations and the
+physical instruments are specified in the executable-model paper
+\cite{ophmodel}. A rank-three response sector supplies spatial directions.
+Proper distance, a rest slice and a physical clock additionally require
+compatible ranging records. Appendix~\ref{app:source-causal-order} gives the
+causal and count constructions, and
+Appendix~\ref{app:smooth-effective-descriptions} gives the finite-menu
+scalar-field description under its radial and state assumptions.
+
+A second, fully specified construction extends published records with
+falling pressureless matter, material clock pairs and a spherical optical
+law. Section~\ref{sec:worked-gravity} establishes its Einstein balance.
+Both constructions use observers' records. A conclusion transfers between
+them when their preparations, joint instruments and refinement maps are
+identified. The tables below specify the domain of every measurement.
+
+\begin{definition}[Matched regional observations]
+\label{def:matched-gravity-records}
+At an event, observers use one Lorentzian geometry $g$ with signature
+$(-,+,+,+)$, a common vacuum reference and the same prepared material.
+For each local unit timelike direction $u$, they select a proper ball
+of volume $4\pi\ell^3/3$ on its orthogonal rest slice. They record the
+vacuum-subtracted bulk entropy $s_u$, the boundary-area change $a_u$,
+and the independently measured action-stress contraction $T_{uu}$.
+Their comparisons transport the event, tetrad, units and reference on
+shared regions. An ordinary-material calibration fixes one positive
+area coefficient $\eta$ before an overlap-source intervention.
+\end{definition}
+
+The bulk entropy is the entropy of the specified joint outcome register,
+conditional on the preparation and settings. The register includes its
+complementary outcomes. Unobserved preparation labels and apparatus
+randomness enter only when the stated instrument records them.
+The stress is obtained from matter propagation, work and momentum flux,
+with the Hilbert-action convention
+$T_{ab}=-2(\sqrt{-g})^{-1}\delta I_{\rm matter}/\delta g^{ab}$.
+Geometry and stress have independent readouts on this same domain.
+
+The physical premises used throughout the paper are
 \begin{enumerate}\setlength{\itemsep}{1pt}
-\item[(G1)] a Lorentzian event and geometry domain with the required
-  locality, differentiability, causal and count/volume limits;
-\item[(G2)] geometrically normalized cap modular flow whose directional charges
-  define the same matter stress tensor used in propagation and interactions;
-\item[(G3)] its Ward identity, independent of the Einstein equation;
-\item[(G4)] the edge-center entropy split and area normalization, the modular
-  first law, and generalized-entropy stationarity at fixed proper volume;
-\item[(G5)] controlled small-ball remainders and enough observer
-  directions for the chosen tensor reconstruction;
-\item[(G6)] universal coupling, a common vacuum reference and one positive
-  Newton constant.
+\item[(G1)] compatible event, proper-region, clock and geometric readouts,
+with a nondegenerate Lorentzian limit where a continuum conclusion is used;
+\item[(G2)] a measured regional modular generator whose properly normalized
+leading contraction is the same stress that governs the material;
+\item[(G3)] conservation of that stress from its matter dynamics;
+\item[(G4)] the edge and centre convention, positive ordinary area calibration
+and fixed-proper-volume entropy stationarity;
+\item[(G5)] controlled errors on the same shrinking regions and enough
+observer directions to reconstruct the tensor;
+\item[(G6)] one coupling and vacuum convention for all admitted material,
+including any independently identified overlap stress.
 \end{enumerate}
+An experiment closes a premise by establishing its exact statement on
+this domain. Theorem~\ref{thm:regional-einstein-bound} then propagates its
+uncertainty to the conclusion. A separate detection of a much weaker final
+effect is an additional comparison. A physical laboratory application also
+requires an identified laboratory preparation and readout.
 
-\paragraph{What must hold on the observers' quotient.}
-Two descriptions of the same events may use different clocks and coordinates.
-After transporting their reports to a common frame, the proposed metric and
-source must give well-defined readings on their overlaps. A proof may work in
-any family of charts that covers the physical variations. For the entropy
-route there is a short sufficient argument. Suppose the regional records
-obey $S_{\rm bulk}+\eta A\leq C(V)$ near the reference, with equality
-there. Along every two-sided admissible curve of fixed proper volume the
-right side is constant, so $\delta S_{\rm bulk}=-\eta\,\delta A$.
-In a monitored two-load experiment the interior entropy obeys exactly this
-cancellation with the logarithm of the number of distinguishable exterior
-completions. Identifying its change with $\eta\,\delta A$ for the same
-proper ball would turn this record identity into geometric stationarity.
-The direct null route instead compares curvature with independently read
-stress in nine directions. Both routes allow prepared matter, calibrated
-instruments with different response functions, and local charts.
+\section{Why the geometric response is required}
+\label{sec:entropy-forces-geometry}
+
+\subsection{Stationarity on the shared record quotient}
+
+Let $q$ denote jointly recordable data, identified under changes of observer
+coordinates. All terms in the entropy comparison must descend to this
+quotient. A collection of observer charts suffices when it covers the
+admitted physical variations. Testing the volume-preserving derivative in
+each chart then tests it for every covered variation. This is the content
+of \nolinkurl{fixed_volume_on_chart_cover} in the Lean module
+\texttt{StationarityReadout}.
+
+\begin{theorem}[A saturated regional bound implies stationarity]
+\label{thm:record-stationarity}
+Let a two-sided differentiable family of admitted record preparations have
+constant proper volume near $t=0$. Suppose
+\[
+ S(t)+\eta A(t)\le C(V(t)),\qquad
+ S(0)+\eta A(0)=C(V(0)),\qquad \eta>0.
+\]
+Then $\dot S(0)+\eta\dot A(0)=0$.
+\end{theorem}
+\begin{proof}
+At fixed volume the right-hand side is constant. The differentiable
+left-hand side has a local maximum at zero, so its derivative vanishes.
+The Lean declaration
+\nolinkurl{saturated_ceiling_on_fixed_volume_path} checks this argument.
+The identification of $A$ with measured proper area belongs to the source.
+\end{proof}
+
+There is a finite record model of the bound. If a monitored joint register
+has $N$ equally weighted words and interior outcome $i$ admits $d_i$
+exterior completions, put $p_i^*=d_i/N$. For every interior distribution,
+\[
+ H(p)+\sum_i p_i\log d_i=\log N-D(p\Vert p^*)\le\log N.
+\]
+At $p=p^*$ the bound is saturated. Measuring the completion law establishes
+an entropy identity. Attaching $\sum_i p_i\log d_i$ to $\eta A$ on the
+same proper balls establishes the geometric premise that the theorem uses.
+Appendix~\ref{app:detailed-gravity-experiments} gives both completion
+measurements and the geometric controls.
+
+\subsection{Area, volume and the sign of the change}
+
+\begin{theorem}[An entropy surplus requires an area deficit]
+\label{thm:record-area-response}
+For two matched preparations at the same proper volume and calibration,
+suppose $|s_j+\eta a_j|\le e_j$, $j=0,1$. Then
+\[
+ s_1-s_0-e_0-e_1\le\eta(a_0-a_1)
+ \le s_1-s_0+e_0+e_1.
+\]
+If both preparations had one area $a$, at least one stationarity error
+would be $|s_1-s_0|/2$ or larger. An entropy surplus exceeding $e_0+e_1$
+therefore requires a smaller boundary area.
+\end{theorem}
+\begin{proof}
+Subtract the two signed residuals and apply the triangle inequality.
+The exact Lean declarations are
+\nolinkurl{two_stock_area_interval} and
+\nolinkurl{shared_area_error_floor} in \texttt{QuantitativeSmallBall}.
+\end{proof}
+
+This is the finite reason why keeping the same geometry would violate the
+measured consistency condition. At a fixed small proper radius, positive
+spatial curvature instead gives less volume. To recover the original
+volume the proper radius increases, while the boundary area decreases.
+These statements compare a proper-volume survey and an independent radial
+clock. A finite tetrahedron's volume alone does not specify that comparison.
+
+For nested shells of matched volumes $w_i$ with reference and sourced
+areas $a_i,b_i>0$, let $s_i+\eta(b_i-a_i)=e_i$. If the radial surveys obey
+$r_1-r_0=c+\sum_i(w_i/b_i-w_i/a_i)$, then exactly
+\[
+ r_1-r_0=c+\sum_i\frac{w_i(s_i-e_i)}{\eta a_i b_i}.
+\]
+The Lean theorem \nolinkurl{NestedVolumes.radius_identity} includes the
+independent clock discrepancy $c$. Positive entropy surplus on every shell
+and a controlled $c$ imply that a larger proper radius encloses the same
+volume. Inverting this monotone nested survey yields less volume at a fixed
+radius. An inward acceleration of a released body is a further observable,
+derived in Section~\ref{sec:mass-and-exterior}.
+
+\section{The finite Einstein tower}
+\label{sec:finite-record-einstein}
+
+\subsection{The three readings on one proper ball}
+
+Use natural units $\hbar=c=k_{\rm B}=1$. On the geodesic rest slice,
+$R^{(3)}=2G_{uu}$ at its centre. For proper radius $r$,
+\[
+ V(r)=\frac{4\pi r^3}{3}\left(1-\frac{R^{(3)}r^2}{30}+o(r^2)\right),
+ \qquad
+ A(r)=4\pi r^2\left(1-\frac{R^{(3)}r^2}{18}+o(r^2)\right).
+\]
+Eliminating the radius at fixed volume gives the coefficient
+$C_\ell=4\pi\ell^4/15$. Relative to the isotropic vacuum
+$G^{\rm ref}_{ab}=-\Lambda g^{\rm ref}_{ab}$,
+\[
+ a_u=-C_\ell(G_{uu}-\Lambda)+o(\ell^4).
+\]
+For a physical ball modular generator with kernel
+$2\pi(\ell^2-r^2)/(2\ell)$, the modular first law gives
+$s_u=2\pi C_\ell T_{uu}+o(\ell^4)$. The same coefficient follows from
+integrating $4\pi r^2(\ell^2-r^2)/(2\ell)$.
+These are two independently testable geometric and material identifications
+\cite{jacobson16}. Appendix~\ref{sec:modular-einstein-input} states the
+cap-modular hypotheses that provide a separate route to that kernel.
+
+\begin{theorem}[Ten regional comparisons bound every Einstein component]
+\label{thm:regional-einstein-bound}
+For matched observations of Definition~\ref{def:matched-gravity-records},
+let $G,T$ be symmetric forms in a common orthonormal tetrad. Use
+\[
+ u_0=(1,0,0,0),\quad (5/3,\pm(4/3)e_i)\ (1\le i\le3),\quad
+ (3,2,2,0),\ (3,2,0,2),\ (3,0,2,2).
+\]
+If the nonnegative errors bound all ten readings by
+\begin{align}
+ |s_u-2\pi C_\ell T_{uu}|&\le e_b,&
+ |a_u+C_\ell(G_{uu}-\Lambda)|&\le e_a,&
+ |s_u+\eta a_u|&\le e_s,
+ \label{eq:record-three-estimates}
+\end{align}
+then, for $X=G+\Lambda g-(2\pi/\eta)T$,
+\begin{equation}
+ \|X\|_{\max}\le\frac{17}{8\eta C_\ell}
+ (e_b+\eta e_a+e_s)
+ =\frac{255}{32\pi\eta\ell^4}(e_b+\eta e_a+e_s).
+ \label{eq:record-tensor-bound}
+\end{equation}
+\end{theorem}
+\begin{proof}
+All ten vectors are future unit timelike. In each direction the exact identity
+\[
+ \eta C_\ell X_{uu}=
+ (s_u-2\pi C_\ell T_{uu})+
+ \eta\{a_u+C_\ell(G_{uu}-\Lambda)\}-(s_u+\eta a_u)
+\]
+bounds $|X_{uu}|$. The rest reading determines $X_{00}$. Sums and
+differences of the opposite boosts determine the spatial diagonals and
+mixed time components. The remaining three readings determine the spatial
+off-diagonals. The inverse matrix has sharp maximum row sum $17/8$.
+The Lean declarations \nolinkurl{decoder_design}, \nolinkurl{decoder_bound}
+and \nolinkurl{small_ball_tensor_bound} prove these steps in
+\texttt{QuantitativeSmallBall}. Every occurrence of $s_u,a_u$ in the
+identity is the same measured pair at the same refinement.
+\end{proof}
+
+\begin{corollary}[Controlled refinement gives the Einstein equation]
+\label{thm:record-einstein-limit}
+Let the same physical family have $\ell_n\to0$, $\eta_n\to\eta_*>0$,
+and each error in \eqref{eq:record-three-estimates} be $o(\ell_n^4)$.
+Assume compatible event and tetrad maps, convergent stress and vacuum
+reference, and a $C^2$ metric limit whose Einstein tensor is the limit of
+the measured geometric forms. Then
+\[
+ G_{ab}[g]+\Lambda g_{ab}=8\pi G_NT_{ab},\qquad G_N=1/(4\eta_*).
+\]
+If $\eta_*$ is spacetime independent, $g$ is $C^3$, $T$ is $C^1$ and
+independently conserved, $\Lambda$ is constant on each connected component.
+\end{corollary}
+\begin{proof}
+Divide each error by $\ell_n^4$ in
+\eqref{eq:record-tensor-bound} and take the common-index limit. The Lean
+results \nolinkurl{normalized_error_tendsto} and
+\nolinkurl{tensor_tendsto_zero} check this step. The contracted Bianchi
+identity and matter Ward identity give $\nabla_b\Lambda=0$.
+The finite difference analogue with an explicit connectivity premise is
+\nolinkurl{lambda_constant}. Differential geometry and the identification
+of the convergent forms with metric curvature remain the stated analytic
+inputs to this finite theorem.
+\end{proof}
+
+The nonlinear conclusion uses actual finite contrasts from the reference
+throughout the admitted family, or controlled integration of its tangents.
+Stationarity and the first law at one reference yield the linearized equation
+there. The null route in Appendix~\ref{sec:einstein-tensor} uses nine null
+contractions, conservation and one vacuum datum to recover the same equation.
+
+\subsection{Which parts are checked in Lean}
+
+The proof chain has a finite algebraic core and source-specific analytic
+identifications. The following declarations state exactly their division.
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Paper result & Lean module and declaration & Source input \\
+\midrule
+Theorem~\ref{thm:record-stationarity} &
+\texttt{StationarityReadout}, \nolinkurl{saturated_ceiling_on_fixed_volume_path} &
+The saturated record bound uses measured proper area.\\
+Theorem~\ref{thm:record-area-response} &
+\texttt{QuantitativeSmallBall}, \nolinkurl{two_stock_area_interval} &
+Two entropy and area records at one positive calibration.\\
+Theorem~\ref{thm:regional-einstein-bound} &
+\texttt{QuantitativeSmallBall}, \nolinkurl{small_ball_tensor_bound} &
+Common proper regions, curvature and action stress with three error bounds.\\
+Corollary~\ref{thm:record-einstein-limit} &
+\texttt{QuantitativeSmallBall}, \nolinkurl{tensor_tendsto_zero} &
+Compatible refinement and geometric convergence.\\
+Theorem~\ref{thm:spherical-record-realization} &
+\texttt{SphericalDust}, \nolinkurl{RegularShell.curvature_entries} &
+The shell metric and its sectional-curvature calculation; clock-pair quadrature.\\
+Theorem~\ref{thm:overlap-response} &
+\texttt{DarkSector}, \nolinkurl{geometry_responds_to_all_charge} &
+The measured collar contribution is part of the same action stress.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The files are in
+\nolinkurl{Lean/ObserverPatchHolography/EinsteinBranch/}.
+Their checked declarations use the ordinary Lean logical axioms and carry
+\nolinkurl{assert_no_sorry} audits. The sphere's clock-pair coverage,
+proper-ball expansion and operational identification are proved analytically
+below and in its source protocol. A finite run checks the enrolled numerical
+instances; the analytic bounds establish the refinement statement.
+
+\section{A complete worked realization on clock-pair matter}
+\label{sec:worked-gravity}
+
+\subsection{One source, independent weighing and independent geometry}
+
+The spherical published-record material counts ordinary traveller posts and
+same-service coincidence posts in a fixed 33-address source. The ordinary
+stock is $(M_o,M_c)=(1/3,0)$ and the held stock is $(1/3,8/33)$.
+Each stock has worldline action $-\int ds\,dM_i$. Survey equipment and
+reservoir work are external to the regional source algebra in this
+instrument. The prescribed shell law and optical rule are
+\[
+ R\dot R^2=2G_NM(q),\quad \ddot R=-G_NM(q)/R^2,\quad
+ ds^2=-dt^2+R_q^2dq^2+R^2d\Omega^2,
+\]
+with $G_N=1/4$ in the material units. The source counts and shell volumes
+give $\rho_i=M_i'(q)/(4\pi R^2R_q)$ independently of the curvature
+calculation. The regular interior has $R=a(t)q$ and
+$\rho=3(M_o+M_c)/(4\pi a^3)$. Transporting this pressureless stress to a
+moving observer gives $T_{uu}=\rho\gamma^2$.
+
+Observers can weigh this source by a single shared reference comparison.
+Let $t,h$ be the two post frequencies and $u$ the probability that both
+bits match a word independently drawn from the measured reference counts
+$(12,10,3,8)/33$. Writing the four source probabilities as
+$(1-t-h+c,h-c,t-c,c)$ gives $33u=12-9t-2h+7c$.
+The coincidence stock is $c$ and the total action mass is $t+c$ on any
+address lottery. At fixed singles its modular contrast is
+$\Delta c\log(5/16)$. The probability of a joint silence is
+$1-t-h+c\ge0$. Consequently two observers who each post 20 times in
+the same 33 appointments force at least seven coincidences and an extra
+inward acceleration of at least $7/528$ at exterior radius two on this
+material. On eight separately generated journeys, these
+shared readings and the ordinary gain predicted the exterior clock and
+release mass lengths to within $2.76\times10^{-10}$. The shell and
+optical laws used for this prediction are specified above.
+
+The clock law also predicts an ensemble before either observer posts.
+The home half-contact resolves a fair bit independently of the traveller.
+For \(n\) ordinary posts the coincidence count is therefore binomial
+with parameters \(n,1/2\). Some of the measured action mass occurs by
+chance pairing. In the seed-31 source, the two singles predict six
+coincidences in 33 appointments under independent pairing. Eight occur.
+The measured modular change relative to the product source is
+\((2/33)\log(5/16)\). At ordinary coupling it predicts an exterior
+mass-length increment of \(1/66\), recovered by clock spacing and
+free release within \(2.58\times10^{-10}\). This identifies the
+correlated part of the pull on this material. Its unconditioned mean
+extra mass traces the ordinary source point for point at half its weight
+when positions are fixed independently of the home publications.
+
+The angular, radial and time Einstein entries obtained by differentiating
+the rod metric are $0,0,8\pi G_N\rho$ in a comoving orthonormal frame.
+The shell identities and their label derivatives establish these entries
+in \nolinkurl{SphericalDust.RegularShell.curvature_entries}. The metric
+formula, its curvature identification and the worldline action have an
+analytic derivation in the source protocol. Regular shell matching excludes
+a massive surface layer; surveys stay away from the density jump and shell
+focusing.
+
+\subsection{The regional entropy comes from comparing two readings}
+
+Each pair publishes fair signs $a,b\in\{-1,1\}$, with joint law
+$P_c(a,b)=(1+cab)/4$. The blank has $c_0=1/2$. A single endpoint has the
+same fair marginal under every source stock. Observers comparing both
+signs measure their changed correlation. The exact entropy identity is
+\[
+ H(P_c)-H(P_{c_0})=-\tfrac12\log3\,(c-c_0)-D(P_c\Vert P_{c_0}),\qquad
+ 0\le D\le\frac{(c-c_0)^2}{1-c_0^2}.
+\]
+A calibrated parity-phase instrument reads this same modular contrast.
+Every endpoint, clock setting and returned sign has an address retained
+under refinement. Missing coordinates are completed from the blank law
+with the observed coordinates fixed. The completion bits are apparatus
+outputs; they have the blank's stochastic restriction law. Physical
+readings shared by two observers agree on their common entries.
+
+At separation band $(D/2,D]$, permanent services have grid, separation and
+angular errors of order $D^2,D^2,D$, respectively. Their entropy exposure
+is $w=(8\pi\rho_0/15)h_D^3q_dq_n$. The declared clock law gives a leading
+pair response $w\sqrt{a_Aa_B}/(1-z^2)$ with $z$ its conformal time lag
+per separation. Integrating pairs wholly inside a moving proper ball gives
+\[
+ \gamma\int_0^1(1-\beta^2\mu^2)^{-3/2}\,d\mu=\gamma^2.
+\]
+This is the boost factor read independently from the dust stress. It is
+also the reason one list of rest-frame pair frequencies is insufficient
+for the moving-observer test.
+
+\begin{theorem}[Einstein balance on the specified spherical record material]
+\label{thm:spherical-record-realization}
+On a compact set of regular homogeneous interior events and a bounded
+boost range, the permanent clock-pair construction with the above mass,
+clock and optical laws has a cofinal finite refinement preserving every
+earlier public query law. For each admitted proper radius $\ell$,
+\[
+ s_u=2\pi C_\ell T_{uu}+O(\ell^5),\qquad
+ a_u=-C_\ell G_{uu}+O(\ell^6),\qquad
+ s_u+a_u=O(\ell^5).
+\]
+The bounds are uniform on those events and boosts. The same source action
+has conserved total stress. The resulting Einstein equation is
+$G_{ab}=2\pi(T^o_{ab}+T^c_{ab})$ with $\Lambda=0$.
+\end{theorem}
+\begin{proof}
+At each finite cutoff the sign tables, gates and clock programs define a
+normalized finite joint law. Refinement appends independent permanent
+bands, preserving the full earlier law including adaptive queries and
+retained references. The two-sign entropy identity bounds the nonlinear
+term by the summed squared correlation shifts. Spatial boundary cubes,
+angular quadrature, lag rounding and the curved-ball displacement contribute
+$O(\ell^5)$; omitted separations below $O(\ell^2)$ contribute the same
+order. The total relative entropy is $O(\ell^{12})$.
+The tangent-ball overlap integral and the displayed boost average give
+$2\pi C_\ell\rho\gamma^2$. The smooth equal-volume area expansion gives
+the second estimate with $O(\ell^6)$ remainder. The independently calculated
+shell tensor, $G_{uu}=2\pi T_{uu}$, then gives the third. The mass measures
+are conserved on geodesic worldlines, so their action stresses are
+conserved. Theorem~\ref{thm:regional-einstein-bound} and
+Corollary~\ref{thm:record-einstein-limit} apply at $\eta=1$.
+Appendix~\ref{app:clock-pair-refinement} proves the finite source law,
+compatible regional records and uniform error estimates. The executable
+protocol is specified in
+\nolinkurl{model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md}.
+\end{proof}
+
+The construction supplies a complete implication on its declared material.
+Its inverse-square shell response, optical clock law and mass-dependent
+pair exposures are inputs. The entropy and geometric readings test whether
+these inputs describe one consistent material in moving proper regions.
+The sphere's free-fall equation provides the exterior comparison; it is
+also part of the supplied spherical law. Deriving that response on the
+unchanged native candidate requires its own measured stress and geometry.
+
+\subsection{Measured estimates and controls}
+
+For a displaced observer with $u=(2,1,1,1)$ at $\ell=1/96$, independent
+sampling of the permanent pairs gives $s_u/\ell^4=3.0514$. Separate mass
+and clock readings predict $3.0453$, while equal-volume area at ordinary
+calibration gives $3.0465$. Freezing pair time lag gives $1.8486$ and
+omitting coincidence mass gives $1.7666$. These are numerical tests of the
+joint clock and stress identification at one finite scale.
+
+A separate enrolled line-memory instrument gives a largest normalized
+balance residual $3.81\times10^{-5},2.38\times10^{-6},1.49\times10^{-7}$
+at radii $1/512,1/2048,1/8192$. Its $150$ simulated outcome banks give a
+simultaneous $99\%$ mismatch bound of $1.56\times10^{-4}$ at the finest
+scale and distinguish half-strength joint mass by more than $1.3707$.
+The line instrument covers the enrolled balls. The permanent volume-filling
+pair construction establishes coverage throughout the regular interior.
+Sampling noise and the analytic quadrature remainder have separate budgets.
+
+\section{Mass, attraction and exterior clock records}
+\label{sec:mass-and-exterior}
+
+Rest energy is inferred from the phase of an excitation against a specified
+material vacuum and reference clock. A compensated formation experiment
+compares both the object and its balancing reservoir. Inertial mass comes
+from the curvature of the measured energy--momentum relation, or a calibrated
+impulse and recoil. Passive mass compares a probe's acceleration with the
+geometric free-fall prediction. Active mass is inferred from the metric
+response to a source, including the source's supports and stress.
+Section~\ref{sec:record-mass} gives the independent instruments and their
+reference conventions. A material energy reading becomes a gravitational
+source when its measured regional contraction supplies (G2).
+On the sphere two exterior mass lengths suffice to measure the active mass
+of one coincidence relative to one ordinary post. Let \(\mu_0\) be
+the reading at ordinary post rate \(t_0\) with zero coincidences.
+At rates \(t,c\), the relative weight is
+\((t_0\mu/\mu_0-t)/c\), for \(c>0\). The ordinary mass unit and \(G_N\)
+cancel. Across eight held preparations the clock and release estimates
+differ from one by at most \(3.64\times10^{-12}\) and
+\(5.69\times10^{-9}\). Making light insensitive to the coincidence
+stock gives a clock estimate within \(5.76\times10^{-12}\) of zero
+while the release retains unit weight. The native guide measures
+formation-reference phases and longitudinal inertia on a separate
+material. Its application to the regional source requires a shared
+record identifying the same energy and stress.
+
+\begin{proposition}[Additional cold stress forces additional attraction]
+\label{thm:record-newton-attraction}
+Assume Corollary~\ref{thm:record-einstein-limit} in a static weak-field
+region, subtract a common vacuum and include the full conserved stress.
+In units $c=1$,
+\[
+ \nabla^2\Phi=4\pi G_N(\rho+\textstyle\sum_i p_i).
+\]
+For two spherically symmetric preparations with the same ordinary source,
+put $\delta\rho_{\rm act}=\delta\rho+\sum_i\delta p_i$.
+If this is nonnegative and has positive enclosed integral, regularity at
+the centre gives
+\[
+ \delta\Phi'(r)=\frac{4\pi G_N}{r^2}
+       \int_0^r\delta\rho_{\rm act}(x)x^2\,dx>0.
+\]
+The released observer therefore infers an additional inward acceleration.
+For pressureless matter the active source is its positive mass density.
+\end{proposition}
+\begin{proof}
+Trace reversal gives $R_{00}=(G_{00}+\sum_iG_{ii})/2$ in a local static
+orthonormal frame. To leading weak-field order $R_{00}=\nabla^2\Phi$.
+Insert the Einstein equation, subtract the vacuum, and integrate the radial
+Poisson equation. The acceleration is $-\Phi'$. The finite radial-force comparison is
+\nolinkurl{DarkSector.inward_acceleration_of_extra_mass}.
+The static weak-field,
+pressure and boundary hypotheses are required for this consequence.
+The finite integrated stress identity is checked by
+\nolinkurl{StaticMassFlux.mass_flux}; the continuum trace-reversal and
+radial integration here are analytic steps.
+\end{proof}
+
+A finite Einstein residual bounded by $\epsilon_E$ changes the Poisson
+source by at most $2\epsilon_E$. If the difference residual is bounded
+by $\epsilon_E$ on a ball of radius $R$, its exterior acceleration error
+is at most $2\epsilon_E R^3/(3r^2)$. Thus an independently measured
+positive mass contrast gives a resolved attractive conclusion when it
+exceeds the propagated remainder. Appreciable pressures enter the same
+comparison and cannot be inferred from a modular charge's sign alone.
+
+On the spherical source, area radii and pulse spacings give the
+Schwarzschild lapse $f(r)=1-2\mu/r$, $\mu=G_NM$. The received-to-emitted
+frequency ratio is $\sqrt{f(r_e)/f(r_r)}$. Proper release records at five
+radii recover the same mass lengths $1/12$ and $19/132$ for the ordinary
+and held stocks, respectively. Ordinary calibration gives gains
+$0.2500000000$ and $0.2499999999$ from clocks and release. On the joint
+stock those gains agree to $10^{-9}$ model mass units. Setting only the
+optical joint weight to zero separates the inferred masses by more than
+$0.06$. The held ray then predicts bending $0.31292047$ rad, excess radar
+time $0.78721815$ and frequency ratio $0.9604420751$.
+Changing angular light propagation while preserving radial clocks changes
+the bending. These are separate tests of a common optical geometry.
+
+\section{Overlap stress and apparent dark matter}
+\label{sec:record-dark-gravity}
+
+Two observers can each obtain the same local law while their joint record
+changes. The pair signs above give an explicit example. Their comparison
+carries entropy and modular information that their separate averages miss.
+In OPH the candidate dark source is the part of the regional modular
+response attributable to such overlap records. Its gravitational meaning
+is fixed by (G2) and the common ordinary calibration.
+
+\begin{theorem}[A measured overlap stress enters at the ordinary coupling]
+\label{thm:overlap-response}
+Suppose two preparations satisfy the complete Einstein chain at the same
+$G_N$ and $\Lambda$, and identify their event and tensor domains.
+If their ordinary stresses agree and their total stresses are
+$T^j=T^{\rm ord}+T^j_{\rm ov}$, then
+\[
+ G[g_1]+\Lambda g_1-G[g_0]-\Lambda g_0
+   =8\pi G_N(T^1_{\rm ov}-T^0_{\rm ov}).
+\]
+With finite tensor residuals bounded by $\epsilon_0,\epsilon_1$, the
+componentwise error in this identity is at most $\epsilon_0+\epsilon_1$.
+In the cold spherical weak-field domain, a positive enclosed overlap-mass
+contrast has the attractive consequence of
+Proposition~\ref{thm:record-newton-attraction}.
+\end{theorem}
+\begin{proof}
+Subtract the two total-stress equations, retaining the change of the
+vacuum metric term. The ordinary stresses cancel; the finite error follows
+from the triangle inequality, checked by
+\nolinkurl{DarkSector.overlap_response_difference_bound}. \nolinkurl{DarkSector.geometry_responds_to_all_charge}
+and \nolinkurl{totalStress_eq_luminous_add_dark} check the finite
+source-sum implication under their universal-coupling premise.
+\end{proof}
+
+On this branch the extra response is required by the same balance as
+ordinary gravity. Omitting a nonzero measured overlap stress would leave
+an Einstein residual at the fixed ordinary coupling.
+The hypothesis attributes the astronomical excess to that stress without
+adding a particle species. A nonzero modular reading supplies the source
+premise when its reference, proper-ball normalization, sign, pressure and
+refinement are those used in the theorem.
+
+For a ball collar the proposed normalization is
+$\delta T^{\rm ov}_{00}=15\delta\langle E_C\rangle/(8\pi^2\ell^4)$.
+A finite nonzero limiting stress requires a definite fourth-order leading
+coefficient in the measured collar energy. A remainder that is
+$o(\ell^4)$ contributes zero in this limit. A positive measurement at one
+radius alone specifies neither that coefficient nor its spatial density.
+The dark-sector paper develops this normalization, cold scaling, profile
+and lensing consequences under the same source hypotheses \cite{ophdarkmatter}.
+
+In a controlled native experiment two stations report the initial left
+and terminal right occupancies of a double rail. Ordinary monitoring
+visits determine how much of its exchange interference survives. Each
+single-post frequency is $1/2$. The resulting excess coincidence over
+independent pairing is $51/1024$ without intermediate reads under the
+enrolled stopping clock. On the pressureless action this gives an extra
+mass length of $51/4096$. A native ordinary surveyor predicts a larger
+source far from its launch. Its visits bound the far-minus-near mass
+length by $[0.0119870,0.0123881]$. Both exterior instruments read
+0.0122013 on the same freshly drawn mass populations. Proposition 4.4 of the
+dark-sector paper gives the finite implication and its timing hypotheses.
+Releasing the actual printed doubles gives signed calorimeter energy
+outside both source owners. Four ordinary word calibrations predict the
+change. Facing rails give $-3.20694$ and reversed rails $+3.20678$ native
+units. One spherical dust body per captured profile places all eleven
+apertures on a common geometry. At the outer vacuum gap the reversed
+mounting changes the mass length by $+0.004150478$ in the redshift and
+$+0.004150473$ in the release. Dark-sector Propositions 4.5 and 4.6
+give the transport law and the energy limit of every coherent
+rearrangement in this sector. The spherical experiment specifies the
+conversion from native calorimeter energy to pressureless mass.
+Inside the material, $-R^2\ddot R$ on the two boundary screens
+determines the proper-volume integrated Ricci focusing. The layer
+initially at radii 13--15 loads 0.17719112133345 from independent
+calorimetry, with a simultaneous 99\% source-population halfwidth of
+$4.26\times10^{-6}$. Five radius readings per screen give
+$[0.1771911213318,0.1771911213350]$ for this realized load. At equal proper time $1/2$ the additional
+enclosed mass in this mounting accompanies a 0.0100804\% smaller
+proper volume inside the outer screen (0.01003--0.01013\% including
+source-count uncertainty).
+
+Two further native observations test the pressureless assignment during
+free flight. Observers count the doubles and their shared seams inside
+each aperture, then weigh all the stored energy on fresh copies. Sharing
+a seam costs 64 fewer diagonal energy units. The four ordinary launches
+bound the facing excess of contacts between 0.0472907 and 0.0507001 at
+every time. On the reversed sparse board a later aperture enclosing
+slightly fewer than $15/8$ doubles gains at least 5.17274 energy units
+over an earlier aperture enclosing slightly more. Assigning the diagonal
+seam cost to its occupied end leaves a gain of at least 0.05279. A
+single conserved positive mass carried by that ordered tracer count
+cannot give either reversal. If this energy supplies the ordinary
+spherical mass $\mu=GE/195$, the area radius and opposite radial light
+rates must give a change in $R(1+s_+s_-)=2\mu$. With equal seam sharing
+the lower bound is 0.01326345. A homogeneous sphere with pressure
+realizes this implication. Its two light paths yield
+$[0.01329339,0.01329725]$, in agreement with the separate load and
+exchange measurements. The optical inference takes the ordinary coupling
+of this native energy as a premise. Dark-sector Propositions 4.7 and
+4.8 give the energy and screen proofs. Proposition 4.10 of the same
+paper identifies an independently measurable source on these rails.
+Two ordinary insertion clocks read the covariance of the facing bits.
+Their phase records predict a binding-energy gain of 3.2373 and the
+sign of a held test-load arrival change outside the writers on each
+board. At equal energy the near-source inward arrival change exceeds
+every positive mixture of the eight ordinary additions by at least
+$7.37\times10^{-5}$ on 80 owners. Dark-sector Proposition 4.11
+connects this same energy to a stationary ordinary reference for
+regional entropy. Prepare the reference by marking ordinary contacts
+and calibrate its likelihood ratio on a separate unit-parity exchange.
+Its regional modular derivative weighs the energy of the inside
+records completed with uniform outside stock. Subtract that stock
+and include the half-share of every crossing contact. This predicts
+the work of changing the local clock rate on arbitrary coherent
+preparations. A source-seam phase meter reads
+$3.237311\pm0.000070$ against the predicted $3.237305$. The unmodified
+sparse source has a nonzero entropy tangent and zero ordinary parity
+gain. Four independently confirmed visits to a receiver can gate this
+binding signal or write a persistent local energy. For a specified
+three-dimensional visit geometry the finite clock predicts a shell
+mass proportional to the square root of the compact source mass
+over a bounded interval. A second ordinary contact sets a measurable
+source lifetime. Its receipt probability at a held receiver is
+0.391--0.401, with 6508 receipts in 16384 starts. Ordinary single
+and double passages across the resulting contacts recover their parked
+energy. On two contacts with fixed individual marginals and equal mean
+work, the ordinary passage records resolve a regional modular difference
+of 0.37877--0.42459 nats. A free single responds on both a 20- and an
+80-owner board. The entire passive double-load record has identical
+probabilities for these sources, although this meter resolves an ordinary
+mass addition on the same 20-owner board. Its reconstructed geometry
+therefore cannot make both measured central entropy derivatives stationary
+at fixed volume. When the same two published bits determine where records
+are written, both ordinary loads measure a regional entropy derivative of
+$0.04023$ nats and both resolve a change at a distant receiver. Counting
+conducting boundary links at fixed port count gives either sign on the
+240-port board and exactly zero change in all 383,713 source-enclosing
+balls on 960 ports. The area fails the stationarity premise there.
+When a double deposits each write, both ordinary probes reconstruct the
+same open-link graph and the same fractional rest-clock shift per incident
+write, $-1/6$. Their clocks and surveyed links predict distant arrivals.
+The entropy derivative and remote source tag also predict a local inward
+probability current. At fixed apertures the two responses correspond
+to $0.02552$--$0.02655$ and $0.04954$--$0.05008$ added ordinary doubles
+on 240 ports. A finite neighbour-sum identity excludes a common
+distribution of those doubles as the source of both readings.
+On a unit-filled board the distant publication can deliver an ordinary
+vacancy or excess to the other end of the recording link. The measured
+coincidence predicts an inward interference current for either probe
+on the full ensemble. In twice-current units the lower bound is 1.536,
+above the 0.75001 ceiling for any redistribution of the observed
+ordinary inventory on blank memories. Zero-contrast private references
+make both localized probes arrive more often along the outside approach.
+Ordinary stock reduces arrivals there. The insertion-clock shift is
+confined to the writing endpoint. In monitored material passage the distant
+angular redistribution is predicted by two ordinary launches, and each
+enclosing surface has zero excess flux. Dark-sector Proposition~4.25
+gives the finite implication. A proper stress and common metric must
+also account for the gravitational monopole.
+
+With the stored work assigned a proper gravitating density, direct signed
+disk-force integrations test a separate premise against astronomy.
+Calibrating two common conversions on NGC~3198 and supplying extended
+radio gas maps places 79 of 332 radii of nine other galaxies within two
+quoted speed errors. Even arbitrary angular placement at the original
+conversion falls short at nine NGC~2841 radii. The measured lifetime
+also overproduces five smooth-gas cluster lens masses
+(dark-sector results 4.13--4.24).
+
+The native 81-word preparation gives
+$\Delta Q=\log(169/105)/144=0.003305127533$ nats from independently
+calibrated insertion-work correlations. Other histories at the same $Q$
+have different material transmission. This demonstrates additional material
+response channels. The gravitational question asks which combination of
+these measured records enters the regional action stress and the common
+geometry. Two exterior clock fringes, including their visibility, give an
+independent test of a common elapsed-time interpretation.
+
+Energy and correlation can be distinguished on one native preparation.
+In the 80-cell vacancy experiment the observers count odd reversal
+parity in every output. The calibrated parked reversal energy is
+\(16I+P_{\rm odd}\) in native write-gap units. The ordinary
+intervention changes it by \(0.29756272\)--\(0.29756361\).
+The collar intervention preserves each parity probability exactly,
+yet changes the complete output entropy by \(0.03389\)--\(0.03532\)
+nats per unit transfer. Thus this parked energy alone misses a
+measured correlation. A second proposed regional statistic, calibrated
+only on the ordinary response, predicts at least \(0.06106\) nats
+for that same collar transfer. A third comparison weights the measured
+cell energies on balls of the native velocity distance. At all 80 centres,
+every decreasing radial weight, even with a free radar-volume term,
+misses one of twelve ordinary entropy readings by at least $0.002231025$
+nats per unit perturbation beyond its uncertainty. The stress appearing in (G2)
+must account for the regional response in proper geometric units.%
+\footnote{Reversal readings, ordinary calibrations and the finite ball
+certificates are in
+\nolinkurl{code/matched_einstein_limit/native_overlap_stress/physical_attachment/}.}
+
+\begin{proposition}[Two exact clock fringes determine a common elapsed time]
+\label{thm:two-frequency-records}
+Let $\mu$ be a probability law for a proposed elapsed time $\tau$ at
+appointment $t$. Let $\omega_l\ne0$ and $\omega_h/\omega_l$ be irrational.
+If the two compensated clock fringes obey
+\[
+ \int[1-\cos(\omega_j(\tau-t))]\,d\mu(\tau)=0,
+ \qquad j=l,h,
+\]
+then $\tau=t$ almost surely. On the five-port clock the two gaps are
+$(5-\sqrt5)/4$ and $(5+\sqrt5)/4$.
+\end{proposition}
+\begin{proof}
+Each integrand is nonnegative and bounded, so zero mean makes both
+cosines one almost surely. Each frequency then requires an integer
+multiple of its own period. A nonzero common elapsed-time difference
+would make their ratio rational. The checked declarations are
+\nolinkurl{TwoFrequencyClock.common_random_time} and
+\nolinkurl{TwoFrequencyClock.five_port_random_time}.
+\end{proof}
+
+On the separate instrumented native fixture, both full fringes retain their fresh reference
+values while material transmission changes by
+$-2.662143543864951\times10^{-6}$ at appointment 16. A material pulse can
+respond through path-specific scattering. At finite precision an independent
+timing window is required to bound arbitrarily close recurrences. Equal
+phase angles alone leave the visibility and this cosine-deficit test
+undetermined.
+
+\section{How the experiments discharge the theorem premises}
+\label{sec:gravity-evidence-integration}
+
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.20\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Construction & Measured or proved premise & Conclusion on that domain \\
+\midrule
+Pressureless sphere with permanent clock pairs &
+Independent source counts, transported clocks, proper area, regional entropy;
+uniform fourth-order matching from the specified pair law. &
+Theorem~\ref{thm:spherical-record-realization}; the finite residual tends to zero.
+The shell, optical and exposure laws fix the material.\\
+Native finite-volume equilibrium &
+An ordinary intervention sets $\eta=23.10424$; overlap and ordinary
+variations obey the same entropy--area differential at fixed surveyed volume. &
+The derivative form of Theorem~\ref{thm:record-area-response} applies to the surveyed first variations.
+Its identification with moving proper balls and regional stress needs
+independent geometric measurements.\\
+Native insertion-work comparison &
+A signed overlap modular response is measured at fixed local load. &
+An operational precursor. Theorem~\ref{thm:overlap-response} additionally
+requires its calibrated regional stress.\\
+Semiclassical scalar comparison &
+Independent field quadratures, radar curvature and equal-volume areas agree
+under one ordinary calibration. &
+A test of total stress, including cross correlations, on supplied metric
+dynamics.\\
+Spherical exterior clocks and rays &
+Five release radii and held clock, bending and delay records. &
+A common mass and optical response on the sphere, with its supplied $G_N$.\\
+Native clock and material-image comparison &
+Thirty-one timestamp bins predict both probes' complete images on the same
+source; mean ranges alone miss a measured source direction. &
+Theorem~\ref{thm:native-clock-image} and
+Proposition~\ref{thm:native-mean-image-obstruction}; a common source
+description, with proper geometry and stress identified separately.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The area response admits a direct failed-consistency comparison.
+At a held off-centre spherical survey, forcing equal areas would require a
+normalized stationarity error of at least $0.65183$; the reconstructed
+areas give $0.00583$. A separate programmed line instrument gives an
+identical-area error floor $0.152319645$ and an observed maximum
+$1.37\times10^{-10}$. The measurements have different preparations and
+error budgets. They exemplify Theorem~\ref{thm:record-area-response}; their
+numbers are not added to form one uncertainty estimate.
+
+For the scalar comparison, gravity calibrated on one field predicts a
+cross-correlation change $\Delta G_{00}=0.00296540$. Independent radar
+gives $0.00296837$ and equal-volume rim areas $0.00296947$.
+The single-field marginals agree at preparation. Removing the interaction
+gives equal radar and rim records. The interaction Hamiltonian supplies
+the correlation energy and the Einstein evolution is a specified model
+law. This comparison tests how a measured joint record supplies stress
+once that action is fixed.
+
+The complete experimental protocols, their complementary outcomes and
+controls are given in Appendices~\ref{app:regional-source-calibrations}
+and~\ref{app:detailed-gravity-experiments}. The finite sphere establishes
+its complete theorem implication. The native records establish several
+individual premises and constrain possible identifications. A universal
+native result requires the same regional source, proper geometry and
+refinement to supply all three estimates in
+\eqref{eq:record-three-estimates}. That statement gives an explicit test
+of the proposed mechanism, with the observable Einstein residual bounded
+by \eqref{eq:record-tensor-bound}.
+
+\appendix
+
+\section{Regional source and calibration experiments}\label{app:regional-source-calibrations}
 
 \paragraph{Preparing a regional modular charge.}
 On a twenty-cell sphere, a three-cell service propagates a two-load
@@ -571,8 +1305,7 @@ exact zero response. The available relay distances do not establish
 that covering. The derivation and instrument records are in
 \path{code/matched_einstein_limit/source_implication/material_clocks/}.
 
-\section*{Derivation map}
-\addcontentsline{toc}{section}{Derivation map}
+\section{Spatial carriers and geometric constructions}
 
 Normalized repair response gives one positive rank-three source Gram
 quotient $E$. Signed cumulative records and conservative seam words embed
@@ -935,9 +1668,6 @@ transport current on the prepared register supplies the finite shell
 identity. A gravitational interpretation requires independent readings
 of physical distance, source mass and probe acceleration.
 
-\tableofcontents
-\clearpage
-
 \def\OPHSkipStandardModelChain{1}
 \def\OPHEinsteinDerivationPaper{1}
 \def\OPHSkipEmbeddedReferences{1}
@@ -987,7 +1717,7 @@ stress reading and the entropy--area response are three separately
 testable inputs; the finite record entropy identity by itself supplies
 none of their physical identifications.
 
-\section{Null balance and the Einstein tensor}
+\section{Null balance and detailed geometric experiments}
 \label{sec:einstein-tensor}
 
 The tensor theorem below uses a balance premise supplied by independent
@@ -1949,7 +2679,7 @@ A cosmological constant drops out of both contractions. These records
 exclude identifying the sheet rods with the responding geometry of
 this field at any positive coupling.
 \footnote{\href{https://arxiv.org/abs/2405.07888}{F.~La Piana and G.~Morsella, The fermionic massless modular Hamiltonian};
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/matched_einstein_limit/source_implication/modular_orbit/weyl_balls}{finite covariance proof, order of limits and moving-observer records}.}
+\mbox{\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/matched_einstein_limit/source_implication/modular_orbit/weyl_balls}{covariance and moving-frame proof}}.}
 
 \paragraph{Radiation with a measured homogeneous scale.}
 A separate construction couples a sharp Weyl radiation occupation to a
@@ -5631,7 +6361,7 @@ reading from its independent gravitating response. Identifying these
 quantities on the native guide would require the same material,
 proper-volume variations and independent stress calibration there.
 
-\section{What the observer measurements establish}
+\section{Native observer measurements and source-identification controls}\label{app:detailed-gravity-experiments}
 The finite bound answers how accurately a common set of observers must
 measure three quantities: the matter contribution to regional entropy,
 the area deficit at equal proper volume and the variation of their sum.
@@ -6916,7 +7646,22 @@ contacts at both freely released material probes are retained. The
 same launch is silent on the unrestricted ruler. Preparing an average
 of \(2817616/88935\) additional ordinary singles on independently renewed
 attempts yields exactly the same four probabilities and exterior tide
-as the repaired source. The calibrated ordinary count for a single
+as the repaired source. Local observers can distinguish the two
+sources by adding known ordinary material. With the resident law held
+fixed, the change in delivery probability per added single is the
+partial-head share divided by \(4V\). Two additions identify the
+repaired share at every contact in this family. A separate joint-head
+read gives \(0.09280593\) nats per unit repaired share. Combining it
+with the partial-head and occupied-target coincidence predicts the
+fully repaired exterior release within \(1.5\times10^{-5}\) interval
+width before opening the exterior counts. At 480 added singles the
+held bands for the two sources are disjoint. Unrestricted routing
+gives \(8/13\) for both throughout. This precursor determines a
+specified material ruler and preserves the need for a proper
+geometry in Theorem~\ref{thm:regional-einstein-bound}. The local
+count banks and finite identities are in the dark-sector paper and its
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/matched_einstein_limit/record_masses/relay_population}{ordinary-addition experiment}.
+The calibrated ordinary count for a single
 chain changes from 8.09 to 126.54 between the 240- and 3840-port
 material pools. Treating that count as a galactic source mass requires
 a physical identification of the mixing volume. The independently
@@ -8086,7 +8831,73 @@ at the ordinary calibration. The proof and the simulation records
 are in \texttt{sector\_neighbor\_ticks.py} and the companion dark
 matter paper.
 
-\appendix
+
+\input{tex_fragments/CLOCK_PAIR_EINSTEIN_REFINEMENT.tex}
+
+\input{tex_fragments/NATIVE_COMMON_GEOMETRY.tex}
+
+An independent screen survey measures all twenty directed first-return
+records, including timeouts, between five pixels on each screen. At
+the marked interaction strength, replacing the right head by an
+independent partner preserves the marginals and resolves changes in
+seven directed vacancy readings on the left and eight on the right.
+At zero contrast the propagator and target projections factor through
+the left head alone. The partner intervention then has exactly zero
+effect on these readings. This control identifies a local correlation
+that observers can detect by timing a material signal.
+
+Three reciprocal ranges determine a positive triangle and calibrate
+a candidate affine ruler for each source, charge and screen. Its seven
+held baselines have a maximum discrepancy above \(3.8106\) range
+units in every one of the 24 panels. Even allowing arbitrary bearing
+assignments, a centered Gram-matrix bound requires a correction
+exceeding \(0.3248\) units for any flat two-dimensional realization.
+The largest source, count and propagation allowance is
+\(4.839\times10^{-6}\) units. Many trials time out on the declared
+clock. These measurements constrain its proposed conversion to
+proper lengths. A curved or differently calibrated proper ruler
+requires its own range predictions.%
+\footnote{\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/matched_einstein_limit/native_common_geometry/screen_rulers}{Complete directed timing records, finite argument and source controls}.}
+
+There is also a native release whose sign follows from material timing
+alone. Ordinary receivers choose the fastest mean message path among
+all routes on 960 ports. At fixed initial separation, faster contacts
+can only shorten the cross ranges sampled when either endpoint is
+released. Their squared sum sets the initial relative acceleration.
+Of 202,428 exterior pairs with unchanged initial range, 10,853 respond
+strictly inward to repair. A receiver eight blank steps from all written
+endpoints resolves one such change as \(-0.0063215\) in the dimensionless
+release reading. Other pairs change initial range and can give either
+sign. The result establishes a response of an ordinary material probe.
+Its fastest message ranges require identification with proper
+geometry on this carrier. The companion dark-sector Proposition~B.2
+gives the finite implication and the all-route census.
+
+\input{tex_fragments/NATIVE_OVERLAP_STRESS.tex}
+
+The same 80-cell collar admits a separately calibrated mechanical
+measurement. Stretching and compressing its blank contact between
+ports 1 and 38 measures the work conjugate to its logarithmic
+material link length. The native outside, symmetric and antisymmetric
+outcomes carry work scores \(0,8,9\). At a quarter exchange time the
+ordinary work derivative is positive. The collar derivative lies
+between \(-3.488\times10^{-7}\) and \(-3.441\times10^{-7}\).
+An ordinary-only conversion of this one contact predicts
+\([-0.001747,-0.001715]\) nats, while the independently measured
+complete modular derivative lies in \([0.033888,0.035322]\) nats.
+The reference-log meter thus supplies an observed correlation. The
+work measurement excludes this single bond as its complete
+ordinary-normalized stress. On the same source, energy conservation
+makes the net work of a uniform scaling of the native action zero.
+Giving exchange, site energy, parked energy and the independently
+surveyed four-station volume separate constant coefficients
+fails the ordinary calibration and held-collar comparison. The four
+ordinary controls bound the predicted collar derivative above by
+\(0.02920\) nats. Its measured lower bound is \(0.033888\) nats,
+including the rare-output uncertainty. The experiment therefore excludes
+that class of regional stress identifications on the preparation.
+Proper-volume strain and clock lapse remain distinct inputs.%
+\footnote{\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/matched_einstein_limit/native_overlap_stress/physical_attachment}{Independent source, stretch, compression and ordinary-calibration records}.}
 
 \section{Smooth effective field descriptions}
 \label{app:smooth-effective-descriptions}
@@ -8438,6 +9249,13 @@ refining family. Unbounded continuum generators are not excluded by
 these bounded-operator statements.
 
 \begin{thebibliography}{99}
+
+\bibitem{ophdarkmatter}
+B.~Mueller and D.~Matscheko,
+\emph{Observer Patch Holography and the Dark Sector: Modular Charge,
+the Anomalous Collar Source, and the Deep Galaxy Law} (2026).
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_dark_matter_paper.pdf}.
+
 
 \bibitem{hjpw}
 P. Hayden, R. Jozsa, D. Petz and A. Winter,

@@ -1,6 +1,10 @@
 import Mathlib.Util.AssertNoSorry
 import ObserverPatchHolography.EinsteinBranch.Composition
 import ObserverPatchHolography.EinsteinBranch.DarkSector
+import ObserverPatchHolography.EinsteinBranch.NativeCommonGeometry
+import ObserverPatchHolography.EinsteinBranch.NativeOverlapPopulation
+import ObserverPatchHolography.EinsteinBranch.NativeOverlapStress
+import ObserverPatchHolography.EinsteinBranch.SphericalDust
 import ObserverPatchHolography.EinsteinBranch.CollarScaleSaturation
 import ObserverPatchHolography.EinsteinBranch.DeepProfileClosure
 import ObserverPatchHolography.EinsteinBranch.PerCutCollarComposition
@@ -24,6 +28,13 @@ remaining logical dependencies to CI and human review.
 -/
 
 namespace OPH.EinsteinBranch
+
+assert_no_sorry SphericalDust.coincidence_from_reference_match
+assert_no_sorry SphericalDust.reference_match_mass_error
+assert_no_sorry SphericalDust.feasible_coincidence_iff
+assert_no_sorry SphericalDust.minimum_coincidence_pull
+assert_no_sorry SphericalDust.relative_active_mass
+assert_no_sorry free_ruler_contrast_exclusion
 
 /-! ## Finite tower, non-entailment, and boundary composition -/
 

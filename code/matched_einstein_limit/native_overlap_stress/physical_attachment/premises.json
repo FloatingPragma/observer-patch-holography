@@ -1,0 +1,204 @@
+{
+  "actual_small_ball_structure_fields": [
+    "G",
+    "ell",
+    "stressContraction",
+    "geometryContraction",
+    "deltaBulkEntropy",
+    "deltaArea",
+    "G_pos",
+    "ell_pos",
+    "stationarity",
+    "continuumKernel",
+    "fixedVolumeArea"
+  ],
+  "direct_tensor_theorem": "Quantitative.small_ball_tensor_bound",
+  "direct_tensor_hypotheses": [
+    "symmetric measured G and T",
+    "positive common eta and ell",
+    "nonnegative error bounds",
+    "hb: |s_u-2*pi*C_ell*Tuu|<=eb",
+    "ha: |a_u+C_ell*(Guu-Lambda)|<=ea",
+    "hs: |s_u+eta*a_u|<=es",
+    "the same source, region, reference and ten timelike frames"
+  ],
+  "limit_hypotheses": [
+    "same-family normalized errors eb/ell4,ea/ell4,es/ell4 tend to zero",
+    "eta tends to one nonzero ordinary value",
+    "the measured stress and geometry have the stated common limits"
+  ],
+  "additional_composition_fields": {
+    "constant_Lambda": "Ward, Bianchi, connected chart and vacuum reference when this conclusion is claimed",
+    "dark_source": "the total modular source and gravitational stress are the same source at the frozen ordinary coupling"
+  },
+  "not_added_to_the_proof_contract": [
+    "a fixed global C commuting with the microscopic native H",
+    "C generating native exchange-clock time",
+    "minimum Hilbert-Schmidt conserved completion",
+    "absolute G derived from the mechanism for a held row19 prediction"
+  ],
+  "record_map": [
+    {
+      "fields": [
+        "G",
+        "G_pos"
+      ],
+      "sphere": "One positive ordinary-material calibration is frozen for the held stock. Its refinement error is O(ell2).",
+      "native": "The radar entropy-area experiment measures a positive coefficient on its specified tetrahedron; G=1/(4eta) is the corresponding calibration in those survey units.",
+      "requires_absolute_G_from_mechanism_for_row19": false
+    },
+    {
+      "fields": [
+        "ell",
+        "ell_pos",
+        "deltaArea",
+        "geometryContraction"
+      ],
+      "sphere": "The independently read metric, tilted geodesic slice, proper-volume stop and boundary survey specify the same proper balls.",
+      "native": "Twelve material range records reconstruct the selected survey tetrahedron. They do not by themselves identify its area with a shrinking geodesic-ball area or its curvature coefficient."
+    },
+    {
+      "fields": [
+        "deltaBulkEntropy"
+      ],
+      "sphere": "Complete endpoint-sign registers and their specified blank completion define the regional entropy. The same public addresses and old query laws survive refinement.",
+      "native": "Complete head tomography supplies the first-law pairing of the declared full retained head register; it is a state variation on that finite observed algebra."
+    },
+    {
+      "fields": [
+        "stressContraction",
+        "continuumKernel"
+      ],
+      "sphere": "Tagged-shell counts and the worldline action give rho*gamma2 independently. Permanent-pair quadrature gives s=2*pi*C_ell*Tuu+O(ell5).",
+      "native": "The full modular source is measured. Its leading proper-ball coefficient as one stress contraction, uniformly on the same moving-frame and shrinking family, is not supplied by the stationary tetrahedral experiment."
+    },
+    {
+      "fields": [
+        "stationarity"
+      ],
+      "sphere": "The declared material, ordinary calibration, shell geometry and independent entropy/area estimates give residual O(ell5) for finite stock contrasts.",
+      "native": "The calibrated faithful reference is stationary for the specified fixed-radar-volume first variations. This is credited on that region and preparation domain; it is not a finite-contrast or all-radius assertion."
+    },
+    {
+      "fields": [
+        "fixedVolumeArea"
+      ],
+      "sphere": "The independent proper-ball survey gives a=-C_ell*Guu+O(ell6).",
+      "native": "No same-family proper-geodesic-ball expansion with the required vanishing normalized error follows from the finite tetrahedral area alone."
+    }
+  ],
+  "complete_spherical_chain": {
+    "scope": "declared pressureless published-record construction, regular homogeneous interior and bounded boosts",
+    "conclusion": "G_ab=8*pi*G*(Tordinary_ab+Toverlap_ab), with G=1/4 and Lambda=0 in its stated units",
+    "uniform_proof": "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md",
+    "finite_samples_are_not_the_uniform_proof": [
+      {
+        "frame": "rest",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": -0.002151428748611406,
+        "area_normalized_residual": -1.4710070298629141e-05,
+        "stationarity_normalized_residual": -0.0021660621505824595
+      },
+      {
+        "frame": "+x",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": 0.007833296270259638,
+        "area_normalized_residual": -0.00024855822987346343,
+        "stationarity_normalized_residual": 0.007584951029971698
+      },
+      {
+        "frame": "-x",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": 0.008757384557770198,
+        "area_normalized_residual": -0.00024855822987346343,
+        "stationarity_normalized_residual": 0.008509039317482259
+      },
+      {
+        "frame": "+y",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": -0.012420962920508316,
+        "area_normalized_residual": -0.00024855822987346343,
+        "stationarity_normalized_residual": -0.012669308160796255
+      },
+      {
+        "frame": "-y",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": -0.0027765917788631356,
+        "area_normalized_residual": -0.00024855822987346343,
+        "stationarity_normalized_residual": -0.003024937019151075
+      },
+      {
+        "frame": "+z",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": -0.0015495474880156124,
+        "area_normalized_residual": -0.00024855822987346343,
+        "stationarity_normalized_residual": -0.0017978927283035517
+      },
+      {
+        "frame": "-z",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": -0.005406624012102679,
+        "area_normalized_residual": -0.00024855822987346343,
+        "stationarity_normalized_residual": -0.005654969252390618
+      },
+      {
+        "frame": "xy",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": -0.061888034938030856,
+        "area_normalized_residual": -0.003313450251704708,
+        "stationarity_normalized_residual": -0.06520079483770491
+      },
+      {
+        "frame": "xz",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": -0.03957085539124261,
+        "area_normalized_residual": -0.003313450251704708,
+        "stationarity_normalized_residual": -0.042883615290916666
+      },
+      {
+        "frame": "yz",
+        "inverse_radius": 128,
+        "bulk_normalized_residual": -0.0859687896892547,
+        "area_normalized_residual": -0.003313450251704708,
+        "stationarity_normalized_residual": -0.08928154958892875
+      }
+    ]
+  },
+  "native_finite_result_credited": {
+    "ordinary_gain_interval": [
+      23.1042361,
+      23.1042363
+    ],
+    "entropy_derivatives_nats": {
+      "ordinary_entropy": [
+        0.4094266052269654,
+        0.40948018209570564
+      ],
+      "pairing_entropy": [
+        0.23107941005901866,
+        0.2311329869277589
+      ]
+    },
+    "scope": "the full-head stationary finite radar survey and its admitted source tangents"
+  },
+  "first_unsupported_native_interface": "One unchanged family of observer proper balls must carry the measured source entropy, its stress-kernel leading term and its geometric area coefficient. The finite tetrahedral source experiment does not identify that shared family.",
+  "first_unestablished_named_physical_field_after_stipulating_the_domain": "SmallBallPremises.continuumKernel, or hb in the quantitative direct theorem",
+  "sha256": {
+    "Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean": "4cf17368329e6237e5b3f71b444d9b95dc6607a05b24ce24ae655b7da2478971",
+    "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean": "f02f3e81f8af8b79c3efc00b47d4c5c42aabd177ade000ad0f9168663b5f73ef",
+    "Lean/ObserverPatchHolography/EinsteinBranch/Composition.lean": "c56b09ad4ff85beebe2a46350d62f1606ee33e7fd038da16e4f2180d68696c8b",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/PROOF.md": "476228774543bfa6cb9ed736182d56ef29a258960af049ecaeefa6d992f45d73",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/REFINEMENT.md": "5a610b50b0e33372061db7492b3213c4569a238935c8971e60105b565a2286b7",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.py": "335e4e6bb712b6216f4643afe31057083ebd0d9b68a02bea0e9311385336ae1d",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/regions.json": "c01b7a02f4480ef10c2d0233d77aac8e6157b70eb0e0d79c1a55c4072ec25a3d",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/channel.py": "8a388047850228d877bd97532e549668fa43f08c00ca4fd9a0c10bc2289ad2b3",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/clock_pairs/registered_reference.py": "0e10383beb2f0d0837a5e3b683739599b816d303a9bb24439edf0cd1f0dec63f",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/EXTERIOR_READER.md": "a90877fac26bb73a3237f6663d7572c2acd40588a4bceac4f6dc23bba540e079",
+    "model/candidate_laws/interval_echo_published_records/spherical_dust/exterior_reader.json": "3afd090552ff64aa0b8d2dffeb8786f70d6d8ac789208a094d28bb94798866b6",
+    "code/matched_einstein_limit/source_implication/full_algebra/PROOF.md": "2253b1aa890b2d755d687e7e8a21f182e27095d0e92625a5011533be2579818e",
+    "code/matched_einstein_limit/source_implication/full_algebra/certificate.json": "447083323e4a29af6ad65d988350c15dc73c104b50276d6c306927040fe903ab",
+    "code/matched_einstein_limit/source_implication/full_algebra/reuse/retained_equilibrium/README.md": "2cb4971f5f3ab3b9a696135e6024e1c665e7f097212a367e74415eb5ef3e75d2",
+    "code/matched_einstein_limit/source_implication/signed_transfers.py": "816d4762257604f4259772dcfda4281c53eec72c658a9f3c3d911eba9a562897",
+    "code/matched_einstein_limit/source_implication/shared_radar/measure.py": "6d736d6df75a1dafb11cb9c5ac60809f119b5f6ab07c918130a5adc1fe44119e"
+  }
+}

@@ -1,0 +1,1667 @@
+{
+  "scope": "Native retained-head sequential first-hit loops; no proper metric, transverse area or null-light identification installed.",
+  "records": [
+    {
+      "charge": -1,
+      "clock_mesh": "1/2",
+      "orientation": 0,
+      "deadline": 6.0,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 6.366492000035277e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            6.16433593328257e-09,
+            1.059228084688866e-06,
+            3.5526493516397886e-06,
+            9.140339391566783e-06,
+            1.8253556768645598e-05,
+            3.116182898581211e-05,
+            4.753293465467166e-05,
+            6.582392753558382e-05,
+            8.524484274396486e-05,
+            0.6177792030142417,
+            0.2646147796569165,
+            0.08626213945945314,
+            0.03108210239753637
+          ],
+          "complete_probability": 0.0002617754718525068,
+          "capped_elapsed_time": 5.999799064492389,
+          "success_elapsed_deficit": 0.0002009355076124534,
+          "reset_complete_probability": 6.978931675439873e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.005510921234441507,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            8.44513342785286e-09,
+            1.1875640307257269e-06,
+            3.941606917745586e-06,
+            1.0039910984025084e-05,
+            1.9919421316027103e-05,
+            3.375514633649434e-05,
+            5.1193374026279955e-05,
+            7.047590120402897e-05,
+            9.081097970215162e-05,
+            0.6125414804170952,
+            0.26689150929635447,
+            0.0880129237168983,
+            0.03227275422000175
+          ],
+          "complete_probability": 0.00028133234965090623,
+          "capped_elapsed_time": 5.999781982260384,
+          "success_elapsed_deficit": 0.00021801773961964107,
+          "reset_complete_probability": 7.516106871659826e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.005753299523866629,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            4.181722220612249e-09,
+            7.212125356984809e-07,
+            2.4194687915809814e-06,
+            6.22585964168853e-06,
+            1.2434604045983374e-05,
+            2.1231037926231827e-05,
+            3.238923819536513e-05,
+            4.4860094798243414e-05,
+            5.8105416206501345e-05,
+            0.6173378223997197,
+            0.26977595698763923,
+            0.09150637022838336,
+            0.021201459270394966
+          ],
+          "complete_probability": 0.0001783911138635137,
+          "capped_elapsed_time": 5.999863100923186,
+          "success_elapsed_deficit": 0.00013689907681859272,
+          "reset_complete_probability": 4.841582095563422e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.008529135868806747,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -0.0012123438866050965,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 0.0010103827185604086,
+          "capped_time_slope_error_upper": 2.3149478286621e-09
+        },
+        "pairing": {
+          "completion_slope": -0.0004494035489235748,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 0.0003693141778251784,
+          "capped_time_slope_error_upper": 6.878169794548855e-10
+        }
+      }
+    },
+    {
+      "charge": -1,
+      "clock_mesh": "1/2",
+      "orientation": 1,
+      "deadline": 6.0,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 6.366492000035277e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            5.9873815715239105e-09,
+            1.0423132840581434e-06,
+            3.5477496228491257e-06,
+            9.184947517676542e-06,
+            1.8441363867730595e-05,
+            3.1618689445203254e-05,
+            4.83849314877967e-05,
+            6.722066891746176e-05,
+            8.726731067730108e-05,
+            0.9860444802693127,
+            0.006650094897021049,
+            0.006196033834418354,
+            0.0008426770370466503
+          ],
+          "complete_probability": 0.0002667139622016487,
+          "capped_elapsed_time": 5.999796416308469,
+          "success_elapsed_deficit": 0.00020358369153302197,
+          "reset_complete_probability": 7.130783102924504e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.003703964559101353,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            8.255966758822027e-09,
+            1.1456122729357846e-06,
+            3.928168284041133e-06,
+            1.0147216542204108e-05,
+            2.037768505929729e-05,
+            3.487770316598979e-05,
+            5.32922322120013e-05,
+            7.392299277303007e-05,
+            9.580378081037629e-05,
+            0.9855069456374191,
+            0.006884976238546733,
+            0.006448629370420906,
+            0.0008659451065266756
+          ],
+          "complete_probability": 0.0002935036470866346,
+          "capped_elapsed_time": 5.999775479133504,
+          "success_elapsed_deficit": 0.0002245208664960398,
+          "reset_complete_probability": 7.773063493856325e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.003856970852146812,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            4.1595260366599234e-09,
+            7.099543394426076e-07,
+            2.415980392282574e-06,
+            6.254395451289214e-06,
+            1.255661745399628e-05,
+            2.1528519167487166e-05,
+            3.2943932998815365e-05,
+            4.576877341107385e-05,
+            5.941854582392957e-05,
+            0.9904899761427658,
+            0.004531905063345866,
+            0.004222161652692139,
+            0.0005743562626329006
+          ],
+          "complete_probability": 0.0001816008785643533,
+          "capped_elapsed_time": 5.999861380258545,
+          "success_elapsed_deficit": 0.00013861974146084214,
+          "reset_complete_probability": 4.9122473100874376e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0025226493251580113,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -0.0012365365128008564,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 0.0010181009684597688,
+          "capped_time_slope_error_upper": 2.3149478286621e-09
+        },
+        "pairing": {
+          "completion_slope": -0.0004604693185912814,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 0.00037368029443803514,
+          "capped_time_slope_error_upper": 6.878169794548855e-10
+        }
+      }
+    },
+    {
+      "charge": -1,
+      "clock_mesh": "1/4",
+      "orientation": 0,
+      "deadline": 3.0,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 3.1832460000176385e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            6.034522111573175e-09,
+            1.9875448888236896e-08,
+            6.479900225205591e-08,
+            1.7586090688752924e-07,
+            3.727703925546546e-07,
+            6.869891205707458e-07,
+            1.1793933232416586e-06,
+            1.9001485039453397e-06,
+            2.8690960764945715e-06,
+            0.6448797046787257,
+            0.32576470759158943,
+            0.023777932546321687,
+            0.005570380216066733
+          ],
+          "complete_probability": 7.274967296946366e-06,
+          "capped_elapsed_time": 2.999997683378264,
+          "success_elapsed_deficit": 2.3166217373549343e-06,
+          "reset_complete_probability": 1.987899220156298e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0033965131079777265,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            6.531500207089509e-09,
+            2.121689942556986e-08,
+            6.835261315726154e-08,
+            1.8353323673931205e-07,
+            3.8557923825121656e-07,
+            7.063343179910665e-07,
+            1.2087654035376499e-06,
+            1.9423389836885095e-06,
+            2.9249204758579415e-06,
+            0.6408147185087547,
+            0.32970643472198086,
+            0.02386342907774809,
+            0.005607970118847885
+          ],
+          "complete_probability": 7.447572668855617e-06,
+          "capped_elapsed_time": 2.9999976125645365,
+          "success_elapsed_deficit": 2.3874354645044277e-06,
+          "reset_complete_probability": 2.046020142181056e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0035713707146234567,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            4.118330119534352e-09,
+            1.3569865491353796e-08,
+            4.42434199381565e-08,
+            1.200927749683544e-07,
+            2.545939314796771e-07,
+            4.69205194988913e-07,
+            8.055111623898612e-07,
+            1.2978149355347617e-06,
+            1.9596412067633334e-06,
+            0.6452816086683631,
+            0.3257500339276801,
+            0.02515853129153405,
+            0.0038048573216015315
+          ],
+          "complete_probability": 4.968790821673945e-06,
+          "capped_elapsed_time": 2.999998417827835,
+          "success_elapsed_deficit": 1.5821721662665984e-06,
+          "reset_complete_probability": 1.3668391990856693e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0026624347244977023,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -6.844729631128567e-05,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 2.3321679272710812e-05,
+          "capped_time_slope_error_upper": 1.15747391433105e-09
+        },
+        "pairing": {
+          "completion_slope": -2.2694345410499255e-05,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 7.684767007627033e-06,
+          "capped_time_slope_error_upper": 3.4390848972744275e-10
+        }
+      }
+    },
+    {
+      "charge": -1,
+      "clock_mesh": "1/4",
+      "orientation": 1,
+      "deadline": 3.0,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 3.1832460000176385e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            6.033810980016964e-09,
+            2.002193882746163e-08,
+            6.502825244588502e-08,
+            1.7855302714454473e-07,
+            3.8427203966798355e-07,
+            7.134902856990469e-07,
+            1.225359258495539e-06,
+            1.9750297564135754e-06,
+            2.989067752613599e-06,
+            0.9931547953869111,
+            0.00497611550212956,
+            0.001813743277326138,
+            4.7788977511049634e-05
+          ],
+          "complete_probability": 7.556856122287653e-06,
+          "capped_elapsed_time": 2.9999976063335008,
+          "success_elapsed_deficit": 2.3936664998010325e-06,
+          "reset_complete_probability": 2.0740801671464744e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0009476583743784658,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            6.5307735614745325e-09,
+            2.1550350325466246e-08,
+            6.886898728998165e-08,
+            1.9022785906183268e-07,
+            4.147203381750709e-07,
+            7.73805711022888e-07,
+            1.3259614586155416e-06,
+            2.1331640264712132e-06,
+            3.2302768175624387e-06,
+            0.9928503299540073,
+            0.0051804447765802526,
+            0.00191062026746182,
+            5.0439895628847544e-05
+          ],
+          "complete_probability": 8.165106322085908e-06,
+          "capped_elapsed_time": 2.999997416790679,
+          "success_elapsed_deficit": 2.5832093223225894e-06,
+          "reset_complete_probability": 2.2305788418211613e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0009984100408286225,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            4.110052842954656e-09,
+            1.3654171224737299e-08,
+            4.4360684575475813e-08,
+            1.2174997466111647e-07,
+            2.6190701940273646e-07,
+            4.861774057617568e-07,
+            8.348887837520235e-07,
+            1.345573486242334e-06,
+            2.0362581775716516e-06,
+            0.9953354274899895,
+            0.0033909551048320833,
+            0.001235902048599438,
+            3.2566676823383396e-05
+          ],
+          "complete_probability": 5.148679756034786e-06,
+          "capped_elapsed_time": 2.9999983687787637,
+          "success_elapsed_deficit": 1.631221237679458e-06,
+          "reset_complete_probability": 1.4153863606213102e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0006469608945932226,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -4.91882612576462e-05,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 1.7195996351524323e-05,
+          "capped_time_slope_error_upper": 1.15747391433105e-09
+        },
+        "pairing": {
+          "completion_slope": -1.7203587946214004e-05,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 5.927992007111485e-06,
+          "capped_time_slope_error_upper": 3.4390848972744275e-10
+        }
+      }
+    },
+    {
+      "charge": -1,
+      "clock_mesh": "1/8",
+      "orientation": 0,
+      "deadline": 1.5,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 1.5916230000088192e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.693071916471924e-10,
+            4.265282270181084e-09,
+            1.694078253191083e-08,
+            4.075038917503694e-08,
+            8.680358392593303e-08,
+            1.6032782539501072e-07,
+            2.687811893557451e-07,
+            4.2615115647429176e-07,
+            6.3606431673024e-07,
+            0.5723696195802674,
+            0.41730502948952125,
+            0.0073157167333941005,
+            0.0030079939429846427
+          ],
+          "complete_probability": 1.6402538330499969e-06,
+          "capped_elapsed_time": 1.499999733935073,
+          "success_elapsed_deficit": 2.6606492769570513e-07,
+          "reset_complete_probability": 4.425792009277698e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0015197203593173797,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            1.9360286962015693e-10,
+            4.866331918890024e-09,
+            1.923842346373359e-08,
+            4.5915826178543524e-08,
+            9.705643205974083e-08,
+            1.779932031219354e-07,
+            2.962746180507945e-07,
+            4.6658304826744084e-07,
+            6.91962434275634e-07,
+            0.5644332052045283,
+            0.42496463834130815,
+            0.007492956965503066,
+            0.0031073994047405283
+          ],
+          "complete_probability": 1.800083920206333e-06,
+          "capped_elapsed_time": 1.4999997047549454,
+          "success_elapsed_deficit": 2.952450550047637e-07,
+          "reset_complete_probability": 4.87597551785538e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0016075878898761907,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            1.1522198836614771e-10,
+            2.9029554198087905e-09,
+            1.1533154640797363e-08,
+            2.7750977796740506e-08,
+            5.912337217298837e-08,
+            1.0921963947045917e-07,
+            1.8312890953748628e-07,
+            2.903854303708959e-07,
+            4.3347597385436486e-07,
+            0.5722903922322949,
+            0.4174091149437668,
+            0.008247648418385926,
+            0.0020517267699174005
+          ],
+          "complete_probability": 1.1176356352519075e-06,
+          "capped_elapsed_time": 1.4999998187510084,
+          "success_elapsed_deficit": 1.8124899215290962e-07,
+          "reset_complete_probability": 3.0482012283946774e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0007833212217314047,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -1.5869254291798556e-05,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 2.4380907492997703e-06,
+          "capped_time_slope_error_upper": 5.78736957165525e-10
+        },
+        "pairing": {
+          "completion_slope": -5.28513857714705e-06,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 8.178851215950327e-07,
+          "capped_time_slope_error_upper": 1.7195424486372137e-10
+        }
+      }
+    },
+    {
+      "charge": -1,
+      "clock_mesh": "1/8",
+      "orientation": 1,
+      "deadline": 1.5,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 1.5916230000088192e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.6929645154144565e-10,
+            4.233221184281315e-09,
+            1.6716091742463555e-08,
+            4.048050710232967e-08,
+            8.679254993664713e-08,
+            1.607729156250491e-07,
+            2.709009357263352e-07,
+            4.310421508404399e-07,
+            6.454325160354228e-07,
+            0.9971602080139379,
+            0.0018074230365313414,
+            0.0010246186294282339,
+            6.093779918267545e-06
+          ],
+          "complete_probability": 1.6565401846445101e-06,
+          "capped_elapsed_time": 1.4999997329976287,
+          "success_elapsed_deficit": 2.670023718479471e-07,
+          "reset_complete_probability": 4.507719688424272e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0005233958618605991,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            1.9359035046580053e-10,
+            4.785807031441693e-09,
+            1.867509787774275e-08,
+            4.52559759856671e-08,
+            9.710727028220791e-08,
+            1.793414238726647e-07,
+            3.0214371898852304e-07,
+            4.799374359512319e-07,
+            7.173601784651693e-07,
+            0.9969938388270813,
+            0.0019155464874345339,
+            0.0010824385476516235,
+            6.331337334125399e-06
+          ],
+          "complete_probability": 1.8448004988051141e-06,
+          "capped_elapsed_time": 1.499999701992742,
+          "success_elapsed_deficit": 2.980072582367143e-07,
+          "reset_complete_probability": 5.008225006817593e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0005528997410866964,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            1.1519361335196e-10,
+            2.8814701721363628e-09,
+            1.1383831832236146e-08,
+            2.7573723283776638e-08,
+            5.912291454150359e-08,
+            1.0952558553056426e-07,
+            1.845428135401256e-07,
+            2.936191283717639e-07,
+            4.396369002964983e-07,
+            0.9980648817913497,
+            0.0012315164004937792,
+            0.0006983184511956505,
+            4.154955400513397e-06
+          ],
+          "complete_probability": 1.1284015611819568e-06,
+          "capped_elapsed_time": 1.4999998181204242,
+          "success_elapsed_deficit": 1.8187957721672406e-07,
+          "reset_complete_probability": 3.075155969187793e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0003566793326159862,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -1.4977756969082842e-05,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 2.4405313444502174e-06,
+          "capped_time_slope_error_upper": 5.78736957165525e-10
+        },
+        "pairing": {
+          "completion_slope": -5.034226724155105e-06,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 8.194592918172457e-07,
+          "capped_time_slope_error_upper": 1.7195424486372137e-10
+        }
+      }
+    },
+    {
+      "charge": -1,
+      "clock_mesh": "1/16",
+      "orientation": 0,
+      "deadline": 0.75,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 7.958115000044096e-13,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.1654862474292788e-13,
+            5.080007190363631e-12,
+            3.8969111135577164e-11,
+            1.5291348133151394e-10,
+            4.0769774754630577e-10,
+            8.49177320034267e-10,
+            1.5137605324527078e-09,
+            2.4661518894125146e-09,
+            3.823083619986382e-09,
+            0.7514420302590937,
+            0.247286526750083,
+            0.0011118638835532473,
+            0.0001595698503198867
+          ],
+          "complete_probability": 9.256950257714375e-09,
+          "capped_elapsed_time": 0.7499999993308206,
+          "success_elapsed_deficit": 6.691794010879673e-10,
+          "reset_complete_probability": 2.467164652366238e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.00013328899286178372,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            1.349189563675582e-13,
+            5.877370972651211e-12,
+            4.504175877078313e-11,
+            1.7653980736221742e-10,
+            4.700451595758437e-10,
+            9.773218719951904e-10,
+            1.7381794658161016e-09,
+            2.8235971635362983e-09,
+            4.362936418079501e-09,
+            0.7388639029130254,
+            0.2597988355020662,
+            0.001168781683408258,
+            0.00016846930182632175
+          ],
+          "complete_probability": 1.0599673935064953e-08,
+          "capped_elapsed_time": 0.7499999992307955,
+          "success_elapsed_deficit": 7.692045554595458e-10,
+          "reset_complete_probability": 2.8329855792363923e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.00014599670871760318,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            7.928652862595332e-14,
+            3.455922075665026e-12,
+            2.6512030654094895e-11,
+            1.040399820753557e-10,
+            2.774175329041683e-10,
+            5.7788822698759e-10,
+            1.0302868389325341e-09,
+            1.6787092010113586e-09,
+            2.6026569620426107e-09,
+            0.7514327730086032,
+            0.2472947354182336,
+            0.0011637037602716168,
+            0.00010878151184639453
+          ],
+          "complete_probability": 6.301045983212003e-09,
+          "capped_elapsed_time": 0.7499999995445809,
+          "success_elapsed_deficit": 4.5541972078224254e-10,
+          "reset_complete_probability": 1.696649074010333e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 8.945863522768822e-05,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -6.282856063397909e-08,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 3.930023462125079e-09,
+          "capped_time_slope_error_upper": 2.893684785827625e-10
+        },
+        "pairing": {
+          "completion_slope": -2.2022311442647183e-08,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 1.4111575846009778e-09,
+          "capped_time_slope_error_upper": 8.597712243186069e-11
+        }
+      }
+    },
+    {
+      "charge": -1,
+      "clock_mesh": "1/16",
+      "orientation": 1,
+      "deadline": 0.75,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 7.958115000044096e-13,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.1654864668488906e-13,
+            5.0700712714466364e-12,
+            3.875611980437132e-11,
+            1.5144472598852144e-10,
+            4.0215905797059414e-10,
+            8.353016129067363e-10,
+            1.4882694450282581e-09,
+            2.429435731748895e-09,
+            3.778692817550778e-09,
+            0.9995845355045365,
+            0.0003549195283760509,
+            6.043658344374463e-05,
+            9.925439791265421e-08
+          ],
+          "complete_probability": 9.129246130916287e-09,
+          "capped_elapsed_time": 0.7499999993408316,
+          "success_elapsed_deficit": 6.591686830781523e-10,
+          "reset_complete_probability": 2.4521140479050003e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 3.0705897993764206e-05,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            1.3491875907010906e-13,
+            5.852400104731509e-12,
+            4.450575941130682e-11,
+            1.7284276079682485e-10,
+            4.561105897108609e-10,
+            9.424612264556613e-10,
+            1.6743200298273062e-09,
+            2.7321311606331976e-09,
+            4.2535250449270704e-09,
+            0.9995636210279351,
+            0.0003724926150955251,
+            6.377225867873362e-05,
+            1.0381640726235443e-07
+          ],
+          "complete_probability": 1.0281883890626029e-08,
+          "capped_elapsed_time": 0.7499999992558821,
+          "success_elapsed_deficit": 7.441182356097428e-10,
+          "reset_complete_probability": 2.754876416066885e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 3.239961256612406e-05,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            7.92830916080522e-14,
+            3.4492649870046834e-12,
+            2.6370347128072874e-11,
+            1.0306426086501335e-10,
+            2.737407184135241e-10,
+            5.686844497694248e-10,
+            1.013400345769563e-09,
+            1.654441058729538e-09,
+            2.5734264782553267e-09,
+            0.9997167058384644,
+            0.00024201324690228634,
+            4.1207020731852453e-05,
+            6.767724586092088e-08
+          ],
+          "complete_probability": 6.216656207009075e-09,
+          "capped_elapsed_time": 0.7499999995512141,
+          "success_elapsed_deficit": 4.487862799979022e-10,
+          "reset_complete_probability": 1.6699054791056314e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 2.0934880031699616e-05,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -7.431967096208821e-08,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 4.761350504375194e-09,
+          "capped_time_slope_error_upper": 2.893684785827625e-10
+        },
+        "pairing": {
+          "completion_slope": -2.5336728437770013e-08,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 1.6503029087000604e-09,
+          "capped_time_slope_error_upper": 8.597712243186069e-11
+        }
+      }
+    },
+    {
+      "charge": 1,
+      "clock_mesh": "1/2",
+      "orientation": 0,
+      "deadline": 6.0,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 6.366492000035277e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            6.112133210047872e-09,
+            1.18804061337812e-06,
+            4.819852045457601e-06,
+            1.147543865734538e-05,
+            2.3180009629467306e-05,
+            3.901431377120223e-05,
+            5.865413759510907e-05,
+            8.086103118959894e-05,
+            0.00010365481370408071,
+            0.5553331764298796,
+            0.3096916030441019,
+            0.09806693992498491,
+            0.036585426851695246
+          ],
+          "complete_probability": 0.00032285374933884944,
+          "capped_elapsed_time": 5.999748703113438,
+          "success_elapsed_deficit": 0.00025129688656504634,
+          "reset_complete_probability": 6.253606952747853e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.039356712548131355,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            5.147400818290566e-09,
+            1.36705247720031e-06,
+            5.3169934023427736e-06,
+            1.2535780747276777e-05,
+            2.497188713989632e-05,
+            4.13358321523554e-05,
+            6.131000993810449e-05,
+            8.34358953587245e-05,
+            0.00010566463926809158,
+            0.5461416626507903,
+            0.31654273362258756,
+            0.09783624710298991,
+            0.03914341338574777
+          ],
+          "complete_probability": 0.00033594323788481043,
+          "capped_elapsed_time": 5.999732928814527,
+          "success_elapsed_deficit": 0.000267071185474487,
+          "reset_complete_probability": 6.406802870138087e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.04035240338203338,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            4.193866292721303e-09,
+            8.163770398724086e-07,
+            3.311269435518478e-06,
+            7.883350260430034e-06,
+            1.592326879042364e-05,
+            2.679877526256095e-05,
+            4.0287333989838874e-05,
+            5.5538110479803355e-05,
+            7.119092342924567e-05,
+            0.5642885061338595,
+            0.31545069561794786,
+            0.09490447180463335,
+            0.025134572841005894
+          ],
+          "complete_probability": 0.00022175360255398613,
+          "capped_elapsed_time": 5.999827382631237,
+          "success_elapsed_deficit": 0.00017261736876678408,
+          "reset_complete_probability": 4.781581343308477e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.006313725217159813,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -0.00046579745442711356,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 0.000331822527071755,
+          "capped_time_slope_error_upper": 2.3149478286621e-09
+        },
+        "pairing": {
+          "completion_slope": -0.00024338580524130087,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 0.0001819565939199519,
+          "capped_time_slope_error_upper": 6.878169794548855e-10
+        }
+      }
+    },
+    {
+      "charge": 1,
+      "clock_mesh": "1/2",
+      "orientation": 1,
+      "deadline": 6.0,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 6.366492000035277e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            6.089891605828507e-09,
+            1.1858787994655668e-06,
+            4.907337710257791e-06,
+            1.1731460086631215e-05,
+            2.3740850499039413e-05,
+            4.004827305434295e-05,
+            6.027210610857397e-05,
+            8.293433543125135e-05,
+            0.00010631758529979938,
+            0.9861730547964768,
+            0.005294516783989244,
+            0.007152134362479667,
+            0.0010491501401738571
+          ],
+          "complete_probability": 0.00033114391688096747,
+          "capped_elapsed_time": 5.999742481016887,
+          "success_elapsed_deficit": 0.0002575189831156971,
+          "reset_complete_probability": 6.317500595448314e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0042841010063274145,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            5.12244174870817e-09,
+            1.3615087939208697e-06,
+            5.524695413154802e-06,
+            1.3143984872732087e-05,
+            2.630420644387957e-05,
+            4.3793279820955095e-05,
+            6.515578392239166e-05,
+            8.836257117497966e-05,
+            0.00011199306771154889,
+            0.9872026269728098,
+            0.004757144289234825,
+            0.006693905433219554,
+            0.0009906790841408422
+          ],
+          "complete_probability": 0.00035564422059531134,
+          "capped_elapsed_time": 5.999718144778906,
+          "success_elapsed_deficit": 0.00028185522109608574,
+          "reset_complete_probability": 6.632912860673483e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.004039396679435734,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            4.190781940758488e-09,
+            8.14951123697174e-07,
+            3.3719370917153784e-06,
+            8.060569930409182e-06,
+            1.631099826990418e-05,
+            2.7512828471859787e-05,
+            4.140374849475354e-05,
+            5.696703186162136e-05,
+            7.302443312374517e-05,
+            0.9905088884916969,
+            0.003633791638969221,
+            0.00490962307523689,
+            0.0007202261049480131
+          ],
+          "complete_probability": 0.00022747068914964654,
+          "capped_elapsed_time": 5.999823085168169,
+          "success_elapsed_deficit": 0.0001769148318350345,
+          "reset_complete_probability": 4.8669162839084974e-05,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0029888966770392697,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -0.00031022816464290116,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 0.00022940552670704228,
+          "capped_time_slope_error_upper": 2.3149478286621e-09
+        },
+        "pairing": {
+          "completion_slope": -0.00020312689048654706,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 0.00015599525266155783,
+          "capped_time_slope_error_upper": 6.878169794548855e-10
+        }
+      }
+    },
+    {
+      "charge": 1,
+      "clock_mesh": "1/4",
+      "orientation": 0,
+      "deadline": 3.0,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 3.1832460000176385e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.3367145741605734e-08,
+            5.5452870611054033e-08,
+            2.0798473454746257e-07,
+            5.494301890062974e-07,
+            1.132944891952099e-06,
+            2.0921918296426896e-06,
+            3.566030422284973e-06,
+            5.596234372319018e-06,
+            8.225455154968846e-06,
+            0.5818505519680824,
+            0.3803595288749458,
+            0.028034346735812208,
+            0.00973413332954831
+          ],
+          "complete_probability": 2.1439091611074046e-05,
+          "capped_elapsed_time": 2.999992993295778,
+          "success_elapsed_deficit": 7.006704221537979e-06,
+          "reset_complete_probability": 5.202386334092537e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0029304127658292232,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            1.4459958147987687e-08,
+            5.8956033940616055e-08,
+            2.1958359628541183e-07,
+            5.817211568845874e-07,
+            1.1977917551714732e-06,
+            2.1953876940724254e-06,
+            3.7126618266278473e-06,
+            5.787111476389687e-06,
+            8.441468781351969e-06,
+            0.5779562533720631,
+            0.38395861909350637,
+            0.028150424156098752,
+            0.009912494236053296
+          ],
+          "complete_probability": 2.2209142278872007e-05,
+          "capped_elapsed_time": 2.999992663938877,
+          "success_elapsed_deficit": 7.3360611243630425e-06,
+          "reset_complete_probability": 5.376341282297051e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0030261961156185266,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            9.18491286710711e-09,
+            3.809637077018173e-08,
+            1.428802191972463e-07,
+            3.774361977891789e-07,
+            7.78255914932514e-07,
+            1.437120572695908e-06,
+            2.4493825488445185e-06,
+            3.843697005211679e-06,
+            5.649298913659242e-06,
+            0.5814445574338667,
+            0.38185144172140534,
+            0.030003990787067954,
+            0.006685284705004627
+          ],
+          "complete_probability": 1.4725352655967576e-05,
+          "capped_elapsed_time": 2.999995187134081,
+          "success_elapsed_deficit": 4.8128659207939995e-06,
+          "reset_complete_probability": 3.6686576119930968e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0016039268271060992,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": 6.447829438901813e-05,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": -2.623234805164106e-05,
+          "capped_time_slope_error_upper": 1.15747391433105e-09
+        },
+        "pairing": {
+          "completion_slope": 1.221509078224278e-05,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": -5.5023918955924775e-06,
+          "capped_time_slope_error_upper": 3.4390848972744275e-10
+        }
+      }
+    },
+    {
+      "charge": 1,
+      "clock_mesh": "1/4",
+      "orientation": 1,
+      "deadline": 3.0,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 3.1832460000176385e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.3368594173256326e-08,
+            5.5719355493571215e-08,
+            2.0856316893218312e-07,
+            5.49153017651845e-07,
+            1.1312184692916835e-06,
+            2.0930881075466887e-06,
+            3.5806390701337797e-06,
+            5.638314184278077e-06,
+            8.313289726089987e-06,
+            0.9905037872919025,
+            0.00607871944965017,
+            0.00330641842351673,
+            8.949148123730867e-05
+          ],
+          "complete_probability": 2.158335369359107e-05,
+          "capped_elapsed_time": 2.999992975535284,
+          "success_elapsed_deficit": 7.024464717011453e-06,
+          "reset_complete_probability": 5.19444619341835e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0016792988748839611,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            1.4461398465660769e-08,
+            5.958363894286637e-08,
+            2.2094761637473909e-07,
+            5.809735155425754e-07,
+            1.1934236292867528e-06,
+            2.196948269080788e-06,
+            3.746272142424031e-06,
+            5.885153764601175e-06,
+            8.647118245034985e-06,
+            0.9905218609177587,
+            0.0060196102969128085,
+            0.0033458165467948,
+            9.01673563140985e-05
+          ],
+          "complete_probability": 2.2544882219753576e-05,
+          "capped_elapsed_time": 2.9999926236081733,
+          "success_elapsed_deficit": 7.376391827531319e-06,
+          "reset_complete_probability": 5.418696623883693e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0016994175190557291,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            9.18523461795472e-09,
+            3.827820942432752e-08,
+            1.432586108016332e-07,
+            3.771909220432298e-07,
+            7.769750850027455e-07,
+            1.4376080100631104e-06,
+            2.459286431982149e-06,
+            3.872510546890979e-06,
+            5.709620620235571e-06,
+            0.9934793064355594,
+            0.004173867101254963,
+            0.0022705491644903946,
+            6.14533850248156e-05
+          ],
+          "complete_probability": 1.4823913671061701e-05,
+          "capped_elapsed_time": 2.9999951753141523,
+          "success_elapsed_deficit": 4.824685849748867e-06,
+          "reset_complete_probability": 3.692072175449025e-06,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.001152257857276831,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -1.6771226085560127e-05,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 3.972030518869441e-06,
+          "capped_time_slope_error_upper": 1.15747391433105e-09
+        },
+        "pairing": {
+          "completion_slope": -1.2028150525495088e-05,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 3.484502052641948e-06,
+          "capped_time_slope_error_upper": 3.4390848972744275e-10
+        }
+      }
+    },
+    {
+      "charge": 1,
+      "clock_mesh": "1/8",
+      "orientation": 0,
+      "deadline": 1.5,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 1.5916230000088192e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.9567828363610165e-10,
+            5.310516354335246e-09,
+            2.307356999423575e-08,
+            5.769112621871037e-08,
+            1.2464401753317296e-07,
+            2.376854222310974e-07,
+            4.045644737908888e-07,
+            6.452696183582457e-07,
+            9.692306013011728e-07,
+            0.5583200542598777,
+            0.43039217754044207,
+            0.007787741057815319,
+            0.0034975594768415887
+          ],
+          "complete_probability": 2.4676650240654954e-06,
+          "capped_elapsed_time": 1.499999608541627,
+          "success_elapsed_deficit": 3.914583743218011e-07,
+          "reset_complete_probability": 6.362160654134162e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0014111067748539224,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            2.2248121879179482e-10,
+            5.988850617170999e-09,
+            2.571691887155171e-08,
+            6.389075957234825e-08,
+            1.3758357270531868e-07,
+            2.6090524052489347e-07,
+            4.4198775484610207e-07,
+            7.020022164307221e-07,
+            1.0494272923824603e-06,
+            0.5516124109438395,
+            0.43681532331428974,
+            0.00795446542817792,
+            0.0036151125886059957
+          ],
+          "complete_probability": 2.6877250871693593e-06,
+          "capped_elapsed_time": 1.4999995704393938,
+          "success_elapsed_deficit": 4.29560606710058e-07,
+          "reset_complete_probability": 6.951678714901186e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.001487562117730753,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            1.3448603192534708e-10,
+            3.649661920724437e-09,
+            1.585656522869087e-08,
+            3.9646062578899417e-08,
+            8.565670545229389e-08,
+            1.6333585317759972e-07,
+            2.78008839925341e-07,
+            4.434080354170117e-07,
+            6.660067598802945e-07,
+            0.5582284284381549,
+            0.4305551813470955,
+            0.008811913174693053,
+            0.002402781337087685
+          ],
+          "complete_probability": 1.6957029696127807e-06,
+          "capped_elapsed_time": 1.4999997309933357,
+          "success_elapsed_deficit": 2.6900666532209807e-07,
+          "reset_complete_probability": 4.382407035619668e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0006286671686062597,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": 1.2749069032145888e-07,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 1.7519304908696076e-11,
+          "capped_time_slope_error_upper": 5.78736957165525e-10
+        },
+        "pairing": {
+          "completion_slope": -7.994660287257912e-07,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 1.337777524144804e-07,
+          "capped_time_slope_error_upper": 1.7195424486372137e-10
+        }
+      }
+    },
+    {
+      "charge": 1,
+      "clock_mesh": "1/8",
+      "orientation": 1,
+      "deadline": 1.5,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 1.5916230000088192e-12,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.9563172116835178e-10,
+            5.326192627390144e-09,
+            2.325480559540573e-08,
+            5.826776416438004e-08,
+            1.2598177018504624e-07,
+            2.4049194998326844e-07,
+            4.095712650907448e-07,
+            6.53441406644349e-07,
+            9.813987197419754e-07,
+            0.9963712502888569,
+            0.0022950887734089435,
+            0.0013228978431709146,
+            8.2651650579967e-06
+          ],
+          "complete_probability": 2.497929505753728e-06,
+          "capped_elapsed_time": 1.499999604037135,
+          "success_elapsed_deficit": 3.9596286550890515e-07,
+          "reset_complete_probability": 6.361323482377111e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0006555971140432738,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            2.2243091917279006e-10,
+            6.026429581648634e-09,
+            2.6151840132965627e-08,
+            6.527721160897712e-08,
+            1.4079907622723244e-07,
+            2.6763981055385047e-07,
+            4.539906317456086e-07,
+            7.215773591050793e-07,
+            1.0785650007620233e-06,
+            0.9962873606101575,
+            0.002329537186766907,
+            0.0013718632430010987,
+            8.478710284206111e-06
+          ],
+          "complete_probability": 2.7602497906365582e-06,
+          "capped_elapsed_time": 1.4999995596330116,
+          "success_elapsed_deficit": 4.403669890542975e-07,
+          "reset_complete_probability": 7.046229851619352e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0006799117944009545,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            1.344287742223119e-10,
+            3.660319316126654e-09,
+            1.5980222298189663e-08,
+            4.003843176550255e-08,
+            8.656384920123405e-08,
+            1.652365041882961e-07,
+            2.8139503480115373e-07,
+            4.489293405563092e-07,
+            6.742185926884321e-07,
+            0.997507989129181,
+            0.0015760787750383075,
+            0.0009085398564514799,
+            5.676082606288918e-06
+          ],
+          "complete_probability": 1.7161567235894663e-06,
+          "capped_elapsed_time": 1.4999997279430664,
+          "success_elapsed_deficit": 2.720569346939696e-07,
+          "reset_complete_probability": 4.4228964849189275e-07,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.00045021617431463746,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": 6.068207831933097e-07,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": -1.6431207171091752e-07,
+          "capped_time_slope_error_upper": 5.78736957165525e-10
+        },
+        "pairing": {
+          "completion_slope": -6.79415678969169e-07,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 8.827918971033693e-08,
+          "capped_time_slope_error_upper": 1.7195424486372137e-10
+        }
+      }
+    },
+    {
+      "charge": 1,
+      "clock_mesh": "1/16",
+      "orientation": 0,
+      "deadline": 0.75,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 7.958115000044096e-13,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.2247031209742854e-13,
+            5.420400783756032e-12,
+            4.2490429345629505e-11,
+            1.7158210327025016e-10,
+            4.731265728673245e-10,
+            1.0195964908212213e-09,
+            1.8702470378950142e-09,
+            3.1062971729054156e-09,
+            4.872691551964364e-09,
+            0.7444282951089087,
+            0.2541860010969771,
+            0.0012117497415431715,
+            0.00017394249099706783
+          ],
+          "complete_probability": 1.1561574230165074e-08,
+          "capped_elapsed_time": 0.7499999991906338,
+          "success_elapsed_deficit": 8.093664170647817e-10,
+          "reset_complete_probability": 3.024325652801589e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.00012627014074790692,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            1.4090721609965403e-13,
+            6.22350515551548e-12,
+            4.859466786751236e-11,
+            1.9531545709889217e-10,
+            5.358899778264981e-10,
+            1.149385129440669e-09,
+            2.1002101390624544e-09,
+            3.479481322487605e-09,
+            5.450738077658989e-09,
+            0.7324668436353167,
+            0.26607961534114233,
+            0.0012702073955627642,
+            0.00018332066199915024
+          ],
+          "complete_probability": 1.2965979183814236e-08,
+          "capped_elapsed_time": 0.7499999990884718,
+          "success_elapsed_deficit": 9.115283741723408e-10,
+          "reset_complete_probability": 3.4059416735477075e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 0.0001375870336556019,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            8.416139514865176e-14,
+            3.724871163532331e-12,
+            2.919944470518382e-11,
+            1.1791258028288752e-10,
+            3.251397686193818e-10,
+            7.006899138300295e-10,
+            1.2852928422573577e-09,
+            2.13477626393266e-09,
+            3.3487590315072285e-09,
+            0.7444232043493361,
+            0.2541913077841567,
+            0.0012659687308773898,
+            0.0001195111900516397
+          ],
+          "complete_probability": 7.94557887769341e-09,
+          "capped_elapsed_time": 0.749999999443782,
+          "success_elapsed_deficit": 5.56218607710403e-10,
+          "reset_complete_probability": 2.06727931285245e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 8.394728946114909e-05,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": -4.762561004554875e-09,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 6.374705166234125e-10,
+          "capped_time_slope_error_upper": 2.893684785827625e-10
+        },
+        "pairing": {
+          "completion_slope": -5.448308437881538e-09,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 4.729057230990104e-10,
+          "capped_time_slope_error_upper": 8.597712243186069e-11
+        }
+      }
+    },
+    {
+      "charge": 1,
+      "clock_mesh": "1/16",
+      "orientation": 1,
+      "deadline": 0.75,
+      "outcome_error_upper": 1.0610820000058795e-13,
+      "total_variation_error_upper": 6.897033000038216e-13,
+      "complete_probability_error_upper": 9.549738000052915e-13,
+      "capped_time_error_upper": 7.958115000044096e-13,
+      "arms": {
+        "reference": {
+          "probabilities": [
+            1.22460712665009e-13,
+            5.424796432048708e-12,
+            4.260493793045199e-11,
+            1.7240616147145526e-10,
+            4.763955109371609e-10,
+            1.0285222824410008e-09,
+            1.889040519543817e-09,
+            3.139224997035248e-09,
+            4.9237831051591556e-09,
+            0.9994429279567599,
+            0.0004806111957808979,
+            7.632398820711661e-05,
+            1.2518172769366093e-07
+          ],
+          "complete_probability": 1.1677524771663004e-08,
+          "capped_elapsed_time": 0.7499999991834335,
+          "success_elapsed_deficit": 8.165667889287611e-10,
+          "reset_complete_probability": 3.0169068394779556e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 3.759472952804162e-05,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "ordinary_unread": {
+          "probabilities": [
+            1.4089709418894583e-13,
+            6.233910199975418e-12,
+            4.886347552685918e-11,
+            1.9725907250224931e-10,
+            5.436439530367254e-10,
+            1.1706604547934381e-09,
+            2.145166142045139e-09,
+            3.558440009820801e-09,
+            5.573454326759217e-09,
+            0.9994142578806811,
+            0.0005048198133692345,
+            8.077729537862751e-05,
+            1.3176670903777682e-07
+          ],
+          "complete_probability": 1.3243862241778593e-08,
+          "capped_elapsed_time": 0.749999999071277,
+          "success_elapsed_deficit": 9.287231396415023e-10,
+          "reset_complete_probability": 3.4381310517532204e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 3.978967019970511e-05,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        },
+        "independent_partner": {
+          "probabilities": [
+            8.414856524762533e-14,
+            3.72790570700312e-12,
+            2.92796511826186e-11,
+            1.1848637320208515e-10,
+            3.274001373528122e-10,
+            7.068258109630991e-10,
+            1.2981551113581531e-09,
+            2.1572336109188804e-09,
+            3.3834901569679754e-09,
+            0.9996173838316073,
+            0.0003300960599596656,
+            5.2426096833901767e-05,
+            8.598691708984133e-08
+          ],
+          "complete_probability": 8.024682906217874e-09,
+          "capped_elapsed_time": 0.7499999994388443,
+          "success_elapsed_deficit": 5.611562573445546e-10,
+          "reset_complete_probability": 2.0824715281008787e-09,
+          "reset_complete_probability_error_upper": 1.8549738000051387e-12,
+          "retained_reset_total_variation": 2.5824457476831057e-05,
+          "retained_reset_total_variation_error_upper": 2.0294066000075327e-12
+        }
+      },
+      "same_radar_volume_tangent": {
+        "ordinary": {
+          "completion_slope": 2.081889003721345e-09,
+          "completion_slope_error_upper": 3.47242174299315e-10,
+          "capped_time_slope": 1.9905801393188554e-10,
+          "capped_time_slope_error_upper": 2.893684785827625e-10
+        },
+        "pairing": {
+          "completion_slope": -3.499662517994337e-09,
+          "completion_slope_error_upper": 1.0317254691823283e-10,
+          "capped_time_slope": 3.4787795793282835e-10,
+          "capped_time_slope_error_upper": 8.597712243186069e-11
+        }
+      }
+    }
+  ],
+  "calibration_sha256": "5e59150235569edeae79a4a061b735ebb048ef26ae755f67ee46f66200402570",
+  "parked_control": {
+    "rule": "Remove only cross-port generator entries, preserving every native on-port block. Distinct-target first arrivals are then exactly zero at every clock mesh; all mass is in timeout_stage_0. This is a changed-carrier control, not an emergence claim.",
+    "exact_block_checks": [
+      {
+        "charge": -1,
+        "parity": 0,
+        "removed_cross_port_entries": 20152,
+        "preserved_on_port_entries": 3840,
+        "exact_completion_probability": 0,
+        "exact_timeout_stage_0_probability": 1
+      },
+      {
+        "charge": -1,
+        "parity": 1,
+        "removed_cross_port_entries": 20152,
+        "preserved_on_port_entries": 3840,
+        "exact_completion_probability": 0,
+        "exact_timeout_stage_0_probability": 1
+      },
+      {
+        "charge": 1,
+        "parity": 0,
+        "removed_cross_port_entries": 20152,
+        "preserved_on_port_entries": 3840,
+        "exact_completion_probability": 0,
+        "exact_timeout_stage_0_probability": 1
+      },
+      {
+        "charge": 1,
+        "parity": 1,
+        "removed_cross_port_entries": 20152,
+        "preserved_on_port_entries": 3840,
+        "exact_completion_probability": 0,
+        "exact_timeout_stage_0_probability": 1
+      }
+    ]
+  },
+  "native_loop_coverage": {
+    "anchors": [
+      0,
+      1,
+      38,
+      39
+    ],
+    "targets_enrolled": 4,
+    "new_off_anchor_proper_markers": 0,
+    "new_tagged_transverse_guides": 0,
+    "detector_refinement": "Same four native anchors and same H at every mesh; no admitted map from a clock deadline to a shrinking proper ball.",
+    "complete_history_patterns": 495,
+    "timeout_prefix_patterns": 299,
+    "synthetic_counts": "No sampled counts: these are complete finite instrument probability/effect predictions."
+  },
+  "conditional_edge_loop_test": {
+    "calibrated_edge_lower_bound": 2.6,
+    "four_edge_proper_perimeter_lower": 10.4,
+    "largest_native_deadline": 6,
+    "conclusion": "A native completion by the deadline is not this calibrated proper geodesic polygon traversed at unit speed. This tests that direct material-clock/null-loop interpretation only."
+  },
+  "indistinguishable_geometry_pair": {
+    "shared_record_law": "The same native H, head stocks, station target projections and exchange clock are used in both smooth completions. These native instrument laws do not take the smooth metric as input.",
+    "shared_geometric_records": "All15 calibrated reciprocal station distances, centered rest-ball areas/volumes and every geodesic-edge polygon perimeter.",
+    "curvature_contraction_difference": "32/3",
+    "any_shared_record_Guu_error_floor": 5.333333333333333,
+    "finest_same_volume_area_difference": -8.129498049603136e-12,
+    "meaning": "An identification/coverage obstruction for the admitted instruments and metric completions, not a native no-gravity theorem or a statement about all possible refinements."
+  },
+  "smallest_missing_query_type": "An independently calibrated transverse proper-distance/loop or intrinsic boundary-area comparison, with the same event, physical tangent/normal labels and a controlled shrinking proper-region family. Additional timing words among the same four anchors are not that query by themselves.",
+  "OPH_scope": "The specified spherical Einstein realization retains its complete declared theorem chain. This native coverage experiment targets only the separate proper-area interface.",
+  "source_sha256": {
+    "code/matched_einstein_limit/native_common_geometry/native_loop_coverage/measure.py": "9049f658e61796095df20ad79c7c50ed793dd040db083fbe00219fba1860db0f",
+    "code/matched_einstein_limit/native_overlap_stress/measure.py": "1cc91e5fca0874b70bb3ddec0ad75a589b6cd823eff44adeb44d8d5cef90e4d6",
+    "code/matched_einstein_limit/source_implication/full_algebra/native_precision.py": "bc997254cfc089bcb117dbff66727d3e65567b1674091d30c6889d6457343222",
+    "code/matched_einstein_limit/source_implication/isometric_collar/certify.py": "ac03a42d15de937d2e9afc2fec1be7d2fd2731317788db279920e16afb3600e2",
+    "model/experiments/interval_echo_einstein_station/collar_pairing/ranging/measure.py": "421e1b300f506a5832d20ccf8534751c931e51e239a5e023fcc32d0c71468e9a",
+    "model/experiments/interval_echo_einstein_station/collar_pairing/ranging/certificate.py": "ab56a9100f6a9be0b2b0c43de61add8710b438aa71c65cc231fbd88858f17a37",
+    "model/experiments/interval_echo_einstein_station/mobile_collar_source/measure.py": "3488b14e40a039d20ec327df129336b894a3a02884e4412b7ee6855a36caaec0",
+    "model/candidate_laws/interval_echo/openwave/photon_identity/native_emission/measure.py": "52175e525939bbfd650f403a10863a539be68cc9337533d30c25b9ef24500ed6",
+    "model/candidate_laws/contrast_memory_spherical_v1/law.py": "218a99ebc1e921065a818b77f00608818fdacf80782406466787b2891b1d017f",
+    "code/matched_einstein_limit/source_implication/isometric_collar/measure.py": "08e253739265475f9d1fb0087c9cb45601f62c647c1768b36753de5cd2fbbc0d",
+    "code/matched_einstein_limit/source_implication/full_algebra/station.py": "66033a9a045432b30f1fb67a841a6e35a75313a6e6e04739970936771d167383",
+    "code/matched_einstein_limit/source_implication/full_algebra/results.json": "32c4d4d1be19ff2496959192e7987fe4d13d82289ad6912f7f6a9974cb7ebd8e",
+    "code/matched_einstein_limit/source_implication/signed_transfers.py": "816d4762257604f4259772dcfda4281c53eec72c658a9f3c3d911eba9a562897",
+    "model/experiments/interval_echo_einstein_station/collar_pairing/phase_geometry/measure.py": "032d520a938067c8ee3983501be0ffe7d9e47c7324dac5cf9af885321e9eb187",
+    "code/matched_einstein_limit/source_implication/directional_stress/bridge.py": "01cc15d82b11c688420507daf96c20809d980d2d90acadca2020eac6262e7d84",
+    "code/matched_einstein_limit/source_implication/signed_transfers.json": "c9fb047ddf4a91963621897872c9f39848934e25eeaa1731ad857be924ae4b2a",
+    "code/matched_einstein_limit/source_implication/shared_radar/measure.py": "6d736d6df75a1dafb11cb9c5ac60809f119b5f6ab07c918130a5adc1fe44119e",
+    "code/matched_einstein_limit/source_implication/full_geometry/station_balls/smooth.py": "fa4107bd06a1ec62356376a37e3c13ca56f4b8f78ec83db322fccd0cbcadfbf8",
+    "code/matched_einstein_limit/source_implication/full_geometry/station_balls/smooth.json": "8d5d30aca78a102900d5d2cb1732cabcbad8690b9a6e7b65036588b107bba353",
+    "code/matched_einstein_limit/source_implication/full_geometry/station_balls/timelike_areas/measure.py": "1cf82fbdce24b8e9363fafb91f7dd80eb1f3d904ed9cf828e835c45324880fd3",
+    "code/matched_einstein_limit/source_implication/full_geometry/station_balls/timelike_areas/results.json": "6b83d2dffdb2f35db9040e56286900f68190de44540d15fe7b9effcda390639a",
+    "Lean/ObserverPatchHolography/EinsteinBranch/NativeLoopCoverage.lean": "523945245c979bb603a15b0dae0b51662681370a48da06570961a633986cafd4",
+    "Lean/ObserverPatchHolography/EinsteinBranch/NativeTransverseLoops.lean": "45ae44986842ec818421aeac8fbc735d42a2aaf9b4d699d6118d083431fa69e3"
+  }
+}

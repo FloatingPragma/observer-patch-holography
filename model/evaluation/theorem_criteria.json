@@ -91,6 +91,14 @@
                 "model/candidate_laws/interval_echo_partition_repair/REGIONAL.md",
                 "model/candidate_laws/interval_echo_partition_repair/regional_results.json"
               ]
+            },
+            "n4_register": {
+              "status": "partial",
+              "note": "The matched launch and detector preserve their probability over all 60 proper rotations when the ordered seam is carried with them. Two readers reread the same sector label on one register. Intercell refinement and a common overlap implementer require further evidence.",
+              "evidence": [
+                "model/experiments/mamenas_visser/results.json",
+                "model/experiments/mamenas_visser/README.md"
+              ]
             }
           }
         },
@@ -356,6 +364,23 @@
                 "model/candidate_laws/scalar_channel/instruments.py",
                 "model/candidate_laws/scalar_channel/OBLIGATIONS.json"
               ]
+            },
+            "n4_register": {
+              "status": "demonstrated",
+              "note": "The declared two-sector read delivers orthogonal records in the six-level material register. Either positive-probability branch is in its sector with certainty. A second observer reread the sector on all 200,000 simulated trials on the prepared probe.",
+              "evidence": [
+                "model/candidate_laws/mamenas_visser/candidate.py",
+                "model/experiments/mamenas_visser/results.json"
+              ],
+              "full_credit": {
+                "kind": "record",
+                "source": "model/experiments/mamenas_visser/results.json",
+                "scope": "The declared two-outcome sector instrument on a single addressed register of the cell.",
+                "observer": "Two successive readers of the same local register.",
+                "instrument": "First- versus second-triplet projector followed by an immediate repeat.",
+                "clock": "Supplied read order with no intervening operation.",
+                "outcomes": "The two orthogonal labels and both retained cohorts of same-label rereads."
+              }
             }
           }
         },
@@ -410,6 +435,19 @@
                 "kind": "construction",
                 "source": "model/candidate_laws/interval_echo_partition_repair/test_candidate.py",
                 "scope": "Finite local bond, volume and payload channels on the declared tensor split, checked on their complete channel matrices and native gate."
+              }
+            },
+            "n4_register": {
+              "status": "demonstrated",
+              "note": "With a fixed public contrast the two-port product Kraus family is complete. Summing outcomes preserves every disjoint reference marginal, as checked on an entangled reference.",
+              "evidence": [
+                "model/candidate_laws/mamenas_visser/candidate.py",
+                "model/experiments/mamenas_visser/test_n4_register.py"
+              ],
+              "full_credit": {
+                "kind": "construction",
+                "source": "model/experiments/mamenas_visser/test_n4_register.py",
+                "scope": "The two addressed factors at fixed contrast, with arbitrary spectator correlations and unobserved outcomes."
               }
             }
           }
@@ -469,6 +507,18 @@
                 "source": "model/candidate_laws/scalar_channel/carrier.py",
                 "scope": "Finite Hermitian generator on the declared sector."
               }
+            },
+            "n4_register": {
+              "status": "partial",
+              "note": "Within each triplet the generator interpolates the discrete seam at integer exposures. A supplied listener of Interval Echo's public bits predicts the held phase readings. Sharing the accepted bit with a compiled Interval Echo scalar removes timing spread on the supplied chart. Independent reference population counts predict the held phase quadratures at a common modular parameter on the two enrolled mode pairs. A local Mamenas-Visser defect has a momentum-independent rest rotation under common bookings. Supplying coherent nearest-neighbour translations gives a clocked 3+1-dimensional Dirac propagator on a fixed band. The full seam has rank 18 on the 36-dimensional matrix space, which excludes a continuous finite-time semigroup step from identity.",
+              "evidence": [
+                "model/candidate_laws/mamenas_visser/candidate.py",
+                "model/experiments/mamenas_visser/clock_records.json",
+                "model/experiments/mamenas_visser/README.md",
+                "model/experiments/mamenas_visser/field_clock.json",
+                "model/experiments/mamenas_visser/modular_clock.json",
+                "model/experiments/mamenas_visser/defect_field.json"
+              ]
             }
           }
         },
@@ -601,6 +651,15 @@
               "note": "The routed circuit has retained outcomes and branches. A well-founded accepted-repair relation with all diamonds and consistent normal forms is unspecified.",
               "evidence": [
                 "model/candidate_laws/scalar_channel/OBLIGATIONS.json"
+              ]
+            },
+            "n4_register": {
+              "status": "counterexample",
+              "note": "On the public quotient retaining each port's sector label, opposite labels form an inconsistent fixed point for every contrast and service order. All 4,096 sector words on the cell are fixed, including the 94 nonuniform rotation classes. A scan of all 30 seams for eight sweeps preserves the initial disagreement.",
+              "evidence": [
+                "model/experiments/mamenas_visser/results.json",
+                "model/experiments/mamenas_visser/README.md",
+                "model/experiments/mamenas_visser_defect_catalogue/catalogue.json"
               ]
             }
           }

@@ -1,0 +1,2750 @@
+{
+  "source_sha256": {
+    "records.json": "ed8f8632ca659776437287800b1967fc3731ee37e1c24e14da8ed1738f493cbc",
+    "measure.py": "ec190c457ec6d6a2a1d57286292b7bcbca5fd2e0969820bf27fcaa9cedca040f"
+  },
+  "original_starts_per_preparation": 134217728,
+  "receiver_sites": {
+    "signed_charge": 4,
+    "single_spin": 3
+  },
+  "early_bin_order": [
+    "ground_refused",
+    "pump_refused",
+    "window_refused",
+    "local_gate_refused",
+    "gate_admitted_without_exactly_one_extra_pair"
+  ],
+  "distance_order": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "spin_column_order": [
+    "reference_agrees",
+    "reference_disagrees"
+  ],
+  "sign_banks": {
+    "1": {
+      "energy_pass_wait_149": {
+        "eligible_per_start": [
+          7.9695e-05,
+          7.9754e-05
+        ],
+        "eligible_given_local_gate": [
+          0.0797956,
+          0.0798588
+        ],
+        "early_counts": [
+          114692911,
+          14645231,
+          3966399,
+          779271,
+          123022
+        ],
+        "retained_location_and_spin_counts": [
+          {
+            "opposite": 0,
+            "other_like": 1,
+            "spin_counts": [
+              529,
+              162
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 2,
+            "spin_counts": [
+              7,
+              2
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 6,
+            "spin_counts": [
+              11,
+              1
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 7,
+            "spin_counts": [
+              510,
+              92
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 0,
+            "spin_counts": [
+              543,
+              125
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 2,
+            "spin_counts": [
+              590,
+              83
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 6,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 7,
+            "spin_counts": [
+              9,
+              1
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 0,
+            "spin_counts": [
+              17,
+              10
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 1,
+            "spin_counts": [
+              666,
+              126
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 5,
+            "spin_counts": [
+              2,
+              1
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 6,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 7,
+            "spin_counts": [
+              2,
+              4
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 0,
+            "spin_counts": [
+              558,
+              31
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 1,
+            "spin_counts": [
+              389,
+              23
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 2,
+            "spin_counts": [
+              268,
+              8
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 6,
+            "spin_counts": [
+              2285,
+              128
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 7,
+            "spin_counts": [
+              835,
+              58
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 0,
+            "spin_counts": [
+              21,
+              0
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 1,
+            "spin_counts": [
+              5,
+              0
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 2,
+            "spin_counts": [
+              3,
+              0
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 5,
+            "spin_counts": [
+              513,
+              59
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 7,
+            "spin_counts": [
+              668,
+              133
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 0,
+            "spin_counts": [
+              588,
+              100
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 1,
+            "spin_counts": [
+              11,
+              1
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 2,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 5,
+            "spin_counts": [
+              5,
+              2
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 6,
+            "spin_counts": [
+              548,
+              161
+            ]
+          }
+        ],
+        "placements": {
+          "observed": {
+            "distance_probabilities": [
+              [
+                0.4178983,
+                0.4189365
+              ],
+              [
+                0.2033333,
+                0.2042144
+              ],
+              [
+                0.2528828,
+                0.2538002
+              ],
+              [
+                0.1240564,
+                0.1248795
+              ]
+            ],
+            "adjacent_per_start": [
+              3.3329e-05,
+              3.3388e-05
+            ],
+            "distance_spin_counts": [
+              [
+                4335,
+                248
+              ],
+              [
+                1897,
+                333
+              ],
+              [
+                2294,
+                473
+              ],
+              [
+                1057,
+                257
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.4020007,
+              0.4395208
+            ]
+          },
+          "uniform_free_sites": {
+            "distance_probabilities": [
+              [
+                0.1892236,
+                0.1900943
+              ],
+              [
+                0.3243815,
+                0.3253512
+              ],
+              [
+                0.322167,
+                0.3231351
+              ],
+              [
+                0.1623987,
+                0.1632499
+              ]
+            ],
+            "adjacent_per_start": [
+              1.5091e-05,
+              1.515e-05
+            ],
+            "distance_spin_counts": [
+              [
+                1818,
+                243
+              ],
+              [
+                3006,
+                459
+              ],
+              [
+                3126,
+                411
+              ],
+              [
+                1633,
+                198
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.1745219,
+              0.2044046
+            ]
+          },
+          "fixed_distance_to_other_like_sign": {
+            "distance_probabilities": [
+              [
+                0.2877183,
+                0.2886612
+              ],
+              [
+                0.1913654,
+                0.1922377
+              ],
+              [
+                0.3830628,
+                0.3840754
+              ],
+              [
+                0.1360244,
+                0.1368562
+              ]
+            ],
+            "adjacent_per_start": [
+              2.2946e-05,
+              2.3006e-05
+            ],
+            "distance_spin_counts": [
+              [
+                2931,
+                233
+              ],
+              [
+                1727,
+                331
+              ],
+              [
+                3698,
+                488
+              ],
+              [
+                1227,
+                259
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.2733779,
+              0.307865
+            ]
+          }
+        }
+      },
+      "all_pump_energies": {
+        "eligible_per_start": [
+          0.000550691,
+          0.000550695
+        ],
+        "eligible_given_local_gate": [
+          0.0652765,
+          0.065277
+        ],
+        "early_counts": [
+          114695960,
+          14642568,
+          0,
+          3746388,
+          1058517
+        ],
+        "retained_location_and_spin_counts": [
+          {
+            "opposite": 0,
+            "other_like": 1,
+            "spin_counts": [
+              3933,
+              1682
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 2,
+            "spin_counts": [
+              68,
+              16
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 5,
+            "spin_counts": [
+              4,
+              2
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 6,
+            "spin_counts": [
+              67,
+              13
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 7,
+            "spin_counts": [
+              4717,
+              1004
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 0,
+            "spin_counts": [
+              3950,
+              1627
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 2,
+            "spin_counts": [
+              4632,
+              522
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              1
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 6,
+            "spin_counts": [
+              7,
+              3
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 7,
+            "spin_counts": [
+              50,
+              40
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 0,
+            "spin_counts": [
+              85,
+              67
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 1,
+            "spin_counts": [
+              5146,
+              536
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 5,
+            "spin_counts": [
+              14,
+              11
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 6,
+            "spin_counts": [
+              21,
+              8
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 7,
+            "spin_counts": [
+              19,
+              15
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 0,
+            "spin_counts": [
+              4159,
+              1074
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 1,
+            "spin_counts": [
+              973,
+              1119
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 2,
+            "spin_counts": [
+              1405,
+              666
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 6,
+            "spin_counts": [
+              6966,
+              3422
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 7,
+            "spin_counts": [
+              1822,
+              1487
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 0,
+            "spin_counts": [
+              108,
+              26
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 1,
+            "spin_counts": [
+              17,
+              14
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 2,
+            "spin_counts": [
+              23,
+              14
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 5,
+            "spin_counts": [
+              4968,
+              1093
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 7,
+            "spin_counts": [
+              4033,
+              1684
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 0,
+            "spin_counts": [
+              4637,
+              956
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 1,
+            "spin_counts": [
+              79,
+              15
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 2,
+            "spin_counts": [
+              1,
+              0
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 5,
+            "spin_counts": [
+              66,
+              22
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 6,
+            "spin_counts": [
+              3641,
+              1545
+            ]
+          }
+        ],
+        "placements": {
+          "observed": {
+            "distance_probabilities": [
+              [
+                0.3083722,
+                0.3083801
+              ],
+              [
+                0.2405909,
+                0.2405983
+              ],
+              [
+                0.2951272,
+                0.295135
+              ],
+              [
+                0.1558947,
+                0.1559017
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000169818,
+              0.000169823
+            ],
+            "distance_spin_counts": [
+              [
+                15325,
+                7768
+              ],
+              [
+                14434,
+                3468
+              ],
+              [
+                17063,
+                4731
+              ],
+              [
+                8789,
+                2717
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.3044908,
+              0.3172154
+            ]
+          },
+          "uniform_free_sites": {
+            "distance_probabilities": [
+              [
+                0.1832456,
+                0.1832527
+              ],
+              [
+                0.3382317,
+                0.3382397
+              ],
+              [
+                0.3237919,
+                0.3237998
+              ],
+              [
+                0.1547158,
+                0.1547228
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000100912,
+              0.000100916
+            ],
+            "distance_spin_counts": [
+              [
+                10015,
+                3510
+              ],
+              [
+                18814,
+                6232
+              ],
+              [
+                18201,
+                6066
+              ],
+              [
+                8581,
+                2876
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.1767797,
+              0.1873921
+            ]
+          },
+          "fixed_distance_to_other_like_sign": {
+            "distance_probabilities": [
+              [
+                0.2377997,
+                0.2378071
+              ],
+              [
+                0.2410781,
+                0.2410856
+              ],
+              [
+                0.3656998,
+                0.365708
+              ],
+              [
+                0.1554075,
+                0.1554144
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000130955,
+              0.000130959
+            ],
+            "distance_spin_counts": [
+              [
+                12067,
+                5686
+              ],
+              [
+                14093,
+                3691
+              ],
+              [
+                20321,
+                6813
+              ],
+              [
+                9130,
+                2494
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.233124,
+              0.2448496
+            ]
+          }
+        }
+      },
+      "energy_pass_parked": {
+        "eligible_per_start": [
+          6.3704e-05,
+          6.3762e-05
+        ],
+        "eligible_given_local_gate": [
+          0.0745376,
+          0.0746098
+        ],
+        "early_counts": [
+          114702637,
+          14634239,
+          3968422,
+          797780,
+          106237
+        ],
+        "retained_location_and_spin_counts": [
+          {
+            "opposite": 0,
+            "other_like": 1,
+            "spin_counts": [
+              251,
+              347
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 2,
+            "spin_counts": [
+              4,
+              1
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 6,
+            "spin_counts": [
+              2,
+              1
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 7,
+            "spin_counts": [
+              281,
+              307
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 0,
+            "spin_counts": [
+              263,
+              337
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 2,
+            "spin_counts": [
+              152,
+              95
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 6,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 7,
+            "spin_counts": [
+              2,
+              8
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 0,
+            "spin_counts": [
+              11,
+              14
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 1,
+            "spin_counts": [
+              144,
+              133
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 5,
+            "spin_counts": [
+              4,
+              3
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 6,
+            "spin_counts": [
+              4,
+              3
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 7,
+            "spin_counts": [
+              5,
+              6
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 0,
+            "spin_counts": [
+              382,
+              274
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 1,
+            "spin_counts": [
+              348,
+              216
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 2,
+            "spin_counts": [
+              351,
+              196
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 6,
+            "spin_counts": [
+              937,
+              1002
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 7,
+            "spin_counts": [
+              307,
+              256
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 0,
+            "spin_counts": [
+              14,
+              20
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 1,
+            "spin_counts": [
+              4,
+              4
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 2,
+            "spin_counts": [
+              2,
+              5
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 5,
+            "spin_counts": [
+              235,
+              345
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 7,
+            "spin_counts": [
+              128,
+              172
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 0,
+            "spin_counts": [
+              265,
+              307
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 1,
+            "spin_counts": [
+              4,
+              7
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 2,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 5,
+            "spin_counts": [
+              2,
+              4
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 6,
+            "spin_counts": [
+              104,
+              144
+            ]
+          }
+        ],
+        "placements": {
+          "observed": {
+            "distance_probabilities": [
+              [
+                0.5152088,
+                0.5165722
+              ],
+              [
+                0.1470345,
+                0.1480665
+              ],
+              [
+                0.1995417,
+                0.200621
+              ],
+              [
+                0.1359676,
+                0.1369897
+              ]
+            ],
+            "adjacent_per_start": [
+              3.285e-05,
+              3.2908e-05
+            ],
+            "distance_spin_counts": [
+              [
+                2325,
+                1944
+              ],
+              [
+                551,
+                705
+              ],
+              [
+                792,
+                902
+              ],
+              [
+                538,
+                656
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.48563,
+              0.5292109
+            ]
+          },
+          "uniform_free_sites": {
+            "distance_probabilities": [
+              [
+                0.186049,
+                0.1871161
+              ],
+              [
+                0.3264198,
+                0.3276133
+              ],
+              [
+                0.3306432,
+                0.3318405
+              ],
+              [
+                0.1546406,
+                0.1556795
+              ]
+            ],
+            "adjacent_per_start": [
+              1.1862e-05,
+              1.1921e-05
+            ],
+            "distance_spin_counts": [
+              [
+                777,
+                754
+              ],
+              [
+                1370,
+                1389
+              ],
+              [
+                1426,
+                1411
+              ],
+              [
+                633,
+                653
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.1654995,
+              0.1991942
+            ]
+          },
+          "fixed_distance_to_other_like_sign": {
+            "distance_probabilities": [
+              [
+                0.3428287,
+                0.3440369
+              ],
+              [
+                0.1788767,
+                0.1799374
+              ],
+              [
+                0.3719218,
+                0.3731562
+              ],
+              [
+                0.1041254,
+                0.1051189
+              ]
+            ],
+            "adjacent_per_start": [
+              2.1859e-05,
+              2.1917e-05
+            ],
+            "distance_spin_counts": [
+              [
+                1567,
+                1271
+              ],
+              [
+                681,
+                896
+              ],
+              [
+                1550,
+                1575
+              ],
+              [
+                408,
+                465
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.3169925,
+              0.3580523
+            ]
+          }
+        }
+      },
+      "unpumped_neutral_host": {
+        "eligible_per_start": [
+          0.00073648,
+          0.000736483
+        ],
+        "eligible_given_local_gate": [
+          0.9576277,
+          0.957634
+        ],
+        "early_counts": [
+          114699297,
+          0,
+          0,
+          19415597,
+          4490
+        ],
+        "retained_location_and_spin_counts": [
+          {
+            "opposite": 0,
+            "other_like": null,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": null,
+            "spin_counts": [
+              13,
+              21
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": null,
+            "spin_counts": [
+              714,
+              707
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": null,
+            "spin_counts": [
+              47729,
+              47744
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": null,
+            "spin_counts": [
+              709,
+              675
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": null,
+            "spin_counts": [
+              15,
+              17
+            ]
+          }
+        ],
+        "placements": {
+          "observed": {
+            "distance_probabilities": [
+              [
+                0.9707846,
+                0.9707913
+              ],
+              [
+                0.0284311,
+                0.0284347
+              ],
+              [
+                0.0007775,
+                0.0007809
+              ],
+              [
+                -1.7e-06,
+                1.7e-06
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000714965,
+              0.000714969
+            ],
+            "distance_spin_counts": [
+              [
+                47729,
+                47744
+              ],
+              [
+                1423,
+                1382
+              ],
+              [
+                28,
+                38
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.9687413,
+              0.9727791
+            ]
+          },
+          "uniform_free_sites": {
+            "distance_probabilities": [
+              [
+                0.1666647,
+                0.1666687
+              ],
+              [
+                0.333331,
+                0.3333356
+              ],
+              [
+                0.333331,
+                0.3333356
+              ],
+              [
+                0.1666647,
+                0.1666687
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000122745,
+              0.000122749
+            ],
+            "distance_spin_counts": [
+              [
+                8135,
+                8206
+              ],
+              [
+                16489,
+                16332
+              ],
+              [
+                16471,
+                16427
+              ],
+              [
+                8085,
+                8199
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.1617481,
+              0.1706408
+            ]
+          }
+        }
+      }
+    },
+    "-1": {
+      "energy_pass_wait_149": {
+        "eligible_per_start": [
+          7.9705e-05,
+          7.9744e-05
+        ],
+        "eligible_given_local_gate": [
+          0.0798066,
+          0.0798479
+        ],
+        "early_counts": [
+          114700374,
+          14637113,
+          3968379,
+          777740,
+          123316
+        ],
+        "retained_location_and_spin_counts": [
+          {
+            "opposite": 0,
+            "other_like": 1,
+            "spin_counts": [
+              516,
+              121
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 2,
+            "spin_counts": [
+              10,
+              1
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 5,
+            "spin_counts": [
+              1,
+              0
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 6,
+            "spin_counts": [
+              9,
+              2
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 7,
+            "spin_counts": [
+              564,
+              94
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 0,
+            "spin_counts": [
+              504,
+              155
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 2,
+            "spin_counts": [
+              562,
+              77
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              1
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 6,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 7,
+            "spin_counts": [
+              7,
+              3
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 0,
+            "spin_counts": [
+              24,
+              11
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 1,
+            "spin_counts": [
+              707,
+              98
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 6,
+            "spin_counts": [
+              1,
+              6
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 7,
+            "spin_counts": [
+              3,
+              1
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 0,
+            "spin_counts": [
+              602,
+              21
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 1,
+            "spin_counts": [
+              403,
+              17
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 2,
+            "spin_counts": [
+              260,
+              14
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 6,
+            "spin_counts": [
+              2274,
+              142
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 7,
+            "spin_counts": [
+              807,
+              35
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 0,
+            "spin_counts": [
+              23,
+              0
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 1,
+            "spin_counts": [
+              3,
+              0
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 2,
+            "spin_counts": [
+              1,
+              0
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 5,
+            "spin_counts": [
+              504,
+              56
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 7,
+            "spin_counts": [
+              611,
+              144
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 0,
+            "spin_counts": [
+              571,
+              128
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 1,
+            "spin_counts": [
+              10,
+              1
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 2,
+            "spin_counts": [
+              2,
+              0
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 5,
+            "spin_counts": [
+              2,
+              3
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 6,
+            "spin_counts": [
+              527,
+              167
+            ]
+          }
+        ],
+        "placements": {
+          "observed": {
+            "distance_probabilities": [
+              [
+                0.4180781,
+                0.4187565
+              ],
+              [
+                0.2034859,
+                0.2040617
+              ],
+              [
+                0.2530417,
+                0.2536411
+              ],
+              [
+                0.1241989,
+                0.1247368
+              ]
+            ],
+            "adjacent_per_start": [
+              3.3339e-05,
+              3.3378e-05
+            ],
+            "distance_spin_counts": [
+              [
+                4346,
+                229
+              ],
+              [
+                1877,
+                316
+              ],
+              [
+                2185,
+                535
+              ],
+              [
+                1100,
+                218
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.4049569,
+              0.4419322
+            ]
+          },
+          "uniform_free_sites": {
+            "distance_probabilities": [
+              [
+                0.1893743,
+                0.1899433
+              ],
+              [
+                0.3245494,
+                0.3251831
+              ],
+              [
+                0.3223347,
+                0.3229673
+              ],
+              [
+                0.1625461,
+                0.1631023
+              ]
+            ],
+            "adjacent_per_start": [
+              1.5101e-05,
+              1.514e-05
+            ],
+            "distance_spin_counts": [
+              [
+                1800,
+                250
+              ],
+              [
+                3120,
+                435
+              ],
+              [
+                3058,
+                401
+              ],
+              [
+                1530,
+                212
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.1752759,
+              0.2046996
+            ]
+          },
+          "fixed_distance_to_other_like_sign": {
+            "distance_probabilities": [
+              [
+                0.2878816,
+                0.2884977
+              ],
+              [
+                0.1915164,
+                0.1920865
+              ],
+              [
+                0.3832381,
+                0.3838999
+              ],
+              [
+                0.1361684,
+                0.136712
+              ]
+            ],
+            "adjacent_per_start": [
+              2.2956e-05,
+              2.2995e-05
+            ],
+            "distance_spin_counts": [
+              [
+                2925,
+                219
+              ],
+              [
+                1763,
+                292
+              ],
+              [
+                3606,
+                545
+              ],
+              [
+                1214,
+                242
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.2741452,
+              0.3081285
+            ]
+          }
+        }
+      },
+      "all_pump_energies": {
+        "eligible_per_start": [
+          0.000550691,
+          0.000550695
+        ],
+        "eligible_given_local_gate": [
+          0.0652765,
+          0.065277
+        ],
+        "early_counts": [
+          114691488,
+          14642975,
+          0,
+          3750164,
+          1058902
+        ],
+        "retained_location_and_spin_counts": [
+          {
+            "opposite": 0,
+            "other_like": 1,
+            "spin_counts": [
+              4060,
+              1727
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 2,
+            "spin_counts": [
+              53,
+              14
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 5,
+            "spin_counts": [
+              1,
+              3
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 6,
+            "spin_counts": [
+              63,
+              14
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 7,
+            "spin_counts": [
+              4696,
+              1007
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 0,
+            "spin_counts": [
+              4080,
+              1669
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 2,
+            "spin_counts": [
+              4365,
+              598
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 5,
+            "spin_counts": [
+              2,
+              5
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 6,
+            "spin_counts": [
+              4,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 7,
+            "spin_counts": [
+              58,
+              21
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 0,
+            "spin_counts": [
+              85,
+              49
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 1,
+            "spin_counts": [
+              5183,
+              482
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 5,
+            "spin_counts": [
+              12,
+              14
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 6,
+            "spin_counts": [
+              20,
+              11
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 7,
+            "spin_counts": [
+              15,
+              16
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 0,
+            "spin_counts": [
+              4018,
+              1098
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 1,
+            "spin_counts": [
+              922,
+              1149
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 2,
+            "spin_counts": [
+              1496,
+              715
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 6,
+            "spin_counts": [
+              7028,
+              3531
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 7,
+            "spin_counts": [
+              1741,
+              1507
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 0,
+            "spin_counts": [
+              99,
+              26
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 1,
+            "spin_counts": [
+              18,
+              15
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 2,
+            "spin_counts": [
+              21,
+              11
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 5,
+            "spin_counts": [
+              4853,
+              1095
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 7,
+            "spin_counts": [
+              4019,
+              1631
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 0,
+            "spin_counts": [
+              4662,
+              981
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 1,
+            "spin_counts": [
+              55,
+              19
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 2,
+            "spin_counts": [
+              2,
+              0
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 5,
+            "spin_counts": [
+              60,
+              16
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 6,
+            "spin_counts": [
+              3622,
+              1462
+            ]
+          }
+        ],
+        "placements": {
+          "observed": {
+            "distance_probabilities": [
+              [
+                0.3083722,
+                0.3083801
+              ],
+              [
+                0.2405909,
+                0.2405983
+              ],
+              [
+                0.2951272,
+                0.295135
+              ],
+              [
+                0.1558947,
+                0.1559017
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000169818,
+              0.000169823
+            ],
+            "distance_spin_counts": [
+              [
+                15205,
+                8000
+              ],
+              [
+                14325,
+                3350
+              ],
+              [
+                16910,
+                4771
+              ],
+              [
+                8873,
+                2765
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.3063874,
+              0.3191415
+            ]
+          },
+          "uniform_free_sites": {
+            "distance_probabilities": [
+              [
+                0.1832456,
+                0.1832527
+              ],
+              [
+                0.3382317,
+                0.3382397
+              ],
+              [
+                0.3237919,
+                0.3237998
+              ],
+              [
+                0.1547158,
+                0.1547228
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000100912,
+              0.000100916
+            ],
+            "distance_spin_counts": [
+              [
+                9922,
+                3579
+              ],
+              [
+                19066,
+                6232
+              ],
+              [
+                17956,
+                6125
+              ],
+              [
+                8369,
+                2950
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.1766894,
+              0.1873067
+            ]
+          },
+          "fixed_distance_to_other_like_sign": {
+            "distance_probabilities": [
+              [
+                0.2377997,
+                0.2378071
+              ],
+              [
+                0.2410781,
+                0.2410856
+              ],
+              [
+                0.3656998,
+                0.365708
+              ],
+              [
+                0.1554075,
+                0.1554144
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000130955,
+              0.000130959
+            ],
+            "distance_spin_counts": [
+              [
+                11846,
+                5837
+              ],
+              [
+                14159,
+                3616
+              ],
+              [
+                20269,
+                6934
+              ],
+              [
+                9039,
+                2499
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.2324914,
+              0.2442139
+            ]
+          }
+        }
+      },
+      "energy_pass_parked": {
+        "eligible_per_start": [
+          6.3714e-05,
+          6.3752e-05
+        ],
+        "eligible_given_local_gate": [
+          0.0745504,
+          0.0745971
+        ],
+        "early_counts": [
+          114691758,
+          14642624,
+          3970298,
+          797894,
+          106410
+        ],
+        "retained_location_and_spin_counts": [
+          {
+            "opposite": 0,
+            "other_like": 1,
+            "spin_counts": [
+              238,
+              307
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 2,
+            "spin_counts": [
+              2,
+              2
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 6,
+            "spin_counts": [
+              1,
+              2
+            ]
+          },
+          {
+            "opposite": 0,
+            "other_like": 7,
+            "spin_counts": [
+              291,
+              298
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 0,
+            "spin_counts": [
+              284,
+              380
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 2,
+            "spin_counts": [
+              134,
+              102
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 5,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 6,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": 7,
+            "spin_counts": [
+              7,
+              5
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 0,
+            "spin_counts": [
+              8,
+              16
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 1,
+            "spin_counts": [
+              171,
+              148
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 5,
+            "spin_counts": [
+              5,
+              6
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 6,
+            "spin_counts": [
+              1,
+              5
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": 7,
+            "spin_counts": [
+              3,
+              7
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 0,
+            "spin_counts": [
+              391,
+              282
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 1,
+            "spin_counts": [
+              337,
+              216
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 2,
+            "spin_counts": [
+              364,
+              196
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 6,
+            "spin_counts": [
+              964,
+              1125
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": 7,
+            "spin_counts": [
+              361,
+              279
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 0,
+            "spin_counts": [
+              12,
+              14
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 1,
+            "spin_counts": [
+              10,
+              3
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 2,
+            "spin_counts": [
+              7,
+              4
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 5,
+            "spin_counts": [
+              221,
+              345
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": 7,
+            "spin_counts": [
+              142,
+              176
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 0,
+            "spin_counts": [
+              293,
+              318
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 1,
+            "spin_counts": [
+              9,
+              5
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 2,
+            "spin_counts": [
+              1,
+              0
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 5,
+            "spin_counts": [
+              1,
+              7
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": 6,
+            "spin_counts": [
+              108,
+              130
+            ]
+          }
+        ],
+        "placements": {
+          "observed": {
+            "distance_probabilities": [
+              [
+                0.5154491,
+                0.5163315
+              ],
+              [
+                0.1472164,
+                0.1478844
+              ],
+              [
+                0.1997319,
+                0.2004305
+              ],
+              [
+                0.1361478,
+                0.1368093
+              ]
+            ],
+            "adjacent_per_start": [
+              3.286e-05,
+              3.2898e-05
+            ],
+            "distance_spin_counts": [
+              [
+                2417,
+                2098
+              ],
+              [
+                580,
+                724
+              ],
+              [
+                837,
+                947
+              ],
+              [
+                532,
+                609
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.4954261,
+              0.5372458
+            ]
+          },
+          "uniform_free_sites": {
+            "distance_probabilities": [
+              [
+                0.1862371,
+                0.1869278
+              ],
+              [
+                0.3266302,
+                0.3274026
+              ],
+              [
+                0.3308542,
+                0.3316291
+              ],
+              [
+                0.1548237,
+                0.1554961
+              ]
+            ],
+            "adjacent_per_start": [
+              1.1872e-05,
+              1.191e-05
+            ],
+            "distance_spin_counts": [
+              [
+                829,
+                782
+              ],
+              [
+                1412,
+                1468
+              ],
+              [
+                1482,
+                1440
+              ],
+              [
+                643,
+                688
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.1683484,
+              0.2008332
+            ]
+          },
+          "fixed_distance_to_other_like_sign": {
+            "distance_probabilities": [
+              [
+                0.3430417,
+                0.3438236
+              ],
+              [
+                0.1790636,
+                0.1797502
+              ],
+              [
+                0.3721394,
+                0.3729383
+              ],
+              [
+                0.1043005,
+                0.1049435
+              ]
+            ],
+            "adjacent_per_start": [
+              2.1869e-05,
+              2.1907e-05
+            ],
+            "distance_spin_counts": [
+              [
+                1653,
+                1373
+              ],
+              [
+                675,
+                855
+              ],
+              [
+                1601,
+                1672
+              ],
+              [
+                437,
+                478
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.3263865,
+              0.3660863
+            ]
+          }
+        }
+      },
+      "unpumped_neutral_host": {
+        "eligible_per_start": [
+          0.00073648,
+          0.000736483
+        ],
+        "eligible_given_local_gate": [
+          0.9576277,
+          0.957634
+        ],
+        "early_counts": [
+          114698093,
+          0,
+          0,
+          19416770,
+          4283
+        ],
+        "retained_location_and_spin_counts": [
+          {
+            "opposite": 0,
+            "other_like": null,
+            "spin_counts": [
+              0,
+              0
+            ]
+          },
+          {
+            "opposite": 1,
+            "other_like": null,
+            "spin_counts": [
+              20,
+              21
+            ]
+          },
+          {
+            "opposite": 2,
+            "other_like": null,
+            "spin_counts": [
+              743,
+              668
+            ]
+          },
+          {
+            "opposite": 5,
+            "other_like": null,
+            "spin_counts": [
+              48225,
+              47455
+            ]
+          },
+          {
+            "opposite": 6,
+            "other_like": null,
+            "spin_counts": [
+              733,
+              685
+            ]
+          },
+          {
+            "opposite": 7,
+            "other_like": null,
+            "spin_counts": [
+              17,
+              15
+            ]
+          }
+        ],
+        "placements": {
+          "observed": {
+            "distance_probabilities": [
+              [
+                0.9707846,
+                0.9707913
+              ],
+              [
+                0.0284311,
+                0.0284347
+              ],
+              [
+                0.0007775,
+                0.0007809
+              ],
+              [
+                -1.7e-06,
+                1.7e-06
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000714965,
+              0.000714969
+            ],
+            "distance_spin_counts": [
+              [
+                48225,
+                47455
+              ],
+              [
+                1476,
+                1353
+              ],
+              [
+                37,
+                36
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.9684918,
+              0.9725409
+            ]
+          },
+          "uniform_free_sites": {
+            "distance_probabilities": [
+              [
+                0.1666647,
+                0.1666687
+              ],
+              [
+                0.333331,
+                0.3333356
+              ],
+              [
+                0.333331,
+                0.3333356
+              ],
+              [
+                0.1666647,
+                0.1666687
+              ]
+            ],
+            "adjacent_per_start": [
+              0.000122745,
+              0.000122749
+            ],
+            "distance_spin_counts": [
+              [
+                8383,
+                8142
+              ],
+              [
+                16613,
+                16337
+              ],
+              [
+                16528,
+                16478
+              ],
+              [
+                8214,
+                7887
+              ]
+            ],
+            "sampled_adjacent_given_selected": [
+              0.163203,
+              0.1721161
+            ]
+          }
+        }
+      }
+    }
+  }
+}

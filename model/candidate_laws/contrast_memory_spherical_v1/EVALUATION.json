@@ -326,7 +326,7 @@
   {
    "id": "PR-23",
    "name": "modular first law for regional entropy",
-   "statement": "The finite first-law pairings satisfy the typed modular flow package: the entropy differential equals the modular pairing, the modular generator splits as 2*pi times the bulk pairing plus the central pairing, and the central pairing equals the edge differential. The continuum diamond-kernel identification reads the bulk entropy variation as the modular charge of the same symmetric regional stress that governs matter propagation, with its energy scale fixed independently of the area response.",
+   "statement": "The finite first-law pairings satisfy the typed modular flow package: the entropy differential equals the modular pairing, the modular generator splits as 2*pi times the bulk pairing plus the central pairing, and the central pairing equals the edge differential. The continuum diamond-kernel identification reads the bulk entropy variation as the modular charge of the same symmetric regional stress that governs matter propagation, with its energy scale fixed independently of the area response. A stationary ordinary contact-marker reference on the free fixed-double sector has an exact regional modular derivative. After the measured exterior-stock and crossing-contact corrections it gives the action of the native contact clock, with the likelihood gain calibrated by an independent ordinary exchange. Its attachment to the proper-ball kernel still requires a physical clock and geometry identification.",
    "type": "structural_rule",
    "role": "law",
    "status": "open",
@@ -2735,7 +2735,7 @@
     {
      "id": "OW-04",
      "title": "Particle stability (Derrick escape)",
-     "requires": "Release the prepared particle state and measure its persistence under free evolution. Identify the excitation and the domain of the measurement. The separate SM-e entry assesses its identification as an electron. Identify the electron-sector preparation, control the calibration choice, and address free physical stability on that sector.",
+     "requires": "Release the prepared excitation and measure its persistence in free evolution at a stated scope, with the decisive preparation or law choice fixed independently of the persistence target.",
      "domain": "PARTICLE - ELECTRON",
      "regime": "dynamic",
      "upstream_number": 4,
@@ -2745,7 +2745,10 @@
       "https://github.com/openwave-labs/openwave/pull/745#pullrequestreview-6005365373",
       "https://github.com/openwave-labs/openwave/pull/746",
       "https://github.com/openwave-labs/openwave/pull/749",
-      "https://github.com/openwave-labs/openwave/pull/749#pullrequestreview-6060088147"
+      "https://github.com/openwave-labs/openwave/pull/749#pullrequestreview-6060088147",
+      "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L104",
+      "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L438",
+      "https://github.com/openwave-labs/openwave/pull/754"
      ],
      "status": "demonstrated",
      "note": "The registered seam emitter prepares a pair that retains adjacency during free flight. The finite records resolve the pair and the binding theorem bounds loss of adjacency for all times on the spherical federation. The wider electron-sector stability and independent calibration requirement is open for this construction.",
@@ -3212,7 +3215,9 @@
     "https://pdg.lbl.gov/2026/listings/contents_listings.html",
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
     "code/defect_particle_classes/PROOF.md",
-    "claims/physical_identification_registry.json"
+    "claims/physical_identification_registry.json",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+    "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
    ],
    "criteria": [
     {
@@ -3224,7 +3229,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3239,7 +3246,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3254,7 +3263,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3269,7 +3280,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3284,7 +3297,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3299,7 +3314,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3314,7 +3331,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3329,7 +3348,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3344,7 +3365,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3359,7 +3382,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3374,7 +3399,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3389,7 +3416,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3404,7 +3433,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3419,7 +3450,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3434,7 +3467,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3449,7 +3484,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",
@@ -3464,7 +3501,9 @@
       "https://pdg.lbl.gov/2026/listings/contents_listings.html",
       "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
       "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json"
+      "claims/physical_identification_registry.json",
+      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
      "note": "No species assignment is registered.",

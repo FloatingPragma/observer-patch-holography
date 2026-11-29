@@ -1,0 +1,555 @@
+{
+  "scope": "All 17 elementary Standard Model types. Colours and conjugates follow the conventions recorded here. No species has a complete native identity on the frozen Interval Echo candidate.",
+  "target_reference": "https://pdg.lbl.gov/2026/listings/particle_properties.html",
+  "rule": "Prefer a joint record on a named preparation, including detector refusals and changed-source controls. A supplied field dictionary is a candidate where no native carrier is distinguished. Ties remain explicit. These are hypotheses and evidence levels, without posterior probabilities.",
+  "group_tests": {
+    "quarks": {
+      "title": "Quarks and antiquarks",
+      "members": ["u", "d", "c", "s", "t", "b"],
+      "finding": "The −⅓ and +⅔ written walls interconvert by one transported unit. Their records exclude a colour triplet that preserves every window effect and commutes with the path dynamics. Four half-pulsed alternatives at either endpoint share all 311 initial window probabilities. A joint read after three more pulses distinguishes them.",
+      "deciding_readout": "Measure controlled contact interference and colour-singlet scattering on the same moving, electrically calibrated wall. Tagged weak transitions would distinguish flavours.",
+      "replay": "quarks.colour",
+      "additional_tests": [{"replay": "quarks.coherence", "receipt": "quarks/coherence.json"}]
+    },
+    "charged_leptons": {
+      "title": "Charged leptons",
+      "members": ["e", "mu", "tau"],
+      "finding": "On the supplied spin ring, the distant spin remains entangled with its source in arrivals with one charge defect and in arrivals with additional neutral pairs. Additional pairs occur on 8.154% of the accepted gate. A three-defect pattern can reappear four sites away with memory of the third position. A common energy scale can fit at most one observed lepton mass at the specified reservoir.",
+      "deciding_readout": "Separate an internal charge distribution that follows the carrier from the fluctuating host. Measure electric charge, spin, exchange and a stable rest-and-recoil line on that same preparation.",
+      "replay": "charged_leptons.measure",
+      "additional_tests": [
+        {"replay": "charged_leptons.extra_pairs.measure", "receipt": "charged_leptons/extra_pairs/results.json"},
+        {"replay": "charged_leptons.extra_pairs.spatial", "receipt": "charged_leptons/extra_pairs/spatial.json"},
+        {"replay": "charged_leptons.extra_pairs.time_read", "receipt": "charged_leptons/extra_pairs/time_read.json"}
+      ]
+    },
+    "active_neutrinos": {
+      "title": "Active neutrinos",
+      "members": ["nue", "numu", "nutau"],
+      "finding": "Two measured clock lines have different wavelengths on one 45-dimer band. Two calibrated mixtures with different total numbers of excitations give identical complete receiver records. Flavour remains unresolved.",
+      "deciding_readout": "Count outgoing occupations on fresh preparations and identify the charged lepton at production and detection. Compare flavour change across baselines and energies.",
+      "replay": "active_neutrinos.measure"
+    },
+    "gauge_bosons": {
+      "title": "Gauge bosons",
+      "members": ["gamma", "g", "W", "Z"],
+      "finding": "A distant charge reads both Maxwell polarization phases. A channel that measures the input and prepares a replacement reproduces every local port probability. With additional field-wide number reads, all 10,696 accepted matched trials return the input polarization, exceeding the loss-aware classical ceiling. The gluon, W and Z currents each admit a stationary carrier.",
+      "deciding_readout": "Test quantum transfer using trusted local heralds and a distant polarization receiver on the native field. For gluons compare colour-singlet scattering. For W and Z resolve the charged and neutral spin-one resonances.",
+      "replay": "gauge_bosons.measure",
+      "additional_tests": [{"replay": "gauge_bosons.detector_audit", "receipt": "gauge_bosons/detector_audit.json"}]
+    },
+    "higgs": {
+      "title": "Higgs boson",
+      "members": ["H"],
+      "finding": "A two-port analyzer distinguishes the radial and phase sources with an optimal 71.2132% success. Once the vacuum read is published, even the outcome and outgoing material together give 50%. A phase-rejecting launch also responds to the undisturbed shell.",
+      "deciding_readout": "Preserve radial information through release and compare a neutral spin-zero resonance across independently calibrated production or decay channels.",
+      "replay": "higgs.measure",
+      "additional_tests": [{"replay": "higgs.source_read", "receipt": "higgs/source_read.json"}]
+    }
+  },
+  "sources": {
+    "wall": "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/README.md",
+    "belt": "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/README.md",
+    "spin": "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/README.md",
+    "family": "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/README.md",
+    "guide": "model/experiments/interval_echo_defect_catalogue/README.md",
+    "neutral": "code/a5_closure/neutral_observer/README.md",
+    "daughter": "model/candidate_laws/interval_echo/openwave/row_09_neutral/arrival_current/README.md",
+    "neutral_energy": "model/candidate_laws/interval_echo/openwave/row_09_neutral/flight_calorimetry/README.md",
+    "photon": "model/candidate_laws/interval_echo/openwave/photon_identity/quantum_transfer/README.md",
+    "emission": "model/candidate_laws/interval_echo/openwave/photon_identity/native_emission/README.md",
+    "colour": "model/experiments/interval_echo_gauge/README.md",
+    "gauge": "code/defect_particle_classes/PROOF.md",
+    "weak": "Lean/Screen/ChargedCurrentDictionary.lean",
+    "weak_neutral": "Lean/Screen/NeutralCurrentDictionary.lean",
+    "scalar": "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/README.md",
+    "scorecard": "model/evaluation/SCORECARD.md",
+    "spin_pairs": "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/README.md",
+    "trimer_exchange": "model/candidate_laws/interval_echo/openwave/row_11_spectrum/composite_exchange/README.md",
+    "light_guide": "openwave/interval_echo/row_09/full_band/README.md"
+  },
+  "candidates": [
+    {
+      "id": "u",
+      "apparatus": "Written material path and native transport belt",
+      "particle": "Up quark",
+      "partner": "ū",
+      "best_guess": "Positive two-thirds endpoint of a period-three material wall",
+      "scope": "Fractional material signal. Three flavours tied.",
+      "observer_record": "A signed probe of the written heads reads +0.66640 relative to a transported material unit. The opposite endpoint reverses sign. On a native belt the fractional excess travels. The isolated wall sectors exclude a commuting internal colour triplet.",
+      "distinguishing_readout": "Tie with charm and top. Identify the light up channel through colour-correlated scattering, its up/down weak partner and a light-flavour mass observable.",
+      "sources": [
+        "wall",
+        "belt",
+        "gauge"
+      ],
+      "SM_target_charge_in_e": "+2/3",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Positive ⅔ period-three endpoint",
+      "brief_measurement": "Same endpoint read as charm and top. A light-flavour mass observable and a tagged weak partner select up."
+    },
+    {
+      "id": "d",
+      "apparatus": "Written material path and native transport belt",
+      "particle": "Down quark",
+      "partner": "d̄",
+      "best_guess": "Negative one-third endpoint of a period-three material wall",
+      "scope": "Fractional material signal. Three flavours tied.",
+      "observer_record": "A signed probe of the written heads reads −0.33360 relative to a transported material unit. The opposite endpoint reverses sign. On a native belt the fractional excess travels. The isolated wall sectors exclude a commuting internal colour triplet.",
+      "distinguishing_readout": "Tie with strange and bottom. Resolve a light down channel in colour-correlated scattering and an up/down weak transition.",
+      "sources": [
+        "wall",
+        "belt",
+        "gauge"
+      ],
+      "SM_target_charge_in_e": "−1/3",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Negative ⅓ period-three endpoint",
+      "brief_measurement": "Same endpoint read as strange and bottom. Resolve the light channel and an up/down weak transition."
+    },
+    {
+      "id": "c",
+      "apparatus": "Written material path and native transport belt",
+      "particle": "Charm quark",
+      "partner": "c̄",
+      "best_guess": "Positive two-thirds endpoint of a period-three material wall",
+      "scope": "Fractional material signal. Three flavours tied.",
+      "observer_record": "A signed probe of the written heads reads +0.66640 relative to a transported material unit. The opposite endpoint reverses sign. On a native belt the fractional excess travels. The isolated wall sectors exclude a commuting internal colour triplet.",
+      "distinguishing_readout": "Tie with up and top. Resolve a heavier up-type threshold and a charm-tagged weak transition to a down-type channel.",
+      "sources": [
+        "wall",
+        "belt",
+        "gauge"
+      ],
+      "SM_target_charge_in_e": "+2/3",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Positive ⅔ period-three endpoint",
+      "brief_measurement": "Look for a heavier threshold and a charm-tagged weak transition."
+    },
+    {
+      "id": "s",
+      "apparatus": "Written material path and native transport belt",
+      "particle": "Strange quark",
+      "partner": "s̄",
+      "best_guess": "Negative one-third endpoint of a period-three material wall",
+      "scope": "Fractional material signal. Three flavours tied.",
+      "observer_record": "A signed probe of the written heads reads −0.33360 relative to a transported material unit. The opposite endpoint reverses sign. On a native belt the fractional excess travels. The isolated wall sectors exclude a commuting internal colour triplet.",
+      "distinguishing_readout": "Tie with down and bottom. Resolve a distinct strange-flavour tag and strangeness-changing weak transitions.",
+      "sources": [
+        "wall",
+        "belt",
+        "gauge"
+      ],
+      "SM_target_charge_in_e": "−1/3",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Negative ⅓ period-three endpoint",
+      "brief_measurement": "Look for a distinct strange-flavour tag and a strangeness-changing transition."
+    },
+    {
+      "id": "t",
+      "apparatus": "Written material path and native transport belt",
+      "particle": "Top quark",
+      "partner": "t̄",
+      "best_guess": "Positive two-thirds endpoint of a period-three material wall",
+      "scope": "Fractional material signal. Three flavours tied.",
+      "observer_record": "A signed probe of the written heads reads +0.66640 relative to a transported material unit. The opposite endpoint reverses sign. On a native belt the fractional excess travels. The isolated wall sectors exclude a commuting internal colour triplet.",
+      "distinguishing_readout": "Tie with up and charm. A high-mass resonance and correlated W and bottom decay products distinguish top.",
+      "sources": [
+        "wall",
+        "belt",
+        "gauge"
+      ],
+      "SM_target_charge_in_e": "+2/3",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Positive ⅔ period-three endpoint",
+      "brief_measurement": "Look for a heavy resonance with correlated W and bottom products."
+    },
+    {
+      "id": "b",
+      "apparatus": "Written material path and native transport belt",
+      "particle": "Bottom quark",
+      "partner": "b̄",
+      "best_guess": "Negative one-third endpoint of a period-three material wall",
+      "scope": "Fractional material signal. Three flavours tied.",
+      "observer_record": "A signed probe of the written heads reads −0.33360 relative to a transported material unit. The opposite endpoint reverses sign. On a native belt the fractional excess travels. The isolated wall sectors exclude a commuting internal colour triplet.",
+      "distinguishing_readout": "Tie with down and strange. A distinct bottom-flavour threshold and displaced weak-decay records distinguish bottom.",
+      "sources": [
+        "wall",
+        "belt",
+        "gauge"
+      ],
+      "SM_target_charge_in_e": "−1/3",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Negative ⅓ period-three endpoint",
+      "brief_measurement": "Look for a bottom threshold and a displaced weak decay."
+    },
+    {
+      "id": "e",
+      "apparatus": "Supplied interacting fermion ring",
+      "particle": "Electron",
+      "partner": "positron",
+      "best_guess": "Light signed spin carrier on the interacting ring",
+      "scope": "Spin transport in a supplied fermion material.",
+      "observer_record": "At wait 149, 0.099872% of starts pass the signed charge-and-spin gate. With one resolved charge defect the spin-reference Bell overlap is 0.7274. With additional pairs it is 0.8198. The unpumped host also exhibits pair fluctuations.",
+      "distinguishing_readout": "Measure an internal response that follows the same freely travelling charge, its electric field, spin, exchange and rest-and-recoil line. The bare vacancy and central-excess trimer each give positive guided exchange in their tested circuits.",
+      "sources": [
+        "spin",
+        "spin_pairs",
+        "trimer_exchange",
+        "guide",
+        "family"
+      ],
+      "SM_target_charge_in_e": "−1",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Signed spin carrier of the interacting ring",
+      "brief_measurement": "Spin arrives with one or several charge defects. Test which correlations travel with the charge."
+    },
+    {
+      "id": "mu",
+      "apparatus": "Supplied three-branch Dirac field",
+      "particle": "Muon",
+      "partner": "antimuon",
+      "best_guess": "Middle free Dirac branch of the three-character register",
+      "scope": "Compiled family. Native heavy flavour unresolved.",
+      "observer_record": "Two observers can compare charge, spin selection, free energy and weak-current readouts on the prescribed middle branch. The register and its family phase enter as inputs.",
+      "distinguishing_readout": "Recover a native heavier line on the same charge and spin probes, and a muon-tagged decay to an electron and neutral daughters at a common mass calibration.",
+      "sources": [
+        "family",
+        "guide"
+      ],
+      "SM_target_charge_in_e": "−1",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Middle Dirac branch in the supplied family register",
+      "brief_measurement": "The branch has compared spin, energy and weak response. Look for a native muon-tagged decay."
+    },
+    {
+      "id": "tau",
+      "apparatus": "Supplied three-branch Dirac field",
+      "particle": "Tau",
+      "partner": "antitau",
+      "best_guess": "Heavy free Dirac branch of the three-character register",
+      "scope": "Compiled family. Native heavy flavour unresolved.",
+      "observer_record": "The prescribed highest branch has a separate rest line and a held weak-current reading. Its family assignment uses the same supplied phase as the middle branch.",
+      "distinguishing_readout": "Resolve the heavy native line, tau-tagged weak decay and its lifetime. The five-defect negative guide band fails the family spacing test.",
+      "sources": [
+        "family",
+        "guide"
+      ],
+      "SM_target_charge_in_e": "−1",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Heavy Dirac branch in the supplied family register",
+      "brief_measurement": "The heavy line uses a programmed family phase. Test native rest energy, lifetime and tau-tagged decay."
+    },
+    {
+      "id": "nue",
+      "apparatus": "Powered neutral guide with parent and downstream absorber",
+      "particle": "Electron neutrino",
+      "partner": "corresponding antineutrino channel",
+      "best_guess": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+      "scope": "Three flavours tied. The guide and weak-current dictionary use separate preparations.",
+      "observer_record": "A lower parent, balanced charge and light absorption occur on the same event. All 16 comparisons across 23- and 45-dimer guides have positive single-light-mode excess. A separate five-mode code resolves conjugate weak-current directions.",
+      "distinguishing_readout": "Tag production and downstream detection with a separately identified electron or its charge conjugate. Compare appearance and disappearance versus baseline and energy.",
+      "sources": [
+        "light_guide",
+        "neutral",
+        "daughter",
+        "neutral_energy"
+      ],
+      "SM_target_charge_in_e": "0",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Light neutral guide emission · weak-doublet hypothesis",
+      "brief_measurement": "Identify an electron at the production and detection vertices. Compare appearance versus baseline and energy."
+    },
+    {
+      "id": "numu",
+      "apparatus": "Powered neutral guide with parent and downstream absorber",
+      "particle": "Muon neutrino",
+      "partner": "corresponding antineutrino channel",
+      "best_guess": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+      "scope": "Three flavours tied. The guide and weak-current dictionary use separate preparations.",
+      "observer_record": "A lower parent, balanced charge and light absorption occur on the same event. All 16 comparisons across 23- and 45-dimer guides have positive single-light-mode excess. A separate five-mode code resolves conjugate weak-current directions.",
+      "distinguishing_readout": "Tag production and downstream detection with a separately identified muon or its charge conjugate. Compare appearance and disappearance versus baseline and energy.",
+      "sources": [
+        "light_guide",
+        "neutral",
+        "daughter",
+        "neutral_energy"
+      ],
+      "SM_target_charge_in_e": "0",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Light neutral guide emission · weak-doublet hypothesis",
+      "brief_measurement": "Use independently identified muons as production and detection tags, then compare oscillation records."
+    },
+    {
+      "id": "nutau",
+      "apparatus": "Powered neutral guide with parent and downstream absorber",
+      "particle": "Tau neutrino",
+      "partner": "corresponding antineutrino channel",
+      "best_guess": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+      "scope": "Three flavours tied. The guide and weak-current dictionary use separate preparations.",
+      "observer_record": "A lower parent, balanced charge and light absorption occur on the same event. All 16 comparisons across 23- and 45-dimer guides have positive single-light-mode excess. A separate five-mode code resolves conjugate weak-current directions.",
+      "distinguishing_readout": "Tag production and downstream detection with a separately identified tau or its charge conjugate. Compare appearance and disappearance versus baseline and energy.",
+      "sources": [
+        "light_guide",
+        "neutral",
+        "daughter",
+        "neutral_energy"
+      ],
+      "SM_target_charge_in_e": "0",
+      "SM_target_spin": "1/2",
+      "brief_guess": "Light neutral guide emission · weak-doublet hypothesis",
+      "brief_measurement": "Use independently identified taus at charged-current vertices and compare appearance with the other tags."
+    },
+    {
+      "id": "gamma",
+      "apparatus": "Supplied Wilson–Maxwell field and distant charged circuit",
+      "particle": "Photon",
+      "partner": "self-conjugate",
+      "best_guess": "Propagating transverse quantum in the finite Wilson–Maxwell construction",
+      "scope": "Polarization transport in a supplied field.",
+      "observer_record": "The Maxwell field gives a one-quantum probability of 0.9999999822 conditional on the source click. At the far charged circuit the two circular preparations give a pointer contrast of (1.839 ± 0.084) × 10⁻⁶, with one sampling standard error. On bare repair the neutral seam record stays at its source.",
+      "distinguishing_readout": "Derive and measure two propagating transverse modes, massless dispersion and their electric coupling on the same native law.",
+      "sources": [
+        "photon",
+        "emission"
+      ],
+      "SM_target_charge_in_e": "0",
+      "SM_target_spin": "1",
+      "brief_guess": "Propagating transverse Maxwell quantum",
+      "brief_measurement": "A replacement channel matches both local phase signals. A field-number read tests quantum transfer."
+    },
+    {
+      "id": "g",
+      "apparatus": "Addressed currents on a retained bound-pair triplet",
+      "particle": "Gluons",
+      "partner": "eight adjoint components",
+      "best_guess": "Eight traceless colour-current directions of the bound-pair triplet",
+      "scope": "Measured current algebra. Propagating gluon unresolved.",
+      "observer_record": "Addressed pair currents generate U(3) on a retained triplet. Its traceless part supplies eight colour directions. These are operators measured through colour comparisons in a chosen frame.",
+      "distinguishing_readout": "Measure a common propagating adjoint response, non-Abelian self-interaction and colour-neutral scattering or jet correlations.",
+      "sources": [
+        "colour",
+        "gauge"
+      ],
+      "SM_target_charge_in_e": "0",
+      "SM_target_spin": "1",
+      "brief_guess": "Eight traceless triplet currents",
+      "brief_measurement": "The U(3) triplet has eight colour directions. Test propagation, non-Abelian interaction and colour-neutral scattering."
+    },
+    {
+      "id": "W",
+      "apparatus": "Effective charged-current dictionary",
+      "particle": "W bosons",
+      "partner": "W⁺ and W⁻",
+      "best_guess": "Conjugate weak raising and lowering current directions",
+      "scope": "Theorem on the measured-field dictionary. Boson pole unresolved.",
+      "observer_record": "The charged-current algebra specifies a +1 or −1 shift of a calibrated doublet. W⁺ is the positive direction and W⁻ its conjugate.",
+      "distinguishing_readout": "Produce charged spin-one intermediate responses of both signs, measure a shared mass and width, and compare charge-tagged weak decay products.",
+      "sources": [
+        "weak",
+        "neutral"
+      ],
+      "SM_target_charge_in_e": "±1",
+      "SM_target_spin": "1",
+      "brief_guess": "Conjugate charge-raising and lowering currents",
+      "brief_measurement": "Charge shifts are fixed by the dictionary. Test a common spin-one pole and width with both daughter signs."
+    },
+    {
+      "id": "Z",
+      "apparatus": "Effective neutral-current dictionary",
+      "particle": "Z boson",
+      "partner": "self-conjugate",
+      "best_guess": "Neutral weak current orthogonal to the electromagnetic direction",
+      "scope": "Theorem on the effective fields. Boson pole unresolved.",
+      "observer_record": "The neutral-current dictionary fixes different responses to weak isospin and electromagnetic charge. In the broken-phase grammar the Z channel reads T₃ − sin²θW Q up to its coupling.",
+      "distinguishing_readout": "Resolve the same neutral spin-one pole and width in several calibrated chiral channels with their predicted relative strengths.",
+      "sources": [
+        "weak_neutral",
+        "weak"
+      ],
+      "SM_target_charge_in_e": "0",
+      "SM_target_spin": "1",
+      "brief_guess": "Neutral weak current of the broken-phase dictionary",
+      "brief_measurement": "Resolve a neutral spin-one resonance with the predicted relative chiral couplings."
+    },
+    {
+      "id": "H",
+      "apparatus": "Supplied scalar doublet and calibrated probes",
+      "particle": "Higgs boson",
+      "partner": "self-conjugate",
+      "best_guess": "Radial amplitude of the calibrated scalar doublet",
+      "scope": "Measured scalar couplings in a supplied instrument.",
+      "observer_record": "Two stations resolve a quartic shell and, on a held configuration, measure an oriented Yukawa interaction of −0.396 + 0.299i against the supplied model's prediction of −0.4 + 0.3i.",
+      "distinguishing_readout": "Measure a propagating neutral spin-zero resonance, its mass and width, and several independently predicted coupling and decay ratios.",
+      "sources": [
+        "scalar"
+      ],
+      "SM_target_charge_in_e": "0",
+      "SM_target_spin": "0",
+      "brief_guess": "Radial scalar-doublet excitation",
+      "brief_measurement": "The vacuum read erases the source distinction. A radial resonance needs a receiver that preserves it."
+    }
+  ],
+  "charge_channels": [
+    {
+      "family": "u",
+      "label": "Up antiquark",
+      "charge": "−2/3",
+      "aliases": [
+        "ū",
+        "ubar",
+        "anti-up"
+      ],
+      "record": "Opposite endpoint of the positive two-thirds wall. The material field reverses. The up, charm and top conjugate assignments are tied."
+    },
+    {
+      "family": "d",
+      "label": "Down antiquark",
+      "charge": "+1/3",
+      "aliases": [
+        "d̄",
+        "dbar",
+        "anti-down"
+      ],
+      "record": "Opposite endpoint of the negative one-third wall. The material field reverses. The down, strange and bottom conjugate assignments are tied."
+    },
+    {
+      "family": "c",
+      "label": "Charm antiquark",
+      "charge": "−2/3",
+      "aliases": [
+        "c̄",
+        "cbar",
+        "anti-charm"
+      ],
+      "record": "Same negative two-thirds endpoint as the up and top conjugate candidates. A conjugate charm-tagged transition would distinguish it."
+    },
+    {
+      "family": "s",
+      "label": "Strange antiquark",
+      "charge": "+1/3",
+      "aliases": [
+        "s̄",
+        "sbar",
+        "anti-strange"
+      ],
+      "record": "Same positive one-third endpoint as the down and bottom conjugate candidates. A strangeness-changing tag would distinguish it."
+    },
+    {
+      "family": "t",
+      "label": "Top antiquark",
+      "charge": "−2/3",
+      "aliases": [
+        "t̄",
+        "tbar",
+        "anti-top"
+      ],
+      "record": "Same negative two-thirds endpoint. A heavy resonance with a W⁻ and a bottom antiquark tag would distinguish it."
+    },
+    {
+      "family": "b",
+      "label": "Bottom antiquark",
+      "charge": "+1/3",
+      "aliases": [
+        "b̄",
+        "bbar",
+        "anti-bottom"
+      ],
+      "record": "Same positive one-third endpoint. A bottom-conjugate decay tag and a resolved threshold would distinguish it."
+    },
+    {
+      "family": "e",
+      "label": "Positron",
+      "charge": "+1",
+      "aliases": [
+        "e+",
+        "e⁺",
+        "antielectron"
+      ],
+      "record": "Positive signed arrival on the interacting ring, with the same transported spin-reference test. Physical electric charge and a common electron–positron rest line remain to be established."
+    },
+    {
+      "family": "mu",
+      "label": "Antimuon",
+      "charge": "+1",
+      "aliases": [
+        "mu+",
+        "μ+",
+        "μ⁺"
+      ],
+      "record": "Conjugate of the supplied middle family branch. An independent native positive rest line and a tagged decay would select this candidate."
+    },
+    {
+      "family": "tau",
+      "label": "Antitau",
+      "charge": "+1",
+      "aliases": [
+        "tau+",
+        "τ+",
+        "τ⁺"
+      ],
+      "record": "Conjugate of the supplied heavy family branch. A native positive rest line, lifetime and tau-tagged decay would select it."
+    },
+    {
+      "family": "nue",
+      "label": "Electron antineutrino",
+      "charge": "0",
+      "aliases": [
+        "nuebar",
+        "anti-electron neutrino"
+      ],
+      "record": "The guide records a neutral daughter. A charged-current detection with a positron would supply the missing conjugate electron-flavour tag."
+    },
+    {
+      "family": "numu",
+      "label": "Muon antineutrino",
+      "charge": "0",
+      "aliases": [
+        "numubar",
+        "anti-muon neutrino"
+      ],
+      "record": "The same neutral daughter remains possible. A charged-current detection with an antimuon would supply the missing conjugate muon-flavour tag."
+    },
+    {
+      "family": "nutau",
+      "label": "Tau antineutrino",
+      "charge": "0",
+      "aliases": [
+        "nutaubar",
+        "anti-tau neutrino"
+      ],
+      "record": "The same neutral daughter remains possible. A charged-current detection with an antitau would supply the missing conjugate tau-flavour tag."
+    },
+    {
+      "family": "W",
+      "label": "W⁺",
+      "charge": "+1",
+      "aliases": [
+        "w+",
+        "wplus"
+      ],
+      "record": "The supplied doublet current raises the charge by one unit. A charged spin-one resonance and its width would identify a carrier."
+    },
+    {
+      "family": "W",
+      "label": "W⁻",
+      "charge": "−1",
+      "aliases": [
+        "w-",
+        "wminus"
+      ],
+      "record": "The conjugate doublet current lowers the charge by one unit. Its resonance would have to share the positive channel's mass and width."
+    }
+  ],
+  "gluon_basis": {
+    "g1": "red ↔ green, real",
+    "g2": "red ↔ green, imaginary",
+    "g3": "diagonal red − green",
+    "g4": "red ↔ blue, real",
+    "g5": "red ↔ blue, imaginary",
+    "g6": "green ↔ blue, real",
+    "g7": "green ↔ blue, imaginary",
+    "g8": "diagonal red + green − 2 blue"
+  },
+  "conjugates": "Every quark entry covers the antiquark with opposite conjugate colour and electric charge. The colour triplet labels depend on the observer frame. Neutrino versus antineutrino here labels conjugate weak production and detection channels. Their Dirac or Majorana nature remains open."
+}

@@ -134,8 +134,8 @@ theorem exists_dark_source_of_geometric_excess (P : SmallBallPremises)
   intro i hi
   exact hnone i (Finset.mem_filter.mp hi).2
 
-/-- Nonnegative non-luminous charges give a nonnegative, hence attractive,
-dark stress in the weak-field equation. -/
+/-- Nonnegative non-luminous charges give a nonnegative stress contraction.
+Attraction additionally uses the active-pressure source and radial boundary conditions. -/
 theorem darkStress_nonneg_of_charges_nonneg (S : SourceFamily ι)
     (h : ∀ i, S.luminous i = false → 0 ≤ S.charge i) :
     0 ≤ darkStress S := by
@@ -143,6 +143,40 @@ theorem darkStress_nonneg_of_charges_nonneg (S : SourceFamily ι)
   apply Finset.sum_nonneg
   intro i hi
   exact h i (Finset.mem_filter.mp hi).2
+
+/-- Subtract two calibrated total-stress comparisons on the same tensor component.
+The geometric inputs include their respective vacuum metric terms. -/
+theorem overlap_response_difference_bound (geometry₀ geometry₁ ordinary overlap₀ overlap₁
+    coupling error₀ error₁ : ℝ)
+    (h₀ : |geometry₀ - coupling * (ordinary + overlap₀)| ≤ error₀)
+    (h₁ : |geometry₁ - coupling * (ordinary + overlap₁)| ≤ error₁) :
+    |(geometry₁ - geometry₀) - coupling * (overlap₁ - overlap₀)| ≤ error₀ + error₁ := by
+  have identity : (geometry₁ - geometry₀) - coupling * (overlap₁ - overlap₀) =
+      (geometry₁ - coupling * (ordinary + overlap₁)) -
+        (geometry₀ - coupling * (ordinary + overlap₀)) := by ring
+  rw [identity]
+  calc
+    _ ≤ |geometry₁ - coupling * (ordinary + overlap₁)| +
+        |geometry₀ - coupling * (ordinary + overlap₀)| := abs_sub _ _
+    _ ≤ error₁ + error₀ := add_le_add h₁ h₀
+    _ = error₀ + error₁ := add_comm _ _
+
+/-- In the independently established spherical Newton law, a larger enclosed
+active mass gives a strictly more inward acceleration at the same measured radius. -/
+theorem inward_acceleration_of_extra_mass (gain radius ordinary overlap₀ overlap₁
+    acceleration₀ acceleration₁ : ℝ)
+    (hgain : 0 < gain) (hradius : 0 < radius) (hmass : overlap₀ < overlap₁)
+    (h₀ : acceleration₀ = -gain * (ordinary + overlap₀) / radius ^ 2)
+    (h₁ : acceleration₁ = -gain * (ordinary + overlap₁) / radius ^ 2) :
+    acceleration₁ < acceleration₀ := by
+  rw [h₀, h₁]
+  apply (div_lt_div_iff_of_pos_right (sq_pos_of_pos hradius)).2
+  nlinarith
+
+assert_no_sorry overlap_response_difference_bound
+assert_no_sorry inward_acceleration_of_extra_mass
+#print axioms overlap_response_difference_bound
+#print axioms inward_acceleration_of_extra_mass
 
 /-! ## The anomalous modular energy as a bounded source -/
 
@@ -384,6 +418,27 @@ theorem localHaloTidal_below_cassini :
 
 /-! ## Per-theorem axiom audit -/
 
+/-- A box of distance shapes on the nonpositive side of a separating contrast
+cannot meet a covariance ellipsoid whose entire contrast interval is positive,
+at any nonnegative ruler scale. If the covariance is L Lᵀ, w is Lᵀ applied to
+the contrast and e is the whitened residual. -/
+theorem free_ruler_contrast_exclusion {n : ℕ} (w e : Fin n → ℝ)
+    (center shape scale cutoff : ℝ)
+    (hrecord : scale * shape = center + ∑ i, w i * e i)
+    (hshape : shape ≤ 0) (hscale : 0 ≤ scale) (hcenter : 0 < center)
+    (hsize : ∑ i, (e i)^2 ≤ cutoff)
+    (hgap : cutoff * (∑ i, (w i)^2) < center^2) : False := by
+  have hc := Finset.sum_mul_sq_le_sq_mul_sq Finset.univ w e
+  have hw : 0 ≤ ∑ i, (w i)^2 := Finset.sum_nonneg fun _ _ => sq_nonneg _
+  have hb := mul_le_mul_of_nonneg_left hsize hw
+  have hnegative := mul_nonpos_of_nonneg_of_nonpos hscale hshape
+  have hfar : center ≤ -(∑ i, w i * e i) := by linarith
+  have hs := pow_le_pow_left₀ hcenter.le hfar 2
+  rw [neg_sq] at hs
+  nlinarith
+
+assert_no_sorry free_ruler_contrast_exclusion
+#print axioms free_ruler_contrast_exclusion
 #print axioms totalStress_eq_luminous_add_dark
 #print axioms geometry_responds_to_all_charge
 #print axioms luminousOnlyRelation_iff_darkStress_eq_zero

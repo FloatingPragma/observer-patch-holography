@@ -1,0 +1,297 @@
+{
+  "scope": "One uniformly chosen nearest-neighbour bond of the 15-port material guide after a fixed flight. Both alternative preparations match the admission rate, net load and full single-port distribution under a common random translation. The comparisons use every original start.",
+  "intervals": "At least 99% simultaneous counting coverage over all cases for acceptance and intact fraction. The upper bound on opposite bonds holds for every word in the measured inventory.",
+  "source_sha256": "87564d7160937f0395809d22d2023d53c7ba6a0800a905352e4d29cde19772cb",
+  "wait": 33554432,
+  "ports": 15,
+  "cases": [
+    {
+      "contrast": 8,
+      "exceptions": 1,
+      "original_starts": 67108864,
+      "intact_by_first_port": [
+        32577058,
+        388570,
+        8945691,
+        256407,
+        5993896,
+        132367,
+        1046653,
+        503608,
+        503417,
+        1046776,
+        133123,
+        5993153,
+        255897,
+        8944545,
+        387703
+      ],
+      "other_admitted": 0,
+      "refusals": 0,
+      "one_random_port_0_1_2": [
+        "1/15",
+        "14/15",
+        "0"
+      ],
+      "admission_interval": [
+        0.999759189,
+        1.0
+      ],
+      "observed_opposite_rate_enclosure_given_admission": [
+        "0",
+        "0"
+      ],
+      "opposite_rate_99_given_admission": [
+        0.0,
+        0.0
+      ],
+      "opposite_rate_99_per_start": [
+        0.0,
+        0.0
+      ],
+      "permuted_words_given_admission": "0",
+      "independent_neighbour_dipoles_given_admission": "0",
+      "labelled_nonoverlapping_dipole_placements_at_fixed_vacancy": 1
+    },
+    {
+      "contrast": 8,
+      "exceptions": 3,
+      "original_starts": 67108864,
+      "intact_by_first_port": [
+        9358841,
+        3815892,
+        2511500,
+        693034,
+        15581911,
+        3549985,
+        762153,
+        1423935,
+        1424922,
+        762540,
+        3545875,
+        15577451,
+        693697,
+        2510880,
+        3815774
+      ],
+      "other_admitted": 169213,
+      "refusals": 911261,
+      "one_random_port_0_1_2": [
+        "2/15",
+        "4/5",
+        "1/15"
+      ],
+      "admission_interval": [
+        0.986180342,
+        0.986661964
+      ],
+      "observed_opposite_rate_enclosure_given_admission": [
+        "26411356/198592809",
+        "2/15"
+      ],
+      "opposite_rate_99_given_admission": [
+        0.132960181,
+        0.133333334
+      ],
+      "opposite_rate_99_per_start": [
+        0.131122716,
+        0.131554929
+      ],
+      "permuted_words_given_admission": "2/105",
+      "independent_neighbour_dipoles_given_admission": "14/195",
+      "labelled_nonoverlapping_dipole_placements_at_fixed_vacancy": 26
+    },
+    {
+      "contrast": 8,
+      "exceptions": 5,
+      "original_starts": 67108864,
+      "intact_by_first_port": [
+        4306754,
+        7257483,
+        2080647,
+        2490914,
+        2996779,
+        3313594,
+        12015925,
+        907070,
+        907639,
+        12021958,
+        3316536,
+        2996863,
+        2489570,
+        2080660,
+        7259210
+      ],
+      "other_admitted": 178095,
+      "refusals": 489167,
+      "one_random_port_0_1_2": [
+        "1/5",
+        "2/3",
+        "2/15"
+      ],
+      "admission_interval": [
+        0.992470033,
+        0.992951654
+      ],
+      "observed_opposite_rate_enclosure_given_admission": [
+        "265766408/999295455",
+        "4/15"
+      ],
+      "opposite_rate_99_given_admission": [
+        0.265889333,
+        0.266666667
+      ],
+      "opposite_rate_99_per_start": [
+        0.263887195,
+        0.264787108
+      ],
+      "permuted_words_given_admission": "2/35",
+      "independent_neighbour_dipoles_given_admission": "3/20",
+      "labelled_nonoverlapping_dipole_placements_at_fixed_vacancy": 528
+    },
+    {
+      "contrast": 4,
+      "exceptions": 1,
+      "original_starts": 67108864,
+      "intact_by_first_port": [
+        32584796,
+        388167,
+        8942171,
+        255907,
+        5993242,
+        133305,
+        1046343,
+        503442,
+        504917,
+        1046978,
+        133322,
+        5992202,
+        257033,
+        8938612,
+        388427
+      ],
+      "other_admitted": 0,
+      "refusals": 0,
+      "one_random_port_0_1_2": [
+        "1/15",
+        "14/15",
+        "0"
+      ],
+      "admission_interval": [
+        0.999759189,
+        1.0
+      ],
+      "observed_opposite_rate_enclosure_given_admission": [
+        "0",
+        "0"
+      ],
+      "opposite_rate_99_given_admission": [
+        0.0,
+        0.0
+      ],
+      "opposite_rate_99_per_start": [
+        0.0,
+        0.0
+      ],
+      "permuted_words_given_admission": "0",
+      "independent_neighbour_dipoles_given_admission": "0",
+      "labelled_nonoverlapping_dipole_placements_at_fixed_vacancy": 1
+    },
+    {
+      "contrast": 4,
+      "exceptions": 3,
+      "original_starts": 67108864,
+      "intact_by_first_port": [
+        16518199,
+        2781134,
+        9810641,
+        3318587,
+        1860214,
+        455178,
+        234686,
+        796553,
+        797654,
+        235233,
+        454827,
+        1861392,
+        3315489,
+        9807296,
+        2780395
+      ],
+      "other_admitted": 607360,
+      "refusals": 11474026,
+      "one_random_port_0_1_2": [
+        "2/15",
+        "4/5",
+        "1/15"
+      ],
+      "admission_interval": [
+        0.828782878,
+        0.8292645
+      ],
+      "observed_opposite_rate_enclosure_given_admission": [
+        "55027478/417261285",
+        "2/15"
+      ],
+      "opposite_rate_99_given_admission": [
+        0.131842482,
+        0.133333334
+      ],
+      "opposite_rate_99_per_start": [
+        0.109268792,
+        0.1105686
+      ],
+      "permuted_words_given_admission": "2/105",
+      "independent_neighbour_dipoles_given_admission": "14/195",
+      "labelled_nonoverlapping_dipole_placements_at_fixed_vacancy": 26
+    },
+    {
+      "contrast": 4,
+      "exceptions": 5,
+      "original_starts": 67108864,
+      "intact_by_first_port": [
+        8075634,
+        2273344,
+        137381,
+        4146202,
+        5241038,
+        2065242,
+        1983969,
+        10597690,
+        10602293,
+        1985278,
+        2063518,
+        5242267,
+        4142465,
+        136682,
+        2272539
+      ],
+      "other_admitted": 691798,
+      "refusals": 5451524,
+      "one_random_port_0_1_2": [
+        "1/5",
+        "2/3",
+        "2/15"
+      ],
+      "admission_interval": [
+        0.918525151,
+        0.919006773
+      ],
+      "observed_opposite_rate_enclosure_given_admission": [
+        "60965542/231215025",
+        "4/15"
+      ],
+      "opposite_rate_99_given_admission": [
+        0.26360766,
+        0.266666667
+      ],
+      "opposite_rate_99_per_start": [
+        0.242130266,
+        0.245068473
+      ],
+      "permuted_words_given_admission": "2/35",
+      "independent_neighbour_dipoles_given_admission": "3/20",
+      "labelled_nonoverlapping_dipole_placements_at_fixed_vacancy": 528
+    }
+  ]
+}

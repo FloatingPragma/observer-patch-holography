@@ -1,0 +1,22 @@
+# Regional material work and the measured entropy
+
+At a quarter-clock dwell on the 80-cell board, two observers can assign a native energy to each cell. They include its internal contacts, its reference-site term and half of each incident bridge. The readout can be implemented as a spectral energy measurement on a fresh copy. The model computes its mean from the specified contact law. A separate receiver bank measures the entropy response, retaining reversal parity, waiting records and rare flags. Twelve ordinary perturbations act on one parked head at a time in the two reversal sectors. All twelve preserve the parked-parity energy. [Ordinary acquisition and its uncertainty](../uniform_work/calibration.json) · [Cell energy definition](../../../source_implication/directional_stress/translation/measure.py)
+
+Can weighting nearby energy more heavily explain these readings? For each of the 80 possible centres, allow **any decreasing radial weight**, any overall gain of either sign, and a further freely signed coefficient on the independently read four-station radar volume. One choice of these quantities must explain all twelve ordinary measurements. Every choice misses at least one reading by **0.002231025 nats per unit perturbation**, beyond the expanded measurement intervals. For the two marked centres, 0 and 3, the respective lower bounds are **0.004218493** and **0.003546910**. These are lower bounds on the largest disagreement across the twelve ordinary readings. The test already fails at ordinary calibration, before using the correlated collar as a target.
+
+The geometry used here has an operational definition. Across an owner-to-owner handoff the greatest signed cell-population velocity is one half. Its dual distance is twice the shortest number of handoffs. The flat-diamond weight in the Einstein proof is one member of the tested decreasing family when that distance is used. A different proper metric, directional stresses and additional interaction observables remain distinct physical hypotheses. This result restricts the proposed source on the specified native board. [Velocity readout and its calibration](../../../source_implication/common_front/velocity/README.md) · [Einstein kernel](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RegionalMoments.lean)
+
+## How the finite check works
+
+1. Write the weight at shell distance \(d\) as its final value plus the sum of its successive drops on shells \(k\ge d\). The drops are nonnegative. Each drop weights one nested ball. The constant multiplies the conserved total energy. Its launch compression is \(69I/2\) in both reversal sectors, so its derivative vanishes on every tested direction.
+2. Compute the twelve ball responses. The native integer matrix is twice the Hamiltonian. Its degree-192 exponential polynomial has exact rational coefficients at the registered dwell. The norm tail and the energy bounds enclose the error of each ball derivative below \(10^{-165}\). The ordinary entropy intervals include the sampling, logarithm and rare-record uncertainty. The independent radar-volume intervals are also propagated.
+3. For each centre and sign of the work and volume gains, an integer linear combination of the twelve observer readings gives a strictly positive lower entropy response. The same combination has a nonpositive response for **every** ball and for that sign of the volume term. The linear combination is normalized by the sum of its absolute coefficients. If all twelve records had agreed within a smaller margin, the triangle inequality would forbid the measured difference. This supplies 320 independently checkable certificates. The search for coefficients can use floating point. All final comparisons use integers or rational intervals.
+
+Run from the research root:
+
+```sh
+PYTHONPATH=code:. .venv/bin/python -m matched_einstein_limit.native_overlap_stress.physical_attachment.regional_work.experiment
+(cd Lean && lake env lean ../code/matched_einstein_limit/native_overlap_stress/physical_attachment/regional_work/RegionalWork.lean)
+```
+
+The [finite proof](RegionalWork.lean) proves the shell decomposition, positivity of the drops, monotonicity of the diamond weight and the separating implication. The [experiment](experiment.py) calculates its numerical premises. The [certificates](certificates.json) include the cell meters and graph so the row replay can independently reconstruct every ball and verify each comparison. [Protocol](PROTOCOL.md)

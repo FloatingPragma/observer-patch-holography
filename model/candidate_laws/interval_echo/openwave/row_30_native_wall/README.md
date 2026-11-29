@@ -2,7 +2,11 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
-On the 320-owner electric route, a neutral reversal of staggered occupation travels after every internal dimer guard is removed. Reversing its measured launch phase changes a remote equal-neighbour reading by **0.31722** at four clock units. Separate temporal and spatial readers resolve 21 modes of this material. Neither an exact continuum Klein–Gordon shell nor an exact lattice square-root shell describes the full measured band. Nearest-neighbour hopping also misses the measured interior frequencies. [Protocol](PROTOCOL.md) · [Count and calibration receipt](records.json) · [Filing assessment](SUBMISSION.md)
+On the 320-owner electric route, a neutral reversal of staggered occupation travels after every internal dimer guard is removed. Reversing its measured launch phase changes a remote equal-neighbour reading by **0.31722** at four clock units. Separate clock and spatial records resolve three long wavelengths on each of the 18- and 20-dimer guides. A finite calculation bounds the end correction and the error beyond second order on each line. The short guides resolve 21 additional modes and reject an exact common continuum relation across their broader measured band. [Long-wave protocol](LONG_WAVE_PROTOCOL.md) · [Independent count records](long_wave.json) · [Finite-size certificate](length_bound.json) · [Filing assessment](SUBMISSION.md)
+
+On a guarded preparation, all 17 independently clocked massive lines meet the finite lattice forecasts. Seven of ten long waves reject the calibrated parabola and all ten reject the unchanged massless-reference speed. On the short echo, independent spatial and temporal records attach the finite sine relation to the same guided mode as the light release. [Clock and ruler measurements](clocked_guard/README.md) · [Short-echo mode records](../row_20_electric/guard_echo/short/README.md)
+
+A near-critical prism family gives a common-speed long-wave limit under the specified clock and ruler scaling. Local benches check four scales. On the 180-dimer prism, independent temporal and spatial reads resolve four lines that satisfy the native spectrum and finite common-speed bound. They exclude the uncorrected limiting relation at that size. An alternative with reduced ordering strength preserves motion and misses all four forecasts. The remaining prism frequencies follow from the exact open-end theorem. [Prism theorem and local counts](clocked_guard/REFINEMENT.md) · [180-dimer readout](clocked_guard/PRISM_READOUT.md)
 
 ## What is inherited and what propagates
 
@@ -16,7 +20,7 @@ The odd-boundary matrix separates its top $n+1$ levels from the others. If $D_0$
 
 The full inherited 44-dimer guide has **45 isolated band modes counting multiplicity**, without assuming a small state space. For $W$ equal bonds, the complement of the one-wall space has diagonal at most $D_0-16.5(W-1)$. An internal exchange flips only the two wall bits flanking its contact. At most $2W$ exchanges preserve $W$, at most $W$ decrease it, and at most 87 increase it. At $W=3$ a decreasing exchange exits this complement. Apply Gershgorin after a positive diagonal similarity with weight $(1/5)^{W/2}$. The complement's largest energy is at most $D_0-21.3$. The one-wall compression lies in $[D_0-1,D_0+1]$. Interlacing and min-max isolate the top 45 modes above the remaining spectrum.
 
-A three-wall word has at most two exchanges to one wall, since each such exchange needs a pair of wall bits at distance two. The off-block coupling $B$ therefore satisfies $\|B\|^2\le 43.5$. For any of the top modes the complement resolvent is at most $1/20.3$, so every such mode has one-wall weight above 0.90. The corresponding Schur bound puts the top energy at or below $D_0+22/7$. The matched alternating host has energy at least $D_0+32.5$ by its alternating-word expectation. Thus the positive relative phase gap on the full guide is at least $411/14$, and a high-band detector accepts each sharp one-wall source with probability above 0.83. The latter bound follows by comparing the initial energy expectation to the upper energies on and off the band. These are exact finite source and detector bounds. The measured wavelengths and dispersion comparisons below concern the three acquired prefixes. [Exact band verifier](band_bound.py)
+A three-wall word has at most two exchanges to one wall, since each such exchange needs a pair of wall bits at distance two. The off-block coupling $B$ therefore satisfies $\|B\|^2\le 43.5$. For any of the top modes the complement resolvent is at most $1/20.3$, so every such mode has one-wall weight above 0.90. The corresponding Schur bound puts the top energy at or below $D_0+22/7$. The matched alternating host has energy at least $D_0+32.5$ by its alternating-word expectation. Thus the positive relative phase gap on the full guide is at least $411/14$, and a high-band detector accepts each sharp one-wall source with probability above 0.83. The latter bound follows by comparing the initial energy expectation to the upper energies on and off the band. These are exact finite source and detector bounds. The wavelength comparisons use shorter prefixes of this guide. [Exact band verifier](band_bound.py)
 
 ## What observers compare
 
@@ -38,6 +42,25 @@ Isolated contact phase and transfer counts give unlike energy in [32.4997724, 32
 
 Independent endpoint comparisons give each rival the use of its own two endpoint frequencies and measured wavelength ranges. Any exact lattice Klein–Gordon relation is affine in $2-2\cos q$ after squaring the frequency. Any exact continuum relation is affine in $q^2$. An ordinary nearest-neighbour hopping energy is affine in $1-\cos q$ before squaring. All 15 native interior intervals miss each corresponding two-point forecast. On eight dimers the middle mode misses the freely calibrated lattice squared shell by [−0.303590, −0.296422], and the ordinary hopping energy by [+0.009236, +0.009348]. This finite broad-band result neither excludes nor derives a long-wavelength refinement. Only one line on each of the six- and eight-dimer prefixes lies below 0.50 radians per wall step.
 
+For the lowest resolved lines on the eight-, six- and four-dimer prefixes, write $X=k^2$ and $Y=\omega^2$ in the independently read units. The successive comparisons bound the common slope $c^2$ to [31.24345, 31.32256] and [30.67726, 30.71063]. The intervals are disjoint even with a free intercept. On the eight-dimer specimen alone, its three lowest lines also give disjoint intervals, [30.88753, 30.90315] and [28.92723, 28.93692]. The native six- and eight-dimer specimens each resolve one line with an upper wave-number endpoint at or below 0.50. The four-dimer specimen resolves zero. These count intervals exclude one exact relation on the tested short guides. [Secant replay](low_wave_secants.py) · [Outward record boxes](low_wave_secants.json) · [Lean proof](../../../../../Lean/Screen/OPHScreen/WallDispersionRecords.lean)
+
+## Six independently read long-wave lines
+
+On each of the two longer guides, the time scout locates separate lines and a finite delay filter admits each one. Independent observation banks then read its temporal phase, its neighbour phase $k$ and both wall-end probabilities. The adjacent wavelength intervals are disjoint on each guide. The raw counts keep every refusal. The rightmost column bounds the finite-end frequency shift on the corresponding full native line, in native exchange-frequency units.
+
+| Dimers | Spatial $k$ in radians per wall step | $\omega$ in contact-clock units | End shift magnitude, upper bound |
+| ---: | ---: | ---: | ---: |
+| 18 | [0.148981, 0.164802] | [31.520319, 31.520347] | 0.00006707 |
+| 18 | [0.310146, 0.318162] | [31.557879, 31.557907] | 0.00025798 |
+| 18 | [0.468750, 0.473763] | [31.619371, 31.619397] | 0.00055257 |
+| 20 | [0.130683, 0.153984] | [31.518133, 31.518166] | 0.00005120 |
+| 20 | [0.279680, 0.291432] | [31.549249, 31.549282] | 0.00019649 |
+| 20 | [0.424854, 0.431955] | [31.600349, 31.600380] | 0.00042287 |
+
+The virtual native contact costs 33, 65 and 97 fix the second-order bulk reference independently of the held lines. Its rest frequency is $m_B=4159/132$ and its squared-speed coefficient is $c_B^2=278653/8580$ in native units, with distance measured in wall steps. The finite-end shift depends on endpoint wall probabilities and the variance of the signed neighbour read. The exact sector enclosure bounds the remaining frequency correction beyond second order by $1.845\times10^{-4}$ on the six lines. Together the two corrections have magnitude below $7.38\times10^{-4}$, before clock conversion. Including the bulk fourth-order lattice term gives the finite comparison $|\omega^2-m_B^2-c_B^2 k^2|<0.170$ for the certified full-law values. Its clock-unit version divides the bound by the independently read clock rate squared. The finite result concerns the six enrolled long waves and carries the separate count and filter allowances in the observer records. Extending this free-wall result requires control of its own larger guides and an independently calibrated reference speed. [Count records](long_wave.json) · [Outward correction intervals](length_bound.json) · [Bulk calculation](length_bound_bulk.py)
+
+The matched change that suppresses wall creation and annihilation preserves native wall hops. It retains the remote phase-sensitive response and fails each of the six native corrected low-frequency forecasts. Removing its first frequency offset still leaves all four held line increments outside the corrected native intervals. Independent temporal and spatial readout across the broader band excludes a common exact Klein–Gordon form even with a free frequency zero. These controls identify the virtual-exchange contribution and the scope of the finite approximation. [Mobile control and full-band exclusion](mobile_control.md)
+
 ## Replay
 
 From the repository root run
@@ -47,6 +70,9 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 .venv/bin/python -B -W error -m model.candidate_laws.interval_echo.openwave.row_30_native_wall.measure
 python -B -W error -m model.candidate_laws.interval_echo.openwave.row_30_native_wall.band_bound
 python -B -W error -m model.candidate_laws.interval_echo.openwave.row_30_native_wall.read_records
+python -B -W error -m model.candidate_laws.interval_echo.openwave.row_30_native_wall.low_wave_secants --check
+.venv/bin/python -B -W error -m model.candidate_laws.interval_echo.openwave.row_30_native_wall.long_wave
+.venv/bin/python -B -W error -m model.candidate_laws.interval_echo.openwave.row_30_native_wall.length_bound_bulk --check
 ~~~
 
 Each saved terminal bank uses $2^{42}$ original simulated starts and each scout appointment uses $2^{34}$. The phase and spatial counts have simultaneous binomial count intervals within each stated family. The proof of sector closure is separate from the statistical comparisons. The generated probabilities carry the model prediction. The seeded integer arrays exercise the measurement decoder and retain invalid or out-of-window outcomes. This replay is an author-side development comparison on exposed material. The separate count reader reconstructs the observed phase and spatial centres, checks denominators and re-evaluates the endpoint forecasts without importing the producer. The records use a fixed dyadic bin grid and carry its numerical allowance.

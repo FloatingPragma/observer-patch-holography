@@ -15,6 +15,8 @@ from pathlib import Path
 
 import numpy as np
 
+from model.executable_model import laws
+
 from . import assessment, report
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -120,6 +122,28 @@ def rotation_composition_defect(actions):
     return worst
 
 
+def seam_channel_check(cand):
+    """Check the Kraus families of the exposed finite seam operation."""
+    dimension = operator.index(cand.PORT_DIMENSION)
+    low, high = cand.CONTRAST_RANGE
+    if dimension < 1 or not np.isfinite([low, high]).all() or low > high:
+        return {'status': 'fail', 'detail': 'invalid port dimension or contrast interval'}
+    identity = np.eye(dimension)
+    contrasts = np.linspace(low, high, 5)
+    cases = 0
+    for a, b in cand.LABELLING:
+        for edge in ((a, b), (b, a)):
+            for contrast in contrasts:
+                operators = tuple(np.asarray(k) for k in cand.seam_kraus(edge, float(contrast)))
+                if not operators or any(k.shape != identity.shape or not np.isfinite(k).all() for k in operators):
+                    return {'status': 'fail', 'detail': f'invalid Kraus family on {edge} at contrast {contrast:g}'}
+                total = sum(k.conj().T @ k for k in operators)
+                if not np.allclose(total, identity, rtol=0, atol=1e-12):
+                    return {'status': 'fail', 'detail': f'incomplete Kraus family on {edge} at contrast {contrast:g}'}
+                cases += 1
+    return {'status': 'pass', 'detail': f'{cases} complete Kraus families on the directed cell seams'}
+
+
 def carrier_checks(cand):
     from model.executable_model import carrier as fixed
     from model.executable_model import rotations
@@ -131,6 +155,10 @@ def carrier_checks(cand):
                                      'the labelling is not the 12-port, 30-seam echosahedron'}}
     if iso is None:
         return out
+    if hasattr(cand, 'seam_kraus'):
+        out['seam_cptp'] = seam_channel_check(cand)
+        if not hasattr(cand, 'generator'):
+            return out
     cell = fixed.cell()
     H = dense(cand.generator(cell))
     labels = cand.basis(cell)
@@ -273,7 +301,7 @@ def parameter_check(cand):
 
 
 def evidence_ok(cand, paths):
-    base = ROOT / 'model' / 'candidate_laws' / cand.NAME
+    base = ROOT / 'model' / 'candidate_laws' / laws.package_name(cand.NAME)
     if not isinstance(paths, list):
         fail(f'{cand.NAME}: premise or joint evidence must be a list')
     for entry in paths:
@@ -299,7 +327,7 @@ def premise_rows(cand, premises, roles):
     declarations = dict(cand.PREMISES)
     # Additional measurements can grade a premise without changing the law
     # module whose bytes are pinned by the experiment that produced them.
-    results_path = ROOT / 'model' / 'candidate_laws' / cand.NAME / 'premise_results.json'
+    results_path = ROOT / 'model' / 'candidate_laws' / laws.package_name(cand.NAME) / 'premise_results.json'
     if results_path.is_file():
         measured = json.loads(results_path.read_text(encoding='utf-8'))
         for key, result in measured.items():
@@ -367,7 +395,6 @@ def joint_rows(cand, premises):
 
 
 def evaluate(name, shared=None):
-    from model.executable_model import laws
     cand = laws.load(name)
     roles = json.loads(ROLES.read_text(encoding='utf-8'))
     checks = carrier_checks(cand)
@@ -377,8 +404,9 @@ def evaluate(name, shared=None):
                for role in ('law', 'designer', 'import')}
     return {'schema': 'oph.law_evaluation.v2', 'candidate': cand.NAME, 'title': cand.TITLE, 'role': cand.ROLE,
             'summary': cand.SUMMARY, 'parameters': cand.PARAMETERS, 'checks': checks, 'joint': joint_rows(cand, premises),
-            'premise_counts': summary, 'premises': premises, 'measurement': assessment.readout(name),
-            'requirements': assessment.for_candidate(cand, {r['id']: r['status'] for r in premises}, laws.names(), shared)}
+            'premise_counts': summary, 'premises': premises, 'measurement': assessment.readout(cand.NAME),
+            'requirements': assessment.for_candidate(cand, {r['id']: r['status'] for r in premises},
+                                                     [laws.load(n).NAME for n in laws.names()], shared)}
 
 
 def dumps(value):
@@ -386,7 +414,8 @@ def dumps(value):
 
 
 def outputs(results):
-    files = {ROOT / 'model' / 'candidate_laws' / r['candidate'] / 'EVALUATION.json': dumps(r) for r in results}
+    files = {ROOT / 'model' / 'candidate_laws' / laws.package_name(r['candidate']) / 'EVALUATION.json': dumps(r)
+             for r in results}
     files[SCORECARD] = report.scorecard(results)
     files[HERE / 'EVIDENCE.md'] = report.evidence_ledger(results)
     text = INDEX.read_text(encoding='utf-8')
@@ -413,9 +442,8 @@ def criterion(result, identifier):
 
 
 def main(argv=None):
-    from model.executable_model import laws
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--law', choices=laws.names())
+    ap.add_argument('--law', type=laws.package_name, choices=laws.names())
     ap.add_argument('--criterion', metavar='ID', help='show an individual requirement and candidate evidence')
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument('--write', action='store_true')
@@ -453,7 +481,7 @@ def main(argv=None):
                 print(f"  {assessment.EVIDENCE_KINDS[measurement['kind']]} · {measurement['label']} ({measurement['source']})")
             for source in row['evidence']:
                 if row.get('role') or args.criterion.casefold().startswith('joint-'):
-                    source = (INDEX.parent / r['candidate'] / source).resolve().relative_to(ROOT)
+                    source = (INDEX.parent / laws.package_name(r['candidate']) / source).resolve().relative_to(ROOT)
                 print('  ', source)
             for study in assessment.comparison_studies(row):
                 print(f"  Comparison · {study['law']} · {study['finding']} ({study['source']})")

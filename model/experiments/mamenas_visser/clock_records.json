@@ -1,0 +1,323 @@
+{
+  "schema": "oph.n4_register.interval_echo_clock.v1",
+  "public_interval_echo_schedule": [
+    8,
+    1,
+    2,
+    4,
+    16,
+    2
+  ],
+  "interval_echo_cells": 20,
+  "n4_seam": [
+    0,
+    1
+  ],
+  "n4_calibrated_phi": 0.6666666666666666,
+  "n4_phase_per_accepted_tick": 0.448296427778,
+  "half_tick_return": {
+    "declared_generator": 0.98749189616,
+    "integer_alias": 0.01250810384
+  },
+  "dimension_of_matrix_algebra": 36,
+  "one_step_linear_rank": 18,
+  "shots_per_setting": 80000,
+  "specimens": [
+    {
+      "interval_echo_seed": 31,
+      "public_reunion": {
+        "traveller": 11,
+        "home": 18
+      },
+      "traveller_accepted_bits": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "traveller_primary_bits": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "home_accepted_bits": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "traveller_reads": {
+        "in_phase": {
+          "born_probability": 0.608564201945,
+          "yes": 48575,
+          "no": 31425
+        },
+        "quadrature": {
+          "born_probability": 0.011928474447,
+          "yes": 930,
+          "no": 79070
+        }
+      },
+      "traveller_all_primaries_control": {
+        "in_phase": {
+          "born_probability": 0.809381918491,
+          "yes": 64852,
+          "no": 15148
+        },
+        "quadrature": {
+          "born_probability": 0.107211471004,
+          "yes": 8545,
+          "no": 71455
+        }
+      },
+      "home_reads": {
+        "in_phase": {
+          "born_probability": 0.39315333546,
+          "yes": 31453,
+          "no": 48547
+        },
+        "quadrature": {
+          "born_probability": 0.988450396946,
+          "yes": 79115,
+          "no": 885
+        }
+      }
+    },
+    {
+      "interval_echo_seed": 2026112301,
+      "public_reunion": {
+        "traveller": 15,
+        "home": 10
+      },
+      "traveller_accepted_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "traveller_primary_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "home_accepted_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "traveller_reads": {
+        "in_phase": {
+          "born_probability": 0.952106893801,
+          "yes": 76174,
+          "no": 3826
+        },
+        "quadrature": {
+          "born_probability": 0.713540058486,
+          "yes": 57172,
+          "no": 22828
+        }
+      },
+      "traveller_all_primaries_control": {
+        "in_phase": {
+          "born_probability": 0.814877895117,
+          "yes": 65043,
+          "no": 14957
+        },
+        "quadrature": {
+          "born_probability": 0.888396590055,
+          "yes": 71017,
+          "no": 8983
+        }
+      },
+      "home_reads": {
+        "in_phase": {
+          "born_probability": 0.386291330953,
+          "yes": 31077,
+          "no": 48923
+        },
+        "quadrature": {
+          "born_probability": 0.013101305626,
+          "yes": 1043,
+          "no": 78957
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1437 @@
+{
+  "schema": "oph.n4_register.particle_search.v1",
+  "law": "n4_register",
+  "seed": 991307,
+  "shots_per_particle_bank": 262144,
+  "particle_properties": "https://pdg.lbl.gov/2026/listings/particle_properties.html",
+  "charged_lepton_reference": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf",
+  "field_comparison": {
+    "source": "../../n4_register/defect_field.json",
+    "one_tick_native_corner": {
+      "ticks": 1,
+      "opportunities": 4,
+      "home_corner_elsewhere": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        262144,
+        0,
+        0
+      ]
+    },
+    "one_tick_routed_corner": {
+      "ticks": 1,
+      "opportunities": 4,
+      "home_corner_elsewhere": [
+        0.0,
+        0.125,
+        0.875
+      ],
+      "counts": [
+        0,
+        32924,
+        229220
+      ]
+    },
+    "field_shots": 262144,
+    "registered_defect_support": "Sharp sector exceptions retain their addresses; internal modes fit the supplied all-first-sector field encoding."
+  },
+  "registered_address_comparison": {
+    "seam": [
+      0,
+      1
+    ],
+    "trials_per_law": 65536,
+    "native": {
+      "probability": 0.0,
+      "count": 0
+    },
+    "quarter_swap": {
+      "probability": 0.25,
+      "count": 16381
+    },
+    "interval_echo": {
+      "probability": 0.5,
+      "count": 32790
+    },
+    "interval_echo_exposure": "pi/2"
+  },
+  "colour": {
+    "oriented_seams": 60,
+    "generator_rank_in_first_triplet": 3,
+    "gell_mann_directions_in_real_rotation_algebra": [
+      "g2",
+      "g5",
+      "g7"
+    ],
+    "singlet_return": {
+      "native": {
+        "same_representation_pair": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        },
+        "representation_and_conjugate": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        },
+        "alternating_triple": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        }
+      },
+      "common_colour_phase_control": {
+        "same_representation_pair": {
+          "born_probability": 0.111111111111,
+          "yes": 28881,
+          "no": 233263
+        },
+        "representation_and_conjugate": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        },
+        "alternating_triple": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        }
+      }
+    }
+  },
+  "spectroscopy": {
+    "booked_contrast_squared": "2/3",
+    "gap_measurements": [
+      {
+        "modes": [
+          0,
+          1
+        ],
+        "quadratures": [
+          {
+            "born_probability": 0.950593395288,
+            "yes": 249092,
+            "no": 13052
+          },
+          {
+            "born_probability": 0.716715463507,
+            "yes": 188090,
+            "no": 74054
+          }
+        ],
+        "angle": 0.450053867843
+      },
+      {
+        "modes": [
+          0,
+          2
+        ],
+        "quadratures": [
+          {
+            "born_probability": 0.812137631508,
+            "yes": 213096,
+            "no": 49048
+          },
+          {
+            "born_probability": 0.890602226051,
+            "yes": 233574,
+            "no": 28570
+          }
+        ],
+        "angle": 0.89592214736
+      }
+    ],
+    "fundamental_phases": [
+      -0.448296427778,
+      0.0,
+      0.448296427778
+    ],
+    "gap_ratio_read": 1.990699806,
+    "gap_ratio_interval_99pct": [
+      1.925058743,
+      2.059354594
+    ],
+    "positive_gap_triples_both_sectors": 16,
+    "range_across_both_sector_triplets": [
+      1.381966011,
+      3.618033989
+    ],
+    "single_seam_gap_ratio_between_sectors": 2.61803398875,
+    "ordered_seam_and_contrast_checks": 240,
+    "charged_lepton_PDG_ratio": 16.894563224943983,
+    "charged_lepton_reported_mass_error_box": [
+      16.89370691391632,
+      16.895419536009108
+    ],
+    "local_three_tag_probabilities_after_one_tick": [
+      [
+        0.812206649703,
+        0.021960674471,
+        0.165832675826
+      ],
+      [
+        0.023055528294,
+        0.976389997232,
+        0.000554474473
+      ],
+      [
+        0.164737822003,
+        0.001649328296,
+        0.833612849701
+      ]
+    ],
+    "local_three_tag_counts_by_source": [
+      [
+        212997,
+        6095,
+        43052
+      ],
+      [
+        5875,
+        255789,
+        480
+      ],
+      [
+        43086,
+        145,
+        218913
+      ]
+    ]
+  },
+  "scalar_and_feedback": {
+    "equal_scalar_sources": [
+      {
+        "source": "other_uniform_sector",
+        "phi": 0.666666666667,
+        "swap": {
+          "swap_records": {
+            "aa": {
+              "born_probability": 0.6666666666666666,
+              "yes": 174678,
+              "no": 87466
+            },
+            "bb": {
+              "born_probability": 0.6666666666666666,
+              "yes": 175071,
+              "no": 87073
+            },
+            "ab": {
+              "born_probability": 0.5,
+              "yes": 131551,
+              "no": 130593
+            }
+          },
+          "raw_phi": 0.6610641479492188,
+          "phi_estimate": 0.6610641479492188,
+          "phi_interval": [
+            0.6480693989942776,
+            0.6740588969041599
+          ],
+          "alpha": 0.05
+        },
+        "second_sector": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        }
+      },
+      {
+        "source": "pure_first_sector",
+        "phi": 0.666666666667,
+        "swap": {
+          "swap_records": {
+            "aa": {
+              "born_probability": 1.0,
+              "yes": 262144,
+              "no": 0
+            },
+            "bb": {
+              "born_probability": 0.6666666666666666,
+              "yes": 175248,
+              "no": 86896
+            },
+            "ab": {
+              "born_probability": 0.6666666666666666,
+              "yes": 174908,
+              "no": 87236
+            }
+          },
+          "raw_phi": 0.66815185546875,
+          "phi_estimate": 0.66815185546875,
+          "phi_interval": [
+            0.6551571065138089,
+            0.6811466044236911
+          ],
+          "alpha": 0.05
+        },
+        "second_sector": {
+          "born_probability": 0.0,
+          "yes": 0,
+          "no": 262144
+        }
+      }
+    ],
+    "changed_real_source_with_rebooked_contrast": [
+      {
+        "phi": 0.0,
+        "receiver_return": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        }
+      },
+      {
+        "phi": 2.0,
+        "receiver_return": {
+          "born_probability": 0.427150614794,
+          "yes": 112139,
+          "no": 150005
+        }
+      }
+    ]
+  },
+  "circular_transfer": {
+    "source_port": 0,
+    "receiver_port": 3,
+    "adaptive_sweeps": 2,
+    "public_bookings": [
+      {
+        "seam": [
+          0,
+          1
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          196848
+        ]
+      },
+      {
+        "seam": [
+          0,
+          5
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          196777
+        ]
+      },
+      {
+        "seam": [
+          0,
+          7
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          160672
+        ]
+      },
+      {
+        "seam": [
+          0,
+          10
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          144945
+        ]
+      },
+      {
+        "seam": [
+          0,
+          11
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          191201
+        ]
+      },
+      {
+        "seam": [
+          1,
+          5
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          183113
+        ]
+      },
+      {
+        "seam": [
+          1,
+          7
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          193616
+        ]
+      },
+      {
+        "seam": [
+          1,
+          8
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          134618
+        ]
+      },
+      {
+        "seam": [
+          1,
+          9
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          142492
+        ]
+      },
+      {
+        "seam": [
+          2,
+          3
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          156975
+        ]
+      },
+      {
+        "seam": [
+          2,
+          4
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          188272
+        ]
+      },
+      {
+        "seam": [
+          2,
+          6
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          132066
+        ]
+      },
+      {
+        "seam": [
+          2,
+          10
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          178204
+        ]
+      },
+      {
+        "seam": [
+          2,
+          11
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          154512
+        ]
+      },
+      {
+        "seam": [
+          3,
+          4
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          191192
+        ]
+      },
+      {
+        "seam": [
+          3,
+          6
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          236406
+        ]
+      },
+      {
+        "seam": [
+          3,
+          8
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          165414
+        ]
+      },
+      {
+        "seam": [
+          3,
+          9
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          135765
+        ]
+      },
+      {
+        "seam": [
+          4,
+          5
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          188698
+        ]
+      },
+      {
+        "seam": [
+          4,
+          9
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          155757
+        ]
+      },
+      {
+        "seam": [
+          4,
+          11
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          252734
+        ]
+      },
+      {
+        "seam": [
+          5,
+          9
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          137817
+        ]
+      },
+      {
+        "seam": [
+          5,
+          11
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          134804
+        ]
+      },
+      {
+        "seam": [
+          6,
+          7
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          185390
+        ]
+      },
+      {
+        "seam": [
+          6,
+          8
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          130812
+        ]
+      },
+      {
+        "seam": [
+          6,
+          10
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          196634
+        ]
+      },
+      {
+        "seam": [
+          7,
+          8
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          159193
+        ]
+      },
+      {
+        "seam": [
+          7,
+          10
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          201016
+        ]
+      },
+      {
+        "seam": [
+          8,
+          9
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          182778
+        ]
+      },
+      {
+        "seam": [
+          10,
+          11
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          131557
+        ]
+      },
+      {
+        "seam": [
+          11,
+          10
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          132092
+        ]
+      },
+      {
+        "seam": [
+          9,
+          8
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          182568
+        ]
+      },
+      {
+        "seam": [
+          10,
+          7
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          201062
+        ]
+      },
+      {
+        "seam": [
+          8,
+          7
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          138410
+        ]
+      },
+      {
+        "seam": [
+          10,
+          6
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          252945
+        ]
+      },
+      {
+        "seam": [
+          8,
+          6
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          208731
+        ]
+      },
+      {
+        "seam": [
+          7,
+          6
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          131806
+        ]
+      },
+      {
+        "seam": [
+          11,
+          5
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          160581
+        ]
+      },
+      {
+        "seam": [
+          9,
+          5
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          212526
+        ]
+      },
+      {
+        "seam": [
+          11,
+          4
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          251807
+        ]
+      },
+      {
+        "seam": [
+          9,
+          4
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          135227
+        ]
+      },
+      {
+        "seam": [
+          5,
+          4
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          135559
+        ]
+      },
+      {
+        "seam": [
+          9,
+          3
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          132269
+        ]
+      },
+      {
+        "seam": [
+          8,
+          3
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          143720
+        ]
+      },
+      {
+        "seam": [
+          6,
+          3
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          218642
+        ]
+      },
+      {
+        "seam": [
+          4,
+          3
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          242564
+        ]
+      },
+      {
+        "seam": [
+          11,
+          2
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          159850
+        ]
+      },
+      {
+        "seam": [
+          10,
+          2
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          132466
+        ]
+      },
+      {
+        "seam": [
+          6,
+          2
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          150138
+        ]
+      },
+      {
+        "seam": [
+          4,
+          2
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          136574
+        ]
+      },
+      {
+        "seam": [
+          3,
+          2
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          161761
+        ]
+      },
+      {
+        "seam": [
+          9,
+          1
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          139022
+        ]
+      },
+      {
+        "seam": [
+          8,
+          1
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          150388
+        ]
+      },
+      {
+        "seam": [
+          7,
+          1
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          214054
+        ]
+      },
+      {
+        "seam": [
+          5,
+          1
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          131708
+        ]
+      },
+      {
+        "seam": [
+          11,
+          0
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          192841
+        ]
+      },
+      {
+        "seam": [
+          10,
+          0
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          181778
+        ]
+      },
+      {
+        "seam": [
+          7,
+          0
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          151259
+        ]
+      },
+      {
+        "seam": [
+          5,
+          0
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          194451
+        ]
+      },
+      {
+        "seam": [
+          1,
+          0
+        ],
+        "swap_plus_counts_aa_bb_ab": [
+          262144,
+          262144,
+          132974
+        ]
+      }
+    ],
+    "opposite_circular_launches": [
+      {
+        "source_plus": {
+          "born_probability": 1.0,
+          "yes": 262144,
+          "no": 0
+        },
+        "remote_plus": {
+          "born_probability": 0.5,
+          "yes": 131119,
+          "no": 131025
+        }
+      },
+      {
+        "source_plus": {
+          "born_probability": 0.0,
+          "yes": 0,
+          "no": 262144
+        },
+        "remote_plus": {
+          "born_probability": 0.5,
+          "yes": 131323,
+          "no": 130821
+        }
+      }
+    ]
+  },
+  "sector_charge": {
+    "face": [
+      0,
+      1,
+      5
+    ],
+    "booked_squared_contrast": 0,
+    "whole_face_counts": {
+      "000": 0,
+      "001": 0,
+      "010": 0,
+      "011": 87251,
+      "100": 0,
+      "101": 87593,
+      "110": 87300,
+      "111": 0
+    },
+    "one_port_mean_above_empty": 0.666666666667,
+    "one_port_mean_above_full": -0.333333333333,
+    "coherent_return_before_service": {
+      "born_probability": 1.0,
+      "yes": 262144,
+      "no": 0
+    },
+    "coherent_return_after_service": {
+      "born_probability": 0.333333333333,
+      "yes": 87525,
+      "no": 174619
+    },
+    "opposite_sector_exchange_at_contrast_squared_two_thirds": [
+      {
+        "receiver_initial_label": 1,
+        "receiver_final_label_sought": 0,
+        "native": {
+          "born_probability": 0.0,
+          "yes": 0,
+          "no": 262144
+        },
+        "quarter_swap": {
+          "born_probability": 0.25,
+          "yes": 65577,
+          "no": 196567
+        }
+      },
+      {
+        "receiver_initial_label": 0,
+        "receiver_final_label_sought": 1,
+        "native": {
+          "born_probability": 0.0,
+          "yes": 0,
+          "no": 262144
+        },
+        "quarter_swap": {
+          "born_probability": 0.25,
+          "yes": 65644,
+          "no": 196500
+        }
+      }
+    ]
+  },
+  "species": [
+    {
+      "id": "u",
+      "name": "Up",
+      "family": "Quarks",
+      "particle": "Up quark",
+      "partner": "ū",
+      "SM_charge_in_e": "+2/3",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The up, charm and top hypotheses share the same local triplet. An electrically calibrated positive two-thirds source and an up/down weak tag would select the light channel.",
+      "field_or_detector_needed": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Light up-type flavour, charge +2/3.",
+      "interval_echo_comparison": "Positive two-thirds endpoint of a period-three material wall",
+      "interval_echo_apparatus": "Written material path and native transport belt"
+    },
+    {
+      "id": "d",
+      "name": "Down",
+      "family": "Quarks",
+      "particle": "Down quark",
+      "partner": "d̄",
+      "SM_charge_in_e": "−1/3",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The down, strange and bottom hypotheses share this triplet. A negative one-third electric response and the light up/down weak doublet would select down.",
+      "field_or_detector_needed": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Light down-type flavour, charge −1/3.",
+      "interval_echo_comparison": "Negative one-third endpoint of a period-three material wall",
+      "interval_echo_apparatus": "Written material path and native transport belt"
+    },
+    {
+      "id": "s",
+      "name": "Strange",
+      "family": "Quarks",
+      "particle": "Strange quark",
+      "partner": "s̄",
+      "SM_charge_in_e": "−1/3",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no strangeness discriminator. A colour-singlet final state with a measured strangeness-changing transition would select strange.",
+      "field_or_detector_needed": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Distinguish strangeness from light down flavour.",
+      "interval_echo_comparison": "Negative one-third endpoint of a period-three material wall",
+      "interval_echo_apparatus": "Written material path and native transport belt"
+    },
+    {
+      "id": "c",
+      "name": "Charm",
+      "family": "Quarks",
+      "particle": "Charm quark",
+      "partner": "c̄",
+      "SM_charge_in_e": "+2/3",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no charm discriminator. A charm-tagged hadron and its measured weak transition would select charm.",
+      "field_or_detector_needed": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Identify charm production or weak transitions separately from up.",
+      "interval_echo_comparison": "Positive two-thirds endpoint of a period-three material wall",
+      "interval_echo_apparatus": "Written material path and native transport belt"
+    },
+    {
+      "id": "b",
+      "name": "Bottom",
+      "family": "Quarks",
+      "particle": "Bottom quark",
+      "partner": "b̄",
+      "SM_charge_in_e": "−1/3",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The local triplet has no bottom discriminator. A bottom-tagged hadron and its weak decay would select bottom.",
+      "field_or_detector_needed": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Resolve bottom-flavoured production and decay.",
+      "interval_echo_comparison": "Negative one-third endpoint of a period-three material wall",
+      "interval_echo_apparatus": "Written material path and native transport belt"
+    },
+    {
+      "id": "t",
+      "name": "Top",
+      "family": "Quarks",
+      "particle": "Top quark",
+      "partner": "t̄",
+      "SM_charge_in_e": "+2/3",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "The same two-of-three face record averages positive two thirds above an empty reference and negative one third above a full reference. Both real triplets can carry three local modes. A pair of first-triplet sources survives every common real seam rotation in its contraction channel. A supplied complex colour phase changes that return to one ninth. The same triplet supplies the top lead. A heavy production line with correlated W and bottom decay tags would select top.",
+      "field_or_detector_needed": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Resolve the heavy up-type resonance and its weak decay.",
+      "interval_echo_comparison": "Positive two-thirds endpoint of a period-three material wall",
+      "interval_echo_apparatus": "Written material path and native transport belt"
+    },
+    {
+      "id": "e",
+      "name": "Electron",
+      "family": "Charged leptons",
+      "particle": "Electron",
+      "partner": "positron",
+      "SM_charge_in_e": "−1",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "A first-sector excitation on two supplied rails has a massive Dirac dispersion when coherent spatial transfers are supplied. An electron assignment needs the same carrier to yield electric charge, spin and exchange and a light mass in calibrated units.",
+      "field_or_detector_needed": "Resolve spin half, unit negative charge, colour neutrality and weak interactions. Discriminate the three generations and their positive-charge conjugates through spectral or decay measurements. Light stable charged-lepton branch.",
+      "interval_echo_comparison": "Light signed spin carrier on the interacting ring",
+      "interval_echo_apparatus": "Supplied interacting fermion ring"
+    },
+    {
+      "id": "mu",
+      "name": "Muon",
+      "family": "Charged leptons",
+      "particle": "Muon",
+      "partner": "antimuon",
+      "SM_charge_in_e": "−1",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "The middle local phase mode is a muon hypothesis only under an assigned frequency dictionary. One booked triplet has equally spaced phases, while the observed charged leptons have unequal mass gaps. A heavier free charged track and a muon-tagged leptonic decay would distinguish it.",
+      "field_or_detector_needed": "Resolve spin half, unit negative charge, colour neutrality and weak interactions. Discriminate the three generations and their positive-charge conjugates through spectral or decay measurements. Distinct mass and leptonic decay channel.",
+      "interval_echo_comparison": "Middle free Dirac branch of the three-character register",
+      "interval_echo_apparatus": "Supplied three-branch Dirac field"
+    },
+    {
+      "id": "tau",
+      "name": "Tau",
+      "family": "Charged leptons",
+      "particle": "Tau",
+      "partner": "antitau",
+      "SM_charge_in_e": "−1",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "The upper local phase mode shares the same spacing test as the two lower modes. A tau assignment requires a distinct rest line with a tau-tagged weak decay and lifetime on the same electrically calibrated excitation.",
+      "field_or_detector_needed": "Resolve spin half, unit negative charge, colour neutrality and weak interactions. Discriminate the three generations and their positive-charge conjugates through spectral or decay measurements. Third charged-lepton branch, with its weak decay channels.",
+      "interval_echo_comparison": "Heavy free Dirac branch of the three-character register",
+      "interval_echo_apparatus": "Supplied three-branch Dirac field"
+    },
+    {
+      "id": "nu-e",
+      "name": "Electron neutrino",
+      "family": "Active neutrinos",
+      "particle": "Electron neutrino",
+      "partner": "corresponding antineutrino channel",
+      "SM_charge_in_e": "0",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A electron-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+      "field_or_detector_needed": "Resolve a neutral spin-half weak sector, tag flavour by the accompanying charged lepton, and relate production, propagation and detection with the same mixing dictionary. Distinguish neutrino and antineutrino interaction channels where measurable. Electron-tagged weak current.",
+      "interval_echo_comparison": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+      "interval_echo_apparatus": "Powered neutral guide with parent and downstream absorber"
+    },
+    {
+      "id": "nu-mu",
+      "name": "Muon neutrino",
+      "family": "Active neutrinos",
+      "particle": "Muon neutrino",
+      "partner": "corresponding antineutrino channel",
+      "SM_charge_in_e": "0",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A muon-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+      "field_or_detector_needed": "Resolve a neutral spin-half weak sector, tag flavour by the accompanying charged lepton, and relate production, propagation and detection with the same mixing dictionary. Distinguish neutrino and antineutrino interaction channels where measurable. Muon-tagged weak current.",
+      "interval_echo_comparison": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+      "interval_echo_apparatus": "Powered neutral guide with parent and downstream absorber"
+    },
+    {
+      "id": "nu-tau",
+      "name": "Tau neutrino",
+      "family": "Active neutrinos",
+      "particle": "Tau neutrino",
+      "partner": "corresponding antineutrino channel",
+      "SM_charge_in_e": "0",
+      "SM_spin": "1/2",
+      "status": "open",
+      "mamenas_visser": "Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A tau-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+      "field_or_detector_needed": "Resolve a neutral spin-half weak sector, tag flavour by the accompanying charged lepton, and relate production, propagation and detection with the same mixing dictionary. Distinguish neutrino and antineutrino interaction channels where measurable. Tau-tagged weak current.",
+      "interval_echo_comparison": "Light neutral emission in the powered guide, with the neutral weak-doublet component as a field hypothesis",
+      "interval_echo_apparatus": "Powered neutral guide with parent and downstream absorber"
+    },
+    {
+      "id": "photon",
+      "name": "Photon",
+      "family": "Gauge bosons",
+      "particle": "Photon",
+      "partner": "self-conjugate",
+      "SM_charge_in_e": "0",
+      "SM_spin": "1",
+      "status": "open",
+      "mamenas_visser": "Two circular preparations are locally distinguishable with certainty. On a real background their complete adaptive SWAP-booking laws agree, and every distant receiver with the same marginal has the same output under these coupled bookings. Photon identification requires transverse quantum transfer, massless dispersion and an electromagnetic current.",
+      "field_or_detector_needed": "Identify polarization, charge and the current coupled to the same propagating vector excitation. Massless transverse electromagnetic response and its coupling to the measured electric current.",
+      "interval_echo_comparison": "Propagating transverse quantum in the finite Wilson–Maxwell construction",
+      "interval_echo_apparatus": "Supplied Wilson–Maxwell field and distant charged circuit"
+    },
+    {
+      "id": "gluon",
+      "name": "Gluon",
+      "family": "Gauge bosons",
+      "particle": "Gluons",
+      "partner": "eight adjoint components",
+      "SM_charge_in_e": "0",
+      "SM_spin": "1",
+      "status": "open",
+      "mamenas_visser": "The eight conventional traceless triplet probes split into three real-rotation generators and five complementary directions in the supplied frame. The common two-triplet contraction distinguishes the native rotations from a complex colour phase. An octet gauge interaction requires colour-singlet production or scattering records.",
+      "field_or_detector_needed": "Identify polarization, charge and the current coupled to the same propagating vector excitation. Colour-octet strong-current response and non-Abelian couplings in gauge-invariant signals.",
+      "interval_echo_comparison": "Eight traceless colour-current directions of the bound-pair triplet",
+      "interval_echo_apparatus": "Addressed currents on a retained bound-pair triplet"
+    },
+    {
+      "id": "W",
+      "name": "W boson",
+      "family": "Gauge bosons",
+      "particle": "W bosons",
+      "partner": "W⁺ and W⁻",
+      "SM_charge_in_e": "±1",
+      "SM_spin": "1",
+      "status": "open",
+      "mamenas_visser": "A sector-flip detector returns zero in each direction on opposite-sector endpoints. A quarter-swap control transfers the label. Identifying either W sign requires a charged weak transition and a massive vector resonance with the corresponding conjugate channel.",
+      "field_or_detector_needed": "Identify polarization, charge and the current coupled to the same propagating vector excitation. Both signs of the massive charged weak vector and charged-current transitions.",
+      "interval_echo_comparison": "Conjugate weak raising and lowering current directions",
+      "interval_echo_apparatus": "Effective charged-current dictionary"
+    },
+    {
+      "id": "Z",
+      "name": "Z boson",
+      "family": "Gauge bosons",
+      "particle": "Z boson",
+      "partner": "self-conjugate",
+      "SM_charge_in_e": "0",
+      "SM_spin": "1",
+      "status": "open",
+      "mamenas_visser": "A rotating local triplet supplies a vector-polarization probe. The protected sharp labels and fixed-booking transfer test give a stationary alternative. A calibrated neutral-current resonance with a mass, width and spin-one angular response would distinguish the Z.",
+      "field_or_detector_needed": "Identify polarization, charge and the current coupled to the same propagating vector excitation. Massive neutral weak vector, its polarizations and neutral-current couplings.",
+      "interval_echo_comparison": "Neutral weak current orthogonal to the electromagnetic direction",
+      "interval_echo_apparatus": "Effective neutral-current dictionary"
+    },
+    {
+      "id": "H",
+      "name": "Higgs boson",
+      "family": "Scalar boson",
+      "particle": "Higgs boson",
+      "partner": "self-conjugate",
+      "SM_charge_in_e": "0",
+      "SM_spin": "0",
+      "status": "open",
+      "mamenas_visser": "A sector-uniform exception and a pure same-sector mode both give squared contrast two thirds against the same reference, while their sector outcomes are opposite. A spin-zero resonance and common couplings across independent production or decay channels would distinguish a Higgs excitation.",
+      "field_or_detector_needed": "Identify a neutral spin-zero resonance with independently distinguished couplings in the same electroweak sector. Electroweak symmetry-breaking scalar and its characteristic production or decay responses.",
+      "interval_echo_comparison": "Radial amplitude of the calibrated scalar doublet",
+      "interval_echo_apparatus": "Supplied scalar doublet and calibrated probes"
+    }
+  ],
+  "conjugate_and_signed_channels": [
+    {
+      "id": "u",
+      "name": "Up antiquark",
+      "SM_charge_in_e": "−2/3",
+      "aliases": [
+        "ū",
+        "ubar",
+        "anti-up"
+      ]
+    },
+    {
+      "id": "d",
+      "name": "Down antiquark",
+      "SM_charge_in_e": "+1/3",
+      "aliases": [
+        "d̄",
+        "dbar",
+        "anti-down"
+      ]
+    },
+    {
+      "id": "c",
+      "name": "Charm antiquark",
+      "SM_charge_in_e": "−2/3",
+      "aliases": [
+        "c̄",
+        "cbar",
+        "anti-charm"
+      ]
+    },
+    {
+      "id": "s",
+      "name": "Strange antiquark",
+      "SM_charge_in_e": "+1/3",
+      "aliases": [
+        "s̄",
+        "sbar",
+        "anti-strange"
+      ]
+    },
+    {
+      "id": "t",
+      "name": "Top antiquark",
+      "SM_charge_in_e": "−2/3",
+      "aliases": [
+        "t̄",
+        "tbar",
+        "anti-top"
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Bottom antiquark",
+      "SM_charge_in_e": "+1/3",
+      "aliases": [
+        "b̄",
+        "bbar",
+        "anti-bottom"
+      ]
+    },
+    {
+      "id": "e",
+      "name": "Positron",
+      "SM_charge_in_e": "+1",
+      "aliases": [
+        "e+",
+        "e⁺",
+        "antielectron"
+      ]
+    },
+    {
+      "id": "mu",
+      "name": "Antimuon",
+      "SM_charge_in_e": "+1",
+      "aliases": [
+        "mu+",
+        "μ+",
+        "μ⁺"
+      ]
+    },
+    {
+      "id": "tau",
+      "name": "Antitau",
+      "SM_charge_in_e": "+1",
+      "aliases": [
+        "tau+",
+        "τ+",
+        "τ⁺"
+      ]
+    },
+    {
+      "id": "nu-e",
+      "name": "Electron antineutrino",
+      "SM_charge_in_e": "0",
+      "aliases": [
+        "nuebar",
+        "anti-electron neutrino"
+      ]
+    },
+    {
+      "id": "nu-mu",
+      "name": "Muon antineutrino",
+      "SM_charge_in_e": "0",
+      "aliases": [
+        "numubar",
+        "anti-muon neutrino"
+      ]
+    },
+    {
+      "id": "nu-tau",
+      "name": "Tau antineutrino",
+      "SM_charge_in_e": "0",
+      "aliases": [
+        "nutaubar",
+        "anti-tau neutrino"
+      ]
+    },
+    {
+      "id": "W",
+      "name": "W⁺",
+      "SM_charge_in_e": "+1",
+      "aliases": [
+        "w+",
+        "wplus"
+      ]
+    },
+    {
+      "id": "W",
+      "name": "W⁻",
+      "SM_charge_in_e": "−1",
+      "aliases": [
+        "w-",
+        "wminus"
+      ]
+    }
+  ],
+  "gluon_directions": {
+    "g1": "red ↔ green, real",
+    "g2": "red ↔ green, imaginary",
+    "g3": "diagonal red − green",
+    "g4": "red ↔ blue, real",
+    "g5": "red ↔ blue, imaginary",
+    "g6": "green ↔ blue, real",
+    "g7": "green ↔ blue, imaginary",
+    "g8": "diagonal red + green − 2 blue"
+  }
+}

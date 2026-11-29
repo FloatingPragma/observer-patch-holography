@@ -1,0 +1,866 @@
+{
+  "source_units": "natural-log record cost per signed preparation transfer; native exchange exposure for T",
+  "windows": [
+    0,
+    16,
+    256,
+    4096,
+    65536,
+    1048576
+  ],
+  "calibration": "ordinary source direction only; held pairing is not fitted",
+  "reference": "K=-log X of the original full head register, not -log of an averaged density",
+  "launch_ports": [
+    0,
+    5,
+    9,
+    8,
+    7,
+    39,
+    40,
+    47,
+    46,
+    42
+  ],
+  "remote_control_ports": [
+    629,
+    624
+  ],
+  "numerical_diagnostics": {
+    "-1": [
+      {
+        "spectral_certificate": {
+          "dyadic_grid_bits": 52,
+          "orthogonality_F_upper": 5.217339342506805e-13,
+          "spectral_residual_F_upper": 3.270877139310051e-12,
+          "unitary_generator_error_upper": 2.205949121935612e-11,
+          "native_H_norm_upper": 20.5,
+          "eigenvalue_abs_upper": 15.511868974998656,
+          "integer_limb_products_exact": true
+        },
+        "eigen_residual_F": 2.3312528842111426e-12,
+        "orthogonality_residual_F": 4.0493391725954853e-13,
+        "minimum_noncluster_gap_diagnostic": 1.0013961659893766e-08,
+        "native_head_to_other_port_HS": [
+          0.0,
+          0.4553468861269562,
+          0.9807399811428992,
+          1.137544203169949,
+          1.1446562688411983,
+          1.1436032967460992
+        ],
+        "elapsed_seconds": 18.73670708300051
+      },
+      {
+        "spectral_certificate": {
+          "dyadic_grid_bits": 52,
+          "orthogonality_F_upper": 5.206193384478899e-13,
+          "spectral_residual_F_upper": 3.276061988368471e-12,
+          "unitary_generator_error_upper": 2.291054357548157e-11,
+          "native_H_norm_upper": 21.5,
+          "eigenvalue_abs_upper": 16.21370008200025,
+          "integer_limb_products_exact": true
+        },
+        "eigen_residual_F": 2.3399636796530765e-12,
+        "orthogonality_residual_F": 4.0376317045314943e-13,
+        "minimum_noncluster_gap_diagnostic": 1.0056668386937417e-08,
+        "native_head_to_other_port_HS": [
+          0.0,
+          0.500672446202078,
+          1.0808787171206269,
+          1.261115668745482,
+          1.235288895990649,
+          1.2366424003824241
+        ],
+        "elapsed_seconds": 20.662503416999243
+      }
+    ],
+    "1": [
+      {
+        "spectral_certificate": {
+          "dyadic_grid_bits": 52,
+          "orthogonality_F_upper": 5.219276213653881e-13,
+          "spectral_residual_F_upper": 3.314418746918395e-12,
+          "unitary_generator_error_upper": 2.209321095944046e-11,
+          "native_H_norm_upper": 20.5,
+          "eigenvalue_abs_upper": 15.479686538520088,
+          "integer_limb_products_exact": true
+        },
+        "eigen_residual_F": 2.4766554594501947e-12,
+        "orthogonality_residual_F": 4.0328284444746583e-13,
+        "minimum_noncluster_gap_diagnostic": 1.0002402461850579e-08,
+        "native_head_to_other_port_HS": [
+          0.0,
+          0.4097845158895053,
+          0.6670810277790243,
+          0.920955631641992,
+          1.153490985756174,
+          1.0944630227777477
+        ],
+        "elapsed_seconds": 24.56615516600141
+      },
+      {
+        "spectral_certificate": {
+          "dyadic_grid_bits": 52,
+          "orthogonality_F_upper": 5.245289264447147e-13,
+          "spectral_residual_F_upper": 3.321000213829892e-12,
+          "unitary_generator_error_upper": 2.297761564614142e-11,
+          "native_H_norm_upper": 21.5,
+          "eigenvalue_abs_upper": 15.974797749563828,
+          "integer_limb_products_exact": true
+        },
+        "eigen_residual_F": 2.4871913676356486e-12,
+        "orthogonality_residual_F": 4.0660077869238976e-13,
+        "minimum_noncluster_gap_diagnostic": 1.0044109544082858e-08,
+        "native_head_to_other_port_HS": [
+          0.0,
+          0.44696071708819274,
+          0.7161978306272818,
+          0.9812262033945076,
+          1.1266196894757914,
+          1.1986377816931435
+        ],
+        "elapsed_seconds": 26.254097832999832
+      }
+    ]
+  },
+  "sha256": {
+    "code/matched_einstein_limit/native_overlap_stress/measure.py": "1cc91e5fca0874b70bb3ddec0ad75a589b6cd823eff44adeb44d8d5cef90e4d6",
+    "code/matched_einstein_limit/native_overlap_stress/spectral_certificate.py": "0f715f199f1b84d9f620cf4a7f7c59084504d8acc8aa704fe0ea097bbbc8eeb9",
+    "code/matched_einstein_limit/native_overlap_stress/DESIGN.md": "b38f06b3aad9b0a58a6a27369b5308802861003ca5a84f112a6f868e5c3e4a88",
+    "code/matched_einstein_limit/source_implication/directional_stress/bridge.py": "01cc15d82b11c688420507daf96c20809d980d2d90acadca2020eac6262e7d84",
+    "code/matched_einstein_limit/source_implication/full_algebra/native_precision.py": "bc997254cfc089bcb117dbff66727d3e65567b1674091d30c6889d6457343222",
+    "model/experiments/interval_echo_einstein_station/collar_pairing/ranging/measure.py": "421e1b300f506a5832d20ccf8534751c931e51e239a5e023fcc32d0c71468e9a",
+    "model/experiments/interval_echo_einstein_station/mobile_collar_source/measure.py": "3488b14e40a039d20ec327df129336b894a3a02884e4412b7ee6855a36caaec0",
+    "model/candidate_laws/interval_echo/openwave/photon_identity/native_emission/measure.py": "52175e525939bbfd650f403a10863a539be68cc9337533d30c25b9ef24500ed6",
+    "model/candidate_laws/contrast_memory_spherical_v1/law.py": "218a99ebc1e921065a818b77f00608818fdacf80782406466787b2891b1d017f",
+    "code/matched_einstein_limit/source_implication/full_algebra/station.py": "66033a9a045432b30f1fb67a841a6e35a75313a6e6e04739970936771d167383",
+    "code/matched_einstein_limit/source_implication/full_algebra/results.json": "32c4d4d1be19ff2496959192e7987fe4d13d82289ad6912f7f6a9974cb7ebd8e",
+    "code/matched_einstein_limit/source_implication/signed_transfers.json": "c9fb047ddf4a91963621897872c9f39848934e25eeaa1731ad857be924ae4b2a",
+    "code/matched_einstein_limit/source_implication/shared_radar/measure.py": "6d736d6df75a1dafb11cb9c5ac60809f119b5f6ab07c918130a5adc1fe44119e"
+  },
+  "result": {
+    "source_entropy_slopes": {
+      "ordinary": 0.4094533936613617,
+      "pairing": 0.23110619849339767
+    },
+    "source_modular_oscillation": 2.5720043523548854,
+    "tracers": {
+      "-1": [
+        {
+          "window": 0,
+          "ordinary_modular_slope": 0.40945339366131167,
+          "pairing_modular_slope": 0.2311061984933823,
+          "ordinary_gain": 1.0000000000001221,
+          "predicted_pairing_entropy": 0.23110619849341052,
+          "pairing_entropy_residual": 1.2850831510036187e-14,
+          "remote_orbital_effect_HS_changes": [
+            1.547623029657252e-14,
+            1.3002670933313814e-14
+          ],
+          "remote_reference_reading_deltas": [
+            1.0847047865529307e-15,
+            1.7339778188594992e-15
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 7.941481275213943e-12,
+              "kernel_evaluation": 2.5670566554244693e-11,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.5948294149842905e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 7.924515651327485e-12,
+              "kernel_evaluation": 2.5811207776706612e-11,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.5948295386598892e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.000579902900621949,
+            "pairing": 0.00017230066982262685
+          },
+          "common_gain_cross_residual": 5.2735593669694936e-15,
+          "common_gain_cross_error_bound": 0.00020456824884703353,
+          "common_gain_cross_separation_lower": -0.00020456824884175997,
+          "exact_conservation_rate_operator_bound": null
+        },
+        {
+          "window": 16,
+          "ordinary_modular_slope": -2.9977668310616075,
+          "pairing_modular_slope": -0.7876665541720271,
+          "ordinary_gain": -0.13658613786061566,
+          "predicted_pairing_entropy": 0.10758433255633659,
+          "pairing_entropy_residual": -0.12352186593706108,
+          "remote_orbital_effect_HS_changes": [
+            0.06626325873227373,
+            0.06626325873227529
+          ],
+          "remote_reference_reading_deltas": [
+            -0.006028970805114385,
+            -0.006028970805114216
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 1.3510401371889726e-09,
+              "kernel_evaluation": 7.229734456854483e-11,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.5962191404182187e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 1.402839746310988e-09,
+              "kernel_evaluation": 7.454760412793553e-11,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.5962731902869e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0005804278330650078,
+            "pairing": 0.00017245663767768272
+          },
+          "common_gain_cross_residual": 0.3702897526169603,
+          "common_gain_cross_error_bound": 0.00020475342555596943,
+          "common_gain_cross_separation_lower": 0.3700849991914043,
+          "exact_conservation_rate_operator_bound": 0.16075027202218034
+        },
+        {
+          "window": 256,
+          "ordinary_modular_slope": -1.6649536621785614,
+          "pairing_modular_slope": -0.4268629173348387,
+          "ordinary_gain": -0.24592479836682024,
+          "predicted_pairing_entropy": 0.10497617687584287,
+          "pairing_entropy_residual": -0.1261300216175548,
+          "remote_orbital_effect_HS_changes": [
+            0.2754226216101588,
+            0.27542262160996195
+          ],
+          "remote_reference_reading_deltas": [
+            -0.04133115862872273,
+            -0.0413311586287265
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 2.1497519975895352e-08,
+              "kernel_evaluation": 8.183257927973471e-10,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.617111648705154e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 2.23265682062059e-08,
+              "kernel_evaluation": 8.543299457475984e-10,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.6179767010884147e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0005883195409638056,
+            "pairing": 0.00017480142083974143
+          },
+          "common_gain_cross_residual": 0.210000641402809,
+          "common_gain_cross_error_bound": 0.00020753732759118586,
+          "common_gain_cross_separation_lower": 0.2097931040752178,
+          "exact_conservation_rate_operator_bound": 0.010046892001386271
+        },
+        {
+          "window": 4096,
+          "ordinary_modular_slope": 3.1535137936368103,
+          "pairing_modular_slope": 0.9841361311507404,
+          "ordinary_gain": 0.1298403686984216,
+          "predicted_pairing_entropy": 0.12778059811805034,
+          "pairing_entropy_residual": -0.10332560037534733,
+          "remote_orbital_effect_HS_changes": [
+            0.4180340353697632,
+            0.4180339984916717
+          ],
+          "remote_reference_reading_deltas": [
+            -0.06318528850579289,
+            -0.06318527935193755
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 3.4384119739519745e-07,
+              "kernel_evaluation": 1.2754780964458184e-08,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.951391781296117e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 3.5710622356452444e-07,
+              "kernel_evaluation": 1.3330847411662206e-08,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.965232873912648e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0007145868673445684,
+            "pairing": 0.00021231795143268088
+          },
+          "common_gain_cross_residual": -0.32583870601946263,
+          "common_gain_cross_error_bound": 0.0002520797601546484,
+          "common_gain_cross_separation_lower": 0.325586626259308,
+          "exact_conservation_rate_operator_bound": 0.000627930750086642
+        },
+        {
+          "window": 65536,
+          "ordinary_modular_slope": 3.2807224392647782,
+          "pairing_modular_slope": 1.0191177381730476,
+          "ordinary_gain": 0.12480586250177314,
+          "predicted_pairing_entropy": 0.12719186830354343,
+          "pairing_entropy_residual": -0.10391433018985424,
+          "remote_orbital_effect_HS_changes": [
+            0.43668146747508074,
+            0.4366675855099153
+          ],
+          "remote_reference_reading_deltas": [
+            -0.06618228477958221,
+            -0.06618055501549124
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 5.501340036104031e-06,
+              "kernel_evaluation": 2.0373806371103157e-07,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 7.299873902751524e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 5.713580709297621e-06,
+              "kernel_evaluation": 2.129551268662959e-07,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 7.521331639100378e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0027348640894367736,
+            "pairing": 0.000812582440919712
+          },
+          "common_gain_cross_residual": -0.34091407481502417,
+          "common_gain_cross_error_bound": 0.0009647586811700493,
+          "common_gain_cross_separation_lower": 0.3399493161338541,
+          "exact_conservation_rate_operator_bound": 3.924567188041512e-05
+        },
+        {
+          "window": 1048576,
+          "ordinary_modular_slope": 3.3294335634200483,
+          "pairing_modular_slope": 1.033574554239896,
+          "ordinary_gain": 0.1229798960880194,
+          "predicted_pairing_entropy": 0.1271088912796434,
+          "pairing_entropy_residual": -0.10399730721375428,
+          "remote_orbital_effect_HS_changes": [
+            0.4389083008331248,
+            0.43878060676139685
+          ],
+          "remote_reference_reading_deltas": [
+            -0.06620208999875248,
+            -0.06618471377850153
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 8.802132145544537e-05,
+              "kernel_evaluation": 3.2594705876562058e-06,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 9.287558784603804e-05,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 9.141717248102718e-05,
+              "kernel_evaluation": 3.4069435981404346e-06,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 9.641891188210407e-05,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.03505929964291206,
+            "pairing": 0.010416814272712212
+          },
+          "common_gain_cross_residual": -0.3462521251427795,
+          "common_gain_cross_error_bound": 0.012367621417416465,
+          "common_gain_cross_separation_lower": 0.333884503725363,
+          "exact_conservation_rate_operator_bound": 2.452854492525945e-06
+        }
+      ],
+      "1": [
+        {
+          "window": 0,
+          "ordinary_modular_slope": 0.40945339366144407,
+          "pairing_modular_slope": 0.23110619849342182,
+          "ordinary_gain": 0.9999999999997988,
+          "predicted_pairing_entropy": 0.23110619849337533,
+          "pairing_entropy_residual": -2.2343238370581275e-14,
+          "remote_orbital_effect_HS_changes": [
+            2.181829404331239e-14,
+            2.005762831019044e-14
+          ],
+          "remote_reference_reading_deltas": [
+            5.622442049169072e-15,
+            3.784405520623374e-15
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 7.944429449549027e-12,
+              "kernel_evaluation": 2.5664117456786638e-11,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.5948294114833674e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 7.984024757084987e-12,
+              "kernel_evaluation": 2.576333370024054e-11,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.5948295502949185e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0005799029048526125,
+            "pairing": 0.00017230067107964104
+          },
+          "common_gain_cross_residual": -9.145462165349727e-15,
+          "common_gain_cross_error_bound": 0.0002045682503394548,
+          "common_gain_cross_separation_lower": -0.00020456825033030935,
+          "exact_conservation_rate_operator_bound": null
+        },
+        {
+          "window": 16,
+          "ordinary_modular_slope": 1.2574552636069374,
+          "pairing_modular_slope": 0.4778948118368679,
+          "ordinary_gain": 0.3256206447351999,
+          "predicted_pairing_entropy": 0.15561241674592796,
+          "pairing_entropy_residual": -0.07549378174746971,
+          "remote_orbital_effect_HS_changes": [
+            0.041532137086475934,
+            0.04153213708646933
+          ],
+          "remote_reference_reading_deltas": [
+            -0.005790237297319697,
+            -0.005790237297321241
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 1.3530961217246043e-09,
+              "kernel_evaluation": 7.219415900921594e-11,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.596221093217195e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 1.4069829583025832e-09,
+              "kernel_evaluation": 7.378161890447839e-11,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.5962765675136682e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0005804290610731124,
+            "pairing": 0.0001724570025432813
+          },
+          "common_gain_cross_residual": -0.09493005322794912,
+          "common_gain_cross_error_bound": 0.00020475385875171179,
+          "common_gain_cross_separation_lower": 0.09472529936919741,
+          "exact_conservation_rate_operator_bound": 0.16075027202218034
+        },
+        {
+          "window": 256,
+          "ordinary_modular_slope": 8.343704569284489,
+          "pairing_modular_slope": 2.5745549183298224,
+          "ordinary_gain": 0.04907333310537794,
+          "predicted_pairing_entropy": 0.12634199110528846,
+          "pairing_entropy_residual": -0.10476420738810921,
+          "remote_orbital_effect_HS_changes": [
+            0.1333941980577376,
+            0.13339419908475417
+          ],
+          "remote_reference_reading_deltas": [
+            -0.014624793753089631,
+            -0.01462479372118626
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 2.1530371505850433e-08,
+              "kernel_evaluation": 8.166748238480846e-10,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.6171428492661596e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 2.2391966961485057e-08,
+              "kernel_evaluation": 8.420741821722841e-10,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.6180298440801186e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0005883388645180098,
+            "pairing": 0.00017480716225150048
+          },
+          "common_gain_cross_residual": -0.8741215958816344,
+          "common_gain_cross_error_bound": 0.00020754414422486853,
+          "common_gain_cross_separation_lower": 0.8739140517374095,
+          "exact_conservation_rate_operator_bound": 0.010046892001386271
+        },
+        {
+          "window": 4096,
+          "ordinary_modular_slope": 4.709164486498454,
+          "pairing_modular_slope": 1.4758783232780226,
+          "ordinary_gain": 0.08694820383431007,
+          "predicted_pairing_entropy": 0.12832496928701728,
+          "pairing_entropy_residual": -0.10278122920638039,
+          "remote_orbital_effect_HS_changes": [
+            0.2133340518266162,
+            0.2133349761972952
+          ],
+          "remote_reference_reading_deltas": [
+            -0.03373256642348714,
+            -0.033731904380963934
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 3.443667776518637e-07,
+              "kernel_evaluation": 1.2728365461269985e-08,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.951890946049595e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 3.5815171101240467e-07,
+              "kernel_evaluation": 1.3134755194457173e-08,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 1.966082269143323e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0007148957196363669,
+            "pairing": 0.0002124097175830072
+          },
+          "common_gain_cross_residual": -0.4840137144573443,
+          "common_gain_cross_error_bound": 0.0002521887117953763,
+          "common_gain_cross_separation_lower": 0.4837615257455489,
+          "exact_conservation_rate_operator_bound": 0.000627930750086642
+        },
+        {
+          "window": 65536,
+          "ordinary_modular_slope": 0.8531862269508812,
+          "pairing_modular_slope": 0.308661905358293,
+          "ordinary_gain": 0.47991092768183463,
+          "predicted_pairing_entropy": 0.14813022134054105,
+          "pairing_entropy_residual": -0.08297597715285662,
+          "remote_orbital_effect_HS_changes": [
+            0.3396388633514302,
+            0.3395719386348893
+          ],
+          "remote_reference_reading_deltas": [
+            -0.05630562421729214,
+            -0.05629717343699259
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 5.509749275988076e-06,
+              "kernel_evaluation": 2.033154156600204e-07,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 7.307860494584558e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 5.730307615827118e-06,
+              "kernel_evaluation": 2.098176513910154e-07,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 7.5349210701545946e-06,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.0027398054015300797,
+            "pairing": 0.0008140506028871142
+          },
+          "common_gain_cross_residual": -0.07079396087460826,
+          "common_gain_cross_error_bound": 0.0009665017929235001,
+          "common_gain_cross_separation_lower": 0.06982745908168476,
+          "exact_conservation_rate_operator_bound": 3.924567188041512e-05
+        },
+        {
+          "window": 1048576,
+          "ordinary_modular_slope": -0.184377676402797,
+          "pairing_modular_slope": -0.0016542811066081187,
+          "ordinary_gain": -2.2207319326817934,
+          "predicted_pairing_entropy": 0.0036737148790768233,
+          "pairing_entropy_residual": -0.22743248361432084,
+          "remote_orbital_effect_HS_changes": [
+            0.3697720988853267,
+            0.3697965199972258
+          ],
+          "remote_reference_reading_deltas": [
+            -0.056905598685993763,
+            -0.05691033641316895
+          ],
+          "finite_window_error_budgets": [
+            {
+              "polar_and_evolution": 8.815586924936747e-05,
+              "kernel_evaluation": 3.252708218840027e-06,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 9.300337327114395e-05,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            },
+            {
+              "polar_and_evolution": 9.168480209286252e-05,
+              "kernel_evaluation": 3.356743990535947e-06,
+              "matrix_arithmetic": 1.5947958029364612e-06,
+              "operator_norm_error_upper": 9.663634188633493e-05,
+              "numerical_assumptions": "IEEE binary64 basic arithmetic; absolute complex sinc/exp error<=1e-13 after argument construction"
+            }
+          ],
+          "source_slope_error_bounds": {
+            "ordinary": 0.03513836031182948,
+            "pairing": 0.010440304767752826
+          },
+          "common_gain_cross_residual": 0.04193347286732568,
+          "common_gain_cross_error_bound": 0.01239551109097348,
+          "common_gain_cross_separation_lower": 0.029537961776352203,
+          "exact_conservation_rate_operator_bound": 2.452854492525945e-06
+        }
+      ]
+    },
+    "changed_law_spectator_control": {
+      "ordinary_slope": 0.4094533936613617,
+      "pairing_slope": 0.23110619849339767,
+      "held_entropy_residual": 0,
+      "all_windows": "K commutes with H_blank tensor I_heads exactly"
+    },
+    "complete_product_Pauli_instrument": {
+      "outcomes": [
+        -1,
+        0,
+        1
+      ],
+      "cost_multiplier": 6.272765468157433,
+      "source_step": 1e-07,
+      "probabilities": {
+        "-1": {
+          "0": {
+            "reference": [
+              0.0713760510794468,
+              0.5738433495683404,
+              0.35478059935221284
+            ],
+            "ordinary": [
+              0.07137605150787524,
+              0.5738433421840053,
+              0.3547806063081194
+            ],
+            "pairing": [
+              0.07137604923730717,
+              0.5738433495683404,
+              0.3547806011943525
+            ]
+          },
+          "16": {
+            "reference": [
+              0.07089548386904168,
+              0.5738433495683404,
+              0.35526116656261797
+            ],
+            "ordinary": [
+              0.07089551145630651,
+              0.5738433421840053,
+              0.35526114635968814
+            ],
+            "pairing": [
+              0.07089549014750499,
+              0.5738433495683404,
+              0.35526116028415466
+            ]
+          },
+          "256": {
+            "reference": [
+              0.06808155849570971,
+              0.5738433495683404,
+              0.35807509193595
+            ],
+            "ordinary": [
+              0.06808157545916615,
+              0.5738433421840053,
+              0.3580750823568285
+            ],
+            "pairing": [
+              0.06808156189821948,
+              0.5738433495683404,
+              0.35807508853344017
+            ]
+          },
+          "4096": {
+            "reference": [
+              0.06633957302676283,
+              0.5738433495683404,
+              0.3598170774048969
+            ],
+            "ordinary": [
+              0.06633955158237922,
+              0.5738433421840053,
+              0.3598171062336154
+            ],
+            "pairing": [
+              0.06633956518224723,
+              0.5738433495683404,
+              0.35981708524941247
+            ]
+          },
+          "65536": {
+            "reference": [
+              0.06610064099567048,
+              0.5738433495683404,
+              0.3600560094359892
+            ],
+            "ordinary": [
+              0.06610061853731111,
+              0.5738433421840053,
+              0.36005603927868357
+            ],
+            "pairing": [
+              0.06610063287231768,
+              0.5738433495683404,
+              0.360056017559342
+            ]
+          },
+          "1048576": {
+            "reference": [
+              0.0660975965729346,
+              0.5738433495683404,
+              0.36005905385872505
+            ],
+            "ordinary": [
+              0.06609757372630051,
+              0.5738433421840053,
+              0.3600590840896941
+            ],
+            "pairing": [
+              0.06609758833434703,
+              0.5738433495683404,
+              0.36005906209731264
+            ]
+          }
+        },
+        "1": {
+          "0": {
+            "reference": [
+              0.07137605107944692,
+              0.5738433495683404,
+              0.35478059935221273
+            ],
+            "ordinary": [
+              0.07137605150787535,
+              0.5738433421840053,
+              0.3547806063081193
+            ],
+            "pairing": [
+              0.07137604923730725,
+              0.5738433495683404,
+              0.3547806011943524
+            ]
+          },
+          "16": {
+            "reference": [
+              0.07091451323567466,
+              0.5738433495683404,
+              0.355242137195985
+            ],
+            "ordinary": [
+              0.07091450690470902,
+              0.5738433421840053,
+              0.35524215091128564
+            ],
+            "pairing": [
+              0.07091450942639138,
+              0.5738433495683404,
+              0.3552421410052683
+            ]
+          },
+          "256": {
+            "reference": [
+              0.07021031374729692,
+              0.5738433495683404,
+              0.35594633668436276
+            ],
+            "ordinary": [
+              0.0702102509320793,
+              0.5738433421840053,
+              0.3559464068839153
+            ],
+            "pairing": [
+              0.07021029322560726,
+              0.5738433495683404,
+              0.3559463572060524
+            ]
+          },
+          "4096": {
+            "reference": [
+              0.06868719973117232,
+              0.5738433495683404,
+              0.35746945070048736
+            ],
+            "ordinary": [
+              0.06868716588675,
+              0.5738433421840053,
+              0.35746949192924465
+            ],
+            "pairing": [
+              0.06868718796699641,
+              0.5738433495683404,
+              0.35746946246466327
+            ]
+          },
+          "65536": {
+            "reference": [
+              0.06688755066344107,
+              0.5738433495683404,
+              0.35926909976821864
+            ],
+            "ordinary": [
+              0.06688754755489018,
+              0.5738433421840053,
+              0.3592691102611045
+            ],
+            "pairing": [
+              0.0668875482031075,
+              0.5738433495683404,
+              0.3592691022285522
+            ]
+          },
+          "1048576": {
+            "reference": [
+              0.06683561755061462,
+              0.5738433495683404,
+              0.35932103288104505
+            ],
+            "ordinary": [
+              0.06683562271245025,
+              0.5738433421840053,
+              0.3593210351035444
+            ],
+            "pairing": [
+              0.06683561756380083,
+              0.5738433495683404,
+              0.3593210328678589
+            ]
+          }
+        }
+      }
+    },
+    "spectral_limit_scope": "No infinite-time convergence or exact smallest-gap certificate is inferred from clustered floating eigenvalues; all reported readings are finite-window values.",
+    "blank_identity_contrast": {
+      "ordinary": 1.709743457922741e-14,
+      "pairing": 5.405398351143731e-15
+    }
+  },
+  "effects_sha256": "6f98b01fb52b3e67f7ff215a34170da3fa5790f71d0f52cd20e063d3ae9a41be"
+}
