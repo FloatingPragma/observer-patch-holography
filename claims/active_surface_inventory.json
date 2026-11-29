@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 2029,
+  "surface_count": 3094,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -1032,6 +1032,11 @@
     },
     {
       "path": "model/candidate_laws/interval_echo/SPEC.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/AGENTS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -4431,6 +4436,916 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/ASTRONOMICAL_BUDGET.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/EINSTEIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/GRAVITY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/GRAVITY_CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/ROWS_04_09_30.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/SUBMISSIONS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/review_09_30_local/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/review_09_30_local/ROW30_LIMIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_01/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_02/PROVENANCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_02/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_03/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/rehearsal_01/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_04/rehearsal_02/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_05/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_06/PROVENANCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_06/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_07/PROVENANCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_07/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_08/PROVENANCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_08/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/PROVENANCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/ROADMAP_ENTRY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/clock_resolution/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/confirmation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/development_headline/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/full_band/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/local_research/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/local_research/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/parent_preparation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/release/GATES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/reservoir_read/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/bare_neutral_bound/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/bare_neutral_bound/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_open_tag/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/interface_tag/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/link_aperture/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/decay_balance_alternative/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/LARGER_TRANSITION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/extended_decay/WING_CAPTURE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_decay/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_decay/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/WAVE_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/FAR_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/openwave/interval_echo/preparation/row_09/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/openwave/interval_echo/preparation/row_09/science_gate/INTERFACE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/snapshot/openwave/interval_echo/preparation/row_09/science_gate/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/source_refs/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/source_refs/docs/OPENWAVE_SUBMISSION_GUIDELINES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_10/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_11/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_12/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_13/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_14/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_15/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_16/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_17/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_18/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/PARTICLE_ROUTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/confirmed_visits/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/disk_gravity/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/disk_gravity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/extended_sources/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/common_geometry/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/common_geometry/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/common_geometry/clock_and_range/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/common_geometry/clock_and_range/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/exterior_field/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/ordinary_passage/common_geometry/clock_and_range/loaded_endpoint/exterior_field/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/regional_reference/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_20/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_21/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_22/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_23/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_24/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_25/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_26/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_26/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_26/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_26/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_26/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_26/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_27/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_27/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_27/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_27/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_27/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_27/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_28/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_28/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_28/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_28/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_28/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_28/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_29/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/PRISM_READOUT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/ROADMAP_ENTRY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/confirmation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/development_headline/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/independent_read/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/local_research/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/release/GATES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_preparation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/docs/OPENWAVE_SUBMISSION_GUIDELINES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_20_electric/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/energy_audit.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_30_collective/electric_guide/PASSIVE_NETWORK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PRISM_READOUT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/REFINEMENT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_30_native_wall/length_bound.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_30_native_wall/mobile_control.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/source_refs/model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_31/CRITERION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/interval_echo_partition_repair/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -4696,6 +5611,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/AGENTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/GRAVITY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -4711,6 +5636,1441 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/AGENTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/ELECTRON_ROWS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/PARTICLE_THEOREM_CHAIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/GATES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/READOUTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/RECOVER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/reviews/charge_stability.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/reviews/energy_clock.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/reviews/field.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_closure/reviews/filing.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/COVER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/RECOVER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/reviews/charge_energy.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/reviews/filing.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/reviews/spin_loop.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_followup/reviews/stability_field.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/GATES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/READOUTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/RECOVER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/reviews/charge_field.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/reviews/filing.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/reviews/rest.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/reviews/singleton.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_observations/reviews/sphere.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_review/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/COVER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/reviews/angular.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/reviews/delivery.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/reviews/energy.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_submission/reviews/stability.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/GATES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/READOUTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/RECOVER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/reviews/exchange.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/reviews/filing.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/reviews/flux.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/reviews/free_clock.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/reviews/receiver.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/reviews/recoil.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/electron_transport/reviews/stability.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/FOUR_ROW_REPORT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/PREMISE_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/PREMISE_RESULTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/REPLAY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/expansion_history/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/expansion_history/LONG_ROUTES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/expansion_history/NATIVE_EMISSION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/expansion_history/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/ACQUISITION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/COLLAR_TIMING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/DEEP_CUT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/INDEPENDENT_PROBE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/LOCAL_RULER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/LONG_SIGNAL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/extended_design.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/CAP_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/SPECTRAL_CAP.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/RADIAL_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/full_credit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/full_credit/DILATION_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/full_credit/FORMATION_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/full_credit/NATIVE_CLOCK_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/full_credit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/GATED_WORK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/PRECISION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/PRECISION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/boundary_transmission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/boundary_transmission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/CLOCK_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/FULL_CLOCK_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/HOMOGENEOUS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/MATCHED_MATERIAL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/POLARIZATION_REPEAT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/full_credit/TWO_TAG_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/ADAPTIVE_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/PAIRED_CONTROL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/STATIONARY_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/CLOCK_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/DERIVATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/EQUILIBRIUM_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/refined_geometry/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/refined_geometry/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/JOINT_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/regional_capacity/TIME_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/FOCAL_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/FOCAL_PLANE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/arrival_records/ACTIVE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/arrival_records/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/arrival_records/HERALD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/arrival_records/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/DIRECT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/FRINGE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/full_credit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/full_credit/HELICITY_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/full_credit/JOINT_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/full_credit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/live_ruler/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/live_ruler/EXTERIOR_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/live_ruler/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/AFTER_ARRIVAL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/CONFIRM.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/JUNCTIONS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/REFINEMENT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/CLOCK_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/full_credit/ACCESSIBLE_PIXEL_TEST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/full_credit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/full_credit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/intrinsic/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/intrinsic/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/COMPARATOR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/repair_stopping/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/repair_stopping/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/READOUT_BOUND.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spatial_stationarity/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spatial_stationarity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spectral_duration/COMPOSITION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spectral_duration/DENSITY_SAMPLE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spectral_duration/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spectral_duration/FOLLOWUP.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spectral_duration/GEOMETRY_CHECK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spectral_duration/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/spectral_duration/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_atlas/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/antimatter/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/antimatter/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/SPATIAL_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/POINT_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/colour/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/CellCharge.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/HOLDOUT_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_identity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/UNPOLARIZED.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/UNPOLARIZED_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/rebooking/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/rebooking/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_roles/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_spin/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/LIVE_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/MIXING_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/neutrino/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/w_resonance/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/w_resonance/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/w_resonance/STOPPING_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/z_resonance/SECTOR_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/OUTGOING_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/PATCH_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/PR_BODY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/row_04/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/row_04/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/row_04/HISTORY_DESIGN_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/row_04/INDEPENDENT_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/row_04/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release/row_04/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release_supplement/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/release_supplement/SCIENCE_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/charge_closure/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/charge_closure/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/conserved_transport/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/record_charge/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/record_charge/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/relational_charge/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/relational_charge/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/retained_winding/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/retained_winding/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/MATERIAL_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_01/submission/TASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_02/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -4722,6 +7082,171 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/balanced_work/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/balanced_work/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_recoil/STRUCTURE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/common_receiver/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/PAIR_WORK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/native_flight/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/rest_clock_closure/BARE_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/rest_clock_closure/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/rest_clock_closure/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/rest_reference/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/TASK.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -4746,12 +7271,162 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/CALIBRATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_handoff/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/clock_standard/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/gap_balance/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/gap_balance/OPTICAL_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/gap_balance/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/submission/TASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/travelling_hand/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/travelling_hand/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/REST_WORK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/weighed_return/passive_reference/TIME_BALANCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/within_word/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/within_word/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -4766,12 +7441,2282 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/archival_histories/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/endpoint_witness/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/local_pilots/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/local_pilots/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/mobile_witness/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/mobile_witness/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/orbital_line/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/orbital_line/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/ENVIRONMENT_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/PURITY_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/CONTACT_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/LONG_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/sphere_coincidence/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/submission/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/two_readings/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/two_readings/INDEPENDENT_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/two_readings/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/face_current/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/face_current/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/retained_dipole/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/retained_dipole/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/stationary_current/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/stationary_current/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/stationary_current/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_05/submission/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/boundary_doublet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/boundary_doublet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/charged_singleton/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/coherent_ring/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/coherent_ring/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/METHOD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/dark_shell/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/exterior_absorption/RETAINED_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/field_readout_closure/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/field_readout_closure/METHOD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/field_readout_closure/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/submission/TASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/transverse_doublet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_06/transverse_doublet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/METHOD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/ROUTE_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/coherent_face/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/coherent_face/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/composite_exchange/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/composite_exchange/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/native_loop/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/native_loop/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/submission/TASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/dual_contact/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/dual_contact/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/closed_impulse/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/closed_impulse/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/closed_impulse/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/closed_impulse/TWIST_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/pilots/unwired_donor/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/terminal_energy/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/frequency_cone/ARRIVAL_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/frequency_cone/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/frequency_cone/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/frequency_cone/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/full_sign_shell/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/packet_charge/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/packet_charge/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/physical_decay/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/physical_decay/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/physical_decay/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/physical_decay/SUBMISSION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/portability/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_12/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_12/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_16/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/complete_release/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/complete_release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/review/REVIEW_CROSS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PARTITION_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESOURCE_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_19/submission/TASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/FAR_FIELD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/clock_return_field/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/clock_return_field/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/clock_return_field/SPHERICAL_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/far_field_audit/METHOD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/far_field_audit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/ranged_field/BOUNDARY_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/ranged_field/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/ranged_field/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/TRAJECTORIES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/return_leg_field/UNIFORM_REFERENCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/return_rod/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/return_rod/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/three_guides/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/three_guides/INDEPENDENT_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/three_guides/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_21/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_21/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_21/material_front/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_21/material_front/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_21/radar_frames/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_21/radar_frames/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/anchored_colour/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/anchored_colour/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/anchored_colour/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/POSTING_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/TEMPORAL_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/portability/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/REALIZATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/STORAGE_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/free_interior/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/free_interior/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/gauss_link/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/gauss_link/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/mobile_colour/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_separation/WALL_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/COUNT_ADDENDUM.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/native_twist/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/COLOUR_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/review/REVIEW_CROSS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_23/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_23/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_24/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_25/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_25/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_26/submission/TASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_27/submission/TASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_28/submission/TASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_29/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_29/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_29/maxwell_modes/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/portability/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/phase_shell/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/EXTENSION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/record_boundary/CROSS_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/record_boundary/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/record_boundary/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/retained_cycle/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/retained_cycle/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/sector_fringe/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_30/sector_fringe/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/FIXED_CALENDAR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/bulk_dispersion/SOURCES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/review/REVIEW_CROSS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/CHOICES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/FAR_COLLECTOR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/REFINEMENT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/material_reference/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/material_reference/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/SOURCES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/stock_transport/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/stock_transport/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/COVER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/UPSTREAM.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/CLAIMS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/OW-19/FILING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/OW-26/FILING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/OW-27/FILING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/OW-28/FILING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/SOURCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/review/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/review/SCOPE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/observer_records/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/observer_records/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/observer_records/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/observer_records/SOURCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/observer_records/review/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/physical_observables/CLAIMS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/physical_observables/FILING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/physical_observables/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/physical_observables/SOURCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/physical_observables/review/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/premise_tests/CELLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/premise_tests/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/premise_tests/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/premise_tests/SOURCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/premise_tests/review/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/review/CHOICES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/review/PRECEDENTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/review/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/ALTERNATE_ROUTES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/DECISIONS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/PATCH_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/tasks/m10_6_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/tasks/m10_7_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30/tasks/m10_8_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/PATCH_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/platform/findings/m10_6_8_observer_followup.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/platform/tasks/m10_6_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/platform/tasks/m10_7_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_followup/platform/tasks/m10_8_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/OUTGOING_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/PATCH_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/SCIENCE_REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/THEOREMS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/VERIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/platform/findings/m10_6_8_measured_sources.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/platform/tasks/m10_6_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/platform/tasks/m10_7_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/rows_09_22_30_measured_sources/platform/tasks/m10_8_task_details.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/submission_preparation/upstream_preview/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -7902,6 +12847,386 @@
     },
     {
       "path": "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/assignments/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/assignments/angular/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/assignments/bosons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/assignments/colour_matter/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/assignments/gravity_mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/assignments/leptons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/charged_leptons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/charged_leptons/mass/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/charged_leptons/mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/electron_prediction/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/electron_prediction/cyclic_service/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/electron_prediction/cyclic_service/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/electron_prediction/encoding/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/electron_prediction/identity/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/electron_prediction/identity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/electron_prediction/standard/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/COINCIDENCE_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/charged_leptons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/gauge_bosons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/DEPTH_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/neutrinos/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/nucleons/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/nucleons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/quarks/SPECIMEN_CONTROL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/scalar_boson/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/scalar_boson/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/shared_frames/BEACON_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/shared_frames/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/shared_frames/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_discriminators/shared_frames/SPHERE_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/PILOT_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/LOCAL_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/gauge_bosons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/momentum/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/momentum/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/neutrinos/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/neutrinos/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/nucleons/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/nucleons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/quarks/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/scalar_boson/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/scalar_boson/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/gauge_bosons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/gauge_bosons/mass/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/gauge_bosons/mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/neutrinos/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/neutrinos/mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/nucleons/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/nucleons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/nucleons/mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/particle_properties/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/particle_properties/bosons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/particle_properties/colour_matter/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/particle_properties/leptons/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/quarks/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/quarks/mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/repair_inertia/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/rest_mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/scalar_boson/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/scalar_boson/mass/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_family_measurements/sphere_effort/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

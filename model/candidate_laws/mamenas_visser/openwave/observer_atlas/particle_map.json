@@ -5,13 +5,14 @@
       "e"
     ],
     "candidate": "A terminal charged daughter on the controlled guide. A persistent one-mark sphere donor is a separate electron-like candidate.",
-    "measurement": "Both stations select the terminal daughter by its allowed transitions before weighing it. Free sphere donors carry a conserved mark and exchange cyclic angular momentum. Common-host ejecta are entangled after physical exchange, while matched independent ejecta give a different sign distribution.",
+    "measurement": "Both stations select the terminal daughter by its allowed transitions before weighing it. Free sphere donors carry a conserved mark and exchange cyclic angular momentum. Common-host ejecta are entangled after physical exchange, while matched independent ejecta give a different sign distribution. The separate three-coordinate central-source experiment resolves two transition lines, but their ratio misses the hydrogen comparison.",
     "premise": "A source match from the free donor to a primitive electric current, isolated rest energy and field-carried half-spin.",
     "sources": [
       "electron_transport/README.md",
       "row_01/gauge_flux/README.md",
       "observer_metrology/electron_roles/README.md",
-      "observer_metrology/electron_identity/README.md"
+      "observer_metrology/electron_identity/README.md",
+      "row_31/three_coordinate_orbitals/README.md"
     ]
   },
   {
@@ -38,12 +39,13 @@
       "nu-tau"
     ],
     "candidate": "Three anonymous neutral tags on a supplied travelling guide. The tags have no unique ordering as electron, muon and tau flavours.",
-    "measurement": "The flight guide resolves oscillations. The independent charged-side detector gives third-mode weights around 7.2%, 37.8% and 55.1%. Each exceeds the held electron-flavour comparison near 2.2% for the tested normal ordering. The charged decay detector reads inclusive product energy.",
+    "measurement": "The flight guide resolves oscillations. The independent charged-side detector gives third-mode weights around 7.2%, 37.8% and 55.1%. Each exceeds the held electron-flavour comparison near 2.2% for the tested normal ordering. The charged decay detector reads inclusive product energy. A separately prepared neutral emission gives a transport inertia below 1/19 of a fixed reference on the finest commissioned native guide, across both stations and all four tested signed windings.",
     "premise": "A flavour-resolving production and detection vertex on the same preparation, followed by independently calibrated propagation and individual product measurements.",
     "sources": [
       "observer_metrology/neutrino/README.md",
       "row_24/README.md",
-      "row_09/product_intertwiner/README.md"
+      "row_09/product_intertwiner/README.md",
+      "row_09/weak_inertia/README.md"
     ]
   },
   {
@@ -52,13 +54,14 @@
       "photon"
     ],
     "candidate": "Local circular tags and neutral emitted material provide separate candidate preparations.",
-    "measurement": "The matched-clock receiver certifies positive neutral energy export following opposite-source removal. A separate distant polarizer resolves one native transverse response. Public bookings transmit another observable while the source phase remains local on that instrument.",
+    "measurement": "The matched-clock receiver certifies positive neutral energy export following opposite-source removal. A separate distant polarizer resolves one native transverse response. Public bookings transmit another observable while the source phase remains local on that instrument. On two matched pentagons the native zero-winding return has nonzero second difference. Removing each local clock phase removes that curvature and leaves the return independent of winding.",
     "premise": "Same-source attachment of neutral emission to a massless propagating transverse pair with electric and magnetic readouts and independent limiting speed.",
     "sources": [
       "row_08/matched_clock_wire/README.md",
       "row_09/recoil_endpoint/README.md",
       "row_29/README.md",
-      "observer_metrology/field/README.md"
+      "observer_metrology/field/README.md",
+      "row_29/maxwell_modes/README.md"
     ]
   },
   {
