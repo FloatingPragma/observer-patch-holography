@@ -82,6 +82,7 @@ def phase(banks,family):
     values=[];size=None
     for axis in ('X','Y'):
         counts=valid_counts(banks[axis]['draws']);n=sum(counts);require(n>0,'Unresolved phase cohort')
+        require(n==2**30,'Standing/route-clock original-start denominator changed')
         if 'probability' in banks[axis]:bank(banks[axis],n)
         values.append((counts[0]-counts[1])/n)
         if size is None:size=n
@@ -302,10 +303,15 @@ def weak_inertia():
                 require(counts[destination]==admitted and pulse['terminal_port_ids']==geometry['A'],'Native direction/physical-port rod map failed');banks+=1
             controls=data['controls'];spatial(controls['position_read_spatial_fringe'],n);banks+=2
             for name in ('zero_coin','wire_parked'):
-                for stop in ('first','second'):motion(controls[name][stop]);banks+=1
-            require(controls['zero_coin']['first']['computed_correlation']==1 and controls['zero_coin']['second']['computed_correlation']==1,'Zero-coin light reference changed')
+                for stop in ('first','second'):
+                    observed=motion(controls[name][stop]);banks+=1
+                    if name=='zero_coin':
+                        raw=flat(controls[name][stop]['launch_terminal_rail_counts'])
+                        require(raw[1]==0 and raw[2]==0 and observed[0]<=1<=observed[1],'Zero-coin actual flight directions changed')
             if 'same_weak_source_eight_native_turns' in controls:
                 changed=controls['same_weak_source_eight_native_turns'];p=phase(changed['clock']['banks'],65536);elapsed=[-p[1],-p[0]];banks+=2
+                for a,b in zip(elapsed,changed['clock']['elapsed_hand_angle_interval_99']):near(a,b)
+                require(max(elapsed[0],8*tr[0])<=min(elapsed[1],8*tr[1]),'Heavy-controller clock lost its same-hand exposure attachment')
                 require(set(changed['panels'])=={'1','-1','2','-2'},'Incomplete heavy-control signed-winding census')
                 for winding,panel in changed['panels'].items():
                     q=spatial(data['cohorts']['weak']['panels'][winding]['spatial_phase'],n)

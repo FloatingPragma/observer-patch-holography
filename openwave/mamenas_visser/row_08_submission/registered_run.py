@@ -25,6 +25,15 @@ def main():
     if any(not registration.get(k) for k in ('public_source_commit','upstream_task_url','published_at')):raise SystemExit('Incomplete registration receipt')
     root=a.source_root.resolve();head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()
     if head!=registration['public_source_commit']:raise SystemExit('Checkout differs from the registered public source commit')
+    dirty=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],cwd=root,text=True)
+    if dirty:raise SystemExit('Execute from a clean public checkout; changed or untracked files are present.')
+    if a.output.resolve().is_relative_to(root):raise SystemExit('Held-out receipts must be written outside the frozen checkout.')
+    version_path=Path(__file__).with_name('SOURCE_VERSION.json')
+    if not version_path.is_file():raise SystemExit('Missing reviewed source dependency manifest')
+    source_version=json.loads(version_path.read_text())
+    for name,digest in source_version['files'].items():
+        path=root/name
+        if not path.is_file() or sha256(path.read_bytes()).hexdigest()!=digest:raise SystemExit('Registered source/dependency changed: '+name)
     if a.output.exists():raise SystemExit('Output must be a fresh directory')
     a.output.mkdir(parents=True)
     sys.path.insert(0,str(root));reports={}
@@ -32,6 +41,12 @@ def main():
         module=importlib.import_module('model.candidate_laws.mamenas_visser.openwave.row_08.'+name+'.__main__')
         source=Path(module.__file__).resolve()
         if not source.is_relative_to(root):raise RuntimeError('Producer imported outside frozen checkout')
+        for key,value in list(sys.modules.items()):
+            if key.startswith(('model.','code.','tools.')) and getattr(value,'__file__',None):
+                imported=Path(value.__file__).resolve()
+                if not imported.is_relative_to(root):raise RuntimeError('Project module imported outside frozen checkout: '+key)
+                relative=imported.relative_to(root).as_posix()
+                if relative not in source_version['files'] or sha256(imported.read_bytes()).hexdigest()!=source_version['files'][relative]:raise RuntimeError('Project module outside frozen source closure: '+key)
         module.SEEDS=tuple(seeds)
         data=plain(module.run());target=a.output/(name+'.json')
         target.write_text(json.dumps(data,indent=2,ensure_ascii=False,allow_nan=False)+'\n')

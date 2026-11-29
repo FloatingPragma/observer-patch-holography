@@ -1,0 +1,74 @@
+{
+  "checked_at_utc": "2026-11-29T13:14:50.844383+00:00",
+  "physics_source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "artifacts": {
+    "openwave/mamenas_visser/row_08_submission/simulator.html": {
+      "bytes": 893384,
+      "sha256": "c730923cc2ba9222fb535db221268e2d318950bd933da1aed686658f04d06df0"
+    },
+    "openwave/mamenas_visser/row_09_submission/simulator.html": {
+      "bytes": 3469578,
+      "sha256": "7f6fba99c31cd8c2d8bc2507696e45572afca94d49f1aa7f3c5846b91c4483ca"
+    }
+  },
+  "preview_source_sha256": {
+    "tools/openwave_previews/README.md": "9f457f8d72aeeac415b94ad874686bb4cb976f68af787d840f91ae1697baefa7",
+    "tools/openwave_previews/build.py": "b9293a4ce2c381ad9d6a85e3510df756b8cb4beb67d7e33352965e11668b886f",
+    "tools/openwave_previews/row8.js": "df16a8ea126cc7585091f8737e6652d2be4155953ffac0e9d2675d745cd9bd3a",
+    "tools/openwave_previews/row9.js": "24b21560e3cf658f31e8dfbce191595312a23b7ceaacbe7e0eb976526cad195c",
+    "tools/openwave_previews/test_browser.cjs": "e355809960ddab93e640a6233232c9745c22303d11e805558e6821d5b96b48fc",
+    "tools/openwave_previews/test_previews.cjs": "d844b2f1db912c467d96647a9024f5bc5f8268fbeab53d52faf690ecab0906eb"
+  },
+  "node_vm": {
+    "passed": true,
+    "normalized_sampler_laws": 2,
+    "browser_draws_per_law": 100000,
+    "exact_archived_direction_views": 112,
+    "original_starts_exact": "9223372036854775808",
+    "negative_count_corruption": "rejected",
+    "network_dependencies": 0
+  },
+  "fresh_local_browser": {
+    "passed": true,
+    "method": "Fresh isolated Chrome, local file URLs, real DOM clicks and desktop/mobile device metrics",
+    "public_url_verified": false,
+    "views": [
+      {
+        "row": "08",
+        "viewport": [
+          1440,
+          1180
+        ],
+        "width": 1440,
+        "scrollWidth": 1440,
+        "status": "10,000 fresh categorical draws added; 10,000 original starts retained. This is the finite-law sampler, not archived station data.",
+        "screenshot": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/openwave-preview-render/row08-cdp-1440.png"
+      },
+      {
+        "row": "09",
+        "viewport": [
+          1440,
+          1180
+        ],
+        "width": 1440,
+        "scrollWidth": 1440,
+        "status": "Exact integer conservation passed. Recounted 9,223,372,036,854,775,808 archived original starts; no fresh trials executed.",
+        "screenshot": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/openwave-preview-render/row09-cdp-1440.png"
+      },
+      {
+        "row": "09",
+        "viewport": [
+          430,
+          1000
+        ],
+        "width": 430,
+        "scrollWidth": 430,
+        "status": "Exact integer conservation passed. Recounted 9,223,372,036,854,775,808 archived original starts; no fresh trials executed.",
+        "screenshot": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/openwave-preview-render/row09-cdp-430.png"
+      }
+    ]
+  },
+  "hosted_or_anonymous_public_url_verified": false,
+  "external_dependencies": false,
+  "frozen_physics_modified": false
+}

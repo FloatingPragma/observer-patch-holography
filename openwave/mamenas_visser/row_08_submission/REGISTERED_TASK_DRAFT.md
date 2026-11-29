@@ -10,12 +10,12 @@ Historical evidence is preserved in this packet and is not relabelled prospectiv
 | matched_clock_wire | 928111,928113 | All source/reference classes, both bands, all one-hot modes, three fixed boards and original20-retry compiler. Reject missing neutralization, positive generator support, same-event source/remote energy agreement, source phase or full reference/unknown-register transfer. |
 | acceptance_controls | 928121,928123 | Native versus theta0 on identical inputs and wire. Reject a no-motion null control, native positive source-energy failure, inherited native gaps in the null law, or failed full source/detector/collection law. |
 
-The driver uses the frozen producer source with only the declared nuisance seed configuration overridden. It writes separate held-out receipts, leaving the historical source archives untouched. No source/preparation/gate is selected from those draws. The calculated finite probabilities and exact implications carry the scientific result; sampling gates test their records and inversion. Source-clock, charge gain and complete instrument uncertainty follow their bound component protocols.
+The driver requires a clean public checkout, verifies every transitive source dependency before imports and writes outside that checkout. It uses the frozen producer source with only the declared nuisance seed configuration overridden. It writes separate held-out receipts, leaving the historical source archives untouched. No source/preparation/gate is selected from those draws. The calculated finite probabilities and exact implications carry the scientific result; sampling gates test their records and inversion. Source-clock, charge gain and complete instrument uncertainty follow their bound component protocols.
 
 Prepare the exact commands after public registration:
 
 ```sh
-python3 -B openwave/mamenas_visser/row_08_submission/registered_run.py --source-root . --output /path/to/fresh-held-out-receipts
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B openwave/mamenas_visser/row_08_submission/registered_run.py --source-root . --output /path/to/fresh-held-out-receipts
 ```
 
 The script refuses execution without an explicit registration receipt path. That receipt must name the exact public source commit, upstream task URL and publication timestamp. Its existence is an auditable input, not proof of upstream authorization; the final G1 auditor checks the public history. No script creates the task, pushes source or opens a PR.

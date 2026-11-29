@@ -4,4 +4,6 @@ The current OpenWave M10 pin is Interval Echo M10.4, commit09f062f77f7f540f2783f
 
 The registered Mamenas-Visser SPEC is unchanged from the public RER base6bf94c39e82f255cdcab6e01a8593a3ba70c69d3. Public source history80d130246961b5b6e9366c2df784ccc5a9e9e132 already contains its sharp comparison/Lueders delivery and native clock construction. The present source adds observer assays and full-record proofs; it does not change candidate.py or silently replace the registered operation.
 
-A local immutable source commit and clean-source replay are being prepared from the exact dependency closure. Its source/preparation/controller/readout manifest will be recorded in SOURCE_VERSION.json. Publication and an actual upstream pin move require a later owner release. No PR or push is part of this preparation.
+The exact local immutable source commit is `90ac4204bdada0145c3ace0bc8599ff4e0d5845b`, on `codex/mv-ow08-ow09-source`. SOURCE_VERSION.json binds its complete runtime, preparation, controller, reader and internal theorem dependency closure. A clean selected-source extraction reproduces all seven particle producers byte-for-byte using the pinned numerical environment. The working branch is unchanged. The source object is local and no anonymous public retrieval is asserted.
+
+Publication of that exact source and the full outgoing packet, the registered platform task, public simulator verification and an actual pin move require owner release. No PR or push is part of this preparation.
