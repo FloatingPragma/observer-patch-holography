@@ -19,7 +19,7 @@ The same Kraus sum with $I\otimes W_sP_k$ preserves positivity in the presence o
 
 The same one-copy density can arrive as a directly prepared mixture or as pooled runs whose preparation labels are hidden. Fix the second endpoint at $\tau=P_2/3$ and vary the first as $\rho_t=(1-t)\tau+t\pi$. Here $\pi$ projects onto the cross-product axis of seam $(0,1)$ in the second triplet. The detector reads $\pi$ on the first register after the seam. Recomputing $s=t\sqrt{2/3}$ for $t=1/2$ gives click probability **0.663532**. Pooling the $t=0$ and $t=1$ detector records gives **0.654210**. The simulated count difference has a 95% interval of **[0.00657, 0.01401]**. With one frozen $s$, both ways of preparing the mixture give the same probability. [Mixture records](results.json) · [Regression tests](test_n4_register.py)
 
-The failure is exact. For $u=\sigma(v_a)$ and $v=\sigma(v_b)$ the rotation vector in the second triplet is $-\theta[s(u+v)/4+s^2(u\times v)/8]$. The two axes are perpendicular. With $A=\theta\sqrt{2/3}\|u+v\|/4>0$, the return probability to $\pi$ is $p(t)=1/3+2t/3-A^2t^3+O(t^5)$. A fixed channel on the input pair would make the output click probability affine in $t$, since $\rho_t\otimes\tau$ is affine, including for an apparatus with a fixed auxiliary register. This witness in the second triplet is independent of the choice of $Q_p$. A separately supplied or measured classical contrast selects a member of the CPTP family.
+The failure is exact. For $u=\sigma(v_a)$ and $v=\sigma(v_b)$ the rotation vector in the second triplet is $-\theta[s(u+v)/4+s^2(u\times v)/8]$. The two axes are perpendicular. With $A=\theta\sqrt{2/3}\Vert u+v\Vert/4>0$, the return probability to $\pi$ is $p(t)=1/3+2t/3-A^2t^3+O(t^5)$. A fixed channel on the input pair would make the output click probability affine in $t$, since $\rho_t\otimes\tau$ is affine, including for an apparatus with a fixed auxiliary register. This witness in the second triplet is independent of the choice of $Q_p$. A separately supplied or measured classical contrast selects a member of the CPTP family.
 
 ## From SWAP readings to a detector prediction
 
@@ -28,9 +28,9 @@ Observers use independent pairs of copies for three SWAP measurements and compar
 On seam $(0,1)$, 200,000 simulated trials per SWAP cohort give $\widehat\Phi=0.65641$ and a 97.5% interval $[0.64020,0.67262]$. For $N$ shots per cohort the Hoeffding radius is $\sqrt{12\log(2/\alpha)/N}$, from the ranges of the independent signs with weights $1,1,-2$. The finite implication from $s=\sqrt{\Phi}$ to the detector probability propagates this interval using
 
 $$
-|p(\hat s)-p(s)|\le \|W_{\hat s}-W_s\|_{\rm op}
-\le \theta\bigl(\|\Gamma\|_{\rm op}|\hat s-s|
-                    +\|\Delta\|_{\rm op}|\hat s^2-s^2|\bigr).
+|p(\hat s)-p(s)|\le \Vert W_{\hat s}-W_s\Vert_{\mathrm{op}}
+\le \theta\bigl(\Vert\Gamma\Vert_{\mathrm{op}}|\hat s-s|
+                    +\Vert\Delta\Vert_{\mathrm{op}}|\hat s^2-s^2|\bigr).
 $$
 
 The first inequality uses the trace distance of the two normalized outputs on the same pinched input. The second follows by integrating the difference of the two unitary exponentials. The source records imply a click probability of **0.34024 ± 0.00924** on this construction. The independent held simulation gives **67,509 / 200,000 = 0.337545** with a 97.5% sampling radius of 0.00331. The two allowances cover the comparison jointly at a confidence level of at least 95%. The held detector's Born probability is 0.33789, with 0.50000 when the commutator is removed at the same contrast. [Source and held counts](results.json) · [Premise closure](../../../AGENTS.md#closing-a-physical-premise)
@@ -42,9 +42,9 @@ The proposed Hilbert–Schmidt contrast is even under endpoint interchange. Inte
 For the common-channel update of both endpoints, put $d=\rho_a-\rho_b$. The orthogonal Hilbert–Schmidt decomposition into within-sector and between-sector terms gives the exact identity
 
 $$
-\Phi_{\rm after}=\|W_s\mathcal P(d)W_s^\dagger\|_{\rm HS}^2
-=\|\mathcal P(d)\|_{\rm HS}^2
-=\Phi_{\rm before}-\sum_{k\ne j}\|P_k d P_j\|_{\rm HS}^2.
+\Phi_{\mathrm{after}}=\Vert W_s\mathcal P(d)W_s^\dagger\Vert_{\mathrm{HS}}^2
+=\Vert\mathcal P(d)\Vert_{\mathrm{HS}}^2
+=\Phi_{\mathrm{before}}-\sum_{k\ne j}\Vert P_k d P_j\Vert_{\mathrm{HS}}^2.
 $$
 
 The exponent therefore changes the resolved turn, while any decrease of $\Phi$ in this update comes from pinching. In the two-triplet partition $W_s$ preserves each triplet for every $Q_p$. Two observers starting with uniform preparations in opposite triplets continue to read opposite sectors on every trial, with exact $\Phi=2/3$ both before and after. Two orthogonal preparations within the first triplet keep $\Phi=2$. Starting one port with the first uniform triplet and the other eleven with the second keeps the mean seam mismatch at $1/9$ through eight full sweeps in carrier order. [SWAP readings and paired records](results.json)

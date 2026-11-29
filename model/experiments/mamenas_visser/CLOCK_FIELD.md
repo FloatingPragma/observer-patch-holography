@@ -15,8 +15,8 @@ The field word comes from Interval Echo. For a fixed public transcript the Mamen
 The supplied periodic chart has three spatial lengths equal to one and one private circumference equal to one. Take $h=1/N$, with $N$ sites on each of its four circles. Give one compiled period duration $h$ in chart units. At fixed four-momentum $K=(2\pi k,2\pi s)$ the mobile phase of the registered word is
 
 $$
-E(hK)=2\arcsin\!\left(\|\sin(hK/2)\|_2/2\right),\qquad
-\omega(K)=\|K\|_2/2 .
+E(hK)=2\arcsin\left(\Vert\sin(hK/2)\Vert_2/2\right),\qquad
+\omega(K)=\Vert K\Vert_2/2 .
 $$
 
 The two signed branches have phases $\pm E$ per period. The equal-coin source and detector give the cosine propagator for zero initial velocity. In the limit, the spatial field of private order $s$ obeys $(\partial_t^2-\tfrac14\Delta_{\mathbf x}+\pi^2s^2)\phi_s=0$. This is the protected scalar equation on the declared chart. If $\omega\le B$ and $hB\le1$, the sine and arcsine bounds give $|E-h\omega|\le(hB)^3/4$. Over $2r$ periods with $t=2rh$, telescoping the two unitaries bounds the discrepancy in any common detector probability by $tB^3h^2/4$. The proof holds on the fixed band and with an untouched reference. For ungated service the old count also incurs a timing allowance $B^2th$, from averaging the second time derivative of the unitary output over $\mathrm{Var}(hN_r)=th$. A finite alarm adds its timeout probability. [Finite transfer theorem](../seam_program/CLOCKED_FIELD.md#transfer-theorem-and-its-domain)
@@ -44,7 +44,7 @@ i\partial_t\psi=\left(-ic\sum_j\alpha_j\partial_j+\beta\right)\psi,\qquad
 \omega(k)^2=1+c^2|k|^2.
 $$
 
-The four matrices square to identity and anticommute in pairs, so each component also solves the massive Klein–Gordon equation. For an even number of ticks let $L=1+c\sum_j|k_j|$. The two-tick product and the exact propagator have the same value and first two derivatives at $\delta=0$. Indeed, reversing the sign of the palindromic product gives its inverse, which fixes its second derivative from the first. The operator norms of their third derivatives are bounded by $(2L)^3$ and $(2\omega)^3$ respectively, by the product rule and unitarity. Taylor's formula and telescoping over $t/(2\delta)$ pairs bound the operator error by $\frac23 t\delta^2(L^3+\omega^3)$. An unpaired last step has a single product error of order $\delta^2$ on the same fixed band. Fourier orthogonality gives the maximum mode bound on any fixed finite band. It also bounds the probability error of any effect on the field and an untouched reference. A clock-time uncertainty $\Delta t$ adds at most $\max\omega\,\Delta t$.
+The four matrices square to identity and anticommute in pairs, so each component also solves the massive Klein–Gordon equation. For an even number of ticks let $L=1+c\sum_j|k_j|$. The two-tick product and the exact propagator have the same value and first two derivatives at $\delta=0$. Indeed, reversing the sign of the palindromic product gives its inverse, which fixes its second derivative from the first. The operator norms of their third derivatives are bounded by $(2L)^3$ and $(2\omega)^3$ respectively, by the product rule and unitarity. Taylor's formula and telescoping over $t/(2\delta)$ pairs bound the operator error by $\frac23 t\delta^2(L^3+\omega^3)$. An unpaired last step has a single product error of order $\delta^2$ on the same fixed band. Fourier orthogonality gives the maximum mode bound on any fixed finite band. It also bounds the probability error of any effect on the field and an untouched reference. A clock-time uncertainty $\Delta t$ adds at most $(\max\omega)\Delta t$.
 
 | Sites per spatial period | Largest propagator error on the five tested modes | Return probability at $(1,-1,1)$ |
 | ---: | ---: | ---: |
