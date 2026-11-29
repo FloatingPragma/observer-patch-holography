@@ -1,20 +1,31 @@
 --- a/MODELS.md
 +++ b/MODELS.md
-@@ -32,10 +32,10 @@
+@@ -30,12 +30,12 @@
  
- | **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) |
+ **Column order:** models are sequenced by their validated + partial count (✅ + ⚠️), highest first; ties break toward more ✅ (validated), then fewer ❌ (honest negatives). The order updates as validations land. A ❌ is a result, not an embarrassment: documented negatives (with the scripts that produced them) are part of the platform's value.
+ 
+-| **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) |
++| **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) |
  | --- | --- | --- | --- | --- | --- | --- | --- |
 -| ✅ validated in-platform | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 -| ⚠️ partial / with caveats | 16 | 10 | 10 | 3 | 1 | 1 | 1 |
-+| ✅ validated in-platform | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-+| ⚠️ partial / with caveats | 16 | 10 | 10 | 3 | 1 | 1 | 0 |
++| ✅ validated in-platform | 2 | 0 | 0 | 0 | 2 | 0 | 0 |
++| ⚠️ partial / with caveats | 16 | 10 | 10 | 3 | 0 | 1 | 1 |
  | ❌ honest negative | 2 | 0 | 3 | 3 | 0 | 0 | 0 |
 -| 🚧 planned / not tested | 11 | 21 | 18 | 25 | 30 | 30 | 30 |
-+| 🚧 planned / not tested | 11 | 21 | 18 | 25 | 30 | 30 | 29 |
++| 🚧 planned / not tested | 11 | 21 | 18 | 25 | 29 | 30 | 30 |
  | **Total criteria** | **31** | **31** | **31** | **31** | **31** | **31** | **31** |
  
  ### Summary Status
-@@ -56,14 +56,14 @@
+@@ -50,20 +50,20 @@
+ 
+ Each criterion's simplest passing test sits in its own companion table right below ([§ Simplest Test per Criterion](#simplest-test-per-criterion)), keeping this matrix to icons.
+ 
+-| Criteria | [M5](#liquid-crystal-m5) | [M7](#hydroboros-m7) | [M4](#ewt-m4) | [M6](#ouroboros-m6) | [M8](#mit-m8) | [M9](#nsm-m9) | [M10](#oph-m10) | regime |
++| Criteria | [M5](#liquid-crystal-m5) | [M7](#hydroboros-m7) | [M4](#ewt-m4) | [M6](#ouroboros-m6) | [M10](#oph-m10) | [M8](#mit-m8) | [M9](#nsm-m9) | regime |
+ | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+-| **PARTICLE - ELECTRON** | | | | | | | | |
++| **PARTICLE - ELECTRON** |  |  |  |  |  |  |  |  |
  | Charge quantization | ⚠️ | ⚠️ | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | static |
  | Electron rest energy (mass) | ⚠️ | ⚠️ | ⚠️ | ❌ | 🚧 | 🚧 | 🚧 | static |
  | de Broglie clock (Zitterbewegung) | ⚠️ | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | dynamic |
@@ -23,19 +34,98 @@
  | Magnetic moment μ (g ≈ 2, magnetostatics) | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
  | Angular momentum J (spin ℏ/2) | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
  | Spin-½ statistics (720° double cover) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
- | | | | | | | | | |
- | **PARTICLE - FULL SPECTRUM** | | | | | | | | |
+-| | | | | | | | | |
+-| **PARTICLE - FULL SPECTRUM** | | | | | | | | |
 -| Antimatter + annihilation | ✅ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | both |
 -| Neutrinos (neutral states) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | both |
-+| Antimatter + annihilation | ✅ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | ✅ | both |
-+| Neutrinos (neutral states) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | ✅ | both |
++|  |  |  |  |  |  |  |  |  |
++| **PARTICLE - FULL SPECTRUM** |  |  |  |  |  |  |  |  |
++| Antimatter + annihilation | ✅ | 🚧 | ⚠️ | 🚧 | ✅ | 🚧 | 🚧 | both |
++| Neutrinos (neutral states) | ⚠️ | 🚧 | ⚠️ | 🚧 | ✅ | 🚧 | 🚧 | both |
  | Neutrino oscillations (PMNS) | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
  | Lepton mass spectrum (μ, τ) | ⚠️ | 🚧 | ❌ | ❌ | 🚧 | 🚧 | 🚧 | static |
  | Quarks | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-@@ -425,47 +425,45 @@
+@@ -74,8 +74,8 @@
+ | Nuclear structure (levels, halos) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
+ | Mesons (π, K) | 🚧 | 🚧 | 🚧 | ❌ | 🚧 | 🚧 | 🚧 | static |
+ | Dark matter candidate | 🚧 | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | static |
+-| | | | | | | | | |
+-| **FORCES** | | | | | | | | |
++|  |  |  |  |  |  |  |  |  |
++| **FORCES** |  |  |  |  |  |  |  |  |
+ | Electric force (Coulomb 1/r, electrostatics) | ⚠️ | ⚠️ | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | static |
+ | Lorentz covariance (+ Coulomb = EM) | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+ | Strong force: confinement | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+@@ -83,10 +83,10 @@
+ | Weak force: muon decay | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+ | Weak force: beta decay (n → p) | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+ | Gravity: Newton limit (GEM) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | both |
+-| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | ⚠️ | 🚧 | both |
+-| Cosmology: Λ / cosmic acceleration | 🚧 | 🚧 | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | static |
+-| | | | | | | | | |
+-| **WAVES + QUANTUM EMERGENCE** | | | | | | | | |
++| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | ⚠️ | both |
++| Cosmology: Λ / cosmic acceleration | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | ⚠️ | 🚧 | static |
++|  |  |  |  |  |  |  |  |  |
++| **WAVES + QUANTUM EMERGENCE** |  |  |  |  |  |  |  |  |
+ | EM waves (Maxwell) | 🚧 | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+ | Quantum wave equation (Klein-Gordon) | ⚠️ | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+ | Orbital quantization (atomic structure) | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | static |
+@@ -333,6 +333,48 @@
+ | Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>QM not derived; the classical field carries the e^{iωt} ansatz, quantum behavior is outside current scope<br>(none yet) |
+ | Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Not addressed<br>(none yet) |
  
- ## OPH (M10)
++## OPH (M10)
++
++Proposed candidate: Mamenas-Visser, immutable RER source90ac4204bdada0145c3ace0bc8599ff4e0d5845b. Public source retrieval, registered execution, simulator verification and owner release remain pending; these proposed marks are not an upstream award. Only OW-08 and OW-09 request new credit. The previous Interval Echo M10.4 pin09f062f77f7f540f2783f128ae6314c5d8b818ea and its decisions are [historical](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10). All other rows are unclaimed on this candidate; no mark is inherited.
++
++| Criteria | Status + result summary |
++| --- | --- |
++| **PARTICLE - ELECTRON** | |
++| Charge quantization | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Electron rest energy (mass) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| de Broglie clock (Zitterbewegung) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Particle stability (Derrick escape) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Magnetic moment μ (g ≈ 2, magnetostatics) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Angular momentum J (spin ℏ/2) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Spin-½ statistics (720° double cover) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| **PARTICLE - FULL SPECTRUM** | |
++| Antimatter + annihilation | ✅ [proposed validated; requires maintainer decision]<br>Opposite measured Coulomb-source defects disappear; the same neutral product carries positive, conserved observer-time energy to an identical exterior port. Native fractional service and independent hands fix its generator; the generic signed wire preserves the full unknown triplet and restores helpers. Every source/reference class and timeout is retained. Radiation is unidentified; positronium multiplicities remain follow-up.<br>[method](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/METHOD_NOTE.md), [reproduction](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/headline.py), [audit](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/REVIEW.md) |
++| Neutrinos (neutral states) | ✅ [proposed validated; requires maintainer decision]<br>Actual native f/e ejecta have zero calibrated Coulomb-current excess. Spatial fringes, complete flight records and independent material clocks resolve their finite transport inertia below 6% of a fixed reference on the same rod. Source and guide refusals, ordinary-output, parked-wire, zero-coin and heavy-coin controls are retained. This finite native-guide result includes no eV or Lorentz-continuum claim.<br>[method](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/METHOD_NOTE.md), [reproduction](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/headline.py), [audit](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/REVIEW.md) |
++| Neutrino oscillations (PMNS) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Lepton mass spectrum (μ, τ) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Quarks | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Baryons: bound state (p, n) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Baryons: mass ordering + charge profile | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Baryons: exact masses | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Deuteron (binding + quadrupole) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Nuclear structure (levels, halos) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Mesons (π, K) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Dark matter candidate | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| **FORCES** | |
++| Electric force (Coulomb 1/r, electrostatics) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Lorentz covariance (+ Coulomb = EM) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Strong force: confinement | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Running coupling | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Weak force: muon decay | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Weak force: beta decay (n → p) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Gravity: Newton limit (GEM) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Gravity: local metric phenomena | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Cosmology: Λ / cosmic acceleration | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| **WAVES + QUANTUM EMERGENCE** | |
++| EM waves (Maxwell) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++| Orbital quantization (atomic structure) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
++
+ ## MIT (M8)
  
+ Deep dive: [`m8_theory_canonical.md`](openwave/xperiments/m8_mit/research/m8_theory_canonical.md) (spec of record, transcribed at scaffold, verified item by item) · [`m8_background.md`](openwave/xperiments/m8_mit/research/m8_background.md) (the gap map + onboarding evaluation of record) · [`m8_roadmap.md`](openwave/xperiments/m8_mit/research/m8_roadmap.md) (the program and its task record) · [`m8_platform_pointers.md`](openwave/xperiments/m8_mit/research/m8_platform_pointers.md) (the cross-model reading map written for the author's AI agents) · [model briefing](openwave/xperiments/m8_mit/__M8_model_briefing.md)
+@@ -423,50 +465,6 @@
+ | Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>Inherited: Dirac and gauge fields are inputs on the Einstein-Cartan background, not emergent<br>(none yet) |
+ | Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Not addressed: matter is installed (Standard Model fields), not emerged; the column claims gravity only<br>(none yet) |
+ 
+-## OPH (M10)
+-
 -Deep dive: [`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) (spec of record, the row map and the scoring rule) · [`m10_background.md`](openwave/xperiments/m10_oph/research/m10_background.md) (the gap map + onboarding evaluation of record) · [`m10_roadmap.md`](openwave/xperiments/m10_oph/research/m10_roadmap.md) (tasks and gates) · [model briefing](openwave/xperiments/m10_oph/__M10_model_briefing.md)
 -
 -One row is partial and the others are not yet tested. The column is scored on one pinned candidate, Interval Echo, a local repair and memory law on a federation of twenty twelve-port cells, with eleven written seam records around the pair's launch ([`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) § 1.2 and § 1.3; [`m10_4_maintainer_review.md`](openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md)). The particle-stability row is computed on the two-load generator of that board and reproduced in-platform. The charge, rest-energy and spin-statistics rows were computed on the earlier signed-source candidate ([`m10_2_maintainer_review.md`](openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md) § 4), kept as ancestry until a task brings each row onto the new candidate; in each, the property the row names comes from what that candidate declares, so the row stays, and its cell says what would move it. The other rows describe the author's earlier constructions, each on its own declared finite source. A declared or installed source is inherited, so a row moves when its observable is computed on the carrier's own process in-platform ([`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) § 8).
@@ -77,45 +167,7 @@
 -| EM waves (Maxwell) | 🚧 [not yet tested]<br>Author's construction, not run in-platform: two transverse polarizations propagate on a cochain field. The Maxwell stencil is declared, so the row is inherited from the installed equations and is not an emergence claim<br>[`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) |
 -| Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>Author's construction, not run in-platform: matter waves obey ω² = k² + m² on all bands of a 90-mode-per-site kinetic source, which the author also wrote as a headless Taichi kernel against the platform. A free source with a declared kinetic law, so the dispersion is installed, not emergent<br>[`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) |
 -| Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Author's construction, not run in-platform: a charge bound to a source has discrete negative-energy levels, with a first gap approaching 3/8. Mass, kinetic law and coupling are supplied; no precision hydrogen claim<br>[`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) |
-+Proposed candidate: Mamenas-Visser, immutable RER source90ac4204bdada0145c3ace0bc8599ff4e0d5845b. Public source retrieval, registered execution, simulator verification and owner release remain pending; these proposed marks are not an upstream award. Only OW-08 and OW-09 request new credit. The previous Interval Echo M10.4 pin09f062f77f7f540f2783f128ae6314c5d8b818ea and its decisions are [historical](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10). All other rows are unclaimed on this candidate; no mark is inherited.
-+
-+| Criteria | Status + result summary |
-+| --- | --- |
-+| **PARTICLE - ELECTRON** | |
-+| Charge quantization | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Electron rest energy (mass) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| de Broglie clock (Zitterbewegung) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Particle stability (Derrick escape) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Magnetic moment μ (g ≈ 2, magnetostatics) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Angular momentum J (spin ℏ/2) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Spin-½ statistics (720° double cover) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| **PARTICLE - FULL SPECTRUM** | |
-+| Antimatter + annihilation | ✅ [proposed validated; requires maintainer decision]<br>Opposite measured Coulomb-source defects disappear; the same neutral product carries positive, conserved observer-time energy to an identical exterior port. Native fractional service and independent hands fix its generator; the generic signed wire preserves the full unknown triplet and restores helpers. Every source/reference class and timeout is retained. Radiation is unidentified; positronium multiplicities remain follow-up.<br>[method](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/METHOD_NOTE.md), [reproduction](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/headline.py), [audit](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/REVIEW.md) |
-+| Neutrinos (neutral states) | ✅ [proposed validated; requires maintainer decision]<br>Actual native f/e ejecta have zero calibrated Coulomb-current excess. Spatial fringes, complete flight records and independent material clocks resolve their finite transport inertia below 6% of a fixed reference on the same rod. Source and guide refusals, ordinary-output, parked-wire, zero-coin and heavy-coin controls are retained. This finite native-guide result includes no eV or Lorentz-continuum claim.<br>[method](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/METHOD_NOTE.md), [reproduction](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/headline.py), [audit](openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/REVIEW.md) |
-+| Neutrino oscillations (PMNS) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Lepton mass spectrum (μ, τ) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Quarks | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Baryons: bound state (p, n) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Baryons: mass ordering + charge profile | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Baryons: exact masses | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Deuteron (binding + quadrupole) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Nuclear structure (levels, halos) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Mesons (π, K) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Dark matter candidate | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| **FORCES** | |
-+| Electric force (Coulomb 1/r, electrostatics) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Lorentz covariance (+ Coulomb = EM) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Strong force: confinement | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Running coupling | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Weak force: muon decay | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Weak force: beta decay (n → p) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Gravity: Newton limit (GEM) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Gravity: local metric phenomena | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Cosmology: Λ / cosmic acceleration | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| **WAVES + QUANTUM EMERGENCE** | |
-+| EM waves (Maxwell) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
-+| Orbital quantization (atomic structure) | 🚧 [not yet tested on the newly nominated Mamenas-Visser candidate]<br>No credit requested in this filing. Prior Interval Echo evidence and decisions remain historical on their original pin<br>[pinned history](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) |
- 
+-
  ## Reading the table
  
+ The frameworks approach Derrick's theorem three different ways (standing-wave interference, topology with a clock, oscillation), and the table makes the triangulation visible: M7 (HydroBoros) carries M6's topology-plus-oscillation route into a full-3D dynamical PDE, earning the harmonic-frame soliton but surfacing an honest real-time vacuum instability as its open question. M6's own column now records the 2026-07-20 decision-gate close of its electron sector (three honest negatives earned by pre-registered re-derivation; the neutral-sector cells were re-based to the written bar on 2026-11-18), the platform's clearest demonstration that cells move in both directions. Where particle stability is earned it is by a run in time, charge quantization only emerges where there is topology, and lepton mass spectra remain the open problem across all four dynamical columns. The new M8 column (scaffold stage, 2026-07-21) inverts the direction of the whole table: it is a top-down structural model, strong exactly on the origin-of-the-numbers questions the dynamical columns leave open and absent exactly where they are strong (it has no native field equation); its program is to close that gap on the platform ([`m8_background.md`](openwave/xperiments/m8_mit/research/m8_background.md)). The M10 column (admitted 2026-11-13) arrives from a third direction, observers and their records first: its author's constructions cover every row on separately declared sources, and joining them to one process on its carrier is the column's open problem ([`m10_background.md`](openwave/xperiments/m10_oph/research/m10_background.md)). That convergence-and-divergence pattern is the platform's scientific product.

@@ -11,7 +11,7 @@
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/atlas.json": "7e0feaafc337323260b90b5733fdf27031e56816d06e314f9838d5056e9f2815",
     "model/candidate_laws/mamenas_visser/openwave/row_09/README.md": "55b8a27331312415ab7041142aed84dc66d708caa985a7c75f679660e906f85b",
     "openwave/README.md": "69891bb82a1c1a5e5622ab04d6b18c3bf1e9790515e4e4218f1322842639625b",
-    "openwave/mamenas_visser/README.md": "c3da18cdd4c5e2c9e9b14304788d88d20e53cf0c88b45f317b4bbe6b9550d006"
+    "openwave/mamenas_visser/README.md": "1d290fc69724696e3e164586d6805b2a915c1a5403c6449960aed1bdd0971468"
   },
   "atlas_rechecked_by_root": {
     "command": "node /tmp/check_mv_parallel_final.cjs",
@@ -32,5 +32,6 @@
     "git_diff_whitespace": "passed",
     "fresh_Atlas_server": "127.0.0.1:8769"
   },
-  "preview_browser_validation": "The separate packet SIMULATOR_TESTS records actual fresh Chrome desktop/mobile checks of the two deployable previews."
+  "preview_browser_validation": "The separate packet SIMULATOR_TESTS records actual fresh Chrome desktop/mobile checks of the two deployable previews.",
+  "delivery_index_addition": "After the Atlas checks, the maintained download index gained links to this delivery and the two sealed archives. Final verify_delivery checks the actual archive presence/hashes."
 }

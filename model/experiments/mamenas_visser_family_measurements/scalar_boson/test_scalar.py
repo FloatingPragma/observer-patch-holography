@@ -7,6 +7,8 @@ from model.candidate_laws.mamenas_visser import candidate as mv
 from model.experiments.mamenas_visser_family_measurements.scalar_boson import (
     __main__ as assay,
 )
+from model.experiments.replay_comparison import check_replay
+
 
 
 @pytest.fixture(scope="module")
@@ -117,4 +119,4 @@ def test_matched_cost_and_held_spectral_predictions(receipt):
 
 
 def test_replay(receipt):
-    assert json.loads(json.dumps(assay.run())) == receipt
+    check_replay(json.loads(json.dumps(assay.run())), receipt)

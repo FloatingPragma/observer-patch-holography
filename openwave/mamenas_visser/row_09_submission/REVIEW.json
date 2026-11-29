@@ -1,0 +1,411 @@
+{
+  "schema": "oph.mv.full_particle_filing_review.v1",
+  "row": "OW-09",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "date": "2026-11-29",
+    "scientific_producer_author": false,
+    "provided_design_feedback": true,
+    "edited_local_audit_metadata_before_freeze": false,
+    "independence": "Independent standard-library reconstructions, isolated final payload runs, exact Git/archive/diff checks; prior design advice and shared inputs explicitly disclosed. No independent design origin or physical acquisition claimed."
+  },
+  "payload_manifest_sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
+  "payload_files": 121,
+  "root_reviews_excluded_from_manifest": true,
+  "claim_and_cover_hashes": {
+    "README.md": "88b41641f96cd474a027d848a0ca544076a0c0ee267c63a156a62eeefcc7114f",
+    "CHECKLIST.md": "8a5c2cc6b6d5b9864fd4e4df9cab0526dbfbe7a2e1a067122526471843beda8b",
+    "CLAUSES.md": "1a4d7e8f01bf0769db675e8ffed9466eaa640050adbe02cd4a0942f4f548c17a",
+    "METHOD_NOTE.md": "85814f3a1fff5c93f0d693bcec2cac71eb02604871d85493da1440883873a4a7",
+    "CELL.md": "d275f743107a71943f90ec1a4c180212d62fe9cfb515ddc8b1c72fc9a5f8e6bc",
+    "PR_DRAFT.md": "ab8c3466f8f3c5999f30173a1105b4667d333139a5e10ebd4af1d6e006be4346",
+    "PIN.md": "f6ee154d089683e48b276285910770e95874bd257db011bed3d57ca014d7cf4d",
+    "PIN_TRANSITION.json": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
+    "PREREG.json": "eff6f3f4a013930570d9b5dc8d8e8ffa537511bf8a21ab23c27a4d2323cb75ea",
+    "OUTGOING.json": "7f4201631b5b21c9cc8ce0788f9f044600c3f3edf3370d1e3068196c6207fd04",
+    "STATUS.json": "3fd0fffad0a5469d652c39d444ed83628c99575bea2d625cc7e947c7662784cd",
+    "VALIDATION.json": "e2bc0560f54fcf92e490aed5925fb0ad3918b91ab31b4e2e557bac90f46989b1",
+    "SOURCE_VERSION.json": "89432c67cdef74503aaf68c600b203197863f5fff73352edbfceb34fcd0afd77"
+  },
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "source_tree": "7c00861f525aac9cc90f48696ad71599fe6d5df3",
+  "source_files_verified": 170,
+  "source_symlinks_verified": 1,
+  "source_archive_sha256": "d77cf79ecf459985b99472236003d1f1e736428d58ebdad4f6ca6fe6da44ac3b",
+  "review_payload_tree": "d48b70cf9b1bb2b8d55630a087acc340e3be298e",
+  "prospective_rer_diff_sha256": "6b6324f9d13677f5f1f873c89f5bd7f84cb4acc33791d3aa3c26fb45ba3305e5",
+  "changed_paths": 251,
+  "external_bindings": {
+    "PROPOSED_DIFF.json": "cbe7ffb44fc4ff5d7f872ed910ada36bc080c0826ddbcccaeb00632283e2a289",
+    "PROPOSED_RER.diff": "6b6324f9d13677f5f1f873c89f5bd7f84cb4acc33791d3aa3c26fb45ba3305e5",
+    "EVALUATION_OVERLAY.json": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+    "PROSPECTIVE_TREE_VALIDATION.json": "c09a9b3dc13332d754116be747cbd302b42a36d29cf3873e28f2612422c963ba",
+    "PIN_LAYOUT_PROPOSAL.json": "0a0d90e5ac5273af529bc3800064bffe605ba1153a6c2df8a53c77ac10eb92e4",
+    "HISTORICAL_IE_COLUMN.md": "cfe6db24c62d01a53a3eb79d8789060374bb98a3dc19557ba753248e72d29a31",
+    "MODELS_MAINTAINER_PROPOSAL.md": "031a545f8a5f16f2120a53ecb504e53feedfafa9a8fc6718d785fa975bc7668c",
+    "MODELS_MAINTAINER_PROPOSAL.patch": "87e99dc4fa7f2e9238e6d861a92734568fc99981bc116f7ff91baa0f3e669076",
+    "MODELS_FORMAT_CHECK.json": "04030cc169ef9a99760324ea4733666560fc44c7e5e1e28eb761fd7769a07e25"
+  },
+  "external_base_directory": "../particle_submission_delivery",
+  "finalization_rule": "Only four root REVIEW.md/json files may be added to this exact pre-review tree; external delivery record must bind final publication commit/tree/full diff and all review hashes without changing payload bytes.",
+  "scientific_verdict": "PASS_COMPLETE_LITERAL_PRIMARY",
+  "full_credit_expected": true,
+  "expected_mark": "\u2705 on the exact declared finite construction, subject to maintainer decision and release eligibility",
+  "full_G6_completed": true,
+  "local_preparation_complete": true,
+  "all_authorized_local_obligations_complete": true,
+  "filing_verdict": "HOLD_RELEASE_ONLY",
+  "submittable": false,
+  "platform_award_claimed": false,
+  "scientific_checks": {
+    "manifest_sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
+    "files": 121,
+    "elapsed_seconds": 0.5024200420011766,
+    "headline": {
+      "files_verified": 121,
+      "bound_component_reviews": 3,
+      "charge": {
+        "complete_banks": 340,
+        "zero_current_interval_absolute_max": 0.00048125512813991614,
+        "zero_voltage_interval_absolute_max": 0.0026085225549550184,
+        "held_unit_standard_voltage_intervals": [
+          [
+            -0.052433165773,
+            -0.047656711885
+          ],
+          [
+            -0.052268746384,
+            -0.047492595299
+          ]
+        ],
+        "actual_donor_retained": true
+      },
+      "lightness": {
+        "recounted_banks": 404,
+        "all_weak_reference_ratio_upper": 0.21129333873380424,
+        "finest_weak_reference_ratio_upper": 0.0525065043207843,
+        "heavy_same_source_ratio_lower": 3.569849495286451,
+        "native_source_current_joins": 12,
+        "clock_and_rod_factors_retained": true
+      },
+      "scientific_verdict": "PASS: complete literal OW-09 on declared finite native source/current/operational-inertia construction",
+      "filing_verdict": "HOLD",
+      "submittable": false
+    },
+    "gates": {
+      "source": {
+        "exit": 0,
+        "output": "Verified 170 exact nominated source files and preserved aliases\n"
+      },
+      "tests": {
+        "exit": 0,
+        "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.590s\n\nOK\n"
+      },
+      "full": {
+        "exit": 1,
+        "output": "{\n  \"files_verified\": 121,\n  \"bound_component_reviews\": 3,\n  \"charge\": {\n    \"complete_banks\": 340,\n    \"zero_current_interval_absolute_max\": 0.00048125512813991614,\n    \"zero_voltage_interval_absolute_max\": 0.0026085225549550184,\n    \"held_unit_standard_voltage_intervals\": [\n      [\n        -0.052433165773,\n        -0.047656711885\n      ],\n      [\n        -0.052268746384,\n        -0.047492595299\n      ]\n    ],\n    \"actual_donor_retained\": true\n  },\n  \"lightness\": {\n    \"recounted_banks\": 404,\n    \"all_weak_reference_ratio_upper\": 0.21129333873380424,\n    \"finest_weak_reference_ratio_upper\": 0.0525065043207843,\n    \"heavy_same_source_ratio_lower\": 3.569849495286451,\n    \"native_source_current_joins\": 12,\n    \"clock_and_rod_factors_retained\": true\n  },\n  \"scientific_verdict\": \"PASS: complete literal OW-09 on declared finite native source/current/operational-inertia construction\",\n  \"filing_verdict\": \"HOLD\",\n  \"submittable\": false\n}\n"
+      }
+    },
+    "mutations": {
+      "missing_reference": "Winning source substituted for complete weak/strong census",
+      "zero_control_offdiagonal": "Zero-coin actual flight directions changed",
+      "negative_refusal": "Invalid refused count",
+      "heavy_clock_field": "Record mismatch: 2.690172221873157 versus 2.790172221873",
+      "wrong_setting": "Record mismatch: 0.12272569081543394 versus 1.4142135623730951",
+      "manifest_corruption": "rejected before science"
+    },
+    "isolated_directory": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/mv-filing-final-09-d382fm1u/packet",
+    "source_archive_sha256": "d77cf79ecf459985b99472236003d1f1e736428d58ebdad4f6ca6fe6da44ac3b"
+  },
+  "A_F_dispositions": {
+    "A1": {
+      "status": "PASS",
+      "evidence": "Exact published primary, current different pin and nominated source identified."
+    },
+    "A2": {
+      "status": "PASS",
+      "evidence": "Every literal primary clause carried on the declared finite construction."
+    },
+    "A3": {
+      "status": "PASS",
+      "evidence": "Same-object changed-dynamics control fails the stated primary property; no mere alphabet identity."
+    },
+    "A4": {
+      "status": "PASS",
+      "evidence": "Source-specific measurements and exact finite consumers are joined; no source-independent calibration substituted."
+    },
+    "A5": {
+      "status": "PASS",
+      "evidence": "Earlier receipts, failed interfaces and controls preserved at original scope."
+    },
+    "A6": {
+      "status": "PASS",
+      "evidence": "Every choice-ledger line challenged; row-specific findings below."
+    },
+    "A7": {
+      "status": "PASS",
+      "evidence": "Declared source/board/winding domain and against-claim alternatives retained."
+    },
+    "B1": {
+      "status": "PASS",
+      "evidence": "Representable against-claim records and rejection gates explicit."
+    },
+    "B2": {
+      "status": "PASS",
+      "evidence": "Actual changed dynamics computed with retained original inputs/outcomes."
+    },
+    "B3": {
+      "status": "PASS",
+      "evidence": "Planted nonzero references and sensitive scientific controls; integrity tests separately identified."
+    },
+    "B4": {
+      "status": "PASS",
+      "evidence": "Joint source/receiver records and coherent/reference interfaces tested."
+    },
+    "B5": {
+      "status": "PASS",
+      "evidence": "Complete original-start coarse detectors; exact justified internal marginals and actual archive scope disclosed."
+    },
+    "B6": {
+      "status": "PASS",
+      "evidence": "Removed motion, phase-only changes, changed-law failures and integrity tests distinguished."
+    },
+    "C1": {
+      "status": "PASS",
+      "evidence": "Observed calibration, clock/rod or generator units, conditioning and simultaneous intervals carried through inference."
+    },
+    "C2": {
+      "status": "N/A",
+      "evidence": "No row1 award requested."
+    },
+    "C3": {
+      "status": "N/A",
+      "evidence": "No row2 award requested."
+    },
+    "C4": {
+      "status": "N/A",
+      "evidence": "No row7 award requested."
+    },
+    "C5": {
+      "status": "PASS",
+      "evidence": "Earlier source/context/interface objections answered by exact new evidence rather than altered historical claims."
+    },
+    "C6": {
+      "status": "N/A",
+      "evidence": "No dimension award requested."
+    },
+    "C7": {
+      "status": "N/A",
+      "evidence": "No row4 persistence award requested."
+    },
+    "D1": {
+      "status": "PASS",
+      "evidence": "Complete executable source/preparation/controller/readout;170 immutable files and one alias verified."
+    },
+    "D2": {
+      "status": "PASS_LOCAL_HOLD_RELEASE",
+      "evidence": "Same candidate and actual source joins; public source/pin eligibility remains excluded release work."
+    },
+    "D3": {
+      "status": "PASS_HISTORICAL_DISCLOSURE_HOLD_PROSPECTIVE",
+      "evidence": "No backdating; future registration/execution guard prepared, public timing not claimed."
+    },
+    "D4": {
+      "status": "PASS",
+      "evidence": "Exact algebra, matrix/column actions, justified compression and simulated detector draws distinguished."
+    },
+    "D5": {
+      "status": "PASS",
+      "evidence": "Original failures/complements, discarded alternatives and conditioning uncertainties retained."
+    },
+    "D6": {
+      "status": "PASS",
+      "evidence": "Exact earlier defects and replacement evidence recorded, with verified resolutions."
+    },
+    "E1": {
+      "status": "PASS",
+      "evidence": "Independent isolated standard-library headline under60s, regression and scientific mutation checks pass."
+    },
+    "E2": {
+      "status": "PASS_LOCAL_HOLD_RELEASE",
+      "evidence": "Exact archives, Git objects, manifests, prospective tree and clean reproduction verified; anonymous public retrieval not claimed."
+    },
+    "E3": {
+      "status": "PASS",
+      "evidence": "Adversarial scientific/component/raw-record checks; actual independence disclosed."
+    },
+    "E4": {
+      "status": "PASS_LOCAL",
+      "evidence": "This complete G6 binds final wording, attachments, source and exact prospective diff."
+    },
+    "E5": {
+      "status": "PASS_LOCAL",
+      "evidence": "Exact prospective tree passes all4required checks and85tests; minimal2-row evaluation overlay preserves other29. Broader shared578tests separately scoped."
+    },
+    "E6": {
+      "status": "PASS",
+      "evidence": "Filed bounded readers import no reviewer or model producer; own temporary independent recounts do not enter filing execution."
+    },
+    "F1": {
+      "status": "PASS_LOCAL_HOLD_RELEASE",
+      "evidence": "Scope line, equations/code map, <=65word cell and exact local preview verified; hosted URL verification pending release."
+    },
+    "F2": {
+      "status": "PASS_LOCAL_HOLD_RELEASE",
+      "evidence": "Exact251-path prospective RER diff and restricted future path/blob proposal bound; conditional maintainer MODELS patch separately audited. Public release links remain pending."
+    },
+    "F3": {
+      "status": "COMPLETED_LOCAL_AUDIT_HOLD_RELEASE",
+      "evidence": "Every applicable item has a signed disposition. Local work is finished; actual public/release qualifications prevent SUBMITTABLE."
+    },
+    "F4": {
+      "status": "EXCLUDED_BY_OWNER",
+      "evidence": "No PR or push; no implicit authorization for public task, pin move or posting."
+    }
+  },
+  "G_dispositions": {
+    "G0": "PASS",
+    "G1": "HOLD_PUBLIC_TIMING",
+    "G2": "PASS_HISTORICAL_EXECUTION",
+    "G3": "PASS",
+    "G4": "PASS_LOCAL",
+    "G5": "PASS_LOCAL_HOLD_HOSTED_VIEW",
+    "G6": "COMPLETED_SCIENTIFIC_PASS",
+    "G7": "PASS_SAME_CANDIDATE_LOCAL_HOLD_PUBLIC_PIN",
+    "G8": "PASS_LITERAL_PRIMARY",
+    "G9": "NOT_FILED"
+  },
+  "A6_each_choice": [
+    {
+      "piece": "Q=0 law, pi/5, sectors, sharp L\u00fcders return",
+      "status": "PASS",
+      "reason": "Registered primitive, not a neutrino charge/mass fit."
+    },
+    {
+      "piece": "Prior2/N contrast recipe",
+      "status": "PASS",
+      "reason": "Tracked rest_gate/CLOCK_FIELD task fixes phase2/N for prior chart/refinement work. Contrast is independently booked; chart mass calibration is not inherited as physical inertia."
+    },
+    {
+      "piece": "Choice among prior source families / census",
+      "status": "PASS",
+      "reason": "Target-aware search explicitly disclosed. The actual complete compatible prior axial-guide menu includes weak+fixedstrong on everyboard, bothstations, allwindings/products/refusals. Lightness classifies outputs; no ratio-based input enrollment or winning member substituted for the census."
+    },
+    {
+      "piece": "Native guide, polarizers and wire",
+      "status": "PASS",
+      "reason": "Prior OW30 apparatus and whole-register task fix its operator family. Same guide/rod/time reader weighs weak and reference; kinetic guide is not called an independently emerging continuum."
+    },
+    {
+      "piece": "Upper f / axial e source contract",
+      "status": "PASS",
+      "reason": "Actual positive emitted source gap and prior axial-blank interface fix the contract. Old ground-blank/lower sources remain distinct, with no absolute-value repair of a negative branch."
+    },
+    {
+      "piece": "Fixed sqrt2 reference",
+      "status": "PASS",
+      "reason": "Prior native clock/source calibration, not scanned to fit a neutrino mass or19-fold ratio."
+    },
+    {
+      "piece": "Grating and four signed windings",
+      "status": "PASS",
+      "reason": "Measurement preparation; independent native SWAP counts supply q. All admitted windings retained; q is not read from a hidden supplied label."
+    },
+    {
+      "piece": "Local launch filters and lags",
+      "status": "PASS",
+      "reason": "Actual unresolved local filters preserve q with1/2admission; every firstNO retained. Lags identify the inverse, no programmed band polarization supplies speed."
+    },
+    {
+      "piece": "Common rod and strong hand",
+      "status": "PASS",
+      "reason": "Actual port arrivals and independent strong-hand boundary records; duration ratio retained and same-board rod cancels. No weak-hand or cross-mesh scaling trick."
+    },
+    {
+      "piece": "Current medium, host and source join",
+      "status": "PASS",
+      "reason": "Cooled donor retained; actual2/2/1-hole calibration, generic all-input tag effect carries zero to changed internal rays and guide words."
+    },
+    {
+      "piece": "Eight-turn heavy control",
+      "status": "PASS",
+      "reason": "Declared adversarial changed controller, same weak emitted material/rod, observed8-hand duration. Not a new predicted mass or primary calibration."
+    }
+  ],
+  "strongest_partial_case_and_response": "The strongest partial-credit case is that the author sought lightness, chose a weak phase and installed a matter-wave guide. Prior2/N existence alone would not answer the choice among prior outputs. The actual record contains the complete independently fixed compatible axial-guide program: every prior rest_gate booking on its registered board plus the fixed strong reference on each board, both stations, four signed windings and all source/refusal outcomes. Search motivation remains target-aware; no prehistory is invented. Under the existential published criterion, identifying light members among this complete output census differs from enrolling only a winning input. The fixed f/e contract comes from the prior axial blank and positive emitted-gap interface. Raw q/current/time observations infer inertia independently of standing phase, and the same-source8-turn control reverses ordering. This meets the finite bar without a mass fit; it does not establish every context is light or an intrinsic SM/eV mass. M5\u26a0 lacked identification of actual ejecta with its neutral candidate, M4\u26a0 postulated a wave-center unit and M8\ud83d\udea7 lacked native dynamics. The actual source/current/native-flight join resolves those specific deficits without adding full Lorentz or SM requirements only here.",
+  "findings": [
+    {
+      "id": "R1",
+      "issue": "Current pilot omitted cooled donor",
+      "status": "Verified resolved",
+      "verified_resolution": "Invalid pilot preserved as B-bound rejected history; active source uses actual2/2/1-hole field and78configuration walk."
+    },
+    {
+      "id": "R2",
+      "issue": "Unavailable/q-erasing launch read and self-cancelling weak clock",
+      "status": "Verified resolved",
+      "verified_resolution": "Actual local unresolved e+R/L filters, firstNO outcomes, independent strong hand and same physical rod."
+    },
+    {
+      "id": "R3",
+      "issue": "Prior existence alone did not settle target-aware source-family selection",
+      "status": "Verified resolved",
+      "verified_resolution": "CENSUS/ANCESTRY/CHOICES expose actual search and complete compatible prior input acquisition; all heavy outputs remain."
+    },
+    {
+      "id": "R4",
+      "issue": "Raw control check used stored correlation/clock summaries",
+      "status": "Verified resolved",
+      "verified_resolution": "Zero-coin raw offdiagonals and intervals, heavy clock field and8-reference duration are checked; own mutations reject."
+    },
+    {
+      "id": "R5",
+      "issue": "Optional LocalCharge and rejected-pilot originals were absent active sourceA",
+      "status": "Verified resolved",
+      "verified_resolution": "Unused active dependency removed; five rejected pilot files explicitly B-bound historical snapshots, not active A inputs."
+    },
+    {
+      "id": "R6",
+      "issue": "Prospective E5 metadata/harness differed from tested working tree",
+      "status": "Verified resolved",
+      "verified_resolution": "Scoped2-row generated overlay and test harness included; exact clean prospective tree all4checks/85tests pass."
+    }
+  ],
+  "unresolved_scientific_findings": [],
+  "unresolved_authorized_local_findings": [],
+  "release_gate_dispositions": [
+    {
+      "id": "G1/D3",
+      "status": "HOLD_RELEASE",
+      "reason": "Historical work is honestly labelled; pushed pre-run terms, upstream task registration and any claimed confirmatory execution have not occurred. Guarded future execution terms are prepared."
+    },
+    {
+      "id": "G7/D2/E2/F2",
+      "status": "HOLD_RELEASE",
+      "reason": "The current public pin is Interval Echo; exact Mamenas-Visser sourceA and this local publication proposal have not been anonymously retrieved or adopted. Pin transition is explicit, with no old-law marks inherited."
+    },
+    {
+      "id": "F1/G5",
+      "status": "HOLD_RELEASE",
+      "reason": "Exact local HTML, archive/sampler scope and desktop/mobile tests are verified. A hosted anonymous public simulator URL has not been deployed or verified."
+    },
+    {
+      "id": "F4/G9",
+      "status": "EXCLUDED_BY_OWNER",
+      "reason": "Owner instruction is no PR or push. No public release, pin move, upstream task, PR or maintainer award is authorized or asserted."
+    }
+  ],
+  "clean_exact_tree_checks": {
+    "evaluate": 0,
+    "private_links": 0,
+    "docs_policy": 0,
+    "pytest": {
+      "exit": 0,
+      "passed": 85
+    },
+    "broader_working_pytest_passed_separately": 578
+  },
+  "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "upstream_actions": [],
+  "review_markdown_sha256": "e5386bc7e2a9bf5931ed73f8b1b9cb660b743e8f52e9518dd699b9da8a5b4a30"
+}

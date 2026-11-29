@@ -4,6 +4,8 @@ import json
 
 import numpy as np
 
+from model.experiments.replay_comparison import check_replay
+
 from . import __main__ as bench
 
 
@@ -31,7 +33,8 @@ def test_only_counted_singlet_spectra_enter_the_rectangles_and_the_dark_control_
                 decoded = bench.decode(
                     cell["counts"], cell["reference"], cell["coarse"]
                 )
-                assert decoded == cell["read"] and decoded["status"] == "resolved"
+                check_replay(decoded, cell["read"])
+                assert decoded["status"] == "resolved"
                 assert decoded["held_stop"] == 79
                 assert (
                     min(

@@ -5,6 +5,8 @@ import numpy as np
 import pytest
 from scipy.linalg import block_diag, expm
 
+from model.experiments.replay_comparison import check_replay
+
 from . import __main__ as m
 
 
@@ -114,7 +116,7 @@ def test_count_only_decoding_controls_and_held_conjugate_lines():
             lab["contact_control"],
             lab["dephased_after_transfer"],
         ]:
-            assert m.decode(bank["bins"]) == bank["readout"]
+            check_replay(m.decode(bank["bins"]), bank["readout"])
         training = {
             k: bank["readout"]["joint_colour_lines"][0]
             for k, bank in additive.items()

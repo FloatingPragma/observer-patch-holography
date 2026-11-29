@@ -3,10 +3,10 @@
   "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
   "original_MODELS_git_blob": "442b165745c1a8d8a147578e53f7ac8a6cd5351f",
   "original_MODELS_sha256": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f",
-  "proposed_MODELS_sha256": "1e2de03d884d9418edb072474291ea74d21271aa701785bf01dd5772fe401ca5",
-  "proposal_patch_sha256": "b03b5ce4f50c3e8a6dbd24c332def90642f954879cfb68380a84592141c83cc3",
+  "proposed_MODELS_sha256": "031a545f8a5f16f2120a53ecb504e53feedfafa9a8fc6718d785fa975bc7668c",
+  "proposal_patch_sha256": "87e99dc4fa7f2e9238e6d861a92734568fc99981bc116f7ff91baa0f3e669076",
   "historical_column_sha256": "cfe6db24c62d01a53a3eb79d8789060374bb98a3dc19557ba753248e72d29a31",
-  "scope": "Exact conditional31-row column replacement, matching matrix icons and score counts. Source/pin and any canonical briefing integration need the maintainer pin decision plus release verification. No previous law award transfers; original complete MODELS file remains unchanged upstream.",
+  "scope": "Exact conditional31-row column replacement, matching matrix icons and score counts. Source/pin and any canonical briefing integration need the maintainer pin decision plus release verification. No previous law award transfers; original complete MODELS file remains unchanged upstream. The maintainer-only scoreboard, matrix and model-section order follow the stated coverage ranking; all other model cell contents are preserved by model identity.",
   "expected_counts": {
     "validated": 2,
     "partial": 0,
@@ -14,5 +14,15 @@
     "planned": 29,
     "total": 31
   },
-  "patch_application_verified": true
+  "patch_application_verified": true,
+  "proposed_model_order": [
+    "M5",
+    "M7",
+    "M4",
+    "M6",
+    "M10",
+    "M8",
+    "M9"
+  ],
+  "format_validation_report": "MODELS_FORMAT_CHECK.json"
 }

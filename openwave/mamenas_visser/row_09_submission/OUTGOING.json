@@ -23,5 +23,6 @@
   "pr_draft_sha256": "ab8c3466f8f3c5999f30173a1105b4667d333139a5e10ebd4af1d6e006be4346",
   "pin_transition": "PIN_TRANSITION.json",
   "publication_plan": "Root temporary-index child of sourceA containing both submission packets, tools/openwave_previews and a minimal OW-08/OW-09 local assessment plus generated evaluation overlay derived from clean sourceA, preserving the other29 rows. An external exact RER diff binds every changed path; a separate maintainer-only MODELS proposal handles the upstream pin transition. No ordinary workspace commit, push or upstream edit.",
-  "evaluation_overlay_sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d"
+  "evaluation_overlay_sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+  "test_collection_harness": "The prospective source publication also includes the small byte-checking archived-test collection harness in openwave/mamenas_visser/conftest.py, bound by the external TEST_HARNESS.json and proposed diff. It changes no physics or standalone headline import."
 }

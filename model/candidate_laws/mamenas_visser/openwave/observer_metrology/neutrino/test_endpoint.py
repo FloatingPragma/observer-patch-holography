@@ -4,6 +4,8 @@ import json
 import numpy as np
 import pytest
 from model.experiments.mamenas_visser import defect_field as field
+from model.experiments.replay_comparison import check_replay
+
 from . import __main__ as study
 
 
@@ -66,7 +68,7 @@ def test_positional_multiplicities_and_threshold_calibration():
 
 def test_detector_banks_replay_and_external_comparisons():
     record = json.loads((study.HERE / "results.json").read_bytes())
-    assert study.run() == record
+    check_replay(study.run(), record)
     for station in record["labs"]:
         lo, hi = [
             station["programs"][name]["analysis"]["squared_offset_chart"]

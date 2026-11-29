@@ -172,6 +172,77 @@ index 30f35a9b50e37489810d687cf9cfa8b4b70b7a0f..875eb374d653133409567e0814757e8b
              }
            }
          },
+diff --git a/openwave/mamenas_visser/conftest.py b/openwave/mamenas_visser/conftest.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..8f455cc615d5a9f54b180696e1fc23ed294f9cd5
+--- /dev/null
++++ b/openwave/mamenas_visser/conftest.py
+@@ -0,0 +1,65 @@
++"""Collect byte-verified staged tests under their original Python package names."""
++import importlib
++import importlib.util
++import json
++import sys
++from functools import cache
++from pathlib import Path
++
++import pytest
++
++STAGING = Path(__file__).resolve().parent
++REPO = STAGING.parents[1]
++# These sealed archives retain relative imports into the original law package.
++STAGED_SOURCES = {
++    STAGING / "row_09_native_energy_transfer" / "payload": STAGING / "row_09_native_energy_transfer",
++    **{manifest.parent: manifest.parent for manifest in STAGING.glob("*/SOURCE_MAP.json")
++       if (manifest.parent / "evidence").is_dir()},
++}
++
++
++@cache
++def verified_modules(base, packet):
++    source_map = json.loads((packet / "SOURCE_MAP.json").read_text())
++    modules = {}
++    # Some packets record dependency checksums beside the evidence path map.
++    for relative, source in source_map.get("evidence", source_map).items():
++        staged = base / relative
++        if staged.suffix != ".py" or not staged.name.startswith("test_"):
++            continue
++        if (REPO / source).read_bytes() != staged.read_bytes():
++            raise pytest.UsageError(f"{staged.relative_to(STAGING)} differs from its recorded source")
++        modules[staged] = ".".join(Path(source).with_suffix("").parts)
++    return modules
++
++
++class PacketHeadlineModule(pytest.Module):
++    """Keep a standalone packet's absolute import bound to its own reader."""
++
++    def _getobj(self):
++        with pytest.MonkeyPatch.context() as context:
++            context.syspath_prepend(str(self.path.parent))
++            spec = importlib.util.spec_from_file_location("headline", self.path.with_name("headline.py"))
++            reader = importlib.util.module_from_spec(spec)
++            context.setitem(sys.modules, "headline", reader)
++            spec.loader.exec_module(reader)
++            qualified = ".".join(self.path.relative_to(REPO).with_suffix("").parts)
++            return importlib.import_module(qualified)
++
++
++class StagedSourceModule(pytest.Module):
++    def _getobj(self):
++        return importlib.import_module(self.source_module)
++
++
++def pytest_pycollect_makemodule(module_path, parent):
++    if module_path.name == "test_headline.py" and module_path.with_name("headline.py").is_file():
++        return PacketHeadlineModule.from_parent(parent, path=module_path)
++    for base, packet in STAGED_SOURCES.items():
++        if module_path.is_relative_to(base):
++            qualified = verified_modules(base, packet).get(module_path)
++            if qualified is not None:
++                node = StagedSourceModule.from_parent(parent, path=module_path)
++                node.source_module = qualified
++                return node
++    return None
 diff --git a/openwave/mamenas_visser/row_08_submission/CELL.md b/openwave/mamenas_visser/row_08_submission/CELL.md
 new file mode 100644
 index 0000000000000000000000000000000000000000..e984bcc590ac87f881bd8a54cf1e07cf78d0a1c2
@@ -430,7 +501,7 @@ index 0000000000000000000000000000000000000000..9845799958614a51fec4adf111b927c9
 +}
 diff --git a/openwave/mamenas_visser/row_08_submission/MANIFEST.sha256 b/openwave/mamenas_visser/row_08_submission/MANIFEST.sha256
 new file mode 100644
-index 0000000000000000000000000000000000000000..a766e29da0b4feef2c818e2b1c4ed34eda23e298
+index 0000000000000000000000000000000000000000..885847334dacfa2b2bb80c6d29d18d8dce5d359b
 --- /dev/null
 +++ b/openwave/mamenas_visser/row_08_submission/MANIFEST.sha256
 @@ -0,0 +1,117 @@
@@ -444,7 +515,7 @@ index 0000000000000000000000000000000000000000..a766e29da0b4feef2c818e2b1c4ed34e
 +ef34c4e67dead433dc06984170d228dc075bd1219dc55d4d8166019a02fe2548  ENVIRONMENT.json
 +c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d  EVALUATION_OVERLAY.json
 +a76f08d8c45c0122f79fa7a93b74b62110587f97a157057e018e3eb109eec658  METHOD_NOTE.md
-+932eba51709284a58e68f39748b211bf4d7fd1ff3c7f21f65664b4e0fee2c56a  OUTGOING.json
++844a1adde74e2df300a19735a58ef5abe99851d3cc801501723128cd522db070  OUTGOING.json
 +04844d66cc14b44380f35d306d7ef434f970040bb8681246a9ff4ecc4a58276c  PIN.md
 +b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377  PIN_TRANSITION.json
 +e3ecd78e099b705c7e6c244a21190c05dccb478d0a79d7981eee101793b41b66  PREREG.json
@@ -579,10 +650,10 @@ index 0000000000000000000000000000000000000000..04fa094bbf6d1ffedccc89cb2cdbe795
 +This is a finite apparatus-mediated annihilation/neutral-energy-export result on the declared native observer construction. No Maxwell mode, free photon identity, Standard Model mass, universal CPT theorem or positronium multiplicity is computed. All simulation draws are labelled as samplers of the calculated complete laws. Counting, phase, gain and common-hand uncertainties are retained in the receipts and bounded readers. The original source and the reader are the same registers, rather than separately prepared lookalikes.
 diff --git a/openwave/mamenas_visser/row_08_submission/OUTGOING.json b/openwave/mamenas_visser/row_08_submission/OUTGOING.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..88fef1a4d20fb986a4d6c33e61037d4386f1ce10
+index 0000000000000000000000000000000000000000..de9952f03699877fde666634b7a87b86746abe96
 --- /dev/null
 +++ b/openwave/mamenas_visser/row_08_submission/OUTGOING.json
-@@ -0,0 +1,18 @@
+@@ -0,0 +1,19 @@
 +{
 +  "schema": "oph.mv.ow08.local_outgoing.v1",
 +  "destination": "openwave-labs/openwave; future restricted column path openwave/xperiments/m10_oph/",
@@ -599,7 +670,8 @@ index 0000000000000000000000000000000000000000..88fef1a4d20fb986a4d6c33e61037d43
 +  "upstream_task": null,
 +  "owner_instruction": "No PR or push",
 +  "platform_award_claimed": false,
-+  "evaluation_overlay_sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d"
++  "evaluation_overlay_sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
++  "test_collection_harness": "The prospective source publication also includes the small byte-checking archived-test collection harness in openwave/mamenas_visser/conftest.py, bound by the external TEST_HARNESS.json and proposed diff. It changes no physics or standalone headline import."
 +}
 diff --git a/openwave/mamenas_visser/row_08_submission/PIN.md b/openwave/mamenas_visser/row_08_submission/PIN.md
 new file mode 100644
@@ -1360624,7 +1360696,7 @@ index 0000000000000000000000000000000000000000..2d29386152327f81c7e00dbf49e9c749
 +Scientific PASS, local reproducibility, filing clearance, owner release and official award are distinct records. The owner explicitly requested no PR or push.
 diff --git a/openwave/mamenas_visser/row_09_submission/MANIFEST.sha256 b/openwave/mamenas_visser/row_09_submission/MANIFEST.sha256
 new file mode 100644
-index 0000000000000000000000000000000000000000..1aaf544e1272ea2a180c28ff674f24e638d8677e
+index 0000000000000000000000000000000000000000..db9637702cbec75cdce3eb75ce4c1e1e162cc87d
 --- /dev/null
 +++ b/openwave/mamenas_visser/row_09_submission/MANIFEST.sha256
 @@ -0,0 +1,121 @@
@@ -1360645,7 +1360717,7 @@ index 0000000000000000000000000000000000000000..1aaf544e1272ea2a180c28ff674f24e6
 +c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d  EVALUATION_OVERLAY.json
 +a4113b6761a2342ac8108a7f83636751c6ee24086c6671626141073c5c891a82  GATES.md
 +85814f3a1fff5c93f0d693bcec2cac71eb02604871d85493da1440883873a4a7  METHOD_NOTE.md
-+b2724f4ac1c38fed8975784e49022c6c02d35b0fd27315b439373ef035ff8b9c  OUTGOING.json
++7f4201631b5b21c9cc8ce0788f9f044600c3f3edf3370d1e3068196c6207fd04  OUTGOING.json
 +f6ee154d089683e48b276285910770e95874bd257db011bed3d57ca014d7cf4d  PIN.md
 +b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377  PIN_TRANSITION.json
 +eff6f3f4a013930570d9b5dc8d8e8ffa537511bf8a21ab23c27a4d2323cb75ea  PREREG.json
@@ -1360780,10 +1360852,10 @@ index 0000000000000000000000000000000000000000..c847eee714b392cb35d8391cad7cb16c
 +The source/field/current code and proof are under evidence/current_attachment. The emission, preparation, physical route, actual local filters, spatial fringe, rail correlation, clock, pulse and heavy-control code and proof are under evidence/weak_inertia. SOURCE_MAP.json binds their exact ancestors and dependencies. The standalone headline independently rebuilds the finite configuration walk and decodes all headline quantities from raw records. It imports no numerical model or reviewer script.
 diff --git a/openwave/mamenas_visser/row_09_submission/OUTGOING.json b/openwave/mamenas_visser/row_09_submission/OUTGOING.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..1a724ee3737ba371d367f7f709e912eb7a4a86ab
+index 0000000000000000000000000000000000000000..3e28c3206b1a8193c39552070e28c9043a0bdb86
 --- /dev/null
 +++ b/openwave/mamenas_visser/row_09_submission/OUTGOING.json
-@@ -0,0 +1,27 @@
+@@ -0,0 +1,28 @@
 +{
 +  "schema": "oph.mv.ow09_outgoing_local_version.v1",
 +  "type": "Complete local full-criterion filing preparation; no upstream operation",
@@ -1360809,7 +1360881,8 @@ index 0000000000000000000000000000000000000000..1a724ee3737ba371d367f7f709e912eb
 +  "pr_draft_sha256": "ab8c3466f8f3c5999f30173a1105b4667d333139a5e10ebd4af1d6e006be4346",
 +  "pin_transition": "PIN_TRANSITION.json",
 +  "publication_plan": "Root temporary-index child of sourceA containing both submission packets, tools/openwave_previews and a minimal OW-08/OW-09 local assessment plus generated evaluation overlay derived from clean sourceA, preserving the other29 rows. An external exact RER diff binds every changed path; a separate maintainer-only MODELS proposal handles the upstream pin transition. No ordinary workspace commit, push or upstream edit.",
-+  "evaluation_overlay_sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d"
++  "evaluation_overlay_sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
++  "test_collection_harness": "The prospective source publication also includes the small byte-checking archived-test collection harness in openwave/mamenas_visser/conftest.py, bound by the external TEST_HARNESS.json and proposed diff. It changes no physics or standalone headline import."
 +}
 diff --git a/openwave/mamenas_visser/row_09_submission/PIN.md b/openwave/mamenas_visser/row_09_submission/PIN.md
 new file mode 100644

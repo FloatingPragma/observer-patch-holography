@@ -1,14 +1,15 @@
 {
   "schema": "oph.mv.ow08_ow09.prospective_diff.v1",
   "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
-  "review_payload_tree": "b7e98c65193375155861b8a0099d452fe1981afd",
+  "review_payload_tree": "d48b70cf9b1bb2b8d55630a087acc340e3be298e",
   "rer_diff": "PROPOSED_RER.diff",
-  "rer_diff_sha256": "32674da4654ec01f1a883862ecd973f361969c5c9eafaa7cff3ad98bf1510854",
-  "rer_diff_bytes": 51903076,
+  "rer_diff_sha256": "6b6324f9d13677f5f1f873c89f5bd7f84cb4acc33791d3aa3c26fb45ba3305e5",
+  "rer_diff_bytes": 51906685,
   "changed_paths": [
     "model/candidate_laws/mamenas_visser/EVALUATION.json",
     "model/evaluation/EVIDENCE.md",
     "model/evaluation/openwave_criteria.json",
+    "openwave/mamenas_visser/conftest.py",
     "openwave/mamenas_visser/row_08_submission/CELL.md",
     "openwave/mamenas_visser/row_08_submission/CHECKLIST.md",
     "openwave/mamenas_visser/row_08_submission/CLAUSES.md",
@@ -267,9 +268,9 @@
     "openwave/mamenas_visser/row_08_submission/DESIGN.md": "2a04ea99ff0f9c3ef57e8f6e7ca8bd9e7606187d35db1167f8f98bd73d79f2ee",
     "openwave/mamenas_visser/row_08_submission/ENVIRONMENT.json": "ef34c4e67dead433dc06984170d228dc075bd1219dc55d4d8166019a02fe2548",
     "openwave/mamenas_visser/row_08_submission/EVALUATION_OVERLAY.json": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
-    "openwave/mamenas_visser/row_08_submission/MANIFEST.sha256": "26733268cbf902088f03e48c24e329e29438589df60bd0c4597bc616fc090ff6",
+    "openwave/mamenas_visser/row_08_submission/MANIFEST.sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
     "openwave/mamenas_visser/row_08_submission/METHOD_NOTE.md": "a76f08d8c45c0122f79fa7a93b74b62110587f97a157057e018e3eb109eec658",
-    "openwave/mamenas_visser/row_08_submission/OUTGOING.json": "932eba51709284a58e68f39748b211bf4d7fd1ff3c7f21f65664b4e0fee2c56a",
+    "openwave/mamenas_visser/row_08_submission/OUTGOING.json": "844a1adde74e2df300a19735a58ef5abe99851d3cc801501723128cd522db070",
     "openwave/mamenas_visser/row_08_submission/PIN.md": "04844d66cc14b44380f35d306d7ef434f970040bb8681246a9ff4ecc4a58276c",
     "openwave/mamenas_visser/row_08_submission/PIN_TRANSITION.json": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
     "openwave/mamenas_visser/row_08_submission/PREREG.json": "e3ecd78e099b705c7e6c244a21190c05dccb478d0a79d7981eee101793b41b66",
@@ -392,9 +393,9 @@
     "openwave/mamenas_visser/row_09_submission/ENVIRONMENT.json": "25a0ad93b21b6da038534404277d872b3497e5e6171365282a8fc4653abc0d55",
     "openwave/mamenas_visser/row_09_submission/EVALUATION_OVERLAY.json": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
     "openwave/mamenas_visser/row_09_submission/GATES.md": "a4113b6761a2342ac8108a7f83636751c6ee24086c6671626141073c5c891a82",
-    "openwave/mamenas_visser/row_09_submission/MANIFEST.sha256": "9d2be5832591790aeac5a5caaf78d4f07f433e6eb59d9f768c7c59f4c97852f7",
+    "openwave/mamenas_visser/row_09_submission/MANIFEST.sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
     "openwave/mamenas_visser/row_09_submission/METHOD_NOTE.md": "85814f3a1fff5c93f0d693bcec2cac71eb02604871d85493da1440883873a4a7",
-    "openwave/mamenas_visser/row_09_submission/OUTGOING.json": "b2724f4ac1c38fed8975784e49022c6c02d35b0fd27315b439373ef035ff8b9c",
+    "openwave/mamenas_visser/row_09_submission/OUTGOING.json": "7f4201631b5b21c9cc8ce0788f9f044600c3f3edf3370d1e3068196c6207fd04",
     "openwave/mamenas_visser/row_09_submission/PIN.md": "f6ee154d089683e48b276285910770e95874bd257db011bed3d57ca014d7cf4d",
     "openwave/mamenas_visser/row_09_submission/PIN_TRANSITION.json": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
     "openwave/mamenas_visser/row_09_submission/PREREG.json": "eff6f3f4a013930570d9b5dc8d8e8ffa537511bf8a21ab23c27a4d2323cb75ea",
@@ -511,16 +512,19 @@
     "model/evaluation/EVIDENCE.md": "81f437d222c9d71d9a4c0a9f314e28c16670b59270a8d23eed9eeab60091a4ab",
     "model/evaluation/openwave_criteria.json": "91b9e447ff3233e7ea140df7a4e5e55e8cce6530c1ec176317b7b8f018843dad"
   },
+  "test_harness": {
+    "openwave/mamenas_visser/conftest.py": "27e23ef72ed8104f4e9d5d83551a0817975cbc264eaf9923ce33fd8ff7ecca35"
+  },
   "evaluation_overlay_report_sha256": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
   "packets": {
     "row_08_submission": {
-      "manifest_sha256": "26733268cbf902088f03e48c24e329e29438589df60bd0c4597bc616fc090ff6",
+      "manifest_sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
       "payload_files": 117,
       "cell_sha256": "0ad2c607e91e577e0a5230138c634ffc881b4ed34c52f9d29ccb00d63460fd66",
       "pr_draft_sha256": "d028118bb850c8d5cf3ed0412bda2fa06a039aa6c325994fefcdacdfcd69e905"
     },
     "row_09_submission": {
-      "manifest_sha256": "9d2be5832591790aeac5a5caaf78d4f07f433e6eb59d9f768c7c59f4c97852f7",
+      "manifest_sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
       "payload_files": 121,
       "cell_sha256": "d275f743107a71943f90ec1a4c180212d62fe9cfb515ddc8b1c72fc9a5f8e6bc",
       "pr_draft_sha256": "ab8c3466f8f3c5999f30173a1105b4667d333139a5e10ebd4af1d6e006be4346"
@@ -575,7 +579,7 @@
     },
     "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/MANIFEST.sha256": {
       "rer_path": "openwave/mamenas_visser/row_08_submission/MANIFEST.sha256",
-      "sha256": "26733268cbf902088f03e48c24e329e29438589df60bd0c4597bc616fc090ff6",
+      "sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
       "bytes": 13152
     },
     "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/METHOD_NOTE.md": {
@@ -585,8 +589,8 @@
     },
     "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/OUTGOING.json": {
       "rer_path": "openwave/mamenas_visser/row_08_submission/OUTGOING.json",
-      "sha256": "932eba51709284a58e68f39748b211bf4d7fd1ff3c7f21f65664b4e0fee2c56a",
-      "bytes": 1504
+      "sha256": "844a1adde74e2df300a19735a58ef5abe99851d3cc801501723128cd522db070",
+      "bytes": 1794
     },
     "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_08_submission/PIN.md": {
       "rer_path": "openwave/mamenas_visser/row_08_submission/PIN.md",
@@ -1200,7 +1204,7 @@
     },
     "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/MANIFEST.sha256": {
       "rer_path": "openwave/mamenas_visser/row_09_submission/MANIFEST.sha256",
-      "sha256": "9d2be5832591790aeac5a5caaf78d4f07f433e6eb59d9f768c7c59f4c97852f7",
+      "sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
       "bytes": 13444
     },
     "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/METHOD_NOTE.md": {
@@ -1210,8 +1214,8 @@
     },
     "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/OUTGOING.json": {
       "rer_path": "openwave/mamenas_visser/row_09_submission/OUTGOING.json",
-      "sha256": "b2724f4ac1c38fed8975784e49022c6c02d35b0fd27315b439373ef035ff8b9c",
-      "bytes": 2166
+      "sha256": "7f4201631b5b21c9cc8ce0788f9f044600c3f3edf3370d1e3068196c6207fd04",
+      "bytes": 2456
     },
     "openwave/xperiments/m10_oph/research/mamenas_visser_particles_90ac/row_09_submission/PIN.md": {
       "rer_path": "openwave/mamenas_visser/row_09_submission/PIN.md",

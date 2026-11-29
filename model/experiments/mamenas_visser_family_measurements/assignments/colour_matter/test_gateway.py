@@ -4,6 +4,8 @@ from itertools import permutations
 import numpy as np
 from scipy.linalg import expm
 
+from model.experiments.replay_comparison import check_replay
+
 from . import __main__ as m
 
 
@@ -136,9 +138,9 @@ def test_held_predictions_archive_words_controls_and_atlas():
             if total in (1, 2):
                 energy = lab["occupied_to_empty_meter"]
                 for mode, val in energy.items():
-                    assert (
-                        m.meter_reader(val["coincident_empty_sites_and_meter_clicks"])
-                        == val
+                    check_replay(
+                        m.meter_reader(val["coincident_empty_sites_and_meter_clicks"]),
+                        val,
                     )
                 assert energy["native idle meter"]["grid_lines"] == []
                 assert energy["native idle meter"]["maximum_probability_upper"] < 0.0004

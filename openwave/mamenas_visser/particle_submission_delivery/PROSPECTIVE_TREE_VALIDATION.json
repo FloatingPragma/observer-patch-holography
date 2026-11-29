@@ -1,0 +1,62 @@
+{
+  "schema": "oph.mv.prospective_tree_validation.v1",
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "payload_tree": "d48b70cf9b1bb2b8d55630a087acc340e3be298e",
+  "private_validation_commit": "6a8500ad3440393fdaaa20d957eb2054e1c8b61f",
+  "clean_checkout_before_checks": true,
+  "shared_branch_index_untouched": true,
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "model",
+        "evaluate",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.159,
+      "stdout": "evaluation files are current\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/check_private_links.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.604,
+      "stdout": "private links: 0 file(s)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/check_docs_policy.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.048,
+      "stdout": "docs policy OK: 19 files, 0 known violation(s) exempted\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "model/candidate_laws/mamenas_visser/openwave",
+        "openwave/mamenas_visser"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.527,
+      "stdout": "........................................................................ [ 84%]\n.............                                                            [100%]\n85 passed in 3.37s\n",
+      "stderr": ""
+    }
+  ],
+  "clean_checkout_after_checks": true
+}

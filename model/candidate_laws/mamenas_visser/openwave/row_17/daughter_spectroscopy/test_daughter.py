@@ -6,8 +6,11 @@ import numpy as np
 import pytest
 from model.candidate_laws.mamenas_visser import candidate as law
 
+from model.experiments.replay_comparison import check_replay
+
 from .instrument import commissioned, direct_history, pulse_read
 from .measure import run
+from .review.audit_check import audit
 
 
 def test_energy_response_from_one_port_reductions():
@@ -45,6 +48,21 @@ def test_first_hit_and_closed_receiver_are_different_records():
 
 
 def test_stored_evidence_and_physical_mutation():
-    assert run()==json.loads((Path(__file__).parent/"results.json").read_text())
-    with pytest.raises(ValueError,match="transfer hazard"):
+    folder = Path(__file__).parent
+    archived = json.loads((folder / "results.json").read_text())
+    replayed = run()
+    thresholds = json.loads((folder / "THRESHOLDS.json").read_text())
+
+    # A platform-specific multinomial rejection can advance the seed stream.
+    # Check both complete draw banks against the independent finite record law.
+    for report in (archived, replayed):
+        audit(report, thresholds, weakened=False)
+
+    def without_seeded_draws(report):
+        protocol = dict(report["sample"])
+        del protocol["seeded_draws"]
+        return {**report, "sample": protocol}
+
+    check_replay(without_seeded_draws(replayed), without_seeded_draws(archived))
+    with pytest.raises(ValueError, match="transfer hazard"):
         run(weaken_aperture=True)
