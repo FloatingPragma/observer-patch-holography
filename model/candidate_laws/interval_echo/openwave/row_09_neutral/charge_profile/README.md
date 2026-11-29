@@ -10,7 +10,7 @@ Observers can compare spatial charge profiles even if they describe the edge in 
 
 Each full-pulse sign has six independent simulated acquisition banks of 2³⁸ original starts. The negative input gives 1,245,274 resolved pairs and the positive input gives 1,248,385. The source and receiver recorded 3,298,532,389,669 refusals or missed arrivals on those starts combined. The neighboring half-pulse banks resolve both charged and neutral outcomes. A depleted donor gives zero resolved pairs in both independently prepared controls.
 
-This fixes the material composition at the stated spatial resolution and appointment. Identifying a neutrino at longer wavelengths needs the propagating response of this same product and a flavour measurement identified by its charged partner. [Observer particle catalogue](../../../../../../docs/registers/PARTICLE_RECORDS.md)
+This fixes the material composition at the stated spatial resolution and appointment. Identifying a neutrino at longer wavelengths needs the propagating response of this same product and a flavour measurement identified by its charged partner.
 
 To reproduce from the repository root, run the following.
 

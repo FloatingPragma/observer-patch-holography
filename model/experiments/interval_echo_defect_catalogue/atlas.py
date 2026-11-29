@@ -40,7 +40,7 @@ PATHS = {
     "spin": "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain",
     "polar": "model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring",
     "sphere": "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population",
-    "records": "docs/registers/PARTICLE_RECORDS.md",
+    "records": "model/candidate_laws/interval_echo/SCORECARD.md",
 }
 
 
@@ -496,7 +496,7 @@ def census_guide(catalogue, particle_rows, resolution):
                 "The plates below contain one labelled tile for every rotation class. Search an exact twelve-digit word in the SVG.",
                 "small",
             ),
-            link(45, 1462, "Complete species register ↗", PATHS["records"]),
+            link(45, 1462, "Particle identifications ↗", PATHS["records"]),
         ]
     )
     return r

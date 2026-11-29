@@ -10,7 +10,7 @@ A station can write a separate continuous phase on each of its twelve ternary po
 
 Two stations measure relative phase using independently split units as references. With zero, one and two reference units their sign guesses reach 50.16%, 75.13% and 85.30%. A separate detector distinguishes opposite orbital current profiles on the five-arm rings of the native cell. [Shared-reference phase records](../../experiments/interval_echo_consensus/inventory_effects/shared_reference/README.md) · [Native orbital current](../../experiments/interval_echo_gauge/matter_class/ring_current/README.md)
 
-After a receiver balances an arriving charge against a donor, a meter covering both output ports reads zero. Two addressed meters resolve the individual opposite signs. [Particle record catalogue](../../../docs/registers/PARTICLE_RECORDS.md)
+After a receiver balances an arriving charge against a donor, a meter covering both output ports reads zero. Two addressed meters resolve the individual opposite signs.
 
 Two independent bases of local vacancy readouts now establish a coherent three-state channel on a three-arm material guide. Changing the observers’ arm origins, orientations and phase references preserves the full records. A separate twelve-port periodic drive gives three distinct clock rates with the charged-lepton-like ratios at its programmed phase. [Three-state material channel](../../experiments/interval_echo_angular/charged_orientation/three_arm_spin/cyclic_charge/README.md) · [Charged clock and drive controls](../../experiments/interval_echo_lepton_register/phase_feedback/README.md)
 

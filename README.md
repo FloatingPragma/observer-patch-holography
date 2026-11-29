@@ -65,9 +65,20 @@ The shared [scorecard template](model/evaluation/SCORECARD.md) gives the criteri
 
 Once a law and its calibrations are frozen, held observer records test the predicted field, clocks, OpenWave phenomena and the identity of every Standard Model particle. The inventory requires measured distinctions among species, including their spins, charges and interactions.
 
+### Two laws under review
+
+Two repair laws compete on the same carrier. [Interval Echo](model/candidate_laws/interval_echo/README.md) is the main candidate. It runs the contrast-memory seam repair and gives each patch a finite clock that travels with it through local handoffs. Its close competitor is the [Mamenas-Visser law](model/candidate_laws/mamenas_visser/README.md), discovered by Piotr Mamenas and Maarten Visser. Each port carries a register with two sectors. The sector label is a public yes-or-no record, and a phase inside the sector turns as the seam is serviced. Two defects released on one cell are read at their original ports after any number of native seam operations. The turning phase gives observers a clock they can compare with Interval Echo's count of accepted repairs.
+
+Each law has its own scorecard against the shared criteria and its own research lane for [OpenWave](https://github.com/openwave-labs/openwave), an open platform that runs candidate models side by side and judges them on the same falsifiable criteria. The two lanes keep their evidence apart, and every result names the law, preparation and instrument it was measured on. A scorecard grade is our own assessment of a law. OpenWave's maintainers grade their own table. They run Interval Echo as the pinned OPH model and awarded it partial credit for particle stability.
+
+| Law | Role | Scorecard | OpenWave research |
+| --- | --- | --- | --- |
+| [Interval Echo](model/candidate_laws/interval_echo/README.md) | Main candidate | [Interval Echo scorecard](model/candidate_laws/interval_echo/SCORECARD.md) | [Rows, filings and reviews](model/candidate_laws/interval_echo/openwave/README.md) |
+| [Mamenas-Visser](model/candidate_laws/mamenas_visser/README.md) | Close competitor | [Mamenas-Visser scorecard](model/candidate_laws/mamenas_visser/SCORECARD.md) | [Rows](model/candidate_laws/mamenas_visser/openwave/) |
+
 Two observers can also compare a phase that disappears when either measures the two components of a field by themselves. A third port gives them a shared reference. Their detector counts distinguish the declared weak and hypercharge action from a reversed generator and a doubled hypercharge. A separate material wave gives more distant hits for one launch after a single local observation, and more for the opposite launch after a second observation during flight. [Two readings of a traveling wave](model/candidate_laws/interval_echo/openwave/row_30_collective/committed_heads/during_flight/README.md) · [Three-port electroweak measurement](model/experiments/interval_echo_gauge/scalar_grammar/README.md)
 
-Two simulated observers can send a charge carrying three coherent winding states. Changing how they name and phase their local arms reproduces all 90 measured count banks. A separate probe at the receiving port distinguishes like from unlike charges. Covering the two output ports with one meter gives zero net charge. Two smaller meters resolve its opposite charges. From measurements on one sign, a two-state quantum model predicts 48 fresh detector readings on both signs. A second apparatus using the charge itself as an interferometer recovers the same winding state. Its lowest propagating band approaches 16 in guide energy units, and a full turn of the detected winding gives positive phase. In a separate finite quantized Maxwell model, charged source and receiver circuits distinguish the two windings of a one-quantum packet through local measurements. On the Einstein branch, tidal arm readings distinguish two classical gravitational-wave polarizations that leave all ten Einstein readings unchanged. [Observer particle catalogue](docs/registers/PARTICLE_RECORDS.md) · [Three-state charge readout](model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/cyclic_charge/README.md) · [Charged families in two gauge frames](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md) · [Photon](model/candidate_laws/interval_echo/openwave/photon_identity/README.md) · [Graviton](model/candidate_laws/interval_echo/openwave/graviton_identity/README.md)
+Two simulated observers can send a charge carrying three coherent winding states. Changing how they name and phase their local arms reproduces all 90 measured count banks. A separate probe at the receiving port distinguishes like from unlike charges. Covering the two output ports with one meter gives zero net charge. Two smaller meters resolve its opposite charges. From measurements on one sign, a two-state quantum model predicts 48 fresh detector readings on both signs. A second apparatus using the charge itself as an interferometer recovers the same winding state. Its lowest propagating band approaches 16 in guide energy units, and a full turn of the detected winding gives positive phase. In a separate finite quantized Maxwell model, charged source and receiver circuits distinguish the two windings of a one-quantum packet through local measurements. On the Einstein branch, tidal arm readings distinguish two classical gravitational-wave polarizations that leave all ten Einstein readings unchanged. [Three-state charge readout](model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/cyclic_charge/README.md) · [Charged families in two gauge frames](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md) · [Photon](model/candidate_laws/interval_echo/openwave/photon_identity/README.md) · [Graviton](model/candidate_laws/interval_echo/openwave/graviton_identity/README.md)
 
 **Can observers operate the Standard Model gauge group?** On a prepared five-level system they can. Changing the order of two port operations changed what the receivers saw. The measured frequencies follow the gauge calculation, and an exact proof shows that the twelve available currents generate the connected group in the limit of repeated code checks. The two magnetic fluxes and charge weights are settings of the apparatus. [Detector records and proof](model/experiments/interval_echo_gauge/port_phases/README.md)
 
@@ -88,14 +99,14 @@ folder. To compare the laws against the shared criteria, run
 python -m model evaluate
 ```
 
-The main candidate is [Interval Echo](model/candidate_laws/interval_echo/README.md). It equips the contrast-memory interaction with a clock carried and read by a finite patch. The contrast-memory reference and the scalar channel have their own cards. The candidate index gives the requirements for registering a law. [Candidate scorecards](model/candidate_laws/CANDIDATE.md) · [Shared template](model/evaluation/SCORECARD.md)
+Besides Interval Echo and Mamenas-Visser, the contrast-memory reference, the scalar channel and the experimental variants have their own cards. The candidate index gives the requirements for registering a law. [Candidate scorecards](model/candidate_laws/CANDIDATE.md) · [Shared template](model/evaluation/SCORECARD.md)
 
 ## Research focus
 
 Our current focus is the [executable model](model/README.md) and its repair
 law. The hardware is the fixed sphere of echosahedral cells. The open question
 is which local repair law, run on that hardware, gives observers whose shared
-records reproduce the observed Universe. The main candidate, Interval Echo, runs the contrast-memory seam repair and carries a finite observer’s clock through local handoffs. The theory around the model is in place: the closure
+records reproduce the observed Universe. Two laws are under review: Interval Echo, the main candidate, and its close competitor Mamenas-Visser. The theory around the model is in place: the closure
 principle, the theorem library and the finite constructions below.
 
 Progress is tracked in two places. The [candidate scorecards](model/candidate_laws/CANDIDATE.md)
@@ -265,7 +276,7 @@ python -m pytest -q -W error model
 ```
 
 The [book](book/), the textbooks at [learn.floatingpragma.ai](https://learn.floatingpragma.ai/)
-and the [interactive simulation](https://simulation.floatingpragma.io/) are
+and the [interactive simulation](https://floatingpragma.ai/oph/simulation) are
 the gentlest introductions.
 
 ## Contributing
