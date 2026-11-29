@@ -60,6 +60,28 @@ def test_duplicate_criterion_or_misnamed_law_is_an_error():
         grades(Path("model/candidate_laws/other/EVALUATION.json"), json.dumps(data))
 
 
+def test_directory_rename_through_a_registered_alias_changes_no_grade(tmp_path):
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=tmp_path, check=True, capture_output=True)
+    git("init", "-q")
+    old, new = (tmp_path / CANDIDATES / name / "EVALUATION.json" for name in ("n4_register", "mamenas_visser"))
+    data = law(old, [("OW-04", "partial")])
+    write(old, data)
+    git("add", ".")
+    git("-c", "user.name=test", "-c", "user.email=test@example.test", "commit", "-qm", "baseline")
+    old.unlink()
+    write(new, data)
+    assert grade_changes(tmp_path, "HEAD") == []
+
+
+def test_registered_alias_names_its_renamed_directory():
+    path = CANDIDATES / "mamenas_visser" / "EVALUATION.json"
+    data = law(path, [("OW-04", "partial")]) | {"candidate": "n4_register"}
+    assert grades(path, json.dumps(data))[("mamenas_visser/criterion", "OW-04")] == "partial"
+    with pytest.raises(ValueError, match="differs from directory"):
+        grades(CANDIDATES / "interval_echo" / "EVALUATION.json", json.dumps(data))
+
+
 def test_executable_checks_are_included_in_the_grade_diff():
     path = CANDIDATES / "test" / "EVALUATION.json"
     data = law(path, [("OW-01", "partial")])

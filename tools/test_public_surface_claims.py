@@ -532,6 +532,23 @@ def test_undeclared_readme_comparison_table_fails_closed(tmp_path) -> None:
     )
 
 
+def test_filing_packet_source_refs_are_sealed_copies(tmp_path) -> None:
+    root = _fixture_root(tmp_path)
+    table = (
+        "# Lane\n\n"
+        "| Observable | Conditional value | Comparison coordinate |\n"
+        "| --- | ---: | --- |\n"
+        "| `m_x` | `1.234 GeV` | `1.200 GeV (measured)` |\n"
+    )
+    packet = root / "openwave/law/row_01"
+    for relative in ("source_refs/model/lane/README.md", "README.md"):
+        (packet / relative).parent.mkdir(parents=True, exist_ok=True)
+        (packet / relative).write_text(table, encoding="utf-8")
+    issues = "\n".join(claims.check_repository(root))
+    assert "source_refs/model/lane/README.md" not in issues
+    assert "openwave/law/row_01/README.md:3: governed comparison table is not declared" in issues
+
+
 def test_declared_comparison_surface_must_exist(tmp_path) -> None:
     root = _table_fixture_root(tmp_path)
     (root / TABLE_README).unlink()

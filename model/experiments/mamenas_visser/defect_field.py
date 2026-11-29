@@ -130,7 +130,7 @@ def real_space(rng):
         # Two exact binomial intervals have at least 99% simultaneous coverage.
         interval = binomtest(rows[0]["counts"][1], SHOTS).proportion_ci(confidence_level=.995)
         panels.append({"coherent_routing": routed, "readings": rows,
-                       "one_tick_corner_interval_joint_99pct": [interval.low, interval.high],
+                       "one_tick_corner_interval_joint_99pct": [round(float(interval.low), 12), round(float(interval.high), 12)],
                        "source_off_corner": bank(rng, np.linalg.norm(blank[station])**2),
                        "coherent_return_after_inverse": bank(rng, abs(np.vdot(launch, recovered))**2),
                        "return_with_intermediate_position_read": bank(rng, np.sum(position**2))})

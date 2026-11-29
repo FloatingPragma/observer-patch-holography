@@ -29,7 +29,7 @@ theorem modular_tangent (y : ℝ) :
   simpa [ratio, id] using (h.log (by simp)).neg
 
 /-- A boundary contact receives half the end-point assignment under a local clock-rate variation.
-The single-body energy inside already includes the full diagonal degree term. -/
+The single-body energy inside includes the full diagonal degree term. -/
 theorem crossing_correction (κ i o z odd : ℝ) :
     ((4*κ)*(i+o-2*z)+odd)/2-(4*κ+1/2)*i =
        2*κ*o-(2*κ+1/2)*i-4*κ*z+odd/2 := by ring

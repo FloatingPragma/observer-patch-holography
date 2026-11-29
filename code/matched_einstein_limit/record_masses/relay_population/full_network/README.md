@@ -76,7 +76,7 @@ New end-to-end counters retain all candidate routes that can tie or beat the bla
 
 Each candidate route has `2^36` completed messages. All erasures and the complete endpoint clock totals are retained. Across the five selected exterior stars there are **84 paid timing legs**. A stopping-time-safe Hoeffding family bound covers all possible trial counts up to `32N`; that cap controls interval applicability and does not discard a longer timing record. No overflow occurred. Reanalyzing the existing 402-count local family at risk 0.005 and assigning risk 0.005 to the new timing family gives joint coverage at least **99%**.
 
-| Addition, comparison | Pair | Exact change | Independent clock interval |
+| Addition, difference | Pair | Exact change | Independent clock interval |
 | --- | --- | ---: | ---: |
 | 0, repair minus unloaded | `(668,776)` | −0.0063215309143 | [−0.006361013, −0.006281065] |
 | 0, repair minus unloaded | `(764,910)` | +0.0062075705195 | [+0.005972805, +0.006423989] |

@@ -6,7 +6,7 @@ namespace OPH.EinsteinBranch.TaggedClockCurrent
 noncomputable def contact (k : ℝ) (a b : ℕ) : ℝ :=
   k * ((a : ℝ) - (b : ℝ)) ^ 2 + (if a = b then 0 else 1/2)
 
-/-- Difference of arm energies when a formerly empty neighbour receives a mobile double. -/
+/-- Difference of arm energies when an empty neighbour receives a mobile double. -/
 noncomputable def ordinaryIncrement (k : ℝ) (q : ℕ) : ℝ :=
   contact k q 0 + contact k 0 2 - contact k q 2 - contact k 0 0
 

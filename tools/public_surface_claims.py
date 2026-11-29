@@ -56,6 +56,7 @@ VENDORED_DIRECTORY_NAMES = frozenset(
     {"node_modules", "site-packages", "vendor", "third_party", "__pycache__"}
 )
 SEALED_SNAPSHOT_DIRECTORIES = frozenset({"evidence", "workspace"})
+PACKET_SOURCE_REFS = "source_refs"
 COMPARISON_TABLE_SURFACE_RULE = (
     "every_published_readme_comparison_table_is_declared_row_for_row"
 )
@@ -803,6 +804,10 @@ def iter_published_readmes(root: Path) -> list[Path]:
             continue
         # Sealed snapshot copies inside code packages are archived inputs.
         if len(parts) > 3 and parts[0] == "code" and parts[2] in SEALED_SNAPSHOT_DIRECTORIES:
+            continue
+        # A filing packet's source_refs/ mirrors cited files at the filed
+        # revision; the packet manifest and receipt pin their bytes.
+        if parts[0] == "openwave" and PACKET_SOURCE_REFS in parts[:-1]:
             continue
         paths.append(path)
     return sorted(paths)

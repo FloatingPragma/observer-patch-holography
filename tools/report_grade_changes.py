@@ -1,6 +1,7 @@
 """Show register and candidate grade changes from a Git revision to the current checkout."""
 
 import argparse
+import importlib.util
 from pathlib import Path
 import subprocess
 
@@ -12,6 +13,17 @@ else:
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = Path("docs/registers/OBSERVABLES.json")
 CANDIDATES = Path("model/candidate_laws")
+
+
+def _law_registry():
+    # Load only the registry file: the executable model package imports the carrier.
+    spec = importlib.util.spec_from_file_location("_candidate_law_registry", ROOT / "model/executable_model/laws.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+package_name = _law_registry().package_name
 
 
 def git(root, *args):
@@ -35,9 +47,9 @@ def grades(path, raw):
         for row in data["rows"]:
             add("register", row["id"], row["status"])
     else:
-        law = data["candidate"]
-        if law != path.parent.name:
-            raise ValueError(f"{path}: candidate identifier {law!r} differs from directory")
+        law = package_name(path.parent.name)
+        if package_name(data["candidate"]) != law:
+            raise ValueError(f"{path}: candidate identifier {data['candidate']!r} differs from directory")
         for key, row in data.get("checks", {}).items():
             add(f"{law}/check", key, row["status"])
         for section in data.get("requirements", ()):
@@ -59,10 +71,16 @@ def grade_changes(root, base):
     current_files = {p.relative_to(root) for p in (root / CANDIDATES).glob("*/EVALUATION.json")}
     if (root / LEDGER).is_file():
         current_files.add(LEDGER)
-    changes = []
+    # A renamed law directory registered as an alias compares with its new name.
+    laws = {}
     for path in sorted(old_files | current_files):
-        old = grades(path, git(root, "show", f"{revision}:{path.as_posix()}")) if path in old_files else {}
-        new = grades(path, (root / path).read_bytes()) if path in current_files else {}
+        old, new = laws.setdefault(path if path == LEDGER else package_name(path.parent.name), ({}, {}))
+        if path in old_files:
+            old.update(grades(path, git(root, "show", f"{revision}:{path.as_posix()}")))
+        if path in current_files:
+            new.update(grades(path, (root / path).read_bytes()))
+    changes = []
+    for old, new in laws.values():
         for scope, key in sorted(old.keys() | new.keys()):
             before, after = old.get((scope, key)), new.get((scope, key))
             if before != after:

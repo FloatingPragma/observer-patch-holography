@@ -12,7 +12,7 @@ theorem quiet_pair (q a s : ℝ) :
       (1-q*a)^2 + s*q*(1-q)*a^2 := by ring
 
 /-- Reusing a binary inventory across two time blocks increases the no-receipt
-probability. Each block still makes a new test of its emitter. -/
+probability. Each block makes a new test of its emitter. -/
 theorem merge_quiet {q x y : ℝ} (hq : 0 ≤ q) (hq' : q ≤ 1)
     (hx : x ≤ 1) (hy : y ≤ 1) :
     (1-q+q*x)*(1-q+q*y) ≤ 1-q+q*x*y := by
