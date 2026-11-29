@@ -1,8 +1,10 @@
 # Mamenas-Visser law
 
-**Piotr Mamenas and Maarten Visser discovered the Mamenas-Visser law.** A port on the 12-port cell can retain a public yes-or-no sector record while a phase inside that sector turns. In the combined clock, observers compare Interval Echo’s count of accepted repairs with an independent measurement of that phase at reunion. RER registers Mamenas-Visser as an experimental candidate. Interval Echo is the active candidate. [Specification](SPEC.md) · [Executable law](candidate.py) · [Candidate register](../CANDIDATE.md)
+**Piotr Mamenas and Maarten Visser discovered the Mamenas-Visser law.** A port on the 12-port cell can retain a public yes-or-no sector record while a phase inside that sector turns. In the combined clock, observers compare Interval Echo’s count of accepted repairs with an independent measurement of that phase at reunion. RER registers Mamenas-Visser as an experimental candidate. Interval Echo is the active candidate. [Specification](SPEC.md) · [Executable law](candidate.py) · [Scorecard](SCORECARD.md) · [Candidate register](../CANDIDATE.md)
 
 ## How two observers read the clock
+
+A port can time its own seam completions by measuring a released defect's spin. The two triplets agree on the elapsed reading inside one cell when observers record the turn at each step. The comparison also covers the different calibrations at gateways between cells. [Native clock measurements](openwave/row_03/README.md) · [Derivation, two-clock counts and gateway comparison](SPEC.md#time-read-from-local-seam-completions)
 
 Interval Echo publishes one bit at each opportunity. An accepted repair turns the Mamenas-Visser hand through a calibrated angle. A zero leaves it in place. At reunion, one observer can read the accumulated tick count and another can measure the phase using two detector settings. At the tested contrast, each accepted tick adds **0.44829643 radians**. Two simulated journeys gave 11 and 15 elapsed ticks. The measured in-phase click rates were **60.72% and 95.22%**, against predictions of 60.86% and 95.21%. The experiment supplies the trigger and the phase calibration. [Clock experiment](../../experiments/mamenas_visser/README.md#interval-echo-clock-comparison) · [Recorded tick histories](../../experiments/mamenas_visser/clock_records.json)
 
@@ -12,11 +14,27 @@ What the two laws share is the accepted event history. At each tick the phase sa
 
 The local Row 4 comparison covers all **66 two-defect placements**. The terminal sector readings recover the two original ports after any finite number of native seam operations. All 30 neighboring pairs stay neighbors, and all 36 separated pairs keep their separation. Adjacent defects lower the measured squared mismatch by $4/3$ relative to two isolated defects. This establishes free persistence and a contact effect on one cell. A binding-energy inference also needs a calibrated relation between mismatch and energy. [Row 4 report](openwave/row_04/README.md) · [Design and controls](openwave/row_04/DESIGN.md) · [Complete results](openwave/row_04/results.json)
 
+Starting all twelve ports alike lets observers discover the location. Exactly **12 of 4,096** completed sector records contain a lone sector-one mark. Once discovered it stays at that address for every subsequent native service. Frozen classical bits give the same sector records. A different detector finds a transient coherent port with a mean remaining lifetime of six bookings. [Uniform release and controls](openwave/row_04/uniform_release/README.md)
+
+## The internal clock and electron rest energy
+
+On one repeatedly serviced seam, observers can see a prepared internal polarization turn using their local completion counts. They can also recover a turn on an unpolarized defect by comparing two spin readings. Changing the material around that defect doubles the mismatch cost and multiplies the turn rate by $4/\sqrt7$. Under a different schedule that draws the incident seam independently at each visit, every fixed polarization analyzer eventually loses the clock signal on the tested same-sector material. [Clock study](openwave/row_03/README.md) · [Random seam order](openwave/row_03/incident_order/README.md)
+
+Setting one internal transition to **511 keV** gives **1,022 keV** for the sum of two separated transitions. The corresponding transition on the opposite material sign gives **1,337.815 keV**. That rules out this assignment of electron and positron masses. A measurement of the energy required to create the defect, or of its inertia, would give an independent comparison on the same object. [Rest-energy test](openwave/row_02/README.md) · [Law scorecard](SCORECARD.md)
+
 ## What a seam or defect detector records
+
+On complete spherical screens through subdivision depth 13, two readers compare polarization clicks with the sector word at the same address. After the first internal sweep both readers click at 4.71% of solitary marks and at 21.05% of all ports on each of the two largest screens. The archive identifies the individual readings, the site within each of the 96 defect shapes and the pair of ports booked across every cell boundary. [Spherical formation experiment](../../experiments/mamenas_visser_formation/README.md)
 
 Observers first compare independently prepared endpoint stocks and publish their contrast. That number fixes the strength of the next seam operation. On seam $(0,1)$ the measured contrast predicted a click probability of $0.34024\pm0.00924$. A separate simulated detector recorded 67,509 clicks in 200,000 trials. Reversing the seam changes the predicted click rate from 0.33789 to 0.66091. Opposite sharp sector labels survive service at both ends. [Seam experiment and records](../../experiments/mamenas_visser/README.md) · [Evaluation](EVALUATION.json)
 
 There are 96 distinct shapes of sharp sector records up to rotations of the cell. Two observers given anonymous preparations can also agree on a stationary defect's internal polarization. Keeping either outcome of a linear-axis measurement of a circular launch gives a linear polarization. Pooling the outcomes gives a mixed reading. [Protected defect catalogue](../../experiments/mamenas_visser_defect_catalogue/README.md) · [Observer histories and particle comparisons](../../experiments/mamenas_visser_defect_catalogue/particle_search/README.md)
+
+In the particle catalogue, two observers found a localized excitation at port 4 even when all twelve sector readings were zero. Matching trial numbers also let them identify entangled groups spanning two through twelve ports. The catalogue includes the source-off controls and the separate field release with a coherent spatial route. [What particles the observers record](../../experiments/mamenas_visser_defect_catalogue/observer_catalogue/README.md)
+
+The local observer atlas links the six sphere populations and their port-by-port polarization counts to the prepared particle tests. Its force comparisons give the current, scattering or clock records that would distinguish each interaction. [Open the local atlas or start its server](../../experiments/mamenas_visser_defect_catalogue/atlas/README.md)
+
+Two-triplet readings resolve all eight candidate gluon components. Three-triplet readings resolve neutron-like and proton-like preparations with a common antisymmetric internal mode and total material readings of 0 and +1. The named catalogue gives the closest candidate and the deciding measurement for every elementary particle and both nucleons. [Standard Model and nucleon catalogue](../../experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md)
 
 ## Replay
 
@@ -25,6 +43,8 @@ Run from the RER root. The package name is `mamenas_visser`. The saved records a
 ```sh
 python -m model run --law mamenas_visser
 python -m model evaluate --law mamenas_visser --criterion OW-04
+python -m model.experiments.mamenas_visser_defect_catalogue --inventory
+python -m model.experiments.mamenas_visser_defect_catalogue --assignments
 python -m model.experiments.mamenas_visser.clock_bridge
 python -m model.candidate_laws.mamenas_visser.openwave.row_04 --check
 ```

@@ -35,8 +35,8 @@ orthogonal classical record, not an arbitrary quantum state.
 The executable model in [model/](model/README.md) has a fixed carrier,
 [model/executable_model](model/executable_model/README.md), and candidate laws in
 [model/candidate_laws](model/candidate_laws/CANDIDATE.md). The main candidate is
-[Interval Echo](model/candidate_laws/interval_echo/README.md), specified in its [patch-clock specification](model/candidate_laws/interval_echo/SPEC.md). The contrast-memory seam is the reference candidate and the scalar channel is a separate candidate. The official [scorecard](model/evaluation/SCORECARD.md) specifies A1–A3, the finite theorem premises on one process, the observer experiments, the 31 OpenWave phenomena and the Standard Model particle inventory. Every calibration has declared provenance. A new candidate gets a folder with a `candidate.py`, and `python -m model evaluate --write`
-updates its evaluation. Use a candidate's law, carrier, emitter and reader for model claims. Independent
+[Interval Echo](model/candidate_laws/interval_echo/README.md), specified in its [patch-clock specification](model/candidate_laws/interval_echo/SPEC.md). The contrast-memory seam is the reference candidate and the scalar channel is a separate candidate. The shared [scorecard template](model/evaluation/SCORECARD.md) specifies A1–A3, the finite theorem premises on one process, the observer experiments, the 31 OpenWave phenomena and the Standard Model particle inventory. Every calibration has declared provenance. A candidate gets a folder with a `candidate.py`. Run `python -m model evaluate --write`
+to generate the template, each candidate's scorecard and its evaluation receipt. Use a candidate's law, carrier, emitter and reader for model claims. Independent
 component proofs retain their own hypotheses and require an explicit source map.
 
 Use the [main candidate specification](model/candidate_laws/interval_echo/SPEC.md)
@@ -84,19 +84,18 @@ construction or interpretation must preserve that input ancestry.
 Progress is tracked in two places, described in
 [docs/registers/README.md](docs/registers/README.md):
 
-- **Model and law evaluation** in [model/evaluation](model/evaluation/README.md):
-  the scorecard grades each candidate law; `python -m model evaluate --write`
-  regenerates it.
+- **Model and law evaluation** uses a common template and an individual scorecard in
+  each candidate folder. [Evaluation instructions](model/evaluation/README.md) ·
+  [Candidate scorecards](model/candidate_laws/CANDIDATE.md)
 - **Global completion ledger** [docs/registers/OBSERVABLES.json](docs/registers/OBSERVABLES.json):
   every observable OPH must reproduce and every finite-theorem premise the
   executable model must confirm, each Demonstrated, Conditional, Partial or
   Open. status.floatingpragma.ai shows it.
 
 Read both before choosing research work. The ledger shows which observables
-are Conditional on premises the executable model has not shown, and the status
-page lists the premises that hold up the most observables; demonstrating one of
-those on the main candidate moves the most rows. The scorecard shows which
-criteria the main candidate leaves partial or open.
+are Conditional on premises the executable model has not shown. The status page
+lists how many observables each premise supports. The Interval Echo scorecard shows
+which criteria the main candidate leaves partial or open. [Interval Echo scorecard](model/candidate_laws/interval_echo/SCORECARD.md)
 
 When a result changes the standing of an observable or a premise, update its
 row in the same change and run `python tools/check_observables.py`. Keep `what`

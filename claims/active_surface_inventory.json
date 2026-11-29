@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 2007,
+  "surface_count": 2030,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -1006,6 +1006,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/contrast_memory_spherical_v1/SCORECARD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/contrast_memory_spherical_v1/SPEC.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -1022,6 +1027,11 @@
     },
     {
       "path": "model/candidate_laws/interval_echo/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/SCORECARD.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -4436,6 +4446,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/interval_echo_partition_repair/SCORECARD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/interval_echo_partition_repair/SPEC.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -4497,6 +4512,11 @@
     },
     {
       "path": "model/candidate_laws/interval_echo_published_records/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/SCORECARD.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -4686,7 +4706,57 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/SCORECARD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/SPEC.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/METHOD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/METHOD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/POLARIZED_RELEASE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -4701,12 +4771,32 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/null_hopping/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/null_hopping/SCORECARD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/private_record_walk/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/private_record_walk/SCORECARD.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -4717,6 +4807,11 @@
     },
     {
       "path": "model/candidate_laws/scalar_channel/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/scalar_channel/SCORECARD.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -7801,7 +7896,27 @@
       "allowlisted": false
     },
     {
+      "path": "model/experiments/mamenas_visser_defect_catalogue/observer_catalogue/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_formation/DEFECT_READOUTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/experiments/mamenas_visser_formation/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

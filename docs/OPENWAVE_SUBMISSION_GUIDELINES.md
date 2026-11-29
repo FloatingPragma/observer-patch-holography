@@ -43,7 +43,7 @@ Apply the [choice test](#the-forced-or-chosen-test) at design time. [Row 4 decis
 
 - The platform's claims are the cells of [MODELS.md][models] and the scripts behind them. In the words of the
   [column's consumption rules][canon8]: "Statuses on the author's own site or papers are the author's estimates."
-  A grade in this repository's [scorecard](../model/evaluation/SCORECARD.md), such as Demonstrated or Partial, is a
+  A grade in a [candidate scorecard](../model/candidate_laws/CANDIDATE.md), such as Demonstrated or Partial, is a
   local assessment of a local candidate law. It is no OpenWave mark and does not make a row submittable.
 - Codex audits every upstream submission against the checklist of section 10, on the exact outgoing version. When
   Codex produced the work, a separate Codex reviewer within the project performs the independent audit. Codex marks

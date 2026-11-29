@@ -1,6 +1,6 @@
 # Which elementary particles do the defect records resemble?
 
-A particle assignment identifies a repeatable pattern in what observers measure on the same preparation. All 17 species identifications remain open on frozen Interval Echo. A single charge reading can come from several moving defects. A polarization-sensitive detector can respond even when a measurement and a replacement pulse carry the signal. Several internal preparations can share an effective particle name if the same construction reproduces its calibrated particle records. [Canonical candidate scorecard](../../../evaluation/SCORECARD.md) · [Particle Data Group](https://pdg.lbl.gov/2026/listings/particle_properties.html)
+A particle assignment identifies a repeatable pattern in what observers measure on the same preparation. All 17 species identifications remain open on frozen Interval Echo. A single charge reading can come from several moving defects. A polarization-sensitive detector can respond even when a measurement and a replacement pulse carry the signal. Several internal preparations can share an effective particle name if the same construction reproduces its calibrated particle records. [Interval Echo scorecard](../../../candidate_laws/interval_echo/SCORECARD.md#standard-model-particle-identifications) · [Particle Data Group](https://pdg.lbl.gov/2026/listings/particle_properties.html)
 
 ## What the leading candidate in each group establishes
 

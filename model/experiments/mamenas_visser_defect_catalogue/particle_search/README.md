@@ -4,6 +4,8 @@ Two observers reading anonymous preparations independently recorded a **localize
 
 Two further blind surveys cover vacancies in sector-one material, changes inside a uniform sector word, and joint excitations visible only when several ports' records are compared. The catalogue lists the measured entries alongside the travelling field experiment. [Full observer particle catalogue](../observer_catalogue/README.md)
 
+For a named particle, the candidate table gives the closest measured excitation, the preparations that tie, and the field measurement that would distinguish them. It includes the neutron and proton alongside the 17 elementary targets and their conjugates. [Closest candidates by particle name](FIELD_CANDIDATES.md)
+
 The strongest field candidate is an internal excitation of a three-mode register. A local receiver resolves its phase. With a supplied coherent link it travels as a four-component Dirac wave on a three-dimensional chart timed by the shared clock. With the registered seam alone it stays at its source for a common booking transcript. The sharp defects in the 96-shape catalogue retain each sector label even when observers rebook the seams. All 17 Standard Model identifications are open. [Clocked release experiment](../../mamenas_visser/CLOCK_FIELD.md#releasing-a-mamenas-visser-defect-in-three-spatial-dimensions) · [Counts and species lookup](records.json) · [Particle Data Group listings](https://pdg.lbl.gov/2026/listings/particle_properties.html)
 
 ## What can two observers infer from their histories?
@@ -86,14 +88,14 @@ Two independent phase-pair readings in the first triplet give **1.99070**, with 
 | Top and anti-top | Same up-type lead | Heavy resonance with correlated W and bottom tags |
 | Bottom and anti-bottom | Same down-type lead | Bottom-tagged hadron and conjugate weak decays |
 | Electron and positron | Local mode with a Dirac propagation law on the routed chart | A freely travelling light track with electric flux, spin-half response, fermionic exchange and an independently calibrated mass |
-| Muon and antimuon | Middle local phase considered in the spacing test | A distinct charged rest line and lepton-tagged decay into an electron and neutral daughters |
-| Tau and antitau | Upper local phase in the same test | A third charged rest line, lifetime and tau-tagged decay |
+| Muon and antimuon | Routed Dirac excitation, tied with electron and tau. The middle single-seam phase fails the family spacing test. | A distinct charged rest line and lepton-tagged decay into an electron and neutral daughters |
+| Tau and antitau | Same routed Dirac excitation. The upper single-seam phase fails the family spacing test. | A third charged rest line, lifetime and tau-tagged decay |
 | Electron neutrino and antineutrino channel | Three mixed local axis tags, flavour unresolved | Electron-tagged charged-current production and detection versus baseline and energy |
 | Muon neutrino and antineutrino channel | Same local mixing | Muon-tagged charged-current production and detection |
 | Tau neutrino and antineutrino channel | Same local mixing | Tau-tagged charged-current production and detection |
 | Photon | Two circular modes at one address | Massless propagation of transverse polarizations coupled to a distant electric current |
-| Gluons, eight colour directions | Three native turn generators and five further analyzer directions | An octet interaction in colour-singlet production or scattering |
-| W positive and negative channels | Sector-raising and sector-lowering readouts | Opposite charged weak currents and a common massive spin-one resonance |
+| Gluons, eight colour directions | All eight traceless two-triplet preparations can be distinguished. Three directions are native single-triplet generators. | An octet interaction in colour-singlet production or scattering |
+| W positive and negative channels | Opposite transitions on the same internal plane. Transitions between the two material sectors give zero. | Opposite charged weak currents and a common massive spin-one resonance |
 | Z | Local neutral-vector hypothesis using the triplet's rotation response | Neutral-current production, angular distribution and resonance width |
 | Higgs | Measured seam contrast as a scalar source | A neutral spin-zero propagation or resonance line with consistent couplings across independent channels |
 
@@ -107,6 +109,8 @@ Run the simulations and species lookup from the research repository root.
 python -m model.experiments.mamenas_visser.defect_field --check
 python -m model.experiments.mamenas_visser_defect_catalogue.particle_search --check
 python -m model.experiments.mamenas_visser_defect_catalogue --elementary
+python -m model.experiments.mamenas_visser_defect_catalogue --assignments
+python -m model.experiments.mamenas_visser_defect_catalogue --particle neutron
 python -m model.experiments.mamenas_visser_defect_catalogue --histories
 python -m model.experiments.mamenas_visser_defect_catalogue.particle_search.observer_histories --check
 python -m model.experiments.mamenas_visser_defect_catalogue --particle "muon antineutrino"

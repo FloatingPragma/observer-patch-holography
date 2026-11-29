@@ -8,7 +8,7 @@ import numpy as np
 from model.candidate_laws.mamenas_visser import candidate as mv
 from model.experiments.mamenas_visser import defect_field
 
-from . import receivers
+from . import assignments, colour_and_nucleons, receivers
 
 HERE = Path(__file__).resolve().parent
 ECHO = HERE.parents[1] / "interval_echo_defect_catalogue" / "particle_search"
@@ -33,6 +33,7 @@ def species():
                 "mamenas_visser": inventory["observations"][mv.NAME][key]["note"],
                 "field_or_detector_needed": family["criterion"] + " " + distinction,
                 "interval_echo_comparison": target["best_guess"], "interval_echo_apparatus": target["apparatus"],
+                **assignments.comparison(key),
             })
     if targets or len(rows) != 17:
         raise ValueError("particle inventories disagree")
@@ -72,16 +73,45 @@ def run():
         "scalar_and_feedback": receivers.contrast_records(rng),
         "circular_transfer": receivers.conjugate_launches(rng),
         "sector_charge": receivers.sector_charge_records(rng),
+        "clocked_internal_doublet": receivers.internal_doublet(np.random.default_rng(491754)),
         "species": rows, "conjugate_and_signed_channels": partners, "gluon_directions": gluons,
+        "composite_candidates": assignments.nucleons(),
+        "colour_and_nucleon_readings": colour_and_nucleons.run(),
     }
 
 
 def lookup(result, query):
     needle = query.strip().casefold()
+    for row in result.get("composite_candidates", []):
+        short = row["id"][0]
+        if needle in (row["id"], short):
+            return row
+        if needle in (row["partner"], f"anti-{row['id']}", f"{short}bar", f"{short}̄"):
+            charge = "−1" if row["id"] == "proton" else "0"
+            material = row["conjugate_candidate"]
+            candidate = f"Antisymmetric face {material['sector_word_up_to_relabelling']} against the two-mark reference. The antimatter label requires an independent interaction."
+            return {**row, "name": row["partner"].capitalize(), "particle": row["partner"].capitalize(),
+                    "partner": row["name"], "selected_channel": row["partner"], "channel_SM_charge_in_e": charge,
+                    "SM_charge_in_e": charge, "SM_valence_content": " ".join("anti-" + q for q in row["SM_valence_content"]),
+                    "measured_material_charge": material["relative_material_charge"], "selected_material_reading": material,
+                    "closest_tested_candidate": candidate, "selected_channel_candidate": candidate,
+                    "nearest_alternative_or_exclusion": "The same released face has a different material label when compared with the one-mark reference.",
+                    "field_or_detector_needed": "A baryon-sensitive reaction, calibrated electromagnetic response, spin one half and the conjugate bound mass on this preparation."}
     rows = {row["id"]: row for row in result["species"]}
     for item in result["conjugate_and_signed_channels"]:
         if needle in [form.casefold() for form in [item["name"], *item["aliases"]]]:
-            return {**rows[item["id"]], "selected_channel": item["name"], "channel_SM_charge_in_e": item["SM_charge_in_e"]}
+            row = rows[item["id"]]
+            lead = row.get("closest_tested_candidate", row["mamenas_visser"])
+            partner = row.get("conjugate_or_signed_reading", "")
+            if item["id"] in ("u", "d", "s", "c", "b", "t") and partner:
+                lead = "A constituent of the antisymmetric three-triplet face. " + partner
+            elif item["id"] == "W":
+                direction = "x to y" if item["name"] == "W⁺" else "y to x"
+                lead = f"The {direction} transition on an accepted tick, with x defined as the lower tag. The electric sign is unmeasured."
+            elif partner:
+                lead = lead + " " + partner
+            return {**row, "selected_channel": item["name"], "channel_SM_charge_in_e": item["SM_charge_in_e"],
+                    "closest_tested_candidate": lead, "selected_channel_candidate": lead}
     if needle in result["gluon_directions"]:
         return {**rows["gluon"], "selected_component": needle, "direction": result["gluon_directions"][needle],
                 "in_native_first_triplet_generator_span":
@@ -114,7 +144,7 @@ def main():
     elif args.check:
         if text != RECEIPT.read_text():
             raise SystemExit("the replay differs from records.json")
-        print("All 17 comparisons and their detector banks match the replay.")
+        print("The 17 elementary comparisons, both nucleons and their detector banks match the replay.")
     else:
         print(text, end="")
 

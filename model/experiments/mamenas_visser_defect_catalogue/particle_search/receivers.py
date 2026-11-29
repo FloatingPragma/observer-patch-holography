@@ -3,12 +3,53 @@ from itertools import combinations, permutations
 
 import numpy as np
 
+from model.candidate_laws.interval_echo.clock import material_replay
 from model.candidate_laws.mamenas_visser import candidate as mv
-from model.executable_model import cell
+from model.executable_model import cell, federation
+from model.experiments.interval_echo_clock.publication import SCHEDULE
 from model.experiments.mamenas_visser.__main__ import overlap_records, rank_one
+from model.experiments.mamenas_visser.clock_bridge import SEEDS
 from model.experiments.mamenas_visser.defect_field import SHOTS, bank
 
 from ..__main__ import CONTRAST, EDGE
+
+
+def internal_doublet(rng):
+    """Read two signed internal transitions and polarization on the same clocked plane."""
+    labs = []
+    for seed in SEEDS:
+        calibration = overlap_records(rank_one(np.eye(3)[0]), mv.SECTORS[1]/3, rng, SHOTS, alpha=.005)
+        gates = mv.seam_kraus(EDGE, np.sqrt(calibration["phi_estimate"]))
+        turn = gates[0][:3, :3].real
+        axis = np.array([turn[2, 1]-turn[1, 2], turn[0, 2]-turn[2, 0], turn[1, 0]-turn[0, 1]])
+        axis /= np.linalg.norm(axis)
+        x = np.cross(axis, np.eye(3)[np.argmin(abs(axis))])
+        x /= np.linalg.norm(x)
+        y = np.cross(axis, x)
+        angle = float(np.arctan2(y @ turn @ x, x @ turn @ x))
+        sources = {"x": x, "y": y, "axis": axis, "plus": (x+1j*y)/np.sqrt(2), "minus": (x-1j*y)/np.sqrt(2)}
+        stocks = {k: rank_one(v) for k, v in sources.items()}
+        clock = material_replay(federation(0), SCHEDULE, seed=seed)
+        bits = [r["tick"] for r in clock["local_events"]]
+        records, used = [], []
+        for bit in bits:
+            used.append(bit)
+            if not bit:
+                continue
+            stocks = {k: mv.channel(gates, rho) for k, rho in stocks.items()}
+            settings = {"x_to_y": ("x", y), "y_to_x": ("y", x), "axis_to_y": ("axis", y),
+                        "x_to_diagonal": ("x", (x+y)/np.sqrt(2)), "plus_on_plus": ("plus", sources["plus"]),
+                        "minus_on_plus": ("minus", sources["plus"])}
+            records.append({k: bank(rng, mv.probability(stocks[src], rank_one(det))) for k, (src, det) in settings.items()})
+            if len(records) == 3:
+                break
+        if len(records) != 3 or clock["reunion"]["traveller"] != sum(bits):
+            raise ArithmeticError("the accepted clock record is incomplete")
+        off = mv.channel(mv.seam_kraus(EDGE, 0.), rank_one(x))
+        labs.append({"clock_seed": seed, "published_bits_used": used, "booking": calibration,
+                     "angle_per_tick": angle, "basis_x_y_axis": [v.round(12).tolist() for v in (x, y, axis)],
+                     "accepted_tick_records": records, "zero_contrast_x_to_y": bank(rng, mv.probability(off, rank_one(y)))})
+    return labs
 
 
 def sector_charge_records(rng):

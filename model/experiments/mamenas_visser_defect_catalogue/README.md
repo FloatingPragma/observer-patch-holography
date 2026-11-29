@@ -2,6 +2,10 @@
 
 An observer reads one of two orthogonal sector labels at each port of the 12-port cell. All **4,096 labelled words** survive every booked seam service. They give **96 shapes** after identifying charts related by a proper rotation. A single exceptional port keeps its address. On the same addressed seam a single Interval Echo load has a receiver arrival probability of $1/2$ at its half-exchange exposure. [Complete catalogue and recorded controls](catalogue.json) · [Registered Mamenas-Visser law](../../candidate_laws/mamenas_visser/README.md)
 
+Observers also find excitations when every sector label matches the source-off material. Two independent readers located the same disturbed port after 150 services. Matching trial records across ports let them certify jointly entangled preparations spanning 2 through 12 ports. The particle catalogue gives the agreed entries, their measurements and the apparatus needed for a travelling track. [What particles the observers record](observer_catalogue/README.md)
+
+The corresponding physical candidates include a two-triplet colour octet and neutral and positive three-triplet faces. The full list includes each elementary target, its conjugate channel and the neutron and proton. [Candidate by particle name](particle_search/FIELD_CANDIDATES.md)
+
 ## Which shapes can observers distinguish?
 
 The local projective read gives 0 on the first triplet and 1 on the second. The catalogue records the representative word in ports 0 through 11, orbit size, number of second-sector ports, connected components of each sector and number of unlike seams. Two calibrated charts that retain the addresses can compare the whole word. The 60 proper rotations fix 4,096 words for the identity, 64 each for fifteen rotations and 16 each for forty-four. The average is 96, and direct enumeration partitions all 4,096 words into those orbits. [Enumeration](__main__.py)
@@ -60,6 +64,8 @@ The comparison covers all 17 Standard Model types, their conjugate channels and 
 ```sh
 python -m model.experiments.mamenas_visser_defect_catalogue --check
 python -m model.experiments.mamenas_visser_defect_catalogue --word 101000000000
+python -m model.experiments.mamenas_visser_defect_catalogue --inventory
+python -m model.experiments.mamenas_visser_defect_catalogue --inventory G10
 python -m model.experiments.mamenas_visser_defect_catalogue --elementary
 python -m model.experiments.mamenas_visser_defect_catalogue --histories
 python -m model.experiments.mamenas_visser_defect_catalogue.particle_search.observer_histories --check

@@ -1,7 +1,8 @@
 """Compare registered candidate laws on the spherical carrier and the scientific requirements.
 
 Carrier and parameter checks run live. Evidence-backed assessments retain the domain of each theorem and
-experiment. Use --criterion ID for one question, --write to generate the comparison, or --check to verify it.
+experiment. Use --criterion ID for one question, --write to generate the template and law scorecards, or
+--check to verify them.
 """
 from __future__ import annotations
 
@@ -413,10 +414,37 @@ def dumps(value):
     return json.dumps(value, indent=1, ensure_ascii=False) + '\n'
 
 
+def scorecard_scopes(results):
+    scopes = {}
+    for result in results:
+        name = result['candidate']
+        config = INDEX.parent / laws.package_name(name) / 'scorecard.json'
+        if not config.is_file():
+            continue
+        setting = assessment.read_json(config)
+        if isinstance(setting, dict) and set(setting) == {'blank'} and isinstance(setting['blank'], bool):
+            if setting['blank']:
+                scopes[name] = set()
+            continue
+        if not isinstance(setting, dict) or set(setting) != {'assessed'} or not isinstance(setting['assessed'], list):
+            fail(f'{name}: scorecard.json requires a Boolean blank or a list of assessed row IDs')
+        rows = setting['assessed']
+        known = {row['id'] for group in result['requirements'] for row in group['criteria']}
+        known.update(report.CHECKS)
+        known.update('joint-' + key for key in result['joint'])
+        if any(not isinstance(row, str) or row not in known for row in rows) or len(rows) != len(set(rows)):
+            fail(f'{name}: assessed scorecard rows must be distinct known IDs')
+        scopes[name] = set(rows)
+    return scopes
+
+
 def outputs(results):
-    files = {ROOT / 'model' / 'candidate_laws' / laws.package_name(r['candidate']) / 'EVALUATION.json': dumps(r)
-             for r in results}
-    files[SCORECARD] = report.scorecard(results)
+    scopes = scorecard_scopes(results)
+    files = {SCORECARD: report.scorecard(results[:1], template=True)}
+    for result in results:
+        directory = INDEX.parent / laws.package_name(result['candidate'])
+        files[directory / 'EVALUATION.json'] = dumps(result)
+        files[directory / 'SCORECARD.md'] = report.scorecard([result], directory, scopes=scopes)
     files[HERE / 'EVIDENCE.md'] = report.evidence_ledger(results)
     text = INDEX.read_text(encoding='utf-8')
     if BEGIN not in text or END not in text:
@@ -486,7 +514,8 @@ def main(argv=None):
             for study in assessment.comparison_studies(row):
                 print(f"  Comparison · {study['law']} · {study['finding']} ({study['source']})")
         return 0
-    print(report.scorecard(results), end='')
+    directory = INDEX.parent / args.law if args.law else HERE
+    print(report.scorecard(results, directory, scopes=scorecard_scopes(results)), end='')
     return 0
 
 

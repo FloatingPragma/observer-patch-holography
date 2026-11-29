@@ -7,8 +7,10 @@ that history contains the observers who work out how the network is built.
 
 This folder holds that network as a program. Its hardware is fixed: the spherical echosahedral federation. Its
 software is a candidate for the native repair law, the simple local rule by which neighbouring observers settle
-their disagreements. Finding the correct law is the open problem of the project, and the
-official [scorecard](evaluation/SCORECARD.md) covers the axioms and finite theorem premises on one process, the patch-clock and field experiments, the 31 OpenWave phenomena, and identification of all Standard Model particle types, and it gives each law’s evidence and the scope of every measurement.
+their disagreements. Finding the correct law is the open problem of the project. The shared template covers
+the axioms and finite theorem premises on one process, the patch-clock and field experiments, the 31 OpenWave
+phenomena and the Standard Model particle inventory. Each law's scorecard records its assessment on those
+criteria. [Scorecard template](evaluation/SCORECARD.md) · [Candidate scorecards](candidate_laws/CANDIDATE.md)
 
 In the written-field extension a boundary reader follows a signed material load, and a probe detects a confined source 22 cells away. Orbital information can follow the load during transport and stay behind during exchange. On a separate eight-site interacting ring, two neighboring receivers record either signed material unit and recover spin entangled with the sender’s reference on the same trial. An electron assignment requires electric charge and independently calibrated rest mass on the lightest charged-lepton branch. [Written field](candidate_laws/interval_echo/openwave/electron_field/README.md) · [Contact-ring records](candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md)
 
@@ -17,8 +19,8 @@ In the written-field extension a boundary reader follows a signed material load,
 | Folder | What it holds |
 | --- | --- |
 | [executable_model/](executable_model/README.md) | everything fixed for every law: the echosahedral cell, the federations of 20, 80 and 320 cells, their rotations and incidence, and the registry of laws |
-| [candidate_laws/](candidate_laws/CANDIDATE.md) | one folder per candidate law with its specification, implementation, tests and evaluation; [CANDIDATE.md](candidate_laws/CANDIDATE.md) lists them with their status |
-| [evaluation/](evaluation/README.md) | the systematic evaluation of every candidate and its [scorecard](evaluation/SCORECARD.md) |
+| [candidate_laws/](candidate_laws/CANDIDATE.md) | one folder per law with its specification, implementation, tests, scorecard and evaluation receipt |
+| [evaluation/](evaluation/README.md) | the shared criteria, [scorecard template](evaluation/SCORECARD.md) and evidence ledger |
 | [experiments/](experiments/README.md) | programs that observers run with a candidate law: preparations, instruments and extended constructions |
 | [benchmarks/](benchmarks/README.md) | phenomenological benchmarks on supplied architectures; they are no candidates |
 

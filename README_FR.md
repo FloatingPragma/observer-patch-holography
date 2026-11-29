@@ -65,7 +65,7 @@ standard et la gravitation d’Einstein apparaissent dès que leurs prémisses s
 remplies. La loi n’a donc qu’une tâche : remplir ces prémisses, toutes ensemble,
 sur un seul processus.
 
-Le [tableau d'évaluation](model/evaluation/SCORECARD.md) officiel (en anglais) en fait une cible précise :
+La [grille d’évaluation commune](model/evaluation/SCORECARD.md) précise les critères (en anglais).
 
 - **Fixé :** le support, une sphère de cellules échosaédriques dans laquelle
   chaque cellule est un observateur et ses douze ports sont ses interfaces, et
@@ -93,10 +93,9 @@ découvrent ensuite nos particules.
 
 **Le réseau de réparation produit-il cette gravité ?** Une sonde en vol détecte la mémoire partagée par deux coutures voisines. Une source matérielle ordinaire et une mémoire de couture peuvent stocker la même énergie supplémentaire et agir très différemment sur la sonde. Nous mesurons cette diffusion. Il reste à mesurer indépendamment la contrainte directionnelle et la courbure pour les mêmes sources. [Source et sonde sur le réseau](model/experiments/interval_echo_einstein_station/shared_geometry_probe/README.md)
 
-Chaque loi candidate se trouve dans [model/candidate_laws](model/candidate_laws/CANDIDATE.md)
-et tourne sur le même support fixe. Une seule commande les évalue toutes au
-regard des exigences, prémisse par prémisse, et écrit le
-[tableau d’évaluation](model/evaluation/SCORECARD.md) :
+Chaque loi candidate tourne sur le même support fixe et possède son propre
+tableau d’évaluation. La commande ci-dessous compare les lois selon la grille
+commune. [Tableaux par loi](model/candidate_laws/CANDIDATE.md) · [Grille d’évaluation](model/evaluation/SCORECARD.md)
 
 ```sh
 python -m model evaluate
@@ -132,8 +131,8 @@ matériel, donne des observateurs dont les enregistrements partagés reproduisen
 l’Univers observé. Le candidat principal, Interval Echo, utilise la réparation par mémoire de contraste et transporte l’horloge d’un observateur fini de cellule en cellule. La théorie qui l’entoure est en place :
 le principe de clôture, la bibliothèque de théorèmes et les constructions finies.
 
-Les progrès sont suivis à deux endroits. Le [tableau d’évaluation](model/evaluation/SCORECARD.md)
-note chaque loi candidate. La [page d’état de la recherche](https://status.floatingpragma.ai/)
+Les progrès sont suivis à deux endroits. Les [tableaux d’évaluation](model/candidate_laws/CANDIDATE.md)
+donnent les résultats par loi. La [page d’état de la recherche](https://status.floatingpragma.ai/)
 (en anglais) liste chaque observable qu’OPH doit reproduire et chaque prémisse
 de ses théorèmes finis que le modèle doit confirmer, avec ses preuves Lean, les
 résultats du modèle et les articles.

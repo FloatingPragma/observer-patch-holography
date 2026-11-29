@@ -104,11 +104,11 @@ discharge a physical premise.
 
 The [executable model](../model/README.md) holds the fixed carrier, the
 spherical echosahedral federation, and the candidate laws that run on it. The
-official [scorecard](../model/evaluation/SCORECARD.md) states the criterion
+shared [scorecard template](../model/evaluation/SCORECARD.md) states the criterion
 for the correct native repair law: it runs on the fixed federation and fulfils
 the premises of the finite theorems together. [CANDIDATE.md](../model/candidate_laws/CANDIDATE.md)
-lists the candidates with their status, and `python -m model evaluate` scores
-each of them against the scorecard. The main candidate is
+links each law’s scorecard. Run `python -m model evaluate` for a comparison.
+The main candidate is
 [Interval Echo](../model/candidate_laws/interval_echo/README.md), with its
 [specification](../model/candidate_laws/interval_echo/SPEC.md); its seam interaction is the reference candidate
 [A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md), with its

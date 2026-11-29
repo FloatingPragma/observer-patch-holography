@@ -2590,9 +2590,23 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L102"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "One-anchor test of opposite material signs and separated internal transitions",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
+      "kind": "mixed"
+     },
+     "note": "Sector commitments locate an excitation drawn from a broad one-mark preparation. Using the shared clock, two distant copies of its smaller triplet transition give exactly twice its phase. With that gap set to 511 keV the opposite material sign's corresponding gap gives 1,337.815 keV, outside the equal-mass test. The single-seam gap ratio is fixed at (3+√5)/2 for every positive common setting. These are internal transition measurements. Every finite history of the sharp instrument is invariant under independent phases on its sector outcomes. A formation or inertia measurement on the same excitation is open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/METHOD.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/spectroscopy.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean"
+     ]
     },
     {
      "id": "OW-03",
@@ -2605,9 +2619,27 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L103",
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "demonstrated_measurement": {
+      "label": "Directed internal turns on repeated contact and a test of their frequency against host material",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_03/README.md",
+      "kind": "mixed"
+     },
+     "note": "Two simulated observers recover a directed spin rotation on a repeated seam using local completion records. A prepared polarization gives a terminal oscillation without an in-flight drive other than the seam services. On an unpolarized defect a retained spin reference or a launch reading reveals the rotation through correlations. Changing the opposite-sector material doubles the measured mismatch cost and changes the ideal turn from 0.171234 to 0.258881 radians per completion, a ratio of 4/√7. Independently drawing the incident seam at each visit suppresses the persistent polarization signal of a fixed analyzer on a same-sector host. The relationship of an internal frequency to the same defect's independently measured rest energy is open.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_03/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/METHOD.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/MaterialClock.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/records.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/measure.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/POLARIZED_RELEASE.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/polarized.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/polarized.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/enclosure.py"
+     ]
     },
     {
      "id": "OW-04",
@@ -2627,18 +2659,24 @@
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L438",
       "https://github.com/openwave-labs/openwave/pull/754"
      ],
-     "status": "demonstrated",
+     "status": "partial",
      "demonstrated_measurement": {
-      "label": "Free persistence of two addressed sector defects",
-      "kind": "mixed",
-      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/README.md"
+      "label": "Discovery and all-time return of a sharp mark on uniformly prepared ports",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
+      "kind": "mixed"
      },
-     "note": "At every free exposure the two sharp exceptions keep their individual addresses on all 66 launches of the 12-port cell. At 37 bookings the quarter-swap control retains the original pair with probability 0.12224 and adjacency with probability 0.51609. The adjacent pair saves four thirds of a squared-contrast unit relative to two singles, while initially separated exceptions never approach. A supplied entangled pair retains a two-copy joint SWAP witness on common bookings, including at separated ports. The local demonstration concerns prepared records; a particle identity and a binding energy are open.",
+     "note": "All twelve ports receive the same independent preparation. Exactly 12 of 4,096 equally probable completed sector records contain one sector-one mark, and its discovery address repeats at every free exposure. The quarter-swap control returns it there with probability 0.276382 after 37 bookings. At fixed bookings, a frozen classical word reproduces every sector-only history. When service outcomes are unread, phase and purity readers can instead locate the last coherent port. It occurs on 94.493678% of random booking histories and lasts six more bookings on average. All 66 preplaced pairs also keep both addresses. At 37 bookings their quarter-swap control has original-pair probability 0.12224 and adjacency probability 0.51609 on the adjacent launch. Adjacent defects save four thirds of a squared-contrast unit relative to two singles. Prepared entangled pairs retain a joint SWAP witness even when separated on common bookings. The record establishes neither a binding energy nor independent selection of the decisive no-transfer rule for the full row.",
      "evidence": [
       "model/candidate_laws/mamenas_visser/openwave/row_04/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_04/results.json",
       "model/candidate_laws/mamenas_visser/openwave/row_04/DESIGN.md",
-      "model/candidate_laws/mamenas_visser/openwave/row_04/__main__.py"
+      "model/candidate_laws/mamenas_visser/openwave/row_04/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/records.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/coverage.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean"
      ]
     },
     {
@@ -3229,7 +3267,7 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The middle local phase mode is a muon hypothesis only under an assigned frequency dictionary. One booked triplet has equally spaced phases, while the observed charged leptons have unequal mass gaps. A heavier free charged track and a muon-tagged leptonic decay would distinguish it.",
+     "note": "No species assignment is registered. The routed internal Dirac excitation fits the same field kinematics as the electron and tau leads. Across both triplets the local seam phases exclude the measured three-lepton gap ratio. A distinct charged rest line followed by muon-tagged leptonic decay would distinguish a muon.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
@@ -3250,7 +3288,7 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The upper local phase mode shares the same spacing test as the two lower modes. A tau assignment requires a distinct rest line with a tau-tagged weak decay and lifetime on the same electrically calibrated excitation.",
+     "note": "No species assignment is registered. The routed internal Dirac excitation fits the same field kinematics as the electron and muon leads. The three local seam phases fail the mass-spacing test. A distinct rest line with a tau-tagged weak decay and lifetime on the same electrically calibrated excitation would distinguish a tau.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
@@ -3271,7 +3309,7 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A electron-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+     "note": "No species assignment is registered. Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. An electron-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
@@ -3351,10 +3389,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. The eight conventional traceless triplet probes split into three real-rotation generators and five complementary directions in the supplied frame. The common two-triplet contraction distinguishes the native rotations from a complex colour phase. An octet gauge interaction requires colour-singlet production or scattering records.",
+     "note": "No species assignment is registered. Two independent labs identify all eight prepared traceless modes on two triplets after 37 native services. Common native rotations preserve three antisymmetric and five symmetric traceless modes separately. A supplied complex turn on a fundamental and its conjugate converts g4 to g5. A propagating octet gauge interaction requires colour-singlet production or scattering and a non-Abelian response.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md",
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/ColourReadout.lean"
      ]
     },
     {
@@ -3371,10 +3410,10 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered. A sector-flip detector returns zero in each direction on opposite-sector endpoints. A quarter-swap control transfers the label. Identifying either W sign requires a charged weak transition and a massive vector resonance with the corresponding conjugate channel.",
+     "note": "No species assignment is registered. A native turn produces both opposite transitions between two internal tags in the same sector at accepted ticks. The axial spectator gives zero, and a sector-flip detector gives zero in both directions. Identifying either W sign requires an electric charge transfer, a weak current and a massive vector resonance.",
      "evidence": [
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+      "model/experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md"
      ]
     },
     {

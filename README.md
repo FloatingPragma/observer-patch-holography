@@ -47,7 +47,7 @@ Standard Model and Einstein's gravity come about once their premises hold. So
 the law has one job: fulfil those premises, all of them together, on one
 process.
 
-The official [scorecard](model/evaluation/SCORECARD.md) makes this a precise target:
+The shared [scorecard template](model/evaluation/SCORECARD.md) gives the criteria for this construction.
 
 - **Fixed:** the carrier, a sphere of echosahedral cells in which each cell is
   one observer and its twelve ports are its interfaces, and the premises of the
@@ -81,17 +81,14 @@ Two observers can tell which phase a source gave a split unit by comparing local
 
 **Does the repair network produce that gravity?** A flying probe can tell when two nearby seams share a memory. An ordinary matter source and a seam memory can store the same extra energy and give very different probe readings. We can measure the scattering. The next gravity test is to measure directional stress and curvature independently for those same sources. [Native source and probe experiment](model/experiments/interval_echo_einstein_station/shared_geometry_probe/README.md)
 
-Every candidate law lives in [model/candidate_laws](model/candidate_laws/CANDIDATE.md)
-and runs on the same fixed carrier. One command scores all of them against
-the official [scorecard](model/evaluation/SCORECARD.md). To display it, run
+Every candidate law runs on the same fixed carrier and has a scorecard in its own
+folder. To compare the laws against the shared criteria, run
 
 ```sh
 python -m model evaluate
 ```
 
-The main candidate is [Interval Echo](model/candidate_laws/interval_echo/README.md). It equips the contrast-memory interaction with a clock carried and read by a finite patch. The contrast-memory reference and the scalar channel appear alongside it in the common scorecard. New candidates are welcome: a candidate is a folder with a
-`candidate.py`, and [CANDIDATE.md](model/candidate_laws/CANDIDATE.md#adding-a-candidate)
-says what it declares.
+The main candidate is [Interval Echo](model/candidate_laws/interval_echo/README.md). It equips the contrast-memory interaction with a clock carried and read by a finite patch. The contrast-memory reference and the scalar channel have their own cards. The candidate index gives the requirements for registering a law. [Candidate scorecards](model/candidate_laws/CANDIDATE.md) · [Shared template](model/evaluation/SCORECARD.md)
 
 ## Research focus
 
@@ -101,8 +98,8 @@ is which local repair law, run on that hardware, gives observers whose shared
 records reproduce the observed Universe. The main candidate, Interval Echo, runs the contrast-memory seam repair and carries a finite observer’s clock through local handoffs. The theory around the model is in place: the closure
 principle, the theorem library and the finite constructions below.
 
-Progress is tracked in two places. The [scorecard](model/evaluation/SCORECARD.md)
-grades each candidate law against the requirements. The
+Progress is tracked in two places. The [candidate scorecards](model/candidate_laws/CANDIDATE.md)
+give the assessment of each law against the shared requirements. The
 [research status page](https://status.floatingpragma.ai/) lists every
 observable OPH must reproduce and every premise of its finite theorems the
 model has to confirm, and links each one to its Lean proofs, model evidence
@@ -143,7 +140,7 @@ These outputs plug into the theorem library wherever an output has the form
 of a premise: the cell is the carrier of the three-direction theorem, the
 readings are projective instruments of the measurement theorems, and the
 observers compare clocks through shared records. The
-[scorecard](model/evaluation/SCORECARD.md) records which premises each
+[evidence ledger](model/evaluation/EVIDENCE.md#full-premise-register) records which premises each
 candidate fulfils, and the [research status page](https://status.floatingpragma.ai/)
 shows what the program reproduces.
 
@@ -275,7 +272,7 @@ the gentlest introductions.
 
 The most valuable contribution is a candidate law that fulfils more premises
 of the finite theorems on the fixed carrier, or a failure of a candidate shown
-on its observers' records. The [scorecard](model/evaluation/SCORECARD.md)
+on its observers' records. The [scorecard template](model/evaluation/SCORECARD.md)
 and the
 [research issues](https://github.com/FloatingPragma/observer-patch-holography/issues?q=is%3Aissue+is%3Aopen+label%3Aprogram%3Aphysics)
 set out the work.

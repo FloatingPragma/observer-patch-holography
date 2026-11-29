@@ -1,4 +1,4 @@
-"""Render the same requirement records for the candidate index, comparison and detailed ledger."""
+"""Render the scorecard template, law scorecards and evidence ledger."""
 from __future__ import annotations
 
 import os
@@ -47,11 +47,11 @@ def table(*columns):
     return [table_row(*columns), table_row(*['---' for _ in columns])]
 
 
-def criterion_grade(case):
+def criterion_grade(case, directory=HERE):
     grade = STATUS[case['status']]
     measurement = case.get('demonstrated_measurement')
     if measurement is not None:
-        source = local_link(measurement['source'])
+        source = local_link(measurement['source'], directory)
         link = f"[{measurement['label']}]({source})"
         kind = EVIDENCE_KINDS[measurement['kind']]
         grade = f"**{grade}**. {kind} · {link}"
@@ -59,15 +59,16 @@ def criterion_grade(case):
         grade += ' · ' + EVIDENCE_KINDS[case['full_credit']['kind']]
     filing = case.get('filing')
     if filing:
-        grade += (f". OpenWave · [{filing['official_status']}]({local_link(filing['decision'])})"
-                  f". {filing.get('stage_label', 'Resubmission')} · [{filing['resubmission']}]({local_link(filing['review'])})")
+        grade += (f". OpenWave · [{filing['official_status']}]({local_link(filing['decision'], directory)})"
+                  f". {filing.get('stage_label', 'Resubmission')} · "
+                  f"[{filing['resubmission']}]({local_link(filing['review'], directory)})")
     return grade
 
 
-def comparison_link(comparison):
+def comparison_link(comparison, directory=HERE):
     law = comparison['law']
     label = f"{law} · {comparison['label']}" if 'label' in comparison else law
-    return f"[{label}]({local_link(comparison['source'])})"
+    return f"[{label}]({local_link(comparison['source'], directory)})"
 
 
 def short(result):
@@ -85,11 +86,12 @@ def measured(result, directory):
 
 
 def candidate_table(results, directory):
-    lines = table('Candidate', 'Role', 'Example on its stated apparatus', 'Reason for its role')
+    lines = table('Candidate', 'Role', 'Scorecard', 'Example on its stated apparatus', 'Reason for its role')
     for r in results:
-        doc = f"model/candidate_laws/{package_name(r['candidate'])}/README.md"
-        name = f"[{short(r)}]({local_link(doc, directory)})"
-        lines.append(table_row(name, r['role'], measured(r, directory), DECISIONS.get(r['candidate'], r['summary'])))
+        folder = f"model/candidate_laws/{package_name(r['candidate'])}"
+        name = f"[{short(r)}]({local_link(folder + '/README.md', directory)})"
+        card = f"[Scorecard]({local_link(folder + '/SCORECARD.md', directory)})"
+        lines.append(table_row(name, r['role'], card, measured(r, directory), DECISIONS.get(r['candidate'], r['summary'])))
     return '\n'.join(lines)
 
 
@@ -98,30 +100,58 @@ def grouped(results):
         yield group, list(zip(*(r['requirements'][i]['criteria'] for r in results), strict=True))
 
 
-def scorecard(results):
-    names = [short(r) for r in results]
-    lines = ['# Candidate law scorecard', '',
-             'Each row asks one question. Select its ID to see the acceptance criterion, the evidence for each law and the scope of earlier results.', '',
-             candidate_table(results, HERE), '',
+def scorecard(results, directory=HERE, *, template=False, scopes=None):
+    scopes = scopes or {}
+    selected = [set() if template else scopes.get(r['candidate']) for r in results]
+    comparison = len(results) > 1
+    names = [short(r) for r in results] if comparison else ['Assessment']
+    index = local_link('model/candidate_laws/CANDIDATE.md', directory)
+    evidence = local_link('model/evaluation/EVIDENCE.md', directory)
+    if template:
+        lines = ['# Candidate law scorecard template', '',
+                 f'All candidate scorecards use these criteria. Select a law to see its card. [Candidate index]({index})', '']
+    elif len(results) == 1:
+        result = results[0]
+        folder = f"model/candidate_laws/{package_name(result['candidate'])}"
+        overview = local_link(folder + '/README.md', directory)
+        common = local_link('model/evaluation/SCORECARD.md', directory)
+        lines = [f"# {short(result)} scorecard", '',
+                 f'[Law overview]({overview}) · [Shared template]({common}) · [Candidate index]({index})', '']
+        if selected[0] is None:
+            lines.extend([measured(result, directory), ''])
+    else:
+        lines = ['# Candidate law comparison', '', candidate_table(results, directory), '']
+    lines.extend([
+             'Select a criterion ID to read its acceptance test and the scope of the evidence. Blank cells await an assessment.', '',
              '**Demonstrated** means the evidence meets the stated criterion on its declared domain. **Partial** identifies a measured or proved part and a remaining condition. **Open** means the available evidence leaves the question undecided. **Counterexample** identifies a tested construction or claim contradicted in its stated domain.', '',
-             'Roles reflect the current investigation of patch clocks and bound matter on the spherical federation. Several rows use the same experiment at different scopes. Adding their grades would count the same evidence several times.', '',
-             'The signed-defect experiment tests whether a transported orbital qubit acquires spinorial rotation and exchange phases. The gravity experiment tests how a second probe and an equal-energy seam source respond to a calibration on ordinary matter. The semiclassical comparison uses supplied Einstein evolution. [Matter and its controls](EVIDENCE.md#ft-matter) · [Universal coupling and its controls](EVIDENCE.md#g6) · [Ten timelike observers](EVIDENCE.md#g5) · [Optional light-ray comparisons](null_direction_comparisons.json)', '',
+             'Several criteria can use the same experiment at different scopes.', '',
              '## Common carrier and parameter checks', '',
              'The harness checks the exposed generator, native register basis and rotations, or the discrete seam channels on the cell. It checks parameter provenance for every candidate. Extra processes require separate tests. The multiplicity is a finite spectrum calculation. Uniform hopping on the icosahedron already has a triplet, and sharp port probabilities cannot distinguish H from −H*. Observer reconstruction is scored separately below.', '',
-             *table('What is checked', *names)]
+             *table('What is checked', *names)])
     for key, title in CHECKS.items():
-        lines.append(table_row(title, *(GRADES.get(r['checks'].get(key, {}).get('status'), 'Unmeasured') for r in results)))
+        lines.append(table_row(title, *(GRADES.get(r['checks'].get(key, {}).get('status'), 'Unmeasured')
+                                        if scope is None or key in scope else ''
+                                        for r, scope in zip(results, selected, strict=True))))
     for group, rows in grouped(results):
-        lines.extend(['', '## ' + group['title'], '', group['purpose']])
-        if group.get('reference'):
+        purpose = ('Apply the 31 published OpenWave criteria to each declared candidate. '
+                   'RER assessments describe the evidence on its stated domain.'
+                   if group['id'] == 'openwave' else group['purpose'])
+        lines.extend(['', '## ' + group['title'], '', purpose])
+        historical = group['id'] == 'observer_benchmarks' and comparison
+        if group.get('reference') and (group['id'] != 'observer_benchmarks' or historical):
             lines.extend(['', group['reference']])
         if group.get('sources'):
-            lines.extend(['', 'Sources · ' + links(group['sources'])])
+            lines.extend(['', 'Sources · ' + links(group['sources'], directory)])
         if group['id'] in {'sm-inventory', 'openwave'}:
-            for i, result in enumerate(results):
-                counts = {key: sum(cases[i]['status'] == key for cases in rows) for key in STATUS}
+            for i, (result, scope) in enumerate(zip(results, selected, strict=True)):
+                graded = [cases[i] for cases in rows if scope is None or cases[i]['id'] in scope]
+                if not graded:
+                    continue
+                counts = {key: sum(case['status'] == key for case in graded) for key in STATUS}
                 nonzero = ', '.join(f"{count} {STATUS[key].lower()}" for key, count in counts.items() if count)
-                lines.extend(['', f"**{short(result)}** · {nonzero} of {len(rows)}."])
+                summary = (f"{nonzero} of {len(rows)}" if len(graded) == len(rows)
+                           else f"{len(graded)} of {len(rows)} assessed · {nonzero}")
+                lines.extend(['', f"**{short(result)}** · {summary}."])
         domain = None
         for i, cases in enumerate(rows):
             row = cases[0]
@@ -130,31 +160,37 @@ def scorecard(results):
                 if domain:
                     lines.extend(['', '### ' + domain])
                 headings = ['Requirement', *names]
-                if group['id'] == 'observer_benchmarks':
+                if historical:
                     headings.append('Historical apparatus and result')
                 lines.extend(['', *table(*headings)])
             key = row['id']
             regime = ' (' + row['regime'] + ')' if row.get('regime') else ''
-            cells = [f"[{key}](EVIDENCE.md#{key.lower()}) {row['title']}{regime}"]
-            for case in cases:
-                grade = criterion_grade(case)
-                for study in comparison_studies(case):
-                    grade += f". Comparison · {comparison_link(study)}"
+            cells = [f"[{key}]({evidence}#{key.lower()}) {row['title']}{regime}"]
+            for case, scope in zip(cases, selected, strict=True):
+                grade = ''
+                if scope is None or key in scope:
+                    grade = criterion_grade(case, directory)
+                    for study in comparison_studies(case):
+                        grade += f". Comparison · {comparison_link(study, directory)}"
                 cells.append(grade)
-            if group['id'] == 'observer_benchmarks':
+            if historical:
                 cells.append(row['context'])
             lines.append(table_row(*cells))
     lines.extend(['', '## Agreement across theorems and experiments', '',
-                  'These requirements demand that the same physical system supply the quantities used in multiple arguments. Each [candidate receipt](../candidate_laws/CANDIDATE.md) records the declared scope and any counterexample.', '',
+                  'These requirements demand that the same physical system supply the quantities used in multiple arguments.', '',
                   *table('Joint requirement', *names)])
     for key, row in results[0]['joint'].items():
-        lines.append(table_row(f"[{row['requirement']}](EVIDENCE.md#joint-{key})", *(GRADES[r['joint'][key]['status']] for r in results)))
-    lines.extend(['', 'The [full evidence ledger](EVIDENCE.md#full-premise-register) also reports every numbered premise, its owner and its status for all candidates.', ''])
+        lines.append(table_row(f"[{row['requirement']}]({evidence}#joint-{key})",
+                               *(GRADES[r['joint'][key]['status']] if scope is None or 'joint-' + key in scope else ''
+                                 for r, scope in zip(results, selected, strict=True))))
+    lines.extend(['', f'The [full premise register]({evidence}#full-premise-register) gives the role and evidence for each numbered premise.', ''])
     return '\n'.join(lines)
 
 
 def evidence_ledger(results):
-    lines = ['# Candidate evidence ledger', '', 'Use the [scorecard](SCORECARD.md) for the cross-candidate comparison. Each entry gives the observation or construction required for full credit. The scope in each verdict applies to that candidate.', '']
+    lines = ['# Candidate evidence ledger', '',
+             'Each entry gives the observation or construction required for full credit and the evidence on each candidate. '
+             '[Shared scorecard template](SCORECARD.md) · [Candidate scorecards](../candidate_laws/CANDIDATE.md)', '']
     for group, rows in grouped(results):
         lines.extend(['## ' + group['title'], '', group['purpose'], ''])
         for cases in rows:

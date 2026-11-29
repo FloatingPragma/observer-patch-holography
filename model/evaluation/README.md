@@ -6,12 +6,13 @@ An experiment can establish the source of an effect that is too weak to detect w
 
 This folder grades candidate laws. The program-wide status of every observable and theorem premise is the [completion ledger](../../docs/registers/README.md).
 
-The [scorecard](SCORECARD.md) is the official evaluation: it compares every registered law against every requirement. Each criterion ID opens its acceptance test, the reason for each grade and the original evidence in the [evidence ledger](EVIDENCE.md). Overlapping observers own their local physical registers. A material-clock test specifies which patch reads each register and when.
+Every registered law has a `SCORECARD.md` in its candidate folder. The shared template supplies the criteria and grading vocabulary. Each criterion ID opens its acceptance test, the reason for each grade and the original evidence. Overlapping observers own their local physical registers. A material-clock test specifies which patch reads each register and when. [Scorecard template](SCORECARD.md) · [Individual scorecards](../candidate_laws/CANDIDATE.md) · [Evidence ledger](EVIDENCE.md)
 
 Run these commands from the repository root with the model dependencies installed.
 
 ```sh
 python -m model evaluate
+python -m model evaluate --law interval_echo
 python -m model evaluate --criterion OBS-02
 python -m model evaluate --criterion PR-54
 python -m model evaluate --criterion JOINT-patch-measurement
@@ -20,6 +21,8 @@ python -m model evaluate --write
 python -m model evaluate --check
 python -m pytest -q model/evaluation
 ```
+
+`--write` generates the shared template, the scorecard and JSON receipt in each candidate folder, and the shared evidence ledger. `--check` verifies the generated files. In a law's `scorecard.json`, `{"blank": true}` starts an empty card. An `assessed` list publishes the named row IDs and counts them in the category totals. A law with no such file displays its full evaluation. The evidence ledger and `--criterion` give access to all recorded work.
 
 ## What is executed
 

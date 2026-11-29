@@ -5935,7 +5935,8 @@
     "Lean/SourceLaw/ChargedRegisterPole.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean",
     "Lean/Dynamics/CyclicEnergy.lean",
-    "model/experiments/interval_echo_lepton_register/phase_feedback/MeasuredDwell.lean"
+    "model/experiments/interval_echo_lepton_register/phase_feedback/MeasuredDwell.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -5997,7 +5998,9 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/collected.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_path/local_launch/material_loop/five_faces/exterior_meter/pole_handoff/results.json",
     "model/experiments/interval_echo_defect_catalogue/README.md",
-    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json"
+    "model/experiments/interval_echo_lepton_register/pole_meter/guide_energy.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/results.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -6019,7 +6022,8 @@
     "model/candidate_laws/interval_echo/openwave/row_03_clock/released_direction/InternalBand.lean",
     "model/candidate_laws/interval_echo/openwave/row_03_clock/wall_arrival/WallBand.lean",
     "model/candidate_laws/interval_echo/openwave/row_03_clock/polar_island/PassiveRead.lean",
-    "model/candidate_laws/interval_echo/openwave/row_03_clock/free_end/FreeEnd.lean"
+    "model/candidate_laws/interval_echo/openwave/row_03_clock/free_end/FreeEnd.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/MaterialClock.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -6069,7 +6073,12 @@
     "model/candidate_laws/interval_echo/openwave/row_03_clock/free_end/routing_counts.npz",
     "model/candidate_laws/interval_echo/openwave/row_03_clock/free_end/routing_results.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/fan_recoil/self_start/README.md",
-    "model/candidate_laws/interval_echo/openwave/electron_field/fan_recoil/fresh_kick/propagation/pole_clock/records.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/fan_recoil/fresh_kick/propagation/pole_clock/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/polarized.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/incident_order/results.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -6084,7 +6093,9 @@
    "what": "Particles persist under free evolution, while localized configurations in many classical field theories collapse or disperse, as Derrick's theorem shows.",
    "why": "The independently specified spectroscopy load has signed-history weight above 0.9999994989 at a fresh first read after every free exposure, while the adopted two-load OpenWave cell is Partial.",
    "premises": [],
-   "lean": [],
+   "lean": [
+    "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean"
+   ],
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
@@ -6120,7 +6131,9 @@
     "model/candidate_laws/interval_echo/openwave/row_04_spectral/provenance/terminal.json",
     "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/README.md",
     "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/audit_window.py",
-    "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/WINDOW.json"
+    "model/candidate_laws/interval_echo/openwave/row_04_spectral/observer_window/WINDOW.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/records.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",

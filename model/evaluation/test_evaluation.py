@@ -281,8 +281,13 @@ def test_mamenas_visser_package_and_historical_id_recover_the_same_evidence():
     assert result == ev.evaluate('n4_register')
     assert result['measurement']['value'] == 67509 / 200000
     row = ev.criterion(result, 'OW-04')
-    assert row['status'] == 'demonstrated'
-    assert row['demonstrated_measurement']['source'] == 'model/candidate_laws/mamenas_visser/openwave/row_04/README.md'
+    assert row['status'] == 'partial'
+    assert row['demonstrated_measurement']['source'].endswith('openwave/row_04/uniform_release/README.md')
+    assert 'model/candidate_laws/mamenas_visser/openwave/row_04/results.json' in row['evidence']
+    for key in ('OW-02', 'OW-03'):
+        case = ev.criterion(result, key)
+        assert case['status'] == 'partial'
+        assert case['demonstrated_measurement']['source'] in case['evidence']
 
 
 def test_readout_matches_the_original_measurement_and_scope_is_preserved():
@@ -303,12 +308,53 @@ def test_readout_matches_the_original_measurement_and_scope_is_preserved():
 def test_every_scorecard_requirement_links_to_its_own_evidence_heading():
     import re
 
-    scorecard = ev.SCORECARD.read_text()
-    evidence = (ev.HERE / 'EVIDENCE.md').read_text()
+    ledger = ev.HERE / 'EVIDENCE.md'
+    evidence = ledger.read_text()
     headings = {title.casefold() for title in re.findall(r'^### (.+)$', evidence, re.M)}
-    targets = re.findall(r'\]\(EVIDENCE\.md#([^)]*)\)', scorecard)
-    assert 'ow-31' in targets and 'sm-h' in targets and 'joint-one-law' in targets
-    assert set(targets) - {'full-premise-register'} <= headings
+    cards = [ev.SCORECARD, *(ev.INDEX.parent / law / 'SCORECARD.md' for law in laws.names())]
+    expected = None
+    for path in cards:
+        links = re.findall(r'\]\(([^()]*EVIDENCE\.md)#([^)]*)\)', path.read_text())
+        assert all((path.parent / target).resolve() == ledger for target, _ in links), path
+        targets = {anchor for _, anchor in links}
+        assert {'ow-31', 'sm-h', 'joint-one-law'} <= targets
+        assert targets - {'full-premise-register'} <= headings
+        if expected is None:
+            expected = targets
+        assert targets == expected, path
+
+
+def test_template_is_blank_and_the_mamenas_visser_card_only_grades_its_studies():
+    def grades(path):
+        rows = (line for line in path.read_text().splitlines()
+                if line.startswith('| ') and not line.startswith(('| ---', '| What is checked',
+                                                                   '| Requirement |', '| Joint requirement |')))
+        return {line.split('|', 2)[1].strip(): line.rsplit('|', 2)[1].strip() for line in rows}
+
+    folder = ev.INDEX.parent
+    template = grades(ev.SCORECARD)
+    assert template and set(template.values()) == {''}
+    card = folder / 'mamenas_visser' / 'SCORECARD.md'
+    assessed = [title.split(']')[0] for title, grade in grades(card).items() if grade]
+    assert assessed == ['[OW-02', '[OW-03', '[OW-04']
+    assert '3 of 31 assessed · 3 partial' in card.read_text()
+    assert any('**Partial**' in grade for grade in grades(folder / 'interval_echo' / 'SCORECARD.md').values())
+
+
+def test_scorecard_configuration_distinguishes_blank_unrestricted_and_invalid_rows(tmp_path, monkeypatch):
+    monkeypatch.setattr(ev, 'INDEX', tmp_path / 'CANDIDATE.md')
+    config = tmp_path / 'mamenas_visser' / 'scorecard.json'
+    config.parent.mkdir()
+    result = {'candidate': 'n4_register', 'requirements': [{'criteria': [{'id': 'OW-02'}]}], 'joint': {}}
+    assert ev.scorecard_scopes([result]) == {}
+    for setting, expected in [({'blank': True}, {'n4_register': set()}), ({'blank': False}, {}),
+                              ({'assessed': ['OW-02']}, {'n4_register': {'OW-02'}})]:
+        config.write_text(ev.json.dumps(setting))
+        assert ev.scorecard_scopes([result]) == expected
+    for bad in [{'assessed': ['OW-00']}, {'assessed': ['OW-02', 'OW-02']}, {'blank': 1}, {'assessed': [None]}]:
+        config.write_text(ev.json.dumps(bad))
+        with pytest.raises(SystemExit):
+            ev.scorecard_scopes([result])
 
 
 def test_openwave_rows_distinguish_free_stability_from_electron_identity_and_driven_waves_from_free_waves():

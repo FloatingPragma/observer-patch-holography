@@ -172,8 +172,8 @@ python tools/check_observables.py
 
 The first two lines create and enter a private Python environment for the
 project; run `source .venv/bin/activate` again in every new terminal.
-`python -m model evaluate --check` confirms that the
-[scorecard](../model/evaluation/SCORECARD.md) matches the executable model.
+`python -m model evaluate --check` verifies the shared template and the
+[candidate scorecards](../model/candidate_laws/CANDIDATE.md).
 `python tools/check_observables.py` validates the register and prints the same
 completion figure as the status page. If either check fails on a fresh clone,
 open an issue with the output. That is a contribution too.
@@ -210,7 +210,7 @@ pull requests creates one branch per pull request itself.
 ### Rows
 
 The status page lists every row with its status, its premises and the files
-behind it. The [scorecard](../model/evaluation/SCORECARD.md) lists the
+behind it. The [scorecard template](../model/evaluation/SCORECARD.md) lists the
 criteria of the OpenWave comparison for the executable model. Premises pay
 twice: a Conditional observable scores half until the premises it waits on are
 shown, so one demonstrated premise raises every observable that depends on it.
@@ -226,7 +226,8 @@ the theorem proves, even if the local detector cannot resolve it directly.
 
 Goal: raise the status of rows in the OPH register
 (docs/registers/OBSERVABLES.json, mirrored at https://status.floatingpragma.ai/)
-and in the model scorecard (model/evaluation/SCORECARD.md). Aim to close one
+and in the Interval Echo scorecard (model/candidate_laws/interval_echo/SCORECARD.md).
+Aim to close one
 OpenWave criterion together with OPH premises that many observables wait on.
 Work on the main candidate law, Interval Echo, on the fixed carrier. Use as
 many parallel workers as the work allows, each in its own git worktree, and

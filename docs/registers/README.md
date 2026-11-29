@@ -6,7 +6,7 @@ OPH tracks progress in two places with two different questions.
 | --- | --- | --- |
 | Question | How far does one candidate law satisfy the requirements on the executable model? | Which observed properties of the Universe does the current material demonstrate, and which theorem premises must the model confirm? |
 | Unit | One criterion per candidate law | One observable or one premise |
-| Lives in | [`model/evaluation/`](../../model/evaluation/README.md): [scorecard](../../model/evaluation/SCORECARD.md), criteria files, each candidate's `EVALUATION.json` | [`OBSERVABLES.json`](OBSERVABLES.json) in this folder |
+| Lives in | [Shared scorecard template](../../model/evaluation/SCORECARD.md), [criteria and evaluation tools](../../model/evaluation/README.md), and [individual scorecards and receipts](../../model/candidate_laws/CANDIDATE.md) | [`OBSERVABLES.json`](OBSERVABLES.json) in this folder |
 | Updated by | `python -m model evaluate --write` | Editing the ledger; `python tools/check_observables.py` validates it |
 | Shown at | The scorecard in the repository | [status.floatingpragma.ai](https://status.floatingpragma.ai/) |
 

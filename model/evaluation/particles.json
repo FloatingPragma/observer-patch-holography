@@ -64,7 +64,7 @@
         ]
       },
       "mu": {
-        "note": "The middle local phase mode is a muon hypothesis only under an assigned frequency dictionary. One booked triplet has equally spaced phases, while the observed charged leptons have unequal mass gaps. A heavier free charged track and a muon-tagged leptonic decay would distinguish it.",
+        "note": "The routed internal Dirac excitation fits the same field kinematics as the electron and tau leads. Across both triplets the local seam phases exclude the measured three-lepton gap ratio. A distinct charged rest line followed by muon-tagged leptonic decay would distinguish a muon.",
         "evidence": [
           "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
           "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
@@ -72,7 +72,7 @@
         ]
       },
       "tau": {
-        "note": "The upper local phase mode shares the same spacing test as the two lower modes. A tau assignment requires a distinct rest line with a tau-tagged weak decay and lifetime on the same electrically calibrated excitation.",
+        "note": "The routed internal Dirac excitation fits the same field kinematics as the electron and muon leads. The three local seam phases fail the mass-spacing test. A distinct rest line with a tau-tagged weak decay and lifetime on the same electrically calibrated excitation would distinguish a tau.",
         "evidence": [
           "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
           "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md",
@@ -80,7 +80,7 @@
         ]
       },
       "nu-e": {
-        "note": "Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. A electron-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
+        "note": "Three local axis tags mix under a real rotation. Opposite circular launches give identical distant records under contrast-only feedback on the real reference host. An electron-tagged charged current at production and detection, with baseline and energy dependence, would distinguish this flavour and its conjugate channel.",
         "evidence": [
           "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
           "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
@@ -108,17 +108,18 @@
         ]
       },
       "gluon": {
-        "note": "The eight conventional traceless triplet probes split into three real-rotation generators and five complementary directions in the supplied frame. The common two-triplet contraction distinguishes the native rotations from a complex colour phase. An octet gauge interaction requires colour-singlet production or scattering records.",
+        "note": "Two independent labs identify all eight prepared traceless modes on two triplets after 37 native services. Common native rotations preserve three antisymmetric and five symmetric traceless modes separately. A supplied complex turn on a fundamental and its conjugate converts g4 to g5. A propagating octet gauge interaction requires colour-singlet production or scattering and a non-Abelian response.",
         "evidence": [
           "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md",
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/ColourReadout.lean"
         ]
       },
       "W": {
-        "note": "A sector-flip detector returns zero in each direction on opposite-sector endpoints. A quarter-swap control transfers the label. Identifying either W sign requires a charged weak transition and a massive vector resonance with the corresponding conjugate channel.",
+        "note": "A native turn produces both opposite transitions between two internal tags in the same sector at accepted ticks. The axial spectator gives zero, and a sector-flip detector gives zero in both directions. Identifying either W sign requires an electric charge transfer, a weak current and a massive vector resonance.",
         "evidence": [
           "model/experiments/mamenas_visser_defect_catalogue/particle_search/records.json",
-          "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
+          "model/experiments/mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md"
         ]
       },
       "Z": {

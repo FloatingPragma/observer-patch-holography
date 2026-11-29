@@ -302,23 +302,39 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     file_mode = parser.add_mutually_exclusive_group()
     file_mode.add_argument("--word", help="look up a 12-port word in the supplied chart")
-    file_mode.add_argument("--particle", metavar="NAME", help="look up a Standard Model type, conjugate or gluon direction")
+    file_mode.add_argument("--particle", metavar="NAME", help="look up a Standard Model type, nucleon, conjugate or gluon direction")
     file_mode.add_argument("--elementary", action="store_true", help="list the 17 particle comparisons")
+    file_mode.add_argument("--assignments", action="store_true", help="list the closest candidates for 17 elementary types and both nucleons")
     file_mode.add_argument("--histories", action="store_true", help="read the catalogue inferred by two blinded observers")
+    file_mode.add_argument("--inventory", nargs="?", const="", metavar="LOT",
+                           help="list the observer catalogue or look up the readings for an anonymous lot")
     file_mode.add_argument("--write", action="store_true", help="regenerate catalogue.json")
     file_mode.add_argument("--check", action="store_true", help="verify catalogue.json against a fresh replay")
     args = parser.parse_args(argv)
+    if args.inventory is not None:
+        from .observer_catalogue.__main__ import RECEIPT as inventory_receipt, catalogue, lookup as lookup_lot
+
+        data = json.loads(inventory_receipt.read_text())
+        try:
+            entry = lookup_lot(data, args.inventory) if args.inventory else catalogue(data)
+        except ValueError as error:
+            parser.error(str(error))
+        print(json.dumps(entry, indent=2))
+        return
     if args.histories:
         from .particle_search.observer_histories import RECEIPT as history_receipt, catalogue_entries
 
         print(json.dumps(catalogue_entries(json.loads(history_receipt.read_text())), indent=2))
         return
-    if args.particle is not None or args.elementary:
+    if args.particle is not None or args.elementary or args.assignments:
         from .particle_search.__main__ import RECEIPT as particle_receipt, lookup
 
         inventory = json.loads(particle_receipt.read_text())
         try:
-            selected = inventory["species"] if args.elementary else lookup(inventory, args.particle)
+            if args.assignments:
+                selected = inventory["species"] + inventory["composite_candidates"]
+            else:
+                selected = inventory["species"] if args.elementary else lookup(inventory, args.particle)
         except ValueError as error:
             parser.error(str(error))
         print(json.dumps(selected, indent=2, ensure_ascii=False))
