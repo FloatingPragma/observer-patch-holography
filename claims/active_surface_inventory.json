@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4084,
+  "surface_count": 4088,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -12331,7 +12331,17 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/scalar_ordered_ladder/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/scalar_retained_current/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/shared_gap_polarization/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12446,6 +12456,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/phase_tag_dipole/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/retained_host_rejection/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12552,6 +12567,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_dressed_translation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_extended_rod/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

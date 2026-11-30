@@ -155,6 +155,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** Rejecting the host at the clear outlet gives a source tag on about 17.1% of retained starts on both central links. The same tagged exchange keeps both signs and carries the source orbital contrast even when the first route is copied. [Host rejection on the retained exchange](lean_lepton_evidence/retained_host_rejection/README.md)
 - **Weak bosons and scalar.** Two Gauss checks remove every crossing on the bare sign comparator. The supplied link-dressed comparator resolves signed scalar phase with equal weight at both charge addresses on every retained branch. [Scalar sign and charge records](boson_search/scalar_retained_current/README.md)
 
+### Shared-gap responses, range and charged partners
+
+- **Photon.** Two pairs of retained routes resolve a rank-two response at a common gap. Each pair carries longitudinal weight along its gateway chord. At the upper gap every real axis has positive summed longitudinal weight in the tested receiver chart. [Shared-gap optical comparison](boson_search/shared_gap_polarization/README.md)
+- **Electron.** Two three-hop retained paths deliver the tagged X on one eighth of starts and give different orbital phase advances. The full keyed range matrix has no Euclidean conversion by a common length. An independent spatial chord would distinguish the earlier impulse lifts. [Extended X range comparison](lepton_search/x_extended_rod/README.md)
+- **Neutral leptons.** Both phase outcomes retain the same finite Coulomb dipole after each of three measured charge transfers on the two central links. The field bank resolves unit loss and gain with radii below 0.048, including the original background word and refusals. [Phase-tagged dipole](lean_lepton_evidence/phase_tag_dipole/README.md)
+- **Weak bosons and scalar.** A supplied two-order comparison selects either commanded compensated unit step on matched scalar records. A calibrated signed phase repairs both directions of a phase-only mismatch. The rotated count-matched overlap retains a false-command floor of one ninth. [Ordered scalar and charge comparison](boson_search/scalar_ordered_ladder/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
