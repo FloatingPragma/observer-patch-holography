@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "native_cut_calorimetry": ("Weigh native returned orbitals at the held preparation cut", OPENWAVE / "row_02/native_cut_calorimetry/README.md"),
+    "local_centre_witness": ("Read the sensing phase locally before the routing comparison", OPENWAVE / "row_22/local_centre_witness/README.md"),
+    "formed_source_work": ("Audit the actual formed source and energy-matched receivers", OPENWAVE / "row_20/formed_source_work/README.md"),
+    "original_daughter_carrier": ("Follow the original circular carrier and its neutral heat", OPENWAVE / "row_24/original_daughter_carrier/README.md"),
     "closed_return_cycle": ("Meter forward work and refunds through a closed split-return cycle", OPENWAVE / "row_02/closed_return_cycle/README.md"),
     "referenced_colour_work": ("Calibrate the ternary centre reading with independent work meters", OPENWAVE / "row_22/referenced_colour_work/README.md"),
     "phase_even_work_pickup": ("Compare hot and cold source work at two archived pickup ranges", OPENWAVE / "row_20/phase_even_work_pickup/README.md"),

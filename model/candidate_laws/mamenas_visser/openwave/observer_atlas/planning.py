@@ -220,10 +220,10 @@ def next_experiments(route):
                 '<a href="#neutral-tags">a coherent signed flavour current</a> and a <a href="#colour-tags">centre read with a matched winding reference</a>. '
                 '<a href="#archive-cross-owner-field">Read the four latest experiments</a>.')
     else:
-        text = ('Measure <a href="#priority-2-native-cut-calorimetry">native work at the held preparation cut</a>, '
-                'localize <a href="#priority-22-local-centre-witness">the centre reading on the material</a>, '
-                'compare <a href="#priority-20-released-source-work">work from a freely formed release</a>, '
-                'and read <a href="#priority-24-native-daughter-products">individual native daughter and product records</a>. '
+        text = ('Compare <a href="#priority-2-charge-sector-floor">marked and clear cold energy floors</a>, '
+                'authenticate <a href="#priority-22-protected-native-centre">a protected native centre read</a>, '
+                'enroll <a href="#priority-20-marked-native-delivery">an ordinary marked energy transfer</a>, '
+                'and find <a href="#priority-26-native-controller-reservoir">the original controller energy store</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

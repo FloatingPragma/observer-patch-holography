@@ -6052,7 +6052,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "The restored-cycle meter is exactly insensitive to a refunded reversible pair cost. Separate measurements at the preparation cut and refund recover it in the supplied operation; freely returned native rest work requires its own calibration.",
+   "why": "The actual returned orbitals give locally additive one-rung excitation work above same-charge cold references. The marked-to-clear energy floor and independently signed native field and drive ledgers remain open.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -6073,7 +6073,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/compensated_pair/CompensatedPair.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_02/compensator_field/CompensatorField.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_02/native_split_return/NativeSplitReturn.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/closed_return_cycle/ClosedReturnCycle.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/closed_return_cycle/ClosedReturnCycle.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/native_cut_calorimetry/NativeCutCalorimetry.lean"
    ],
    "model": [
     "model/candidate_laws/mamenas_visser/openwave/row_02/common_recoil/README.md",
@@ -6164,7 +6165,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/native_split_return/records.json.gz",
     "model/candidate_laws/mamenas_visser/openwave/row_02/native_split_return/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_02/closed_return_cycle/records.json.gz",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/closed_return_cycle/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/closed_return_cycle/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/native_cut_calorimetry/records.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/native_cut_calorimetry/__main__.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7401,7 +7404,7 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "Two static charges interact through a potential that falls as 1/r, with a strength set by alpha.",
-   "why": "Ordinary product delivery erases the sharp hot-cold contrast on the recorded launches. A supplied chain of retained comparisons transfers the excess on two independently keyed routes; native energy delivery and proper range remain open.",
+   "why": "The freely formed source supplies one calibrated mean marked rung on sixteen dates. A matched retained chain carries the excess and ordinary delivery records zero on each booked contact. An ordinary transfer and proper range remain open.",
    "premises": [
     "PR-54"
    ],
@@ -7413,7 +7416,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_20/coincidence_receiver/CoincidenceReceipt.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_20/local_work_pickup/LocalPickup.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_20/ordinary_loop_pickup/OrdinaryPickup.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_20/phase_even_work_pickup/SourceHeat.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_20/phase_even_work_pickup/SourceHeat.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/formed_source_work/FormedSourceWork.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7446,7 +7450,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_20/ordinary_loop_pickup/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_20/ordinary_loop_pickup/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_20/phase_even_work_pickup/records.json",
-    "model/candidate_laws/mamenas_visser/openwave/row_20/phase_even_work_pickup/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_20/phase_even_work_pickup/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/formed_source_work/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/formed_source_work/__main__.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7508,7 +7514,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Quarks are confined by a potential that grows linearly with separation, with a string tension of about 1 GeV/fm.",
-   "why": "A reference-calibrated ternary reader retains both local work records. The entire joint law of its installed scalar response is reproduced by a matching routing phase. Native material colour, shared work and proper distance require independent readings.",
+   "why": "A supplied same-rung local reference distinguishes a sensing-rail phase from a common routing phase before reunion. A shifted reference can reproduce the signal, leaving native centre identification and independent shared work open.",
    "premises": [],
    "lean": [
     "Lean/Screen/EndpointGroundWork.lean",
@@ -7521,7 +7527,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/HeldWork.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_22/held_drive_work/HeldDriveWork.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_22/resolved_work_history/WorkHistory.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_22/referenced_colour_work/ReferencedCentre.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_22/referenced_colour_work/ReferencedCentre.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/local_centre_witness/LocalCentreWitness.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7597,7 +7604,10 @@
     "model/candidate_laws/mamenas_visser/openwave/row_22/resolved_work_history/verify.py",
     "model/candidate_laws/mamenas_visser/openwave/row_22/referenced_colour_work/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_22/referenced_colour_work/__main__.py",
-    "model/candidate_laws/mamenas_visser/openwave/row_22/referenced_colour_work/verify.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_22/referenced_colour_work/verify.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/local_centre_witness/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/local_centre_witness/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/local_centre_witness/verify.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7667,7 +7677,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The muon decays into an electron and two neutrinos with a mean lifetime of about 2.2 microseconds.",
-   "why": "The commissioned dressed link joins the original charged daughter tag and neutral heat on held source exposures, with signed continuity. The original energy dictionary excludes every positive mode pair; native daughter identity and individual neutral products remain open.",
+   "why": "The direct circular carrier is shared by all accepted selector addresses and has zero signed charge on the original aperture. Its heat coincidence persists across distinct product completions. Address transport, product count and an irreversible clock remain open.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/NeutralEjecta.lean",
@@ -7681,7 +7691,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/RecordTransfer.lean",
     "model/candidate_laws/mamenas_visser/openwave/observer_atlas/smart_batch/ObserverComparisons.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_24/committed_bond_current/BondBoundary.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_24/daughter_reservoir/JoinedDecay.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_24/daughter_reservoir/JoinedDecay.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/original_daughter_carrier/CarrierRecords.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7725,7 +7736,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_24/committed_bond_current/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_24/committed_bond_current/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_24/daughter_reservoir/records.json",
-    "model/candidate_laws/mamenas_visser/openwave/row_24/daughter_reservoir/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_24/daughter_reservoir/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/original_daughter_carrier/records.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/original_daughter_carrier/__main__.py"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",

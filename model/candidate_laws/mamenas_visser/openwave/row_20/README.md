@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+A freely formed level-202 source gives one independently measured marked rung of mean excess energy on all 16 held dates. Both local reserve meters account for every material change on all seven native contacts. A supplied matched marked path gives mean corrected work of 1/2 rung at one booked offer and 1/128 at seven offers, with both endpoint reports withheld. [Formed source and ranged cold pickup](formed_source_work/README.md)
+
 Sharp hot and cold releases two calibrated rungs apart give the same ordinary receiver law on 16 held dates. All ordinary material gains are covered by local reserves. Retaining the material output of each SWAP on a supplied path gives phase-even work at pickups one and seven independently measured offers from the source, with hot arrival probabilities 1/2 and 1/128. [Hot/cold comparison and contact-cut controls](phase_even_work_pickup/README.md)
 
 A commissioned order of three native triangle turns gives a weak key on the adjacent material and reserve meter of the archived level-202 optical circuit. The posted comparison reproduces the complete contrast. Every ordinary appointment has zero corrected incoming work, and the opposite pickup's meter law is key independent at a separately measured seven-offer range. [Ordinary gateway work and independent range](ordinary_loop_pickup/README.md)
