@@ -56,10 +56,15 @@ def sensitivity():
             lo = mid
     if qualifies(lo) or not qualifies(hi) or not inertia_ratio(squared_contrast(2, hi), ctx) > cut:
         raise ArithmeticError("Uncertified boundary for a unique one-negative class")
+    # For any qualifying k, k/B < 1/lo. At B >= 2*lo, apply Markov to
+    # 4**(-k), whose expectation is (5/8)**B under fair independent signs.
+    peak = Fraction(hi, 2**hi)
+    if 4 * Fraction(5, 8)**lo >= 1 or 16 * Fraction(5, 8)**(2*lo) >= peak:
+        raise ArithmeticError("Large-bank upper bound does not certify the maximum")
     return {
         "last_excluded_bank_size": lo, "first_admitting_bank_size": hi,
         "one_negative_ratios": [float(inertia_ratio(squared_contrast(1, n), ctx).mid) for n in (lo, hi)],
-        "qualifying_probability_for_orthogonal_witnesses": str(Fraction(hi, 2**hi)),
+        "qualifying_probability_for_orthogonal_witnesses": str(peak),
     }
 
 
