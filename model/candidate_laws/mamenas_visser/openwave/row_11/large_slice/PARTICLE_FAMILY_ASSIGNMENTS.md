@@ -183,6 +183,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** Two signed clear references predict the originally marked partner's terminal line above 99.82% on transported charge events. A stationary reference leaves the two opposite marked lines indistinguishable. [Independent partner prediction](lean_lepton_evidence/charged_partner_retrodiction/README.md)
 - **Weak bosons and scalar.** The full-cell late search yields 56 correct endpoint returns with distinct field words. One loop restores the direct reading and leaves five others different. Two fixed link comparisons distinguish every tested false return. [Full-cell scalar return](boson_search/scalar_full_cell_return/README.md)
 
+### Multigateway phase, work records and transport of a label
+
+- **Photon.** Retained cold aperture shifts carry phase through two independently ranged owner contacts with idle local turns. The opposite phase settings retain identical acceptance and location rates after four shifts. The final signed contrast exceeds 0.13669. [Ranged optical steps](boson_search/ranged_optical_steps/README.md)
+- **Electron.** Two paths with the same refunded final field and store retain a fringe until the distinguishing third debit is copied. The two phase signs give opposite orbital means on the same arrivals, and their pooled mean is consistent with zero. [X work and phase](lepton_search/x_refund_fringe/README.md)
+- **Neutral leptons.** The transported clock reference keeps the charged partner label under the held service. Both independently read clock bases have positive overlap in every bin. Their conserved fixed labels reduce to a constant on the marked triplet. [Marked partner tag transport](lean_lepton_evidence/marked_tag_transport/README.md)
+- **Weak bosons and scalar.** In each earlier route pair, matched persistent link values conceal a difference in the held timed electric and face readings. A supplied thresholded work record gives a one-half wrong-command rate at the same X tag and scalar flag. [Timed scalar field comparison](boson_search/scalar_timed_field_return/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

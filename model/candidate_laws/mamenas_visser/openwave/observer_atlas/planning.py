@@ -214,12 +214,12 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('A retained rebooking carries upstream phase into a cold receiver. Signed X links give an endpoint distance and a separately refundable field surplus. '
-                'The next tests seek <a href="#photon-dispersion">a translation read on the cold phase arrival</a>, '
-                '<a href="#native-four-momentum">physical displacement and native motion work</a>, '
-                '<a href="#neutral-tags">physical identities on the independently checked partner labels</a> and '
-                '<a href="#boson-tags">native scalar returns with enough link and work records</a>. '
-                '<a href="#archive-cold-optical-rebooking">Read the four latest experiments</a>.')
+        text = ('Retained optical phase reaches a third owner. Matching the final X and scalar records can leave different work histories. '
+                'The next tests seek <a href="#photon-dispersion">a free propagation phase and transverse pair on the received line</a>, '
+                '<a href="#native-four-momentum">motion work independent of phase selection</a>, '
+                '<a href="#neutral-tags">a protected charged-partner label</a> and '
+                '<a href="#boson-tags">a native scalar return with matched timed fields</a>. '
+                '<a href="#archive-ranged-optical-steps">Read the four latest experiments</a>.')
     else:
         text = ('Enroll <a href="#priority-2-unbiased-lender-field">an unscheduled lender field read</a>, '
                 'test <a href="#priority-22-material-native-centre">material-specific centre action</a>, '
