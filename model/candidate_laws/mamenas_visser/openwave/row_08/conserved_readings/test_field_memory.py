@@ -39,6 +39,9 @@ def test_order_duration_and_replayed_postings(records):
 
 
 def test_original_starts_collision_and_bypass(records):
+    check = records["parked_field_check"]
+    assert check["lossless_source_effect_error"] < 2e-12
+    assert (check["sorting_route_accepted_rank"], check["sorting_route_failure_rank"]) == (9, 27)
     for lab in records["stations"].values():
         for label, offer in lab["offers"].items():
             field = offer["field_code_and_parity"]

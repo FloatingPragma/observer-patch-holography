@@ -27,3 +27,17 @@ def test_exact_native_erasure_and_failed_calibrations():
             visibility_bound(invalid, 0.0)
         with pytest.raises(ValueError):
             visibility_bound(0.0, invalid)
+
+
+def test_average_sign_errors_cannot_certify_uniform_order_loss():
+    ident = np.eye(36)
+    swap = ident.reshape(6, 6, 36).swapaxes(0, 1).reshape(36, 36)
+    odd = (ident - swap) / 2
+    inputs = ident[:, [3, 18]]
+    missed = (inputs[:, 0] - inputs[:, 1]) / math.sqrt(2)
+    reported_minus = odd - np.outer(missed, missed)
+    np.testing.assert_allclose(reported_minus @ reported_minus, reported_minus, atol=1e-14)
+    np.testing.assert_allclose((ident - reported_minus) @ inputs, inputs, atol=1e-14)
+    average_wrong = np.trace(odd - reported_minus) / np.trace(odd)
+    assert average_wrong == pytest.approx(1 / 15)
+    assert visibility_bound(0, average_wrong) < .26  # Invalid as a bound for these two inputs.

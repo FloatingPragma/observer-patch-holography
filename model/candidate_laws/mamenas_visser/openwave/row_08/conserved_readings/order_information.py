@@ -9,7 +9,7 @@ from ..particle_hole.__main__ import SOURCE, branches, references
 
 
 def visibility_bound(wrong_on_even, wrong_on_odd):
-    """Maximum remaining order distance, given upper bounds on both sign errors."""
+    """Order-distance factor for uniform wrong-sign bounds on the two parity spaces."""
     for error in (wrong_on_even, wrong_on_odd):
         if not math.isfinite(error) or not 0 <= error <= 1:
             raise ValueError("a parity calibration error must be a probability")

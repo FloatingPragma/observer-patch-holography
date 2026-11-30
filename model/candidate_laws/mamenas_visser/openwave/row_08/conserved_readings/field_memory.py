@@ -94,8 +94,23 @@ def source_read(visitors, instrument):
     return np.array(results)
 
 
+def parked_field_check(instrument):
+    """Source effects for all fates, including loss of either addressed order in routing."""
+    ident = np.eye(36)
+    completion = sum(k.conj().T @ k for ks in instrument for k in ks)
+    np.testing.assert_allclose(completion, ident, rtol=0, atol=TOL)
+    # A sorting route can drop every marked-clear pair. Keeping that failure
+    # restores the identical summed source effect on arbitrary field correlations.
+    accepted = np.kron(law.SECTORS[0], law.SECTORS[1])
+    failed = ident - accepted
+    np.testing.assert_allclose(accepted @ completion @ accepted + failed, ident, rtol=0, atol=TOL)
+    return {"lossless_source_effect_error": float(np.max(abs(completion - ident))),
+            "sorting_route_accepted_rank": int(np.trace(accepted)),
+            "sorting_route_failure_rank": int(np.trace(failed))}
+
+
 def bank(field, source, pointer, rng):
-    """All tracial starts, including missed host, source and initial even-link enrollment."""
+    """All tracial starts on the staged bench, with ideal reseating between operations."""
     # Each independently offered ordered ground pair is one of 36 equally likely
     # tracial level pairs. The native even projection of two orthogonal rails accepts half.
     enrollment = 1 / (36 * 36 * 2)
@@ -166,7 +181,9 @@ def run():
         summary[str(station)] = headline
     return {"source": "source-clock cold rays on fixed hosts 01, with initial stock order 01 or 10",
             "workbench": list(contacts.EDGE), "source_collision": list(SOURCE),
-            "model": "prepared stocks and a re-prepared commissioned memory; no formation archive launches",
+            "model": "staged bench on fresh preparations with supplied lossless loading and return",
+            "delivery": "Two sequential rail/visitor turns use the (2,3) bench. The memory is parked and the visitors are reseated at (0,1) by the identity on their orbital coordinates. This is a supplied map without a measured routing success rate.",
+            "field_instrument": "Sharp SWAP parity is native. The code-qualified pointer model first supplies an ideal code/parity projection and reserves two bins for material outside the calibrated code.",
             "initial_link": "native positive exchange on two orthogonal commissioned triplet rays",
             "fixed_posting_control": "replayed left posting applies the identical g1-calibrated turn to either stock ordering",
             "timing": "three or six visits on the row-22 bench, followed by the row-8 collision or direct read",
@@ -176,7 +193,8 @@ def run():
             "initial_refusal_order": ["host", "source", "initial even link"],
             "collision_order": COLLISION_BINS, "bypass_order": ["untouched 01", "untouched 10"],
             "originals_per_arm": STARTS, "pilot_originals_per_comparison": contacts.PILOTS,
-            "enrolled_fraction": 1 / 2592, "stations": labs, "summary": summary}
+            "enrolled_fraction": 1 / 2592, "parked_field_check": parked_field_check(instrument),
+            "stations": labs, "summary": summary}
 
 
 if __name__ == "__main__":
