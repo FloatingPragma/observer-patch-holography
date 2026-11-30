@@ -22,10 +22,11 @@ SUBMISSION_ROUTE = (
         8,
         "Antimatter and annihilation",
         "On the retained preparation, opposite source charges disappear and the same neutral "
-        "product delivers positive energy to a matched receiver. The package and hosted "
-        "demonstration have been replayed.",
-        "Resolve the draft’s direct links to its exact source and publication revisions, "
-        "settle the task and timing with OpenWave, then audit the outgoing row and candidate pin.",
+        "product delivers positive energy to a matched receiver. The first sharp comparison "
+        "erases stock order on both signs, and the parked field meter also returns work on bypass.",
+        "Measure the loss of pair-formation or field energy on the release that delivers "
+        "the neutral energy. A fresh confirmation needs an agreed task, public source "
+        "and publication revisions, and an audit of the outgoing row and candidate pin.",
         ARCHIVE + "README.md#reproducing-the-first-result-from-the-public-evidence-checkout",
     ),
     SubmissionStep(
