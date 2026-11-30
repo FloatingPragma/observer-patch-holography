@@ -22,6 +22,8 @@ def radius(n):
 
 def counts(values, shape, n):
     a = np.asarray(values)
+    require(isinstance(n, (int, np.integer)) and not isinstance(n, bool) and n >= 0,
+            "Invalid bank denominator")
     require(a.shape == shape and a.dtype.kind in "iu" and a.min() >= 0, "Malformed detector bank")
     require(sum(map(int, a.flat)) == n, "Incorrect original-start denominator")
     return a
@@ -69,6 +71,37 @@ def account(bank, admitted, original):
     require(sum(s["count"] for s in losses) + admitted == original, "Missing terminal outcomes")
 
 
+def audit_stages(stops, initial, stages):
+    present = initial
+    for stop, (label, gain) in zip(stops, stages, strict=True):
+        require({k: v for k, v in stop.items() if k not in {"count", "launch_rail"}} == label,
+                "Wrong refusal stage, address or period")
+        lost = stop["count"]
+        require(type(lost) is int and 0 <= lost <= present, "Invalid stage total")
+        if gain == 1 or gain == 0:
+            require(lost == (0 if gain == 1 else present), "Forbidden stage outcome")
+        if present:
+            require(abs(lost/present - (1-gain)) <= radius(present)/2, "Unexpected stage losses")
+        present -= lost
+    return present
+
+
+def prep_stages():
+    from ..weak_inertia.__main__ import preparation
+
+    return [({"kind": "no_emission"}, .5)] + [
+        ({k:v for k,v in s.items() if k != "success_probability"}, s["success_probability"])
+        for s in preparation(2)["stages"]]
+
+
+def period_stages(lag):
+    from ...row_30.native_record.routing import route
+
+    wire = (1-2**-20)**route(2)["primitives"]
+    return [({"kind": k, "period": t}, p) for t in range(lag)
+            for k, p in (("divider_refusal", .25), ("wire_timeout", wire), ("gather_refusal", .25))]
+
+
 def phase_bounds(values, err):
     mag = abs(complex(*values))
     require(mag > err, "Unresolved phase")
@@ -90,12 +123,22 @@ def read_hand(bank, g, label):
 
 
 def spatial(bank, q):
+    from ...row_30.native_record.routing import route, transposition
+
+    guide = route(2)
+    a, b = guide["A"], guide["B"]
+    move = transposition(guide["board"], set(a+b), a[1], b[0])
+    require(bank["outbound_native_transposition"] == json.loads(json.dumps(move)), "Wrong fringe wire")
+    require(bank["physical_comparison_edge"] == [a[0], b[0]], "Wrong fringe port")
+    wire = (1-2**-20)**len(move["primitive_swaps"])
     z, errors = [], []
     for key, delta in (("X", 0), ("Y", -math.pi/2)):
         arm = bank["banks"][key]
         n = sum(arm["draws"])
         c = counts(arm["draws"], (2,), n)
         account(arm, n, 2**40)
+        stages = prep_stages() + [({"kind": "pilot_outbound_timeout"}, wire)]
+        require(n == audit_stages(arm["terminal_stops"], 2**40, stages), "Wrong pilot population")
         close(arm["native_plate_phase"], delta)
         require(n > 0, "No spatial admissions")
         z.append(1-32*c[1]/n)
@@ -112,11 +155,17 @@ def current(bank, g, q, lag):
     require(n > 0, "Empty current bank")
     account(bank, n, 2**63)
     for arm in range(2):
-        lost = sum(s["count"] for s in bank["terminal_stops"] if s["launch_rail"] == arm)
-        require(lost + sum(map(int, draws[arm])) == 2**62, "Lost a direction cohort")
+        stops = [s for s in bank["terminal_stops"] if s["launch_rail"] == arm]
+        stages = prep_stages() + [({"kind": "launch_polarizer_refusal", "A_index": j},
+                                   (63-j)/(64-j)) for j in range(32)] + period_stages(lag)
+        require(audit_stages(stops, 2**62, stages) == sum(map(int, draws[arm])), "Lost a direction cohort")
     flip = math.sin(g)**2
     if lag == 2:
         flip *= 4*(math.cos(q)*math.cos(g))**2
+    for arm in range(2):
+        total = sum(map(int, draws[arm]))
+        require(flip != 0 or draws[arm, 1-arm] == 0, "Forbidden direction change")
+        require(total > 0 and abs(draws[arm, 1-arm]/total-flip) <= radius(total)/2, "Wrong rail transition")
     expected = 1-2*flip
     c = 1-2*(int(draws[0, 1])+int(draws[1, 0]))/n
     ci = (max(-1, c-radius(n)), min(1, c+radius(n)))
@@ -140,6 +189,8 @@ def flight(panel, g):
         k, l = current(second, g, q, 2)
         # Same independent inverse, recomputed from the four counted end points.
         u, v = 1-j, 1-i
+        require(4*u-1+k > 0 and 0 < qlo <= qhi < math.pi/2,
+                "Unresolved precession denominator or fringe branch")
         low = 1-2*v*v/(4*u-1+k)
         high = 1-2*u*u/(4*v-1+l)
         require(0 < low < high < 1, "Unresolved two-lag measurement")
@@ -151,6 +202,7 @@ def flight(panel, g):
 
 def verify(data):
     from .census import archive_census, menu, sensitivity
+    from ...row_30.native_record.routing import route
 
     require(data["schema"] == 1 and set(data["labs"]) == {"390091", "390097"}, "Wrong experiment")
     # Rebind the stored histogram to the actual dated bytes. JSON changes
@@ -188,8 +240,10 @@ def verify(data):
             n = sum(bank)
             counts(bank, (32,), n)
             account(pulse, n, 2**40)
+            stages = [({"kind": "no_emission"}, .5), ({"kind": "other_launch_rail"}, .5)] + period_stages(1)
+            require(audit_stages(pulse["terminal_stops"], 2**40, stages) == n, "Wrong pulse population")
             ids = pulse["terminal_port_ids"]
-            require(len(set(ids)) == 32 and ids[0] == pulse["launch_port"], "Wrong pulse chart")
+            require(ids == route(2)["A"] and ids[0] == pulse["launch_port"], "Wrong pulse chart")
             require(n > 0 and bank[1 if key == "0" else -1] == n, "Pulse missed the adjacent port")
 
 

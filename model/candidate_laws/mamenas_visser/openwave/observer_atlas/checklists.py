@@ -52,7 +52,7 @@ SMART_FOLLOWUPS = (
              "Weigh the three independently identified charged carriers with the same recoil and rest-line readers. Keep all three target masses out of fitting and propagate joint calibration uncertainty into both ratios. The fixed X/Y/Z orbital ranking fails the required identity check.",
              ("charged-records",), "/planning/showy#lepton-shells", (11,), effort=3),
     Followup("neutrino-mixing", "Resolve neutral flavour at held baselines · OW-09, OW-10",
-             "Identify production and detection flavour tags on the measured light neutral family. Compare the held distance and energy dependence of the transition counts with the blank and changed-current controls.",
+             "Enroll parents by an independent clock and identify production and detection flavour tags on the same released neutral stock. Compare the held distance and energy dependence of the transition counts with the blank and changed-current controls.",
              ("decay-records",), "#assessment-ow-10", (9, 10)),
     Followup("ordinary-gravity", "Test ordinary gravity and metric records · OW-26, OW-27",
              "Apply the finite stress-to-geometry implication with the ordinary coupling fixed. Compare its held predictions for independently launched probes, exterior clocks and directions, with source-alone controls.",
