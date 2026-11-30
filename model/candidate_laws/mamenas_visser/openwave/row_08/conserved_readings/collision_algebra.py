@@ -66,8 +66,15 @@ def verify_contact(edge, instrument):
             # cannot change any joint output or correlate with a spectator.
             errors.append(check_matrix(k @ source, k))
             for seen, r in zip(ORDERS, decoder, strict=True):
+                composite = r @ k
+                if seen != order:
+                    errors.append(check_matrix(composite, zero))
+                    continue
                 expected = source if order[0] == order[1] else source / np.sqrt(2)
-                errors.append(check_matrix(r @ k, expected if seen == order else zero))
+                # An overall phase cancels in this recorded Kraus branch.
+                overlap = np.vdot(expected, composite)
+                phase = overlap / abs(overlap) if abs(overlap) > 0 else 1
+                errors.append(check_matrix(composite, phase * expected))
     return max(errors)
 
 

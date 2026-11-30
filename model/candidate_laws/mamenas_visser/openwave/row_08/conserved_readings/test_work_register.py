@@ -54,6 +54,7 @@ def test_visibility_with_independent_complex_pointer_and_conjugate_quadrature():
 
 def test_invariant_bound_for_mixed_pointers_and_all_energy_readers():
     rng = np.random.default_rng(8149)
+    amplitudes, _ = meter.native_amplitudes()
     for width in range(1, 9):
         x = rng.normal(size=(width, 3)) + 1j*rng.normal(size=(width, 3))
         density = x @ x.conj().T
@@ -66,8 +67,20 @@ def test_invariant_bound_for_mixed_pointers_and_all_energy_readers():
         distance = abs(np.linalg.eigvalsh(delta)).sum() / 2
         assert meter.energy_invariant_distance(density) == pytest.approx(distance)
         assert distance <= np.cos(np.pi / (width + 1)) + 1e-14
+        limits = meter.parity_readouts(amplitudes, density)
+        assert limits["optimal_incoming_invariant"] == pytest.approx(distance)
+        assert limits["fixed_sign_only"] <= limits["fixed_outgoing_invariant"] + 1e-14
+        assert limits["fixed_outgoing_invariant"] <= distance + 1e-14
     with pytest.raises(ValueError):
         meter.energy_invariant_distance(np.diag([-.25, 1.25]))
+
+
+def test_invariant_effects_before_and_after_the_fixed_pointer():
+    cases = meter.run()["parity_readout_distances"]
+    assert cases["relative_quarter_turn"] == pytest.approx({
+        "optimal_incoming_invariant": .5, "fixed_outgoing_invariant": 0., "fixed_sign_only": 0.})
+    assert cases["alternating_coherences"] == pytest.approx({
+        "optimal_incoming_invariant": 2/3, "fixed_outgoing_invariant": 2/3, "fixed_sign_only": 0.})
 
 
 def test_complete_work_register_and_invalid_amplitude_control():

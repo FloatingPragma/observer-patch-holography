@@ -55,6 +55,16 @@ def test_exchange_even_coherence_lost_between_distinct_mark_counts():
                                    [1 if sign == 1 else 0, 0], atol=2e-15)
 
 
+def test_independent_kraus_phases_preserve_the_channel_but_scaling_changes_it():
+    native = branches(SOURCE)
+    rephased = [[np.exp(1j * (4 * y + n)) * k for n, k in enumerate(operators)]
+                for y, operators in enumerate(native)]
+    assert ca.verify_contact(SOURCE, rephased) < ca.TOL
+    rephased[0][0] *= 0.9
+    with pytest.raises(ArithmeticError, match="factorization"):
+        ca.verify_contact(SOURCE, rephased)
+
+
 def test_wrong_normalized_delivery_or_missing_sign_rejected():
     native = branches(SOURCE)
     bad = [k.copy() for k in native[0]]

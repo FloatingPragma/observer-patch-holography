@@ -87,7 +87,7 @@ def parked_records(amplitudes, pair, pointer):
 
 
 def energy_invariant_distance(pointer_density):
-    """Best parity discrimination with a final effect commuting with total energy."""
+    """Best parity discrimination by any incoming total-energy-invariant measurement."""
     density = np.asarray(pointer_density)
     if density.ndim != 2 or density.shape[0] != density.shape[1] or not density.size:
         raise ValueError("A square nonempty pointer density matrix is required")
@@ -96,6 +96,29 @@ def energy_invariant_distance(pointer_density):
     if not np.isfinite(density).all() or np.linalg.eigvalsh(density)[0] < -ATOL:
         raise ValueError("Invalid pointer state")
     return float(np.sum(abs(np.diag(density, k=1))))
+
+
+def parity_readouts(amplitudes, interior_density):
+    """Distinguish equal sum/difference inputs before and after the fixed contact."""
+    density = np.asarray(interior_density)
+    incoming = energy_invariant_distance(density)
+    ops = instrument(amplitudes, len(density))
+    levels = len(density) + 2
+    energy = np.add.outer([0, 1], np.arange(levels)).ravel()
+    same_energy = energy[:, None] == energy[None, :]
+    difference = np.kron([[0, 1], [1, 0]], np.pad(density, 1))
+    # Each sign, output order and refusal is classical. Within a recorded
+    # branch, only matrix entries at equal total energy can contribute to
+    # a measurement commuting with the energy. Optimize each branch separately.
+    returned = ops @ difference @ ops.conj().swapaxes(-1, -2)
+    fixed = float(np.sum(abs(np.linalg.eigvalsh(returned * same_energy))) / 2)
+    signs = np.trace(returned, axis1=-2, axis2=-1).sum(axis=1)
+    sign_only = float(abs(signs).sum() / 2)
+    real_coherences = np.diag(density, k=1).real
+    equal(fixed, sum(abs(real_coherences)))
+    equal(sign_only, abs(sum(real_coherences)))
+    return {"optimal_incoming_invariant": incoming, "fixed_outgoing_invariant": fixed,
+            "fixed_sign_only": sign_only}
 
 
 def complementary_read(ops):
@@ -181,10 +204,15 @@ def run(full=False):
             entry["bypass_order_pointer"] = {k: v.tolist() for k, v in bypass.items()}
         trials.append(entry)
     phase_banks = complementary_read(instrument(amplitudes, 1))
+    phase_controls = {}
+    for name, ray in (("relative_quarter_turn", [1., 1j]), ("alternating_coherences", [1., 1., -1.])):
+        density = np.outer(ray, np.conj(ray)) / np.vdot(ray, ray)
+        phase_controls[name] = parity_readouts(amplitudes, density)
     return {"rung_in_inverse_native_exposure": gap,
             "instrument": "supplied placement-work coupling on the two cold orders",
             "sharp_pointer_exchange_probability": 0.5,
-            "one_rung_complementary_phase_read": phase_banks, "comparisons": trials}
+            "one_rung_complementary_phase_read": phase_banks,
+            "parity_readout_distances": phase_controls, "comparisons": trials}
 
 
 if __name__ == "__main__":
