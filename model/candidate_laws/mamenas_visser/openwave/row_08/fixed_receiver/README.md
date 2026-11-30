@@ -32,6 +32,16 @@ These probabilities use the full independent host and source enrollment denomina
 
 Both-ground opposite defects restore the source charge word with probability \(1/1296\) per original start and produce zero orbital excitation. More generally each source Kraus operator preserves the subspace of a given unordered pair of calibrated levels. In particular the cold subspace is invariant even for coherent inputs supported there. Applying the passive path to cold stocks preserves it. The fixed detector therefore establishes a charge-dependent **neutral emission channel**. Its energy is exactly the excitation supplied before the contact. Demonstrating conversion of defect energy would require a source preparation with a measured formation or field-energy difference and the corresponding loss on the events carrying energy away. Additional draws of this source cannot produce that reading.
 
+## A signature written by the source reaches the fixed receiver
+
+In a separate phase experiment, prepare the hot partner in an equal coherent superposition of its two excited levels and the collecting arm in the opposite sector ground. The host word gives opposite defects. Keep every prepared start and leave the source orbital and sign unread. Two receiver settings resolve the two quadratures in the host sector, each with plus, minus and complement outcomes. The positive source branch transfers the input phase and the negative branch transfers it after the native turn. With \(q=2^{-d}\) the terminal positive-level probability is \(q/2\) per prepared start. Writing \(\gamma\) for the measured spacing between the two levels, the two **unconditioned** plus-minus differences are the real and imaginary parts of
+
+\[
+\frac{q}{2}\,\frac{1+\exp(-i\gamma)}{2}.
+\]
+
+Disabling the source turn keeps the arrival probability and changes the complex difference to \(q/2\). Dephasing the input keeps that probability and sets both differences to zero. This identifies an observable change made by the source service on all six fixed routes. The energy inventory stays the same. These phase banks are exact model predictions on a deliberately coherent preparation, separate from the 36-by-36 incoherent enrollments and their historical draws.
+
 ## What the same source says about free stability
 
 On an internal source booking, let \(F\) be any of the four joint sector-word effects. The sign-conditioned native product turn fixes \(F\). Summing the pullbacks through both comparison projectors gives \((F+SFS)/2\). By linearity and locality, any fixed sequence of edges therefore acts on the complete terminal sector-word distribution as independent fair exchanges at the booked edges. This holds on arbitrary states of the cell and an external spectator. A single optical mark can move while both final observers count exactly one on ideal complete reads. The finite calibration and deadline budget of the [orbital reader](../../row_04/orbital_line/README.md) applies on its stated apparatus.

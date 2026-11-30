@@ -223,6 +223,45 @@ def comparison_channel():
     close(SWAP.conj().T @ SWAP, identity)
 
 
+def coherent_arrivals(arm, passage_probability):
+    """Terminal +/-/other probabilities without a source-sign or orbital-level selection."""
+    modes, gaps, _ = references()
+    result = {}
+    q = float(passage_probability)
+    for band, basis in enumerate(modes):
+        ground, low, high = basis.T
+        hot = (low + high) / np.sqrt(2)
+        cold = modes[1-band][:, 0]
+        for case in ("native", "turn_off", "incoherent"):
+            densities = []
+            inputs = (low, high) if case == "incoherent" else (hot,)
+            for v in inputs:
+                pair = np.kron(cold, v) if arm == 0 else np.kron(v, cold)
+                densities.append(np.outer(pair, pair.conj()))
+            initial = sum(densities) / len(inputs)
+            source = branches((0, 1), turn_enabled=(case != "turn_off"))
+            returned = sum(law.channel(kraus, initial) for kraus in source)
+            local = law.marginals(returned)[arm]
+            remote = q * local + (1-q) * np.outer(ground, ground.conj())
+            banks = {}
+            fringe = (1 + np.exp(-1j * (gaps[band][2] - gaps[band][1]))) / 2
+            if case == "turn_off":
+                fringe = 1.
+            if case == "incoherent":
+                fringe = 0.
+            for axis, phase, component in (("X", 1., np.real), ("Y", 1j, np.imag)):
+                rays = [(low + sign * phase * high) / np.sqrt(2) for sign in (1, -1)]
+                projectors = [np.outer(ray, ray.conj()) for ray in rays]
+                projectors.append(np.eye(6) - sum(projectors))
+                prob = [law.probability(remote, effect) for effect in projectors]
+                close(sum(prob), 1)
+                close(prob[0] + prob[1], q / 2)
+                close(prob[0] - prob[1], q * component(fringe) / 2)
+                banks[axis] = [round(v, 14) for v in prob]
+            result[f"{band}/{case}"] = banks
+    return result
+
+
 def run():
     levels, native = spectrum_and_census()
     # Measure separate setting specimens on copies of each pure source input.
@@ -244,6 +283,7 @@ def run():
         close(receiving_h, registered_generator())
         size = 2 ** (len(path) - 1)
         routes.append({"level": level, "arm": arm, "path": list(path),
+                       "coherent_launch_remote_plus_minus_other": coherent_arrivals(arm, loc[path[-1]]),
                        "receiver_counts": {
                            "native": terminal_counts(native, arm, size, True),
                            "separate_source": terminal_counts(separate, arm, size, True),
