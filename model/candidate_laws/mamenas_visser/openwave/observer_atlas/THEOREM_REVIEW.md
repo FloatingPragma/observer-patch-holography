@@ -12,6 +12,8 @@ A supplied spanning face makes the local pickup decode the fresh key at step two
 
 Ordinary loop order changes the adjacent raw meter, but the measured local reserve covers the gain exactly. The opposite raw meter has equal laws at the two keys. The retained comparison resolves a work key. [Measured comparison](../row_20/ordinary_loop_pickup/README.md)
 
+Hot and cold sharp sources two rungs apart give equal ordinary pickup laws. Supplied retained delivery gives positive corrected work with probabilities 1/2 and 1/128. One ordinary contact blocks the far transfer. [Measured comparison](../row_20/phase_even_work_pickup/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
@@ -23,6 +25,8 @@ The same archived pair has equal additive material and relaxation ledgers after 
 A calibrated battery gives the same mean local drive debit for coherent and copied pairs at both keyed ranges. A separate supplied trace-selective switch adds a half-rung difference while preserving the matter law. [Measured comparison](../row_22/held_drive_work/README.md)
 
 Opposite orbital phases leave the independent work law unchanged at both posted ranges. The joint work meter can distinguish the phases, and independently copying the debits suppresses the held late fringe. [Measured comparison](../row_22/resolved_work_history/README.md)
+
+Sharp transition references remove the signed native Fourier imbalance. An installed scalar centre response survives both work reads; an energy-matched routing tag gives the same joined law. [Measured comparison](../row_22/referenced_colour_work/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -40,9 +44,13 @@ On the authenticated 77-hop corridor, the three reference work terms are 0.3, 0.
 
 One clear binary port cannot return two charge units. Two retained ports each carry one; ordinary first contact gives zero. A neutral field loop adds 0.09375 chart units at the same return and transport readings. [Measured comparison](../row_02/native_split_return/README.md)
 
+Every return address is restored, including refusals. An added reversible 0.125-unit pair cost is invisible in the net cycle. The independent forward and refund records resolve it. [Measured comparison](../row_02/closed_return_cycle/README.md)
+
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
 The twelve-tag cell supplies local stationarity. The independent cap-composition test supplies a separate exclusion: the mean modular collar changes linearly with the number of independent identical copies, while the signed-action standard deviation has the required square-root scaling. A changed comparison erases the collar and preserves the action distribution. Consequently the fluctuation measurement alone cannot identify gravitational coupling to the collar. Establish ordinary stress and geometry on a common preparation first. If the collar and the changed-comparison control can be implemented on that same region, compare their independently normalized active-source readings, including pressure, at the same ordinary coupling. The gravity subtraction theorem additionally requires the proper-ball boost and collar scaling with radius. Finding those premises on common material could serve both ordinary and excess gravity. A galaxy-level comparison also requires the spatial source distribution. [Stationarity implication](../gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md) · [Finite composition theorem and changed comparison](../gravity_geometry/row19_overlap/astronomical_identification/README.md) · [Measured overlap work and gravity premises](../gravity_geometry/row19_overlap/README.md)
+
+Two range clocks and diagonal checks recover the supplied dilation. The independent directional work calibration predicts its pressure secant. Compensated strain keeps volume fixed while work changes. [Measured strain and exact scope](../gravity_geometry/row26_stationarity/ranged_strain_work/README.md)
 
 ## Measured premises and their domains
 

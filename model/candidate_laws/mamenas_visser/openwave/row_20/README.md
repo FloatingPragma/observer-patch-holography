@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+Sharp hot and cold releases two calibrated rungs apart give the same ordinary receiver law on 16 held dates. All ordinary material gains are covered by local reserves. Retaining the material output of each SWAP on a supplied path gives phase-even work at pickups one and seven independently measured offers from the source, with hot arrival probabilities 1/2 and 1/128. [Hot/cold comparison and contact-cut controls](phase_even_work_pickup/README.md)
+
 A commissioned order of three native triangle turns gives a weak key on the adjacent material and reserve meter of the archived level-202 optical circuit. The posted comparison reproduces the complete contrast. Every ordinary appointment has zero corrected incoming work, and the opposite pickup's meter law is key independent at a separately measured seven-offer range. [Ordinary gateway work and independent range](ordinary_loop_pickup/README.md)
 
 A biased local work store independently reads a private key on the supplied spanning-face action of the certified optical circuit. It reads the adjacent and distant keys at the same field step despite their distinct echo and material ranges. The original local-face action has zero key contrast. [Local receiver and independent range](local_work_pickup/README.md)

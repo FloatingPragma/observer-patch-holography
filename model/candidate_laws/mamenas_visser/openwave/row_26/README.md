@@ -1,5 +1,7 @@
 # OW-26 · Newtonian gravity between masses
 
+Two reciprocal range clocks give a common dilation volume in a supplied orthogonal fixture. Independently metered work predicts the held pressure secant there. A compensated strain changes work at identical fixture volume, and swapping the kept and refused reset routes reverses work at fixed geometry. The original controller energy and proper geometry on that same native source remain open. [Ranged dilation, held work and finite implications](../gravity_geometry/row26_stationarity/ranged_strain_work/README.md)
+
 On the uncompensated source, matching the full twelve-tag law removes the measured volume contrast on both calibrated clocks, while the selected admission work remains separated from zero. The emitted material law and the controller ledger are independent premises for physical pressure. [Matched source and controller work](../gravity_geometry/row26_stationarity/word_matched_work/README.md)
 
 Two external matched stores receive exactly the energy rungs lost by resident material in a retained comparison on this cell. A held fixed-volume pair intervention changes the joint work deposits with conserved total per event and unchanged mean additive work. [Conditioned-cell work transport](../gravity_geometry/row26_stationarity/conditioned_stress/TRANSPORT.md)

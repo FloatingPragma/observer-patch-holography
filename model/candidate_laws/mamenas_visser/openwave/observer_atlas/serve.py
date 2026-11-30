@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "closed_return_cycle": ("Meter forward work and refunds through a closed split-return cycle", OPENWAVE / "row_02/closed_return_cycle/README.md"),
+    "referenced_colour_work": ("Calibrate the ternary centre reading with independent work meters", OPENWAVE / "row_22/referenced_colour_work/README.md"),
+    "phase_even_work_pickup": ("Compare hot and cold source work at two archived pickup ranges", OPENWAVE / "row_20/phase_even_work_pickup/README.md"),
+    "ranged_strain_work": ("Read complete supplied work on independently clocked strain arms", OPENWAVE / "gravity_geometry/row26_stationarity/ranged_strain_work/README.md"),
     "native_split_return": ("Enroll the native return slots and compare recorded electric work", OPENWAVE / "row_02/native_split_return/README.md"),
     "resolved_work_history": ("Resolve the paired drive debit with two independent work records", OPENWAVE / "row_22/resolved_work_history/README.md"),
     "ordinary_loop_pickup": ("Check local work from an ordinary loop before endpoint reports", OPENWAVE / "row_20/ordinary_loop_pickup/README.md"),
