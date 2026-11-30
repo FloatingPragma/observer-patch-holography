@@ -12141,7 +12141,7 @@
     },
     {
       "claim_id": "OPH-MAMENAS-VISSER-NEUTRAL-BOOKING-CENSUS",
-      "statement": "On the declared once-per-shift internal-seam guide, both stations measure a lighter neutral transfer at one, two and three negatives in an eight-sign booking. The other positive settings saturate the reference and the zero booking has no excited source level. The smallest comparison bank admitting a positive ratio below 1/19 on this guide has size 257.",
+      "statement": "On the declared once-per-shift internal-seam guide, the finite source and transport laws give lighter neutral transfers at one, two and three negatives in an eight-sign booking. The other positive settings saturate the reference and the zero booking has no excited source level. The smallest comparison bank admitting a positive ratio below 1/19 on this guide has size 257.",
       "owner_paper": "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/README.md",
       "owner_medium": "protocol_record",
       "tier": "finite_observer_comparison_on_the_declared_neutral_guide",
@@ -12153,7 +12153,7 @@
         "binomial_comparison_counts",
         "two_lag_velocity_square"
       ],
-      "oph_specific_delta": "The measured cooling, receiver current, clock and two flight lags relate each internal booking strength to the guide reference. The central archived observations measure how often the settings occur.",
+      "oph_specific_delta": "The finite cooling, receiver current, clock and two-lag laws relate each internal booking strength to the guide reference. Two seeded banks test the decoders. The central archive counts the settings in the running sphere.",
       "novelty_type": "finite_source_and_transport_comparison",
       "evidence": [
         "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/DESIGN.md",
@@ -12165,7 +12165,7 @@
       ],
       "falsifier": "A reproducible current excess, a positive transfer at zero gap, or opposite-winding flight intervals excluding the native ratio invalidate their respective claims.",
       "scope_if_false": "The retained finite source and guide lose the corresponding operational inference. Other sources and physical identification require their own measurements.",
-      "status": "measured_on_the_internal_seam_guide",
+      "status": "computed_on_the_internal_seam_guide",
       "claim_class": "emitted_artifact",
       "premise_dependencies": {
         "classification": "explicit_edges",
@@ -21629,7 +21629,7 @@
       "falsifiers": {
         "mathematical": "An internal seam with a different clear-sector spectrum, or a bank of size 256 admitting a positive ratio below 1/19, contradicts the claimed bound.",
         "physical_identification": "An independently selected parent whose daughter fails the current or inertia comparison would invalidate transfer of this guide result to that source.",
-        "phenomenological": "Either station can reject the predicted interval using the signed direction counts, common rod and independently observed clock."
+        "phenomenological": "A seeded bank whose signed direction, rod or clock records fail the declared count gates rejects the sampler or decoder. An independent implementation could test the finite instrument probabilities directly."
       },
       "depends_on": []
     }

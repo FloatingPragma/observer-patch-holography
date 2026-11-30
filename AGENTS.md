@@ -1,6 +1,6 @@
 # Repository guidance for agents
 
-**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED, AGREED-ON CONSENSUS FACTS.**
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
 ## Closing a physical premise
 
@@ -12,7 +12,7 @@ For gravity, two observers might establish a signed overlap correlation by compa
 
 For an entropy change in a reconstructed volume, identify the region by the observers' ranging procedure and define the entropy from the outcomes of a specified reader. Compare like preparations, account for energy and work exchanged with the controller, and state the consistency relation and its uncertainty. An entropy change becomes evidence of an inconsistency only when the calibrated records violate that relation under its hypotheses. Where a theorem connects those records to gravity, measure its antecedent on that region and carry its conclusion to the larger-scale observer readouts.
 
-For a worked example, two stations matched the complete twelve-tag distribution. Both clocks then gave volume differences consistent with zero while a controller work difference remained measurable. On the archived sphere, the finite mean-energy identity applies to the measured populations of the calibrated rungs. A claim about attraction also needs the measured source to enter the ordinary gravitational coupling. [Matched work and volume](model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/word_matched_work/README.md) · [Archived material and work readings](model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_refresh_work/README.md) · [Gravitational inference and its premises](model/candidate_laws/mamenas_visser/openwave/row_19/README.md)
+For a worked example, the twelve-tag matching rule fixes the emitted word law. Two seeded observer banks reproduce volume differences consistent with zero on both clocks and a resolved controller work difference. For the archived sphere turns, the finite mean-energy identity applies to the calibrated rung populations computed in the replay. A claim about attraction also needs the measured source to enter the ordinary gravitational coupling. [Matched work and volume](model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/word_matched_work/README.md) · [Archived material and work readings](model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_refresh_work/README.md) · [Gravitational inference and its premises](model/candidate_laws/mamenas_visser/openwave/row_19/README.md)
 
 Use the [public simulation archive](https://floatingpragma.ai/experiments/lss202-data.html) when it contains the required records. Bind the law, run, address or sampled region, observation window, reader and input digest. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
 

@@ -272,6 +272,17 @@ def verify(data):
             require(n > 0 and bank[1 if key == "0" else -1] == n, "Pulse missed the adjacent port")
 
 
+def compare_portable(saved, fresh):
+    """Compare the deterministic inputs and decoded ratios of verified banks."""
+    for key in ("menu", "archive", "resolution"):
+        require(saved[key] == fresh[key], f"Changed law, archive or resource limit: {key}")
+    for seed, lab in saved["labs"].items():
+        repeats = fresh["labs"][seed]["flights_by_capped_k"]
+        for k, panel in lab["flights_by_capped_k"].items():
+            for winding, interval in panel["ratio_intervals"].items():
+                close(repeats[k]["ratio_intervals"][winding], interval)
+
+
 if __name__ == "__main__":
     verify(read_receipt())
     print("Verified the booking census, both stations and the measured inertia intervals")

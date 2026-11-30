@@ -1,6 +1,6 @@
 # The executable model
 
-**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED, AGREED-ON CONSENSUS FACTS.**
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
 The [research rule](../AGENTS.md#closing-a-physical-premise) applies to every candidate. Establish a finite theorem's premises from the specified observers' records on the same construction, then use the theorem to infer the physical readouts within its error bound. The [published simulations](https://floatingpragma.ai/experiments/lss202-data.html) identify the law and the records available to the observers in each run.
 

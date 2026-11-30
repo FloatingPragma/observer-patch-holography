@@ -3,6 +3,7 @@ import copy
 import gzip
 import json
 import math
+import sys
 from fractions import Fraction
 
 import pytest
@@ -24,6 +25,25 @@ def test_retained_observer_measurements(records):
             for lo, hi in flight["ratio_intervals"].values():
                 assert lo > 1/19
                 assert hi < 1 if k != "4" else lo <= 1 <= hi
+
+
+def test_portable_mode_checks_the_result_without_requiring_identical_draws(records, monkeypatch):
+    from . import __main__ as acquisition
+
+    fresh = copy.deepcopy(records)
+    bank = fresh["labs"]["390091"]["source"][7]["retained_source"]["draws"]
+    bank[0][2][1] += 1
+    bank[1][1][2] -= 1
+    monkeypatch.setattr(acquisition, "run", lambda: fresh)
+    monkeypatch.setattr(sys, "argv", ["booking_census", "--check-portable"])
+    acquisition.main()
+    monkeypatch.setattr(sys, "argv", ["booking_census", "--check"])
+    with pytest.raises(ValueError, match="Seeded replay differs"):
+        acquisition.main()
+
+    fresh["labs"]["390091"]["flights_by_capped_k"]["1"]["ratio_intervals"]["1"][0] += 1e-8
+    with pytest.raises(AssertionError):
+        verify.compare_portable(records, fresh)
 
 
 def test_any_bank_limit():

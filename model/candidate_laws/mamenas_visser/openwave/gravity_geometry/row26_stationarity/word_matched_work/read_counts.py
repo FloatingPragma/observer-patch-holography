@@ -3,7 +3,7 @@ import gzip
 import hashlib
 import json
 from importlib import import_module
-from math import atan2, log, sqrt
+from math import atan2, hypot, log, pi, sin, sqrt
 import sys
 
 import numpy as np
@@ -39,11 +39,17 @@ def work_calibration(meter):
     if len(plus) != 2 or any(type(v) is not int or not 0 <= v <= n for v in plus):
         raise ValueError("Invalid work clock counts")
     x, y = (2*v/n - 1 for v in plus)
+    allowance = sqrt(study.controller.FAMILY_LOG / (2*n))
+    angle_error = 4 * allowance
+    # The simultaneous quadrature intervals fit in this disk. Require its
+    # entire angular span to fit the published fixed-width calibration.
+    if hypot(x, y) * sin(angle_error) < sqrt(8) * allowance:
+        raise ValueError("Work clock visibility cannot resolve the published interval")
     gap = atan2(y, x) / control_work.EXPOSURE
-    error = 4 * sqrt(study.controller.FAMILY_LOG / (2*n)) / control_work.EXPOSURE
+    error = angle_error / control_work.EXPOSURE
     np.testing.assert_allclose(meter["gap"], gap, atol=1e-12, rtol=0)
     np.testing.assert_allclose(meter["gap_interval"], [gap-error, gap+error], atol=1e-12, rtol=0)
-    if gap <= error:
+    if gap <= error or gap + error >= pi / control_work.EXPOSURE:
         raise ValueError("Work clock is unresolved")
 
 

@@ -143,12 +143,13 @@ def canonical(result):
 
 
 def main():
-    from .verify import authenticate, read_receipt, verify
+    from .verify import authenticate, compare_portable, read_receipt, verify
 
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--write", action="store_true")
-    modes.add_argument("--check", action="store_true")
+    modes.add_argument("--check", action="store_true", help="require exact seeded reproduction")
+    modes.add_argument("--check-portable", action="store_true", help="verify seeded readouts across numerical builds")
     args = parser.parse_args()
     record = canonical(run())
     if args.write:
@@ -156,11 +157,13 @@ def main():
         payload = json.dumps(record, separators=(",", ":"), allow_nan=False).encode()
         authenticate(payload)
         RECEIPT.write_bytes(gzip.compress(payload, mtime=0))
-    if args.check:
+    if args.check or args.check_portable:
         saved = read_receipt(RECEIPT)
         verify(saved)
         verify(record)
-        if saved != record:
+        if args.check_portable:
+            compare_portable(saved, record)
+        elif saved != record:
             raise ValueError("Seeded replay differs from the published station counts or readings")
     print(json.dumps({"resolution": record["resolution"], "archive_by_k": record["archive"]["total_by_k"],
                       "measured": {s: {k: p["ratio_intervals"] for k, p in lab["flights_by_capped_k"].items()}

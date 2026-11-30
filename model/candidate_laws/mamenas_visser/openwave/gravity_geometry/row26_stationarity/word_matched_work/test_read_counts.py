@@ -22,6 +22,17 @@ def test_work_scale_follows_clock_clicks(station):
         reader.work_calibration(scaled)
 
 
+def test_unresolved_work_clock_rejects_a_consistent_cached_phase():
+    n = reader.control_work.CLOCK_STARTS
+    exposure = reader.control_work.EXPOSURE
+    gap = math.pi / (4 * exposure)
+    radius = 4 * math.sqrt(reader.study.controller.FAMILY_LOG / (2*n)) / exposure
+    meter = {"plus": [n//2 + 1, n//2 + 1], "gap": gap,
+             "gap_interval": [gap - radius, gap + radius]}
+    with pytest.raises(ValueError, match="visibility"):
+        reader.work_calibration(meter)
+
+
 def test_matching_must_hold_for_the_full_word(station):
     bank = station["banks"]["0"]
     reference = reader.study.controller.source_bench().P0

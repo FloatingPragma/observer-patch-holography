@@ -989,7 +989,7 @@ SHOWY_STAGES = (
              observed_source="/sources/plan_OW-11"),
         Task("neutrino-spectrum", "Neutrino mass spectrum",
              "/#masses/nu-e", ("neutral-flights",), status="open",
-             observed="On the eight-sign guide, two stations weigh three lighter neutral settings against the strong reference. The sphere archive supplies their booking frequencies. Independent parent identification and an absolute neutrino mass measurement remain open.",
+             observed="The eight-sign guide gives three lighter neutral settings against the strong reference. Two seeded banks test the decoder. The sphere archive supplies their booking frequencies. Independent parent identification and an absolute neutrino mass measurement remain open.",
              observed_source="/sources/neutral_booking_census"),
         Task("quark-spectrum", "Quark and hadron spectrum",
              "/#particles/map", ("hadron-thresholds",), status="open",
