@@ -179,10 +179,27 @@ def acquire(archive=CENTER, range_sample=None):
     shared_rates = [[(max(a[0], b[0]), min(a[1], b[1]))
                      for a, b in zip(first, second, strict=True)] for first, second in separate]
     shared_cover = cover(shared_rates)
+    # The source chose the timing stretch on its joined trigger. Keep it
+    # fixed when testing every other date against the two independent banks.
+    trigger = source["closest_centre_pair"]
+    date = trigger["first_sweep"]
+    delta, a, b = trigger["signed_rung_changes"]
+    step = [-delta, a, b]
+    factor = Fraction(str(trigger["false_timing_resonance"]["planted_clear_timing_factor"]))
+    if factor <= 0 or source["joined_release"]["sweep"] != date:
+        raise ValueError("Missing time standard on the enrolled joined trigger")
+    admitted = {str(i): steps for i, rates in enumerate(shared_rates, 1)
+                if (steps := compatible(rates, 1/factor, 1/factor))}
+    if step not in admitted.get(str(date), []):
+        raise ValueError("Source time standard fails its positive control")
+    fixed = {"trigger_date": date, "trigger_steps": step, "clear_duration_ratio": str(factor),
+             "same_trigger_steps_elsewhere": [int(k) for k, v in admitted.items()
+                                              if int(k) != date and step in v],
+             "any_steps": admitted}
     return {"archive_sha256": CENTER_HASH, "phase_receipt_sha256": PHASE_HASH,
             "owner": str(owner["owner"]), "ports": list(ports), "groups": groups,
             "grouped_upper_bound": sum(g["max"] for g in groups), "global_cover": result,
-            "shared_rate_cover": shared_cover,
+            "shared_rate_cover": shared_cover, "trigger_clock_control": fixed,
             "click_outcomes_by_date_A_B": date_records, "click_decisions": dict(flags)}
 
 
