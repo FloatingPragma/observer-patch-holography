@@ -108,19 +108,23 @@ def check_gravity():
 
 
 def check_screen():
-    script = RER / "code/capacity_readback/discrete_spherical_refinement.py"
-    paper = json.loads(subprocess.check_output([sys.executable, "-B", str(script)]))
+    paper = json.loads(subprocess.check_output(
+        [sys.executable, "-B", "-m", "model", "cosmology"], cwd=RER
+    ))
+    assert paper["level"] == 202
+    assert paper["carrier"]["cells"] == 20 * 4**202
+    vacuum = paper["conditional_vacuum"]
     measured = json.loads((HERE / "row28_level/results.json").read_text())["grid"][
         "grid"
     ]
     physical = next(r for r in measured if r["L"] == 202)
     for key, other in (
-        ("capacity_nats", "nats"),
+        ("entropy_nats", "nats"),
         ("Lambda_lP2", "Lambda_lP2"),
         ("Lambda_m_minus_2", "Lambda_m2"),
-        ("H_dS_s_minus_1", "H_Lambda_s1"),
+        ("H_Lambda_per_second", "H_Lambda_s1"),
     ):
-        ratio = Decimal(paper["level202"][key]) / Decimal(physical[other])
+        ratio = Decimal(vacuum[key]) / Decimal(physical[other])
         assert abs(ratio - 1) < Decimal("2e-16"), key
     print(
         "The flagship executable independently reproduced all four level-202 quantities."

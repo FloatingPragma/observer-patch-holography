@@ -1458,10 +1458,10 @@
         "assumptions": [
           "Einstein_branch_D5",
           "HORIZON_RECORD_SATURATION",
-          "direct_public_record_fixed_point"
+          "declared_pixel_map"
         ],
         "disposition": "existing_contract_retained_without_automatic_transfer",
-        "original_claim_sha256": "6dbb7cecbf6ab3af6109246ad44e7a9b1a7a3d1b9fb93dc483cba6851e675b6b"
+        "original_claim_sha256": "85b70160733478a5f4b638465d922647b70e508f57cf10a5ba169b604771dc7f"
       },
       "OPH-GR-DS-DISCRETE-SHOCK-SPECTRUM": {
         "assumptions": [
@@ -2377,7 +2377,7 @@
       },
       {
         "from": "OPH-GR-D6-HORIZON-RECORD",
-        "role": "supplies the conditional horizon-record dictionary after direct public-record capacity closure",
+        "role": "supplies the conditional horizon-record dictionary on the observation-selected carrier",
         "to": "OPH-GR-DS-SHOCK-SIGN-ATTACHMENT"
       },
       {
