@@ -1,0 +1,38 @@
+"""Reject a lost source branch or an energy claim transplanted to another population."""
+from fractions import Fraction
+import json
+
+import pytest
+
+from model.candidate_laws.mamenas_visser.openwave.row_08.fixed_receiver import measure
+
+
+def test_complete_receiver_record():
+    data = measure.run()
+    assert data == json.loads((measure.HERE / "results.json").read_bytes())
+    for route in data["routes"]:
+        edges = len(route["path"]) - 1
+        expected = Fraction(1, 648 * 2**edges)
+        assert Fraction(route["opposite_pair_neutral_energy_per_original_start"]) == expected
+        for name, record in route["receiver_counts"].items():
+            matched = record["cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector"]
+            positive = {k: Fraction(v, record["denominator"]) for k, v in matched.items()
+                        if k.endswith("/positive")}
+            if name == "native":
+                assert positive == {"opposite/restored/restored/neutral/positive": expected,
+                                    "uncharged/unrestored/unrestored/charged/positive": expected}
+            else:
+                assert not positive
+
+
+def test_missing_source_is_rejected(monkeypatch):
+    rows = json.loads(measure.ARCHIVE.read_bytes())
+    rows["source_rows"].pop()
+
+    class Missing:
+        def read_bytes(self):
+            return json.dumps(rows).encode()
+
+    monkeypatch.setattr(measure, "ARCHIVE", Missing())
+    with pytest.raises(ValueError, match="Missing archived source outcome"):
+        measure.spectrum_and_census()

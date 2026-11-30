@@ -1,0 +1,671 @@
+{
+  "source_sha256": "cc917197a1854cd402d22d440d017a7379cfb65622c7bf47bca5aba55332dabc",
+  "source_enrollments": 36,
+  "joint_cells_checked": 2592,
+  "nonzero_source_outcomes": 126,
+  "oriented_internal_seams": 60,
+  "positive_clock_gaps_by_sector": [
+    [
+      0.880436706031,
+      1.760873412062
+    ],
+    [
+      0.336296896761,
+      0.672593793522
+    ]
+  ],
+  "native_by_arm": [
+    {
+      "units_of_1_over_5184": {
+        "all": 5184,
+        "homogeneous_source": 144,
+        "ineligible_host": 4896,
+        "opposite_charged_energy": 0,
+        "opposite_cold_arm_hot_partner": 16,
+        "opposite_energy": 8,
+        "opposite_ground": 8,
+        "opposite_ground_restored": 4,
+        "opposite_neutral_energy": 8,
+        "opposite_nonrestored": 8,
+        "opposite_restored": 8,
+        "uncharged_charged_energy": 8,
+        "uncharged_cold_arm_hot_partner": 16,
+        "uncharged_energy": 8,
+        "uncharged_ground": 8,
+        "uncharged_ground_restored": 4,
+        "uncharged_neutral_energy": 0,
+        "uncharged_nonrestored": 8,
+        "uncharged_restored": 8
+      },
+      "hot_arrivals_before_path_by_input_sector_level_and_sign": {
+        "opposite/0/1/0": 1,
+        "opposite/0/1/1": 1,
+        "opposite/0/2/0": 1,
+        "opposite/0/2/1": 1,
+        "opposite/1/1/0": 1,
+        "opposite/1/1/1": 1,
+        "opposite/1/2/0": 1,
+        "opposite/1/2/1": 1,
+        "uncharged/0/1/0": 1,
+        "uncharged/0/1/1": 1,
+        "uncharged/0/2/0": 1,
+        "uncharged/0/2/1": 1,
+        "uncharged/1/1/0": 1,
+        "uncharged/1/1/1": 1,
+        "uncharged/1/2/0": 1,
+        "uncharged/1/2/1": 1
+      }
+    },
+    {
+      "units_of_1_over_5184": {
+        "all": 5184,
+        "homogeneous_source": 144,
+        "ineligible_host": 4896,
+        "opposite_charged_energy": 0,
+        "opposite_cold_arm_hot_partner": 16,
+        "opposite_energy": 8,
+        "opposite_ground": 8,
+        "opposite_ground_restored": 4,
+        "opposite_neutral_energy": 8,
+        "opposite_nonrestored": 8,
+        "opposite_restored": 8,
+        "uncharged_charged_energy": 8,
+        "uncharged_cold_arm_hot_partner": 16,
+        "uncharged_energy": 8,
+        "uncharged_ground": 8,
+        "uncharged_ground_restored": 4,
+        "uncharged_neutral_energy": 0,
+        "uncharged_nonrestored": 8,
+        "uncharged_restored": 8
+      },
+      "hot_arrivals_before_path_by_input_sector_level_and_sign": {
+        "opposite/0/1/0": 1,
+        "opposite/0/1/1": 1,
+        "opposite/0/2/0": 1,
+        "opposite/0/2/1": 1,
+        "opposite/1/1/0": 1,
+        "opposite/1/1/1": 1,
+        "opposite/1/2/0": 1,
+        "opposite/1/2/1": 1,
+        "uncharged/0/1/0": 1,
+        "uncharged/0/1/1": 1,
+        "uncharged/0/2/0": 1,
+        "uncharged/0/2/1": 1,
+        "uncharged/1/1/0": 1,
+        "uncharged/1/1/1": 1,
+        "uncharged/1/2/0": 1,
+        "uncharged/1/2/1": 1
+      }
+    }
+  ],
+  "separate_delivery_by_arm": [
+    {
+      "units_of_1_over_5184": {
+        "all": 5184,
+        "homogeneous_source": 144,
+        "ineligible_host": 4896,
+        "opposite_charged_energy": 0,
+        "opposite_cold_arm_hot_partner": 16,
+        "opposite_energy": 0,
+        "opposite_ground": 8,
+        "opposite_neutral_energy": 0,
+        "opposite_nonrestored": 16,
+        "uncharged_charged_energy": 0,
+        "uncharged_cold_arm_hot_partner": 16,
+        "uncharged_energy": 0,
+        "uncharged_ground": 8,
+        "uncharged_ground_restored": 8,
+        "uncharged_neutral_energy": 0,
+        "uncharged_restored": 16
+      },
+      "hot_arrivals_before_path_by_input_sector_level_and_sign": {}
+    },
+    {
+      "units_of_1_over_5184": {
+        "all": 5184,
+        "homogeneous_source": 144,
+        "ineligible_host": 4896,
+        "opposite_charged_energy": 0,
+        "opposite_cold_arm_hot_partner": 16,
+        "opposite_energy": 0,
+        "opposite_ground": 8,
+        "opposite_neutral_energy": 0,
+        "opposite_nonrestored": 16,
+        "uncharged_charged_energy": 0,
+        "uncharged_cold_arm_hot_partner": 16,
+        "uncharged_energy": 0,
+        "uncharged_ground": 8,
+        "uncharged_ground_restored": 8,
+        "uncharged_neutral_energy": 0,
+        "uncharged_restored": 16
+      },
+      "hot_arrivals_before_path_by_input_sector_level_and_sign": {}
+    }
+  ],
+  "routes": [
+    {
+      "level": 0,
+      "arm": 0,
+      "path": [
+        0,
+        10,
+        20,
+        13,
+        12
+      ],
+      "receiver_counts": {
+        "native": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 78624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/positive": 8,
+            "opposite/restored/restored/neutral/zero": 120,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 120,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/charged/positive": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 120
+          }
+        },
+        "separate_source": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 78624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/unrestored/unrestored/charged/zero": 16,
+            "opposite/unrestored/unrestored/neutral/zero": 240,
+            "uncharged/restored/restored/neutral/zero": 256
+          }
+        },
+        "no_path": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "neutral/zero": 82944
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 128,
+            "opposite/unrestored/unrestored/neutral/zero": 128,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/neutral/zero": 128
+          }
+        },
+        "zero_generator": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/zero": 2592,
+            "neutral/zero": 80352
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 128,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 120,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/charged/zero": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 120
+          }
+        }
+      },
+      "payload_probability_by_address": {
+        "0": "1/2",
+        "10": "1/4",
+        "20": "1/8",
+        "13": "1/16",
+        "12": "1/16"
+      },
+      "opposite_pair_neutral_energy_per_original_start": "1/10368"
+    },
+    {
+      "level": 0,
+      "arm": 1,
+      "path": [
+        1,
+        7,
+        10,
+        20,
+        13
+      ],
+      "receiver_counts": {
+        "native": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 78624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/positive": 8,
+            "opposite/restored/restored/neutral/zero": 120,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 120,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/charged/positive": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 120
+          }
+        },
+        "separate_source": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 78624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/unrestored/unrestored/charged/zero": 16,
+            "opposite/unrestored/unrestored/neutral/zero": 240,
+            "uncharged/restored/restored/neutral/zero": 256
+          }
+        },
+        "no_path": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "neutral/zero": 82944
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 128,
+            "opposite/unrestored/unrestored/neutral/zero": 128,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/neutral/zero": 128
+          }
+        },
+        "zero_generator": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/zero": 2592,
+            "neutral/zero": 80352
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 128,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 120,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/charged/zero": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 120
+          }
+        }
+      },
+      "payload_probability_by_address": {
+        "1": "1/2",
+        "7": "1/4",
+        "10": "1/8",
+        "20": "1/16",
+        "13": "1/16"
+      },
+      "opposite_pair_neutral_energy_per_original_start": "1/10368"
+    },
+    {
+      "level": 1,
+      "arm": 0,
+      "path": [
+        0,
+        10,
+        56,
+        49,
+        48,
+        87,
+        86,
+        94,
+        84,
+        62,
+        63,
+        68,
+        61,
+        34,
+        26,
+        27,
+        36
+      ],
+      "receiver_counts": {
+        "native": {
+          "denominator": 339738624,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 339734304
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/positive": 8,
+            "opposite/restored/restored/neutral/zero": 524280,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 524280,
+            "uncharged/restored/restored/neutral/zero": 524288,
+            "uncharged/unrestored/unrestored/charged/positive": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 524280
+          }
+        },
+        "separate_source": {
+          "denominator": 339738624,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 339734304
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/unrestored/unrestored/charged/zero": 16,
+            "opposite/unrestored/unrestored/neutral/zero": 1048560,
+            "uncharged/restored/restored/neutral/zero": 1048576
+          }
+        },
+        "no_path": {
+          "denominator": 339738624,
+          "all_original_starts": {
+            "neutral/zero": 339738624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 524288,
+            "opposite/unrestored/unrestored/neutral/zero": 524288,
+            "uncharged/restored/restored/neutral/zero": 524288,
+            "uncharged/unrestored/unrestored/neutral/zero": 524288
+          }
+        },
+        "zero_generator": {
+          "denominator": 339738624,
+          "all_original_starts": {
+            "charged/zero": 2592,
+            "neutral/zero": 339736032
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 524288,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 524280,
+            "uncharged/restored/restored/neutral/zero": 524288,
+            "uncharged/unrestored/unrestored/charged/zero": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 524280
+          }
+        }
+      },
+      "payload_probability_by_address": {
+        "0": "1/2",
+        "10": "1/4",
+        "56": "1/8",
+        "49": "1/16",
+        "48": "1/32",
+        "87": "1/64",
+        "86": "1/128",
+        "94": "1/256",
+        "84": "1/512",
+        "62": "1/1024",
+        "63": "1/2048",
+        "68": "1/4096",
+        "61": "1/8192",
+        "34": "1/16384",
+        "26": "1/32768",
+        "27": "1/65536",
+        "36": "1/65536"
+      },
+      "opposite_pair_neutral_energy_per_original_start": "1/42467328"
+    },
+    {
+      "level": 1,
+      "arm": 1,
+      "path": [
+        1,
+        38,
+        39,
+        44,
+        37
+      ],
+      "receiver_counts": {
+        "native": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 78624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/positive": 8,
+            "opposite/restored/restored/neutral/zero": 120,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 120,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/charged/positive": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 120
+          }
+        },
+        "separate_source": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 78624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/unrestored/unrestored/charged/zero": 16,
+            "opposite/unrestored/unrestored/neutral/zero": 240,
+            "uncharged/restored/restored/neutral/zero": 256
+          }
+        },
+        "no_path": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "neutral/zero": 82944
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 128,
+            "opposite/unrestored/unrestored/neutral/zero": 128,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/neutral/zero": 128
+          }
+        },
+        "zero_generator": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/zero": 2592,
+            "neutral/zero": 80352
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 128,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 120,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/charged/zero": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 120
+          }
+        }
+      },
+      "payload_probability_by_address": {
+        "1": "1/2",
+        "38": "1/4",
+        "39": "1/8",
+        "44": "1/16",
+        "37": "1/16"
+      },
+      "opposite_pair_neutral_energy_per_original_start": "1/10368"
+    },
+    {
+      "level": 2,
+      "arm": 0,
+      "path": [
+        0,
+        10,
+        200,
+        193,
+        192,
+        231,
+        236,
+        229,
+        206,
+        207,
+        212,
+        34,
+        26,
+        27,
+        36
+      ],
+      "receiver_counts": {
+        "native": {
+          "denominator": 84934656,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 84930336
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/positive": 8,
+            "opposite/restored/restored/neutral/zero": 131064,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 131064,
+            "uncharged/restored/restored/neutral/zero": 131072,
+            "uncharged/unrestored/unrestored/charged/positive": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 131064
+          }
+        },
+        "separate_source": {
+          "denominator": 84934656,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 84930336
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/unrestored/unrestored/charged/zero": 16,
+            "opposite/unrestored/unrestored/neutral/zero": 262128,
+            "uncharged/restored/restored/neutral/zero": 262144
+          }
+        },
+        "no_path": {
+          "denominator": 84934656,
+          "all_original_starts": {
+            "neutral/zero": 84934656
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 131072,
+            "opposite/unrestored/unrestored/neutral/zero": 131072,
+            "uncharged/restored/restored/neutral/zero": 131072,
+            "uncharged/unrestored/unrestored/neutral/zero": 131072
+          }
+        },
+        "zero_generator": {
+          "denominator": 84934656,
+          "all_original_starts": {
+            "charged/zero": 2592,
+            "neutral/zero": 84932064
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 131072,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 131064,
+            "uncharged/restored/restored/neutral/zero": 131072,
+            "uncharged/unrestored/unrestored/charged/zero": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 131064
+          }
+        }
+      },
+      "payload_probability_by_address": {
+        "0": "1/2",
+        "10": "1/4",
+        "200": "1/8",
+        "193": "1/16",
+        "192": "1/32",
+        "231": "1/64",
+        "236": "1/128",
+        "229": "1/256",
+        "206": "1/512",
+        "207": "1/1024",
+        "212": "1/2048",
+        "34": "1/4096",
+        "26": "1/8192",
+        "27": "1/16384",
+        "36": "1/16384"
+      },
+      "opposite_pair_neutral_energy_per_original_start": "1/10616832"
+    },
+    {
+      "level": 2,
+      "arm": 1,
+      "path": [
+        1,
+        38,
+        39,
+        44,
+        37
+      ],
+      "receiver_counts": {
+        "native": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 78624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/positive": 8,
+            "opposite/restored/restored/neutral/zero": 120,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 120,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/charged/positive": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 120
+          }
+        },
+        "separate_source": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/positive": 1728,
+            "charged/zero": 864,
+            "neutral/positive": 1728,
+            "neutral/zero": 78624
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/unrestored/unrestored/charged/zero": 16,
+            "opposite/unrestored/unrestored/neutral/zero": 240,
+            "uncharged/restored/restored/neutral/zero": 256
+          }
+        },
+        "no_path": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "neutral/zero": 82944
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 128,
+            "opposite/unrestored/unrestored/neutral/zero": 128,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/neutral/zero": 128
+          }
+        },
+        "zero_generator": {
+          "denominator": 82944,
+          "all_original_starts": {
+            "charged/zero": 2592,
+            "neutral/zero": 80352
+          },
+          "cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector": {
+            "opposite/restored/restored/neutral/zero": 128,
+            "opposite/unrestored/unrestored/charged/zero": 8,
+            "opposite/unrestored/unrestored/neutral/zero": 120,
+            "uncharged/restored/restored/neutral/zero": 128,
+            "uncharged/unrestored/unrestored/charged/zero": 8,
+            "uncharged/unrestored/unrestored/neutral/zero": 120
+          }
+        }
+      },
+      "payload_probability_by_address": {
+        "1": "1/2",
+        "38": "1/4",
+        "39": "1/8",
+        "44": "1/16",
+        "37": "1/16"
+      },
+      "opposite_pair_neutral_energy_per_original_start": "1/10368"
+    }
+  ]
+}
