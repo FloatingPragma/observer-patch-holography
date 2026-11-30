@@ -22,9 +22,10 @@ SUBMISSION_ROUTE = (
         8,
         "Antimatter and annihilation",
         "Opposite source charges disappear and a matched receiver records neutral transfer "
-        "of preloaded orbital energy. The local row assessment is Partial; full-credit filing is on hold.",
-        "Measure defect formation or field energy and its loss into the neutral mode. "
-        "Both hot input classes supply the orbital energy seen by the fixed receiver.",
+        "of preloaded orbital energy at the booked source seam. The local row assessment is Partial. "
+        "A parked field meter records work with or without the collision.",
+        "Measure a loss of pair-formation or field energy on the release that delivers "
+        "the neutral excitation. Full-credit filing remains on hold.",
         "/sources/ow08_fixed_receiver",
     ),
     SubmissionStep(

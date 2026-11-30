@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4165,
+  "surface_count": 4167,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -14107,6 +14107,16 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_24/original_daughter_carrier/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
