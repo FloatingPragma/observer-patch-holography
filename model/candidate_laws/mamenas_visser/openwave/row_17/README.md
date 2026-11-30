@@ -2,9 +2,9 @@
 
 **OW-17 is locally Partial.** A separated pair of distinguishable colours can reach the same dimer on a freely running sequence of native comparisons. The resulting relative standing wave survives longer than every pair of independent fragments at the same total winding. The three-mark inventory also exceeds every fragmentation threshold. A fourth mark ties the best three-plus-one release. The clock counts services and the detector measures positions and comparison signs. An isotope assignment, a physical binding energy and a halo lifetime would require further measurements. [Design and source](DESIGN.md) · [Calculated distributions and seeded draws](results.json) · [Independent exact spectrum](verify.py)
 
-[Complete-sign first passage and isotope-energy comparison](complete_release/README.md) · [Earlier local review](../../../../../openwave/mamenas_visser/row_17/README.md)
+[Complete-sign first passage and isotope-energy comparison](complete_release/README.md) · [Earlier local review](../review_packets/row_17/README.md)
 
-Cold receivers on the formed dimer now resolve two daughter-correlated energy gaps. The measured one-visit transfer fixes the complete first-emission law. [Daughter spectroscopy and the isotope test](daughter_spectroscopy/README.md) · [Current local packet](../../../../../openwave/mamenas_visser/row_17_premises/README.md)
+Cold receivers on the formed dimer now resolve two daughter-correlated energy gaps. The measured one-visit transfer fixes the complete first-emission law. [Daughter spectroscopy and the isotope test](daughter_spectroscopy/README.md) · [Current local packet](../review_packets/row_17_premises/README.md)
 
 ## What the two stations compare
 

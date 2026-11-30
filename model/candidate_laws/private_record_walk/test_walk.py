@@ -94,7 +94,7 @@ def test_archived_joint_marginals_and_historical_source():
     ref, launch, home, _ = source("primitive")
     assert not (odd != ref).nnz and launch == pairs.index(*spec["launch"])
     assert not (odd != pairs.hamiltonian(8)).nnz
-    archived = (HERE.parents[2]/"openwave/interval_echo/row_04/row_04_receipt.json").read_bytes()
+    archived = (HERE.parents[2]/"model/candidate_laws/interval_echo/openwave/review_packets/row_04/row_04_receipt.json").read_bytes()
     assert sha256(archived).hexdigest() == "7f6e458fd0b7cf9b9e50fb15a5c4b77f944a2457a9c53cdcca88efdf4d4c3bdd"
     historical = json.loads(archived)
     assert historical["source"] == result["launch"] and historical["addresses"] == [*result["seams"], "quiet"]

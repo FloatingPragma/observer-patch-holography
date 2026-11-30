@@ -14,6 +14,7 @@ from model.executable_model import cell, rotations
 
 HERE = Path(__file__).resolve().parent
 OPENWAVE = HERE.parent
+REVIEW_PACKETS = OPENWAVE / "review_packets"
 LAW = OPENWAVE.parent
 MODEL = LAW.parents[1]
 RER = MODEL.parent
@@ -27,9 +28,57 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "smart_batch": ("Smart route first batch", HERE / "smart_batch/README.md"),
+    "current_coincidence": ("Charged-family and neutral-mode coincidences", OPENWAVE / "row_24/current_coincidence/README.md"),
     "boundary_arrival": ("Equal-range boundary-arrival and work records", OPENWAVE / "row_20/boundary_arrival/README.md"),
+    "marked_colour_phase": ("The phase carried by the marked triplet", OPENWAVE / "row_22/marked_route_phase/README.md"),
+    "shared_colour_route": ("Phase on two routes with one public record", OPENWAVE / "row_22/shared_route_record/README.md"),
+    "encoded_colour_cycle": ("Cubic phase comparison on two triplets", OPENWAVE / "row_22/encoded_cycle/README.md"),
+    "closed_colour_route": ("Closed-route records on the transported mark", OPENWAVE / "row_22/closed_route/README.md"),
+    "source_orientation": ("Source orientation at a fixed receiver", OPENWAVE / "row_22/source_orientation/README.md"),
+    "transported_phase": ("Phase after a recorded gateway arrival", OPENWAVE / "row_22/transported_phase/README.md"),
     "transported_fusion": ("Material fusion at the receiving port", OPENWAVE / "row_22/transported_fusion/README.md"),
     "ordinary_dispersion": ("Ordinary motion on formed donors", OPENWAVE / "row_02/ordinary_dispersion/README.md"),
+    "lepton_tags_free": ("Mass-blind interaction tags on formed donors", OPENWAVE / "row_11/mass_blind/README.md"),
+    "common_recoil": ("Common signed recoil on formed donors", OPENWAVE / "row_02/common_recoil/README.md"),
+    "arriving_tags": ("Mass-blind phase readings on arriving charge", OPENWAVE / "row_11/arriving_tags/README.md"),
+    "held_daughter_order": ("Daughter ordering on held sphere donors", OPENWAVE / "row_11/held_daughter_order/README.md"),
+    "heralded_parent_order": ("Orthogonal parents and transported daughter frames", OPENWAVE / "row_11/heralded_parent_order/README.md"),
+    "charged_phase_transfer": ("Path phase on arriving charged material", OPENWAVE / "row_02/charged_phase_transfer/README.md"),
+    "matched_axis_order": ("Charged daughter ordering across calibrated readers", OPENWAVE / "row_11/matched_axis_order/README.md"),
+    "charged_gateway_phase": ("Phase on charge arriving across a sphere gateway", OPENWAVE / "row_02/charged_gateway_phase/README.md"),
+    "neutral_helicity_order": ("Daughter ordering under reversed neutral helicity", OPENWAVE / "row_11/neutral_helicity_order/README.md"),
+    "gateway_clock_store": ("Internal energy transfer from arriving gateway charge", OPENWAVE / "row_02/gateway_clock_store/README.md"),
+    "gateway_exit_fringe": ("Clock forecast of charge position at a coherent gateway exit", OPENWAVE / "row_02/gateway_exit_fringe/README.md"),
+    "advance_meter_order": ("Intermediate material advance and daughter order", OPENWAVE / "row_11/advance_meter_order/README.md"),
+    "advance_history_reconstruction": ("Separately reconstructed charge routes and daughter interference", OPENWAVE / "row_11/advance_history_reconstruction/README.md"),
+    "gateway_exit_continuation": ("Spatial fringe and native continuation of the gateway exit", OPENWAVE / "row_02/gateway_exit_continuation/README.md"),
+    "gateway_reciprocal_impulse": ("Joint material and support impulse on the gateway release", OPENWAVE / "row_02/gateway_reciprocal_impulse/README.md"),
+    "gateway_native_parity": ("Signed translation and rung records after native exit bookings", OPENWAVE / "row_02/gateway_native_parity/README.md"),
+    "gateway_dual_return": ("Both gateway payloads and the reassembled return readings", OPENWAVE / "row_02/gateway_dual_return/README.md"),
+    "gateway_cyclic_clock": ("Repeated native countershift and finite phase-shell records", OPENWAVE / "row_02/gateway_cyclic_clock/README.md"),
+    "gateway_cyclic_recoil": ("Reciprocal winding and independent clocks on the booked cyclic band", OPENWAVE / "row_02/gateway_cyclic_recoil/README.md"),
+    "cyclic_optical_recoil": ("Optical winding and free phase on the cyclic countershift", OPENWAVE / "row_02/cyclic_optical_recoil/README.md"),
+    "cyclic_recoil_refinement": ("Optical recoil on coarse and staggered native periods", OPENWAVE / "row_02/cyclic_recoil_refinement/README.md"),
+    "extended_cyclic_recoil": ("Same optical recoil on a separate twenty-port native cycle", OPENWAVE / "row_02/extended_cyclic_recoil/README.md"),
+    "cyclic_drive_work": ("Measured grating work on cyclic recoil", OPENWAVE / "row_02/cyclic_drive_work/README.md"),
+    "released_energy_receiver": ("Cold receiver and switching work after optical release", OPENWAVE / "row_02/released_energy_receiver/README.md"),
+    "native_recoil_records": ("Native orbital records from the optical phase challenge", OPENWAVE / "row_02/native_recoil_records/README.md"),
+    "parallel_native_band": ("Common public tape for two native handoffs", OPENWAVE / "row_02/parallel_native_band/README.md"),
+    "repeated_native_clock": ("Native orbital clock on two closed returns", OPENWAVE / "row_02/repeated_native_clock/README.md"),
+    "terminal_impulse_daughter": ("Joint signed material transfer and charged daughter", OPENWAVE / "row_11/terminal_impulse_daughter/README.md"),
+    "current_probe_tradeoff": ("Independent daughter discrimination and signed collection rates", OPENWAVE / "row_11/current_probe_tradeoff/README.md"),
+    "coherent_probe_exit": ("Daughter-sensitive coherent material transfer at fixed signs", OPENWAVE / "row_11/coherent_probe_exit/README.md"),
+    "feedforward_probe_exit": ("Raw daughter collection after physical sign feedback", OPENWAVE / "row_11/feedforward_probe_exit/README.md"),
+    "native_service_memory": ("Three orbital tags after withheld and retained native service histories", OPENWAVE / "row_11/native_service_memory/README.md"),
+    "native_face_census": ("All retained triangle schedules on the held singleton windows", OPENWAVE / "row_11/native_face_census/README.md"),
+    "ratio_census": ("Shared-scale comparison of fixed charged-lepton line dictionaries", OPENWAVE / "row_11/ratio_census/README.md"),
+    "decay_graph": ("Cold charged daughter graph and all six assignments", OPENWAVE / "row_11/decay_graph/README.md"),
+    "two_collector_work": ("Two separately read neutral outputs and the signed work record", OPENWAVE / "row_11/two_collector_work/README.md"),
+    "sparse_formation": ("Local formation replay and selected level-14 records", OPENWAVE / "row_11/sparse_formation/README.md"),
+    "gateway_recoil": ("Reciprocal link phase and two energy readings on gateway charge", OPENWAVE / "row_02/gateway_recoil/README.md"),
+    "gateway_optical": ("Optical recoil and free material clocks on two archived gateway releases", OPENWAVE / "row_02/gateway_optical/README.md"),
+    "linear_recoil": ("Signed recoil on an open rail", OPENWAVE / "row_02/linear_recoil/README.md"),
     "conditioned_transport": ("Conserved work on the conditioned cell", OPENWAVE / "gravity_geometry/row26_stationarity/conditioned_stress/TRANSPORT.md"),
     "single_source_axes": ("One charge and three radar directions", OPENWAVE / "row_20/single_source_axes/README.md"),
     "endpoint_colour": ("Colour on the actual endpoints", OPENWAVE / "row_22/endpoint_colour/README.md"),
@@ -40,10 +89,10 @@ SOURCES = {
     "polarized_ceiling": ("Twelve-tag stationary cell", OPENWAVE / "gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md"),
     "switch_work": ("OW-02 switching work", OPENWAVE / "row_02/conversion_calibration/SWITCH_WORK.md"),
     "held_transfer": ("OW-26 held strain comparison", OPENWAVE / "gravity_geometry/row26_stationarity/proper_ball/HELD_TRANSFER.md"),
-    "ow08_status": ("OW-08 local decision", RER / "openwave/mamenas_visser/row_08_submission/STATUS.json"),
-    "ow09_status": ("OW-09 local decision", RER / "openwave/mamenas_visser/row_09_submission/STATUS.json"),
-    "ow08_full_packet": ("OW-08 full local submission packet", RER / "openwave/mamenas_visser/row_08_submission/README.md"),
-    "ow09_full_packet": ("OW-09 full local submission packet", RER / "openwave/mamenas_visser/row_09_submission/README.md"),
+    "ow08_status": ("OW-08 local decision", REVIEW_PACKETS / "row_08_submission/STATUS.json"),
+    "ow09_status": ("OW-09 local decision", REVIEW_PACKETS / "row_09_submission/STATUS.json"),
+    "ow08_full_packet": ("OW-08 full local submission packet", REVIEW_PACKETS / "row_08_submission/README.md"),
+    "ow09_full_packet": ("OW-09 full local submission packet", REVIEW_PACKETS / "row_09_submission/README.md"),
     "law": ("Law and clock specification", LAW / "SPEC.md"),
     "shapes": ("Protected shape records", DEFECTS / "catalogue.json"),
     "patterns": ("Sphere detector counts", FORMATION / "patterns.json"),
@@ -159,7 +208,9 @@ SOURCES["properties_index"] = ("Measured particle properties across families", F
 SOURCES["hypotheses_index"] = ("Family tests and conclusions", FAMILY / "family_hypotheses/README.md")
 SOURCES["discriminators_index"] = ("Particle identity and reference tests", FAMILY / "family_discriminators/README.md")
 STATIC = {"": ("index.html", "text/html"), "atlas.css": ("atlas.css", "text/css"),
-          "atlas.js": ("atlas.js", "text/javascript"), "guide.js": ("guide.js", "text/javascript")}
+          "atlas.js": ("atlas.js", "text/javascript"), "guide.js": ("guide.js", "text/javascript"),
+          "planning.css": ("planning.css", "text/css"),
+          "planning.js": ("planning.js", "text/javascript")}
 
 
 def read(name):
@@ -671,6 +722,15 @@ def observer_metrology(targets):
     return {"studies": studies, "continuum": standards, "findings": findings}
 
 
+def electron_review_archive(record, directory, row_id):
+    name = directory / f"{row_id}.zip"
+    archived = Path(record["archive"])
+    archive = REVIEW_PACKETS / name
+    if archived not in (Path("openwave/mamenas_visser") / name, archive.relative_to(RER)) or not archive.is_file():
+        raise ValueError(f"Missing staged review archive for {row_id} in {directory}")
+    return archive
+
+
 def electron_openwave():
     criteria = json.loads((MODEL / "evaluation/openwave_criteria.json").read_bytes())
     group = next(g for g in criteria["groups"] if g["id"] == "openwave")
@@ -700,37 +760,28 @@ def electron_openwave():
         SOURCES[key] = (row_id + " · " + measurement["label"], path)
         sources = [key]
         row_dir = OPENWAVE / ("row_" + row_id.removeprefix("OW-"))
+        review_dir = Path(row_dir.name)
         if row_id in packages:
-            archive = RER / packages[row_id]["archive"]
-            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name or not archive.is_file():
-                raise ValueError(f"Missing staged review archive for {row_id}")
+            archive = electron_review_archive(packages[row_id], review_dir, row_id)
             SOURCES[key + "_download"] = (f"Download {row_id} review packet (.zip)", archive)
             SOURCES[key + "_checklist"] = (f"{row_id} submission checklist", row_dir / "submission/CHECKLIST.md")
             sources.extend((key + "_download", key + "_checklist"))
         if row_id in revisions:
-            archive = RER / revisions[row_id]["archive"]
-            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name / "followup_01" or not archive.is_file():
-                raise ValueError(f"Missing versioned follow-up archive for {row_id}")
+            archive = electron_review_archive(revisions[row_id], review_dir / "followup_01", row_id)
             SOURCES[key + "_followup_download"] = (f"Download {row_id} follow-up packet (.zip)", archive)
             sources.insert(0, key + "_followup_download")
         if row_id in closures:
-            archive = RER / closures[row_id]["archive"]
-            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name / "closure_01" or not archive.is_file():
-                raise ValueError(f"Missing latest full-credit review for {row_id}")
+            archive = electron_review_archive(closures[row_id], review_dir / "closure_01", row_id)
             SOURCES[key + "_closure_download"] = (f"Download {row_id} preceding closure packet (.zip)", archive)
             sources.insert(0, key + "_closure_download")
         if row_id in observations:
-            archive = RER / observations[row_id]["archive"]
-            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name / "observations_01" or not archive.is_file():
-                raise ValueError(f"Missing source-matched packet for {row_id}")
+            archive = electron_review_archive(observations[row_id], review_dir / "observations_01", row_id)
             SOURCES[key + "_observations_download"] = (f"Download preceding {row_id} source-matched packet (.zip)", archive)
             sources.insert(0, key + "_observations_download")
             if row_id in {"OW-05", "OW-06", "OW-07"}:
                 sources.insert(1, "electron_shell_charge")
         if row_id in transports:
-            archive = RER / transports[row_id]["archive"]
-            if archive.parent != RER / "openwave/mamenas_visser" / row_dir.name / "transport_01" or not archive.is_file():
-                raise ValueError(f"Missing transport review for {row_id}")
+            archive = electron_review_archive(transports[row_id], review_dir / "transport_01", row_id)
             SOURCES[key + "_transport_download"] = (f"Download current {row_id} packet (.zip)", archive)
             sources.insert(0, key + "_transport_download")
         for relative in assessment["evidence"]:
@@ -829,10 +880,17 @@ class AtlasHandler(BaseHTTPRequestHandler):
         path = urlsplit(self.path).path.removeprefix("/")
         if path == "catalogue.json":
             content, kind = self.server.catalogue, "application/json"
-        elif path == "planning":
-            content, kind = planning.page(OPENWAVE).encode(), "text/html"
-        elif path == "planning.svg":
-            content, kind = planning.diagram().encode(), "image/svg+xml"
+        elif path in {"planning", "planning.svg"} or path.startswith("planning/"):
+            endpoint = {"planning": "smart", "planning.svg": "smart.svg"}.get(path, path.removeprefix("planning/"))
+            route = endpoint.removesuffix(".svg")
+            if route not in planning.ROUTES:
+                self.send_error(404)
+                return
+            grades = planning.read_assessments(OPENWAVE)
+            if endpoint.endswith(".svg"):
+                content, kind = planning.diagram(route, grades).encode(), "image/svg+xml"
+            else:
+                content, kind = planning.page(route, grades, planning.read_row_titles(OPENWAVE)).encode(), "text/html"
         elif path in STATIC:
             filename, kind = STATIC[path]
             content = (HERE / "dist" / filename).read_bytes()
@@ -869,7 +927,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8765)
     args = parser.parse_args()
-    for key, row in json.loads((OPENWAVE / "assessments.json").read_text()).items():
+    for key, row in planning.read_assessments(OPENWAVE).items():
         measurement = row["demonstrated_measurement"]
         SOURCES["plan_" + key] = (measurement["label"], RER / measurement["source"].partition("#")[0])
     data = json.dumps(catalogue(), ensure_ascii=False, separators=(",", ":")).encode()

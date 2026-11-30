@@ -8,7 +8,7 @@ import numpy as np
 from model.candidate_laws.interval_echo.openwave.row_09_neutral.critical_emission import (
     mode_reader,
 )
-from openwave.interval_echo.row_09.confirmation import instrument
+from model.candidate_laws.interval_echo.openwave.submission_preparation.row_09.confirmation import instrument
 
 
 def matched_sources(guide, clocks, flights):

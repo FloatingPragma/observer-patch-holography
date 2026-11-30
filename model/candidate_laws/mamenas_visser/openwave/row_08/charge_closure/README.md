@@ -8,4 +8,4 @@ Across 1,440 retained-sign/product-service branch matrices, the total sector-inv
 
 OW-08's primary missing clause is conversion of the same pair into an outgoing energy-carrying disturbance. The official criterion permits a narrower pair claim without an electron assignment or identified photons; positronium multiplicities are a follow-on. A source-only process tensored with an untouched radiation vacuum reproduces all recorded pair correlations and emits no energy into that added channel. Hence these correlations alone cannot discharge the conversion antecedent.
 
-From the RER root, run `OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_08.charge_closure --check`. The exact small-cell result is reproduced independently in the [local review packet](../../../../../../openwave/mamenas_visser/row_08/README.md).
+From the RER root, run `OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_08.charge_closure --check`. The exact small-cell result is reproduced independently in the [local review packet](../../review_packets/row_08/README.md).

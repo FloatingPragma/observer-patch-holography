@@ -173,7 +173,7 @@ def run():
     files += [HERE.parent/"native_energy_transfer/__main__.py",HERE.parent/"positive_branch/results.json",
               HERE.parents[1]/"row_30/native_record/routing.py",HERE.parents[1]/"row_30/native_record/receiver.py",
               HERE.parents[2]/"candidate.py",ROOT/"Lean/Geometry/MassShellKinematics.lean",
-              ROOT/"openwave/mamenas_visser/particle_source_clock_research/THEOREM_CHAIN.md"]
+              ROOT/"model/candidate_laws/mamenas_visser/openwave/review_packets/particle_source_clock_research/THEOREM_CHAIN.md"]
     return {"schema":"oph.mv.closed-impulse.v1","trials_per_original_histogram":SHOTS,
             "simultaneous_direction_mean_family":FAMILY,"standing_gamma":gamma,
             "finite_inertial_coefficient_predictor":math.tan(gamma),"calibration":calibration,

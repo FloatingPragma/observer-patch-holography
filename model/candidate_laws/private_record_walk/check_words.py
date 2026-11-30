@@ -11,7 +11,7 @@ from scipy import sparse
 from scipy.sparse.linalg import expm_multiply
 
 HERE = Path(__file__).resolve().parent
-BOARD = HERE.parents[2]/"openwave/interval_echo/row_04/FEDERATION_LEVEL0.npz"
+BOARD = HERE.parents[2]/"model/candidate_laws/interval_echo/openwave/review_packets/row_04/FEDERATION_LEVEL0.npz"
 BOARD_SHA = "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b"
 
 

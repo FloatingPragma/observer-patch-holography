@@ -201,10 +201,10 @@ evidence. Both findings put the full-credit request on **HOLD**. Research can pr
 - A row submission requests full credit (✅) on the complete official criterion. Codex must expect ✅ for the entire
   criterion and support that judgment with evidence for every clause. A scoped, partial or registration-only result
   stays on **HOLD** in the research record, together with prospective designs and historical reproductions.
-- One focused pull request may nominate a corrected candidate and present related rows on it, with each row's scope,
-  evidence and requested decision stated separately. In the M10.2 filing the author brought a new pinned candidate
-  and three rows together; the maintainers adopted the pin and decided each row on its own evidence.
-- The owner may file any subset of rows that individually meet the full-credit rule. Anticipated acceptance of
+- Submit each result row in a separate pull request, with its own readiness assessment, final package and
+  exact-version audit. The row's pull request may also nominate its required candidate pin change. Shared source
+  and supporting experiments may be cited without requesting credit for another row in that pull request.
+- The owner may file any subset of eligible rows, using a separate pull request for each. Anticipated acceptance of
   further rows is described as a research aim. A claim covering all 31 rows needs evidence meeting all 31 criteria
   on the named candidate.
 - The column scores one pinned candidate at a time ([specification of record, § 1][canon1]). A row computed on a
@@ -903,7 +903,7 @@ material, and retain it with the audit. Use the scientific checks at the scope o
 
 | Field | Required entry |
 | --- | --- |
-| Requested decisions | For a row, full credit (✅) on its complete official criterion. Any accompanying pin change, and each requested decision of a combined pull request. |
+| Requested decisions | Full credit (✅) on one row's complete official criterion, plus any accompanying pin change. |
 | Rows and claims | The literal criterion, the dated upstream mark, the precise claim, the requested mark, the supplied inputs and the open clauses of each row. |
 | Law and evidence | The pin, the proposed immutable pin if any, the reason for the correction, the packet paths and the manifest hashes. |
 | Public source of a row filing | The commit of this repository that carries the sources, the row's directory under `openwave/`, the manifest of the exact publication files, and the commands that reproduce the row from a clean copy of that commit. |
@@ -912,8 +912,8 @@ material, and retain it with the audit. Use the scientific checks at the scope o
 | Participants | Producer, Codex auditor, integrator and owner. |
 | Review record | Date, time zone, audit path and the completed checklist. |
 
-A single pull request may present a corrected candidate and several related rows. Use one entry per item and per
-affected claim, so that reviewers can decide each row separately. If a demonstration uses an implementation other
+A result pull request covers one row and any required candidate correction. Use one entry per item and per
+affected claim. If a demonstration uses an implementation other
 than the row run, identify both sources and what each establishes.
 
 ### Apply the checklist
@@ -1088,7 +1088,7 @@ For a theorem-backed claim, trace each published clause to the conclusion it req
   python -m model evaluate --check
   python tools/check_private_links.py
   python tools/check_docs_policy.py
-  python -B -m pytest -q model/candidate_laws/<law>/openwave openwave/<law>
+  python -B -m pytest -q model/candidate_laws/<law>/openwave
   ```
 
   Submission-related violations are resolved; unrelated workspace diagnostics are identified separately. A clean
@@ -1134,7 +1134,7 @@ Fill one row per item and per affected claim; the first row is a template.
 | Mandatory Codex audit | Auditor, scope, pin and evidence hashes if applicable, checks performed, verdicts on each claim or requested change, open findings |
 | Final diff review | Codex auditor, exact diff or commit, hashes of the pull-request text and attachments, review date |
 | Codex row verdict | **SUBMITTABLE** requires the scope "full criterion" and the expected credit "full" for each row, with clause-by-clause evidence in the audit. Otherwise **HOLD** with its blocker. |
-| Codex package verdict | **SUBMITTABLE** or **HOLD** for the exact combined diff, cover and included rows. A single-row filing may use the row verdict for its packet. |
+| Codex package verdict | **SUBMITTABLE** or **HOLD** for the exact row diff, cover and any accompanying pin proposal. The row verdict may cover its packet when all these materials are included in the audit. |
 | Owner release (F4) | Pending, or the owner's authorization reference, the exact version and the date |
 | Sending status | **READY TO SEND** when Codex has marked the package **SUBMITTABLE** and F4 records the owner's authorization for that version |
 | Filed row | Public source commit URL, verification of the published files, pull-request URL and filing date |
@@ -1144,12 +1144,13 @@ after the maintainers decide.
 
 ## 11. The packet
 
-A candidate's research evidence for a row lives in its folder, `model/candidate_laws/<law>/openwave/`, one folder
-per row study; the scorecard's OpenWave entries cite it. The public source of a filing is staged under
-`openwave/<law>/<row>/` at the repository root: a short README with the row summary, the reproduction commands and
-the simulator page, the candidate source, input data and dependencies a reviewer needs for the claimed replay, and
-their provenance back to the pinned candidate. The README of `openwave/` lists filed items with their OpenWave pull
-requests and names prepared rows separately. A scientific packet contains:
+A candidate's research evidence, local reviews and research HOLD packets live in `model/candidate_laws/<law>/openwave/`.
+The scorecard's OpenWave entries cite that evidence. Requested submission preparations belong in the
+[submission archive](../openwave/README.md) under `openwave/YYYY-MM-DD-row-NN-under-preparation/`.
+Each result row has its own package and PR. Use the preparation date while preparing, the filing date for submitted
+packages and the finalization date for ready packages. Add the PR number once assigned. Record the PR text, exact platform changes,
+source pin, candidate preparation, replay commands, input data and simulator link as applicable. Preserve the filed
+version and record the maintainer decision separately. A scientific packet contains the following material.
 
 | Artifact | Required contents |
 | --- | --- |
@@ -1270,8 +1271,8 @@ What the maintainers do with a filing shapes it:
    A1 to F3 pass, and the complete G6 audit binds the exact version. A partial result, a registration-only proposal,
    an unresolved clause or another blocking finding is **HOLD**, with the evidence that full credit would need. The
    verdict, filing type, claim, candidate pin, version and audit go into the packet's `CHECKLIST.md`.
-5. **Clear the package.** A combined pull request needs a submittable verdict for each included row and clearance of
-   its shared material, including any pin proposal and cover text. When the claim, the source files, the evidence or
+5. **Clear the package.** Each row's separate pull request needs a submittable verdict and clearance of
+   its supporting material, including any pin proposal and cover text. When the claim, the source files, the evidence or
    the outgoing text changes, Codex rechecks the affected items and records a new version-bound verdict.
 6. **Release the source and the pull request together.** The owner's final authorization of the cleared version
    makes it **READY TO SEND**. Push the audited commit to this repository, download that commit without credentials,

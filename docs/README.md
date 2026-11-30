@@ -25,7 +25,7 @@ run data from declared candidate models.
 | --- | --- |
 | This folder | The basis, the paper set, canonical references, the common-objections guide, the OpenWave submission guidelines and the [vibe physics tutorial](VIBE_TUTORIAL.md) for contributors with a coding agent |
 | [`registers/`](registers/) | The observables register: observables and premises with their status |
-| [`research/`](research/) | The public-data comparison that the papers cite |
+| [`research/`](research/) | Public-data comparisons and observer dataset access |
 | [`policies/`](policies/) | Data and writing policies |
 
 ## Rules for this directory
@@ -178,6 +178,7 @@ Standard Model multiplet.
 
 ## Evidence, Data And Writing Policies
 
+- [Level-202 formation observer data](research/LSS202_DATA.md) gives the Mamenas–Visser archives and commands for selected S3 ranges and full slices.
 - [Hadron Data Policy](policies/HADRON.md) defines provenance and promotion rules for the hadronic pipeline.
 - [Writing Style Guide](policies/STYLE_GUIDE.md) defines the project’s reader-facing prose conventions.
 - [OpenWave Submission Guidelines](OPENWAVE_SUBMISSION_GUIDELINES.md) bind research,

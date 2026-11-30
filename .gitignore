@@ -27,9 +27,12 @@ temp
 .venv/
 model/benchmarks/eight_slot_torus/runs/
 
-!/openwave/mamenas_visser/row_17/source.tar.gz
-!/openwave/mamenas_visser/row_22/source.tar.gz
-!/openwave/mamenas_visser/row_31/source.tar.gz
-!/openwave/mamenas_visser/OW-17-review.tar.gz
-!/openwave/mamenas_visser/OW-22-review.tar.gz
-!/openwave/mamenas_visser/OW-31-review.tar.gz
+# Retained review downloads and exact evidence linked from filed submissions
+!/model/candidate_laws/mamenas_visser/openwave/review_packets/OW-*.tar.gz
+!/model/candidate_laws/mamenas_visser/openwave/review_packets/row_0[1-7]/**/OW-0[1-7].zip
+!/model/candidate_laws/mamenas_visser/openwave/review_packets/row_*/source.tar.gz
+!/model/candidate_laws/mamenas_visser/openwave/review_packets/row_*/PREVIOUS.tar.gz
+!/model/candidate_laws/mamenas_visser/openwave/review_packets/mamenas_visser_particle_review_HOLD.tar.gz
+!/model/candidate_laws/mamenas_visser/openwave/review_packets/particle_source_clock_research.tar.gz
+!/model/candidate_laws/mamenas_visser/openwave/review_packets/particle_submission_delivery/validation/upstream_live_docs_88bc.tar.gz
+!/openwave/2026-11-21-row-04-pr-745/author-release/row-04-evidence.zip

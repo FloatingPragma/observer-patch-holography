@@ -14,9 +14,9 @@ A static two-pin calorimeter now gives zero excess over two individually calibra
 
 On a freely moving retained-stock pair the graph-shell census gives the same equilibrium probability per available pair at each separation. A separate pinned comparison costs one extra meter unit to break a trace-colour contact and zero to extend its separation from two to three hops. The prepared Gauss-link test and its four displaced endpoints constrain an independent field assignment. [Mobile release and minimum contact work](mobile_colour/README.md) · [Link correlations](gauss_link/README.md)
 
-[Minimum comparison cost with unrestricted interior material](free_interior/README.md) · [Earlier local review](../../../../../openwave/mamenas_visser/row_22/README.md)
+[Minimum comparison cost with unrestricted interior material](free_interior/README.md) · [Earlier local review](../review_packets/row_22/README.md)
 
-A source encounter changes the heat later recovered along the mobile route. The long-time two-path colour return stays positive at each of 21 tested separations. [Colour calorimetry and its controls](trail_calorimetry/README.md) · [Current local packet](../../../../../openwave/mamenas_visser/row_22_premises/README.md)
+A source encounter changes the heat later recovered along the mobile route. The long-time two-path colour return stays positive at each of 21 tested separations. [Colour calorimetry and its controls](trail_calorimetry/README.md) · [Current local packet](../review_packets/row_22_premises/README.md)
 
 **The original mobile endpoint-phase test left OW-22 open.** The computed two-endpoint relative phase is zero through 64 graph seams while the independent home clock advances. The stored counts are seeded draws from the calculated law. Adding an interaction gives a resolved phase. An array with one clock per link gives a slope that increases on a detour between the same endpoints. [Design](DESIGN.md) · [Counts and bookings](results.json) · [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L126)
 

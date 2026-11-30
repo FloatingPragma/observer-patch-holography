@@ -1,5 +1,7 @@
 # Charged daughters, neutral products and flavour records
 
+The registered product service keeps the independently calibrated charge profile fixed on every enrolled extended face. A retained-comparison control on the same faces supplies both routes and a signed transfer fringe. The result excludes the proposed routes for that material charge under the registered service. A charge carried by an identified excitation family or by the field requires its own continuity and receiver records. [Extended faces and signed transfer controls](current_coincidence/README.md)
+
 Two simulated observers measured a cold middle-tag preparation ending on the independently selected lowest charged tag with a resolved positive-energy reservoir excitation. The joint yield rose from about 5.5% to 20.3% when the exposure doubled. This establishes a downward, energy-conserving channel on the specified apparatus. The measured time dependence rules out an irreversible constant-rate interpretation of that yield. On a separate three-flavour apparatus, a charged-side detector also measures enough information to extract all three effective mixing angles once the charged names are assigned. Every one of the six possible name assignments fails the independent electron-flavour comparison. [Complete reanalysis and ten source checksums](results.json) · [Count decoder](__main__.py)
 
 | OpenWave row | Local grade | Consequence on the measured carrier |

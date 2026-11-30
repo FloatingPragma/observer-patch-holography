@@ -1,0 +1,440 @@
+{
+  "schema": "oph.mv.full_particle_filing_review.v1",
+  "row": "OW-08",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "date": "2026-11-29",
+    "scientific_producer_author": false,
+    "provided_design_feedback": true,
+    "edited_local_audit_metadata_before_freeze": true,
+    "independence": "Independent standard-library reconstructions, isolated final payload runs, exact Git/archive/diff checks; prior design advice and shared inputs explicitly disclosed. No independent design origin or physical acquisition claimed."
+  },
+  "payload_manifest_sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
+  "payload_files": 117,
+  "root_reviews_excluded_from_manifest": true,
+  "claim_and_cover_hashes": {
+    "README.md": "f6e13489a6d581749d42a6eceb142855fdc246ee3f6d8e821d742683faaf4c52",
+    "CHECKLIST.md": "a7338018c4711dcc0fcd3b89b681d4d5882a1a13b8cc560c77af91a6764eb6c9",
+    "CLAUSES.md": "064e246c4dfbc2ef2fcdd8a9b856d1b755bf17cb2ad9ca6e3eed5df978d1b4e5",
+    "METHOD_NOTE.md": "a76f08d8c45c0122f79fa7a93b74b62110587f97a157057e018e3eb109eec658",
+    "CELL.md": "0ad2c607e91e577e0a5230138c634ffc881b4ed34c52f9d29ccb00d63460fd66",
+    "PR_DRAFT.md": "d028118bb850c8d5cf3ed0412bda2fa06a039aa6c325994fefcdacdfcd69e905",
+    "PIN.md": "04844d66cc14b44380f35d306d7ef434f970040bb8681246a9ff4ecc4a58276c",
+    "PIN_TRANSITION.json": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
+    "PREREG.json": "e3ecd78e099b705c7e6c244a21190c05dccb478d0a79d7981eee101793b41b66",
+    "OUTGOING.json": "844a1adde74e2df300a19735a58ef5abe99851d3cc801501723128cd522db070",
+    "STATUS.json": "bb2ea23d793c2772fe50cde71cc9e0dd5ace2b336a4cc9a118837d16bcc79916",
+    "VALIDATION.json": "3dd36c1858807a0beabb5bafe5400b4afca7430182c08d16c1a234f9ac0b53ac",
+    "SOURCE_VERSION.json": "89432c67cdef74503aaf68c600b203197863f5fff73352edbfceb34fcd0afd77"
+  },
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "source_tree": "7c00861f525aac9cc90f48696ad71599fe6d5df3",
+  "source_files_verified": 170,
+  "source_symlinks_verified": 1,
+  "source_archive_sha256": "3697375732a5f63da2cb4dba2aa5e2fe11d6edae7279235b8613f0bb7e31f490",
+  "review_payload_tree": "d48b70cf9b1bb2b8d55630a087acc340e3be298e",
+  "prospective_rer_diff_sha256": "6b6324f9d13677f5f1f873c89f5bd7f84cb4acc33791d3aa3c26fb45ba3305e5",
+  "changed_paths": 251,
+  "external_bindings": {
+    "PROPOSED_DIFF.json": "cbe7ffb44fc4ff5d7f872ed910ada36bc080c0826ddbcccaeb00632283e2a289",
+    "PROPOSED_RER.diff": "6b6324f9d13677f5f1f873c89f5bd7f84cb4acc33791d3aa3c26fb45ba3305e5",
+    "EVALUATION_OVERLAY.json": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+    "PROSPECTIVE_TREE_VALIDATION.json": "c09a9b3dc13332d754116be747cbd302b42a36d29cf3873e28f2612422c963ba",
+    "PIN_LAYOUT_PROPOSAL.json": "0a0d90e5ac5273af529bc3800064bffe605ba1153a6c2df8a53c77ac10eb92e4",
+    "HISTORICAL_IE_COLUMN.md": "cfe6db24c62d01a53a3eb79d8789060374bb98a3dc19557ba753248e72d29a31",
+    "MODELS_MAINTAINER_PROPOSAL.md": "031a545f8a5f16f2120a53ecb504e53feedfafa9a8fc6718d785fa975bc7668c",
+    "MODELS_MAINTAINER_PROPOSAL.patch": "87e99dc4fa7f2e9238e6d861a92734568fc99981bc116f7ff91baa0f3e669076",
+    "MODELS_FORMAT_CHECK.json": "04030cc169ef9a99760324ea4733666560fc44c7e5e1e28eb761fd7769a07e25"
+  },
+  "external_base_directory": "../particle_submission_delivery",
+  "finalization_rule": "Only four root REVIEW.md/json files may be added to this exact pre-review tree; external delivery record must bind final publication commit/tree/full diff and all review hashes without changing payload bytes.",
+  "scientific_verdict": "PASS_COMPLETE_LITERAL_PRIMARY",
+  "full_credit_expected": true,
+  "expected_mark": "\u2705 on the exact declared finite construction, subject to maintainer decision and release eligibility",
+  "full_G6_completed": true,
+  "local_preparation_complete": true,
+  "all_authorized_local_obligations_complete": true,
+  "filing_verdict": "HOLD_RELEASE_ONLY",
+  "submittable": false,
+  "platform_award_claimed": false,
+  "scientific_checks": {
+    "manifest_sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
+    "files": 117,
+    "elapsed_seconds": 0.23609137500170618,
+    "headline": {
+      "files_verified": 117,
+      "component_reviews": 5,
+      "charge_departure": {
+        "probabilities": {
+          "high_high": 4.8225308641975306e-05,
+          "two_excited": 0.00019290123456790122,
+          "any_positive": 0.0009645061728395061
+        },
+        "high_pair_counts": [
+          845,
+          841
+        ]
+      },
+      "source_time": {
+        "original_start_banks": 2380,
+        "coordinate_derived_native_gaps": [
+          0.8804367060312083,
+          0.33629689676091323
+        ],
+        "process_probability_residual_max": 5.245803791353865e-13,
+        "computed_common_clock_rates": [
+          2.6180339887499633,
+          1.0
+        ],
+        "record_rate_intersections_99": {
+          "926101": {
+            "0": [
+              2.610264251033892,
+              2.624129621621844
+            ],
+            "1": [
+              0.9957846960491179,
+              1.0034486985593785
+            ]
+          },
+          "926113": {
+            "0": [
+              2.6123218514526925,
+              2.6262079989180895
+            ],
+            "1": [
+              0.9963325603587941,
+              1.0040062057400787
+            ]
+          }
+        }
+      },
+      "recipient_context": {
+        "original_start_banks": 960,
+        "measured_clock_order_gap_lower_min": 0.03540039085790346,
+        "same_spectrum_implies_same_flow": false
+      },
+      "same_pair_export": {
+        "included": true,
+        "original_start_banks": 38,
+        "qualified_charged_collection_draws": 4973097,
+        "matched_endpoint_operator_residual": 0.0
+      },
+      "primary_changed_law": {
+        "banks": 1996,
+        "models": {
+          "native": {
+            "charged_material_collection_probability": 0.0030863844318031806,
+            "positive_source_generator_energy": true
+          },
+          "zero_generator": {
+            "charged_material_collection_probability": 0.0030863844318031806,
+            "positive_source_generator_energy": false
+          }
+        }
+      },
+      "scientific_primary": "PASS: complete literal OW-08 primary on the declared finite source/time/wire construction",
+      "filing_status": "HOLD for public pre-run registration and any claimed confirmatory run, anonymous source and hosted simulator verification, and owner-authorized release/pin move. No PR or push."
+    },
+    "gates": {
+      "source": {
+        "exit": 0,
+        "output": "Verified 170 source files and preserved aliases\n"
+      },
+      "tests": {
+        "exit": 0,
+        "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.366s\n\nOK\n"
+      },
+      "full": {
+        "exit": 1,
+        "output": "{\n  \"files_verified\": 117,\n  \"component_reviews\": 5,\n  \"charge_departure\": {\n    \"probabilities\": {\n      \"high_high\": 4.8225308641975306e-05,\n      \"two_excited\": 0.00019290123456790122,\n      \"any_positive\": 0.0009645061728395061\n    },\n    \"high_pair_counts\": [\n      845,\n      841\n    ]\n  },\n  \"source_time\": {\n    \"original_start_banks\": 2380,\n    \"coordinate_derived_native_gaps\": [\n      0.8804367060312083,\n      0.33629689676091323\n    ],\n    \"process_probability_residual_max\": 5.245803791353865e-13,\n    \"computed_common_clock_rates\": [\n      2.6180339887499633,\n      1.0\n    ],\n    \"record_rate_intersections_99\": {\n      \"926101\": {\n        \"0\": [\n          2.610264251033892,\n          2.624129621621844\n        ],\n        \"1\": [\n          0.9957846960491179,\n          1.0034486985593785\n        ]\n      },\n      \"926113\": {\n        \"0\": [\n          2.6123218514526925,\n          2.6262079989180895\n        ],\n        \"1\": [\n          0.9963325603587941,\n          1.0040062057400787\n        ]\n      }\n    }\n  },\n  \"recipient_context\": {\n    \"original_start_banks\": 960,\n    \"measured_clock_order_gap_lower_min\": 0.03540039085790346,\n    \"same_spectrum_implies_same_flow\": false\n  },\n  \"same_pair_export\": {\n    \"included\": true,\n    \"original_start_banks\": 38,\n    \"qualified_charged_collection_draws\": 4973097,\n    \"matched_endpoint_operator_residual\": 0.0\n  },\n  \"primary_changed_law\": {\n    \"banks\": 1996,\n    \"models\": {\n      \"native\": {\n        \"charged_material_collection_probability\": 0.0030863844318031806,\n        \"positive_source_generator_energy\": true\n      },\n      \"zero_generator\": {\n        \"charged_material_collection_probability\": 0.0030863844318031806,\n        \"positive_source_generator_energy\": false\n      }\n    }\n  },\n  \"scientific_primary\": \"PASS: complete literal OW-08 primary on the declared finite source/time/wire construction\",\n  \"filing_status\": \"HOLD for public pre-run registration and any claimed confirmatory run, anonymous source and hosted simulator verification, and owner-authorized release/pin move. No PR or push.\"\n}\n"
+      }
+    },
+    "mutations": {
+      "missing_process": "Missing declared full-M3 process bank",
+      "missing_phase": "Missing declared source phase panel",
+      "wrong_null_theta": "Changed declared native/null law",
+      "changed_energy_ledger": "Changed same-event energy ledger",
+      "wrong_qualified_count": "Wrong source cohort",
+      "negative_probability": "Invalid probability",
+      "manifest_corruption": "rejected before science"
+    },
+    "isolated_directory": "/var/folders/cs/8xy0p1_95kb3pmy4xws26cfw0000gn/T/mv-filing-final-08-lrvm38xd/packet",
+    "source_archive_sha256": "3697375732a5f63da2cb4dba2aa5e2fe11d6edae7279235b8613f0bb7e31f490"
+  },
+  "A_F_dispositions": {
+    "A1": {
+      "status": "PASS",
+      "evidence": "Exact published primary, current different pin and nominated source identified."
+    },
+    "A2": {
+      "status": "PASS",
+      "evidence": "Every literal primary clause carried on the declared finite construction."
+    },
+    "A3": {
+      "status": "PASS",
+      "evidence": "Same-object changed-dynamics control fails the stated primary property; no mere alphabet identity."
+    },
+    "A4": {
+      "status": "PASS",
+      "evidence": "Source-specific measurements and exact finite consumers are joined; no source-independent calibration substituted."
+    },
+    "A5": {
+      "status": "PASS",
+      "evidence": "Earlier receipts, failed interfaces and controls preserved at original scope."
+    },
+    "A6": {
+      "status": "PASS",
+      "evidence": "Every choice-ledger line challenged; row-specific findings below."
+    },
+    "A7": {
+      "status": "PASS",
+      "evidence": "Declared source/board/winding domain and against-claim alternatives retained."
+    },
+    "B1": {
+      "status": "PASS",
+      "evidence": "Representable against-claim records and rejection gates explicit."
+    },
+    "B2": {
+      "status": "PASS",
+      "evidence": "Actual changed dynamics computed with retained original inputs/outcomes."
+    },
+    "B3": {
+      "status": "PASS",
+      "evidence": "Planted nonzero references and sensitive scientific controls; integrity tests separately identified."
+    },
+    "B4": {
+      "status": "PASS",
+      "evidence": "Joint source/receiver records and coherent/reference interfaces tested."
+    },
+    "B5": {
+      "status": "PASS",
+      "evidence": "Complete original-start coarse detectors; exact justified internal marginals and actual archive scope disclosed."
+    },
+    "B6": {
+      "status": "PASS",
+      "evidence": "Removed motion, phase-only changes, changed-law failures and integrity tests distinguished."
+    },
+    "C1": {
+      "status": "PASS",
+      "evidence": "Observed calibration, clock/rod or generator units, conditioning and simultaneous intervals carried through inference."
+    },
+    "C2": {
+      "status": "N/A",
+      "evidence": "No row1 award requested."
+    },
+    "C3": {
+      "status": "N/A",
+      "evidence": "No row2 award requested."
+    },
+    "C4": {
+      "status": "N/A",
+      "evidence": "No row7 award requested."
+    },
+    "C5": {
+      "status": "PASS",
+      "evidence": "Earlier source/context/interface objections answered by exact new evidence rather than altered historical claims."
+    },
+    "C6": {
+      "status": "N/A",
+      "evidence": "No dimension award requested."
+    },
+    "C7": {
+      "status": "N/A",
+      "evidence": "No row4 persistence award requested."
+    },
+    "D1": {
+      "status": "PASS",
+      "evidence": "Complete executable source/preparation/controller/readout;170 immutable files and one alias verified."
+    },
+    "D2": {
+      "status": "PASS_LOCAL_HOLD_RELEASE",
+      "evidence": "Same candidate and actual source joins; public source/pin eligibility remains excluded release work."
+    },
+    "D3": {
+      "status": "PASS_HISTORICAL_DISCLOSURE_HOLD_PROSPECTIVE",
+      "evidence": "No backdating; future registration/execution guard prepared, public timing not claimed."
+    },
+    "D4": {
+      "status": "PASS",
+      "evidence": "Exact algebra, matrix/column actions, justified compression and simulated detector draws distinguished."
+    },
+    "D5": {
+      "status": "PASS",
+      "evidence": "Original failures/complements, discarded alternatives and conditioning uncertainties retained."
+    },
+    "D6": {
+      "status": "PASS",
+      "evidence": "Exact earlier defects and replacement evidence recorded, with verified resolutions."
+    },
+    "E1": {
+      "status": "PASS",
+      "evidence": "Independent isolated standard-library headline under60s, regression and scientific mutation checks pass."
+    },
+    "E2": {
+      "status": "PASS_LOCAL_HOLD_RELEASE",
+      "evidence": "Exact archives, Git objects, manifests, prospective tree and clean reproduction verified; anonymous public retrieval not claimed."
+    },
+    "E3": {
+      "status": "PASS",
+      "evidence": "Adversarial scientific/component/raw-record checks; actual independence disclosed."
+    },
+    "E4": {
+      "status": "PASS_LOCAL",
+      "evidence": "This complete G6 binds final wording, attachments, source and exact prospective diff."
+    },
+    "E5": {
+      "status": "PASS_LOCAL",
+      "evidence": "Exact prospective tree passes all4required checks and85tests; minimal2-row evaluation overlay preserves other29. Broader shared578tests separately scoped."
+    },
+    "E6": {
+      "status": "PASS",
+      "evidence": "Filed bounded readers import no reviewer or model producer; own temporary independent recounts do not enter filing execution."
+    },
+    "F1": {
+      "status": "PASS_LOCAL_HOLD_RELEASE",
+      "evidence": "Scope line, equations/code map, <=65word cell and exact local preview verified; hosted URL verification pending release."
+    },
+    "F2": {
+      "status": "PASS_LOCAL_HOLD_RELEASE",
+      "evidence": "Exact251-path prospective RER diff and restricted future path/blob proposal bound; conditional maintainer MODELS patch separately audited. Public release links remain pending."
+    },
+    "F3": {
+      "status": "COMPLETED_LOCAL_AUDIT_HOLD_RELEASE",
+      "evidence": "Every applicable item has a signed disposition. Local work is finished; actual public/release qualifications prevent SUBMITTABLE."
+    },
+    "F4": {
+      "status": "EXCLUDED_BY_OWNER",
+      "evidence": "No PR or push; no implicit authorization for public task, pin move or posting."
+    }
+  },
+  "G_dispositions": {
+    "G0": "PASS",
+    "G1": "HOLD_PUBLIC_TIMING",
+    "G2": "PASS_HISTORICAL_EXECUTION",
+    "G3": "PASS",
+    "G4": "PASS_LOCAL",
+    "G5": "PASS_LOCAL_HOLD_HOSTED_VIEW",
+    "G6": "COMPLETED_SCIENTIFIC_PASS",
+    "G7": "PASS_SAME_CANDIDATE_LOCAL_HOLD_PUBLIC_PIN",
+    "G8": "PASS_LITERAL_PRIMARY",
+    "G9": "NOT_FILED"
+  },
+  "A6_each_choice": [
+    {
+      "piece": "Six-level law, Q=0, pi/5, two sectors",
+      "status": "PASS",
+      "reason": "Registered source predates this experiment; no target mass, probability or photon count fitted."
+    },
+    {
+      "piece": "Sharp AB and retained postcomparison registers",
+      "status": "PASS",
+      "reason": "Mandatory comparison plus L\u00fcders delivery already fixes the map; following its output adds no pair-conversion operation. Ordinary delivered stock is another cohort."
+    },
+    {
+      "piece": "Uniform source/reference enrollment",
+      "status": "PASS",
+      "reason": "All36\u00d736 classes, both cold heterogeneous orientations and complements retained; no successful input state selected into enrollment."
+    },
+    {
+      "piece": "Clock rays and fractional exposure",
+      "status": "PASS",
+      "reason": "Prior registered native service and full-M3 process/hand records identify actual source flow. No listener, full-M6 or arbitrary logU assumed."
+    },
+    {
+      "piece": "One-hot dispatch",
+      "status": "PASS",
+      "reason": "Measurement channel with both bands/locations/modes and all0/2-hot complements; no fitted energy value or rest-mass claim."
+    },
+    {
+      "piece": "Generic signed wire and20-retry bound",
+      "status": "PASS",
+      "reason": "Earlier whole-unknown-register task fixes transfer independently of annihilation; unknown/entangled payload and failures checked."
+    },
+    {
+      "piece": "First adjacent owner, same local port",
+      "status": "PASS",
+      "reason": "Geometric reader matching; generic whole-register transfer already preserves every observable. It does not create source neutralization or install a fitted gap."
+    },
+    {
+      "piece": "Theta0 control",
+      "status": "PASS",
+      "reason": "Adversarial control only; no emergence credit assigned to its chosen setting."
+    },
+    {
+      "piece": "20/80/320-owner domain",
+      "status": "PASS",
+      "reason": "Earlier carrier/compiler domain, all tested; no winning geometry selected."
+    }
+  ],
+  "strongest_partial_case_and_response": "The strongest partial-credit case is particle/hole heat rearrangement under an inserted conversion apparatus, with a chosen meter called energy. The same-source registered continuous full-M3 flow, actual material hand and finite Stone implication identify its noncentral generator; host/sector inventories cancel centers. The matched unknown-register intertwiner transfers that same flow and restores helpers. Mandatory sharp SWAP/L\u00fcders source ancestry defeats the inserted-annihilation-coupling objection. The literal primary permits unidentified radiation; it does not require Maxwell photons, universal CPT, e\u00b1 masses or positronium follow-up. The M5\u2705 conduit/unidentified-radiation precedent accepts charge disappearance and a closed energy ledger; imposing those extra clauses only here would be inconsistent. Neutral-hot and charged-ground controls separate charge from energy rather than making either a decoder tautology.",
+  "findings": [
+    {
+      "id": "R1",
+      "issue": "Incomplete control-bank/model census could pass the draft reader",
+      "status": "Verified resolved",
+      "verified_resolution": "Exact process/phase/lab/model keysets, nulltheta and native phase laws enforced; reviewer missingpanel and wrongnull mutations reject."
+    },
+    {
+      "id": "R2",
+      "issue": "Wire archive wording overstated individual internal tapes",
+      "status": "Verified resolved",
+      "verified_resolution": "Checklist/DESIGN/CONTROLS distinguish exact signed law, coarse original-start fates and sampled retry examples; no source bytes changed."
+    },
+    {
+      "id": "R3",
+      "issue": "Future driver accepted dirty checkout with matching HEAD",
+      "status": "Verified resolved",
+      "verified_resolution": "Clean-worktree, closure/import and external-output guards added; synthetic dirty-checkout guard rejects before output."
+    },
+    {
+      "id": "R4",
+      "issue": "Working E5 success did not establish prospective publication metadata/harness",
+      "status": "Verified resolved",
+      "verified_resolution": "Minimal08/09 evaluation overlay plus byte-verifying test harness included; prospective clean tree all4checks/85tests pass."
+    },
+    {
+      "id": "R5",
+      "issue": "Conditional MODELS patch and proposed file differed at final newline",
+      "status": "Verified resolved",
+      "verified_resolution": "Exact official Gitblob materialized; patch applies to exact proposed bytes, official formatting check passes."
+    }
+  ],
+  "unresolved_scientific_findings": [],
+  "unresolved_authorized_local_findings": [],
+  "release_gate_dispositions": [
+    {
+      "id": "G1/D3",
+      "status": "HOLD_RELEASE",
+      "reason": "Historical work is honestly labelled; pushed pre-run terms, upstream task registration and any claimed confirmatory execution have not occurred. Guarded future execution terms are prepared."
+    },
+    {
+      "id": "G7/D2/E2/F2",
+      "status": "HOLD_RELEASE",
+      "reason": "The current public pin is Interval Echo; exact Mamenas-Visser sourceA and this local publication proposal have not been anonymously retrieved or adopted. Pin transition is explicit, with no old-law marks inherited."
+    },
+    {
+      "id": "F1/G5",
+      "status": "HOLD_RELEASE",
+      "reason": "Exact local HTML, archive/sampler scope and desktop/mobile tests are verified. A hosted anonymous public simulator URL has not been deployed or verified."
+    },
+    {
+      "id": "F4/G9",
+      "status": "EXCLUDED_BY_OWNER",
+      "reason": "Owner instruction is no PR or push. No public release, pin move, upstream task, PR or maintainer award is authorized or asserted."
+    }
+  ],
+  "clean_exact_tree_checks": {
+    "evaluate": 0,
+    "private_links": 0,
+    "docs_policy": 0,
+    "pytest": {
+      "exit": 0,
+      "passed": 85
+    },
+    "broader_working_pytest_passed_separately": 578
+  },
+  "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "upstream_actions": [],
+  "review_markdown_sha256": "24092f8bf632482cc4fbb8167cc442a226adb3b4eb17f91c1c14c3ebf31d361d"
+}

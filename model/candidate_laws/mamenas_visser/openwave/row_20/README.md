@@ -1,6 +1,6 @@
 # Does an electric source change a distant clock?
 
-Two independently observed electrode-arrival frequencies now predict the split between equal-range ports 25 and 50 using the original source and fixed gain. [Boundary arrival and work comparison](boundary_arrival/README.md)
+On the 320-cell federation an independent first-arrival forecast covers all 22 held test-body work readings with the original calibrated source. A spherical logarithm covers fourteen. Inverse-distance forecasts from the surveyed chord or the relay clock cover two each. The independently ranged relays and the work receivers occupy a screen. [Larger-board results](boundary_arrival/README.md#one-source-and-reference-on-the-320-cell-board)
 
 A single mechanically calibrated source on the intact federation gave different work at two receivers with identical measured source and reference ranges. [Three radar directions and held test-body work](single_source_axes/README.md)
 

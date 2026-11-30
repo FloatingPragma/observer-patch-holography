@@ -1,0 +1,42 @@
+{
+  "source_parent": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "isolated_checkout": true,
+  "working_user_tree_used": false,
+  "evaluation_overlay": {
+    "changed_paths": [
+      "model/candidate_laws/mamenas_visser/EVALUATION.json",
+      "model/evaluation/EVIDENCE.md",
+      "model/evaluation/openwave_criteria.json"
+    ],
+    "changed_criterion": "OW-08",
+    "other_30_criterion_records_equal": true,
+    "other_candidate_results_in_OW08_equal": true,
+    "comparison": "Parsed baseline source90ac versus actual prepared JSON; all 30 other rows and every other candidate result on OW08 equal."
+  },
+  "checks": [
+    {
+      "command": "python -B -m model evaluate --check",
+      "exit_code": 0,
+      "stdout": "evaluation files are current\n",
+      "stderr": ""
+    },
+    {
+      "command": "python tools/check_private_links.py",
+      "exit_code": 0,
+      "stdout": "private links: 0 file(s)\n",
+      "stderr": ""
+    },
+    {
+      "command": "python tools/check_docs_policy.py",
+      "exit_code": 0,
+      "stdout": "docs policy OK: 19 files, 0 known violation(s) exempted\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave",
+      "exit_code": 0,
+      "stdout": "................................................                         [100%]\n48 passed in 2.88s\n",
+      "stderr": ""
+    }
+  ]
+}

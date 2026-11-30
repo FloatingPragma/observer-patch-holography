@@ -1,0 +1,27 @@
+{
+  "title": "M10.3: Re-pin OPH to Interval Echo and assess particle stability",
+  "pull_request": "https://github.com/openwave-labs/openwave/pull/745",
+  "opened_at_utc": "2026-11-21T08:47:38Z",
+  "merged_at_utc": "2026-11-21T13:11:10Z",
+  "platform_diff_base": "26fbb5fdd07049625d6bb7930af2f6bf545fb6fc",
+  "platform_head": "18eb40899cb7ebe681f66860fad88cc8b4ad5eaa",
+  "platform_merge_commit": "bb697927ff37446130d4c6e8c68126b6a3eac00d",
+  "author_source_commit": "4fe10f9ac3e81423155fb3ac7baaf0fdb4c0b11c",
+  "author_evidence_path": "openwave/interval_echo/row_04",
+  "platform_files": [
+    "openwave/xperiments/m10_oph/__M10_model_briefing.md",
+    "openwave/xperiments/m10_oph/research/data/m10_3_reproduction.json",
+    "openwave/xperiments/m10_oph/research/findings/m10_3_method_note.md",
+    "openwave/xperiments/m10_oph/research/m10_roadmap.md",
+    "openwave/xperiments/m10_oph/research/m10_theory_canonical.md",
+    "openwave/xperiments/m10_oph/research/scripts/m10_3/check_inputs.py",
+    "openwave/xperiments/m10_oph/research/scripts/m10_3/row_04_check.py",
+    "openwave/xperiments/m10_oph/research/scripts/m10_3/row_04_window.py",
+    "openwave/xperiments/m10_oph/research/tasks/m10_3_task_details.md"
+  ],
+  "platform_commits": [
+    "484a96fd08f9e940a8239918341b88c0e324db56",
+    "390a58fc6f136e244fd6e24b83c82432763599f3",
+    "18eb40899cb7ebe681f66860fad88cc8b4ad5eaa"
+  ]
+}

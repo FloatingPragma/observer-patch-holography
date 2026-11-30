@@ -1,6 +1,6 @@
 # A rising, screened work of separating two colour pins
 
-**On the registered 20-cell cycle, holding two co-polarized colour pins costs 0.242843 exchange units at one bond and 0.337713 at ten bonds. Every increase is strictly positive.** Two simulated stations independently resolved the first six increases by counting sharp comparison signs. The smallest remaining increase, from nine to ten bonds, is 0.0000219430 units. A finite spectral bound establishes its sign from the same calibrated meter on the same material. The row retains **Partial** credit. [Counts](records.json) · [Exact ground-energy proof](PROOF.md) · [Current signed interaction review](../../../../../../openwave/mamenas_visser/row_22_interaction_review/README.md)
+**On the registered 20-cell cycle, holding two co-polarized colour pins costs 0.242843 exchange units at one bond and 0.337713 at ten bonds. Every increase is strictly positive.** Two simulated stations independently resolved the first six increases by counting sharp comparison signs. The smallest remaining increase, from nine to ten bonds, is 0.0000219430 units. A finite spectral bound establishes its sign from the same calibrated meter on the same material. The row retains **Partial** credit. [Counts](records.json) · [Exact ground-energy proof](PROOF.md) · [Current signed interaction review](../../review_packets/row_22_interaction_review/README.md)
 
 ## Two sources in a polarized medium
 
@@ -29,7 +29,7 @@ An independent address-tag pulse ranged the same physical hosts on the complete 
 
 The exchange phase and sign fix the local unit. The sum, routed bonds, polarized supports, pinned sources and preparation of the explicit trial are laboratory provisions. The static comparison measures the difference between relaxed energy minima. A physical end-to-end extraction of this difference into a battery would also require an implementation of reversible pin movement. There is no end-to-end battery measurement in these cohorts. If a physical implementation changes each of the 40 calibrated operators by at most η in operator norm, each minimum changes by at most 40η and a separation step by at most 80η. The smallest certified step applies to the exact finite apparatus. [Finite static work hypotheses](../../../../../../Lean/Screen/EndpointGroundWork.lean)
 
-For full OW-22 credit a candidate-selected pair of unscreenable colour charges must produce sustained linear relaxed work against an independent spatial rod with a calibrated tension near 1 GeV/fm. This result establishes a growing attraction over a specified material cycle whose force is screened and whose physical energy and length conversion remains open. [OpenWave criterion and existing assessment](../../../../../../openwave/mamenas_visser/row_22_interaction_review/CELL.md)
+For full OW-22 credit a candidate-selected pair of unscreenable colour charges must produce sustained linear relaxed work against an independent spatial rod with a calibrated tension near 1 GeV/fm. This result establishes a growing attraction over a specified material cycle whose force is screened and whose physical energy and length conversion remains open. [OpenWave criterion and existing assessment](../../review_packets/row_22_interaction_review/CELL.md)
 
 ## Replay
 

@@ -1,93 +1,375 @@
-"""Render the law-specific planning map and its linked assessment register."""
+"""Render the atlas's research routes and their evidence."""
+
 import json
+from collections import Counter
 from html import escape
 from pathlib import Path
+from textwrap import wrap
 
-# Each branch can proceed independently once its own source is identified.
-BRANCHES = [
-    ("Charged matter", "Compare charge relaxation across receivers", "Tie the residual to native material energy", "measurements/electron_inertia", (1, 2, 3, 4, 5, 6, 7, 11)),
-    ("Pair and decay products", "Use the audited pair and ejectum records", "Identify species and count products on each event", "measurements/decay_products", (8, 9, 10, 24, 25)),
-    ("Colour and nuclei", "Compare fusion signs on transported stocks", "Test which charges ordinary material can produce", "hypotheses/shared_frames", (12, 13, 14, 15, 16, 17, 18, 22)),
-    ("Fields and motion", "Compare first arrivals and mechanical work", "Test field and dispersion laws on that construction", "forces", (20, 21, 23, 29, 30, 31)),
-    ("Gravity and geometry", "Compare two conserved work deposits", "Test stress on a cell with measured stationarity", "masses/gravity", (19, 26, 27, 28)),
-]
+from .checklists import SHOWY_ORDER, SHOWY_OUTCOMES, SMART_FOLLOWUPS, SMART_OUTCOMES
+from .roadmaps import BRANCHES, SHOWY_DEMONSTRATED, SHOWY_RECORDED, SHOWY_STAGES, SMART_COMPLETED, SMART_JOINS, Task
 
 
-EXPERIMENT_LINKS = {
-    "Charged matter": "sources/ordinary_dispersion",
-    "Colour and nuclei": "sources/transported_fusion",
-    "Gravity and geometry": "sources/conditioned_transport",
-    "Fields and motion": "sources/boundary_arrival",
+ROUTES = {
+    "smart": ("Smart", "Close the OpenWave rows"),
+    "showy": ("Showy", "Measure the particle spectrum"),
 }
+STATIC_PAGES = {"smart": "index.html", "showy": "showy.html"}
+
+STATUSES = ("demonstrated", "partial", "open")
 
 
-def read_priorities():
-    return json.loads(Path(__file__).with_name("priorities.json").read_text())
+def read_assessments(openwave: Path):
+    return json.loads((openwave / "assessments.json").read_text())
 
 
-def ordered_branches(priorities):
-    ranked = []
-    for index, branch in enumerate(BRANCHES):
-        for rank, priority in enumerate(priorities, 1):
-            if priority["row"] in branch[4]:
-                ranked.append((index, branch, rank, priority))
-                break
-        else:
-            ranked.append((index, branch, None, None))
-    return sorted(ranked, key=lambda item: item[2] or len(priorities) + 1)
+def read_row_titles(openwave: Path):
+    criteria = openwave.parents[2] / "evaluation" / "openwave_criteria.json"
+    group = next(group for group in json.loads(criteria.read_text())["groups"] if group["id"] == "openwave")
+    return {row["id"]: row["title"] for row in group["criteria"]}
 
 
-def diagram():
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 440" role="img" aria-labelledby="title desc"><title id="title">Research planning dependencies</title><desc id="desc">Specify the preparation and readout for each row. Five independent branches link atlas measurements to proposed next comparisons and row assessments.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10" fill="#49756a"/></marker></defs><rect width="1060" height="440" fill="#f6f5ef"/>']
-    def node(x, y, width, title, subtitle, href):
-        parts.append(f'<a href="{href}" target="_top"><rect x="{x}" y="{y}" width="{width}" height="53" rx="7" fill="#fff" stroke="#92aaa2"/><text x="{x+12}" y="{y+21}" font-weight="bold">{escape(title)}</text><text x="{x+12}" y="{y+41}" font-size="13">{escape(subtitle)}</text></a>')
-    parts.append('<g font-family="system-ui,sans-serif" font-size="15" fill="#173d34">')
-    node(10, 189, 168, "Specify the source", "Preparation and readout", "planning#source")
-    for position, (i, (title, first, next_test, bench, rows), rank, priority) in enumerate(ordered_branches(read_priorities())):
-        y = 20 + position * 84
-        for path in (f'M178 216 H200 V{y+26} H223', f'M590 {y+26} H632'):
-            parts.append(f'<path d="{path}" fill="none" stroke="#49756a" stroke-width="2" marker-end="url(#arrow)"/>')
-        node(225, y, 365, title, first, EXPERIMENT_LINKS.get(title, "./#" + bench))
-        if priority:
-            node(635, y, 414, f'{rank}. OW-{priority["row"]:02}', priority["task"], f'planning#priority-{priority["row"]}')
-        else:
-            node(635, y, 414, "Other work · " + title, next_test, f"planning#branch-{i}")
-    return ''.join(parts) + '</g></svg>'
+def count_parts(counts):
+    return [(status, f"{counts[status]} {status}") for status in STATUSES if counts[status]]
 
 
-def page(openwave: Path):
-    priorities = read_priorities()
-    grades = json.loads((openwave / 'assessments.json').read_text())
-    parts = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research plan · Observer atlas</title><link rel="stylesheet" href="atlas.css"><main class="wrap"><p><a href="./#particles/map">← Observer atlas</a></p><h1>Research plan</h1><p>Mamenas–Visser · Atlas measurements and OpenWave rows</p><p>Start with the exact preparation and the records both observers agree on. Follow each arrow from prerequisite to proposed next task. Branches can proceed in parallel. Select a measurement to open its bench, or a row group to inspect its evidence.</p><p>OW-08 and OW-09 have passed their local scientific audits on their declared constructions. Public filing remains on hold. <a href="sources/ow08_status">OW-08 decision</a> · <a href="sources/ow09_status">OW-09 decision</a>.</p><div style="overflow:auto"><object style="display:block;width:100%;min-width:900px" type="image/svg+xml" data="planning.svg" aria-label="Planning dependency graph"></object></div><p><a href="planning.svg">Open standalone SVG</a></p>']
-    priorities_html = ['<section id="priorities"><h2>Current research priorities</h2><p>Assign the next available worker in this order. Independent branches can run in parallel. <a href="sources/theorem_review">Read the cross-row theorem review</a>.</p><ol>']
-    for priority in priorities:
-        row = priority["row"]
-        priorities_html.append(f'<li id="priority-{row}"><strong>OW-{row:02} · {escape(priority["task"])}</strong><p>{escape(priority["decision"])} <a href="{escape(priority["evidence"], quote=True)}">Evidence behind this priority</a>.</p></li>')
-    priorities_html.append('</ol></section>')
-    parts[0] = parts[0].replace('<div style="overflow:auto">', ''.join(priorities_html) + '<div style="overflow:auto">')
-    parts.append("""<section id="experiments"><h2>What the four experiments settled</h2>
-        <p>Each station provides its own clock and compares records on the specified source and instrument.</p>
-        <p><strong>OW-20.</strong> Source 0 received about 56.6% of first arrivals from port 25 and 65.0% from port 50. The original near-port gain and the boundary readings predicted the fresh work difference of 0.115 at both stations. <a href="sources/boundary_arrival">Predictions and held measurements</a>.</p>
-        <p><strong>OW-22.</strong> After the original link recorded an odd write, the receiver could distinguish an arriving endpoint from a vacancy using two endpoint standards. Tracial standards erased that distinction. <a href="sources/transported_fusion">Joint write, transfer and fusion records</a>.</p>
-        <p><strong>OW-26.</strong> Donor losses matched store gains on each retained event. The fixed-volume intervention changed the product of the deposits at the two stores while the summed mean stayed within counting uncertainty. <a href="sources/conditioned_transport">Donor and receiver work records</a>.</p>
-        <p><strong>OW-02.</strong> Direct sector and independent SWAP receivers agreed on three spatial relaxation rates on the 18 donors. A terminal phase reader resolved opposite-winding controls and found no rotating phase on the localized releases. <a href="sources/ordinary_dispersion">Local releases and controls</a>.</p>
-        </section>""")
-    parts.append("""<section id="source"><h2>What produced the readings?</h2>
-        <p>For each row, identify the particular preparation or event that produced the records used in its proof.</p>
-        <ol><li>Write the observable claim and the exact measurable premise of the finite theorem.</li>
-        <li>Specify how to reproduce the preparation, apply the intervention and recognize the relevant trials.</li>
-        <li>Specify what each station records, how its instrument is calibrated and how the two records are matched.</li>
-        <li>Compare the existing records and controls with the premise on that construction. If a comparison is missing, run that test.</li>
-        <li>Record the uncertainty, cite the measurement with the theorem and credit the consequence once every premise holds.</li></ol>
-        <p>For OW-08, both the disappearance of the opposite defects and the energy at the matched exterior receiver refer to the same prepared pair events. That comparison is already documented. <a href="sources/ow08_full_packet">OW-08 packet</a></p></section>""")
-    for i, (title, first, next_test, bench, rows), _, priority in ordered_branches(priorities):
-        if priority:
-            next_test = escape(priority["task"])
-        evidence = EXPERIMENT_LINKS.get(title, "./#" + bench)
-        parts.append(f'<section id="branch-{i}"><h2>{title}</h2><p><a href="{evidence}">{first}</a> → {next_test}. <a href="./#{bench}">Open atlas bench</a>.</p>')
-        for number in rows:
-            key = f'OW-{number:02}'
+def branch_counts(branch, grades):
+    return Counter(grades[f"OW-{row:02}"]["status"] for row in branch.rows)
+
+
+def task_status(task, grades):
+    return grades[f"OW-{task.row:02}"]["status"] if task.row is not None else task.status
+
+
+def roadmap(route, grades):
+    if route == "showy":
+        return SHOWY_STAGES, {}
+
+    priorities = json.loads(Path(__file__).with_name("priorities.json").read_text())
+    first = [
+        Task(f'priority-{item["row"]}', item["graph_title"], "/" + item["evidence"],
+             heading=item["task"], row=item["row"], effort=item["effort"],
+             outcome=item["decision"], observed=item.get("observed", ""),
+             observed_source=item.get("observed_source", ""))
+        for item in priorities
+    ]
+    milestones = tuple(
+        Task(f"branch-{index}", branch.title, f"#branch-{index}", branch.after)
+        for index, branch in enumerate(BRANCHES)
+    )
+    reach = {
+        task.key: {number for number in branch.rows if grades[f"OW-{number:02}"]["status"] != "demonstrated"}
+        for task, branch in zip(milestones, BRANCHES)
+    }
+    for task in (*milestones, *SMART_JOINS):
+        for prerequisite in task.after:
+            reach.setdefault(prerequisite, set()).update(reach[task.key])
+
+    first.sort(key=lambda task: -len(reach[task.key]) / task.effort)
+    first_rank = {task.key: index for index, task in enumerate(first)}
+    joins = sorted(SMART_JOINS, key=lambda task: first_rank[task.after[0]])
+    join_rank = {task.key: index for index, task in enumerate(joins)}
+    milestones = sorted(milestones, key=lambda task: join_rank[task.after[0]])
+    return (first, joins, milestones), reach
+
+
+def diagram(route, grades, *, inline=False):
+    stages, reach = roadmap(route, grades)
+    label, title = ROUTES[route]
+    lane_height = 102
+    lanes = max(map(len, stages))
+    height = 56 + lane_height * lanes
+    middle = 98 + (lanes - 1) * lane_height / 2
+    centers = (77, *(278 + 268 * i for i in range(len(stages))), 274 + 268 * len(stages))
+    graph_width = centers[-1] + 82
+    start = Task("source" if route == "smart" else "baseline", "Evidence in hand", "")
+    goal = Task("goal", "All 31 rows closed" if route == "smart" else "Full particle spectrum", "")
+    positions = {start.key: (centers[0], middle, 126, 72), goal.key: (centers[-1], middle, 142, 84)}
+    captions = {start.key: "", goal.key: ""}
+    counts = Counter(row["status"] for row in grades.values())
+    demonstrated = counts["demonstrated"] if route == "smart" else len(SHOWY_DEMONSTRATED)
+    statuses = {
+        start.key: [("demonstrated", f"{demonstrated} demonstrated")] if demonstrated else [],
+        goal.key: [("open", "Open")] if route == "showy" or counts["open"] or counts["partial"] else [],
+    }
+    branches = {f"branch-{index}": branch for index, branch in enumerate(BRANCHES)}
+    featured = {goal.key}
+    maximum = max((len(rows) for rows in reach.values()), default=1) or 1
+
+    for col, stage in enumerate(stages, 1):
+        for row, task in enumerate(stage):
+            if route == "smart":
+                count = len(reach[task.key])
+                scale = count / maximum
+                caption = f'{count} outstanding {"row" if count == 1 else "rows"}'
+                if col == 1:
+                    caption = f"{row + 1} · {caption}"
+            else:
+                is_lepton = task.key in {"lepton-tags", "mass-reader", "charged-species", "native-four-momentum",
+                                         "lepton-shells", "lepton-masses"}
+                scale = 1 if is_lepton else 0.28
+                caption = "All target masses held out" if task.key == "lepton-masses" else ""
+                if col == 3 and row > 0:
+                    row += 1  # The recoil meter joins the top lane.
+            if task.completed:
+                statuses[task.key] = [("demonstrated", "Run recorded")]
+            elif task.key in branches:
+                statuses[task.key] = count_parts(branch_counts(branches[task.key], grades))
+            else:
+                status = task_status(task, grades)
+                label_prefix = f"OW-{task.row:02} " if task.row is not None else ""
+                statuses[task.key] = [(status, label_prefix + status.title())]
+            if scale == 1:
+                featured.add(task.key)
+            positions[task.key] = (centers[col], 98 + row * lane_height,
+                                   round(184 + 42 * scale), round(76 + 14 * scale))
+            captions[task.key] = caption
+
+    edges = [(start.key, task.key) for task in stages[0]]
+    checklist_only = {task.key: task.after for task in SHOWY_RECORDED if task.key not in positions}
+
+    def visible_prerequisites(keys):
+        for key in keys:
+            if key in checklist_only:
+                yield from visible_prerequisites(checklist_only[key])
+            else:
+                yield key
+
+    for stage in stages[1:]:
+        for task in stage:
+            edges.extend((parent, task.key) for parent in dict.fromkeys(visible_prerequisites(task.after)))
+    parents = {parent for parent, _ in edges}
+    edges.extend((task.key, goal.key) for stage in stages for task in stage if task.key not in parents)
+
+    parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" class="plan-graph" width="{graph_width}" height="{height}" viewBox="0 0 {graph_width} {height}" role="group" aria-labelledby="dag-title dag-desc">
+<title id="dag-title">{label} dependency graph</title>
+<desc id="dag-desc">{title}. Arrows connect measured premises to the experiments that use them.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#668c81"/></marker>
+  <marker id="lead" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#00796b"/></marker>
+</defs>
+<style>
+  .plan-graph .node rect {{ fill: #fff; stroke: #8caaa1; stroke-width: 1.2; }}
+  .plan-graph .featured rect {{ fill: #e8f4ee; stroke: #006d60; stroke-width: 1.6; }}
+  .plan-graph .goal rect {{ fill: #064f49; stroke: #064f49; }}
+  .plan-graph text {{ fill: #163b35; }}
+  .plan-graph .goal text {{ fill: #fff; }}
+  .plan-graph .label {{ font-size: 14px; font-weight: 650; }}
+  .plan-graph .caption {{ font-size: 12px; opacity: .87; }}
+  .plan-graph .status {{ font-size: 11px; font-weight: 650; }}
+  .plan-graph .status-demonstrated {{ fill: #00604d; }}
+  .plan-graph .status-partial {{ fill: #80521b; }}
+  .plan-graph .status-open {{ fill: #4b626b; }}
+  .plan-graph .goal .status tspan {{ fill: #dcf0e9; }}
+  .plan-graph .heading {{ font-size: 12px; font-weight: 650; letter-spacing: 1px; }}
+  .plan-graph .node:hover rect, .plan-graph .node:focus rect {{ stroke: #147688; stroke-width: 3; }}
+</style>
+<rect width="{graph_width}" height="{height}" rx="12" fill="#f1f7f5"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle">''']
+    headings = ("Starting point", "Next comparisons", "Join the records", "Milestones", "Finish")
+    if route == "showy":
+        headings = ("Starting point", "First experiments", "Next premises", "Shells and spectra", "Lepton masses", "Finish")
+    for x, heading in zip(centers, headings, strict=True):
+        parts.append(f'<text x="{x}" y="36" class="heading">{heading.upper()}</text>')
+
+    for parent, child in edges:
+        x1, y1, w1, _ = positions[parent]
+        x2, y2, w2, _ = positions[child]
+        begin, end = x1 + w1 / 2, x2 - w2 / 2 - 4
+        bend = (begin + end) / 2
+        lead = route == "showy" and child in featured and (parent in featured or parent == start.key)
+        color, arrow, width = ("#00796b", "lead", 2.6) if lead else ("#668c81", "arrow", 1.45)
+        parts.append(f'<path d="M{begin} {y1} C{bend} {y1} {bend} {y2} {end} {y2}" fill="none" stroke="{color}" stroke-width="{width}" marker-end="url(#{arrow})"/>')
+
+    for task in (start, *(task for stage in stages for task in stage), goal):
+        x, y, width, tall = positions[task.key]
+        caption = captions[task.key]
+        progress = statuses[task.key]
+        lines = wrap(task.title, width=max(12, int((width - 20) / 7.3)), break_long_words=False, break_on_hyphens=False)
+        label_height = 18 * (len(lines) - 1)
+        top = y - (label_height + 16 * (bool(caption) + bool(progress))) / 2 + 5
+        cls = "goal" if task == goal else "featured" if task.key in featured else ""
+        aria = escape(". ".join(filter(None, (task.title, caption, ", ".join(text for _, text in progress)))), quote=True)
+        href = f'#{task.key}' if inline else f'/planning/{route}#{task.key}'
+        target = "" if inline else ' target="_top"'
+        parts.append(f'<a class="node {cls}" href="{href}"{target} aria-label="{aria}"><rect x="{x-width/2}" y="{y-tall/2}" width="{width}" height="{tall}" rx="8"/>')
+        for index, line in enumerate(lines):
+            parts.append(f'<text class="label" x="{x}" y="{top+index*18}">{escape(line)}</text>')
+        if caption:
+            parts.append(f'<text class="caption" x="{x}" y="{top+label_height+16}">{escape(caption)}</text>')
+        if progress:
+            spans = " · ".join(f'<tspan class="status-{status}">{escape(text)}</tspan>' for status, text in progress)
+            parts.append(f'<text class="status" x="{x}" y="{top+label_height+16*(1+bool(caption))}">{spans}</text>')
+        parts.append("</a>")
+    return "".join(parts) + "</g></svg>"
+
+
+def page(route, grades, titles, *, static=False):
+    stages, reach = roadmap(route, grades)
+    label, title = ROUTES[route]
+    if static:
+        dist = Path(__file__).with_name("dist")
+        stylesheet = f'<style>{(dist / "planning.css").read_text(encoding="utf-8")}</style>'
+        script = f'<script>{(dist / "planning.js").read_text(encoding="utf-8")}</script>'
+    else:
+        stylesheet = '<link rel="stylesheet" href="/planning.css">'
+        script = '<script src="/planning.js"></script>'
+    nav = []
+    for key, (name, _) in ROUTES.items():
+        href = STATIC_PAGES[key] if static else f"/planning/{key}"
+        current = ' aria-current="page"' if key == route else ""
+        nav.append(f'<a href="{href}"{current}>{name}</a>')
+    atlas_link = "" if static else '<a href="/#particles/map">Atlas</a>'
+
+    if route == "smart":
+        counts = Counter(row["status"] for row in grades.values())
+        summary = f'<p id="source" class="plan-summary">Local grades {badges(count_parts(counts))}</p>'
+        issues_link = '<a href="#completed">Completed</a><a href="#issues">Issues</a>'
+        issues = issue_register(stages[-1], grades, titles, static=static)
+    else:
+        results = " · ".join(
+            escape(name) if static else f'<a href="{href}">{escape(name)}</a>'
+            for name, href in SHOWY_DEMONSTRATED
+        )
+        summary = f'<p id="baseline" class="plan-summary">{badges([("demonstrated", "Demonstrated")])} {results}</p>'
+        issues_link = ""
+        issues = ""
+
+    graph = diagram(route, grades, inline=True)
+    tasks = {task.key: task for stage in stages for task in stage}
+    checks = checklist(route, *stages[:2], tasks, grades, reach, static=static)
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{label} · Mamenas–Visser experiments</title>
+{stylesheet}</head>
+<body><main>
+<header>
+  <strong>Mamenas–Visser</strong>
+  <nav aria-label="Routes">{"".join(nav)}</nav>
+</header>
+<div class="plan-title">
+  <h1 id="goal">{title}</h1>
+  <nav aria-label="Page">{issues_link}<a href="#checklist">Checklist</a>{atlas_link}</nav>
+</div>
+{summary}
+<div class="plan-scroll" tabindex="0" aria-label="Scrollable dependency graph">{graph}</div>
+{checks}
+{issues}
+</main>{script}</body></html>'''
+
+
+def badges(parts):
+    return " ".join(f'<span class="plan-grade plan-grade-{status}">{escape(label)}</span>' for status, label in parts)
+
+
+def rank_followups(first, joins, grades, reach):
+    pending = [*joins, *SMART_FOLLOWUPS]
+    ready = {task.key for task in first}
+    scores = {task.key: len(reach[task.key]) / task.effort for task in joins}
+    scores.update({
+        task.key: sum(grades[f"OW-{row:02}"]["status"] != "demonstrated" for row in task.rows) / task.effort
+        for task in SMART_FOLLOWUPS
+    })
+    ordered = []
+    while pending:
+        task = max((task for task in pending if ready.issuperset(task.after)), key=lambda task: scores[task.key])
+        pending.remove(task)
+        ready.add(task.key)
+        ordered.append(task)
+    return ordered
+
+
+def checklist(route, first, joins, tasks, grades, reach, *, static):
+    if route == "smart":
+        groups = (
+            ("Next comparisons · parallel", first),
+            ("Then · take the next unblocked experiment", rank_followups(first, joins, grades, reach)),
+            ("Completed comparisons", SMART_COMPLETED),
+        )
+        outcomes = SMART_OUTCOMES
+        guidance = "Ranked by outstanding rows per estimated setup effort. Completed comparisons have a strikethrough. Row grades track the full criteria."
+    else:
+        ordered = [tasks[key] for key in SHOWY_ORDER]
+        groups = (
+            ("Completed Showy experiments", SHOWY_RECORDED),
+            ("Lepton masses · next comparisons", ordered[:4]),
+            ("Other families · start in parallel", ordered[4:7]),
+            ("Complete the spectrum", ordered[7:]),
+        )
+        outcomes = SHOWY_OUTCOMES
+        guidance = "Completed runs have a strikethrough. Keep all three target lepton masses out of fitting."
+
+    ordered_items = [item for _, group in groups for item in group]
+    numbers = {item.key: number for number, item in enumerate(ordered_items, 1)}
+    parts = [f'''<section id="checklist" aria-labelledby="checklist-title" data-route="{route}">
+<div class="plan-section-heading"><h2 id="checklist-title">Experiment checklist</h2><output aria-live="polite" hidden></output></div>
+<p class="plan-note">{guidance} Checks save in this browser.</p>''']
+    for index, (heading, items) in enumerate(groups):
+        anchor = ' id="priorities"' if index == 0 else ""
+        if route == "smart" and items is SMART_COMPLETED:
+            anchor = ' id="completed"'
+        parts.append(f'<h3{anchor}>{escape(heading)}</h3><ol class="plan-checklist" start="{numbers[items[0].key]}">')
+        for item in items:
+            scope = ""
+            refs = []
+            completed = isinstance(item, Task) and item.completed
+            if isinstance(item, Task):
+                title = item.heading or item.title
+                outcome = item.outcome or outcomes[item.key]
+                grade = task_status(item, grades)
+                grade_label = f"OW-{item.row:02} {grade.title()}" if item.row is not None else grade.title()
+                labels = [(grade, grade_label)]
+                if completed and item.row is None:
+                    labels = [("demonstrated", "Run recorded")]
+                if item.row is not None:
+                    refs.append(f'<a href="#assessment-ow-{item.row:02}">Row status</a>')
+                if item.observed:
+                    source = (f' <a href="{escape(item.observed_source, quote=True)}">Record</a>'
+                              if item.observed_source and not static else "")
+                    summary = "Previous result" if item.row is not None else "Scope"
+                    scope = f'<details><summary>{summary}</summary><p>{escape(item.observed)}{source}</p></details>'
+            else:
+                title = item.title
+                outcome = item.outcome
+                labels = count_parts(Counter(grades[f"OW-{row:02}"]["status"] for row in item.rows))
+            if item.after:
+                links = ", ".join(f'<a href="#{key}" aria-label="Experiment {numbers[key]}">{numbers[key]}</a>'
+                                  for key in item.after)
+                refs.append(f"After {links}")
+            href = item.evidence
+            if static and href.startswith("/planning/showy#"):
+                href = STATIC_PAGES["showy"] + "#" + href.split("#", 1)[1]
+            if not static or not href.startswith("/"):
+                refs.append(f'<a href="{escape(href, quote=True)}">Evidence</a>')
+            references = f'<p class="plan-note">{" · ".join(refs)}</p>' if refs else ""
+            attributes = " checked disabled" if completed else ""
+            label = f"<s>{escape(title)}</s>" if completed else escape(title)
+            parts.append(f'''<li id="{item.key}">
+<div class="plan-check-item">
+<input type="checkbox" id="check-{item.key}" value="{item.key}" aria-describedby="outcome-{item.key}"{attributes}>
+<div><label for="check-{item.key}">{label}</label> {badges(labels)}
+<p id="outcome-{item.key}">{escape(outcome)}</p>{references}{scope}</div>
+</div></li>''')
+        parts.append("</ol>")
+    return "".join(parts) + "</section>"
+
+
+def issue_register(milestones, grades, titles, *, static):
+    parts = ['<section id="issues"><div class="plan-section-heading"><h2 id="experiments">Issue status</h2></div>'
+             '<p class="plan-note">Local grades on the declared constructions.</p><div class="plan-issues">']
+    for task in milestones:
+        branch = BRANCHES[int(task.key.split("-")[-1])]
+        parts.append(f'<section id="{task.key}"><h3>{escape(task.title)}</h3>')
+        for number in branch.rows:
+            key = f"OW-{number:02}"
             row = grades[key]
-            parts.append(f'<details><summary>{key} · {escape(row["status"])} · {escape(row["demonstrated_measurement"]["label"])}</summary><p>{escape(row["note"])} <a href="sources/plan_{key}">Measurement report</a></p></details>')
-        parts.append('</section>')
-    return ''.join(parts) + '</main></html>'
+            label = row["demonstrated_measurement"]["label"]
+            status = row["status"]
+            scoped = escape(label) + "."
+            if not static:
+                scoped += f' {escape(row["note"])} <a href="/sources/plan_{key}">Evidence</a>'
+            parts.append(f'<details><summary><span>{key} · {escape(titles[key])}</span>'
+                         f'{badges([(status, status.title())])}</summary>'
+                         f'<p id="assessment-{key.lower()}">{scoped}</p></details>')
+        parts.append("</section>")
+    return "".join(parts) + "</div></section>"

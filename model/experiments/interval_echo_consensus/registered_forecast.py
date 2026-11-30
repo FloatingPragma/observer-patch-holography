@@ -12,7 +12,7 @@ from model.executable_model import carrier
 from .record_release import pair, source
 
 
-DEPOSIT = Path(__file__).resolve().parents[3] / "openwave/interval_echo/row_04/registered_release.json"
+DEPOSIT = Path(__file__).resolve().parents[3] / "model/candidate_laws/interval_echo/openwave/review_packets/row_04/registered_release.json"
 DIGEST = "1b5a1262baa76e6774f90f612033bd4a58bc5a6d90aefd76f999c83779311377"
 ENROLLMENT = "bb697927ff37446130d4c6e8c68126b6a3eac00d"
 TIMES = (3, 11, 29)

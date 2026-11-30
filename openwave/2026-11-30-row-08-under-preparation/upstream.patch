@@ -1,0 +1,599 @@
+diff --git a/openwave/xperiments/m10_oph/research/data/m10_5_packet.json b/openwave/xperiments/m10_oph/research/data/m10_5_packet.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..2b1442a3fa20c9f50676dbece835e8b0b166216b
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/data/m10_5_packet.json
+@@ -0,0 +1,15 @@
++{
++  "scientific_source": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
++  "evidence_manifest_sha256": "5dd8664f048c35a19334ea6594fcbaab8b0cacc3c5707d3e96d4d3e69963dcf6",
++  "evidence_files": 85,
++  "data_location": "Author OW-08 package, supplied locally with --packet.",
++  "execution": "Three local standard-library readers; JSON and manifest input only; no network or producer/reviewer imports.",
++  "native_gap_reference": [
++    0.8804367060312083,
++    0.33629689676091323
++  ],
++  "original_start_probability": 0.0030863844320007084,
++  "qualified_historical_events": 4973097,
++  "archived_rounded_probability_sum": 0.00308638443180318,
++  "probability_precision": "Analytic formula and archived rounded probability-law sum differ by1.98e-13, within the declared numerical tolerance."
++}
+diff --git a/openwave/xperiments/m10_oph/research/findings/m10_5_method_note.md b/openwave/xperiments/m10_oph/research/findings/m10_5_method_note.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..80b9dada1ae1b43cab77b090764a45030056286e
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/findings/m10_5_method_note.md
+@@ -0,0 +1,87 @@
++# M10.5: opposite source defects and neutral energy export
++
++**Scope**: retained AB comparisons and bounded collection on the finite Mamenas–Visser source; the claim is apparatus-mediated neutral source-generator-energy export, with unidentified radiation and no electron/positron mass, free photon or positronium channel assignment.
++
++## Source, clock and observer definitions
++
++Let F exchange two six-level registers, and let P_b select triplet b. The sharp comparison and retained source instrument are
++
++$$
++\Pi_r=\frac{I+rF}{2},\qquad
++K_{r,bc}=(W_{s_r}P_b\otimes W_{s_r}P_c)\Pi_r,\qquad
++s_+=0,\quad s_-=\sqrt{2}.
++$$
++
++The law fixes theta=pi/5 and Q=0. The native fractional family on seam (0,1) is
++
++$$
++H=-\theta(is\Gamma+s^2\Delta),\qquad K_b(t)=e^{-itH}P_b.
++$$
++
++Sector commitment is retained at every exposure. On an enrolled triplet the observable flow is a continuous full-M3 automorphism group. Independent material hands read the same exposure; one radian of the second hand defines the common time unit. Informationally complete process banks test the same family, including zero and fractional exposure. The analytic exponential supplies the exact composition and continuity premises. The finite Stone converse fixes the noncentral generator up to a scalar in each sector.
++
++Charge is attached to native comparison/clock effects, with a separately measured nonzero gain G:
++
++$$
++E_{-,b}=\frac{I}{2}-\frac{P_b}{6},\qquad
++D_b=D_{\mathrm{idle}}I+GE_{-,b},\qquad
++\frac{I}{2}+\frac{3(D_0-D_1)}{G}=P_1.
++$$
++
++The finite source defect is the difference between this reading on the actual stock and its enrolled host. The identity holds on all six-dimensional inputs. It connects the sector record to the native Coulomb-source instrument; it supplies no SI charge or continuum far-field claim.
++
++The source/reference enrollment is uniform over all 36 by 36 classes. Both eligible cold heterogeneous hosts and all four one-hot source modes are included. The retained AB output returns both source defect readings to their host values. Zero/two-excited and ineligible classes remain terminal outcomes.
++
++The generic signed wire transports the whole unknown register to the same local port in the first adjacent cell. Its source and recipient clocks satisfy
++
++$$
++H_{\mathrm r}T=TH_{\mathrm s},\qquad
++\Delta E_{\mathrm r}=\Delta E_{\mathrm s}>0,\qquad
++p_{\mathrm{original}}=
++\frac{2}{36}\frac{4}{36}\frac{1}{2}(1-2^{-20})^{12}.
++$$
++
++The sector centers cancel because source and reference contain the same sector inventory. Complete transfer restores the source to its reference and returns helper stocks. Separate tracial service witnesses have zero conditional mean energy change; this is no pathwise work claim for their individual outcomes or a complete energy budget for arbitrary laboratory equipment. All finite retry timeouts are retained.
++
++## Equation-to-code map
++
++| Definition or implication | Exact executable source |
++| --- | --- |
++| W, sector commitment and sharp retained source | [candidate.py:100](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/candidate.py#L100), [branches and all source classes:38](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py#L38) |
++| Coulomb-clock effect and gain attachment | [attachment.compute:23](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/attachment.py#L23) |
++| H and fractional service | [registered_generator:20](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py#L20) |
++| Full-M3 clock records and finite Stone consumer | [observer_time.run:82](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py#L82), [ObserverTime.lean](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean#L1) |
++| Full-register wire, clock matching and original-start fates | [compile_wire:35 and operator_audit:63](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py#L35), [clock_attachment:97](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py#L97), [full_fates:133](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py#L133) |
++| Zero-generator scientific control | [source_rows:31 and run:75](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/__main__.py#L31) |
++
++These source links name the nominated immutable commit. Public availability must be verified before filing. The author package supplies its exact portable closure and source hashes.
++
++## Results and rejection conditions
++
++The source gaps per native appointment are 0.8804367060312083 and 0.33629689676091323. In the shared second-hand unit their ratios are 2.61803398875 and 1. The recorded simultaneous 99% clock intervals contain those values. Full-M3 process probabilities reconstructed from frozen coordinates have maximum residual 5.25e-13. The analytic complete-source export probability is approximately 0.0030863844320007084, or 0.309% of original starts. The archived rounded probability-law sum is 0.00308638443180318; its 1.98e-13 difference from the analytic value is within the declared numerical tolerance. The matched historical banks contain 4,973,097 qualified charged collections with matching source/recipient ledgers.
++
++The headline rejects lost original starts, missing source/process/phase classes, changed source/receiver energy, mismatched generator labels and missing controls. Theta=0 retains material transfer and charge cancellation but has identity observer-time flow and zero host-relative generator gaps. It therefore fails the positive-energy clause. Source-turn-disabled, dephased, bypass and mismatched-recipient-clock arms test distinct parts of the interpretation. Identical spectra on different axes are insufficient; the selected actual receiving context is checked as an operator.
++
++These are historical finite calculations with known predictions and seeded record samplers. The probabilities and finite implications carry the model result. The counts test acquisition and inversion; they are no physical laboratory acquisition or independent discovery of an unknown law. The task terms preserve this timing and any additional prospective run separately.
++
++## Choices and the strongest partial-credit case
++
++The sharp comparison and Lüders delivery are fixed in the source specification. Following the delivered registers adds no annihilation-specific interaction. The fractional clock is a registered primitive, not a chosen logarithm of a whole tick. The generic wire's purpose is transfer of an unknown register and predates this collection test. Uniform enrollment retains unsuccessful source classes. Matching the receiver's local port selects the correct clock context; it does not generate the source's charge removal or fit an energy gap.
++
++The strongest partial-credit interpretation is heat rearrangement through a selected conduit with a conserved meter renamed energy. The actual full-M3 clock, finite generator uniqueness and matched-flow transfer address that objection on this declared construction. Charge cancellation and energy are separately tested: charged ground sources and neutral excited sources are retained. The evidence does not claim that charge alone determines rest energy.
++
++The published primary permits unidentified radiation and lists positronium 2/3-photon channels as follow-up. M5's accepted cell reports conduit annihilation and unidentified outgoing radiation. This comparison sets the scope of the requested decision; it does not decide the award. The M10.3/M10.4 selected-input objections are addressed through the actual choice ledger, rather than through a law-name change.
++
++## Replay, audit and proposed cell
++
++Run the three submitted standard-library readers against the author package:
++
++~~~sh
++python3 -I -B openwave/xperiments/m10_oph/research/scripts/m10_5/headline.py --packet /path/to/ow08-package
++~~~
++
++The entry point executes only its two local helper modules. It checks the committed scientific evidence digest before reading records. It has no network, producer or reviewer import. The complete native calculation is reproduced from source.tar.gz with the pinned environment and commands in SOURCE_REPLAY.md. The author package records component adversarial reconstructions, source hashes, executable scientific mutations and this version's review. Historical component audits apply only to unchanged science bytes; local packaging review does not assert a platform decision or a public prospective execution.
++
++The minimal inspection set is the source instrument, the clock method/consumer, the matched-wire operator and the count reader, in that order. The proposed row text, for maintainer decision:
++
++> Opposite measured Coulomb-source defects disappear; the same neutral product carries positive, conserved observer-time energy to an identical exterior port. Native fractional service and independent hands fix its generator; the generic signed wire preserves the full unknown triplet and restores helpers. Every source/reference class and timeout is retained. Radiation is unidentified; positronium multiplicities remain follow-up.
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+index 245d49d772bcc26a060133013fa2a91a871eee5e..6d514ce87d7a4d766c388115f1b68f5f12978013 100644
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Pair annihilation and neutral energy export | Reproduce the Mamenas–Visser retained source and matched-clock export, retaining all enrollment failures. Review the OW-08 primary and the distinct candidate pin; historical predictions and prospective terms are separated. [Method](findings/m10_5_method_note.md) | Public source, task timing and row-specific audit |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/m10_theory_canonical.md b/openwave/xperiments/m10_oph/research/m10_theory_canonical.md
+index 35e0adeddf4cb735458fdc2686d91b437eeb5548..303e6e11a240e87aa237838f9abcab6b79f82683 100644
+--- a/openwave/xperiments/m10_oph/research/m10_theory_canonical.md
++++ b/openwave/xperiments/m10_oph/research/m10_theory_canonical.md
+@@ -96,6 +96,23 @@ M10.4 proposes replacing the M10.3 pin with Interval Echo at [`09f062f77f7f540f2
+ 
+ [Protocol and controls](tasks/m10_4_task_details.md) · [Derivation and replay](findings/m10_4_method_note.md)
+ 
++
++## 1.4 Proposed Mamenas–Visser candidate for M10.5
++
++The author proposes Mamenas–Visser [90ac4204bdada0145c3ace0bc8599ff4e0d5845b](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/SPEC.md) for the separate [OW-08 task](tasks/m10_5_task_details.md). This is a proposed replacement of the M10.4 Interval Echo pin, not an adopted pin or award. The requested row is OW-08 only. The M10.2–M10.4 results retain the source commitments and limitations above; no cell transfers by ancestry.
++
++| Element | Proposed declaration |
++| --- | --- |
++| Carrier and alphabet | Twelve-port icosahedral cells; six-level registers in two triplets; tested federations of 20, 80 and 320 owners. |
++| Law and time | Native signed rotations, theta=pi/5, Q=0, sharp SWAP/Lüders comparison and registered fractional service; within-triplet observer time is calibrated against independent material hands. |
++| Source and reference | Retained AB source on seam (0,1); uniform enrollment of all 36 by 36 source/reference classes; both eligible heterogeneous hosts and four one-hot modes. |
++| Controller and reader | Generic signed whole-register wire to the same local port in the first adjacent cell; 20 attempts per primitive exchange; calibrated Coulomb-source and matched-generator records with all original-start complements. |
++| Change from Interval Echo | Different port alphabet, seam service, source, clock and reader. The proposed task tests the complete source-charge and neutral-energy-export chain on those specified materials. |
++| Excluded inference | No inherited Interval Echo award, Maxwell identification, spontaneous free photon, electron/positron mass, positronium channel or untested row credit. |
++
++The [method note](findings/m10_5_method_note.md) states the finite implications, choice origins and controls. The exact author source and task timing are verified at release. Adoption of the candidate and the official row mark are separate maintainer decisions.
++
++
+ ## 2. Arena
+ 
+ A holographic screen of twelve-port icosahedral carriers. Each carrier holds integer
+diff --git a/openwave/xperiments/m10_oph/research/scripts/m10_5/charge_reader.py b/openwave/xperiments/m10_oph/research/scripts/m10_5/charge_reader.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..c52c120963987802391386514c0f30679513823e
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/scripts/m10_5/charge_reader.py
+@@ -0,0 +1,48 @@
++"""Original charge/departure count reader with its full enrollment domain."""
++
++import json
++from fractions import Fraction
++from pathlib import Path
++HERE=Path(__file__).resolve().parent
++
++def require(condition,message):
++    if not condition:raise ValueError(message)
++
++def read(folder,name='results.json'):
++    return json.loads((HERE/'evidence'/folder/name).read_text())
++
++def near(a,b,tolerance=2e-10):
++    require(abs(a-b)<=tolerance,f'Numeric record mismatch: {a} vs {b}')
++
++def particle_hole():
++    r=read('row_08/particle_hole')
++    require(len(r['reference_rows'])==36 and len(r['source_rows'])==126,'Missing source classes')
++    require(len(r['transcript_blocks'])==4536,'Missing transcript blocks')
++    expected={'high_high':float(Fraction(1,20736)),'two_excited':float(Fraction(1,5184)),
++              'any_positive':float(Fraction(5,5184))}
++    for key,value in expected.items():near(r['summary']['all_original_start_departure_probability'][key],value)
++    for lab in r['labs']:
++        counts=lab['complete_original_start_transcript_counts']
++        require(len(counts)==78192 and sum(counts)==lab['original_starts'],'Lost original-start fates')
++        totals=dict.fromkeys(expected,0)
++        previous=0
++        for block in r['transcript_blocks']:
++            start,end=block['count_slice'];require(start==previous and end>start,'Incomplete fate partition');previous=end
++            if block['response_shape'] is None:continue
++            require(block['response_shape']==[2,4,4,2,4,4],'Changed receiving alphabet')
++            ref=r['reference_rows'][block['reference_row']]['record']
++            source=r['source_rows'][block['source_row']]
++            initial=source['input'];out=source['output']
++            if initial[0]==ref[0] or initial[2]==ref[2]:continue
++            l0,l1=out[1],out[3]
++            index=l0*32+l1
++            success=counts[start+index]
++            if initial[1]==2 and initial[3]==2:totals['high_high']+=success
++            if initial[1]>0 and initial[3]>0:totals['two_excited']+=success
++            if initial[1]>0 or initial[3]>0:totals['any_positive']+=success
++        require(previous==len(counts),'Unaccounted terminal records')
++        for key,value in totals.items():
++            summary=lab['sufficient_neutral_departure_events'][key]
++            require(value==summary['count'],'Departure count mismatch')
++            lo,hi=summary['probability_interval_99'];require(lo<=expected[key]<=hi,'Departure outside count enclosure')
++    return {'probabilities':expected,'high_pair_counts':[l['sufficient_neutral_departure_events']['high_high']['count'] for l in r['labs']]}
+diff --git a/openwave/xperiments/m10_oph/research/scripts/m10_5/headline.py b/openwave/xperiments/m10_oph/research/scripts/m10_5/headline.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..3e117aa9b551475a29480d676d37b501cfe61520
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/scripts/m10_5/headline.py
+@@ -0,0 +1,157 @@
++"""Offline observer-record check of the complete OW-08 primary evidence."""
++import argparse
++import cmath
++import json
++import importlib.util
++import math
++from itertools import product
++from decimal import Decimal
++from pathlib import Path
++
++HERE=Path(__file__).resolve().parent
++
++
++def local_reader(name):
++    spec=importlib.util.spec_from_file_location(name,HERE/(name+'.py'))
++    module=importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(module)
++    return module
++
++
++reader=local_reader('reader_lib')
++for name in ('integrity','source_clock','recipient_context','matched_wire','read','require','near','check_banks','phase','signed_error'):
++    globals()[name]=getattr(reader,name)
++charge_reader=local_reader('charge_reader')
++particle_hole=charge_reader.particle_hole
++
++
++def acceptance_control():
++    record=read('row_08/acceptance_controls');source=read('row_08/observer_time')
++    theta=source['native_source_inputs']['theta'];s=source['posted_contrast'];gaps=[]
++    for a,b in source['native_source_inputs']['edge_vectors_by_triplet']:
++        cross=[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
++        vector=[s*(a[j]+b[j])/4+s*s*cross[j]/8 for j in range(3)]
++        gaps.append(theta*math.sqrt(sum(x*x for x in vector)))
++    rays=[[complex(i==j) for j in range(3)] for i in range(3)]
++    rays += [[(rays[i][k]+f*rays[j][k])/math.sqrt(2) for k in range(3)] for i,j in ((0,1),(0,2),(1,2)) for f in (1,1j)]
++    count=0;result={};probability=(1-2**-20)**12/324
++    require(record['exposures']==[.25,1.,2.] and record['shots_per_bank']==2**24 and record['collection_starts']==2**26,'Changed declared control inputs')
++    require(set(record['models'])=={'native','zero_generator'},'Missing declared changed-law model')
++    process_keys={f'{b}/{t}/{i}/{j}' for b in (0,1) for t in (.25,1.,2.) for i in range(9) for j in range(9)}
++    phase_keys={f'{b}/{t}' for b in (0,1) for t in (.25,1.,2.)}
++    for name,model in record['models'].items():
++        require(model['theta']==(theta if name=='native' else 0.),'Changed declared native/null law')
++        require({lab['seed'] for lab in model['labs']}=={927101,927109} and len(model['labs'])==2,'Missing declared station')
++        ratio=model['theta']/theta;actual=model['actual_host_relative_generator_gaps']
++        for b in (0,1):
++            for level in range(3):near(actual[b][level],ratio*gaps[b]*level,3e-10)
++        expected_primary=max(max(x) for x in actual)>1e-12
++        require(expected_primary==model['positive_energy_primary'],'Primary gate uses wrong law energy')
++        source_rows=model['source_rows'];require(len(source_rows)==126,'Missing source outcomes')
++        expected_sources={}
++        for a,l,b,j in product(range(2),range(3),range(2),range(3)):
++            if (a,l)==(b,j):expected_sources[((a,l,b,j),0,(a,l,b,j))]=1/36
++            else:
++                for sign in (0,1):
++                    for out in ((a,l,b,j),(b,j,a,l)):expected_sources[((a,l,b,j),sign,out)]=1/144
++        actual_sources={(tuple(r['input']),r['sign'],tuple(r['output'])):r['probability'] for r in source_rows}
++        require(len(actual_sources)==126 and actual_sources.keys()==expected_sources.keys(),'Missing or duplicated enrolled source class')
++        for row in source_rows:
++            a,l,b,j=row['input'];c,n,d,k=row['output']
++            same=(a,l)==(b,j)
++            require(row['sign'] in (0,1),'Bad source sign')
++            require([c,n,d,k] in ([a,l,b,j],[b,j,a,l]),'Invented source mode')
++            near(row['probability'],1/36 if same else 1/144)
++            if same:require(row['sign']==0,'Identical inputs acquired a minus sign')
++        fates=model['collection_fates'];require(len(fates)==4920,'Incomplete collection fates')
++        qualified=[];weights=[];complete_prob=0.
++        expected_fates=set()
++        for ref in product(range(2),range(3),range(2),range(3)):
++            for i,src in enumerate(source_rows):
++                b,l,c,j=src['output'];dispatch=ref[1]==ref[3]==0 and ref[0]!=ref[2] and (b,c)==(ref[0],ref[2]) and int(l>0)+int(j>0)==1
++                expected_fates.update((ref,i,k) for k in (range(13) if dispatch else (None,)))
++        actual_fates={(tuple(r['reference']),r['source_row'],r['wire_terminal']) for r in fates}
++        require(len(actual_fates)==4920 and actual_fates==expected_fates,'Missing or duplicated reference/collection fate')
++        for row in fates:
++            ref=row['reference'];src=source_rows[row['source_row']];b,l,c,j=src['output']
++            eligible=ref[1]==ref[3]==0 and ref[0]!=ref[2]
++            restored=eligible and (b,c)==(ref[0],ref[2]);hot=int(l>0)+int(j>0)
++            charged=eligible and (src['input'][0],src['input'][2])==(1-ref[0],1-ref[2])
++            dispatch=restored and hot==1;terminal=row['wire_terminal']
++            p=src['probability']/36
++            if dispatch:
++                require(type(terminal) is int and 0<=terminal<=12,'Lost wire outcomes')
++                p*= (1-2**-20)**terminal*(2**-20 if terminal<12 else 1.)
++            else:require(terminal is None,'Dispatch installed on wrong class')
++            near(p,row['probability'])
++            q=dispatch and charged and terminal==12
++            require(row['complete']==(dispatch and terminal==12),'Invalid complete flag')
++            energy=actual[b][l]+actual[c][j]
++            if restored:near(row['source_pair_excess'],energy)
++            if row['complete']:near(row['receiver_excess'],energy)
++            qualified.append(q);weights.append(int(Decimal(str(actual[b][l]))*10**12)+int(Decimal(str(actual[c][j]))*10**12))
++            if q:complete_prob+=p
++        near(complete_prob,probability,3e-10)
++        for lab in model['labs']:
++            require(set(lab['complete_process_banks'])==process_keys,'Missing declared full-M3 process bank')
++            require(set(lab['source_phase_banks'])==phase_keys,'Missing declared source phase panel')
++            count+=check_banks(lab['complete_process_banks'],record['shots_per_bank'])
++            for key,bank in lab['complete_process_banks'].items():
++                b,t,i,j=key.split('/');v=rays[int(i)];w=rays[int(j)]
++                value=abs(sum(w[k].conjugate()*v[k]*cmath.exp(-1j*ratio*gaps[int(b)]*k*float(t)) for k in range(3)))**2
++                for p,e in zip(bank['probability'],(value,1-value,0.),strict=True):near(p,e)
++                n=sum(bank['draws']);bound=signed_error(n,32768)/2
++                require(all(abs(c/n-p)<=bound for c,p in zip(bank['draws'],(value,1-value,0.),strict=True)),'Process detector misses law')
++                require(bank['draws'][2]==0,'Wrong-sector leak')
++            for key,panel in lab['source_phase_banks'].items():
++                require(set(panel['banks'])=={'X','Y'},'Missing source quadrature')
++                b,t=key.split('/');z=cmath.exp(-1j*ratio*gaps[int(b)]*float(t))
++                for axis,value in (('X',z.real),('Y',z.imag)):
++                    bank=panel['banks'][axis];prediction=((1+value)/2,(1-value)/2,0.)
++                    for observed,expected in zip(bank['probability'],prediction,strict=True):near(observed,expected)
++                    n=sum(bank['draws']);bound=signed_error(n,32768)/2
++                    require(all(abs(c/n-v)<=bound for c,v in zip(bank['draws'],prediction,strict=True)),'Source phase frequencies miss native law')
++                    require(bank['draws'][2]==0,'Source phase wrong-sector leak')
++                count+=check_banks(panel['banks'],record['shots_per_bank']);interval=phase(panel['banks'],32768)
++                for a,b in zip(interval,panel['phase_interval_99'],strict=True):near(a,b)
++                require(interval[1]<0 if expected_primary else interval[0]<=0<=interval[1],'Native/null phase distinction fails')
++            bank=lab['collection'];draws=bank['draws'];n=bank['original_starts']
++            require(n==record['collection_starts'] and len(draws)==len(fates),'Collection denominator changed')
++            require(all(type(x) is int and x>=0 for x in draws) and sum(draws)==n,'Invalid collection counts')
++            number=sum(x for x,q in zip(draws,qualified,strict=True) if q)
++            require(number==bank['qualified_count'],'Wrong source cohort')
++            energy=sum(x*w for x,w,q in zip(draws,weights,qualified,strict=True) if q)
++            require(energy==bank['qualified_source_energy_sum_integer_1e12_units']==bank['qualified_receiver_energy_sum_integer_1e12_units'],'Changed same-event energy ledger')
++            require(energy>0 if expected_primary else energy==0,'Null law inherited native energy')
++            count+=1
++        result[name]={'charged_material_collection_probability':complete_prob,'positive_source_generator_energy':expected_primary}
++    return {'banks':count,'models':result}
++
++
++def main():
++    global HERE
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--packet',type=Path,required=True)
++    args=parser.parse_args()
++    HERE=args.packet.resolve()
++    binding=Path(__file__).resolve().parents[2]/'data/m10_5_packet.json'
++    expected=json.loads(binding.read_text())['evidence_manifest_sha256']
++    import hashlib
++    require(hashlib.sha256((HERE/'EVIDENCE.sha256').read_bytes()).hexdigest()==expected,'Different scientific evidence manifest')
++    for line in (HERE/'EVIDENCE.sha256').read_text().splitlines():
++        digest,name=line.split('  ',1);path=(HERE/name).resolve()
++        require(path.is_relative_to(HERE) and path.is_file(),'Invalid evidence path')
++        require(hashlib.sha256(path.read_bytes()).hexdigest()==digest,'Scientific evidence changed: '+name)
++    reader.HERE=HERE
++    charge_reader.HERE=HERE
++    files,reviews=integrity()
++    result={'files_verified':files,'component_reviews':reviews,'charge_departure':particle_hole(),'source_time':source_clock(),
++            'recipient_context':recipient_context(),'same_pair_export':matched_wire(),'primary_changed_law':acceptance_control()}
++    require(result['source_time']['original_start_banks']==2380,'Source time census incomplete')
++    require(result['recipient_context']['original_start_banks']==960,'Recipient context census incomplete')
++    require(result['same_pair_export']['original_start_banks']==38,'Source/export census incomplete')
++    require(result['primary_changed_law']['banks']==1996,'Changed-law census incomplete')
++    result['scope']='Finite primary record comparisons passed; no platform award or release eligibility is inferred.'
++    print(json.dumps(result,indent=2))
++
++if __name__=='__main__':main()
+diff --git a/openwave/xperiments/m10_oph/research/scripts/m10_5/reader_lib.py b/openwave/xperiments/m10_oph/research/scripts/m10_5/reader_lib.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..83cfdbac56adb70486ffe22289a4b08cd5a0f307
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/scripts/m10_5/reader_lib.py
+@@ -0,0 +1,188 @@
++"""Bounded record readers retained from the audited source-clock supplement."""
++
++import cmath
++import hashlib
++import json
++import math
++from pathlib import Path
++HERE=Path(__file__).resolve().parent
++
++def require(test, message):
++    if not test:
++        raise ValueError(message)
++
++def near(a, b, tolerance=3e-9):
++    require(abs(a-b) <= tolerance, f"Record mismatch: {a} versus {b}")
++
++def flatten(values):
++    if isinstance(values, list):
++        return [x for value in values for x in flatten(value)]
++    return [values]
++
++def signed_error(shots, family):
++    return math.sqrt(2*math.log(2*family/.01)/shots)+1e-12
++
++def phase(banks, family):
++    def mean(bank):
++        n=sum(bank['draws'])
++        return (bank['draws'][0]-bank['draws'][1])/n
++    z=complex(mean(banks['X']), mean(banks['Y']))
++    radius=math.sqrt(2)*signed_error(sum(banks['X']['draws']), family)
++    require(abs(z)>radius, 'Unresolved quadrature phase')
++    error=math.asin(radius/abs(z)); point=cmath.phase(z)
++    return [point-error, point+error]
++
++def read(component):
++    return json.loads((HERE/'evidence'/component/'results.json').read_text())
++
++def check_banks(obj, expected):
++    if isinstance(obj, dict):
++        if 'draws' in obj and 'probability' in obj:
++            counts=flatten(obj['draws']); probabilities=flatten(obj['probability'])
++            require(all(type(n) is int and n >= 0 for n in counts), 'Invalid count')
++            require(all(isinstance(p,(int,float)) and math.isfinite(p) and p >= 0 for p in probabilities), 'Invalid probability')
++            require(sum(counts)==expected, 'Lost original starts')
++            require(len(counts)==len(probabilities), 'Changed outcome alphabet')
++            require(abs(sum(probabilities)-1)<3e-8, 'Incomplete probability law')
++            return 1
++        return sum(check_banks(value, expected) for value in obj.values())
++    if isinstance(obj,list):
++        return sum(check_banks(value, expected) for value in obj)
++    return 0
++
++def integrity():
++    rows=(HERE/'MANIFEST.sha256').read_text().splitlines()
++    for row in rows:
++        digest, name=row.split('  ',1); path=(HERE/name).resolve()
++        require(path.is_relative_to(HERE) and path.is_file(), 'Invalid manifest path')
++        require(hashlib.sha256(path.read_bytes()).hexdigest()==digest, 'Manifest mismatch: '+name)
++    reviews=0
++    for path in (HERE/'evidence').rglob('REVIEW.json'):
++        review=json.loads(path.read_text())
++        for name,digest in review['source_hashes'].items():
++            require(hashlib.sha256((path.parent/name).read_bytes()).hexdigest()==digest, 'Stale component review: '+name)
++        for name,digest in review.get('dependency_hashes',{}).items():
++            require(hashlib.sha256((HERE/'dependencies'/name).read_bytes()).hexdigest()==digest, 'Stale dependency review: '+name)
++        require(hashlib.sha256((path.parent/'REVIEW.md').read_bytes()).hexdigest()==review['review_markdown_sha256'], 'Stale review text')
++        reviews+=1
++    mapping=json.loads((HERE/'SOURCE_MAP.json').read_text())
++    for name,digest in mapping['dependency_hashes'].items():
++        require(hashlib.sha256((HERE/'dependencies'/name).read_bytes()).hexdigest()==digest,'Dependency custody mismatch: '+name)
++    return len(rows), reviews
++
++def source_clock():
++    record=read('row_08/observer_time'); shots=record['shots_per_bank']
++    inputs=record['native_source_inputs']; theta=inputs['theta']; s=record['posted_contrast']
++    gaps=[]
++    for left,right in inputs['edge_vectors_by_triplet']:
++        cross=[left[1]*right[2]-left[2]*right[1], left[2]*right[0]-left[0]*right[2], left[0]*right[1]-left[1]*right[0]]
++        axis=[s*(left[j]+right[j])/4+s*s*cross[j]/8 for j in range(3)]
++        gaps.append(theta*math.sqrt(sum(x*x for x in axis)))
++    rays=[[complex(i==j) for j in range(3)] for i in range(3)]
++    rays += [[(rays[i][k]+factor*rays[j][k])/math.sqrt(2) for k in range(3)] for i,j in ((0,1),(0,2),(1,2)) for factor in (1,1j)]
++    banks=0; maximum=0; measured_rates={}
++    for lab in record['labs']:
++        banks+=check_banks(lab['independent_clock_cohorts'],shots)
++        banks+=check_banks(lab['source_ramsey_cohorts'],shots)
++        banks+=check_banks(lab['complete_M3_process_banks'],shots)
++        for key,bank in lab['complete_M3_process_banks'].items():
++            sector,time,prep,analyzer=key.split('/'); gamma=gaps[int(sector)]
++            v=rays[int(prep)]; w=rays[int(analyzer)]; t=float(time)
++            probability=abs(sum(w[k].conjugate()*cmath.exp(-1j*k*gamma*t)*v[k] for k in range(3)))**2
++            maximum=max(maximum,abs(probability-bank['probability'][0]))
++            near(probability,bank['probability'][0],2e-10)
++            near(1-probability,bank['probability'][1],2e-10)
++            near(0,bank['probability'][2],2e-10)
++            require(all(abs(n/shots-p)<=signed_error(shots,32768)/2 for n,p in zip(bank['draws'],(probability,1-probability,0))), 'Process forecast failed')
++        phases={}
++        for role in ('independent_clock_cohorts','source_ramsey_cohorts'):
++            phases[role]={}
++            for sector,times in lab[role].items():
++                phases[role][sector]={}
++                for time,cohort in times.items():
++                    interval=phase(cohort['banks'],32768); positive=[-interval[1],-interval[0]]
++                    for a,b in zip(positive,cohort['positive_phase_interval_99']):near(a,b)
++                    require(positive[0]<=gaps[int(sector)]*float(time)<=positive[1], 'Native gap outside phase interval')
++                    phases[role][sector][time]=positive
++        measured_rates[str(lab['seed'])]={}
++        for sector in ('0','1'):
++            enclosures=[]
++            for time in record['exposures'][1:]:
++                numerator=phases['source_ramsey_cohorts'][sector][str(time)]
++                denominator=phases['independent_clock_cohorts']['1'][str(time)]
++                ratio=[numerator[0]/denominator[1],numerator[1]/denominator[0]]
++                enclosures.append(ratio)
++                require(ratio[0]<=gaps[int(sector)]/gaps[1]<=ratio[1], 'Common hand ratio failed')
++                for a,b in zip(ratio,lab['common_clock_gap_rates'][f'{sector}/{time}']['gap_per_common_clock_radian_interval_99']):near(a,b)
++            measured_rates[str(lab['seed'])][sector]=[max(x[0] for x in enclosures),min(x[1] for x in enclosures)]
++    return {'original_start_banks':banks, 'coordinate_derived_native_gaps':gaps, 'process_probability_residual_max':maximum, 'computed_common_clock_rates':[gaps[0]/gaps[1],1.], 'record_rate_intersections_99':measured_rates}
++
++def recipient_context():
++    record=read('row_08/recipient_chronometry'); shots=2**24; count=0; gaps=[]
++    for lab in record['labs']:
++        count+=check_banks(lab['complete_banks'],shots)
++        for index in (0,1):
++            for sector in (0,1):
++                readings=[]
++                for order in ('source_first','recipient_last'):
++                    bank=lab['complete_banks'][f'{index}/{sector}/0/{order}/e/source/1']
++                    counts=bank['draws'][1][0][0]; admitted=sum(counts)
++                    probability=counts[0]/admitted; radius=signed_error(admitted,16384)/2
++                    interval=[max(0.,probability-radius),min(1.,probability+radius)]
++                    archived=lab['readings'][f'{index}_{sector}'][order]
++                    require(admitted==archived['accepted'],'Recipient context denominator changed')
++                    for a,b in zip(interval,archived['ground_probability_interval_99']):near(a,b)
++                    readings.append(interval)
++                gap=readings[1][0]-readings[0][1]; require(gap>0,'Clock-context mismatch unresolved');gaps.append(gap)
++    return {'original_start_banks':count,'measured_clock_order_gap_lower_min':min(gaps),'same_spectrum_implies_same_flow':False}
++
++def matched_wire():
++    path=HERE/'evidence/row_08/matched_clock_wire/results.json'
++    if not path.exists():return {'included':False}
++    record=json.loads(path.read_text()); banks=0; complete=0
++    for lab in record['labs'].values():
++        for board,bank in lab['all_start_collection'].items():
++            require(all(type(n) is int and n>=0 for n in bank['draws']),'Invalid wire count')
++            require(sum(bank['draws'])==bank['original_starts'],'Wire lost original starts')
++            fates=record['terminal_fates'][board]
++            require(all(isinstance(f['probability'],(int,float)) and math.isfinite(f['probability']) and f['probability']>=0 for f in fates),'Invalid wire probability')
++            require(len(fates)==len(bank['draws']),'Wire fate alphabet changed')
++            selected=[(f,n) for f,n in zip(fates,bank['draws']) if f.get('complete') and record['source_fates'][f['source_fate']]['charged_pair_input']]
++            require(sum(n for f,n in selected)==bank['qualified_count'], 'Wire qualified denominator changed')
++            incoming=sum(n*record['source_fates'][f['source_fate']]['source_clock_excess'] for f,n in selected)
++            outgoing=sum(n*f['receiver_excess'] for f,n in selected)
++            near(incoming,bank['qualified_source_excess_sum'],2e-6)
++            near(outgoing,bank['qualified_remote_excess_sum'],2e-6)
++            near(incoming,outgoing,2e-6)
++            banks+=1;complete+=bank['qualified_count']
++        for key,panel in lab['same_source_phase'].items():
++            for bank in panel['complete_banks'].values():
++                require(all(type(n) is int and n>=0 for n in bank['draws']),'Invalid wire count')
++                require(all(isinstance(row['probability'],(int,float)) and math.isfinite(row['probability']) and row['probability']>=0 for row in bank['rows']),'Invalid wire probability')
++                require(sum(bank['draws'])==bank['original_starts'],'Wire phase lost original starts')
++                require(len(bank['rows'])==len(bank['draws']),'Wire phase alphabet changed')
++                require(abs(sum(row['probability'] for row in bank['rows'])-1)<3e-8,'Wire phase incomplete law')
++                banks+=1
++            for sign in (0,1):
++                conditioned={}
++                for axis,bank in panel['complete_banks'].items():
++                    counts=[0,0,0]
++                    for row,n in zip(bank['rows'],bank['draws']):
++                        if row['fate']=='complete' and row['source_sign']==sign:
++                            counts[row['receiver_outcome']]+=n
++                    conditioned[axis]={'draws':counts}
++                if 'readings' in panel:
++                    observed=phase(conditioned,4096); archived=panel['readings'][sign]
++                    require([sum(bank['draws']) for bank in conditioned.values()]==archived['accepted_counts'],'Wire phase cohort denominator changed')
++                    for a,b in zip(observed,archived['phase_interval_99']):near(a,b)
++                    if key.endswith('/native') and sign==1:
++                        require(observed[1]<0,'Native signed source phase absent')
++                    else:
++                        require(observed[0]<=0<=observed[1],'Disabled or plus-source control moved')
++                elif key.endswith('/no_wire'):
++                    require(all(sum(bank['draws'])==0 for bank in conditioned.values()),'No-wire arm exported a receiver')
++                elif key.endswith('/path_read'):
++                    for bank in conditioned.values():
++                        n=sum(bank['draws']);require(n>0,'Path-read arm lost all specimens')
++                        require(abs(bank['draws'][0]-bank['draws'][1])/n<=signed_error(n,4096),'Path-read control retained resolved coherence')
++    return {'included':True,'original_start_banks':banks,'qualified_charged_collection_draws':complete,'matched_endpoint_operator_residual':record['operator_audit']['actual_matched_native_clock_operator_residual']}
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f9517f1056815569038d762b9ac41be3d3421609
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,28 @@
++# M10.5: pair annihilation and neutral energy export
++
++**Scope**: historical reproduction of the Mamenas–Visser retained AB source and bounded matched-clock export, with full credit requested for OW-08's literal primary and no additional row award.
++
++The nominated source is [90ac4204bdada0145c3ace0bc8599ff4e0d5845b](https://github.com/FloatingPragma/observer-patch-holography/blob/90ac4204bdada0145c3ace0bc8599ff4e0d5845b/model/candidate_laws/mamenas_visser/SPEC.md). The candidate declaration is [canonical section 1.4](../m10_theory_canonical.md#14-proposed-mamenasvisser-candidate-for-m105). The standing Interval Echo pin and its decisions retain their source attribution until maintainers decide the proposal. The [method note](../findings/m10_5_method_note.md) gives equations, code locations, instruments, denominators and controls.
++
++## Known evidence and timing
++
++The source, analytic outcomes, calibration results, selected reader context and historical draws are known. This task records their reproduction and the requested interpretation. It makes no pre-discovery registration claim. The authors supply the compute and the complete frozen inputs. No independent derivation is assigned to maintainers.
++
++Before any additional confirmatory draw run, the exact source, this task's inputs, seeds, controls and gates must be publicly fixed. Such a run produces a separate receipt and does not change the historical record or establish a different origin for any construction choice. The author package contains a guarded prospective driver and the declared seed menu. Its use requires a public registration receipt.
++
++## Reproduction and decision gates
++
++1. Verify the scientific evidence manifest against the digest in data/m10_5_packet.json, and the native source against its 170-file closure. Reject a missing or altered source. The packet can be supplied locally; the submitted reader downloads and executes no contributed code.
++2. Reconstruct the original enrollment and retained AB records. Include all source/reference classes and timeouts. Reject loss of original-start probability or a claimed charged event whose native clock-source defects do not vanish relative to the enrolled hosts.
++3. Reconstruct the full-M3 process and independent hand readings, including zero and fractional exposures. The exact registered family supplies group composition and continuity. Reject missing process/phase banks, unresolved positive native gaps or failed source attachment.
++4. Verify the same-source matched recipient transfer and ledger. The full-register map must intertwine the actual source and receiving clocks and restore the reference/helper stocks on completion. Retain every retry prefix. The expected original-start collection probability is (1-2^-20)^12/324; this known prediction is tested by the historical record replay.
++5. Run native and theta=0 controls on the same source/collection menu. The null law must retain material collection while losing positive generator energy, with its own recalculated gaps. Keep bypass, dephased and mismatched-axis contexts and reject inherited native energy labels in the null law.
++6. Apply the published row criterion to the declared source and origin ledger. The requested conclusion is neutral positive-energy departure after opposite source-defect disappearance. Photon identity, spontaneous free radiation, Standard Model masses and positronium multiplicities are outside this result. The proposed mark and pin require maintainer decisions.
++
++## Commands and records
++
++~~~sh
++python3 -I -B openwave/xperiments/m10_oph/research/scripts/m10_5/headline.py --packet /path/to/ow08-package
++~~~
++
++The corresponding author headline runs as python3 -I -B headline.py from the package directory. SOURCE_REPLAY.md lists the native commands. The author receipt separates exact calculations, sampled records, component audits and release gates. The proposed task has no completed in-platform receipt or awarded mark.

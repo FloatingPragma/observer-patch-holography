@@ -23,6 +23,9 @@ commands inside frozen documents refer to that layout. The packet's recorded
 upstream revisions and HOLD decisions describe its bound review, not a fresh
 platform assessment. Importing evidence changes no scorecard or OpenWave mark.
 
+The [local review index](review_packets/INDEX.md) points to the retained research
+packets. Keep exact packages finalized for filing in the [submission archive](../../../../openwave/README.md).
+
 For theorem-backed claims, cite the observer measurement that closes the exact
 premise together with the finite implication and its remaining hypotheses.
 Credit the observable conclusion when the complete chain is established on the

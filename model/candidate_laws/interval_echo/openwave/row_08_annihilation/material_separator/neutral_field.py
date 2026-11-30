@@ -2,7 +2,7 @@
 
 import numpy as np
 from scipy.linalg import eigh
-from openwave.interval_echo.row_08.continuous_receivers import measure as continuous
+from model.candidate_laws.interval_echo.openwave.review_packets.row_08.continuous_receivers import measure as continuous
 from .. import experiment
 
 TIMES = np.array([0, 8, 16, 32, 48, 64, 96, 128])
