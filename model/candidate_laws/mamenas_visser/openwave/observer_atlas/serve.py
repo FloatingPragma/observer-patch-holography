@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "native_handed_field": ("Read the lender polarity with retained native signs", OPENWAVE / "row_02/native_handed_field/README.md"),
+    "native_centre_composition": ("Test independently stopped half-orders and return commutators against both cubic phases", OPENWAVE / "row_22/native_centre_composition/README.md"),
+    "retained_boundary_delay": ("Measure native retained delivery on a common marked clock", OPENWAVE / "row_20/retained_boundary_delay/README.md"),
+    "controller_record_custody": ("Recover the retained comparison from its separately addressed peer tape", OPENWAVE / "gravity_geometry/row26_stationarity/controller_record_custody/README.md"),
     "lender_field_ledger": ("Compare signed lender fields, midpoint work and refund on the same loans", OPENWAVE / "row_02/lender_field_ledger/README.md"),
     "exact_centre_echo": ("Test both exact cubic phases on all archived two-copy prefix pairs", OPENWAVE / "row_22/exact_centre_echo/README.md"),
     "delayed_field_apertures": ("Read signed source loss and far field work at held later apertures", OPENWAVE / "row_20/delayed_field_apertures/README.md"),

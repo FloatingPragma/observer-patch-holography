@@ -1,5 +1,7 @@
 # Does separating the colour pair advance a clock?
 
+The posted half-order swaps and return commutators exclude both exact cubic phases on 1,052,676 paired stops. At three keyed offers a commutator reaches 75.5% all-zero terminal work and misses the positive root by about 0.0000335 radians. A supplied cyclic address shift gives the exact phase on marked and clear controls with the work marginals intact. [Changed-order words and cyclic address control](native_centre_composition/README.md)
+
 Directed enclosures of the defining rotations exclude both exact cubic phases on all 526,338 independent pairs of archived moved and home prefixes. At two keyed offers and stops 405/463 the common zero-debit echo misses its root by about 0.0000217 radians. Matched root lamps and copied midpoint work resolve the distinction. [Exact exclusion and complete sharp-work records](exact_centre_echo/README.md)
 
 On a complementary two-copy code, the complete zero-debit word supports both logical limbs and the forward/adjoint reading has one common phase. At three keyed offers and 196 sweeps it differs from the negative cubic root by 0.002710 radians. Copying the intermediate work words cuts the visibility to about 0.0515. [Work-compatible two-copy echo and root comparison](work_compatible_centre/README.md)

@@ -1,5 +1,7 @@
 # OW-26 · Newtonian gravity between masses
 
+An addressed peer archive recovers all 27,648 shared eight-bit gateway words on the wide level-202 cut. The level-13 comparison bits agree while many local detector fields differ. Two admissible changes to one internal word give identical later native records. The records identify what remains available for controlled refresh, and a physical work and heat measurement is required for the original mechanism. [Native comparison record custody](../gravity_geometry/row26_stationarity/controller_record_custody/README.md)
+
 The same archived comparison words support zero-work reversible export and positive temperature-calibrated erasure in two supplied instruments. Holding the full negative count leaves 3.171–3.175 nats per centre word and 3.403 nats on the held owners. The native refresh cost requires a physical measurement of which records are actually removed and where the heat goes. [Complete controller refresh comparison](../gravity_geometry/row26_stationarity/controller_word_refresh/README.md)
 
 The archived level-202 centre reproduces 240,000 comparison bits and 24,000 detector bits. The original real-stock material has zero mean work on fixed calibrated clocks. Replays on independently prepared cold stocks require a resolved external debit on 182 appointments. Copying the supplied battery record can prevent refund. [Centre work and independently metered refresh](../gravity_geometry/row26_stationarity/native_refresh_work/README.md)

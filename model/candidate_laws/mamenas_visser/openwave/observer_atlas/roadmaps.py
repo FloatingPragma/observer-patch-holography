@@ -41,6 +41,14 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("priority-2-native-handed-field", "Read the lender polarity with retained native signs", "/sources/native_handed_field", row=2,
+         outcome="A biased cold return and a third native cold neighbor resolve the two opposite scheduled holds. Copying the intermediate address erases the contrast. The selected-clock work reverses with the hold.", completed=True),
+    Task("priority-22-native-centre-composition", "Test independently stopped half-orders and return commutators against both cubic phases", "/sources/native_centre_composition", row=22,
+         outcome="Directed bounds exclude both roots on 1,052,676 composition and placement pairs. A near-root commutator is resolved from an exact cyclic address control whose phase appears on marked and clear stocks alike.", completed=True),
+    Task("priority-20-native-field-delay", "Measure native retained delivery on a common marked clock", "/sources/retained_boundary_delay", row=20,
+         outcome="The near owners share an independently clocked native marked reference. Their retained comparison transfers half the mean marked energy, with scheduled arrival changing from one to four appointments at fixed posted word.", completed=True),
+    Task("priority-26-native-retained-records", "Recover the retained comparison from its separately addressed peer tape", "/sources/controller_record_custody", row=26,
+         outcome="The peer recovers all 27,648 matched gateway words. Level-13 comparison bits agree while endpoint-local meter bits can differ. Two changed internal words give the same later observer records.", completed=True),
     Task("priority-2-lender-field-ledger", "Compare signed lender fields, midpoint work and refund on the same loans", "/sources/lender_field_ledger", row=2,
          outcome="Opposite link phases give equal native count laws and different handed readings. The supplied field gives 0.75 or 0.25 units of midpoint work on the same unit loan, with opposite refunds and all refusals.", completed=True),
     Task("priority-22-exact-centre-echo", "Test both exact cubic phases on all archived two-copy prefix pairs", "/sources/exact_centre_echo", row=22,
@@ -345,19 +353,19 @@ SMART_COMPLETED = (
 
 SMART_JOINS = (
     Task("colour-records", "Identify colour on moving material",
-         "/sources/interacting_link", ("priority-22-native-centre-composition",), status="partial",
+         "/sources/interacting_link", ("priority-22-material-native-centre",), status="partial",
          observed="The native battery resolves the same pairing contrast after both ranged preparations. The net readout depends on the sign reset. In the 10M shortlist all 78 original readers admit both a triplet-ray and an adjoint-tensor description.",
          observed_source=f"{MV_EVIDENCE}/row_22/lean_10m_evidence/COLOUR_IDENTITY.md"),
     Task("charged-records", "Identify and weigh charged matter",
-         "/sources/pair_removal_spectroscopy", ("priority-2-native-handed-field",), status="partial",
+         "/sources/pair_removal_spectroscopy", ("priority-2-unbiased-lender-field",), status="partial",
          observed="The 10M X donor has a calibrated finite charge and reaches a clear port under retained service. The direct generator reading has zero rung change. The fixed X label also loses its first-booking rank on later dates.",
          observed_source="/sources/archived_species_tests"),
     Task("field-records", "Compare moving clocks and field probes",
-         "/sources/single_source_axes", ("priority-20-native-field-delay",), status="partial",
+         "/sources/single_source_axes", ("priority-20-native-transported-current",), status="partial",
          observed="Surface arrivals predict held work. Both ranging clocks respond to gateway diversion, and the relay cut erases the distant key. On the 10M optical route, two-hop shared signs respond to the source while the distant terminal detectors stay fixed.",
          observed_source=f"{CUT_EVIDENCE}/boson_search/photon_routes.md"),
     Task("gravity-records", "Attach stress to measured geometry",
-         "/sources/gravity_chain", ("priority-26-native-retained-records", "priority-20-native-field-delay"), status="open", effort=3,
+         "/sources/gravity_chain", ("priority-26-native-reset-energy", "priority-20-native-transported-current"), status="open", effort=3,
          observed="The fixed-volume entropy and area implication applies to the conditioned cell. Kept and refused payments give opposite work slopes, and the second calibrated clock reverses the volume contrast."),
     Task("decay-records", "Join current and daughter records",
          "/sources/plan_OW-09", ("priority-24-native-product-access",), status="partial",
