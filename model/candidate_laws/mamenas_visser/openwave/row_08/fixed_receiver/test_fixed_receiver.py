@@ -29,14 +29,43 @@ def test_complete_receiver_record():
                 assert not positive
 
 
-def test_missing_source_is_rejected(monkeypatch):
+@pytest.mark.parametrize("damage", ["missing_source", "missing_host", "host_weight", "source_energy", "host_eligibility"])
+def test_damaged_enrollment_is_rejected(monkeypatch, damage):
     rows = json.loads(measure.ARCHIVE.read_bytes())
-    rows["source_rows"].pop()
+    if damage == "missing_source":
+        rows["source_rows"].pop()
+    elif damage == "missing_host":
+        rows["reference_rows"].pop()
+    elif damage == "host_weight":
+        rows["reference_rows"][0]["probability"] *= 2
+    elif damage == "host_eligibility":
+        rows["reference_rows"][0]["cold_pair_eligible"] = True
+    else:
+        rows["source_rows"][0]["clock_discrepancy"] = 1
 
     class Missing:
         def read_bytes(self):
             return json.dumps(rows).encode()
 
     monkeypatch.setattr(measure, "ARCHIVE", Missing())
-    with pytest.raises(ValueError, match="Missing archived source outcome"):
+    with pytest.raises((ValueError, AssertionError)):
         measure.spectrum_and_census()
+
+
+def test_impossible_path_and_negative_detector_probability_are_rejected():
+    board = measure.federation(0)
+    for path in ((0, board.n), (0, 0), (0, 1, 0)):
+        with pytest.raises(ValueError, match="simple path"):
+            measure.passage(path, board)
+    with pytest.raises(ValueError, match="arrival probability"):
+        measure.coherent_arrivals(0, Fraction(-1, 2))
+
+
+def test_detector_counts_follow_the_supplied_arrival_distribution():
+    _, source = measure.spectrum_and_census()
+    path = measure.fixed_path(0, 0)
+    for where in (path[0], path[1], path[-1]):
+        result = measure.terminal_counts(source, 0, path, {where: 1})
+        matched = result["cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector"]
+        arrivals = matched.get("opposite/restored/restored/neutral/positive", 0)
+        assert Fraction(arrivals, result["denominator"]) == (Fraction(1, 648) if where == path[-1] else 0)

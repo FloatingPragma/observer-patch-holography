@@ -41,9 +41,20 @@ def spectrum_and_census():
         diagonal = m.conj().T @ source_h @ m
         close(diagonal - diagonal[0, 0] * np.eye(3), np.diag(levels[b]))
     archive = json.loads(ARCHIVE.read_bytes())
+    for field, source_file in (("law_sha256", Path(law.__file__)),
+                               ("protocol_sha256", HERE.parent / "particle_hole/PROTOCOL.md")):
+        if archive[field] != sha256(source_file.read_bytes()).hexdigest():
+            raise ValueError("Changed source law or enrollment protocol")
+    hosts = archive["reference_rows"]
+    if len(hosts) != len(PAIR):
+        raise ValueError("Incomplete host enrollment")
+    for row, ((a, i), (b, j)) in zip(hosts, PAIR, strict=True):
+        if row["record"] != [a, i, b, j] or row["cold_pair_eligible"] is not (i == j == 0 and a != b):
+            raise ValueError("Changed host enrollment")
+        close(row["probability"], 1 / len(PAIR))
     rows = archive["source_rows"]
     archived = {(tuple(row["input"]), row["source_sign"], tuple(row["output"])):
-                row["probability"] for row in rows}
+                row for row in rows}
     if len(archived) != len(rows):
         raise ValueError("Duplicate enrolled source outcome")
 
@@ -70,7 +81,11 @@ def spectrum_and_census():
                 if units:
                     if key not in archived:
                         raise ValueError(f"Missing archived source outcome {key}")
-                    close(archived.pop(key), units / 144)
+                    row = archived.pop(key)
+                    close(row["probability"], units / 144)
+                    close(row["clock_discrepancy"], 0)
+                    if row["output_heterogeneous"] is not (dst[0][0] != dst[1][0]):
+                        raise ValueError("Changed source output sectors")
                     result.append((src, sign, dst, units))
     if archived or sum(row[3] for row in result) != 144:
         raise ValueError("Incomplete source census")
@@ -109,8 +124,12 @@ def fixed_path(level, arm):
     raise ValueError("No path avoiding the second source endpoint")
 
 
-def passage(path):
+def passage(path, board):
     """All sign-unread permutation branches, merged only by payload location."""
+    if (len(path) < 2 or len(set(path)) != len(path)
+            or any(not 0 <= p < board.n for p in path)
+            or any(v not in board.neighbours[u] for u, v in zip(path, path[1:]))):
+        raise ValueError("A fixed route must be a simple path through adjacent ports")
     probabilities = Counter({path[0]: Fraction(1)})
     for u, v in zip(path, path[1:]):
         # A separately delivered witness receives the actual sign-dependent turn.
@@ -172,10 +191,14 @@ def source_counts(census, arm):
                 {f"{label}/{b}/{line}/{sign}": n for (label, b, line, sign), n in sorted(by_line.items())}}
 
 
-def terminal_counts(census, arm, size, transmitted, *, energy_on=True):
+def terminal_counts(census, arm, path, destination, *, energy_on=True):
     """Coarse-grain complete original-start fates by source and receiver observations."""
-    home = size // 2 if transmitted else size
-    remote = 1 if transmitted else 0
+    size = 2 ** (len(path) - 1)
+    if (not set(destination).issubset(path) or sum(destination.values()) != 1
+            or any(weight < 0 or (weight * size).denominator != 1 for weight in destination.values())):
+        raise ValueError("Invalid path weights")
+    home = int(size * destination.get(path[0], 0))
+    remote = int(size * destination.get(path[-1], 0))
     locations = (("home", home), ("corridor", size-home-remote), ("receiver", remote))
     all_starts = Counter()
     matched = Counter()
@@ -227,6 +250,8 @@ def comparison_channel():
 
 def coherent_arrivals(arm, passage_probability):
     """Terminal +/-/other probabilities without a source-sign or orbital-level selection."""
+    if arm not in (0, 1) or not 0 <= passage_probability <= 1:
+        raise ValueError("Invalid receiving arm or arrival probability")
     modes, gaps, _ = references()
     result = {}
     q = sp.Rational(passage_probability.numerator, passage_probability.denominator)
@@ -283,24 +308,24 @@ def run():
     by_length = {}
     for level, arm in product(range(3), range(2)):
         path = fixed_path(level, arm)
-        loc = passage(path)
+        board = federation(level)
+        loc = passage(path, board)
         # The receiving hand uses the same ordered local seam as the source hand.
         owner_base = 12 * (path[-1] // 12)
-        if owner_base + 1 not in federation(level).neighbours[owner_base]:
+        if owner_base + 1 not in board.neighbours[owner_base]:
             raise ValueError("Missing receiving clock seam")
         clock_edge = (owner_base % 12, (owner_base + 1) % 12)
         gamma, delta = law.cell_seam_terms(clock_edge)
         receiving_h = -law.THETA * (1j * np.sqrt(2) * gamma + 2 * delta)
         close(receiving_h, registered_generator())
         length = len(path) - 1
-        size = 2 ** length
         observation = {
             "coherent_launch_remote_plus_minus_other": coherent_arrivals(arm, loc[path[-1]]),
             "receiver_counts": {
-                "native": terminal_counts(native, arm, size, True),
-                "separate_source": terminal_counts(separate, arm, size, True),
-                "no_path": terminal_counts(native, arm, size, False),
-                "zero_generator": terminal_counts(native, arm, size, True, energy_on=False),
+                "native": terminal_counts(native, arm, path, loc),
+                "separate_source": terminal_counts(separate, arm, path, loc),
+                "no_path": terminal_counts(native, arm, path, {path[0]: 1}),
+                "zero_generator": terminal_counts(native, arm, path, loc, energy_on=False),
             },
         }
         if by_length.setdefault(str(length), observation) != observation:
