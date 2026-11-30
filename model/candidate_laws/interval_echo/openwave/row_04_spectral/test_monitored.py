@@ -33,7 +33,7 @@ def test_original_start_transcripts_on_both_sources(result):
             records = np.asarray(arm["all_records"])
             assert records.shape == (arm["alphabet"]**3, 8)
             assert records.sum() + result["commissioning_exhaustion"] == pytest.approx(1, abs=2e-10)
-        assert row["measured_floor"] > .99419
+        assert row["preview_floor"] > .99419
         native = row["transcripts"]["native"]["all_three"]
         assert sum(native) >= row["protected_weight"] - 2e-10
         assert native[-1] * 8 == pytest.approx(row["protected_weight"], abs=2e-10)

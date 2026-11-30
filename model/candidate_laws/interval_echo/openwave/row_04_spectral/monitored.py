@@ -126,10 +126,10 @@ def run():
             state = source[:, column]
             i, j = (tree.index[tuple(p)] for p in choice["paths"])
             weight = (1 - failed) * abs(state[i] - state[j])**2 / 2
-            measured = original["simulated_witness_counts"]
-            require(len(measured) == 9 and all(type(n) is int and n >= 0 for n in measured)
-                    and sum(measured) == SHOTS, "incomplete launch bank")
-            floor = witness_floor(measured[-2] / SHOTS, coverage)
+            preview = original["simulated_witness_counts"]
+            require(len(preview) == 9 and all(type(n) is int and n >= 0 for n in preview)
+                    and sum(preview) == SHOTS, "incomplete launch bank")
+            preview_floor = witness_floor(preview[-2] / SHOTS, coverage)
             opposite = state.copy()
             opposite[tree.sites == tree.sites[j]] *= -1
             arms = {}
@@ -147,11 +147,11 @@ def run():
                 shared = arms[label]["all_three"]
                 require(abs(8 * shared[-1] - weight) < TOL and sum(shared) + TOL >= weight,
                         "the three readings changed the protected signed component")
-            require(floor >= BENCHMARK and weight >= BENCHMARK, "launch misses the spectroscopy gate")
+            require(preview_floor >= BENCHMARK and weight >= BENCHMARK, "launch misses the spectroscopy gate")
             require(8 * arms["split"]["all_three"][-1] <= .5 + TOL, "split detector kept the phase")
             require(8 * arms["reversed_phase"]["all_three"][-1] <= 1 - weight + TOL,
                     "source phase control accepted")
-            results.append({"strength": strength, "column": column, "measured_floor": floor,
+            results.append({"strength": strength, "column": column, "preview_floor": preview_floor,
                             "protected_weight": float(weight), "transcripts": arms})
     require(len(results) == 33, "missing a signed source or the clock refusal")
     return {"boards": grids, "exposures": TIMES, "commissioning_exhaustion": failed,
@@ -167,7 +167,7 @@ if __name__ == "__main__":
         cohorts = [c for c in result["cohorts"] if "column" in c]
         result = {"boards": result["boards"], "calibrated_releases": len(cohorts),
                   "unresolved": [c for c in result["cohorts"] if "column" not in c],
-                  "minimum_measured_floor": min(c["measured_floor"] for c in cohorts),
+                  "minimum_preview_floor": min(c["preview_floor"] for c in cohorts),
                   "minimum_protected_weight": min(c["protected_weight"] for c in cohorts),
                   "three_native_and_signed_min": min(c["transcripts"]["native"]["all_three"][-1] for c in cohorts),
                   "three_split_and_signed_max": max(c["transcripts"]["split"]["all_three"][-1] for c in cohorts)}
