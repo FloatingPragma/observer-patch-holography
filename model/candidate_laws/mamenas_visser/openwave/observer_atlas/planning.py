@@ -214,12 +214,12 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('Paired routes resolve two optical responses at a common gap and detect their longitudinal weight. Keyed hops and orbital clocks give different X travel records. '
-                'The next tests seek <a href="#photon-dispersion">a delivered transverse pair at measured momentum</a>, '
-                '<a href="#native-four-momentum">an independent spatial displacement and native work</a>, '
-                '<a href="#neutral-tags">flavour-sensitive partner tags at matched finite charge</a> and '
-                '<a href="#boson-tags">a native implementation of the commanded scalar step</a>. '
-                '<a href="#archive-shared-gap-polarization">Read the four latest experiments</a>.')
+        text = ('The lower optical line gives standing spatial parity on the retained apertures. Both orbital rulers forecast their held turn and disagree on the X displacement. '
+                'The next tests seek <a href="#photon-dispersion">a signed propagation phase through successive apertures</a>, '
+                '<a href="#native-four-momentum">a ruler shared across sectors and native work</a>, '
+                '<a href="#neutral-tags">species selectivity within matched charged bookings</a> and '
+                '<a href="#boson-tags">a native scalar return with matched link circulation</a>. '
+                '<a href="#archive-retained-momentum-aperture">Read the four latest experiments</a>.')
     else:
         text = ('Find <a href="#priority-2-native-handed-field">a native signed field read on the lender</a>, '
                 'test <a href="#priority-22-native-centre-composition">a distinct native centre composition</a>, '

@@ -162,6 +162,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** Both phase outcomes retain the same finite Coulomb dipole after each of three measured charge transfers on the two central links. The field bank resolves unit loss and gain with radii below 0.048, including the original background word and refusals. [Phase-tagged dipole](lean_lepton_evidence/phase_tag_dipole/README.md)
 - **Weak bosons and scalar.** A supplied two-order comparison selects either commanded compensated unit step on matched scalar records. A calibrated signed phase repairs both directions of a phase-only mismatch. The rotated count-matched overlap retains a false-command floor of one ninth. [Ordered scalar and charge comparison](boson_search/scalar_ordered_ladder/README.md)
 
+### Spatial readings, booked partner clocks and link circulation
+
+- **Photon.** The lower clock line has even or odd standing parity at both signed apertures on the six retained routes. A turn of either local reference supplies opposite phase contrasts without translating the excitation. Sharp pickup removes the spatial phase contrast. [Signed optical aperture](boson_search/retained_momentum_aperture/README.md)
+- **Electron.** Two native orbital rulers independently predict the held rotor and give disjoint ranges for the same two X chords after normalizing on the same side. A common displacement standard and motion-dependent work remain open. [Matched orbital rulers](lepton_search/x_orbital_rulers/README.md)
+- **Neutral leptons.** Both phase outcomes carry the same finite charge dipole. The originally marked partner clock varies with the booking and accounts for the observed pooled preference up to 1.213 percentage points. At fixed booking the partner and neutral records factor. [Matched partner clock records](lean_lepton_evidence/partner_clock_tags/README.md)
+- **Weak bosons and scalar.** Direct and detour scalar returns carry the same charge step and different circulation. A supplied closed-link correction restores command selection on matched scalar records when a copy of the old field word is absent. [Scalar return circulation](boson_search/scalar_return_circulation/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
