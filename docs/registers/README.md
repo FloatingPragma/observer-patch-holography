@@ -1,5 +1,7 @@
 # Progress tracking
 
+Grade each physical premise by the [observer-record rule](../../AGENTS.md#closing-a-physical-premise). When the calibrated observation establishes its antecedent and all other hypotheses hold, credit the theorem's conclusion on that same construction and domain. An experiment that measures only a related quantity leaves the transfer between them to establish.
+
 OPH tracks progress in two places with two different questions.
 
 | | Model and law evaluation | Global completion ledger |

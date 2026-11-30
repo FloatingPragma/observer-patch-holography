@@ -1,12 +1,18 @@
 # Repository guidance for agents
 
-**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED, AGREED-ON CONSENSUS FACTS.**
 
 ## Closing a physical premise
+
+Ports, seams and cells are computing hardware. Observers reconstruct distance, time, fields and particles from their shared records. Compare those records with laboratory or astronomical observations through calibrated readers. An internal amplitude, coordinate, scheduler tick or cell count enters a physical inference through its demonstrated relation to what observers can read.
 
 Write the finite implication in the language of observers. Identify the hypothesized effect, the preparations and shared readings that establish it, and the records that the theorem says must follow. A measurement of that exact effect **closes the premise** when it establishes the theorem's statement on the same construction, at the stated resolution and throughout the claimed domain. Once every premise is discharged, the chain proves its observable conclusion. A separate direct detection of the conclusion is an independent test. It is unnecessary for that inference, including when the conclusion is too weak to measure locally.
 
 For gravity, two observers might establish a signed overlap correlation by comparing local readings. To close a gravity claim, the theorem must take that very correlation, with its reference and normalization, and imply the extra attraction macroscopic observers infer from their clocks and trajectories. An unproved identification with stress is itself a premise. Apply the same rule to every OPH field, force and particle. Carry finite-count uncertainty through the theorem. Distinguish a proof on the executable model from a measurement in a physical laboratory by identifying where the records were obtained.
+
+For an entropy change in a reconstructed volume, identify the region by the observers' ranging procedure and define the entropy from the outcomes of a specified reader. Compare like preparations, account for energy and work exchanged with the controller, and state the consistency relation and its uncertainty. An entropy change becomes evidence of an inconsistency only when the calibrated records violate that relation under its hypotheses. Where a theorem connects those records to gravity, measure its antecedent on that region and carry its conclusion to the larger-scale observer readouts.
+
+Use the [public simulation archive](https://floatingpragma.ai/experiments/lss202-data.html) when it contains the required records. Bind the law, run, address or sampled region, observation window, reader and input digest. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
 
 Research results belong in the papers, the Lean library and the code. The
 [writing style guide](docs/policies/STYLE_GUIDE.md) binds all prose. When a calculation is corrected, replace its claims in the active papers, summaries and evaluation. Present the strongest supported result, its uncertainty and the controls that distinguish competing explanations.

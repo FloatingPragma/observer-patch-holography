@@ -1,6 +1,6 @@
 # Evaluating a candidate
 
-**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED, AGREED-ON CONSENSUS FACTS.**
 
 An experiment can establish the source of an effect that is too weak to detect with that instrument. Grade the consequence as demonstrated on the candidate when a finite theorem takes precisely those measured records, every other premise holds on the same construction, and the conclusion covers the criterion within the established bounds. Cite the experiment and theorem together. [Premise closure](../../AGENTS.md#closing-a-physical-premise)
 

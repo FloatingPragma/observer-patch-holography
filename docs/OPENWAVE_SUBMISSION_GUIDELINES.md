@@ -1,6 +1,6 @@
 # OpenWave Submission Guidelines
 
-**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED, AGREED-ON CONSENSUS FACTS.**
 
 A finite theorem can establish a row's observable consequence from an experimentally accessible precursor. Name what each observer records, how their comparison establishes the exact premise, and which theorem forces the claimed shared records to follow. When every premise on that construction and domain is established, the chain is complete even if the final effect is below the local detector's sensitivity. Include the propagated uncertainty and address the actual published criterion, including any explicitly requested platform experiment. [Research instructions](../AGENTS.md#closing-a-physical-premise)
 
