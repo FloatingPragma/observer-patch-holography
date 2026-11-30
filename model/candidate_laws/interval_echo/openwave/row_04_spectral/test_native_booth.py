@@ -2,6 +2,7 @@ import numpy as np
 import pytest
 
 from . import native_booth as booth
+from .phase_reader import effects
 
 
 @pytest.fixture(scope="module")
@@ -46,3 +47,20 @@ def test_all_raw_branches_and_signed_spectator(material):
                                   for w in tree.paths])
             second = identity - first_leaf
             np.testing.assert_array_equal(first_leaf @ coherence @ first_leaf + second @ coherence @ second, 0)
+
+
+def test_immediate_booth_acceptance_cannot_resolve_relative_phase(material):
+    trees, choices = material
+    for tree in trees:
+        for choice in choices:
+            codes, accepted, _ = booth.codes(tree, choice)
+            location = np.diag((codes == accepted).astype(int))
+            signed_click = effects(tree, choice["paths"], -1)[-1]
+            left, right = (tree.index[tuple(path)] for path in choice["paths"])
+            for relative_sign, expected_click in ((1, 0), (-1, 1/8)):
+                # Integer amplitudes and a dyadic click effect give exact probabilities.
+                ray = np.zeros(len(codes), dtype=int)
+                ray[left], ray[right] = 1, relative_sign
+                after = location @ ray
+                np.testing.assert_array_equal(after, ray)
+                assert (after @ signed_click @ after) / (ray @ ray) == expected_click
