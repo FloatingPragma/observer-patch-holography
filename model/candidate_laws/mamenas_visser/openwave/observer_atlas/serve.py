@@ -726,8 +726,11 @@ def observer_metrology(targets):
                          for level,bank in lab["all_start_collection"].items()} for lab in sample["labs"].values()]}
             for filename in ("README.md", "PROTOCOL.md", "results.json", "MatchedWire.lean", "REVIEW.md", "REVIEW.json"):
                 source_key="matched_wire_"+filename.replace(".","_").lower()
-                title = "Frozen source/time/wire review" if filename.startswith("REVIEW.") else "Same-pair matched-clock export"
-                SOURCES[source_key]=(title+" · "+filename,location / filename)
+                if filename.startswith("REVIEW."):
+                    review_folder = REVIEW_PACKETS / "row_08_submission/evidence/row_08/matched_clock_wire"
+                    SOURCES[source_key] = ("Frozen source/time/wire review · " + filename, review_folder / filename)
+                else:
+                    SOURCES[source_key] = ("Same-pair matched-clock export · " + filename, location / filename)
                 evidence.append(source_key)
         if key == "decay_products":
             evidence.append("ow09_full_packet")
