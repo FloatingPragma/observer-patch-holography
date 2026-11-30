@@ -1,16 +1,5 @@
 [
   {
-    "row": 26,
-    "effort": 3,
-    "graph_title": "Identify the original controller energy reservoir",
-    "task": "Measure original controller and source work on the same proper strain",
-    "decision": "Identify a native energy store used by the matched seam turn and its refresh, then verify signed debit and gain on its kept and refused flags. Carry the ranged dilation, compensated strain and actuator-off controls to a source-native proper-volume instrument.",
-    "evidence": "sources/ranged_strain_work",
-    "observed": "Two range clocks and diagonal checks recover the supplied dilation. The independent directional work calibration predicts its pressure secant. Compensated strain keeps volume fixed while work changes.",
-    "observed_source": "/sources/ranged_strain_work",
-    "key": "priority-26-native-controller-reservoir"
-  },
-  {
     "row": 24,
     "effort": 3,
     "graph_title": "Transport the daughter address and resolve its products",
@@ -22,36 +11,47 @@
     "key": "priority-24-daughter-selector-transport"
   },
   {
-    "row": 2,
-    "key": "priority-2-charge-sector-floor",
+    "row": 26,
     "effort": 3,
-    "graph_title": "Calibrate the marked-to-clear energy floor",
-    "task": "Compare marked and clear cold floors with a calibrated charge store",
-    "decision": "Use the returned orbitals and matched cold stocks to set the intrasection gaps. Then enroll a reversible marked-to-clear conversion with an independent charge and work store. Read both floors, signed field and refunds on the same four loads.",
-    "evidence": "sources/native_cut_calorimetry",
-    "observed": "Both archived marks carry one measured rung above same-charge cold stocks through the retained return. The two cold stores and residual recover the rungs. Connected orbital work encloses zero.",
-    "observed_source": "/sources/native_cut_calorimetry"
+    "graph_title": "Measure refresh work on the original controller",
+    "task": "Read the native controller reservoir before and after original record refresh",
+    "decision": "Enroll the actual record and reset operations with independent energy references at each boundary. Compare the same kept and idle words, recording any heat, work or residual, then reproduce this comparison on an independently ranged proper strain.",
+    "evidence": "sources/native_refresh_work",
+    "observed": "The archived centre gives zero mean material work on fixed native references. Both cold control endpoints gain on 182 settings, with independent supplied reserve debits. Copying the work record prevents some refunds.",
+    "observed_source": "/sources/native_refresh_work",
+    "key": "priority-26-controller-record-refund"
+  },
+  {
+    "row": 2,
+    "key": "priority-2-same-cycle-charge-standard",
+    "effort": 3,
+    "graph_title": "Anchor the charge-sector floor to a calibrated work ledger",
+    "task": "Measure native loading across charge sectors against an independent reference",
+    "decision": "Measure preparation and refund against an independently calibrated charge and work reservoir with the signed field and accepted load recorded. Compare all four loads and retain the common total-charge offset allowed by the cold placement test.",
+    "evidence": "sources/charge_sector_floor",
+    "observed": "The native coherent cold comparison gives a relative placement gap near 0.544 per hold. Reversal reverses it. A matched supplied work exchange resolves the signed gap while the native shelf stays unchanged.",
+    "observed_source": "/sources/charge_sector_floor"
   },
   {
     "row": 22,
-    "key": "priority-22-protected-native-centre",
+    "key": "priority-22-collective-native-centre",
     "effort": 3,
-    "graph_title": "Authenticate a native centre operation",
-    "task": "Isolate a native material centre operation against an independently protected reference",
-    "decision": "Check phase isolation by direct reads on both local rails before reunion. Enroll a native candidate centre operation on the sensed material and compare work on the same two branches at independently calibrated distances.",
-    "evidence": "sources/local_centre_witness",
-    "observed": "The protected same-rung reference resolves a supplied material phase before reunion and rejects an outer routing phase. A phase on the reference with compensating routing reproduces the full law.",
-    "observed_source": "/sources/local_centre_witness"
+    "graph_title": "Test a native collective colour encoding",
+    "task": "Read a centre action on a native collective material code",
+    "decision": "Look for a transported collective mode whose independently clocked native operation escapes the real single-rung obstruction. Read both protected references and the local work records on the same heralded starts, with independent proper-distance controls.",
+    "evidence": "sources/protected_native_centre",
+    "observed": "An independent bypass detects phase on a single reference rail. Every posted native turn on the real middle rung gives a real amplitude, even when the threefold return is close. The cubic scalar control has a resolved imaginary response.",
+    "observed_source": "/sources/protected_native_centre"
   },
   {
     "row": 20,
     "effort": 3,
-    "graph_title": "Find an ordinary marked energy transfer",
-    "task": "Enroll a native link that transfers the measured marked-sector gap",
-    "decision": "Keep the authentic formed material and compare it with the same cold marked receivers. Test a live native link for signed source loss and reserve-corrected gain before either endpoint report. Measure proper range independently of booking offers.",
-    "evidence": "sources/formed_source_work",
-    "observed": "The archived marked material carries one mean rung on sixteen held dates. The ordinary route gives zero corrected work. Independently matched retained receivers give mean gains of 1/2 and 1/128 rung.",
-    "observed_source": "/sources/formed_source_work",
-    "key": "priority-20-marked-native-delivery"
+    "graph_title": "Isolate energy delivery beyond the replayed comparison",
+    "task": "Test a native field mediator against source-removed word replay",
+    "decision": "Keep the paired receiver energy records and independently replay the complete booked word. Add a metered native candidate field boundary and require an opposite-signed source loss and corrected gain absent under source removal. Remeasure the transfer distance independently.",
+    "evidence": "sources/coherent_gateway_history",
+    "observed": "Changing the source phase changes the live comparison word. Replaying the entire word without that source reproduces the receiver energy law. Separate reserves balance the apparent coincident source loss and receiver gain.",
+    "observed_source": "/sources/coherent_gateway_history",
+    "key": "priority-20-source-removal-field"
   }
 ]

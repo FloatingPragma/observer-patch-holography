@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "charge_sector_floor": ("Read the signed cold placement gap and test a reversible work conversion", OPENWAVE / "row_02/charge_sector_floor/README.md"),
+    "protected_native_centre": ("Check the protected phase reference through an untouched local bypass", OPENWAVE / "row_22/protected_native_centre/README.md"),
+    "coherent_gateway_history": ("Compare coherent gateway work before and after source removal", OPENWAVE / "row_20/coherent_gateway_history/README.md"),
+    "native_refresh_work": ("Meter material and reservoir work on the archived centre turns", OPENWAVE / "gravity_geometry/row26_stationarity/native_refresh_work/README.md"),
     "native_cut_calorimetry": ("Weigh native returned orbitals at the held preparation cut", OPENWAVE / "row_02/native_cut_calorimetry/README.md"),
     "local_centre_witness": ("Read the sensing phase locally before the routing comparison", OPENWAVE / "row_22/local_centre_witness/README.md"),
     "formed_source_work": ("Audit the actual formed source and energy-matched receivers", OPENWAVE / "row_20/formed_source_work/README.md"),

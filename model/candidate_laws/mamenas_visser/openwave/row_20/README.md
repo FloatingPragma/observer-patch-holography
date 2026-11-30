@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+Twenty uninterrupted ordinary sweeps transmit a marked source phase dependence to the cold near receiver. The entire local history is reproduced with the source removed and only the posted gateway counts supplied. Signed raw source-loss and receiver-gain coincidences leave zero corrected work in both independent endpoint meters. [Coherent live gateway and whole-history control](coherent_gateway_history/README.md)
+
 A freely formed level-202 source gives one independently measured marked rung of mean excess energy on all 16 held dates. Both local reserve meters account for every material change on all seven native contacts. A supplied matched marked path gives mean corrected work of 1/2 rung at one booked offer and 1/128 at seven offers, with both endpoint reports withheld. [Formed source and ranged cold pickup](formed_source_work/README.md)
 
 Sharp hot and cold releases two calibrated rungs apart give the same ordinary receiver law on 16 held dates. All ordinary material gains are covered by local reserves. Retaining the material output of each SWAP on a supplied path gives phase-even work at pickups one and seven independently measured offers from the source, with hot arrival probabilities 1/2 and 1/128. [Hot/cold comparison and contact-cut controls](phase_even_work_pickup/README.md)

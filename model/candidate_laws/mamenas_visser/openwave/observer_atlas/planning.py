@@ -220,10 +220,10 @@ def next_experiments(route):
                 '<a href="#neutral-tags">a native coherent charged current</a> and <a href="#boson-tags">a scalar coupling on the signed weak action</a>. '
                 '<a href="#archive-neutral-sign-eraser">Read the four latest experiments</a>.')
     else:
-        text = ('Compare <a href="#priority-2-charge-sector-floor">marked and clear cold energy floors</a>, '
-                'authenticate <a href="#priority-22-protected-native-centre">a protected native centre read</a>, '
-                'enroll <a href="#priority-20-marked-native-delivery">an ordinary marked energy transfer</a>, '
-                'and find <a href="#priority-26-native-controller-reservoir">the original controller energy store</a>. '
+        text = ('Calibrate <a href="#priority-2-same-cycle-charge-standard">the cross-sector work reference</a>, '
+                'test <a href="#priority-22-collective-native-centre">a collective centre operation</a>, '
+                'compare <a href="#priority-20-source-removal-field">field work against source-removed replay</a>, '
+                'and follow <a href="#priority-24-daughter-selector-transport">the daughter address and neutral outlet</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

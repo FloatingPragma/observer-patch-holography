@@ -1,5 +1,7 @@
 # OW-26 · Newtonian gravity between masses
 
+The archived level-202 centre reproduces 240,000 comparison bits and 24,000 detector bits. The original real-stock material has zero mean work on fixed calibrated clocks. Replays on independently prepared cold stocks require a resolved external debit on 182 appointments. Copying the supplied battery record can prevent refund. [Centre work and independently metered refresh](../gravity_geometry/row26_stationarity/native_refresh_work/README.md)
+
 Two reciprocal range clocks give a common dilation volume in a supplied orthogonal fixture. Independently metered work predicts the held pressure secant there. A compensated strain changes work at identical fixture volume, and swapping the kept and refused reset routes reverses work at fixed geometry. The original controller energy and proper geometry on that same native source remain open. [Ranged dilation, held work and finite implications](../gravity_geometry/row26_stationarity/ranged_strain_work/README.md)
 
 On the uncompensated source, matching the full twelve-tag law removes the measured volume contrast on both calibrated clocks, while the selected admission work remains separated from zero. The emitted material law and the controller ledger are independent premises for physical pressure. [Matched source and controller work](../gravity_geometry/row26_stationarity/word_matched_work/README.md)
