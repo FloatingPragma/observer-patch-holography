@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+A commissioned two-ended receiver recovers a fresh phase key exactly only after comparing both local records. The join time follows the independently calibrated report route on the charge board and the level-13 and level-202 cuts. The complete far marginal is key independent before the report. [Collective receiver and timed readout](coincidence_receiver/README.md)
+
 At fixed stations, changing the enabled home gateway changes the authenticated range and the retained-marker transit on the charge board and on documented cuts of the level-13 and level-202 carriers. Cutting the intermediate relays erases every distant reply with a successful adjacent control. [Terminal relay cut and independent clocks](relay_cut/README.md)
 
 The retained material marker and the authenticated relay clock give incompatible range scales on the intact 320-owner board. The held third port resolves the difference at both stations. [Two rulers at the charge ports](independent_rod/README.md#a-material-ruler-at-the-same-charge-ports)

@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 3983,
+  "surface_count": 3999,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -10356,6 +10356,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/compensated_pair/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/compensated_pair/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_02/conversion_calibration/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12096,7 +12106,17 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/charged_address_doublet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/closed_return/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/coherent_optical_work/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12136,6 +12156,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/posted_charge_memory/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/posted_polarization/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12147,6 +12172,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/scalar_neutral_mixing/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/sourced_field_capture/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12192,6 +12222,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/NEUTRAL_PHASE_CURRENT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/NEUTRAL_PHASE_FRAME.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12307,6 +12342,16 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/spectator_x_recoil.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_gauss_work/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_hop_reciprocity/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12671,6 +12716,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/coincidence_receiver/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/coincidence_receiver/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12986,6 +13041,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_22/interacting_link/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -13007,6 +13072,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_22/lean_10m_evidence/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/lean_10m_evidence/THIRD_BOOKING_TRIALITY.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -13202,6 +13272,16 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_24/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_24/committed_bond_current/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_24/committed_bond_current/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

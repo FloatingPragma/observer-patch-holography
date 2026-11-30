@@ -1,5 +1,7 @@
 # Charged daughters, neutral products and flavour records
 
+On the archived X cell, a two-stock phase reader finds the tag across the boundary whenever only one stock moves under retained service. One half of all starts split the stocks and one quarter deliver both. The ordinary menu leaves the tag at home. A same-source decay-current claim requires an ordinary charge and product read on the whole emission. [Joined orbital and crossing records](committed_bond_current/README.md)
+
 On the 10M X donor the two-end axial sum falls by 0.07683 with zero ordinary charge crossings. The source-off, reversed and retained controls distinguish that local change from a conserved boundary current. [Axial and crossing records](current_coincidence/README.md#can-an-axial-reading-carry-a-conserved-current)
 
 The registered product service keeps the independently calibrated charge profile fixed on every enrolled extended face. A retained-comparison control on the same faces supplies both routes and a signed transfer fringe. The result excludes the proposed routes for that material charge under the registered service. A charge carried by an identified excitation family or by the field requires its own continuity and receiver records. [Extended faces and signed transfer controls](current_coincidence/README.md)

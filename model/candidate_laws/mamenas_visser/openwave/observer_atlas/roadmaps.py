@@ -41,6 +41,14 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("priority-2-charge-conversion", "Compare connected phase on two independent reference placements", "/sources/compensated_pair", row=2,
+         outcome="All four connected phase comparisons on the level-13 stations cover zero. The calibrated phase read distinguishes a change at a single reference assignment. Two complete cost assignments remain observationally identical.", completed=True),
+    Task("priority-20-interior-ranging", "Compare a two-ended receiver with a local interior key read", "/sources/coincidence_receiver", row=20,
+         outcome="The supplied coherent pair decodes the key in joined parity while both local readers are at chance. The first joint key becomes available at the booked surface relay times on the charge board and both sphere archives.", completed=True),
+    Task("priority-22-held-work", "Compare held-pair work, two-end covariance and cold relaxation", "/sources/held_work", row=22,
+         outcome="The same archived pair has equal additive material and relaxation ledgers after copying the pair at both held placements. At the three-tick placement the two-ended detector distinguishes their 128-sweep joint rung law by total variation 0.35012.", completed=True),
+    Task("priority-24", "Compare a two-stock tag with two signed boundary counters", "/sources/committed_bond_current", row=24,
+         outcome="The retained test transfers both stocks on one quarter of starts and splits them on one half. The signed tag survives the split in the cross-boundary read. Ordinary service gives zero transfers at all 81 booking settings.", completed=True),
     Task("priority-2-reference-work", "Measure reversible charging across inventories", "/sources/reversible_charging", row=2,
          outcome="The archived receiver loads on half of retained offers and returns the mark on one quarter of starts. All paths preserve total inventory. An activity-calibrated supplied converter resolves the planted pair cost.", completed=True),
     Task("priority-22-native-separation-work", "Compare native extraction at two keyed pair separations", "/sources/ranged_extraction", row=22,
@@ -273,22 +281,22 @@ SMART_COMPLETED = (
 
 SMART_JOINS = (
     Task("colour-records", "Identify colour on moving material",
-         "/sources/interacting_link", ("priority-22-held-work",), status="partial",
+         "/sources/interacting_link", ("priority-22-interaction-work",), status="partial",
          observed="The native battery resolves the same pairing contrast after both ranged preparations. The net readout depends on the sign reset. In the 10M shortlist all 78 original readers admit both a triplet-ray and an adjoint-tensor description.",
          observed_source=f"{MV_EVIDENCE}/row_22/lean_10m_evidence/COLOUR_IDENTITY.md"),
     Task("charged-records", "Identify and weigh charged matter",
-         "/sources/pair_removal_spectroscopy", ("priority-2-charge-conversion",), status="partial",
+         "/sources/pair_removal_spectroscopy", ("priority-2-compensator-work",), status="partial",
          observed="The 10M X donor has a calibrated finite charge and reaches a clear port under retained service. The direct generator reading has zero rung change. The fixed X label also loses its first-booking rank on later dates.",
          observed_source="/sources/archived_species_tests"),
     Task("field-records", "Compare moving clocks and field probes",
-         "/sources/single_source_axes", ("priority-20-interior-ranging",), status="partial",
+         "/sources/single_source_axes", ("priority-20-local-key",), status="partial",
          observed="Surface arrivals predict held work. Both ranging clocks respond to gateway diversion, and the relay cut erases the distant key. On the 10M optical route, two-hop shared signs respond to the source while the distant terminal detectors stay fixed.",
          observed_source=f"{CUT_EVIDENCE}/boson_search/photon_routes.md"),
     Task("gravity-records", "Attach stress to measured geometry",
-         "/sources/gravity_chain", ("priority-26-controller-contrast", "priority-20-interior-ranging"), status="open", effort=3,
+         "/sources/gravity_chain", ("priority-26-controller-contrast", "priority-20-local-key"), status="open", effort=3,
          observed="The fixed-volume entropy and area implication applies to the conditioned cell. Kept and refused payments give opposite work slopes, and the second calibrated clock reverses the volume contrast."),
     Task("decay-records", "Join current and daughter records",
-         "/sources/plan_OW-09", ("priority-24",), status="partial",
+         "/sources/plan_OW-09", ("priority-24-emission-bond",), status="partial",
          observed="Retained service carries the X orbital to a clear port. On its ordinary booking the source loses axial population with zero receiver gain. A conserved multi-port reading is needed for a decay-current inference.",
          observed_source="/sources/held_current_release"),
 )

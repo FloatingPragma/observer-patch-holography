@@ -220,9 +220,9 @@ def next_experiments(route):
                 'a <a href="#colour-tags">repeatable centre read</a> and a <a href="#boson-tags">native dressed charge exchange</a>. '
                 '<a href="#archive-optical-coherent-work">Read the four latest experiments</a>.')
     else:
-        text = ('Compare a <a href="#priority-24">multi-port charge and boundary flux</a>, '
-                '<a href="#priority-2-charge-conversion">complete rest work</a> and '
-                '<a href="#priority-22-held-work">holding work at calibrated separations</a>. '
+        text = ('Calibrate the <a href="#priority-2-compensator-work">rest-work references</a>, '
+                'measure <a href="#priority-22-interaction-work">connected work on colour endpoints</a>, '
+                'and compare <a href="#priority-24-emission-bond">the daughter and neutral products on one event</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

@@ -15,11 +15,11 @@ class Followup:
 
 
 SMART_OUTCOMES = {
-    "colour-records": "Freeze a conjugate-pair preparation and a centre-sensitive reader that distinguishes the arriving stock from a routing blank. Read the unfiltered pair witness and fractional signed response on the transported stock. Compare the full cost of native extraction at two ranged separations against the selective weight and sign-reset controls.",
+    "colour-records": "Freeze a conjugate-pair preparation and a centre-sensitive reader that distinguishes the arriving stock from a routing blank. Read the unfiltered pair witness and fractional signed response on the transported stock. Compare complete interaction work on the held pair at two physical distances. Use the equal additive cooldown and the joint covariance reading as controls.",
     "charged-records": "Enroll a freely formed carrier through a source-linked charge or daughter tag that persists on held bookings. Check it with a clear receiver and a marked-peer control. On that same arrival, measure signed physical charge, momentum and free-energy increment with apparatus work recorded. Use the spin and exchange tests on the enrolled carrier.",
     "field-records": "Check that the independently ranged rod and clock transfer to held motion settings. At an optical receiver compare source energy loss, receiver absorption and independently measured work on the same emission. Use the two-hop sign response and longitudinal-reference experiment as controls. A source-linked absorbed mode qualifies for the transverse dispersion test.",
     "gravity-records": "On the same proper ball, combine the measured work slope with independently ranged volume and area. Test whether that ordinary stress meets the finite stress-to-geometry premises at the ordinary coupling. Carry the errors to the predicted exterior clock or flight comparison.",
-    "decay-records": "Use the qualified current meter on one source whose daughter label persists on held dates. On the same emission compare parent loss, daughter gain, both neutral-product energy readings and apparatus work. Include source-off and changed-current histories and all refusals.",
+    "decay-records": "Attach the signed crossing and cross-boundary tag readers to one source whose daughter label persists on held dates. On the same emission compare parent loss, daughter gain, both neutral-product energy readings and apparatus work. Include source-off and changed-current histories and all refusals.",
 }
 
 

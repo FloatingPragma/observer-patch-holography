@@ -1,5 +1,7 @@
 # Does separating the colour pair advance a clock?
 
+Replay of the actual posted endpoint turns at both authenticated placements changes the held pair’s recorded material energy and its joint rung law. Coherent and copied preparations agree in both local marginals and in complete additive material work. The joint work read resolves coherence in a detector effect separate from the mean energy. Four cold taps recover every rung in their stores and residual counts. A string-tension inference requires the original drive work, a source-specific colour reading and an independent physical distance. [Held-pair comparison and finite reduction](held_work/README.md)
+
 On the original distance-five enrollments, two observers measured an exchange signature that travels across a gateway with the actual visitor on the same trials that write one link work unit. The pin and a routing vacancy are distinguishable even when they receive identical postings and write identical work. The resulting three-stock comparison follows the measured material spectra. [Transported endpoint fusion and work](transported_fusion/README.md)
 
 Both observers resolved an installed ±120° twist on the actual enrolled endpoints with a coherent address reader. A routing vacancy produced the same signal; the ordinary sharp endpoint records are twist-blind. The measured binary fusion law admits only the trivial fusion-preserving centre assignment. [Endpoint colour source comparison](endpoint_colour/README.md)

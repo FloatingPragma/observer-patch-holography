@@ -1,48 +1,5 @@
 [
   {
-    "row": 24,
-    "effort": 3,
-    "graph_title": "Read a multi-port current",
-    "task": "Test a joint multi-port charge and its signed flux",
-    "decision": "Enroll a charge carried by a correlation between ports and a separate oriented boundary meter. Use ordinary bookings to compare source loss and receiver gain with flux, including reversal, a clear blank and a retained transfer calibration. Require balance on the same source before attaching a daughter label.",
-    "evidence": "sources/held_current_release",
-    "observed": "The formed X donor loses 0.07683 axial units with zero receiver gain and zero crossings. A retained axial control gives one half for each of the three readings.",
-    "observed_source": "/sources/held_current_release"
-  },
-  {
-    "row": 2,
-    "key": "priority-2-charge-conversion",
-    "effort": 3,
-    "graph_title": "Identify a native neutral conversion",
-    "task": "Meter a native charge-changing conversion or prove complete local work support",
-    "decision": "On both background loads, measure conversion and return on the same independently clocked neutral reference. Join its work to all source, reservoir and controller costs. A complete separate-support theorem can fix the same contrast.",
-    "evidence": "sources/reversible_charging",
-    "observed": "The archived receiver loads on half of retained offers and returns the mark on one quarter of starts. All paths preserve total inventory. An activity-calibrated supplied converter resolves the planted pair cost.",
-    "observed_source": "/sources/reversible_charging"
-  },
-  {
-    "row": 22,
-    "key": "priority-22-held-work",
-    "effort": 3,
-    "graph_title": "Weigh the pair while held apart",
-    "task": "Measure complete holding work on an identified colour pair",
-    "decision": "At two independently measured physical distances, keep the identified colour pair apart and meter all preparation, holding, relaxation and reset work. Include a matched copy and a screening control.",
-    "evidence": "sources/ranged_extraction",
-    "observed": "At keyed ranges two and three, the native booking charges the battery on 3/32 of completed coherent pairs and 1/16 of copied pairs. Dumping the extra sign rungs reverses the net advantage.",
-    "observed_source": "/sources/ranged_extraction"
-  },
-  {
-    "row": 20,
-    "effort": 3,
-    "graph_title": "Enroll an independently ranged interior receiver",
-    "task": "Identify a receiver beyond the surface relay graph",
-    "decision": "Identify a receiving operation outside the tested surface routes. Require its fresh private-key return while intermediate relays are disabled and range the same receiver independently before transferring the charge-work calibration.",
-    "evidence": "sources/relay_cut",
-    "observed": "A gateway diversion changes half-return ticks from 5 to 19 on the charge board, 9 to 23 at level 13 and 6 to 14 on the level-202 cut. The terminal-only cut erases every distant reply while adjacent keys return.",
-    "observed_source": "/sources/relay_cut",
-    "key": "priority-20-interior-ranging"
-  },
-  {
     "row": 26,
     "effort": 3,
     "graph_title": "Calibrate controller work and proper strain",
@@ -52,5 +9,49 @@
     "observed": "The count banks retain all 63 veto masks and all 120 signed booking outcomes. Swapping kept and refused payments reverses the work slope, and the second calibrated clock reverses the volume contrast.",
     "observed_source": "/sources/controller_volume",
     "key": "priority-26-controller-contrast"
+  },
+  {
+    "row": 24,
+    "effort": 3,
+    "graph_title": "Read a tagged daughter and neutral together",
+    "task": "Join the original daughter and neutral emission on a boundary meter",
+    "decision": "Use the same parent, signed charge and independently resolved neutral products on one decay event. Keep cross-boundary joint records and all refused trials, and check whether the ordinary interaction gives the measured loss, gain and timed flux.",
+    "evidence": "sources/committed_bond_current",
+    "observed": "The retained test transfers both stocks on one quarter of starts and splits them on one half. The signed tag survives the split in the cross-boundary read. Ordinary service gives zero transfers at all 81 booking settings.",
+    "observed_source": "/sources/committed_bond_current",
+    "key": "priority-24-emission-bond"
+  },
+  {
+    "row": 2,
+    "key": "priority-2-compensator-work",
+    "effort": 3,
+    "graph_title": "Calibrate compensating work",
+    "task": "Calibrate the three compensating work terms against one neutral standard",
+    "decision": "Independently measure the two active-to-reference terms and the reference-to-reference term on the registered placement grid. Test the phase-to-complete-work calibration and propagate all four uncertainties into the active-pair work.",
+    "evidence": "sources/compensated_pair",
+    "observed": "All four connected phase comparisons on the level-13 stations cover zero. The calibrated phase read distinguishes a change at a single reference assignment. Two complete cost assignments remain observationally identical.",
+    "observed_source": "/sources/compensated_pair"
+  },
+  {
+    "row": 22,
+    "key": "priority-22-interaction-work",
+    "effort": 3,
+    "graph_title": "Measure connected work on colour endpoints",
+    "task": "Meter an interaction contribution on operationally identified colour endpoints",
+    "decision": "Enroll the held endpoints through an independent centre-sensitive read with a blank reference. Test a change in complete additive work under a shared interaction, with native drive energy and reset costs read at two physical ranges.",
+    "evidence": "sources/held_work",
+    "observed": "The same archived pair has equal additive material and relaxation ledgers after copying the pair at both held placements. At the three-tick placement the two-ended detector distinguishes their 128-sweep joint rung law by total variation 0.35012.",
+    "observed_source": "/sources/held_work"
+  },
+  {
+    "row": 20,
+    "effort": 3,
+    "graph_title": "Find a local interior key read",
+    "task": "Find a local receiving event that reads the key before endpoint comparison",
+    "decision": "At a candidate interior address, require a locally committed detector key before either endpoint share arrives. Compare with a fresh-key blank and a supplied local pickup, and use an independent physical range before applying the charge calibration.",
+    "evidence": "sources/coincidence_receiver",
+    "observed": "The supplied coherent pair decodes the key in joined parity while both local readers are at chance. The first joint key becomes available at the booked surface relay times on the charge board and both sphere archives.",
+    "observed_source": "/sources/coincidence_receiver",
+    "key": "priority-20-local-key"
   }
 ]

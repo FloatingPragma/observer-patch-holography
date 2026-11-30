@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "compensated_pair": ("Compare connected phase on two independent reference placements", OPENWAVE / "row_02/compensated_pair/README.md"),
+    "coincidence_receiver": ("Compare a two-ended receiver with a local interior key read", OPENWAVE / "row_20/coincidence_receiver/README.md"),
+    "held_work": ("Compare held-pair work, two-end covariance and cold relaxation", OPENWAVE / "row_22/held_work/README.md"),
+    "committed_bond_current": ("Compare a two-stock tag with two signed boundary counters", OPENWAVE / "row_24/committed_bond_current/README.md"),
     "reversible_charging": ("Measure reversible charging across inventories", OPENWAVE / "row_02/reversible_charging/README.md"),
     "ranged_extraction": ("Compare native extraction at two keyed pair separations", OPENWAVE / "row_22/ranged_extraction/README.md"),
     "relay_cut": ("Test for a keyed return with intermediate surface relays disabled", OPENWAVE / "row_20/relay_cut/README.md"),

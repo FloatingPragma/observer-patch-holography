@@ -6,11 +6,15 @@ The directed return-time theorem predicts the original voltage at every federati
 
 On the 320-owner charge board, the material marker and keyed clock fail the common-scale implication at the held third port. A line guide passes the same test. An interior receiver requires a separate ranged path. [Joint visit records](../row_20/independent_rod/README.md#a-material-ruler-at-the-same-charge-ports)
 
+The supplied coherent pair decodes the key in joined parity while both local readers are at chance. The first joint key becomes available at the booked surface relay times on the charge board and both sphere archives. [Held observation and finite implication](../row_20/coincidence_receiver/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
 
 On the same transported upper event, two cold receivers distinguish a coherent pair from the copied link by the weight they raise. Both take the same total energy. The extra 1/8 weight rung exceeds the extra 1/8 sign rung under the separately clocked dump reset. This supplies a measurable work contrast at one separation. Identifying a string tension requires a colour reader, native extraction and the complete work change with distance. [Transported pair and sign costs](../row_22/interacting_link/README.md#the-transported-pair-and-the-cost-of-reading-its-signs)
+
+The same archived pair has equal additive material and relaxation ledgers after copying the pair at both held placements. At the three-tick placement the two-ended detector distinguishes their 128-sweep joint rung law by total variation 0.35012. [Held observation and finite implication](../row_22/held_work/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -19,6 +23,10 @@ For the retained native seam offers, the initial sector-word distribution fixes 
 The four-load Gibbs odds compare charging costs when the common temperature, chemical activity and level multiplicities hold across the four preparations. Retained exchange in a finite mixed bank measures placement multiplicities at fixed total inventory. Its observed odds change with bank size. [Loading counts](../row_02/pair_removal_spectroscopy/README.md#does-mixing-a-finite-reservoir-calibrate-its-loading-work) · [Gibbs reference identification](../../../../../Lean/Thermodynamics/GibbsReferenceEnergyIdentification.lean)
 
 For OW-24, local continuity with any signed flux entails equal source loss and receiver gain. The ordinary X contact violates that necessary equality for the marked axial reading on a pair of ports. The retained axial control resolves a crossing. [Axial current](../row_24/current_coincidence/README.md#can-an-axial-reading-carry-a-conserved-current) · [Finite implications](smart_batch/ObserverComparisons.lean)
+
+All four connected phase comparisons on the level-13 stations cover zero. The calibrated phase read distinguishes a change at a single reference assignment. Two complete cost assignments remain observationally identical. [Held observation and finite implication](../row_02/compensated_pair/README.md)
+
+The retained test transfers both stocks on one quarter of starts and splits them on one half. The signed tag survives the split in the cross-boundary read. Ordinary service gives zero transfers at all 81 booking settings. [Paired charge and orbital comparison](../row_24/committed_bond_current/README.md)
 
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
