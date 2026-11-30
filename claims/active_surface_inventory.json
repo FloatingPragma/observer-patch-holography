@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4112,
+  "surface_count": 4116,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -12261,6 +12261,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/cold_optical_rebooking/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/collective_scalar_clock/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12352,6 +12357,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/scalar_booked_return/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/scalar_full_cell_return/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12501,6 +12511,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/charged_partner_retrodiction/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/native_sign_word/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12632,6 +12647,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_extended_rod/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_gauss_endpoint_ruler/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

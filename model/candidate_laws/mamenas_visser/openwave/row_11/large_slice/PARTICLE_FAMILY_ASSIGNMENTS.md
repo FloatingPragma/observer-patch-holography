@@ -176,6 +176,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** The same marked reference resolves three clear orbital tags above 98.70% after 512 prepared rounds. Both sign-history instruments transfer charge on half of starts. Keeping the full signs bounds the remaining two-line coherence below 0.07929. [Repeated partner decoder](lean_lepton_evidence/partner_repeat_decoder/README.md)
 - **Weak bosons and scalar.** Four booked local moves align the field words for the earlier supplied detours in both directions. Late routes reach the destination and leave a field mismatch at the cutoff. Copying one direct link before the correction keeps the wrong-command probability at one half. [Booked scalar return](boson_search/scalar_booked_return/README.md)
 
+### Rebooked absorption, endpoint work and independent partner readings
+
+- **Photon.** Rebooking the gateway after the collector carries the upstream phase to the cold receiver on the two-plus branch. Both accepted location laws agree for the two phase settings, and the local fringes have opposite signs. [Cold optical rebooking](boson_search/cold_optical_rebooking/README.md)
+- **Electron.** Both booked orders give the same Gauss-gradient squared distance to each X endpoint. The supplied full work controller refunds the electric and two-time magnetic surplus on the tagged arrival. Physical displacement and native free work remain open. [Gauss endpoint and refund](lepton_search/x_gauss_endpoint_ruler/README.md)
+- **Neutral leptons.** Two signed clear references predict the originally marked partner's terminal line above 99.82% on transported charge events. A stationary reference leaves the two opposite marked lines indistinguishable. [Independent partner prediction](lean_lepton_evidence/charged_partner_retrodiction/README.md)
+- **Weak bosons and scalar.** The full-cell late search yields 56 correct endpoint returns with distinct field words. One loop restores the direct reading and leaves five others different. Two fixed link comparisons distinguish every tested false return. [Full-cell scalar return](boson_search/scalar_full_cell_return/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
