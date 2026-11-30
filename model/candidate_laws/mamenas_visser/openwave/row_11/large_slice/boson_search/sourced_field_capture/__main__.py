@@ -27,7 +27,8 @@ FACES = tuple(face for face in combinations(range(12), 3)
 
 def field_read(boundary, curl, drive, pickup, source_amplitude, arrival):
     """Read independent signed store amplitudes and the staggered field work."""
-    potential = np.zeros((LAGS + 2, 30))
+    seam_count = boundary.shape[1]
+    potential = np.zeros((LAGS + 2, seam_count))
     far_flux = np.zeros(LAGS + 1)
     field_energy = np.zeros(LAGS + 1)
     source_out, pickup_out = source_amplitude, 0.
@@ -41,7 +42,7 @@ def field_read(boundary, curl, drive, pickup, source_amplitude, arrival):
         free_mid = (old_electric+free_electric)/2
         far_flux[step] = pickup @ here
         pickup_midpoints[step] = pickup @ free_mid
-        current = np.zeros(30)
+        current = np.zeros(seam_count)
         if step == 1 or step == arrival:
             mode, before = (drive, source_amplitude) if step == 1 else (pickup, 0.)
             # The local quarter-turn rotates the field's midpoint channel

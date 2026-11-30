@@ -104,6 +104,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Quarks and gluons | Compressing any one of three seam banks to its count forces zero conserved face class across the full record. With three complete banks a decoder fits opposite face classes retrospectively. No held appointment has both histories covered by the first-half fit. [Third-booking triality](../../row_22/lean_10m_evidence/THIRD_BOOKING_TRIALITY.md) |
 | Weak bosons | Coherent combinations of the archived posting histories can give a dark outcome without changing the charge at either address. The supplied dressed live swap moves one unit with compensating flux and passes the code and order comparisons. [Posted charge memory](boson_search/posted_charge_memory/README.md) |
 
+### Remote field support, work forecasts and phase controls
+
+| Candidate | Observer comparison |
+| --- | --- |
+| Photon | The booked six-owner carrier with only local faces gives zero remote field and pickup work. A supplied face along the return lets the distant owner read signed flux and a pickup gain of 0.0000414541 model energy at step 11. The 320 held ordinary appointments have zero change in marked load at either port. [Inter-owner field support](boson_search/cross_owner_field/README.md) |
+| Electron | On the prepared cold-magnetic instrument, six independent signed contrasts determine all work increments on the two X route orders. An independently read nineteen-face panel distinguishes the cold launch, commissioned cancellation and a field change invisible to an eighteen-face panel. [Independent X work forecast](lepton_search/x_work_readout/README.md) |
+| Colour | The prepared 27-level winding reference resolves opposite quarter-turn probabilities of 0.08302 and 0.91698 on the same X material and Gauss load. A blank with the same closed shift reproduces the fringe. [Winding reference](../../row_22/winding_colour_reference/README.md) |
+| Neutral leptons | On the same prepared charge-selected arrivals, equal signs give conditional Bell fidelity above 0.991. Opposite signs give a charge-rate imbalance above 0.908 and Bell fidelity below 0.676. The registered intervals cover both labs and all seven held bookings at 99%. [Same-event partner and phase read](lean_lepton_evidence/NEUTRAL_PARTNER_FIDELITY.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
