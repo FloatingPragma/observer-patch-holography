@@ -1,5 +1,7 @@
 # Does separating the colour pair advance a clock?
 
+On the four-work code, the independently emitted conjugate probes give opposite signed contact readings near ±0.110 in the work-matched clear comparison. The marked source keeps zero signed phase because its sector is orthogonal to the delivered neutral line. Both sectors register the supplied cyclic route phase with matched work. [Independent circular emission and fixed-work contact](native_nonreal_material_contact/README.md)
+
 At a fixed route and four-zero-debit held word, the native two-contact return gives probability one quarter on marked material and one sixteenth on the clear or orthogonal-standard comparison. The signed phase remains real. A separate cyclic address shift gives the cubic quadrature on both sectors with identical work marginals on its paired controls. [Source-selective contact and cubic comparison](material_native_centre/README.md)
 
 The posted half-order swaps and return commutators exclude both exact cubic phases on 1,052,676 paired stops. At three keyed offers a commutator reaches 75.5% all-zero terminal work and misses the positive root by about 0.0000335 radians. A supplied cyclic address shift gives the exact phase on marked and clear controls with the work marginals intact. [Changed-order words and cyclic address control](native_centre_composition/README.md)

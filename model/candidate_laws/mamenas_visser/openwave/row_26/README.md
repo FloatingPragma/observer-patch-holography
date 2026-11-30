@@ -1,5 +1,7 @@
 # OW-26 · Newtonian gravity between masses
 
+The complete two-gap register cycle clears all 27,648 addressed comparisons. Returning the released rungs gives zero net work. Dumping them into a heat receiver gives a different, independently ranged controller work secant with the same source records. An eligible internal bit exchange changes the commissioned write cost while retaining the native count and later detector readings. [Work and heat ledger on the original comparison tape](../gravity_geometry/row26_stationarity/refresh_cycle_ledger/README.md)
+
 An addressed peer archive recovers all 27,648 shared eight-bit gateway words on the wide level-202 cut. The level-13 comparison bits agree while many local detector fields differ. Two admissible changes to one internal word give identical later native records. The records identify what remains available for controlled refresh, and a physical work and heat measurement is required for the original mechanism. [Native comparison record custody](../gravity_geometry/row26_stationarity/controller_record_custody/README.md)
 
 The same archived comparison words support zero-work reversible export and positive temperature-calibrated erasure in two supplied instruments. Holding the full negative count leaves 3.171–3.175 nats per centre word and 3.403 nats on the held owners. The native refresh cost requires a physical measurement of which records are actually removed and where the heat goes. [Complete controller refresh comparison](../gravity_geometry/row26_stationarity/controller_word_refresh/README.md)

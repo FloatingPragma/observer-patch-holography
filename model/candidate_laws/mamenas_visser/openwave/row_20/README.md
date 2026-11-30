@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+A supplied partial phase read before sharp commitment gives a tagged current of magnitude 0.6 on the admitted one-rung releases. A quarter-turn of the pointer phase moves the response from Y to X while preserving the entire sharp sign law. A fresh sharp commitment erases it, and the original sign-only ordinary delivery has zero corrected pickup. [Before-sign current and independent dwell](before_sign_current/README.md)
+
 The admitted one-rung retained comparison gives half delivery but zero at the signed post-comparison SWAP commutator pointer. A supplied coherent exchange gives opposite signed readings at the same energy partition, with the joint meter unchanged. Equal-weight mixtures of up to three native seams leave the held opposite route without a common first-moment clock. [Joint current, energy and delay](joint_current_aperture/README.md)
 
 At the adjacent marked gateway, both owners can calibrate the same native reference seam. The retained comparator then delivers corrected work on half the positive inputs, and parking the retained contact moves first arrival from appointment 1 to 4 at the same ordinary word. The matched far control moves from 7 to 10, with supplied chart alignment. The exact catalogue excludes a common fixed native single-seam axis along the certified ring to the far pickup. [Retained boundary delay and chart compatibility](retained_boundary_delay/README.md)

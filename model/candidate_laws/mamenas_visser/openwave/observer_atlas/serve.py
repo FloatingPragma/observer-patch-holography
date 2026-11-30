@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "fresh_native_contour": ("Compare fresh native closed contours with conjugate probes", OPENWAVE / "row_02/fresh_native_contour/README.md"),
+    "native_nonreal_material_contact": ("Join a transported circular emission to the fixed-work colour contact", OPENWAVE / "row_22/native_nonreal_material_contact/README.md"),
+    "before_sign_current": ("Measure a precommit current with the same endpoint energy and dwell records", OPENWAVE / "row_20/before_sign_current/README.md"),
+    "refresh_cycle_ledger": ("Meter complete controller register cycles on separately ranged strain", OPENWAVE / "gravity_geometry/row26_stationarity/refresh_cycle_ledger/README.md"),
     "unbiased_lender_field": ("Read the unmodified lender tapes with the fixed handed aperture", OPENWAVE / "row_02/unbiased_lender_field/README.md"),
     "material_native_centre": ("Test a material-selective native contact on the four-debit code", OPENWAVE / "row_22/material_native_centre/README.md"),
     "joint_current_aperture": ("Join signed current, endpoint energy and delay after native comparison", OPENWAVE / "row_20/joint_current_aperture/README.md"),

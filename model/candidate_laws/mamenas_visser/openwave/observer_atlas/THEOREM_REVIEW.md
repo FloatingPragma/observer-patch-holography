@@ -28,6 +28,8 @@ The near owners share an independently clocked native marked reference. Their re
 
 At the common near clock, the post-comparison current pointer reads zero for each sharp sign despite a half energy partition. A coherent exchange control gives either signed unit at the same partition. Tested mixtures of up to three native references fail to span either far route. [Observer records and finite implication](../row_20/joint_current_aperture/README.md)
 
+Two precommit phases agree on every sharp sign law. A supplied partial read gives tagged current of magnitude 0.6, with zero pooled current and half energy pickup. Rephasing moves that response to a different quadrature. [Observer records and finite implication](../row_20/before_sign_current/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
@@ -55,6 +57,8 @@ Directed bounds exclude both cubic roots on all 526,338 prefix pairs. A held nat
 Directed bounds exclude both roots on 1,052,676 composition and placement pairs. A near-root commutator is resolved from an exact cyclic address control whose phase appears on marked and clear stocks alike. [Measured comparison](../row_22/native_centre_composition/README.md)
 
 At four zero debits the positive-sign unchanged-output pair has probability one quarter for matching marked material and one sixteenth for clear and orthogonal marked controls. The native signed cubic quadrature is zero. [Observer records and finite implication](../row_22/material_native_centre/README.md)
+
+The transported circular line gives a signed reading of about 0.110 in magnitude on the matched clear reference. Conjugation or reversing the contact order flips its sign. The marked code gives zero because its sector overlap is zero. [Observer records and finite implication](../row_22/native_nonreal_material_contact/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -88,6 +92,8 @@ A biased cold return and a third native cold neighbor resolve the two opposite s
 
 All nine authentic sign prefixes leave the handed contour unchanged. Retained incident turns give a signed orbital response reversed by conjugation. The charge-only component is zero and independently measured orbital work survives the refund. [Observer records and finite implication](../row_02/unbiased_lender_field/README.md)
 
+Endogenous signs on both archived triangles resolve orbital quadratures that reverse with the conjugate probe. Their charge-only mean is exactly zero, while a planted scalar is resolved. Orbital work survives refund. [Observer records and finite implication](../row_02/fresh_native_contour/README.md)
+
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
 The twelve-tag cell supplies local stationarity. The independent cap-composition test supplies a separate exclusion: the mean modular collar changes linearly with the number of independent identical copies, while the signed-action standard deviation has the required square-root scaling. A changed comparison erases the collar and preserves the action distribution. Consequently the fluctuation measurement alone cannot identify gravitational coupling to the collar. Establish ordinary stress and geometry on a common preparation first. If the collar and the changed-comparison control can be implemented on that same region, compare their independently normalized active-source readings, including pressure, at the same ordinary coupling. The gravity subtraction theorem additionally requires the proper-ball boost and collar scaling with radius. Finding those premises on common material could serve both ordinary and excess gravity. A galaxy-level comparison also requires the spatial source distribution. [Stationarity implication](../gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md) · [Finite composition theorem and changed comparison](../gravity_geometry/row19_overlap/astronomical_identification/README.md) · [Measured overlap work and gravity premises](../gravity_geometry/row19_overlap/README.md)
@@ -99,6 +105,8 @@ The archived centre gives zero mean material work on fixed native references. Bo
 The full negative count leaves about 3.17 nats per centre word. A degenerate export clears the working register at zero work while retaining the word. Supplied erasure draws positive calibrated work and records its heat. [Record export and measured heat](../gravity_geometry/row26_stationarity/controller_word_refresh/README.md)
 
 The peer recovers all 27,648 matched gateway words. Level-13 comparison bits agree while endpoint-local meter bits can differ. Two changed internal words give the same later observer records. [Retained peer words and internal controls](../gravity_geometry/row26_stationarity/controller_record_custody/README.md)
+
+All 27,648 reciprocal words clear on correct-copy reset. Returning or dumping the released rungs gives distinct net work on the same ranged volumes. A native internal bit exchange hides a full bit-gap difference from later detector records. [Observer records and finite implication](../gravity_geometry/row26_stationarity/refresh_cycle_ledger/README.md)
 
 ## Measured premises and their domains
 
