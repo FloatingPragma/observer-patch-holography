@@ -270,6 +270,7 @@ def run():
     comparison_channel()
     native_counts = [source_counts(native, a) for a in range(2)]
     routes = []
+    by_length = {}
     for level, arm in product(range(3), range(2)):
         path = fixed_path(level, arm)
         loc = passage(path)
@@ -281,15 +282,21 @@ def run():
         gamma, delta = law.cell_seam_terms(clock_edge)
         receiving_h = -law.THETA * (1j * np.sqrt(2) * gamma + 2 * delta)
         close(receiving_h, registered_generator())
-        size = 2 ** (len(path) - 1)
+        length = len(path) - 1
+        size = 2 ** length
+        observation = {
+            "coherent_launch_remote_plus_minus_other": coherent_arrivals(arm, loc[path[-1]]),
+            "receiver_counts": {
+                "native": terminal_counts(native, arm, size, True),
+                "separate_source": terminal_counts(separate, arm, size, True),
+                "no_path": terminal_counts(native, arm, size, False),
+                "zero_generator": terminal_counts(native, arm, size, True, energy_on=False),
+            },
+        }
+        if by_length.setdefault(str(length), observation) != observation:
+            raise ValueError("Different finite detector laws on equal-length routes")
         routes.append({"level": level, "arm": arm, "path": list(path),
-                       "coherent_launch_remote_plus_minus_other": coherent_arrivals(arm, loc[path[-1]]),
-                       "receiver_counts": {
-                           "native": terminal_counts(native, arm, size, True),
-                           "separate_source": terminal_counts(separate, arm, size, True),
-                           "no_path": terminal_counts(native, arm, size, False),
-                           "zero_generator": terminal_counts(native, arm, size, True, energy_on=False),
-                       },
+                       "length": length,
                        "payload_probability_by_address": {str(v): str(loc[v]) for v in path},
                        "opposite_pair_neutral_energy_per_original_start":
                            str(loc[path[-1]] * native_counts[arm]["units_of_1_over_5184"]["opposite_neutral_energy"] / 5184)})
@@ -297,7 +304,7 @@ def run():
             "source_enrollments": len(PAIR), "joint_cells_checked": 2 * len(PAIR)**2,
             "nonzero_source_outcomes": len(native), "oriented_internal_seams": booking_effects(),
             "positive_clock_gaps_by_sector": [[round(float(x), 12) for x in band[1:]] for band in levels],
-            "native_by_arm": native_counts,
+            "native_by_arm": native_counts, "observations_by_path_length": by_length,
             "separate_delivery_by_arm": [source_counts(separate, a) for a in range(2)], "routes": routes}
 
 

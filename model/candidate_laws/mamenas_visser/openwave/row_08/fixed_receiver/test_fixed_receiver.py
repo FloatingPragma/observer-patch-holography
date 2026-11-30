@@ -14,7 +14,8 @@ def test_complete_receiver_record():
         edges = len(route["path"]) - 1
         expected = Fraction(1, 648 * 2**edges)
         assert Fraction(route["opposite_pair_neutral_energy_per_original_start"]) == expected
-        for name, record in route["receiver_counts"].items():
+        observations = data["observations_by_path_length"][str(edges)]
+        for name, record in observations["receiver_counts"].items():
             matched = record["cold_arm_hot_partner_by_input_postcontact_and_terminal_pair_then_detector"]
             positive = {k: Fraction(v, record["denominator"]) for k, v in matched.items()
                         if k.endswith("/positive")}
