@@ -34,6 +34,8 @@ The native replay matches 29,760 comparison bits and 2,880 terminal bits. Materi
 
 The implemented exchange control exposes a transported material phase and calibrated energy pickup. Matched material marginals admit different joint currents in the coherent controls, so the transported stock cannot supply the missing comparison phase by itself. [Observer records and finite implication](../row_20/live_comparison_specimen/README.md)
 
+On the supplied split comparison, the joined four records give one signed unit per enrolled source, reversed with the source. Withholding either tag gives zero. Endpoint energy laws retain the mean half-rung pickup. [Observer records and finite implication](../row_20/shared_current_pointer/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
@@ -67,6 +69,8 @@ The transported circular line gives a signed reading of about 0.110 in magnitude
 The retained far triangle transfers the neutral orientation to the marked return. Its signed mean reverses under conjugation and vanishes on the near, copied and ordinary controls. The four recorded work debits precede the bridge. [Observer records and finite implication](../row_22/native_coherent_sector_bridge/README.md)
 
 The two returned limbs give different phases even with all three recorded rungs and both bridge work readings restored. Both cubic targets are excluded on that comparison. Clear and marked work have separate gaps. [Observer records and finite implication](../row_22/bridge_material_holonomy/README.md)
+
+The upper returned probe leaves a residual of about minus 0.266 radians on one limb and zero on the other after the source-matched neutral comparison. Reversing the probe preserves the first shift. The residual misses both cubic phases. [Observer records and finite implication](../row_22/matched_bridge_phase_residual/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -106,6 +110,8 @@ The fixed circular neighbour produces probe-even signed responses of about 0.027
 
 The supplied coherent inverse restores both source and sign tape and cancels the contour phase. Copying the tape reduces the fringe to about one third and leaves orbital work. An external calibrated scalar survives full return. [Observer records and finite implication](../row_02/source_echo_scalar/README.md)
 
+The outside native contact gives an oriented response but changes both return acceptance and the conditional fringes. The complete source, cold and lender return occurs on 0.416 of single-contact starts versus 0.998 in the supplied scalar control. [Observer records and finite implication](../row_02/independent_post_echo_field/README.md)
+
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
 The twelve-tag cell supplies local stationarity. The independent cap-composition test supplies a separate exclusion: the mean modular collar changes linearly with the number of independent identical copies, while the signed-action standard deviation has the required square-root scaling. A changed comparison erases the collar and preserves the action distribution. Consequently the fluctuation measurement alone cannot identify gravitational coupling to the collar. Establish ordinary stress and geometry on a common preparation first. If the collar and the changed-comparison control can be implemented on that same region, compare their independently normalized active-source readings, including pressure, at the same ordinary coupling. The gravity subtraction theorem additionally requires the proper-ball boost and collar scaling with radius. Finding those premises on common material could serve both ordinary and excess gravity. A galaxy-level comparison also requires the spatial source distribution. [Stationarity implication](../gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md) · [Finite composition theorem and changed comparison](../gravity_geometry/row19_overlap/astronomical_identification/README.md) · [Measured overlap work and gravity premises](../gravity_geometry/row19_overlap/README.md)
@@ -144,3 +150,5 @@ The original passive outlet gives zero double captures. A single-input thermal s
 The middle tag and two socket readings conserve one calibrated gap. The prepared upper tag gives two independently guided lines on about 2.535% of starts at exposure 192. The original selector and circular stock give zero signed crossings. [Observer records and finite implication](../row_24/two_socket_cascade/README.md)
 
 Both stations separate the marked drop from every two-clear sum in 7,200 indexed comparisons. The archived retained face gives a lower relocated mark and two excited clear pickups only with nonzero work. [Observer records and finite implication](../row_24/independent_native_gap_pairs/README.md)
+
+Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. The closest centre case gives joined charge and clear readings with positive work. Stretching the clear timing changes the independent clock records. [Observer records and finite implication](../row_24/collective_block_clocks/README.md)

@@ -100,6 +100,8 @@ A supplied second socket lets the original conserving source leave two independe
 
 Across the full native single-seam clock catalogue, both stations exclude an exact match between any marked drop and two positive clear increments on 7,200 indexed comparisons. On the original level-202 marked face the retained controls produce a lower signed daughter and both occupied clear outputs, with a measured nonzero work requirement on every such record. [Independent gaps, signed crossing and work records](independent_native_gap_pairs/README.md)
 
+Two-sweep clock products separate every indexed marked drop from the two clear rises in 9,464 comparisons with resolved local clocks. On the closest centre case, the signed lower marked arrival and two positive pickups still require positive apparatus work. A supplied timing rescaling closes the apparent gap and is resolved by the independent timing measurements. [Collective clock and release evidence](collective_block_clocks/README.md)
+
 ## Counts, calibration and replay
 
 The new comparisons cover the two simulated observers under their original frozen instruments. Per-bin Clopper–Pearson intervals, Hoeffding bounds for independent weighted means, and the exact zero-count bound use a family allowance of 4,096 and total error probability 0.01. Blank reuse across settings is covered by the union bound. For three-outcome flight readouts the probability-difference bound applies to every component before maximizing. For a zero over independent but differently prepared starts, the product of their no-event probabilities is at most \((1-\bar p)^N\) by the arithmetic–geometric mean inequality. The reported pooled upper bound concerns that exposure-weighted mean.

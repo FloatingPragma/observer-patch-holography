@@ -1,5 +1,7 @@
 # Does separating the colour pair advance a clock?
 
+The independently calibrated neutral reference matches each marked return's gain and transported neutral phase. At three offers and zero work, the first-limb all-plus residual remains negative for upper, conjugate and axial sources. The second limb agrees with zero, so the comparison excludes a common phase and both cubic roots on the tested returns. The supplied routing phase preserves its matched work marginal. [Source-matched bridge residual and finite implication](matched_bridge_phase_residual/README.md)
+
 The triangle carries separately calibrated marked and neutral work readings after the original four-debit admission. On the three-offer upper all-plus return, the two held limbs give phase intervals around −0.419 and −0.153 radians with both bridge batteries ready, excluding a common phase and either cubic root. Zero marked work restores the limb's local polarization read. [Metered bridge phase and marked polarimeter](bridge_material_holonomy/README.md)
 
 A retained native triangle transfers the independent neutral emitter's orientation to the marked port-9 return on the four-work code. Conjugating the probe reverses the marked reading. The copied route, parked middle rotation and ordinary posted service each remove it. An independent cubic address phase leaves the local marked polarimeter unchanged. [Coherent orientation bridge and complete records](native_coherent_sector_bridge/README.md)

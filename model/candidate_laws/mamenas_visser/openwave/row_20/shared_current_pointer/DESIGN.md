@@ -1,0 +1,9 @@
+# Split pointer at the marked gateway
+
+Register the tool on the held level-202 marked exchange before drawing samples. The [upstream preparation and meter](../live_comparison_specimen/README.md) provide the two owner directions, independent reference seam, sixteen dates, two ordinary words at each date, positive-band source quadratures, sharp energy and cold refusals. RER input revision is `80e0d48465302b9e66d8d54cff664ef8c46af985`.
+
+Give each owner one addressable pointer bit in a supplied coherent exchange. The apparatus writes the keep route into `00` and the SWAP route into `11` with equal amplitudes. Score the apparatus as a supplied intervention. The ordinary interface emits the committed words, and the registered product exchange supplies the untagged endpoint laws. Keep all measurements local until their classical outcomes are joined.
+
+Read pointer settings XX, XY and YX, and material settings XY and YX in each separately calibrated ground-to-positive-rung plane. Record all outcomes including the unused rung. Define the signed current as the sum over rungs of their calibrated energy multiplied by half the difference of these material parities and by the product of the two pointer outcomes. Test both source orientations, the same cold pickup under source removal, a dephased copy of the apparatus, and ordinary delivery. At visits 1, 3 and 4, compare an immediate release and a rolled three-visit release with the same native word. Read the local between-positive-rung phase and endpoint energy on separate copies.
+
+The test would fail if guarded pickup preceded the booked exchange, source removal produced marked delivery, either side alone could distinguish the two conditioned transfer phases, or the joined current depended on candidate sign words after the coherent tag was erased. This scope is the marked three-rung pair on one calibrated gateway. No tag or return specimen is exposed by ordinary formation in this construction.

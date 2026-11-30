@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+A supplied coherent exchange gives each observer a local pointer bit. On mixed pointer settings the owners recover a signed one-rung current per enrolled source by comparing both pointer and material parities. The expected current reverses with source direction and vanishes if either pointer report is unavailable, the apparatus is dephased or the source is removed. The same held books preserve the native dwell and half-rung delivery calibration. [Shared current from two local records](shared_current_pointer/README.md)
+
 The registered half-exchange control delivers both local phase quadratures and a mean half-rung pickup on the formed source. Rolling the source clock shifts pickup from appointment 1 to 4 and rotates the received phase. Pooling both sharp comparison signs gives the same material law. Supplied reversible controls preserve the separate endpoint laws and give opposite joint currents. [Registered exchange and comparison specimen audit](live_comparison_specimen/README.md)
 
 The literal formation collar reproduces the archived comparison and terminal records and exports sharp sign bytes. Independent native material clocks resolve opposite phase orientations around a reciprocal gateway return, with identical shared sign laws. Supplied pre-commit phases can then disagree on the auxiliary current while fitting the same ordinary records. [Native phase reference and sign interface](native_phase_reference/README.md)

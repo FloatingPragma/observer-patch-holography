@@ -41,6 +41,14 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("priority-2-independent-post-echo-field", "Read the restored lender with a fresh probe outside the echo", "/sources/independent_post_echo_field", row=2,
+         outcome="The outside native contact gives an oriented response but changes both return acceptance and the conditional fringes. The complete source, cold and lender return occurs on 0.416 of single-contact starts versus 0.998 in the supplied scalar control.", completed=True),
+    Task("priority-22-matched-bridge-phase-residual", "Compare both marked limbs against their matched neutral routes", "/sources/matched_bridge_phase_residual", row=22,
+         outcome="The upper returned probe leaves a residual of about minus 0.266 radians on one limb and zero on the other after the source-matched neutral comparison. Reversing the probe preserves the first shift. The residual misses both cubic phases.", completed=True),
+    Task("priority-20-live-shared-current-pointer", "Recover the shared current by joining two local tags and phase records", "/sources/shared_current_pointer", row=20,
+         outcome="On the supplied split comparison, the joined four records give one signed unit per enrolled source, reversed with the source. Withholding either tag gives zero. Endpoint energy laws retain the mean half-rung pickup.", completed=True),
+    Task("priority-24-native-collective-two-product", "Compare collective marked and two-clear clocks on the same release", "/sources/collective_block_clocks", row=24,
+         outcome="Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. The closest centre case gives joined charge and clear readings with positive work. Stretching the clear timing changes the independent clock records.", completed=True),
     Task("priority-2-source-echo-scalar", "Echo the lender contour and read the source, scratch and refund", "/sources/source_echo_scalar", row=2,
          outcome="The supplied coherent inverse restores both source and sign tape and cancels the contour phase. Copying the tape reduces the fringe to about one third and leaves orbital work. An external calibrated scalar survives full return.", completed=True),
     Task("priority-22-bridge-material-holonomy", "Compare both cyclic return phases with separate bridge work meters", "/sources/bridge_material_holonomy", row=22,
@@ -385,22 +393,22 @@ SMART_COMPLETED = (
 
 SMART_JOINS = (
     Task("colour-records", "Identify colour on moving material",
-         "/sources/interacting_link", ("priority-22-matched-bridge-phase-residual",), status="partial",
+         "/sources/interacting_link", ("priority-22-closed-marked-phase-loop",), status="partial",
          observed="The native battery resolves the same pairing contrast after both ranged preparations. The net readout depends on the sign reset. In the 10M shortlist all 78 original readers admit both a triplet-ray and an adjoint-tensor description.",
          observed_source=f"{MV_EVIDENCE}/row_22/lean_10m_evidence/COLOUR_IDENTITY.md"),
     Task("charged-records", "Identify and weigh charged matter",
-         "/sources/pair_removal_spectroscopy", ("priority-2-independent-post-echo-field",), status="partial",
+         "/sources/pair_removal_spectroscopy", ("priority-2-nondemolition-probe-coupling",), status="partial",
          observed="The 10M X donor has a calibrated finite charge and reaches a clear port under retained service. The direct generator reading has zero rung change. The fixed X label also loses its first-booking rank on later dates.",
          observed_source="/sources/archived_species_tests"),
     Task("field-records", "Compare moving clocks and field probes",
-         "/sources/single_source_axes", ("priority-20-live-shared-current-pointer",), status="partial",
+         "/sources/single_source_axes", ("priority-20-native-reciprocal-current-loop",), status="partial",
          observed="Surface arrivals predict held work. Both ranging clocks respond to gateway diversion, and the relay cut erases the distant key. On the 10M optical route, two-hop shared signs respond to the source while the distant terminal detectors stay fixed.",
          observed_source=f"{CUT_EVIDENCE}/boson_search/photon_routes.md"),
     Task("gravity-records", "Attach stress to measured geometry",
-         "/sources/gravity_chain", ("priority-26-nonrotor-native-reservoir", "priority-20-live-shared-current-pointer"), status="open", effort=3,
+         "/sources/gravity_chain", ("priority-26-nonrotor-native-reservoir", "priority-20-native-reciprocal-current-loop"), status="open", effort=3,
          observed="The fixed-volume entropy and area implication applies to the conditioned cell. Kept and refused payments give opposite work slopes, and the second calibrated clock reverses the volume contrast."),
     Task("decay-records", "Join current and daughter records",
-         "/sources/plan_OW-09", ("priority-24-native-collective-two-product",), status="partial",
+         "/sources/plan_OW-09", ("priority-24-independent-physical-product-time",), status="partial",
          observed="Retained service carries the X orbital to a clear port. On its ordinary booking the source loses axial population with zero receiver gain. A conserved multi-port reading is needed for a decay-current inference.",
          observed_source="/sources/held_current_release"),
 )
