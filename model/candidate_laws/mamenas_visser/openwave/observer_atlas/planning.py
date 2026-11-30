@@ -220,10 +220,10 @@ def next_experiments(route):
                 '<a href="#neutral-tags">a native charge transfer with verified side records</a> and <a href="#boson-tags">a native neutral stabilizer on the signed output</a>. '
                 '<a href="#archive-neutral-count-record">Read the four latest experiments</a>.')
     else:
-        text = ('Enroll <a href="#priority-2-native-lender-calibration">a native charge and work lender</a>, '
-                'test <a href="#priority-22-work-compatible-centre">a scalar with both work records</a>, '
-                'identify <a href="#priority-20-native-paired-field">native paired-field support</a>, '
-                'and meter <a href="#priority-26-controller-record-refund">the original controller refresh</a>. '
+        text = ('Read <a href="#priority-2-lender-field-ledger">the native lender field ledger</a>, '
+                'qualify <a href="#priority-22-exact-centre-echo">an exact cubic echo with sharp work</a>, '
+                'measure <a href="#priority-20-aperture-propagation">field propagation beyond the fixed aperture</a>, '
+                'and attach <a href="#priority-24-individual-outlet-aperture">individual counters to the neutral outlet</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

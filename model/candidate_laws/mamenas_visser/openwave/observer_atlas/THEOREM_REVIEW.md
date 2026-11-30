@@ -20,6 +20,8 @@ Changing the source phase changes the live comparison word. Replaying the entire
 
 The held source-removed transcript reproduces ordinary receiver records. A supplied paired field gives about 1.84 signed loss and gain pairs per million starts. The split control leaves work in the residual field. [Measured comparison](../row_20/source_removed_field/README.md)
 
+A source phase change preserves 296,960 live comparison bits per arm and leaves the native boundary read unchanged. Neighboring curl pairs give negligible far pickup. The supplied spanning face gives positive work at seven offers. [Measured comparison](../row_20/native_field_aperture/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
@@ -39,6 +41,8 @@ The protected same-rung reference resolves a supplied material phase before reun
 An independent bypass detects phase on a single reference rail. Every posted native turn on the real middle rung gives a real amplitude, even when the threefold return is close. The cubic scalar control has a resolved imaginary response. [Measured comparison](../row_22/protected_native_centre/README.md)
 
 The native collective limbs give 2.075914 and 2.200349 radians at the closest held setting. A tuned real control gives a coherent cubic scalar. The sharp work comparison requires a distinct scalar control. [Measured comparison](../row_22/collective_native_centre/README.md)
+
+The all-zero debit word retains a common phase on both logical limbs. At three offers and 196 sweeps it is near -2.091685 radians, separated from the negative cubic root. Copying the intermediate work suppresses the echo. [Measured comparison](../row_22/work_compatible_centre/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -64,6 +68,8 @@ The native coherent cold comparison gives a relative placement gap near 0.544 pe
 
 The independent lender calibration removes a nonlinear reference credit of about 0.336 native units from connected work. The same calibration preserves a supplied pair cost and the additive single-load shift. [Measured comparison](../row_02/same_cycle_charge_standard/README.md)
 
+Retained comparisons move the actual level-13 marks and can return them. Ordinary service gives zero loans and refunds. A calibrated orbital credit reverses on refund, while cold ladders give zero. [Measured comparison](../row_02/native_lender_calibration/README.md)
+
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
 The twelve-tag cell supplies local stationarity. The independent cap-composition test supplies a separate exclusion: the mean modular collar changes linearly with the number of independent identical copies, while the signed-action standard deviation has the required square-root scaling. A changed comparison erases the collar and preserves the action distribution. Consequently the fluctuation measurement alone cannot identify gravitational coupling to the collar. Establish ordinary stress and geometry on a common preparation first. If the collar and the changed-comparison control can be implemented on that same region, compare their independently normalized active-source readings, including pressure, at the same ordinary coupling. The gravity subtraction theorem additionally requires the proper-ball boost and collar scaling with radius. Finding those premises on common material could serve both ordinary and excess gravity. A galaxy-level comparison also requires the spatial source distribution. [Stationarity implication](../gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md) · [Finite composition theorem and changed comparison](../gravity_geometry/row19_overlap/astronomical_identification/README.md) · [Measured overlap work and gravity premises](../gravity_geometry/row19_overlap/README.md)
@@ -71,6 +77,8 @@ The twelve-tag cell supplies local stationarity. The independent cap-composition
 Two range clocks and diagonal checks recover the supplied dilation. The independent directional work calibration predicts its pressure secant. Compensated strain keeps volume fixed while work changes. [Measured strain and exact scope](../gravity_geometry/row26_stationarity/ranged_strain_work/README.md)
 
 The archived centre gives zero mean material work on fixed native references. Both cold control endpoints gain on 182 settings, with independent supplied reserve debits. Copying the work record prevents some refunds. [Centre clocks and refresh records](../gravity_geometry/row26_stationarity/native_refresh_work/README.md)
+
+The full negative count leaves about 3.17 nats per centre word. A degenerate export clears the working register at zero work while retaining the word. Supplied erasure draws positive calibrated work and records its heat. [Record export and measured heat](../gravity_geometry/row26_stationarity/controller_word_refresh/README.md)
 
 ## Measured premises and their domains
 

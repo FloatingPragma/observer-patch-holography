@@ -1,5 +1,7 @@
 # Does separating the colour pair advance a clock?
 
+On a complementary two-copy code, the complete zero-debit word supports both logical limbs and the forward/adjoint reading has one common phase. At three keyed offers and 196 sweeps it differs from the negative cubic root by 0.002710 radians. Copying the intermediate work words cuts the visibility to about 0.0515. [Work-compatible two-copy echo and root comparison](work_compatible_centre/README.md)
+
 A collective code with the circular line on either endpoint gives distinct native phases on the held pair. At three keyed offers and 128 sweeps these are 2.075914 and 2.200349 radians. A real tuned rotation gives an exact cubic scalar on the coherent code, while two sharp work batteries change that comparison's phase law. The supplied after-drive scalar keeps both debit laws. [Collective circular code and metered comparison](collective_native_centre/README.md)
 
 A third parked bypass separates an installed sensing phase from a single spoiled reference while retaining both endpoint debits. Joint reference spoilage still reproduces the entire law. At three keyed offers the 128-sweep native marked word almost returns after three repeats, but its real middle-rung overlap excludes either primitive cubic scalar. The marked and clear words give different local debits, while installing the scalar leaves the debit histogram unchanged. [Native cubic candidate and independent reference checks](protected_native_centre/README.md)

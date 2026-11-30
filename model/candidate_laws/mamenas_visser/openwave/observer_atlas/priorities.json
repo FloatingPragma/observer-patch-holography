@@ -1,16 +1,5 @@
 [
   {
-    "row": 26,
-    "effort": 3,
-    "graph_title": "Measure refresh work on the original controller",
-    "task": "Read the native controller reservoir before and after original record refresh",
-    "decision": "Enroll the actual record and reset operations with independent energy references at each boundary. Compare the same kept and idle words, recording any heat, work or residual, then reproduce this comparison on an independently ranged proper strain.",
-    "evidence": "sources/native_refresh_work",
-    "observed": "The archived centre gives zero mean material work on fixed native references. Both cold control endpoints gain on 182 settings, with independent supplied reserve debits. Copying the work record prevents some refunds.",
-    "observed_source": "/sources/native_refresh_work",
-    "key": "priority-26-controller-record-refund"
-  },
-  {
     "row": 24,
     "effort": 3,
     "graph_title": "Attach an individual-product instrument",
@@ -22,36 +11,47 @@
     "key": "priority-24-individual-outlet-aperture"
   },
   {
-    "row": 2,
-    "key": "priority-2-native-lender-calibration",
+    "row": 26,
     "effort": 3,
-    "graph_title": "Identify a native charge lender",
-    "task": "Apply the population correction on a native charge and work cycle",
-    "decision": "Retain the independent lender population and work clocks, then find an ordinary native attachment with the same signed charge, signed field and refund records on every load. Use the nonlinear reference and additive load controls to separate rest work from apparatus work.",
-    "evidence": "sources/same_cycle_charge_standard",
-    "observed": "The independent lender calibration removes a nonlinear reference credit of about 0.336 native units from connected work. The same calibration preserves a supplied pair cost and the additive single-load shift.",
-    "observed_source": "/sources/same_cycle_charge_standard"
+    "graph_title": "Identify the controller's retained records and bath",
+    "task": "Identify where the native controller sends its comparison record and work",
+    "decision": "Measure what is retained on each native kept and idle word and identify the energy-bearing register, bath or exported record. Read it before and after refresh, then repeat on an independently established proper strain.",
+    "evidence": "sources/controller_word_refresh",
+    "observed": "The full negative count leaves about 3.17 nats per centre word. A degenerate export clears the working register at zero work while retaining the word. Supplied erasure draws positive calibrated work and records its heat.",
+    "observed_source": "/sources/controller_word_refresh",
+    "key": "priority-26-native-retained-records"
+  },
+  {
+    "row": 2,
+    "key": "priority-2-lender-field-ledger",
+    "effort": 3,
+    "graph_title": "Meter the signed field on the native loan",
+    "task": "Record native charge, field work and independent refund on the same lender cycle",
+    "decision": "Hold both calibrated lenders and the degenerate transport control fixed. Read the signed native field when each charge moves, and compare closed work before and after refund on the same four loads, including all failed arrivals.",
+    "evidence": "sources/native_lender_calibration",
+    "observed": "Retained comparisons move the actual level-13 marks and can return them. Ordinary service gives zero loans and refunds. A calibrated orbital credit reverses on refund, while cold ladders give zero.",
+    "observed_source": "/sources/native_lender_calibration"
   },
   {
     "row": 22,
-    "key": "priority-22-work-compatible-centre",
+    "key": "priority-22-exact-centre-echo",
     "effort": 3,
-    "graph_title": "Read colour with both work meters protected",
-    "task": "Authenticate one native collective scalar on the same sharp work records",
-    "decision": "Use the two independently clocked circular limbs as resolved inputs. Qualify a native collective operation against the common cubic phase and the third bypass, then preserve its phase when both sharp work meters are read on the same starts.",
-    "evidence": "sources/collective_native_centre",
-    "observed": "The native collective limbs give 2.075914 and 2.200349 radians at the closest held setting. A tuned real control gives a coherent cubic scalar. The sharp work comparison requires a distinct scalar control.",
-    "observed_source": "/sources/collective_native_centre"
+    "graph_title": "Find an exact native cubic echo",
+    "task": "Qualify an exact native cubic phase in the resolved two-copy work code",
+    "decision": "Use the independently checked two-copy zero-debit code. Find the native word that preserves the common phase at the cubic root, and confirm the signed dark-port comparison on held words with the intermediate-copied and clear controls.",
+    "evidence": "sources/work_compatible_centre",
+    "observed": "The all-zero debit word retains a common phase on both logical limbs. At three offers and 196 sweeps it is near -2.091685 radians, separated from the negative cubic root. Copying the intermediate work suppresses the echo.",
+    "observed_source": "/sources/work_compatible_centre"
   },
   {
     "row": 20,
     "effort": 3,
-    "graph_title": "Authenticate the paired field in a native appointment",
-    "task": "Read native source loss and receiver work on an enrolled field pair",
-    "decision": "Hold the complete booked transcript fixed and independently read source debit, both boundary fields, pickup and residue. Look for the calibrated paired term in ordinary service, then repeat the joined work and proper-range read on a held second distance.",
-    "evidence": "sources/source_removed_field",
-    "observed": "The held source-removed transcript reproduces ordinary receiver records. A supplied paired field gives about 1.84 signed loss and gain pairs per million starts. The split control leaves work in the residual field.",
-    "observed_source": "/sources/source_removed_field",
-    "key": "priority-20-native-paired-field"
+    "graph_title": "Check native field propagation on a ranged chain",
+    "task": "Measure delayed native field propagation beyond the fixed-word aperture",
+    "decision": "Keep the matched live-word and source-removed controls. Measure both independently ranged field boundaries and the pickup over longer held apertures, with signed source work and residue. Use the six-neighbor and spanning-face controls to calibrate support.",
+    "evidence": "sources/native_field_aperture",
+    "observed": "A source phase change preserves 296,960 live comparison bits per arm and leaves the native boundary read unchanged. Neighboring curl pairs give negligible far pickup. The supplied spanning face gives positive work at seven offers.",
+    "observed_source": "/sources/native_field_aperture",
+    "key": "priority-20-aperture-propagation"
   }
 ]

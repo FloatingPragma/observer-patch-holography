@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "native_lender_calibration": ("Enroll archival charge lenders and clock their refunds", OPENWAVE / "row_02/native_lender_calibration/README.md"),
+    "work_compatible_centre": ("Read a degenerate two-copy echo with the four debit records resolved", OPENWAVE / "row_22/work_compatible_centre/README.md"),
+    "native_field_aperture": ("Hold live comparison words fixed and test field work at both ranges", OPENWAVE / "row_20/native_field_aperture/README.md"),
+    "controller_word_refresh": ("Meter export and thermal erase of the same archived controller words", OPENWAVE / "gravity_geometry/row26_stationarity/controller_word_refresh/README.md"),
     "same_cycle_charge_standard": ("Meter the lender's population and the signed charge cycle together", OPENWAVE / "row_02/same_cycle_charge_standard/README.md"),
     "collective_native_centre": ("Read the two collective circular eigenphases and their work records", OPENWAVE / "row_22/collective_native_centre/README.md"),
     "source_removed_field": ("Compare formed-source work with paired and split fields at fixed word", OPENWAVE / "row_20/source_removed_field/README.md"),

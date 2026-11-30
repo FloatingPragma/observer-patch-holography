@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+A signed native source phase is resolved within the live comparator margins. All 296,960 comparison bits per phase arm and the pickup records agree. At the second independently timed pickup the supplied adjacent pairs give exact work (5.10 × 10⁻²³) at step eleven, while the spanning face gives (8.07 × 10⁻⁶) and resolves positive corrected work. [Live native aperture and held second distance](native_field_aperture/README.md)
+
 Under complete-word replay, the ordinary and local-triangle actions give zero corrected pickup. The separately calibrated supplied paired field gives about 1.84 matched one-rung arrivals per million starts of the formed source, and removing the source while keeping every posted count gives zero. Both local reserves and residual-field refusals are recorded. [Source removal, field work and independent range](source_removed_field/README.md)
 
 Twenty uninterrupted ordinary sweeps transmit a marked source phase dependence to the cold near receiver. The entire local history is reproduced with the source removed and only the posted gateway counts supplied. Signed raw source-loss and receiver-gain coincidences leave zero corrected work in both independent endpoint meters. [Coherent live gateway and whole-history control](coherent_gateway_history/README.md)
