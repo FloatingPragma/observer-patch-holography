@@ -13,6 +13,13 @@ selection. [Simulation card and access](../../../../../../docs/research/LSS202_D
 The [Lean premise checks](LEAN_PARTICLE_PREMISES.md) attach the finite
 consequences to the matching 10M observer records.
 
+The [collective port-current experiment](COLLECTIVE_PORT_CURRENT.md)
+resolves six symmetric overlap components in the center’s original shared
+signs. A prepared retained comparison realizes twelve reversible current
+directions with the Standard Model Lie algebra. Its material branches are a
+colour triplet and a weak spin-one triplet. Species identification requires
+the current to act on the same native carrier being assigned a particle name.
+
 **Native Standard Model species identified on this cut: 0.** W⁺, W⁻
 and Z have prepared current references. On the local-rate hypothesis,
 anchoring to Z gives a W mass outside the experimental errors. The Higgs

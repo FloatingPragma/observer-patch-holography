@@ -7,6 +7,7 @@ import numpy as np
 
 from model.candidate_laws.mamenas_visser import candidate as law
 from model.experiments.mamenas_visser_formation import dynamic_slice as sim
+from ...row_22.archive_colour_families import measure as archive
 from ...row_22.lean_10m_evidence.collective_readout import recorded_owners
 from ...row_29.lean_10m_evidence.shared_polarimeter import (
     booked_words,
@@ -54,7 +55,10 @@ def run():
     # other banks each fitted coefficient is a linear sum of independent
     # bounded original signs. Allocate error simultaneously across six sums.
     half_widths = sqrt(2 * log(2 * 6 / 0.01) / recorded.shape[1]) * np.linalg.norm(estimator, axis=1)
+    pinned = json.loads(archive.RUN.read_text())["archive"]
     return {
+        "source": pinned["prefix"] + "/full.records.npz",
+        "etag": pinned["objects"]["full.records.npz"]["etag"],
         "source_and_peer_ports": sites,
         "original_sign_bits_reproduced": 2 * recorded.size,
         "held_sign_bits": recorded.size,

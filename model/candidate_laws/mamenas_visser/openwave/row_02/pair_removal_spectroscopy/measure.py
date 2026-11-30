@@ -2,7 +2,6 @@
 
 import argparse
 import gzip
-from itertools import product
 import json
 from math import asin, pi
 from pathlib import Path
@@ -59,21 +58,25 @@ def native_controls(edge):
     }
 
 
-def pulse_law(marked, cleared, time, phase):
+def pulse_law(marked, cleared, time, phase, *, echo=False):
     """Read the concrete two-pulse amplitudes and the neutral pointer labels."""
     rate = np.asarray([marked, cleared])
-    delay = np.exp(-1j * time * rate)
+    half = np.exp(-1j * time * rate / 2)
+    initial = BALANCED[:, 0] * half
+    # This supplied inversion must interchange both rays with a common phase.
+    middle = initial[::-1] if echo else initial
+    delay = middle * half
     settings = (phase, phase - pi / 2)
     probabilities = []
     for angle in settings:
-        after_delay = np.array([delay[0], delay[1] * np.exp(1j * angle)]) / np.sqrt(2)
+        after_delay = np.array([delay[0], delay[1] * np.exp(1j * angle)])
         terminal = BALANCED @ after_delay
         probabilities.append(abs(terminal) ** 2)
     output = np.array(probabilities)
     check(output.sum(axis=-1), 1)
     # Stored labels are marked/dark and clear/excited. The signed X and Y
     # means therefore reconstruct the phase on this same transition.
-    expected = (marked - cleared) * time + phase
+    expected = phase if echo else (marked - cleared) * time + phase
     check(output[:, 0] - output[:, 1], [np.cos(expected), np.sin(expected)])
     return output
 
@@ -92,23 +95,30 @@ def station_banks(rng, populations, gaps):
         for held in (0, 1):
             observations = {}
             for time in TIMES:
-                material = np.stack(
-                    [
-                        pulse_law(
-                            j * gaps[1] + held * pair_work,
-                            j * gaps[0] + OSCILLATOR,
-                            time,
-                            held * time * (common + private),
-                        )
-                        for j in (-1, 0, 1)
-                    ],
-                    axis=1,
-                )
+                material = {
+                    key: np.stack(
+                        [
+                            pulse_law(
+                                j * gaps[1] + held * pair_work,
+                                j * gaps[0] + OSCILLATOR,
+                                time,
+                                held * time * (common + private),
+                                echo=use_echo,
+                            )
+                            for j in (-1, 0, 1)
+                        ],
+                        axis=1,
+                    )
+                    for key, use_echo in (("material", False), ("echo", True))
+                }
                 reference = pulse_law(
                     REFERENCE_GAP, OSCILLATOR, time, held * time * common
                 )
                 observations[str(time)] = {
-                    "material": sample_counts(rng, material, populations),
+                    **{
+                        key: sample_counts(rng, dist, populations)
+                        for key, dist in material.items()
+                    },
                     "reference": [counts(rng, p, STARTS).tolist() for p in reference],
                 }
             contexts[str(held)] = observations
@@ -150,17 +160,23 @@ def reduce_banks(modes):
             assert abs(np.angle(ref) / time - common) <= ref_error / time
             for orbital in range(3):
                 raw, error = context_phase(instrument, time, "material", orbital)
-                result = float(np.angle(raw * ref.conjugate()) / time)
-                width = (error + ref_error) / time
-                assert abs(result - a - private) <= width
-                if a + private:
-                    assert result - width > 0
+                echo, echo_error = context_phase(instrument, time, "echo", orbital)
+                assert (
+                    abs(np.angle(echo) / time - common - private) <= echo_error / time
+                )
+                intervals_by_control = {}
+                for key, cal, error_cal, expected in (
+                    ("independent_reference", ref, ref_error, a + private),
+                    ("same_source_echo", echo, echo_error, a),
+                ):
+                    value = float(np.angle(raw * cal.conjugate()) / time)
+                    width = (error + error_cal) / time
+                    assert abs(value - expected) <= width
+                    if expected:
+                        assert value - width > 0
+                    intervals_by_control[key] = [value - width, value + width]
                 intervals.append(
-                    {
-                        "dwell": time,
-                        "orbital": orbital,
-                        "corrected_interval": [result - width, result + width],
-                    }
+                    {"dwell": time, "orbital": orbital, **intervals_by_control}
                 )
         summary[label] = intervals
     return summary

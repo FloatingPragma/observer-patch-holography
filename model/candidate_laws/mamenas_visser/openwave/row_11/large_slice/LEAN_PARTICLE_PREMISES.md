@@ -10,6 +10,13 @@ attachments remain open.
 The [mass calibration follow-up](MASS_CALIBRATION.md) reuses the finite
 implications and tests which energy readings share a reference.
 
+The [finite-current comparison](COLLECTIVE_PORT_CURRENT.md) attaches the
+gauge paper's twelve-dimensional classification to a prepared, reversible
+Mamenas–Visser instrument. The 10M center's original shared exchange signs
+independently establish its symmetric-overlap precursor. Attaching the
+prepared material representations to the center's native excitations
+requires the same coherent source and returned chart response in its history.
+
 | Track | Finite consequence established on the tested construction | First missing premise for identification |
 | --- | --- | --- |
 | Charged leptons and neutrinos | `ColdGraph.work_floor` excludes cold production of the nominated additive two-receiver products on the six calibrated collector pairs. A separate exact route-meter calculation distinguishes active which-path detection from copying an appointment. The prepared neutral orbital supports a coherent route return and a zero terminal sector current. | Native parent and products on a common signed-current, calibrated work and recoil record. A neutrino assignment also needs a native flavour-production and detection dictionary with repeated independent baselines. |

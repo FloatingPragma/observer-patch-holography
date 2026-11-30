@@ -41,7 +41,7 @@ def material_turn(columns, unitary):
     out = columns
     for i in range(6):
         start = 0 if i < 3 else 3
-        turn = unitary[start:start + 3, start:start + 3]
+        turn = unitary[start : start + 3, start : start + 3]
         out = np.moveaxis(np.tensordot(turn, out, axes=(1, i)), 0, i)
     return out
 
@@ -105,15 +105,18 @@ def commission_axes(edges, odd, rays):
     station_summaries = []
     for seed in (631027, 631031):
         rng = np.random.default_rng(seed)
-        estimates, errors, bounds = [], [], []
+        estimates, errors, bounds, detector_counts = [], [], [], []
         for incident, generator, ray in zip(edges, odd, rays, strict=True):
             sampled, model = [], []
+            port_counts = []
             for strength in (step, 2 * step):
                 frame = incident_turn(incident, strength)[:3, :3].real
                 plus = np.array([(frame[k, k] + frame[j, k]) ** 2 / 2 for j, k in entries])
                 minus = np.array([(frame[k, k] - frame[j, k]) ** 2 / 2 for j, k in entries])
-                contrast = rng.binomial(shots, plus) - rng.binomial(shots, minus)
-                sampled.append(contrast / (2 * strength * shots))
+                plus_count = rng.binomial(shots, plus)
+                minus_count = rng.binomial(shots, minus)
+                port_counts.append({"plus": plus_count.tolist(), "minus": minus_count.tolist()})
+                sampled.append((plus_count - minus_count) / (2 * strength * shots))
                 model.append((plus - minus) / (2 * strength))
             vector = 2 * sampled[0] - sampled[1]
             estimates.append((vector / np.linalg.norm(vector)).round(8).tolist())
@@ -125,11 +128,21 @@ def commission_axes(edges, odd, rays):
             assert angle <= bound
             errors.append(angle)
             bounds.append(bound)
-        station_summaries.append({"seed": seed, "estimated_axes": estimates,
-                                  "worst_axis_angle_deg": round(float(max(errors)), 6),
-                                  "simultaneous_99_angle_bound_deg": round(float(max(bounds)), 6)})
-    return {"shots_per_linear_analyzer": shots, "weak_contrasts": [step, 2 * step],
-            "stations": station_summaries}
+            detector_counts.append(port_counts)
+        station_summaries.append(
+            {
+                "seed": seed,
+                "estimated_axes": estimates,
+                "analyzer_counts_by_port_and_exposure": detector_counts,
+                "worst_axis_angle_deg": round(float(max(errors)), 6),
+                "simultaneous_99_angle_bound_deg": round(float(max(bounds)), 6),
+            }
+        )
+    return {
+        "shots_per_linear_analyzer": shots,
+        "weak_contrasts": [step, 2 * step],
+        "stations": station_summaries,
+    }
 
 
 def run():
@@ -137,10 +150,17 @@ def run():
     odd, rays, projectors, edges = address_response()
     currents = odd + np.array([block_diag(1j * p, np.zeros((3, 3))) for p in projectors])
     brackets = [a @ b - b @ a for a, b in combinations(currents, 2)]
-    ranks = [real_rank(odd), real_rank(projectors), real_rank(currents), real_rank(brackets),
-             real_rank([*currents, *brackets])]
+    ranks = [
+        real_rank(odd),
+        real_rank(projectors),
+        real_rank(currents),
+        real_rank(brackets),
+        real_rank([*currents, *brackets]),
+    ]
     assert ranks == [6, 6, 12, 11, 12]
-    np.testing.assert_allclose(currents.sum(axis=0), block_diag(4j * np.eye(3), np.zeros((3, 3))), atol=1e-14)
+    np.testing.assert_allclose(
+        currents.sum(axis=0), block_diag(4j * np.eye(3), np.zeros((3, 3))), atol=1e-14
+    )
     axes, conjugates = law.port_vectors()
     line_gram = np.abs(rays @ rays.T) ** 2
     np.testing.assert_allclose(line_gram, np.where(line_gram > 0.5, 1.0, 0.2), atol=1e-14)
@@ -208,8 +228,9 @@ def order_test(rays, edges):
         for arm in ("phase", "parked", "full_port"):
             full = arm == "full_port"
             strength = sqrt(0.5)
-            _, hand = instrument.commission(9 / 4, strength if full else np.pi / 2, rng,
-                                             park=arm == "parked", flip=full)
+            _, hand = instrument.commission(
+                9 / 4, strength if full else np.pi / 2, rng, park=arm == "parked", flip=full
+            )
             ka, kb = [returned_comparison([ray_frame(v), np.eye(3)], hand)[0] for v in (a, b)]
             if full:
                 # At this active-branch launch the two other stocks form an
@@ -228,12 +249,21 @@ def order_test(rays, edges):
                 yes = int(rng.binomial(granted, prob))
                 radius = sqrt(log(2 * 12 / 0.01) / (2 * granted))
                 assert abs(yes / granted - prob) < radius
-                readings.append({"station": station, "arm": arm, "order": order,
-                                 "hand_phase_radians": round(float(np.angle(hand[-1])), 8),
-                                 "starts": starts, "ready": ready, "both_grants": granted, "yes": yes,
-                                 "predicted_fraction": round(prob, 7),
-                                 "observed_fraction": round(yes / granted, 7),
-                                 "simultaneous_99_half_width": round(radius, 7)})
+                readings.append(
+                    {
+                        "station": station,
+                        "arm": arm,
+                        "order": order,
+                        "hand_phase_radians": round(float(np.angle(hand[-1])), 8),
+                        "starts": starts,
+                        "ready": ready,
+                        "both_grants": granted,
+                        "yes": yes,
+                        "predicted_fraction": round(prob, 7),
+                        "observed_fraction": round(yes / granted, 7),
+                        "simultaneous_99_half_width": round(radius, 7),
+                    }
+                )
     return readings
 
 

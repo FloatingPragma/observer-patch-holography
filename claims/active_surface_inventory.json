@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 3929,
+  "surface_count": 3931,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -10581,6 +10581,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/pair_removal_spectroscopy/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_02/parallel_native_band/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -11997,6 +12002,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/heralded_parent_order/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/COLLECTIVE_PORT_CURRENT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
