@@ -1,0 +1,1168 @@
+{
+  "archive": {
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+    "ordinary_history_sha256": "44ade2712c4d753eecab6bc582a956692387649dfdfdbe78df8fcd07f3ca5b19",
+    "replayed_sweeps": 1000,
+    "archive_sign_and_terminal_bits_verified": [
+      1488,
+      240
+    ]
+  },
+  "material_clock": {
+    "owner": 6396870,
+    "source": 8,
+    "clear_receiver": 9,
+    "sweep": 2,
+    "internal_seam": 28,
+    "posted_bank_hex": "41",
+    "posted_negatives": 2,
+    "previous_gateway_negatives": 2,
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c"
+  },
+  "phase_rung_gap_radians_per_reference_service": 0.217078713423,
+  "supplied_field_time_step_model_units": 0.25,
+  "trials_per_bank": 1048576,
+  "simultaneous_99_probability_half_width_per_original_start": 0.002057957624,
+  "sweeps": [
+    {
+      "sweep": 1,
+      "orientation": -1,
+      "retained_field": {
+        "booked_hop_indices_zero_based": [
+          0,
+          1,
+          21
+        ],
+        "midpoint_work_on_each_hop": [
+          0.316666666667,
+          0.46875,
+          0.505152283099
+        ],
+        "total_midpoint_work": 1.290568949765,
+        "staggered_field_gain": 1.290568949765,
+        "electric_gain": 0.511518670125,
+        "staggered_magnetic_gain": 0.77905027964,
+        "static_three_link_gain": 1.5,
+        "terminal_electric_distance_from_static_read": 1.503166661158,
+        "all_Gauss_residuals_below": 2e-11
+      },
+      "rest_field": {
+        "booked_hop_indices_zero_based": [],
+        "midpoint_work_on_each_hop": [],
+        "total_midpoint_work": 0.0,
+        "staggered_field_gain": 0.0,
+        "electric_gain": 0.0,
+        "staggered_magnetic_gain": 0.0,
+        "static_three_link_gain": 0.0,
+        "terminal_electric_distance_from_static_read": 0.0,
+        "all_Gauss_residuals_below": 2e-11
+      },
+      "retained_material_meter": {
+        "raw_material_gain_per_accepted_start": 0.019915828933,
+        "raw_material_loss_per_accepted_start": 0.019915828933,
+        "clock_resolved_input_probabilities_on_original_X": [
+          0.172745751406,
+          0.654508497187,
+          0.172745751406
+        ],
+        "two_banks_per_start": [
+          {
+            "seed": 870327,
+            "accepted": 130898,
+            "other_starts": 917678,
+            "raw_material_gains": 2622,
+            "raw_material_losses": 2584,
+            "work_store_debits": 2622,
+            "work_store_credits": 2584,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  22047,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  594,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  5,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  2042,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  81628,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2023,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  535,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  22017,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          },
+          {
+            "seed": 870331,
+            "accepted": 131351,
+            "other_starts": 917225,
+            "raw_material_gains": 2571,
+            "raw_material_losses": 2630,
+            "work_store_debits": 2571,
+            "work_store_credits": 2630,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  22097,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  544,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  2068,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  81867,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2017,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  8
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  554,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  22186,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          }
+        ]
+      },
+      "ordinary_material_meter": {
+        "raw_material_gain_per_accepted_start": 0.205778548748,
+        "raw_material_loss_per_accepted_start": 0.205778548748,
+        "clock_resolved_input_probabilities_on_original_X": [
+          0.172745751406,
+          0.654508497187,
+          0.172745751406
+        ],
+        "two_banks_per_start": [
+          {
+            "seed": 870327,
+            "accepted": 1048576,
+            "other_starts": 0,
+            "raw_material_gains": 215776,
+            "raw_material_losses": 215195,
+            "work_store_debits": 215776,
+            "work_store_credits": 215195,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  133175,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  44234,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  3641,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  167182,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  351331,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  167901,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  3730
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  44283,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  133099,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          },
+          {
+            "seed": 870331,
+            "accepted": 1048576,
+            "other_starts": 0,
+            "raw_material_gains": 216744,
+            "raw_material_losses": 215116,
+            "work_store_debits": 216744,
+            "work_store_credits": 215116,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  133286,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  44253,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  3820,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  167270,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  350180,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  168671,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  3666
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  44180,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  133250,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          }
+        ]
+      }
+    },
+    {
+      "sweep": 2,
+      "orientation": 1,
+      "retained_field": {
+        "booked_hop_indices_zero_based": [
+          0,
+          20,
+          21
+        ],
+        "midpoint_work_on_each_hop": [
+          0.316666666667,
+          0.380326340858,
+          0.59357594224
+        ],
+        "total_midpoint_work": 1.290568949765,
+        "staggered_field_gain": 1.290568949765,
+        "electric_gain": 0.421058014527,
+        "staggered_magnetic_gain": 0.869510935238,
+        "static_three_link_gain": 1.5,
+        "terminal_electric_distance_from_static_read": 2.068698603616,
+        "all_Gauss_residuals_below": 2e-11
+      },
+      "rest_field": {
+        "booked_hop_indices_zero_based": [],
+        "midpoint_work_on_each_hop": [],
+        "total_midpoint_work": 0.0,
+        "staggered_field_gain": 0.0,
+        "electric_gain": 0.0,
+        "staggered_magnetic_gain": 0.0,
+        "static_three_link_gain": 0.0,
+        "terminal_electric_distance_from_static_read": 0.0,
+        "all_Gauss_residuals_below": 2e-11
+      },
+      "retained_material_meter": {
+        "raw_material_gain_per_accepted_start": 0.038814333304,
+        "raw_material_loss_per_accepted_start": 0.038814333304,
+        "clock_resolved_input_probabilities_on_original_X": [
+          0.132437808014,
+          0.735124383973,
+          0.132437808014
+        ],
+        "two_banks_per_start": [
+          {
+            "seed": 870327,
+            "accepted": 131185,
+            "other_starts": 917391,
+            "raw_material_gains": 5146,
+            "raw_material_losses": 5174,
+            "work_store_debits": 5146,
+            "work_store_credits": 5174,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  16263,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  836,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  4335,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  87892,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  4299,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  13
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  826,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  16710,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          },
+          {
+            "seed": 870331,
+            "accepted": 131694,
+            "other_starts": 916882,
+            "raw_material_gains": 5106,
+            "raw_material_losses": 5142,
+            "work_store_debits": 5106,
+            "work_store_credits": 5142,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  16618,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  781,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  9,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  4346,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  88202,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  4316,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  13
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  783,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  16626,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          }
+        ]
+      },
+      "ordinary_material_meter": {
+        "raw_material_gain_per_accepted_start": 0.342421626852,
+        "raw_material_loss_per_accepted_start": 0.342421626852,
+        "clock_resolved_input_probabilities_on_original_X": [
+          0.132437808014,
+          0.735124383973,
+          0.132437808014
+        ],
+        "two_banks_per_start": [
+          {
+            "seed": 870327,
+            "accepted": 1048576,
+            "other_starts": 0,
+            "raw_material_gains": 358715,
+            "raw_material_losses": 359432,
+            "work_store_debits": 358715,
+            "work_store_credits": 359432,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  75868,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  53391,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  9155,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  296814,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  178363,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  296169,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  9317
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  53301,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  76198,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          },
+          {
+            "seed": 870331,
+            "accepted": 1048576,
+            "other_starts": 0,
+            "raw_material_gains": 359790,
+            "raw_material_losses": 358410,
+            "work_store_debits": 359790,
+            "work_store_credits": 358410,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  76108,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  53507,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  9193,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  295550,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  178565,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  297090,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  9234
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  53626,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  75703,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          }
+        ]
+      }
+    },
+    {
+      "sweep": 1000,
+      "orientation": 1,
+      "retained_field": {
+        "booked_hop_indices_zero_based": [
+          0,
+          20,
+          21
+        ],
+        "midpoint_work_on_each_hop": [
+          0.316666666667,
+          0.380326340858,
+          0.59357594224
+        ],
+        "total_midpoint_work": 1.290568949765,
+        "staggered_field_gain": 1.290568949765,
+        "electric_gain": 0.421058014527,
+        "staggered_magnetic_gain": 0.869510935238,
+        "static_three_link_gain": 1.5,
+        "terminal_electric_distance_from_static_read": 2.068698603616,
+        "all_Gauss_residuals_below": 2e-11
+      },
+      "rest_field": {
+        "booked_hop_indices_zero_based": [],
+        "midpoint_work_on_each_hop": [],
+        "total_midpoint_work": 0.0,
+        "staggered_field_gain": 0.0,
+        "electric_gain": 0.0,
+        "staggered_magnetic_gain": 0.0,
+        "static_three_link_gain": 0.0,
+        "terminal_electric_distance_from_static_read": 0.0,
+        "all_Gauss_residuals_below": 2e-11
+      },
+      "retained_material_meter": {
+        "raw_material_gain_per_accepted_start": 0.016668062195,
+        "raw_material_loss_per_accepted_start": 0.016668062195,
+        "clock_resolved_input_probabilities_on_original_X": [
+          0.444519648924,
+          0.110960702152,
+          0.444519648924
+        ],
+        "two_banks_per_start": [
+          {
+            "seed": 870327,
+            "accepted": 130984,
+            "other_starts": 917592,
+            "raw_material_gains": 2240,
+            "raw_material_losses": 2152,
+            "work_store_debits": 2240,
+            "work_store_credits": 2152,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  56510,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1795,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  23,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  415,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  13539,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  422,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  10
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1727,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  56543,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          },
+          {
+            "seed": 870331,
+            "accepted": 130878,
+            "other_starts": 917698,
+            "raw_material_gains": 2190,
+            "raw_material_losses": 2109,
+            "work_store_debits": 2190,
+            "work_store_credits": 2109,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  56541,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1739,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  20,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  425,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  13705,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  431,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  15
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1669,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  56333,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          }
+        ]
+      },
+      "ordinary_material_meter": {
+        "raw_material_gain_per_accepted_start": 0.213885358327,
+        "raw_material_loss_per_accepted_start": 0.213885358327,
+        "clock_resolved_input_probabilities_on_original_X": [
+          0.444519648924,
+          0.110960702152,
+          0.444519648924
+        ],
+        "two_banks_per_start": [
+          {
+            "seed": 870327,
+            "accepted": 1048576,
+            "other_starts": 0,
+            "raw_material_gains": 224257,
+            "raw_material_losses": 224206,
+            "work_store_debits": 224257,
+            "work_store_credits": 224206,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  282221,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  160954,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  22848,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  40178,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  35595,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  40455,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  23232
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  160796,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  282297,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          },
+          {
+            "seed": 870331,
+            "accepted": 1048576,
+            "other_starts": 0,
+            "raw_material_gains": 224995,
+            "raw_material_losses": 223014,
+            "work_store_debits": 224995,
+            "work_store_credits": 223014,
+            "counts_by_initial_clock_final_clock_and_store": [
+              [
+                [
+                  0,
+                  0,
+                  282552,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  161878,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  22898,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  40292,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  35817,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  40219,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  22928
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  159794,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  282198,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "uncompensated_material_losses_or_gains": 0
+          }
+        ]
+      }
+    }
+  ]
+}

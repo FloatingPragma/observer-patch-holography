@@ -77,6 +77,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Neutral leptons | Five of seven held bookings give a click on the third axial line of the frozen neutral chart. The signed return distinguishes opposite input phases at the same populations on those five dates. [Neutral tag closure](lean_lepton_evidence/NEUTRAL_AXIS_LEAKAGE.md) |
 | Scalar and weak bosons | The common triplet pair actions commute under the two perpendicular half-turns throughout both scalar-clock panels. The supplied weak doublet reverses sign under the opposite order. The finite relation excludes an exact weak doublet on this fixed common pair action. [Weak half-turn order](boson_search/weak_order_doublet/README.md) |
 
+### Field work, moving neutral references and weak code closure
+
+| Candidate | New observer comparison |
+| --- | --- |
+| Photon | Vacuum and oppositely oriented evolving transverse controls give the same optical tape under a phase-only attachment. A separately calibrated loop read distinguishes the fields. [Optical phase ambiguity](boson_search/field_phase_ambiguity/README.md) |
+| Electron | On the prepared X circuit the timed field-work ledger closes in both orientations. Every local marked-clock gain or loss is paid or credited by its separate store. The tested material meter supplies zero residual debit. [Independent X work ledgers](lepton_search/x_loop_work/README.md) |
+| Neutral leptons | The held gate rotations share no fixed two-plane. Both independent transported axial calibrations bound leakage from the circular tags at 0.00000412 per offer across the held panel. [Transported neutral reference](lean_lepton_evidence/NEUTRAL_TRANSPORT_FRAME.md) |
+| Scalar and weak bosons | A local projected code reproduces the weak half-turn order read. The fractional booked action leaks from that same code and the signed charge step is zero. [Local weak code](boson_search/local_weak_code/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
