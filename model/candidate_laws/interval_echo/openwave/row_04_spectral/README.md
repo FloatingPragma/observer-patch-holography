@@ -2,9 +2,7 @@
 
 An OPH observer can start with one sharply placed load and blank sample memories, prepare either of two previously specified wavelength analyzers, and release it on a connected board. With a matched fuel reference and a retry cap of 96, the probability of finding the load on port 9 or 11 is at least **0.999997291223** at every free exposure and every real contrast strength. This bound counts every unsuccessful preparation. Both ports have an exit. Changing the relative sign gives returns of 0.461707 and 0.398056 at exposure 37 on the 20-cell board. [Original spectroscopy task](../row_30_selective/PROTOCOL.md) · [Complete calculated probabilities](results.json) · [Preparation and tests](DESIGN.md)
 
-## Selecting the material and the two analyzer records
-
-### Reading the same excitation more than once
+## Reading the same excitation more than once
 
 A station at port 5 can identify the two histories of either analyzer on one release and leave their relative sign intact. It reads the installed heads on seams `(0,5)` and `(1,5)`, then checks its own vacancy with the blank degree reference. Analyzer 14 gives the three-bit word `100`, analyzer 15 gives `010`. Each accepted word selects exactly its two histories among all 32 reachable configurations on the 20-cell board and all 70 on each refined board. Both tips give the same three readings. Of the 42 home-cell occupation and head tests, exactly one fixed triple identifies both enrolled sources this way. Every one- and two-test menu fails. This minimality applies to separately recorded binary tests from that menu. [Native instruments and exhaustive menu](native_booth.py)
 
@@ -12,7 +10,11 @@ Let \(D\) denote one normalized signed excitation, \(P=|D\rangle\langle D|\), an
 
 On the 20-cell donor board the two archived launch-witness counts at each of sixteen nonzero strengths give a simultaneous 99% lower bound of **0.9941931** on that all-appointments probability. The minimum calculated protected weight per original start is **0.9999995009**. For observations at exposures 1, 7 and 37 followed by the signed read at 150, the smallest calculated probability of all three acceptances **and** the signed click is **0.1249999376**. Keeping the separate tip flags limits the corresponding probability to **0.0453554** across the same launches. A separate commissioning-exhaustion outcome uses the original denominator. At zero strength the spectroscopy clock is unresolved. The count-based bound concerns simulated launches on the donor board; the two refinements establish the instrument identities. [Launch counts](donor_release.json) · [Test design](MONITORED_READ.md) · [Complete transcript replay](monitored.py)
 
+The supplied single parity flag and the separately logged tip flags give identical immediate parity statistics on any input. The first preserves the relative sign, while the two retained tip records distinguish the components and destroy their coherence. The native three-reading station also distinguishes the two path prefixes. The generator identity proves persistence during unobserved flight as well as between observations.
+
 From the OPH root, run `python -B -m model.candidate_laws.interval_echo.openwave.row_04_spectral.monitored` for the summary, or add `--full` for every intervening word and terminal outcome. The [offline simulator](simulator.html) runs the original independent-release experiment on the same one-load source. Download the HTML and open it locally to vary the strength, preparation, control and terminal exposure.
+
+## Selecting the material and the two analyzer records
 
 The wavelength spectrometer writes each seam with its arrow pointing out of the earlier port in ascending address order and starts its source at port 0. A hop reverses the participating arrow. The spectrometer compares 32 wavelength analyzers against all 31 distinct energies. Its primary 90% overlap criterion selects one two-dimensional match with squared wave number 1 and energy 4 above the specified origin at $\kappa=8$. The persistence test uses both matching analyzer columns, 14 and 15. The spectroscopy criterion fixes the two inputs without using subsequent home detection. [Public source at `44f7680df`](https://github.com/FloatingPragma/observer-patch-holography/tree/44f7680df55b4e68b89c301896df3e10237f046d/model/candidate_laws/interval_echo/openwave/row_30_selective) · [Enrollment and provenance](DONOR_RELEASE.md)
 

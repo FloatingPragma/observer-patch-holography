@@ -81,9 +81,14 @@ def run():
     grids = []
     for level in range(3):
         trial, _, _, flags, _ = geometry(level, choices)
+        native_counts = {}
+        for choice in choices:
+            readings, accepted, _ = codes(trial, choice)
+            native_counts[str(choice["analyzer"])] = int(np.count_nonzero(readings == accepted))
         grids.append({"cells": trial.board.cells, "reachable": len(trial.paths),
-                      "positive_histories": int(sum(flags)),
-                      "positive_ports": sorted(set(np.asarray(trial.read_ports)[flags == 1].tolist()))})
+                      "native_accepted_histories_per_column": native_counts,
+                      "shared_flag_positive_histories": int(sum(flags)),
+                      "shared_flag_positive_ports": sorted(set(np.asarray(trial.read_ports)[flags == 1].tolist()))})
     spec = load(DONOR / "analyzers.json")
     angles = np.array([s["angles"] for s in spec["pulses"]]) @ np.array(
         [tree.sites == p for p in spec["ports"]], dtype=int)
