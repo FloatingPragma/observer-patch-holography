@@ -169,6 +169,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** Both phase outcomes carry the same finite charge dipole. The originally marked partner clock varies with the booking and accounts for the observed pooled preference up to 1.213 percentage points. At fixed booking the partner and neutral records factor. [Matched partner clock records](lean_lepton_evidence/partner_clock_tags/README.md)
 - **Weak bosons and scalar.** Direct and detour scalar returns carry the same charge step and different circulation. A supplied closed-link correction restores command selection on matched scalar records when a copy of the old field word is absent. [Scalar return circulation](boson_search/scalar_return_circulation/README.md)
 
+### Cold reception, repeated tags and booked return controls
+
+- **Photon.** The long optical fringe resolves upstream phase with the source outlet in the comparison. On cold-source arrivals the accepted receiver map leaves one input amplitude, and every local analyzer loses that upstream signal. [Successive optical apertures](boson_search/successive_optical_apertures/README.md)
+- **Electron.** The first-return range on tagged X depends on booking order. The uniform 8–10 range falls between the orbital rulers and the archived order moves it into the clear interval. Four-move returns with the same monitored visit can carry different field work. [Tagged X return ruler](lepton_search/x_return_ruler/README.md)
+- **Neutral leptons.** The same marked reference resolves three clear orbital tags above 98.70% after 512 prepared rounds. Both sign-history instruments transfer charge on half of starts. Keeping the full signs bounds the remaining two-line coherence below 0.07929. [Repeated partner decoder](lean_lepton_evidence/partner_repeat_decoder/README.md)
+- **Weak bosons and scalar.** Four booked local moves align the field words for the earlier supplied detours in both directions. Late routes reach the destination and leave a field mismatch at the cutoff. Copying one direct link before the correction keeps the wrong-command probability at one half. [Booked scalar return](boson_search/scalar_booked_return/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

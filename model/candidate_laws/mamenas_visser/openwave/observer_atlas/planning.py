@@ -214,12 +214,12 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The lower optical line gives standing spatial parity on the retained apertures. Both orbital rulers forecast their held turn and disagree on the X displacement. '
-                'The next tests seek <a href="#photon-dispersion">a signed propagation phase through successive apertures</a>, '
-                '<a href="#native-four-momentum">a ruler shared across sectors and native work</a>, '
-                '<a href="#neutral-tags">species selectivity within matched charged bookings</a> and '
-                '<a href="#boson-tags">a native scalar return with matched link circulation</a>. '
-                '<a href="#archive-retained-momentum-aperture">Read the four latest experiments</a>.')
+        text = ('The long optical fringe keeps the source reference. The tagged material range changes with booking order. '
+                'The next tests seek <a href="#photon-dispersion">upstream phase on a cold native receiver</a>, '
+                '<a href="#native-four-momentum">an order-independent physical ruler and complete work reading</a>, '
+                '<a href="#neutral-tags">physical partner identities on the resolved neutral tags</a> and '
+                '<a href="#boson-tags">native local compensating moves on a matched scalar return</a>. '
+                '<a href="#archive-successive-optical-apertures">Read the four latest experiments</a>.')
     else:
         text = ('Find <a href="#priority-2-native-handed-field">a native signed field read on the lender</a>, '
                 'test <a href="#priority-22-native-centre-composition">a distinct native centre composition</a>, '
