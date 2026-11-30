@@ -95,6 +95,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Neutral leptons | An independently read transverse standard gives conditional Bell fidelity above 0.99 on the same one-mark event across all seven prepared dates. An axial-only receiver gives below 0.96. [Held phase reference](lean_lepton_evidence/NEUTRAL_PHASE_FRAME.md) |
 | Scalar and weak bosons | The co-moving, prepared address code closes and reads one-unit charge steps with the coherent weak order response. Recording parity erases the code-slot distinction. A native phase-preserving action and its scalar coupling remain open. [Charged address code](boson_search/charged_address_doublet/README.md) |
 
+### Work, charge and colour on held bookings
+
+| Candidate | Observer comparison |
+| --- | --- |
+| Photon | The public-word return gives zero corrected transfer and a product-mixture Bell ceiling of one half. The prepared retained arrival carries one model rung and gives a simultaneous conditional Bell lower bound of 0.95635. Reading the rail brings the fidelity to one half at the same transfer rate. [Coherent optical work](boson_search/coherent_optical_work/README.md) |
+| Electron | The charge-only energy is constant at 7/72 along the X route. A transverse preload commissioned on early dates makes each midpoint work comparison zero on the held sweep. The measured Gauss load alone permits both work ledgers. [X Gauss and work](lepton_search/x_gauss_work/README.md) |
+| Quarks and gluons | Compressing any one of three seam banks to its count forces zero conserved face class across the full record. With three complete banks a decoder fits opposite face classes retrospectively. No held appointment has both histories covered by the first-half fit. [Third-booking triality](../../row_22/lean_10m_evidence/THIRD_BOOKING_TRIALITY.md) |
+| Weak bosons | Coherent combinations of the archived posting histories can give a dark outcome without changing the charge at either address. The supplied dressed live swap moves one unit with compensating flux and passes the code and order comparisons. [Posted charge memory](boson_search/posted_charge_memory/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

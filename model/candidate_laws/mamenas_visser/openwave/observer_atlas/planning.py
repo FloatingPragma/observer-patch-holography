@@ -214,11 +214,11 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The prepared optical pickup reads two driven field profiles. The neutral reference preserves phase on the signed transfer. '
-                'The next tests seek <a href="#photon-absorption">a native drive for the optical field</a>, '
-                '<a href="#electron-release">a source for the three measured hop debits</a> and '
-                '<a href="#boson-tags">a native coherent charged action</a>. '
-                '<a href="#archive-neutral-phase-frame">Read the four latest experiments</a>.')
+        text = ('The prepared optical return carries energy and phase on the same arrival. A calibrated transverse field removes the work increments on the prepared X route. '
+                'The next tests seek a <a href="#photon-absorption">native optical handoff</a>, '
+                'an <a href="#electron-release">independent transverse field measurement on X</a>, '
+                'a <a href="#colour-tags">repeatable centre read</a> and a <a href="#boson-tags">native dressed charge exchange</a>. '
+                '<a href="#archive-optical-coherent-work">Read the four latest experiments</a>.')
     else:
         text = ('Compare a <a href="#priority-24">multi-port charge and boundary flux</a>, '
                 '<a href="#priority-2-charge-conversion">complete rest work</a> and '

@@ -1,0 +1,1437 @@
+{
+  "enrolment": {
+    "owner": 6396870,
+    "source": 8,
+    "clear_receiver": 9,
+    "sweep": 2,
+    "internal_seam": 28,
+    "posted_bank_hex": "41",
+    "posted_negatives": 2,
+    "previous_gateway_negatives": 2,
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c"
+  },
+  "archive_replay": {
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+    "ordinary_history_sha256": "44ade2712c4d753eecab6bc582a956692387649dfdfdbe78df8fcd07f3ca5b19",
+    "replayed_sweeps": 1000,
+    "archive_sign_and_terminal_bits_verified": [
+      1488,
+      240
+    ]
+  },
+  "Coulomb_source_unit": {
+    "calibration_edge": [
+      0,
+      1
+    ],
+    "clock_gain": 0.1815927514,
+    "dark_probabilities_original_mark": [
+      0.0907963757,
+      0.0605309171
+    ],
+    "dark_probabilities_fresh_clear_reference": [
+      0.0605309171,
+      0.0907963757
+    ],
+    "source_minus_clear_reference_coulomb_units": 1.0,
+    "scope": "Calibrated finite Coulomb-source family. On the original marked peer the excess relative to that peer's marked inventory is zero. No SI conversion."
+  },
+  "launches": [
+    "left",
+    "right",
+    "real_superposition",
+    "oriented_superposition"
+  ],
+  "panels": [
+    {
+      "sweep": 1,
+      "booked_ports_and_sign_bytes": [
+        [
+          [
+            1,
+            8
+          ],
+          "30"
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          "00"
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          "04"
+        ],
+        [
+          [
+            3,
+            9
+          ],
+          "01"
+        ],
+        [
+          [
+            4,
+            9
+          ],
+          "00"
+        ],
+        [
+          [
+            5,
+            9
+          ],
+          "20"
+        ],
+        [
+          [
+            6,
+            8
+          ],
+          "7b"
+        ],
+        [
+          [
+            7,
+            8
+          ],
+          "29"
+        ],
+        [
+          [
+            8,
+            9
+          ],
+          "e9"
+        ],
+        [
+          [
+            8
+          ],
+          "03"
+        ]
+      ],
+      "reads": {
+        "retained_charge_sector_port": 8,
+        "recorded_native_by_charge_sector": [
+          {
+            "offered_probability": [
+              0.0,
+              1.0,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "offered_probability": [
+              1.0,
+              0.0,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "native_fixed_archive_order": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            0.0,
+            0.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            0.0,
+            0.0
+          ],
+          "Gauss_mismatch": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "coherent_native_order_arms": [
+          {
+            "offered_probability": [
+              0.974541546792,
+              0.901442990404,
+              0.937992268598,
+              0.937992268598
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.024810320368,
+              0.088843525455,
+              0.056826922912,
+              0.056826922912
+            ]
+          },
+          {
+            "offered_probability": [
+              0.025458453208,
+              0.098557009596,
+              0.062007731402,
+              0.062007731402
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.024810320368,
+              0.088843525455,
+              0.056826922912,
+              0.056826922912
+            ]
+          },
+          {
+            "offered_probability": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.024810320368,
+              0.088843525455,
+              0.056826922912,
+              0.056826922912
+            ]
+          },
+          {
+            "offered_probability": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.024810320368,
+              0.088843525455,
+              0.056826922912,
+              0.056826922912
+            ]
+          }
+        ],
+        "native_word_with_link_plate_dark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bare_swap_control": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            0.0,
+            0.0
+          ],
+          "Gauss_mismatch": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "dressed_swap_control": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            1.0,
+            1.0
+          ],
+          "Gauss_mismatch": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "dressed_X_tag_by_terminal_and_launch": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "orthogonal_Y_with_X_tag": [
+          0.0,
+          0.0
+        ],
+        "blank_mark_probability": [
+          0.0
+        ],
+        "dressed_swap_with_link_plate_dark": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "sweep": 2,
+      "booked_ports_and_sign_bytes": [
+        [
+          [
+            8,
+            9
+          ],
+          "41"
+        ],
+        [
+          [
+            7,
+            8
+          ],
+          "76"
+        ],
+        [
+          [
+            6,
+            8
+          ],
+          "3b"
+        ],
+        [
+          [
+            5,
+            9
+          ],
+          "0d"
+        ],
+        [
+          [
+            4,
+            9
+          ],
+          "c5"
+        ],
+        [
+          [
+            3,
+            9
+          ],
+          "0a"
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          "39"
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          "70"
+        ],
+        [
+          [
+            1,
+            8
+          ],
+          "b2"
+        ],
+        [
+          [
+            8
+          ],
+          "af"
+        ]
+      ],
+      "reads": {
+        "retained_charge_sector_port": 8,
+        "recorded_native_by_charge_sector": [
+          {
+            "offered_probability": [
+              0.0,
+              1.0,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "offered_probability": [
+              1.0,
+              0.0,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "native_fixed_archive_order": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            0.0,
+            0.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            0.0,
+            0.0
+          ],
+          "Gauss_mismatch": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "coherent_native_order_arms": [
+          {
+            "offered_probability": [
+              0.864351964367,
+              0.260755511101,
+              0.562553737734,
+              0.562553737734
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.117247646062,
+              0.192762074531,
+              0.155004860297,
+              0.155004860297
+            ]
+          },
+          {
+            "offered_probability": [
+              0.135648035633,
+              0.739244488899,
+              0.437446262266,
+              0.437446262266
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.117247646062,
+              0.192762074531,
+              0.155004860297,
+              0.155004860297
+            ]
+          },
+          {
+            "offered_probability": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.117247646062,
+              0.192762074531,
+              0.155004860297,
+              0.155004860297
+            ]
+          },
+          {
+            "offered_probability": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.117247646062,
+              0.192762074531,
+              0.155004860297,
+              0.155004860297
+            ]
+          }
+        ],
+        "native_word_with_link_plate_dark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bare_swap_control": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            0.0,
+            0.0
+          ],
+          "Gauss_mismatch": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "dressed_swap_control": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            1.0,
+            1.0
+          ],
+          "Gauss_mismatch": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "dressed_X_tag_by_terminal_and_launch": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "orthogonal_Y_with_X_tag": [
+          0.0,
+          0.0
+        ],
+        "blank_mark_probability": [
+          0.0
+        ],
+        "dressed_swap_with_link_plate_dark": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "sweep": 1000,
+      "booked_ports_and_sign_bytes": [
+        [
+          [
+            8,
+            9
+          ],
+          "70"
+        ],
+        [
+          [
+            7,
+            8
+          ],
+          "e4"
+        ],
+        [
+          [
+            6,
+            8
+          ],
+          "e0"
+        ],
+        [
+          [
+            5,
+            9
+          ],
+          "f0"
+        ],
+        [
+          [
+            4,
+            9
+          ],
+          "05"
+        ],
+        [
+          [
+            3,
+            9
+          ],
+          "01"
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          "74"
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          "c7"
+        ],
+        [
+          [
+            1,
+            8
+          ],
+          "26"
+        ],
+        [
+          [
+            8
+          ],
+          "57"
+        ]
+      ],
+      "reads": {
+        "retained_charge_sector_port": 8,
+        "recorded_native_by_charge_sector": [
+          {
+            "offered_probability": [
+              0.0,
+              1.0,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "offered_probability": [
+              1.0,
+              0.0,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "native_fixed_archive_order": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            0.0,
+            0.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            0.0,
+            0.0
+          ],
+          "Gauss_mismatch": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "coherent_native_order_arms": [
+          {
+            "offered_probability": [
+              0.819008699545,
+              0.360902150579,
+              0.589955425062,
+              0.589955425062
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.148233449615,
+              0.230651788286,
+              0.189442618951,
+              0.189442618951
+            ]
+          },
+          {
+            "offered_probability": [
+              0.180991300455,
+              0.639097849421,
+              0.410044574938,
+              0.410044574938
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.148233449615,
+              0.230651788286,
+              0.189442618951,
+              0.189442618951
+            ]
+          },
+          {
+            "offered_probability": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.148233449615,
+              0.230651788286,
+              0.189442618951,
+              0.189442618951
+            ]
+          },
+          {
+            "offered_probability": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "opposite_address_charge": [
+              0.0,
+              0.0
+            ],
+            "opposite_address_charge_and_compensated_flux": [
+              0.0,
+              0.0
+            ],
+            "Gauss_mismatch": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "outside_transported_code": [
+              0.148233449615,
+              0.230651788286,
+              0.189442618951,
+              0.189442618951
+            ]
+          }
+        ],
+        "native_word_with_link_plate_dark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bare_swap_control": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            0.0,
+            0.0
+          ],
+          "Gauss_mismatch": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "dressed_swap_control": {
+          "offered_probability": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge": [
+            1.0,
+            1.0
+          ],
+          "opposite_address_charge_and_compensated_flux": [
+            1.0,
+            1.0
+          ],
+          "Gauss_mismatch": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "dressed_X_tag_by_terminal_and_launch": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "orthogonal_Y_with_X_tag": [
+          0.0,
+          0.0
+        ],
+        "blank_mark_probability": [
+          0.0
+        ],
+        "dressed_swap_with_link_plate_dark": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "simulated_banks": {
+    "offered_labels": [
+      [
+        1,
+        "native_order_dark",
+        "left"
+      ],
+      [
+        1,
+        "native_order_dark",
+        "right"
+      ],
+      [
+        1,
+        "native_order_dark",
+        "real_superposition"
+      ],
+      [
+        1,
+        "native_order_dark",
+        "oriented_superposition"
+      ],
+      [
+        1,
+        "native_dark_outside_code",
+        "left"
+      ],
+      [
+        1,
+        "native_dark_outside_code",
+        "right"
+      ],
+      [
+        1,
+        "native_dark_outside_code",
+        "real_superposition"
+      ],
+      [
+        1,
+        "native_dark_outside_code",
+        "oriented_superposition"
+      ],
+      [
+        1,
+        "native_dark_charge_and_flux",
+        "left"
+      ],
+      [
+        1,
+        "native_dark_charge_and_flux",
+        "right"
+      ],
+      [
+        1,
+        "bare_swap_Gauss_mismatch",
+        "left"
+      ],
+      [
+        1,
+        "bare_swap_Gauss_mismatch",
+        "right"
+      ],
+      [
+        1,
+        "dressed_swap_charge_and_flux",
+        "left"
+      ],
+      [
+        1,
+        "dressed_swap_charge_and_flux",
+        "right"
+      ],
+      [
+        1,
+        "dressed_order_dark",
+        "left"
+      ],
+      [
+        1,
+        "dressed_order_dark",
+        "right"
+      ],
+      [
+        1,
+        "dressed_order_dark",
+        "real_superposition"
+      ],
+      [
+        1,
+        "dressed_order_dark",
+        "oriented_superposition"
+      ],
+      [
+        2,
+        "native_order_dark",
+        "left"
+      ],
+      [
+        2,
+        "native_order_dark",
+        "right"
+      ],
+      [
+        2,
+        "native_order_dark",
+        "real_superposition"
+      ],
+      [
+        2,
+        "native_order_dark",
+        "oriented_superposition"
+      ],
+      [
+        2,
+        "native_dark_outside_code",
+        "left"
+      ],
+      [
+        2,
+        "native_dark_outside_code",
+        "right"
+      ],
+      [
+        2,
+        "native_dark_outside_code",
+        "real_superposition"
+      ],
+      [
+        2,
+        "native_dark_outside_code",
+        "oriented_superposition"
+      ],
+      [
+        2,
+        "native_dark_charge_and_flux",
+        "left"
+      ],
+      [
+        2,
+        "native_dark_charge_and_flux",
+        "right"
+      ],
+      [
+        2,
+        "bare_swap_Gauss_mismatch",
+        "left"
+      ],
+      [
+        2,
+        "bare_swap_Gauss_mismatch",
+        "right"
+      ],
+      [
+        2,
+        "dressed_swap_charge_and_flux",
+        "left"
+      ],
+      [
+        2,
+        "dressed_swap_charge_and_flux",
+        "right"
+      ],
+      [
+        2,
+        "dressed_order_dark",
+        "left"
+      ],
+      [
+        2,
+        "dressed_order_dark",
+        "right"
+      ],
+      [
+        2,
+        "dressed_order_dark",
+        "real_superposition"
+      ],
+      [
+        2,
+        "dressed_order_dark",
+        "oriented_superposition"
+      ],
+      [
+        1000,
+        "native_order_dark",
+        "left"
+      ],
+      [
+        1000,
+        "native_order_dark",
+        "right"
+      ],
+      [
+        1000,
+        "native_order_dark",
+        "real_superposition"
+      ],
+      [
+        1000,
+        "native_order_dark",
+        "oriented_superposition"
+      ],
+      [
+        1000,
+        "native_dark_outside_code",
+        "left"
+      ],
+      [
+        1000,
+        "native_dark_outside_code",
+        "right"
+      ],
+      [
+        1000,
+        "native_dark_outside_code",
+        "real_superposition"
+      ],
+      [
+        1000,
+        "native_dark_outside_code",
+        "oriented_superposition"
+      ],
+      [
+        1000,
+        "native_dark_charge_and_flux",
+        "left"
+      ],
+      [
+        1000,
+        "native_dark_charge_and_flux",
+        "right"
+      ],
+      [
+        1000,
+        "bare_swap_Gauss_mismatch",
+        "left"
+      ],
+      [
+        1000,
+        "bare_swap_Gauss_mismatch",
+        "right"
+      ],
+      [
+        1000,
+        "dressed_swap_charge_and_flux",
+        "left"
+      ],
+      [
+        1000,
+        "dressed_swap_charge_and_flux",
+        "right"
+      ],
+      [
+        1000,
+        "dressed_order_dark",
+        "left"
+      ],
+      [
+        1000,
+        "dressed_order_dark",
+        "right"
+      ],
+      [
+        1000,
+        "dressed_order_dark",
+        "real_superposition"
+      ],
+      [
+        1000,
+        "dressed_order_dark",
+        "oriented_superposition"
+      ]
+    ],
+    "starts_per_offer_and_bank": 1048576,
+    "seeds": [
+      6396870,
+      7961447
+    ],
+    "counts": [
+      [
+        26887,
+        103466,
+        65325,
+        65022,
+        26011,
+        93376,
+        59871,
+        59309,
+        0,
+        0,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        142413,
+        775364,
+        457884,
+        459207,
+        123259,
+        201604,
+        162511,
+        162649,
+        0,
+        0,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        189779,
+        670516,
+        430741,
+        430029,
+        155458,
+        241375,
+        198238,
+        198303,
+        0,
+        0,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ],
+      [
+        26714,
+        103242,
+        64819,
+        65198,
+        25857,
+        93212,
+        59592,
+        59499,
+        0,
+        0,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        142412,
+        776318,
+        458341,
+        459698,
+        123453,
+        202430,
+        163130,
+        162156,
+        0,
+        0,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        189347,
+        670386,
+        430019,
+        429661,
+        155934,
+        241601,
+        198866,
+        198094,
+        0,
+        0,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ]
+    ],
+    "simultaneous_99_probability_radius": 0.002181524409
+  }
+}
