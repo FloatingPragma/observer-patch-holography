@@ -127,6 +127,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Colour.** At fixed winding, the held transported marked action has normalized Frobenius distance above 0.598 from a scalar. The same observer comparison distinguishes opposite supplied cubic phases. [Matched winding and material](../../row_22/matched_winding_colour/README.md)
 - **Weak bosons and scalar.** Equal sharp-address records and equal overlap magnitudes admit opposite complex phases. A separate common reference forecasts and the held charge echo resolves compensated step probabilities of about 0.067 and 0.933 on the supplied instrument. [Independent scalar overlap](boson_search/weak_scalar_overlap/README.md)
 
+### Independent response, work and phase comparisons
+
+- **Photon.** The live ordinary receiving analyzer responds to the polar donor change on 197 of 320 held appointments in both banks. The azimuthal change leaves the posted words and receiver law unchanged. One overlap scalar determines the entire ordinary one-booking response. [Posted optical response](boson_search/posted_response_rank/README.md)
+- **Electron.** Two supplied X guides share a stationary reference, quarter-turn energy and the same signed step readings. They give different work on both held moving settings. An independent half-turn energy calibrates both couplings on the stated two-step family. [Kinetic range comparison](lepton_search/x_kinetic_range/README.md)
+- **Neutral leptons.** Keeping either individual sign preserves conditional Bell fidelity above 0.9917 and charge contrast above 0.034 on the prepared held transfers. Keeping their product yields the same conditional phase law as copying both signs. [Partial sign records](lean_lepton_evidence/NEUTRAL_SIGN_RECORD_BUDGET.md)
+- **Colour.** An antisymmetric pair gives one-quarter acceptance after a relative 120-degree turn and on both rate-matched cubic phase controls. The independent signed phase read distinguishes these cases. [Antisymmetric pair transport](../../row_22/antisymmetric_transport/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
