@@ -23,6 +23,7 @@ RECEIPT_SHA256 = "c9374563b7fcb6c16cbd0e8c83a35dff02678a85abb54a6b43f8308988a054
 SOURCES = ("13/185/1", "13/1642/1")
 RECEIPT = Path(__file__).resolve().parents[2] / "row_02/charge_sector_floor/records.json.gz"
 DWELL = 1.25
+PULSE = 2.
 SHOTS = 2**20
 
 
@@ -103,7 +104,27 @@ def valid_counts(values, length, *, partition):
     return values
 
 
+def cold_herald(herald):
+    order = ["mark_fail_clear_fail", "mark_fail_clear_pass", "mark_pass_clear_fail", "mark_pass_clear_pass"]
+    if herald["herald_order"] != order:
+        raise ValueError("The four cold herald outcomes have the wrong labels or order")
+    enrollment = valid_counts(herald["hits"], 4, partition=True)
+    if enrollment[-1] == 0:
+        raise ValueError("No cold preparation passed both heralds")
+    return enrollment
+
+
+def check_sign_hits(hits):
+    plus, _ = valid_counts(hits, 2, partition=True)
+    if abs(plus / SHOTS - 0.5) > radius(SHOTS):
+        raise ValueError("The initial sign counts disagree with a fair native sign")
+
+
 def read_phase(record, gap, dwell=DWELL):
+    if not math.isfinite(dwell) or dwell <= 0:
+        raise ValueError("The clock requires a finite positive exposure")
+    if gap is not None and (not math.isfinite(gap) or abs(dwell * gap) >= math.pi):
+        raise ValueError("The supplied gap must lie on the principal clock branch")
     hits = valid_counts(record["quadrature_hits"], 2, partition=False)
     axes = 2*np.array(hits) / SHOTS - 1
     # Each archived Bernoulli probability was rounded to 13 decimals before
@@ -139,15 +160,26 @@ def work_controls(meters, spacings):
     if set(meters) != {"matched", "upper_clear"}:
         raise ValueError("Both reference shelf spacings are required")
     controls = {}
-    drive_scale = math.pi / 4  # pi pulse, two native exposures in the work protocol
+    drive_scale = math.pi / (2 * PULSE)
     for name, entry in meters.items():
-        detuning = 0. if name == "matched" else spacings[0]
+        lift = 1 if name == "matched" else 2
+        if type(entry["clear_rungs_at_work_exit"]) is not int or entry["clear_rungs_at_work_exit"] != lift:
+            raise ValueError("Wrong shelf exit rung")
+        shelf_gap = lift * spacings[0] - spacings[1]
+        close(entry["work_gap"], shelf_gap)
+        detuning = shelf_gap - (spacings[0] - spacings[1])
         close(entry["degree_of_detuning"], detuning)
+        # Off-diagonal transition probability for the registered square pulse
+        # on [[0, drive_scale], [drive_scale, detuning]], in either direction.
+        frequency = math.hypot(drive_scale, detuning / 2)
+        transfer = (drive_scale * math.sin(PULSE * frequency) / frequency)**2
         legs = {}
         for label, outgoing in (("charge_out_work_in", 1), ("charge_in_work_out", 0)):
             leg = entry["legs"][label]
             bins = valid_counts(leg["joint_cold_slots_and_work_counts"], 2, partition=True)
             rate = bins[outgoing] / SHOTS
+            if abs(rate - transfer) > radius(SHOTS):
+                raise ValueError("The observed transfer disagrees with the shelf pulse")
             [hits] = valid_counts([leg["switching_work"]["hits"]], 1, partition=False)
             drive = drive_scale * (2 * hits / SHOTS - 1)
             close(drive, leg["switching_work"]["reading"])
@@ -170,7 +202,7 @@ def run():
     if hashlib.sha256(raw).hexdigest() != RECEIPT_SHA256:
         raise ValueError("Cold placement receipt has a different content digest")
     archive = json.loads(gzip.decompress(raw))
-    if (archive["starts_per_counter"] != SHOTS or archive["dwell_exposure"] != DWELL or archive["pulse_exposure"] != 2
+    if (archive["starts_per_counter"] != SHOTS or archive["dwell_exposure"] != DWELL or archive["pulse_exposure"] != PULSE
             or tuple(archive["sources"]) != SOURCES or len(archive["stations"]) != 2):
         raise ValueError("Unexpected clock, stations or scope of the cold placement experiment")
     stations, floors = [], []
@@ -180,7 +212,7 @@ def run():
             raise ValueError("The native placement-only control or work shelf changed")
         observed = {}
         for source, herald, clocks in zip(SOURCES, lab["held_cold_heralds"], lab["native_source_clocks"], strict=True):
-            enrollment = valid_counts(herald["hits"], 4, partition=True)
+            enrollment = cold_herald(herald)
             case = lab["comparisons"][source]
             arms = case["native_placement"]
             holds = {"spectator_clear":"source_held", "spectator_marked":"source_held",
@@ -190,7 +222,7 @@ def run():
             intervals = {}
             for name, held in holds.items():
                 arm = arms[name]
-                valid_counts(arm["initial_sign_hits"], 2, partition=True)
+                check_sign_hits(arm["initial_sign_hits"])
                 gap = None if held is None else calibration[held]["placement_gap"]
                 readings = [read_phase(r, gap) for r in arm["held_phase_by_sign"]]
                 if len(readings) != 2:

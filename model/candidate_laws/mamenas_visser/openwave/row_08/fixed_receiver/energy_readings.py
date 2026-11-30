@@ -53,11 +53,14 @@ def source_instruments():
                         turn_disabled=retained, path_bypass=retained)
 
 
-def receiver_clock(path):
+def receiver_clock(path, board):
     """Two copies of the clock seam, with equal native operators in the port frames."""
     board_owner, port = divmod(path[-1], 12)
-    if not board_owner or port != path[0] or port not in (0, 1):
+    if not 0 < board_owner < board.cells or port != path[0] or port not in (0, 1):
         raise ValueError("Receiver does not have a matched source clock")
+    for base in (0, 12 * board_owner):
+        if base + 1 not in board.neighbours[base]:
+            raise ValueError("Missing local clock seam")
     gamma, delta = measure.law.cell_seam_terms((0, 1))
     measure.close(-measure.law.THETA * (1j * np.sqrt(2) * gamma + 2 * delta),
                   measure.registered_generator())
@@ -99,13 +102,35 @@ def route_law(census, arm, path, positions, ground, host_query=None, source_quer
     denominator = 36 * 144 * sum(positions.values())
     counts = Counter()
     queried = []
+    enrollments = Counter()
+    seen = set()
+    sign_modes = set()
     for src, sign, out, source_units in census:
+        if (src not in measure.PAIR or out not in measure.PAIR
+                or any(type(x) is not int for level in (*src, *out) for x in level)):
+            raise ValueError("Invalid source or output word")
+        if sign is not None and (type(sign) is not int or sign not in (0, 1)):
+            raise ValueError("Invalid source sign")
         if type(source_units) is not int or source_units <= 0:
             raise ValueError("Invalid source count")
+        key = src, sign, out
+        if key in seen:
+            raise ValueError("Duplicate enrolled source outcome")
+        seen.add(key)
+        enrollments[src] += source_units
+        sign_modes.add(sign is None)
         post = inventory(out)
         before = inventory(src)
         if post != before:
             raise ArithmeticError("The collision changed an incoming energy coefficient")
+        # A bypass copies the ordered source. A signed sharp comparison has
+        # amplitudes for the two orders, which coincide for identical stocks.
+        if sign is None:
+            expected_units = 4 * int(out == src)
+        else:
+            expected_units = (int(out == src) + (1 - 2 * sign) * int(out == src[::-1])) ** 2
+        if source_units != expected_units:
+            raise ValueError("Source weight disagrees with the booked instrument")
         for final, port, receiver, route_units in read_route(out, arm, path, blank, positions):
             units = source_units * route_units
             gain = subtract(inventory([receiver]), inventory([blank]))
@@ -141,7 +166,8 @@ def route_law(census, arm, path, positions, ground, host_query=None, source_quer
                                 "distinct_payload_port": port, "receiver": receiver,
                                 "source_debit": debit, "corridor_gain": corridor,
                                 "receiver_gain": gain, "original_start_units": units})
-    if counts["all_starts"] != denominator:
+    if (len(sign_modes) != 1 or any(enrollments[src] != 4 for src in measure.PAIR)
+            or counts["all_starts"] != denominator):
         raise ArithmeticError("Incomplete original enrollment bank")
     for observable in ("starts", "hot_receiver", "neutral_hot_receiver"):
         if counts["uncharged_" + observable] != counts["opposite_" + observable]:
@@ -163,7 +189,7 @@ def route_law(census, arm, path, positions, ground, host_query=None, source_quer
 def route_setup(level, arm):
     path = measure.fixed_path(level, arm)
     board = measure.federation(level)
-    receiver_clock(path)
+    receiver_clock(path, board)
     flight = measure.passage(path, board)
     size = 2 ** (len(path) - 1)
     units = {p: int(q * size) for p, q in flight.items()}

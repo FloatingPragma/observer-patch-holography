@@ -122,3 +122,33 @@ def test_corrupt_energy_branch_and_bad_route_rejected(sources):
     for positions in ({-3: 1}, {0: -1, 2: 2}, {}):
         with pytest.raises(ValueError, match="path multiplicities"):
             energy.route_law(sources["retained"], 0, (0, 2), positions, 0)
+
+
+def test_complete_enrollment_and_valid_source_signs_required(sources):
+    native = list(sources["retained"])
+    index = next(i for i, row in enumerate(native) if row[3] == 4)
+    src, sign, out, weight = native[index]
+    duplicate = next(row for row in native if row[3] == 4 and row[0] != src)
+    for replacement, error, message in (
+        (duplicate, ValueError, "Duplicate"),
+        ((src, "oops", out, weight), ValueError, "source sign"),
+        ((src, 1 - sign, out, weight), ValueError, "booked instrument"),
+        ((src, sign, out + ((0, 0),), weight), ValueError, "output word"),
+        ((src, None, out, weight), ArithmeticError, "enrollment bank"),
+    ):
+        mutated = native.copy()
+        mutated[index] = replacement
+        with pytest.raises(error, match=message):
+            energy.route_law(mutated, 0, (0, 2), {0: 1}, 0)
+    with pytest.raises(ArithmeticError, match="enrollment bank"):
+        energy.route_law(native[:index] + native[index+1:], 0, (0, 2), {0: 1}, 0)
+
+
+def test_clock_requires_the_local_seam_at_each_end():
+    board = energy.measure.federation(0)
+    path = energy.measure.fixed_path(0, 0)
+    remote = 12 * (path[-1] // 12)
+    for missing in ((0, 1), (remote, remote + 1)):
+        altered = type(board)(board.name, board.n, [edge for edge in board.seams if edge != missing])
+        with pytest.raises(ValueError, match="clock seam"):
+            energy.receiver_clock(path, altered)
