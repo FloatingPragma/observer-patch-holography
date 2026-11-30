@@ -18,6 +18,8 @@ The archived marked material carries one mean rung on sixteen held dates. The or
 
 Changing the source phase changes the live comparison word. Replaying the entire word without that source reproduces the receiver energy law. Separate reserves balance the apparent coincident source loss and receiver gain. [Measured comparison](../row_20/coherent_gateway_history/README.md)
 
+The held source-removed transcript reproduces ordinary receiver records. A supplied paired field gives about 1.84 signed loss and gain pairs per million starts. The split control leaves work in the residual field. [Measured comparison](../row_20/source_removed_field/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
@@ -35,6 +37,8 @@ Sharp transition references remove the signed native Fourier imbalance. An insta
 The protected same-rung reference resolves a supplied material phase before reunion and rejects an outer routing phase. A phase on the reference with compensating routing reproduces the full law. [Measured comparison](../row_22/local_centre_witness/README.md)
 
 An independent bypass detects phase on a single reference rail. Every posted native turn on the real middle rung gives a real amplitude, even when the threefold return is close. The cubic scalar control has a resolved imaginary response. [Measured comparison](../row_22/protected_native_centre/README.md)
+
+The native collective limbs give 2.075914 and 2.200349 radians at the closest held setting. A tuned real control gives a coherent cubic scalar. The sharp work comparison requires a distinct scalar control. [Measured comparison](../row_22/collective_native_centre/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -58,6 +62,8 @@ Both archived marks carry one measured rung above same-charge cold stocks throug
 
 The native coherent cold comparison gives a relative placement gap near 0.544 per hold. Reversal reverses it. A matched supplied work exchange resolves the signed gap while the native shelf stays unchanged. [Measured comparison](../row_02/charge_sector_floor/README.md)
 
+The independent lender calibration removes a nonlinear reference credit of about 0.336 native units from connected work. The same calibration preserves a supplied pair cost and the additive single-load shift. [Measured comparison](../row_02/same_cycle_charge_standard/README.md)
+
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
 The twelve-tag cell supplies local stationarity. The independent cap-composition test supplies a separate exclusion: the mean modular collar changes linearly with the number of independent identical copies, while the signed-action standard deviation has the required square-root scaling. A changed comparison erases the collar and preserves the action distribution. Consequently the fluctuation measurement alone cannot identify gravitational coupling to the collar. Establish ordinary stress and geometry on a common preparation first. If the collar and the changed-comparison control can be implemented on that same region, compare their independently normalized active-source readings, including pressure, at the same ordinary coupling. The gravity subtraction theorem additionally requires the proper-ball boost and collar scaling with radius. Finding those premises on common material could serve both ordinary and excess gravity. A galaxy-level comparison also requires the spatial source distribution. [Stationarity implication](../gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md) · [Finite composition theorem and changed comparison](../gravity_geometry/row19_overlap/astronomical_identification/README.md) · [Measured overlap work and gravity premises](../gravity_geometry/row19_overlap/README.md)
@@ -80,3 +86,5 @@ Matching the full twelve-tag word law removes the resolved volume change on both
 Both matched source charts give about 5.507% joint arrivals at 192 exposures, with equal signed loss, gain and flux on the dressed link. All 33,670 two-mode sums miss the emitted line in each original dictionary. The exact finite telescope applies to the dressed link. The energy inequality excludes a pair in the calibrated dictionary. [Same-event comparison](../row_24/daughter_reservoir/README.md)
 
 In the retained arm the actual circular carrier arrives with a heat deposit on about 3.671% of starts at exposure 192. The selector stays home and signed charge stays zero. Distinct neutral completions give the same joined law. [Original material and aggregate heat](../row_24/original_daughter_carrier/README.md)
+
+The two retained contacts deliver both original registers with neutral heat on about 1.836% of starts at exposure 192. A signed phase survives the arrival and vanishes after address copying. Both link charges remain zero. [Transported selector and neutral phase](../row_24/selector_coherence/README.md)

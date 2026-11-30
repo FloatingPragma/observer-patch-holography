@@ -41,6 +41,14 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("priority-2-same-cycle-charge-standard", "Meter the lender's population and the signed charge cycle together", "/sources/same_cycle_charge_standard", row=2,
+         outcome="The independent lender calibration removes a nonlinear reference credit of about 0.336 native units from connected work. The same calibration preserves a supplied pair cost and the additive single-load shift.", completed=True),
+    Task("priority-22-collective-native-centre", "Read the two collective circular eigenphases and their work records", "/sources/collective_native_centre", row=22,
+         outcome="The native collective limbs give 2.075914 and 2.200349 radians at the closest held setting. A tuned real control gives a coherent cubic scalar. The sharp work comparison requires a distinct scalar control.", completed=True),
+    Task("priority-20-source-removal-field", "Compare formed-source work with paired and split fields at fixed word", "/sources/source_removed_field", row=20,
+         outcome="The held source-removed transcript reproduces ordinary receiver records. A supplied paired field gives about 1.84 signed loss and gain pairs per million starts. The split control leaves work in the residual field.", completed=True),
+    Task("priority-24-daughter-selector-transport", "Transport the original selector and measure neutral coherence", "/sources/selector_coherence", row=24,
+         outcome="The two retained contacts deliver both original registers with neutral heat on about 1.836% of starts at exposure 192. A signed phase survives the arrival and vanishes after address copying. Both link charges remain zero.", completed=True),
     Task("priority-2-charge-sector-floor", "Read the signed cold placement gap and test a reversible work conversion", "/sources/charge_sector_floor", row=2,
          outcome="The native coherent cold comparison gives a relative placement gap near 0.544 per hold. Reversal reverses it. A matched supplied work exchange resolves the signed gap while the native shelf stays unchanged.", completed=True),
     Task("priority-22-protected-native-centre", "Check the protected phase reference through an untouched local bypass", "/sources/protected_native_centre", row=22,
@@ -321,22 +329,22 @@ SMART_COMPLETED = (
 
 SMART_JOINS = (
     Task("colour-records", "Identify colour on moving material",
-         "/sources/interacting_link", ("priority-22-collective-native-centre",), status="partial",
+         "/sources/interacting_link", ("priority-22-work-compatible-centre",), status="partial",
          observed="The native battery resolves the same pairing contrast after both ranged preparations. The net readout depends on the sign reset. In the 10M shortlist all 78 original readers admit both a triplet-ray and an adjoint-tensor description.",
          observed_source=f"{MV_EVIDENCE}/row_22/lean_10m_evidence/COLOUR_IDENTITY.md"),
     Task("charged-records", "Identify and weigh charged matter",
-         "/sources/pair_removal_spectroscopy", ("priority-2-same-cycle-charge-standard",), status="partial",
+         "/sources/pair_removal_spectroscopy", ("priority-2-native-lender-calibration",), status="partial",
          observed="The 10M X donor has a calibrated finite charge and reaches a clear port under retained service. The direct generator reading has zero rung change. The fixed X label also loses its first-booking rank on later dates.",
          observed_source="/sources/archived_species_tests"),
     Task("field-records", "Compare moving clocks and field probes",
-         "/sources/single_source_axes", ("priority-20-source-removal-field",), status="partial",
+         "/sources/single_source_axes", ("priority-20-native-paired-field",), status="partial",
          observed="Surface arrivals predict held work. Both ranging clocks respond to gateway diversion, and the relay cut erases the distant key. On the 10M optical route, two-hop shared signs respond to the source while the distant terminal detectors stay fixed.",
          observed_source=f"{CUT_EVIDENCE}/boson_search/photon_routes.md"),
     Task("gravity-records", "Attach stress to measured geometry",
-         "/sources/gravity_chain", ("priority-26-controller-record-refund", "priority-20-source-removal-field"), status="open", effort=3,
+         "/sources/gravity_chain", ("priority-26-controller-record-refund", "priority-20-native-paired-field"), status="open", effort=3,
          observed="The fixed-volume entropy and area implication applies to the conditioned cell. Kept and refused payments give opposite work slopes, and the second calibrated clock reverses the volume contrast."),
     Task("decay-records", "Join current and daughter records",
-         "/sources/plan_OW-09", ("priority-24-daughter-selector-transport",), status="partial",
+         "/sources/plan_OW-09", ("priority-24-individual-outlet-aperture",), status="partial",
          observed="Retained service carries the X orbital to a clear port. On its ordinary booking the source loses axial population with zero receiver gain. A conserved multi-port reading is needed for a decay-current inference.",
          observed_source="/sources/held_current_release"),
 )

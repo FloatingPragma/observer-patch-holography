@@ -220,10 +220,10 @@ def next_experiments(route):
                 '<a href="#neutral-tags">a charge-changing native transfer with a one-sign record</a> and <a href="#colour-tags">a transported common centre action</a>. '
                 '<a href="#archive-antisymmetric-transport">Read the four latest experiments</a>.')
     else:
-        text = ('Calibrate <a href="#priority-2-same-cycle-charge-standard">the cross-sector work reference</a>, '
-                'test <a href="#priority-22-collective-native-centre">a collective centre operation</a>, '
-                'compare <a href="#priority-20-source-removal-field">field work against source-removed replay</a>, '
-                'and follow <a href="#priority-24-daughter-selector-transport">the daughter address and neutral outlet</a>. '
+        text = ('Enroll <a href="#priority-2-native-lender-calibration">a native charge and work lender</a>, '
+                'test <a href="#priority-22-work-compatible-centre">a scalar with both work records</a>, '
+                'identify <a href="#priority-20-native-paired-field">native paired-field support</a>, '
+                'and meter <a href="#priority-26-controller-record-refund">the original controller refresh</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

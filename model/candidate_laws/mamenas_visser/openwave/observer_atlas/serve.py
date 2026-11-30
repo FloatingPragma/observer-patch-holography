@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "same_cycle_charge_standard": ("Meter the lender's population and the signed charge cycle together", OPENWAVE / "row_02/same_cycle_charge_standard/README.md"),
+    "collective_native_centre": ("Read the two collective circular eigenphases and their work records", OPENWAVE / "row_22/collective_native_centre/README.md"),
+    "source_removed_field": ("Compare formed-source work with paired and split fields at fixed word", OPENWAVE / "row_20/source_removed_field/README.md"),
+    "selector_coherence": ("Transport the original selector and measure neutral coherence", OPENWAVE / "row_24/selector_coherence/README.md"),
     "charge_sector_floor": ("Read the signed cold placement gap and test a reversible work conversion", OPENWAVE / "row_02/charge_sector_floor/README.md"),
     "protected_native_centre": ("Check the protected phase reference through an untouched local bypass", OPENWAVE / "row_22/protected_native_centre/README.md"),
     "coherent_gateway_history": ("Compare coherent gateway work before and after source removal", OPENWAVE / "row_20/coherent_gateway_history/README.md"),

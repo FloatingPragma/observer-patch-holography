@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4056,
+  "surface_count": 4064,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -10811,6 +10811,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/same_cycle_charge_standard/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/same_cycle_charge_standard/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_02/singleton_removal/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -13021,6 +13031,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/source_removed_field/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/source_removed_field/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_20/three_guides/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -13172,6 +13192,16 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_22/collective_link/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/collective_native_centre/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/collective_native_centre/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -13582,6 +13612,16 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_24/original_daughter_carrier/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_24/selector_coherence/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_24/selector_coherence/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
