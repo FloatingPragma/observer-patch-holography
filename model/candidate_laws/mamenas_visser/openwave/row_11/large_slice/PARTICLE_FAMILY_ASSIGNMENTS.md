@@ -59,6 +59,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Colour | The two disjoint 500-sweep windows independently force zero conserved triality on all 60 mixed faces for a shared decoder using two adjacent full booking bytes. A separately supplied persistent link gives opposite nonzero face classes. [Two-booking colour test](../../row_22/lean_10m_evidence/HISTORY_TRIALITY.md) |
 | Scalar bosons | A prepared rotation-invariant collective clock calibrated on spin-sector standards resolves 52 of 162 and 31 of 103 held scalar changes at equal elapsed times. A one-port control resolves none. The clock couples to the rotational scalar on these preparations. [Collective scalar clock](boson_search/collective_scalar_clock/README.md) |
 
+### Gauss balance, persistent links and neutral selection
+
+| Candidate | New observer comparison |
+| --- | --- |
+| Photon | All 289 changed held tapes give a nonzero gateway boundary. A source-free cochain supported only on those five responding edges vanishes by the finite tree balance. The strongest leaf would need a return of at least 0.247209 in the same sign-contrast units. [Gateway Gauss test](boson_search/gateway_gauss/README.md) |
+| Electron | A prepared shared link gives same-event X provenance, opposite signed unit flux under reversal and exact Gauss balance. A plain retained transfer moves the same material without updating the flux. The ordinary repair moves neither charge nor field on this prepared readout. [Shared gauge link](lepton_search/shared_gauge_link/README.md) |
+| Neutral leptons | Two retained comparisons at the mixed seam resolve matching versus crossed prepared orbital tags in the joint parity and one-mark exchange score. Both pooled rates equal one half. Copying the intermediate route removes the contrast. [Two-appointment partner return](lean_lepton_evidence/NEUTRAL_PARTNER_RETURN.md) |
+| Scalar bosons | The trace clock changes on both marked gateways. The tested real weak-triplet action with a marked-load phase has zero neutral cross term and no unbroken neutral combination across 530 preparations. A supplied doublet gives both signatures. [Neutral mixing on the scalar clocks](boson_search/scalar_neutral_mixing/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

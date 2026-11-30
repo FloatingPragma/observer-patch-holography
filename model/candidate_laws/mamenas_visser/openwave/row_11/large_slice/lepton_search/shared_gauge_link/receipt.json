@@ -1,0 +1,297 @@
+{
+  "booking": {
+    "owner": 6396870,
+    "source": 8,
+    "clear_receiver": 9,
+    "sweep": 2,
+    "internal_seam": 28,
+    "posted_bank_hex": "41",
+    "posted_negatives": 2,
+    "previous_gateway_negatives": 2,
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c"
+  },
+  "source_unit_calibration": {
+    "calibration_edge": [
+      0,
+      1
+    ],
+    "clock_gain": 0.1815927514,
+    "dark_probabilities_original_mark": [
+      0.0907963757,
+      0.0605309171
+    ],
+    "dark_probabilities_fresh_clear_reference": [
+      0.0605309171,
+      0.0907963757
+    ],
+    "source_minus_clear_reference_coulomb_units": 1.0,
+    "scope": "Calibrated finite Coulomb-source family. On the original marked peer the excess relative to that peer's marked inventory is zero. No SI conversion."
+  },
+  "lean_ports": [
+    7,
+    5
+  ],
+  "finite_basis_size": 108,
+  "ordinary_counts_checked": 9,
+  "electric_levels_relative_to_prepared_coulomb_reference": [
+    -1,
+    0,
+    1
+  ],
+  "response_at_all_posted_counts": {
+    "x_forward": {
+      "ordinary": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.0
+      },
+      "dressed": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          0.5,
+          0.5
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.5,
+        "charge_crossing_probability": 0.5
+      },
+      "undressed": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.5,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.5
+      }
+    },
+    "x_reversed": {
+      "ordinary": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.0
+      },
+      "dressed": {
+        "flux_histogram_minus_zero_plus": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.5,
+        "charge_crossing_probability": 0.5
+      },
+      "undressed": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.5,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.5
+      }
+    },
+    "y_forward": {
+      "ordinary": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.0
+      },
+      "dressed": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          0.5,
+          0.5
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.5
+      },
+      "undressed": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.5,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.5
+      }
+    },
+    "blank": {
+      "ordinary": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.0
+      },
+      "dressed": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.0
+      },
+      "undressed": {
+        "flux_histogram_minus_zero_plus": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "Gauss_mismatch_probability": 0.0,
+        "tagged_x_and_signed_flux": 0.0,
+        "charge_crossing_probability": 0.0
+      }
+    }
+  },
+  "echo_outcomes": {
+    "persistent": [
+      [
+        0.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.5
+      ]
+    ],
+    "phase_reversed": [
+      [
+        0.0,
+        0.5
+      ],
+      [
+        0.5,
+        0.0
+      ]
+    ],
+    "link_copied": [
+      [
+        0.25,
+        0.25
+      ],
+      [
+        0.25,
+        0.25
+      ]
+    ]
+  },
+  "field_ledger_for_gauss_preserving_arms": {
+    "x_forward": [
+      {
+        "signed_link_increment": 0,
+        "initial_electric_on_seam": -0.183333333333,
+        "final_electric_on_seam": -0.183333333333,
+        "staggered_field_energy_gain": 0.0
+      },
+      {
+        "signed_link_increment": 1,
+        "initial_electric_on_seam": -0.183333333333,
+        "final_electric_on_seam": 0.816666666667,
+        "staggered_field_energy_gain": 0.316666666667
+      }
+    ],
+    "x_reversed": [
+      {
+        "signed_link_increment": -1,
+        "initial_electric_on_seam": 0.183333333333,
+        "final_electric_on_seam": -0.816666666667,
+        "staggered_field_energy_gain": 0.316666666667
+      },
+      {
+        "signed_link_increment": 0,
+        "initial_electric_on_seam": 0.183333333333,
+        "final_electric_on_seam": 0.183333333333,
+        "staggered_field_energy_gain": 0.0
+      }
+    ],
+    "y_forward": [
+      {
+        "signed_link_increment": 0,
+        "initial_electric_on_seam": -0.183333333333,
+        "final_electric_on_seam": -0.183333333333,
+        "staggered_field_energy_gain": 0.0
+      },
+      {
+        "signed_link_increment": 1,
+        "initial_electric_on_seam": -0.183333333333,
+        "final_electric_on_seam": 0.816666666667,
+        "staggered_field_energy_gain": 0.316666666667
+      }
+    ],
+    "blank": [
+      {
+        "signed_link_increment": 0,
+        "initial_electric_on_seam": 0.0,
+        "final_electric_on_seam": 0.0,
+        "staggered_field_energy_gain": 0.0
+      }
+    ]
+  },
+  "simulated_banks": {
+    "order": [
+      "forward_x_with_positive_flux",
+      "reverse_x_with_negative_flux",
+      "y_in_x_detector",
+      "blank_in_x_detector",
+      "persistent_match",
+      "phase_reversed_match",
+      "link_copied_match"
+    ],
+    "probabilities": [
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.5
+    ],
+    "shots_each": 65536,
+    "two_banks": [
+      [
+        32675,
+        32634,
+        0,
+        0,
+        65536,
+        0,
+        32661
+      ],
+      [
+        32799,
+        32806,
+        0,
+        0,
+        65536,
+        0,
+        32713
+      ]
+    ],
+    "simultaneous_99_probability_radius": 0.007781861159
+  }
+}
