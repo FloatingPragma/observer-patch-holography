@@ -43,8 +43,9 @@ by itself select a state or the connected group that implements rechartings.
 
 - **Justification policy.** A premise is justified operationally when observers recover it and the
   specification that implements it runs and reproduces their measurements.
-  The carrier, the observer algebra, the repair law and the closure
-  coordinates P and N must meet that test; a construction choice needs no
+  The carrier, the observer algebra, the repair law, the pixel closure
+  coordinate P and the observation-selected level of the cosmological carrier
+  must meet that test; a construction choice needs no
   uniqueness theorem unless uniqueness is part of its claim.
 - **State-selection principle (A3).** On the declared feasible state space,
   exact reference, observer cover and positive weights, adopt the least

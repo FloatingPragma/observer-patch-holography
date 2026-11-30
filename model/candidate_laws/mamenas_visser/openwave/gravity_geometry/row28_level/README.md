@@ -27,6 +27,28 @@ The whole-screen construction begins with 20 faces, replaces every face with fou
 
 Planck's published flat-ΛCDM central parameters $H_0=67.36$ km/s/Mpc and $\Omega_\Lambda=0.6847$ imply $N=3.31259\times10^{122}$ and $\Lambda=1.08914\times10^{-52}$ m⁻². The level-202 value of Λ is 1.682% lower, within the benchmark's approximate 2.7% uncertainty. The dimensionless screen value is $\Lambda_{202}\ell_P^2=2.7972892117\times10^{-122}$. [Planck cosmological parameters](https://arxiv.org/abs/1807.06209) · [Full calculation](results.json)
 
+### How much can the area calibration move the rate?
+
+At fixed level and Planck length, $H_\Lambda$ is proportional to
+$P_\star^{-1/2}$. Assigning the whole shift to the proper area per cell,
+matching the Planck acoustic angle at the supplied central matter densities
+would require $P_\star=1.60557$ instead of $1.63097$. Matching the central
+vacuum amplitude of the ordinary flat DESI BAO + CMB fit would require
+$P_\star=1.53731$. The latter is a 5.74% reduction in effective horizon
+entropy at the same cell count. [Fixed-density acoustic comparison](observer_comparisons/NATIVE_CLOCK.md#one-cmb-anchor-and-held-acoustic-distances) ·
+[Joint posterior](posterior.json)
+
+If the displayed grain relation $P_\star=\varphi+\sqrt{\pi}/A_T$ still
+gives the horizon area per cell, a positive inverse coupling $A_T$ implies
+$P_\star>\varphi$. This bounds $H_\Lambda$ below 55.48791 km/s/Mpc, a
+maximum increase of 0.40% over the displayed rate. The full central 95%
+interval of the joint flat fit maps to $P_\star$ values of 1.49814 to
+1.57866, all below $\varphi$. Shifts of that size through area alone
+require a different identification of the physical area or horizon entropy.
+The finite horizon theorem makes both readback premises explicit.
+[Grain relation](../../../../../../paper/tex_fragments/CLOSURE_PRINCIPLE.tex#L28) ·
+[Finite horizon implication](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L55)
+
 The archived continuous repair-pricing and electroweak proposals provide a historical comparison. Using their own source pixel, finite presence, Poisson, RC-LOAD and the electroweak baseline give fractional levels 201.98329, 201.98503, 201.98566 and 202.03405. Every branch lies in the logarithmic nearest-level basin $[N_{202}/2,2N_{202}]$. None of their exact central capacities equals $5P4^{202}$. RC-LOAD is 1.9684% lower and the electroweak bridge is 4.8340% higher. A physical rounding or finite-band law would have to specify how either continuous output selects a permitted sphere. The source documents explicitly identify the branches as conditional and target-exposed. [Pricing input](../../../../interval_echo/openwave/row_28_acceleration/anchor_calibration/rc_load_source_only_certificate.json) · [Other source branches](../../../../../../code/capacity_readback/manifests/n_closure_branch_certificate.json)
 
 ## A sound-ruler-free test across every level

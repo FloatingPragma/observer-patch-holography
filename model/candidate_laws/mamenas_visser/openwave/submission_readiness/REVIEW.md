@@ -1,5 +1,9 @@
 # Mamenas–Visser submission readiness
 
+The [fresh OW-04, OW-28 and OW-30 review](rows_04_28_30/README.md) accepts level 202 as the declared carrier, checks the remaining physical horizon premises, and traces the prepared OW-30 result and its filing boundary. Three separate reviewers record the current scientific holds and their fresh checks.
+
+The [new-material triage](new_material/README.md) considers the later simulation archives and row work. OW-08 now has a separate prepared package; the triage preserves that audit, identifies a scorecard display correction for its successor publication, and records the newer OW-09 A6 hold. The findings below retain their original checked scope.
+
 **OW-08 is a reasonable submission-preparation task. OW-04 is conditional on recoverable provenance. OW-31 requires substantive research.** Each result belongs in a separate pull request. All three filing verdicts are HOLD; their Atlas grades describe local results. OW-04 has an unresolved origin question for its decisive endpoint operation. OW-31 has documented target-selected choices and supports an expected partial upstream mark. OW-08 supports a full-credit scientific request on the literal finite primary, subject to the public-source, task, demonstration and exact-package gates.
 
 This focused hostile review checks the three claims against the OpenWave submission guidelines, the official criteria and the M10.2–M10.4 decisions. [Execution and input bindings](CHECKS.json) distinguish fresh checks from cited component reviews. The working checkout contains unrelated changes; this report is no clean-release attestation or replacement for the exact outgoing-version audit.

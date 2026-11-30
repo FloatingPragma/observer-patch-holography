@@ -1,5 +1,52 @@
 # Can the charged-family tag and the native neutral product identify a charged current?
 
+## A joined neutral and charge-arrival record at level 13 and level 202
+
+Two simulated stations read the cooled original OW-09 source, its emitted upper line, and the signed loss and gain of one sector-defined charge unit on the same starts. The emitters feed a supplied three-contact retained comparison on an independently enrolled marked target. The cooled emitter and charged target have separate records. Each terminal record includes the charged line and both clear lines. The experiment enrolls all nine level-13 singleton donors in the deposited cohort and the level-202 center's mark at port 10 at sweeps 48 and 1,000. The center replay reproduces all 24,000 polarization detector bits and verifies the archive hashes. The three-contact instrument uses one observer tick per completed booking. [Protocol](HELD_RELEASE.md) · [Complete joint counts](held_release.json.gz) · [1,000-sweep source](../../../../../../docs/research/LSS202_DATA.md#1000-sweep-archive)
+
+| Source and charge-carrying arm | Three-plus charge arrival per original start | Such arrivals with an upper clear line | Charge arrival over all sign words |
+| --- | ---: | ---: | ---: |
+| Actual emission, retained route | 3.90625% | 3.90625% | 18.75% |
+| Actual emission, recorded route | 2.34375% | 2.34375% | 18.75% |
+| Axial host, retained route | 7.03125% | 0 | 18.75% |
+| Axial host, recorded route | 3.90625% | 0 | 18.75% |
+| Either source, registered product service | 0 | 0 | 0 |
+
+The exact rates use the source's one-half admission, with independent fair thinning of the host. Both independent banks of 33,554,432 starts per setting agree with the finite predictions within simultaneous 99% intervals. The retained three-plus rates across the two archives span 3.9021%–3.9127% for the emitted arm and 7.0223%–7.0396% for the host, rounded outward. At each reported arrival the center receiver reads the mark at port 0 and its absence at port 5. Exactly one of the two clear positions gives the upper line on every reported three-plus arrival with an actual emission. The separate inferred-charge inputs use isotropic clear and marked standards with measured minus rates near 1/2 and 1/3. The terminal charge census reads the corresponding sharp sectors. [Acquisition and independent route expansion](held_release.py)
+
+The source-induced difference resides in the distribution of the sign records. Summing over those signs gives the same charge arrival rate for both incident lines and both retained-route arms. The sector-word theorem explains the zero in the registered product service for every fixed or adaptive sequence of its settings. The upper-line coincidence and complementary charge changes therefore certify a source-linked arrival on the supplied retained circuit. A freely emitted charge carrier under registered delivery and a flavour-specific current require separate measurements. [Finite route identity](#why-the-final-contact-differs) · [Sector-word theorem](../../row_04/uniform_release/SectorHistory.lean)
+
+The charged orbital census resolves a difference between the center's two formation stops. With an actual upper emission and sign word (+,−,−), the fraction of arriving marks on the axial line rises from 5.19%–5.20% at sweep 48 to 88.27%–88.43% in the two banks at sweep 1,000. Recording the incoming locations before the third contact gives 4.52%–4.54% and 94.26%–94.29%, respectively. The independent replay forecasts 5.23%→88.36% on the retained route and 4.50%→94.32% on the recorded route. The fresh parent line reads change from about 15.5% to about 82.0% axial. These fractions concern matched archived preparations and a fixed orbital analyzer. Identifying those lines with physical charged-lepton species requires an independent calibration on the same carrier.
+
+The replay takes `center.records.json` from the 1,000-sweep package and the certified `pilot.topology.npz` for the central gateway orientations. The level-13 observer excerpts are deposited alongside the [formation repertoire](../../row_04/sphere_coincidence/README.md). Run from the RER root.
+
+```sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error \
+  -m model.candidate_laws.mamenas_visser.openwave.row_24.current_coincidence.held_release \
+  "$WORK/center.records.json" "$WORK/pilot.topology.npz"
+```
+
+## Delayed route readout on the emitted-line arrival
+
+The cooled OW-09 source supplies its calibrated upper circular emission to the independently archived mark. The mark receives no phase plate. Two simulated stations read the sign of the arriving mark's circular polarization and its address on the same source-admitted event, together with all three contact signs. The matched comparator selects the conjugate emission from the real source using a conjugate filter. The axial control gets the same admission weight by independent thinning. All nine level-13 donors and both held level-202 center stops resolve a circular contrast with the upper source on at least one of three calibrated planes. [Complete source and receiver counts](emission-eraser.json.gz)
+
+After the second contact, the route instrument can copy the mark's address to a three-level pointer. After the final contact, each station reads the mark and the pointer. A sharp address read removes the signed circular contrast. A Fourier read at pointer outcome zero recovers the original terminal law at one-third weight. The table reports the two-bank ranges for the upper emission on the \((-,-,-)\) contact record at the level-202 center. The signed contrast is the positive-minus-negative circular reading in percentage points of all original starts, with a simultaneous 99% counting allowance of 0.00437 points per mean. The conjugate reference reverses the signs; the axial control and sharp-address readings stay within the allowance of zero.
+
+| Archive stop and analyzer plane | No pointer | Sharp pointer | Fourier pointer, outcome zero |
+| --- | ---: | ---: | ---: |
+| Sweep 48, (0, 1) | −0.09186 to −0.09172 | within 0.00016 of zero | −0.03065 to −0.03054 |
+| Sweep 1,000, (1, 2) | −0.15826 to −0.15801 | within 0.00006 of zero | −0.05283 to −0.05281 |
+
+With \(A_p\) the terminal amplitude from pre-final address \(p\) for a fixed sign tape and terminal meter outcome, an address read gives \(\sum_p |A_p|^2\). The Fourier outcome \(k=0\) gives \(|\sum_p A_p|^2/3\). Summing all Fourier outcomes recovers the address-read law by orthogonality. This identity also applies to the charge location alone. For the upper source, the exact three-plus arrival rate falls from 3.90625% to 2.34375% when the route is read. The zero Fourier outcome carries 1.302083% of original starts with a three-plus arrival, exactly one-third of the no-pointer rate. Pooling all pointer outcomes keeps 2.34375%. The registered product-service control keeps the mark at its starting port throughout. [Exact comparison and two independently seeded count banks](emission_eraser.py)
+
+The joined records establish coherent charge arrival on the supplied retained circuit with a separately emitted neutral line. A freely carried charge under registered delivery and a flavour-specific current still require evidence on the same excitation. The same enrolled arrival feeds the separate reversed and cubed route test. [OW-22 return comparison](../../row_22/emitted_return/README.md)
+
+```sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error \
+  -m model.candidate_laws.mamenas_visser.openwave.row_24.current_coincidence.emission_eraser \
+  "$LONG/center.records.json" "$PILOT/pilot.topology.npz"
+```
+
 ## On the formed extended faces the charge stays at its original ports
 
 The archived charge-profile instrument resolves **158 positive faces and 158 neutral faces with separated charge** at sphere levels 12 and 13. Each cohort retains two ineligible source starts. The three material rays, port positions and one-mark reference match the original archive and independent optical calibration. The positive faces have two marks and one vacancy. Moving the vacancy from the first route port to the third would move one calibrated unit of charge from the third port to the first. The one-mark faces give the opposite transfer and have zero total charge relative to the one-mark reference. [Charge-profile measurements](../../observer_metrology/charge_radius/README.md) · [Same-source protocol](DESIGN.md#extended-faces-under-the-registered-service)

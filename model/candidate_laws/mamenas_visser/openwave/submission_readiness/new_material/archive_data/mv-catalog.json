@@ -1,0 +1,143 @@
+{
+  "schema": "oph.simulation_catalog.usb_research_archives.v1",
+  "source": "My Passport / OPH Universes",
+  "archive_count": 15,
+  "payload_bytes": 341967414,
+  "archives": [
+    {
+      "file": "mamenas-visser-family-discriminators-20261129-fed45c5ecead.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Matched family-discrimination measurements and shared-clock or frame controls.",
+      "bytes": 6569320,
+      "sha256": "6b9da5804041c0ba90e8e4b55a3c1c0893cb79b4bdd8840e963dec519cdd8fec",
+      "members": 458
+    },
+    {
+      "file": "mamenas-visser-family-hypotheses-20261129-8755e3bf4a2d.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Finite tests of candidate particle-family assignments and measurement hypotheses, with source and replay code.",
+      "bytes": 5649789,
+      "sha256": "aeaf405b0ec735dc8c9084c47b86a50918064aa3e6413dfa87c1e004be7f2ce3",
+      "members": 375
+    },
+    {
+      "file": "mamenas-visser-family-measurements-20261129-eee49edb43ab.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Particle-family observer readouts and mass-measurement controls for leptons, quarks, nucleons and bosons.",
+      "bytes": 2542291,
+      "sha256": "3128fd174c5e5d9e9cf1811bb35747895925e97bad9ad02cbacb4cabb5d713fb",
+      "members": 109
+    },
+    {
+      "file": "mamenas-visser-mass-and-gravity-20261129-013a395f3193.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Prepared mass and gravity-source measurements, calibrated comparisons and finite implication material.",
+      "bytes": 2940373,
+      "sha256": "448ff23f7cb2a0a1db78cd741d10408224f4f93d714efdb281ceb802606b63f1",
+      "members": 159
+    },
+    {
+      "file": "mamenas-visser-observer-metrology-20261129-26388b1f3a86.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Observer metrology studies including charge, charge radius and related calibrated local readings.",
+      "bytes": 7729047,
+      "sha256": "0c357568ae30a6f9f847529d00625161dced29c7ec99a52460ddcff099728c0f",
+      "members": 540
+    },
+    {
+      "file": "mamenas-visser-openwave-electron-20261129-01b0a7e762ab.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Electron evidence and observer-metrology working packet with raw records and replay tools.",
+      "bytes": 9342677,
+      "sha256": "d964c6e410cea4dbe4b10159e05fd61d828444df7cc71d5d8258f7e8ce3b7dbc",
+      "members": 634
+    },
+    {
+      "file": "mamenas-visser-openwave-electron-closure-20261129-30a3f9c5ac79a1.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Local electron-row review set with scoped finite-release evidence, controls and HOLD assessments.",
+      "bytes": 38539233,
+      "sha256": "30a3f9c5ac79a18a2b6c67d92db4e7ffd1fbeb2ff68266d50d4c4afd3e1bbe59",
+      "members": 94
+    },
+    {
+      "file": "mamenas-visser-openwave-electron-criteria-20261129-cad8d79fe36f.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Electron row evidence and criterion-by-criterion local audit, with the reviewed versions bound in the packet.",
+      "bytes": 13870697,
+      "sha256": "06adaa3565dabf5e5fe391c7ca23e33710142f45f615905eb2f1d0b9dedeb59a",
+      "members": 985
+    },
+    {
+      "file": "mamenas-visser-openwave-electron-followup-20261129-3f76fd133fe799.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Seven versioned electron follow-up packets with their inputs, replay commands and scope assessments.",
+      "bytes": 23218272,
+      "sha256": "3f76fd133fe79928cc84b8098654cef17d033593004ebae70165a8f3ffb92946",
+      "members": 105
+    },
+    {
+      "file": "mamenas-visser-openwave-electron-observations-20261129-d85511d79454f1.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Source-matched electron measurements, evidence controls and outstanding criteria in the local row review.",
+      "bytes": 70032068,
+      "sha256": "d85511d79454f10cec23ea333980e187ad33b3a603c75013081bc0f7293377dd",
+      "members": 121
+    },
+    {
+      "file": "mamenas-visser-openwave-electron-rows-20261129-df068b1f31f6.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Electron evidence organized by candidate-law OpenWave row, with records and reproductions.",
+      "bytes": 12313191,
+      "sha256": "03857979342c2480a33da69c77e437e06aa12c4b670f4a6400d79eb0f018faf3",
+      "members": 925
+    },
+    {
+      "file": "mamenas-visser-openwave-electron-submission-20261129-689c42f9a0756d.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Electron row review bundle containing seven replayable row ZIPs, each with its measurement inputs and assessment.",
+      "bytes": 30263460,
+      "sha256": "689c42f9a0756d8620cfbac68b06d8131747341182a669c7f10a10b96428987c",
+      "members": 1217
+    },
+    {
+      "file": "mamenas-visser-openwave-electron-transport-20261129-71841ed2834045.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Six electron-transport studies with both observers\u2019 records and matched controls, alongside scoped finite free-persistence evidence.",
+      "bytes": 106764507,
+      "sha256": "71841ed2834045412b7499d5ab0a114428342cfc241502f4d4ec69b3f43aa341",
+      "members": 138
+    },
+    {
+      "file": "mamenas-visser-openwave-observer-metrology-20261129-92400722970e.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "OpenWave working packet for observer metrology, with raw records, controls and replay source.",
+      "bytes": 8635819,
+      "sha256": "ae5c2d6701abef0a772364c1d00b7fc9829735938a32b32f8af0113701982367",
+      "members": 609
+    },
+    {
+      "file": "mamenas-visser-particle-properties-20261129-70d7bdfc9c1c.zip",
+      "law": "mamenas_visser",
+      "kind": "research_bundle",
+      "summary": "Prepared measurements of particle properties, including boson and lepton assignments and mass and charge-related records.",
+      "bytes": 3556670,
+      "sha256": "6edcc97af4c9a610684b8a48ba4fca06e45acf3db567f12deba8385261866e4f",
+      "members": 209
+    }
+  ]
+}

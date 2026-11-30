@@ -1,0 +1,291 @@
+{
+  "source": {
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+    "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+    "center_records_sha256": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+    "center_clock_sha256": "bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e",
+    "center_absolute_reference_visits_at_start": 472.291811837,
+    "start_sweep_before_gateways": 130,
+    "baseline_replay_owner_offsets": [
+      -12,
+      -5,
+      -3,
+      -1,
+      0,
+      1
+    ],
+    "center_comparison_banks_matched_through_start_sweep": 4290,
+    "center_detector_bits_matched_through_start_sweep": 3120,
+    "original_path_sectors": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "probe_path_owner_offsets_and_ports": [
+    [
+      -2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "terminal_appointments": [
+    1,
+    4
+  ],
+  "phase_and_refusal_records": {
+    "positive_phase": {
+      "all_appointments": [
+        {
+          "minus_stopped": 0.5,
+          "plus_refused": 0.25,
+          "admitted": 0.25
+        },
+        {
+          "minus_stopped": 0.042327859754657,
+          "plus_refused": 0.186508210368014,
+          "admitted": 0.021163929877329
+        },
+        {
+          "minus_stopped": 0.000581626956034,
+          "plus_refused": 0.020291489443278,
+          "admitted": 0.000290813478017
+        },
+        {
+          "minus_stopped": 0.000115748860062,
+          "plus_refused": 0.000117190187925,
+          "admitted": 5.7874430031e-05
+        }
+      ],
+      "terminal_analyzers": {
+        "1": {
+          "bright_per_start": 0.25,
+          "complement_per_start": 0.0,
+          "bright_given_admitted": 1.0
+        },
+        "4": {
+          "bright_per_start": 5.7874430031e-05,
+          "complement_per_start": 0.0,
+          "bright_given_admitted": 1.0
+        }
+      }
+    },
+    "negative_phase": {
+      "all_appointments": [
+        {
+          "minus_stopped": 0.5,
+          "plus_refused": 0.25,
+          "admitted": 0.25
+        },
+        {
+          "minus_stopped": 0.121769048014158,
+          "plus_refused": 0.067346427978763,
+          "admitted": 0.060884524007079
+        },
+        {
+          "minus_stopped": 0.030380441832656,
+          "plus_refused": 0.015313861258095,
+          "admitted": 0.015190220916328
+        },
+        {
+          "minus_stopped": 0.007384520957936,
+          "plus_refused": 0.004113439479423,
+          "admitted": 0.003692260478968
+        }
+      ],
+      "terminal_analyzers": {
+        "1": {
+          "bright_per_start": 0.0,
+          "complement_per_start": 0.25,
+          "bright_given_admitted": 0.0
+        },
+        "4": {
+          "bright_per_start": 0.00352957674732,
+          "complement_per_start": 0.000162683731648,
+          "bright_given_admitted": 0.955939259276
+        }
+      }
+    },
+    "incoherent_basis_arms": [
+      {
+        "all_appointments": [
+          {
+            "minus_stopped": 0.5,
+            "plus_refused": 0.25,
+            "admitted": 0.25
+          },
+          {
+            "minus_stopped": 0.09839194542384,
+            "plus_refused": 0.102412081864241,
+            "admitted": 0.04919597271192
+          },
+          {
+            "minus_stopped": 0.018780635950093,
+            "plus_refused": 0.021025018786781,
+            "admitted": 0.009390317975046
+          },
+          {
+            "minus_stopped": 0.004654064646315,
+            "plus_refused": 0.002409221005574,
+            "admitted": 0.002327032323158
+          }
+        ],
+        "terminal_analyzers": {
+          "1": {
+            "bright_per_start": 0.125,
+            "complement_per_start": 0.125,
+            "bright_given_admitted": 0.5
+          },
+          "4": {
+            "bright_per_start": 0.002245690457333,
+            "complement_per_start": 8.1341865824e-05,
+            "bright_given_admitted": 0.965044806205
+          }
+        }
+      },
+      {
+        "all_appointments": [
+          {
+            "minus_stopped": 0.5,
+            "plus_refused": 0.25,
+            "admitted": 0.25
+          },
+          {
+            "minus_stopped": 0.065704962344976,
+            "plus_refused": 0.151442556482536,
+            "admitted": 0.032852481172488
+          },
+          {
+            "minus_stopped": 0.012181432838597,
+            "plus_refused": 0.014580331914592,
+            "admitted": 0.006090716419298
+          },
+          {
+            "minus_stopped": 0.002846205171683,
+            "plus_refused": 0.001821408661774,
+            "admitted": 0.001423102585841
+          }
+        ],
+        "terminal_analyzers": {
+          "1": {
+            "bright_per_start": 0.125,
+            "complement_per_start": 0.125,
+            "bright_given_admitted": 0.5
+          },
+          "4": {
+            "bright_per_start": 0.001341760720017,
+            "complement_per_start": 8.1341865824e-05,
+            "bright_given_admitted": 0.942841881792
+          }
+        }
+      }
+    ],
+    "aligned_no_launch": {
+      "all_appointments": [
+        {
+          "minus_stopped": 0.0,
+          "plus_refused": 1.0,
+          "admitted": 0.0
+        },
+        {
+          "minus_stopped": 0.0,
+          "plus_refused": 0.0,
+          "admitted": 0.0
+        },
+        {
+          "minus_stopped": 0.0,
+          "plus_refused": 0.0,
+          "admitted": 0.0
+        },
+        {
+          "minus_stopped": 0.0,
+          "plus_refused": 0.0,
+          "admitted": 0.0
+        }
+      ],
+      "terminal_analyzers": {
+        "1": {
+          "bright_per_start": 0.0,
+          "complement_per_start": 0.0,
+          "bright_given_admitted": null
+        },
+        "4": {
+          "bright_per_start": 0.0,
+          "complement_per_start": 0.0,
+          "bright_given_admitted": null
+        }
+      }
+    },
+    "last_gateway_ordinary_delivery": {
+      "all_appointments": [
+        {
+          "minus_stopped": 0.5,
+          "plus_refused": 0.25,
+          "admitted": 0.25
+        },
+        {
+          "minus_stopped": 0.042327859754657,
+          "plus_refused": 0.186508210368014,
+          "admitted": 0.021163929877329
+        },
+        {
+          "minus_stopped": 0.000581626956034,
+          "plus_refused": 0.020291489443278,
+          "admitted": 0.000290813478017
+        },
+        {
+          "minus_stopped": 0.000115748860062,
+          "plus_refused": 0.000175064617955,
+          "admitted": 0.0
+        }
+      ],
+      "terminal_analyzers": {
+        "1": {
+          "bright_per_start": 0.25,
+          "complement_per_start": 0.0,
+          "bright_given_admitted": 1.0
+        },
+        "4": {
+          "bright_per_start": 0.0,
+          "complement_per_start": 0.0,
+          "bright_given_admitted": null
+        }
+      }
+    }
+  },
+  "amplitude_gains_in_two_calibrated_launch_directions": {
+    "1": [
+      0.5,
+      0.5
+    ],
+    "4": [
+      0.06121782901015,
+      0.00158503005759
+    ]
+  },
+  "section_geometry": {
+    "distinct_angular_owners": true,
+    "both_assigned_to_the_same_carrier_radius": true,
+    "calibrated_transverse_sizes": [
+      null,
+      null
+    ]
+  }
+}

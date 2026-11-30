@@ -1563,7 +1563,7 @@
    "why": "If horizons carry discrete record structure, the ringdown spectrum could show extra lines; such lines would test OPH's horizon picture directly.",
    "premises": [
     "PR-169",
-    "PR-105"
+    "PR-171"
    ],
    "lean": [
     "Lean/Geometry/IntegerKCombInvariance.lean"
@@ -1594,7 +1594,10 @@
     "PR-42",
     "PR-52",
     "PR-28",
-    "PR-91"
+    "PR-91",
+    "PR-205",
+    "PR-17",
+    "PR-207"
    ],
    "lean": [
     "Lean/ObserverPatchHolography/DeSitterCapacityShock.lean"
@@ -2199,15 +2202,14 @@
    "category": "Gauge Forces",
    "status": "Partial",
    "what": "The electroweak scale near 246 GeV lies about seventeen orders of magnitude below the Planck scale, a ratio the Standard Model leaves unexplained.",
-   "why": "The finite hierarchy formulas have numerical root witnesses, while their electroweak scale identification and an independently evaluated physical capacity remain open.",
+   "why": "The transmutation law v = E_cell exp(-2 pi/(4 alpha_U)) gives 246.60 GeV on the declared one-loop map, while identifying that scale with the electroweak vacuum is open.",
    "premises": [
     "PR-17",
-    "PR-51",
-    "PR-59"
+    "PR-37",
+    "PR-59",
+    "PR-49"
    ],
-   "lean": [
-    "Lean/OphGap/OphOrigWitness.lean"
-   ],
+   "lean": [],
    "model": [
     "code/particles/hierarchy/manifest.json",
     "code/a5_closure/common_ew_order_unit_carrier_certificate.py",
@@ -2219,7 +2221,8 @@
     "code/a5_closure/tests/test_common_ew_order_unit_carrier_certificate.py"
    ],
    "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
+    "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf",
+    "extra/fine_structure_constant_derivation.pdf"
    ]
   },
   {
@@ -4641,54 +4644,37 @@
    "kind": "observable",
    "name": "Cosmological constant magnitude",
    "category": "Cosmology",
-   "status": "Conditional",
+   "status": "Partial",
    "what": "The cosmological constant Lambda drives the late-time acceleration of cosmic expansion; its value is about 10⁻¹²² in Planck units.",
-   "why": "On the observation-selected level-202 carrier the assigned horizon entropy gives 2.797289212 times 10⁻¹²², while the physical area and horizon-record calibration still require measurement.",
+   "why": "On the observation-selected level-202 carrier the calibrated screen area gives 2.797289212 times 10⁻¹²² in Planck units, so the integer is a calibration and the amplitude within that level tests the pixel and the horizon identification.",
    "premises": [
     "PR-205",
     "PR-17",
-    "PR-15",
-    "PR-105"
+    "PR-207"
    ],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean",
-    "Lean/ObserverPatchHolography/CapacityNonidentifiability.lean",
-    "Lean/ObserverPatchHolography/GlobalCapacityAttachment.lean",
     "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/Frame.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/SurveyClocks.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/Level202.lean"
    ],
    "model": [
     "model/cosmology.py",
+    "model/cosmology_relations.py",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/posterior.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/results.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/results.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity.json",
-    "code/capacity_readback/runtime/direct_n_closure_verdict.json",
     "code/capacity_readback/runtime/horizon_record_attachment_verdict.json",
-    "code/capacity_readback/runtime/named_law_n_closure_verdict.json",
-    "code/capacity_readback/runtime/capacity_indexed_source_family_certificate.json",
-    "code/capacity_readback/runtime/capacity_indexed_source_family_independent_receipt.json",
-    "code/capacity_readback/runtime/complete_packet_capacity_lift_receipt.json",
     "code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md",
     "code/capacity_readback/F_READBACK_SPEC.md",
     "code/capacity_readback/correctable_public_record_capacity.py",
     "code/capacity_readback/test_correctable_public_record_capacity.py",
-    "code/capacity_readback/capacity_indexed_source_family.py",
-    "code/capacity_readback/runtime/capacity_indexed_source_family_independent_custody.json",
-    "code/capacity_readback/direct_n_closure_verdict.py",
     "code/cosmology/edge_center_clock_certificate.py",
     "code/cosmology/manifests/edge_center_clock_certificate.json",
-    "code/capacity_readback/n_closure_branch_certificate.py",
-    "code/capacity_readback/manifests/n_closure_branch_certificate.json",
-    "code/capacity_readback/manifests/global_capacity_attachment_source_projection.json",
-    "code/capacity_readback/global_capacity_attachment.py",
-    "code/capacity_readback/runtime/global_capacity_attachment_receipt.json",
-    "code/capacity_readback/verify_global_capacity_attachment_independent.py",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/cut_code.py",
     "code/cosmology/screen_coherence/observer_zero_capacity.json",
     "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/README.md",
@@ -4700,9 +4686,6 @@
     "code/capacity_readback/runtime/level202_chronometers.json",
     "code/capacity_readback/runtime/level202_chronometer_windows.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity_distances.json",
-    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/replay.py",
-    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/verify.py",
-    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/results.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/sky.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/quiet-gates.json",
@@ -4712,11 +4695,8 @@
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
     "flagship/from_observer_consensus_to_standard_physics.pdf",
     "docs/FROZEN_PREDICTION_LADDER.md",
-    "paper/tex_fragments/PUBLIC_RECORD_CAPACITY.tex",
-    "evidence/custody/falsification/frozen_targets/fz01_2026-07-17/frozen_target_capacity_band_2026-07-17.md",
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
     "paper/observers_are_all_you_need.pdf",
-    "claims/physical_identification_registry.json",
     "paper/screen_microphysics_and_observer_synchronization.pdf"
    ]
   },
@@ -4741,9 +4721,7 @@
    "papers": [
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
     "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf",
-    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
-    "paper/tex_fragments/RADIAL_LIFT_THEOREMS_330.tex",
-    "paper/tex_fragments/SCREEN_SPECTRUM_THEOREMS.tex"
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf"
    ]
   },
   {
@@ -4779,7 +4757,6 @@
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
     "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf",
     "docs/research/PUBLIC_DATA_PREDICTION_AUDIT.md",
-    "paper/tex_fragments/SCREEN_SPECTRUM_THEOREMS.tex",
     "evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md",
     "claims/frozen_prediction_register.json"
    ]
@@ -4888,14 +4865,14 @@
    "kind": "observable",
    "name": "Hubble constant value",
    "category": "Cosmology",
-   "status": "Conditional",
+   "status": "Partial",
    "what": "The Hubble constant H0 is the present expansion rate of the Universe, the recession speed per unit distance of nearby galaxies.",
-   "why": "With the level-202 horizon assignment and the benchmark matter fraction, the flat dust-plus-vacuum rate at the present epoch is 66.7912 kilometers per second per megaparsec.",
+   "why": "With the level-202 horizon area and the matter fraction 0.3153 ± 0.0073, the flat dust-plus-vacuum rate at the present epoch is 66.79 ± 0.36 kilometers per second per megaparsec, about six SH0ES standard deviations below 73.04.",
    "premises": [
     "PR-205",
     "PR-206",
     "PR-17",
-    "PR-105",
+    "PR-207",
     "PR-112",
     "PR-15"
    ],
@@ -4905,6 +4882,7 @@
    ],
    "model": [
     "model/cosmology.py",
+    "model/cosmology_relations.py",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
     "model/experiments/observer_expansion_reconstruction/README.md",
     "model/experiments/observer_expansion_reconstruction/results.json",
@@ -4920,8 +4898,7 @@
     "code/capacity_readback/runtime/level202_chronometer_windows.json"
    ],
    "papers": [
-    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf"
    ]
   },
   {
@@ -4966,8 +4943,7 @@
    ],
    "papers": [
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
-    "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf",
-    "paper/tex_fragments/SCREEN_SPECTRUM_THEOREMS.tex"
+    "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf"
    ]
   },
   {
@@ -5035,7 +5011,6 @@
    "papers": [
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
     "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf",
-    "paper/tex_fragments/SCREEN_SPECTRUM_THEOREMS.tex",
     "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex"
    ]
   },
@@ -5146,7 +5121,6 @@
    "papers": [
     "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf",
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
-    "paper/tex_fragments/SCREEN_SPECTRUM_THEOREMS.tex",
     "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex"
    ]
   },
@@ -5982,7 +5956,7 @@
    "category": "Dark Sector",
    "status": "Conditional",
    "what": "The dark-energy equation of state w is pressure over density; a cosmological constant has w = -1 and no evolution.",
-   "why": "On the branch where the level-202 screen keeps the same physical horizon-record capacity across epochs, continuity gives w = -1.",
+   "why": "With the level-202 census fixed, w + 1 is one third of the epoch drift of ln P, and through the grain relation the optical-clock bound on alpha drift gives w0 + 1 = (3.9 ± 4.3) times 10⁻¹¹.",
    "premises": [
     "PR-104",
     "PR-139",
@@ -5993,6 +5967,7 @@
    ],
    "model": [
     "model/cosmology.py",
+    "model/cosmology_relations.py",
     "code/cosmology/fixed_capacity_wlaw/README.md",
     "code/cosmology/fixed_capacity_wlaw/official_desi_dr2_chain_audit.py",
     "code/cosmology/fixed_capacity_wlaw/runtime/official_desi_dr2_fz13_retrospective.json",
@@ -8346,12 +8321,13 @@
    "kind": "observable",
    "name": "Cosmological horizon entropy",
    "category": "Cosmology",
-   "status": "Conditional",
+   "status": "Partial",
    "what": "The entropy of a de Sitter horizon is one quarter of its proper area in Planck units.",
-   "why": "The level-202 census and the displayed area calibration assign the horizon 3.369254034 times 10¹²² nats, with its identification as a correctable public-record capacity remaining open.",
+   "why": "The level-202 census and the displayed area calibration assign the horizon 3.369254034 times 10¹²² nats, and its identification as a correctable public-record capacity is a separate premise.",
    "premises": [
     "PR-205",
     "PR-17",
+    "PR-207",
     "PR-105"
    ],
    "lean": [
@@ -8372,14 +8348,14 @@
    "kind": "observable",
    "name": "Vacuum expansion rate and horizon time",
    "category": "Cosmology",
-   "status": "Conditional",
+   "status": "Partial",
    "what": "An expanding de Sitter horizon determines the limiting vacuum expansion rate and its reciprocal proper-time scale.",
    "why": "The calibrated level-202 horizon gives HΛ = 55.26745 kilometers per second per megaparsec and its reciprocal is 17.6920 billion years.",
    "premises": [
     "PR-205",
     "PR-17",
     "PR-15",
-    "PR-105"
+    "PR-207"
    ],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
@@ -8399,14 +8375,14 @@
    "kind": "observable",
    "name": "Present comoving proper age",
    "category": "Cosmology",
-   "status": "Conditional",
+   "status": "Partial",
    "what": "A comoving observer compares elapsed proper time from the early expansion limit to the epoch at which the present matter fraction is read.",
-   "why": "The level-202 horizon and the benchmark matter fraction give 13.9183 billion years on the flat dust-plus-vacuum branch.",
+   "why": "The level-202 horizon and the benchmark matter fraction 0.3153 ± 0.0073 give 13.92 ± 0.17 billion years on the flat dust-plus-vacuum branch.",
    "premises": [
     "PR-205",
     "PR-206",
     "PR-17",
-    "PR-105",
+    "PR-207",
     "PR-112",
     "PR-15"
    ],
@@ -9907,8 +9883,8 @@
    "name": "common screen-electroweak load and capacity bridge",
    "category": "Physical premises",
    "status": "Open",
-   "what": "The screen-load line and the electroweak scalar line are one quantity under a refinement-natural readout, also tied to the global capacity action.",
-   "why": "It connects OPH's screen and capacity parameters to the electroweak scale, as the closure for the capacity parameter N needs.",
+   "what": "The screen-load line and the electroweak scalar order-unit line are one quantity under a refinement-natural readout.",
+   "why": "It relates screen load to the electroweak scale; with the level-202 census the archived capacity bridge built on it gives v = 248.21 GeV, 0.81 percent above the measured value.",
    "premises": [],
    "lean": [],
    "model": [
@@ -9917,7 +9893,7 @@
    "papers": [
     "claims/physical_identification_registry.json"
    ],
-   "statement": "The A5-invariant screen-load line and the electroweak scalar order-unit line are identified by one refinement-natural positive unital readout, and the same load is attached to the global capacity action of the conditional N closure.",
+   "statement": "The A5-invariant screen-load line and the electroweak scalar order-unit line are identified by one refinement-natural positive unital readout.",
    "premise_kind": "derivable"
   },
   {
@@ -10905,8 +10881,8 @@
    "name": "de Sitter capacity-horizon and shock-coefficient dictionary",
    "category": "Physical premises",
    "status": "Open",
-   "what": "Total screen and observer capacity is identified with the de Sitter horizon area, and the capacity ledger with observer mass.",
-   "why": "It connects OPH's finite capacity to the horizon scale and cosmological constant of an expanding de Sitter universe.",
+   "what": "On the de Sitter branch the capacity ledger of an observer is identified with its mass and the shock coefficient with a physical scale.",
+   "why": "It turns the fixed level-202 screen into the de Sitter shock sign; the mass ledger must give an entropy decrement of 2.99 times 10⁶⁹ nats per kilogram.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
@@ -10919,7 +10895,7 @@
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
     "extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf"
    ],
-   "statement": "Fixed total screen and observer capacity is identified with the de Sitter horizon area, the capacity ledger with observer mass, and the shock coefficient with a physical scale, on an inhabited source-bound Einstein branch.",
+   "statement": "On the inhabited source-bound Einstein branch of the declared level-202 carrier, whose fixed total screen capacity and horizon area are supplied by the census, the pixel calibration and the horizon identification, the capacity ledger is identified with observer mass and the shock coefficient with a physical scale.",
    "premise_kind": "derivable"
   },
   {
@@ -11433,14 +11409,19 @@
    "kind": "premise",
    "name": "fixed global record capacity",
    "category": "Physical premises",
-   "status": "Open",
+   "status": "Partial",
    "what": "The total record capacity of the universe is positive and constant over the whole range of cosmic expansion compared with data.",
-   "why": "A constant capacity gives a constant dark-energy density, so the cosmological-constant reading of dark energy relies on it.",
+   "why": "A constant capacity gives a constant dark-energy density; on the declared level-202 carrier the census is the same at every epoch, so constancy reduces to epoch independence of the calibrated pixel and the Planck length.",
    "premises": [],
    "lean": [
-    "Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
    ],
-   "model": [],
+   "model": [
+    "model/executable_model/spherical_carrier.py",
+    "model/cosmology.py",
+    "model/cosmology_relations.py"
+   ],
    "papers": [
     "evidence/custody/falsification/frozen_targets/fz13_2026-10-04/target.md"
    ],
@@ -11454,7 +11435,7 @@
    "category": "Physical premises",
    "status": "Open",
    "what": "The universe's correctable public-record capacity, in nats, equals the entropy of one de Sitter horizon whose area observers measure.",
-   "why": "For the level-202 carrier the calibrated area predicts a specific entropy, which must match the capacity of the same recoverable horizon records.",
+   "why": "With the census fixed it reduces to a correctable capacity rate of P/4 nats, 0.588 bits, per cell plus extensivity, which finite carriers can test by joint readback without cosmological data.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
@@ -11463,16 +11444,16 @@
     "model/cosmology.py",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
     "code/capacity_readback/runtime/horizon_record_attachment_verdict.json",
-    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity.json",
     "code/cosmology/screen_coherence/observer_zero_capacity.json",
     "code/cosmology/screen_coherence/observer_zero_reach.json",
     "code/cosmology/screen_coherence/refinement_reach.json"
    ],
    "papers": [
-    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf"
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
+    "paper/observers_are_all_you_need.pdf"
    ],
-   "statement": "The correctable public-record capacity N selected on the refinement family equals, in nats, the entropy A/(4 l*^2) of one de Sitter causal horizon whose area observers measure on the same process.",
+   "statement": "The correctable public-record capacity of the declared level-202 screen equals, in nats, the quarter-area entropy A/(4 l*^2) of the same horizon. At fixed census this is the statement that the correctable public epsilon-capacity rate per carrier cell, under a frozen continuation menu, equals P/4 nats and that the whole-screen capacity is extensive, log M = (P/4) C + o(C).",
    "premise_kind": "derivable"
   },
   {
@@ -11504,7 +11485,6 @@
    ],
    "papers": [
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
-    "paper/tex_fragments/SCREEN_SPECTRUM_THEOREMS.tex",
     "cosmology/physical_cmb_theorem_program.md",
     "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf"
    ],
@@ -11527,7 +11507,7 @@
    ],
    "model": [],
    "papers": [
-    "paper/tex_fragments/SCREEN_SPECTRUM_THEOREMS.tex",
+    "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
     "evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md"
    ],
    "statement": "The infinitesimal reserve generator of the collar has full-collar density P/24, and the weighted orientation-reversal coarea identity assigns its source-facing half P/48 as the tilt of the survival cocycle.",
@@ -11545,7 +11525,7 @@
    "lean": [],
    "model": [],
    "papers": [
-    "paper/tex_fragments/RADIAL_LIFT_THEOREMS_330.tex"
+    "cosmology/oph_cosmology_finite_source_cmb_program.pdf"
    ],
    "statement": "One homogeneous isotropic scalar field on a common Euclidean three-dimensional slice, with locally integrable off-diagonal covariance and no contact terms, restricts in one normalization to the observed screens at an unbounded sequence of radii.",
    "premise_kind": "derivable"
@@ -11562,7 +11542,6 @@
    "lean": [],
    "model": [],
    "papers": [
-    "paper/tex_fragments/SCREEN_SPECTRUM_THEOREMS.tex",
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf"
    ],
    "statement": "A physical dilation intertwiner transfers the source survival cocycle with one fixed exponent to the curvature covariance on a homogeneous radial source family, on a common compact log-wavenumber core.",
@@ -11965,7 +11944,7 @@
    "category": "Physical premises",
    "status": "Partial",
    "what": "Screen cells are independent record carriers, so the total record count of the screen is the product of the per-cell counts.",
-   "why": "The capacity construction derives the universe's record count, and from it dark energy, only under this product reading.",
+   "why": "The level-202 allocation of P/4 nats per cell is not the logarithm of an integer cell alphabet, so this product reading cannot give the census capacity, which needs a code across cells.",
    "premises": [],
    "lean": [
     "model/experiments/interval_echo_consensus/screen_count/Checkpoint.lean",
@@ -12407,25 +12386,7 @@
    ],
    "model": [],
    "papers": [],
-   "statement": "The dark-energy density is kappa/N(a) with one constant kappa (the de Sitter capacity relation Lambda l_P^2 = 3 pi/N with constant l_P), the record capacity N is fixed (or monotone) across the scored cosmological range, and the physical equation of state is the FRW continuity-defined effective fluid w = -1 - (1/3) dln rho/dln a.",
-   "premise_kind": "derivable"
-  },
-  {
-   "id": "PR-141",
-   "kind": "premise",
-   "name": "source return map fixes the closure quantity",
-   "category": "Physical premises",
-   "status": "Open",
-   "what": "The native source has a return map on the record capacity or pixel number, read by both sides, with exactly one fixed point.",
-   "why": "A unique fixed point pins the capacity, and so the dark-energy scale, from the process alone.",
-   "premises": [],
-   "lean": [
-    "Lean/ObserverPatchHolography/CapacityClosurePrinciple.lean",
-    "Lean/ObserverPatchHolography/CapacityNonidentifiability.lean"
-   ],
-   "model": [],
-   "papers": [],
-   "statement": "The native source realizes a return map on the closure quantity (record capacity N or pixel P) that the simulator side and the simulated side both read, with exactly one fixed point; the reserve weight on the six seam classes is invariant under every Z6 shift; and the admissible completions of the all-rung capacity contract are specified, including whether the reversible identity completion belongs to them.",
+   "statement": "The dark-energy density is kappa/N(a) with one constant kappa (the de Sitter capacity relation Lambda l_P^2 = 3 pi/N with constant l_P), and the physical equation of state is the FRW continuity-defined effective fluid w = -1 - (1/3) dln rho/dln a.",
    "premise_kind": "derivable"
   },
   {
@@ -13736,6 +13697,29 @@
    ],
    "statement": "The radiation-free benchmark sets the matter fraction at a=1 to the Planck 2018 base flat Lambda-CDM benchmark value 0.3153 and conserves pressureless matter thereafter.",
    "premise_kind": "calibration"
+  },
+  {
+   "id": "PR-207",
+   "kind": "premise",
+   "name": "Calibrated level-202 screen is the observer's de Sitter horizon",
+   "category": "Physical premises",
+   "status": "Open",
+   "what": "The calibrated area of the level-202 screen is the area of the de Sitter causal horizon that its observers measure.",
+   "why": "With it the census and the pixel give Lambda times the cell area as 12 pi divided by the cell count, without the record-capacity identification.",
+   "premises": [],
+   "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
+   ],
+   "model": [
+    "model/cosmology.py",
+    "model/cosmology_relations.py"
+   ],
+   "papers": [
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
+    "paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex"
+   ],
+   "statement": "The complete level-202 screen, with calibrated area P l*^2 per cell, is the causal horizon of the observer's four-dimensional de Sitter branch: its total area C P l*^2 equals 12 pi / Lambda as observers measure it on the same process, for example by static-shell lapse, ingoing null tangency or causal-diamond waist readbacks.",
+   "premise_kind": "derivable"
   }
  ]
 }

@@ -95,7 +95,10 @@ after a pulse its seam record swings at the difference of its two levels
 - the evolution parameter of the runs with a continuous parameter;
 - the routing of the external seams of the federation;
 - for the scalar channel: its two coefficients, the prepared reference, the
-  operators on a profile with their pulses, and the fuel dial.
+  operators on a profile with their pulses, and the fuel dial;
+- for the cosmological carrier: the observation-selected subdivision level 202,
+  selected by distance and clock records, and the matter fraction of the
+  present-epoch benchmark. [Cosmological carrier](../model/README.md#cosmological-carrier-and-calibrated-postdictions)
 
 ## How the model is tested
 

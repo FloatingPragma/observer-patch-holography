@@ -1,0 +1,643 @@
+{
+  "core": 10003960,
+  "ordered_port_pair_and_count_checks": 1296,
+  "maximum_cross_sector_amplitude": 0.0,
+  "singletons": 29380,
+  "isolated": 25709,
+  "isolated_held_two_station_confirmed": 3150,
+  "peer_word_outside_reported_core": 5,
+  "first_gateway_distinguishes_three_inputs_in_expectation": 3666,
+  "ordinary_peer_distinguishes_three_inputs_in_expectation": 1209,
+  "peer_click_and_three_directed_same_arrival_tag_pairs": 776,
+  "joint_order_reproduced_by_within_input_shuffle": 772,
+  "local_three_tag_directional_order_without_neutral_gate": 242,
+  "joint_candidates_with_two_extra_clear_receivers": 181,
+  "joint_order_changes_or_is_lost_on_shuffle": 4,
+  "joint_order_changes_or_is_lost_on_shuffle_with_two_clear_receivers": 1,
+  "joint_order_lost_on_shuffling_with_two_extra_clear_receivers": 0,
+  "marked_core_gateway": 3666,
+  "isolated_shortlist": 16,
+  "centre_row": 7940505,
+  "centre_replayed_two_station_bits": 24000,
+  "centre_marked_port": 10,
+  "centre_counts_as_enrollment_confirmation": false,
+  "centre_complete_tag_tables": {
+    "1": {
+      "forward_minus_reverse_cycle": [
+        -0.23392438491455725,
+        -0.23392438491455753,
+        -0.23392438491455717
+      ]
+    },
+    "48": {
+      "forward_minus_reverse_cycle": [
+        0.2613402292533008,
+        0.26134022925329814,
+        0.2613402292532983
+      ]
+    },
+    "1000": {
+      "forward_minus_reverse_cycle": [
+        -0.9197190322478389,
+        -0.919719032247836,
+        -0.9197190322478445
+      ]
+    }
+  },
+  "verified_first_internal_banks": 120,
+  "verified_first_gateway_endpoint_bits": 14664,
+  "first_sweep_click_sha256": "2aba601101867f0fb92fe2008b8169b77b59d80afb500cc948674ee59a7e25b0",
+  "best_shared_sign_separation_by_geometry": {
+    "antipodal": {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357521102336",
+      "marked_port": 2,
+      "peer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357521148160",
+      "peer_port": 1,
+      "reported_rows": [
+        3047280,
+        3093104
+      ],
+      "other_clear_gateway_receivers": [],
+      "marked_to_clear_amplitude_all_nine_gateway_settings": 0.0,
+      "within_input_shuffled_joint_order": null,
+      "within_input_shuffled_minimum_excess": -0.00788450645478432,
+      "geometry": "antipodal",
+      "shared_sign_probabilities": [
+        0.33252034743425696,
+        0.49807773717643017,
+        0.16940191538931293
+      ],
+      "ordinary_peer_click_probabilities": [
+        0.2766008097047141,
+        0.276600809704714,
+        0.2766008097047141
+      ],
+      "fresh_diagnostic_joint_counts": [
+        [
+          [
+            61180,
+            19,
+            11388
+          ],
+          [
+            2044,
+            60863,
+            9451
+          ],
+          [
+            8984,
+            11652,
+            51927
+          ],
+          [
+            161038,
+            39,
+            29217
+          ],
+          [
+            5425,
+            159112,
+            25164
+          ],
+          [
+            23473,
+            30459,
+            134997
+          ]
+        ],
+        [
+          [
+            61250,
+            11,
+            11215
+          ],
+          [
+            2023,
+            60597,
+            9699
+          ],
+          [
+            9176,
+            11913,
+            51731
+          ],
+          [
+            160584,
+            30,
+            29123
+          ],
+          [
+            5377,
+            159224,
+            25255
+          ],
+          [
+            23734,
+            30369,
+            135121
+          ]
+        ]
+      ],
+      "shots_per_tag_per_station": 262144,
+      "shuffled_reader_minimum_direction_lower_bounds": [],
+      "simultaneous_99pct_radius": 0.004386018036384323,
+      "three_remote_rates_resolved_at_both_stations": false,
+      "same_arrival_directions_resolved_at_both_stations": false,
+      "same_arrival_joint_probabilities": [
+        [
+          0.23394334871641748,
+          5.3230980721176026e-05,
+          0.04260423000757536
+        ],
+        [
+          0.007937737435505512,
+          0.23189391805668558,
+          0.036769154212523
+        ],
+        [
+          0.03471972355279102,
+          0.04465366066730733,
+          0.1972274254846158
+        ]
+      ],
+      "same_arrival_terminal_to_outgoing": null,
+      "same_arrival_minimum_excess": -0.007884506454784335,
+      "local_terminal_probabilities": [
+        [
+          0.8457796958951939,
+          0.00019244694467092445,
+          0.15402785716013487
+        ],
+        [
+          0.02869744829734759,
+          0.8383703514976854,
+          0.13293220020496688
+        ],
+        [
+          0.12552285580745823,
+          0.16143720155764354,
+          0.7130399426348983
+        ]
+      ],
+      "order_terminal_to_most_outgoing": null,
+      "minimum_directional_excess": -0.02850500135267664
+    },
+    "nonneighbor": {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357502549900",
+      "marked_port": 8,
+      "peer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357502549894",
+      "peer_port": 10,
+      "reported_rows": [
+        1997032,
+        1997026
+      ],
+      "other_clear_gateway_receivers": [
+        {
+          "source_port": 0,
+          "peer_row": 1997035,
+          "peer_port": 3
+        },
+        {
+          "source_port": 2,
+          "peer_row": 1997021,
+          "peer_port": 1
+        }
+      ],
+      "marked_to_clear_amplitude_all_nine_gateway_settings": 0.0,
+      "within_input_shuffled_joint_order": [
+        0,
+        2,
+        1
+      ],
+      "within_input_shuffled_minimum_excess": 0.03313365737128671,
+      "geometry": "nonneighbor",
+      "shared_sign_probabilities": [
+        0.1617480570440442,
+        0.4979017857459928,
+        0.340350157209963
+      ],
+      "ordinary_peer_click_probabilities": [
+        0.17549639419012494,
+        0.31294799572046156,
+        0.2599834675605958
+      ],
+      "fresh_diagnostic_joint_counts": [
+        [
+          [
+            20421,
+            27232,
+            25393
+          ],
+          [
+            19676,
+            33122,
+            548
+          ],
+          [
+            5609,
+            21688,
+            41858
+          ],
+          [
+            110460,
+            57752,
+            69041
+          ],
+          [
+            81353,
+            75471,
+            2449
+          ],
+          [
+            24625,
+            46879,
+            122855
+          ]
+        ],
+        [
+          [
+            20465,
+            26978,
+            25367
+          ],
+          [
+            19612,
+            33396,
+            573
+          ],
+          [
+            5765,
+            21430,
+            42245
+          ],
+          [
+            110018,
+            57810,
+            68796
+          ],
+          [
+            81619,
+            76090,
+            2461
+          ],
+          [
+            24665,
+            46440,
+            122702
+          ]
+        ]
+      ],
+      "shots_per_tag_per_station": 262144,
+      "shuffled_reader_minimum_direction_lower_bounds": [],
+      "simultaneous_99pct_radius": 0.004386018036384323,
+      "three_remote_rates_resolved_at_both_stations": true,
+      "same_arrival_directions_resolved_at_both_stations": true,
+      "same_arrival_joint_probabilities": [
+        [
+          0.07825333685522619,
+          0.10317555865259315,
+          0.09645872519822683
+        ],
+        [
+          0.07548208780131005,
+          0.12728697940712727,
+          0.002156448928146829
+        ],
+        [
+          0.021760969533588744,
+          0.08248545766074121,
+          0.16136829343422202
+        ]
+      ],
+      "same_arrival_terminal_to_outgoing": [
+        0,
+        2,
+        1
+      ],
+      "same_arrival_minimum_excess": 0.027693470851283097,
+      "local_terminal_probabilities": [
+        [
+          0.49680965079017797,
+          0.32317223259864786,
+          0.35841692887910964
+        ],
+        [
+          0.3874862808821938,
+          0.416812846444916,
+          0.011565992546274254
+        ],
+        [
+          0.11570406832762883,
+          0.26001492095643586,
+          0.6300170785746158
+        ]
+      ],
+      "order_terminal_to_most_outgoing": null,
+      "minimum_directional_excess": -0.06431404828354592
+    }
+  },
+  "best_joint_same_arrival": {
+    "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548496314",
+    "marked_port": 8,
+    "peer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548496293",
+    "peer_port": 10,
+    "reported_rows": [
+      7813061,
+      7813040
+    ],
+    "other_clear_gateway_receivers": [
+      {
+        "source_port": 2,
+        "peer_row": 7813064,
+        "peer_port": 1
+      }
+    ],
+    "marked_to_clear_amplitude_all_nine_gateway_settings": 0.0,
+    "within_input_shuffled_joint_order": [
+      0,
+      2,
+      1
+    ],
+    "within_input_shuffled_minimum_excess": 0.06766520208298768,
+    "geometry": "nonneighbor",
+    "shared_sign_probabilities": [
+      0.14914545030696014,
+      0.4947258048305792,
+      0.35612874486246066
+    ],
+    "ordinary_peer_click_probabilities": [
+      0.2697948552660134,
+      0.43151633692896035,
+      0.38190722068826555
+    ],
+    "fresh_diagnostic_joint_counts": [
+      [
+        [
+          27093,
+          54588,
+          30087
+        ],
+        [
+          38368,
+          31313,
+          302
+        ],
+        [
+          4929,
+          27278,
+          69290
+        ],
+        [
+          83770,
+          70255,
+          46860
+        ],
+        [
+          95518,
+          43338,
+          850
+        ],
+        [
+          12466,
+          35372,
+          114755
+        ]
+      ],
+      [
+        [
+          27143,
+          54251,
+          30059
+        ],
+        [
+          38278,
+          31596,
+          320
+        ],
+        [
+          5076,
+          27006,
+          69752
+        ],
+        [
+          84071,
+          70390,
+          46637
+        ],
+        [
+          95181,
+          43860,
+          857
+        ],
+        [
+          12395,
+          35041,
+          114519
+        ]
+      ]
+    ],
+    "shots_per_tag_per_station": 262144,
+    "shuffled_reader_minimum_direction_lower_bounds": [],
+    "simultaneous_99pct_radius": 0.004386018036384323,
+    "three_remote_rates_resolved_at_both_stations": true,
+    "same_arrival_directions_resolved_at_both_stations": true,
+    "same_arrival_joint_probabilities": [
+      [
+        0.10375311409600171,
+        0.20730069001863383,
+        0.1143340702338241
+      ],
+      [
+        0.14690265017951395,
+        0.12040320809644574,
+        0.001195983357311157
+      ],
+      [
+        0.01913909099049769,
+        0.1038124388138807,
+        0.2663771670971304
+      ]
+    ],
+    "same_arrival_terminal_to_outgoing": [
+      0,
+      2,
+      1
+    ],
+    "same_arrival_minimum_excess": 0.06039803983911987,
+    "local_terminal_probabilities": [
+      [
+        0.4248355118670433,
+        0.47509887985015997,
+        0.2918054214547562
+      ],
+      [
+        0.5090820805073654,
+        0.28713101174685346,
+        0.004472072779890915
+      ],
+      [
+        0.0660824076255912,
+        0.23777010840298685,
+        0.7037225057653537
+      ]
+    ],
+    "order_terminal_to_most_outgoing": null,
+    "minimum_directional_excess": -0.03398320065720539
+  },
+  "best_shuffling_control_with_two_clear_receivers": {
+    "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546995442",
+    "marked_port": 8,
+    "peer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546995443",
+    "peer_port": 10,
+    "reported_rows": [
+      6396870,
+      6396871
+    ],
+    "other_clear_gateway_receivers": [
+      {
+        "source_port": 2,
+        "peer_row": 6396825,
+        "peer_port": 1
+      },
+      {
+        "source_port": 0,
+        "peer_row": 6396882,
+        "peer_port": 3
+      }
+    ],
+    "marked_to_clear_amplitude_all_nine_gateway_settings": 0.0,
+    "within_input_shuffled_joint_order": [
+      0,
+      2,
+      1
+    ],
+    "within_input_shuffled_minimum_excess": 0.00011486435087055581,
+    "geometry": "nonneighbor",
+    "shared_sign_probabilities": [
+      0.19001145317309387,
+      0.4134450434242648,
+      0.3965435034026413
+    ],
+    "ordinary_peer_click_probabilities": [
+      0.03411874682076989,
+      0.07269583547401678,
+      0.07020809285594692
+    ],
+    "fresh_diagnostic_joint_counts": [
+      [
+        [
+          118298501,
+          165967457,
+          237601442
+        ],
+        [
+          78184502,
+          435974513,
+          29979539
+        ],
+        [
+          96566310,
+          22500192,
+          335466401
+        ],
+        [
+          3975680198,
+          2047196612,
+          3000309566
+        ],
+        [
+          2168446731,
+          5589247100,
+          319917206
+        ],
+        [
+          2152758350,
+          329048718,
+          4666660438
+        ]
+      ],
+      [
+        [
+          118301984,
+          165946751,
+          237595219
+        ],
+        [
+          78180440,
+          436004530,
+          29982963
+        ],
+        [
+          96587075,
+          22499640,
+          335519464
+        ],
+        [
+          3975743520,
+          2047146860,
+          3000236917
+        ],
+        [
+          2168412432,
+          5589315372,
+          319927568
+        ],
+        [
+          2152709141,
+          329021439,
+          4666672461
+        ]
+      ]
+    ],
+    "shots_per_tag_per_station": 8589934592,
+    "shuffled_reader_minimum_direction_lower_bounds": [
+      6.621312433925354e-05,
+      6.709427191016161e-05
+    ],
+    "simultaneous_99pct_radius": 2.4229555436983284e-05,
+    "three_remote_rates_resolved_at_both_stations": true,
+    "same_arrival_directions_resolved_at_both_stations": true,
+    "same_arrival_joint_probabilities": [
+      [
+        0.013772617741373071,
+        0.019319407121390214,
+        0.027659184405740007
+      ],
+      [
+        0.009102780493678044,
+        0.05075730019422209,
+        0.0034906208107910726
+      ],
+      [
+        0.011243348585718786,
+        0.002619128158404481,
+        0.039058287639415844
+      ]
+    ],
+    "same_arrival_terminal_to_outgoing": [
+      0,
+      1,
+      2
+    ],
+    "same_arrival_minimum_excess": 0.0008714926523865916,
+    "local_terminal_probabilities": [
+      [
+        0.47661449510032333,
+        0.2576422358779115,
+        0.3769337389152186
+      ],
+      [
+        0.26153844050654207,
+        0.7014368135791053,
+        0.040734881420444034
+      ],
+      [
+        0.26184706439313465,
+        0.04092095054298311,
+        0.5823313796643377
+      ]
+    ],
+    "order_terminal_to_most_outgoing": null,
+    "minimum_directional_excess": -0.00018606912253907315
+  }
+}

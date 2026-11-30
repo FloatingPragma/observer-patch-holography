@@ -32,6 +32,10 @@ Among the ten ordered triples by increasing first-wavelength inertia, p=1,3,4 mi
 
 A common phase ramp applied to the ordinary port loads transfers one unit of momentum. Interfere the kicked and stored arms, select both lowest lines coherently and release the bright outcome. The subsequent read measures only the signed port records. The time-zero Fourier coefficient and the independently measured recoil frequency predict the moving charge-density pattern at six held times through 16,384 exchange units. At strength eight the largest complex-amplitude error across all five compositions and held times is 0.01154 material units, within the simultaneous 99% error envelope. The ten port banks at each setting include all preparation failures and all three detected loads. This check follows a moving density modulation in a finite prepared state. [Joint preparation and local charge counts](transport.json) · [Pulse, free propagation and held forecasts](transport.py)
 
+A separate mass-blind comparison on the prepared fifteen-port written guide reads the 1-, 3-, and 5-defect charges at five held momenta. The common phase ramp resolves all 15 recoil lines. A local vacancy flag misses one because its vacancy contributions nearly cancel at that momentum. The common mass shell on that guide fails at all five held momenta. [Held recoil records and detector controls](mass_blind_recoil/README.md)
+
+The broader sweep compares 64 prepared settings on guides up to 63 ports, with up to six neutral pairs around one charge. At one held momentum the phase ramp is over 453 million times as likely to admit the line as the local vacancy flag. All 74 triples with strictly positive operator recoil at all four held momenta fail a shared lattice shell. The instrument uses a supplied reference clock. [Dressed-charge comparison and private S3 records](broad_recoil/README.md)
+
 ## Why the full federations exclude the target ratio
 
 Let sᵢ=nᵢ−1, S=Σsᵢ=−1, and D=Σsᵢ²=2p+1. Relative to the filled host the diagonal potential, before multiplication by eight, is
@@ -79,6 +83,16 @@ At levels 13 and 202 two stations read 48 vacancy launches per level on a matche
 The closed 180-port level-202 material component supplies a separate search on prepared written collars. All 32,220 ordered vacancy–excess words lie above the entire charged vacancy drop by at least 34 exchange units in all three arms. The scan also tests all 9,900 compact parents carrying a preloaded pair per arm. [Settled chamber and independent energy checks](settled_pair_search/README.md)
 
 In a positive control on the same settled chamber, a supplied pair reaches the same remote owner with both signs present. Both receivers record zero at the short appointments and thousands of joint reads at four exchange units. On two independently selected level-202 blank neighborhoods, a separate five-defect preparation gives exact two-pair arrival support at the eighth exchange order. [Finite-time paired arrival and controls](neutral_pair_control/README.md) · [Exact two-receiver path count](wide_ejecta_support/README.md)
+
+On the strict level-13 archive, observer 1,131 supplies three vacancies and
+two doubles from its settled load readings. The first nonzero exchange
+order for a vacancy and double on both addressed receivers, with one vacancy
+remaining at the source, is 15. Parking either gateway gives zero support.
+This establishes a joint load read on that recorded preparation. Calibrated
+product energy, work, and charged-current records remain separate premises.
+[Archive-bound co-arrival calculation](settled_pair_search/archive_coarrival/README.md)
+
+For every strict write matching and joint parity of the native magnitude-two collars on an independently filled host, the entire vacancy spectrum lies between 32 and 78, and one neutral pair requires at least 80. The energy deficit therefore persists at every carrier size and for every coherent sharp-write orientation in this preparation. On a separate three-window bench the LSS center address supports an indirect material response across two written barriers. [Written-interface counts and all-parity energy bound](wide_written_interfaces/README.md)
 
 The exact marked-edge intensities at 2/9 radians also yield a calibration test. Their quotient of two energy differences would be transcendental, while that quotient for three eigenvalues of a finite algebraic Hamiltonian is algebraic. The particular unrounded triple therefore cannot be an exact set of such energies after any common shift and scale. The general Koide relation and the experimentally allowed mass intervals admit independent tests. [Exact phase-ratio certificate](phase_ratios/README.md)
 

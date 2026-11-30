@@ -35,6 +35,15 @@ python3 -m pytest -q \
   code/cosmology/fixed_capacity_wlaw/test_capacity_alpha_tangent.py
 ```
 
+On the declared level-202 carrier the census is fixed, so `N = 5 P 4^202` drifts only
+through the calibrated pixel. With the grain relation `P = phi + sqrt(pi) alpha` at every
+epoch, `d ln N / d ln alpha = (P - phi)/P = +0.00793` and `w + 1 = 0.00264 d ln alpha / d ln a`.
+The optical-clock rate `alpha_dot/alpha = (1.0 +- 1.1)e-18` per year (Lange et al. 2021) gives
+`w0 + 1 = (3.9 +- 4.3)e-11`; `python -m model.cosmology_relations` reproduces these values. The
+interval certificate below belongs to the archived electroweak-bridge capacity branch, whose
+premise B1 identifies the bridge coordinate with the capacity. It is kept as a certified
+comparison for that branch.
+
 This closes only branch differentiability for the declared finite formulas.
 B1, B2, and the physical branch-selection and readout part of B3 remain
 undischarged. The certificate supplies no physical epoch evolution. The

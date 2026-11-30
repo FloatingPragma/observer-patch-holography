@@ -99,9 +99,11 @@ derivative, since \(H_\alpha(V)=Q(V/V_0)^{-\alpha}\) gives \(p/\rho=\alpha\). Th
 geometrically spaced energy readings identify the response within a family with
 \(\alpha\ge0\), which excludes \(w=-1\) at positive energy, and an additive energy
 offset changes \(p/\rho\) while leaving pressure unchanged~\cite{ophobservers}.
-The whole-screen horizon reading needs a region map. Target-informed capacity formulas
-and their retrospective data comparisons belong to the likelihood
-companion~\cite{ophcontracts}. A smooth Einstein interpretation also needs
+The whole-screen horizon reading needs a region map. Archived capacity
+formulas chosen with knowledge of the target data are a historical
+comparison and select no value of \(N\). The likelihood
+companion~\cite{ophcontracts} classifies the retrospective data comparisons
+of the level-202 assignment. A smooth Einstein interpretation also needs
 the common-stress and tensor-curvature or small-ball identification
 premises~\cite{ophEinstein}.
 
@@ -131,9 +133,11 @@ the anchor gives observed-minus-predicted differences of $18.46\pm6.48$
 and $-3.33\pm10.95$ to first order. A separate fit of one matter
 coefficient to all three measurements at fixed $H_\Lambda$ gives
 $\chi^2=8.20$ for two degrees of freedom under a Gaussian likelihood
-with that covariance. The middle bin drives the tension. The physical
-screen was selected with a Planck horizon benchmark, and this comparison
-also assumes the Friedmann background.%
+with that covariance. The middle bin drives the tension. The DESI radial
+distance ratio and these galaxy-clock records select level 202, and the
+Planck benchmark selects the same level. The comparison therefore checks
+consistency within the selected level and also assumes the Friedmann
+background.%
 \footnote{S.~I.~Loubser, \emph{Measuring the expansion history of the
 Universe with DESI cosmic chronometers}, equations 4--6 and their
 correlations, \href{https://arxiv.org/abs/2511.02730}{arXiv:2511.02730}.}
@@ -201,7 +205,8 @@ The middle beacon also tests the proposed horizon value directly under
 additional physical assumptions. At late times observer zero times its
 round trip at ten ticks. Suppose the beacon and receiver are freely
 comoving in a pure expanding de Sitter universe, the material pulses
-follow null rays, and one clock tick lasts one Planck time. For this
+follow null rays, and one clock tick lasts one Planck time, a trial
+clock. For this
 five-light-tick range the assigned $\Lambda$ gives a short-period
 shift of $4.83\times10^{-61}$, below the four-tick instrument's
 resolution of $1/4$. Over one scale-factor doubling the same calculation
@@ -211,6 +216,11 @@ appointment, assuming the clocks and sources persist. The interval
 between widely separated one-way pulses also gains zero ticks, against
 the expected five. This excludes that comoving interpretation of the
 fixed beacon under the specified clock and propagation assumptions.
+The cell-energy convention assigns one link of length
+$\sqrt{P_\star}\,\ell_P$ to each tick of $\sqrt{P_\star}\,t_P$. It gives
+$H_\Lambda\tau_{\rm tick}=\sqrt{\pi/5}\,2^{-202}\approx1.2332\times10^{-61}$,
+independent of $P_\star$ and $\ell_P$, and a doubling time of
+$5.6207\times10^{60}$ such ticks. The same exclusion follows on that clock.
 
 Two beacons can also report their separation. At each crest, each
 includes the names of the partners that returned its two-tick echo.
@@ -309,8 +319,9 @@ flat cosmology with constant vacuum density. Evaluating
 $3\Omega_\Lambda H_0^2\ell_P^2/c^2$ on each weighted sample gives
 $(2.968\pm0.040)\times10^{-122}$ (posterior mean and standard deviation).
 The central level-202 assignment gives $2.7973\times10^{-122}$, or 4.28
-posterior standard deviations below that mean. This comparison shares CMB
-data with the level-selection benchmark. It tests the assigned screen area
+posterior standard deviations below that mean. This comparison shares DESI
+distances with the level selection and CMB data with the Planck benchmark.
+It tests the assigned screen area
 and its identification with one de Sitter horizon. Inferring the gravitating
 vacuum contribution from repair histories requires independent observer
 measurements of geometry and matter stress. The conversion
@@ -397,12 +408,69 @@ The two-reflector source records and the individual horizon tests are
 in \path{model/candidate_laws/interval_echo/openwave/row_28_acceleration/}.
 
 \paragraph{A physical horizon on the fixed carrier.}
-The observation-selected carrier fixes the number of cells. A distinct
-measurement premise identifies their calibrated area entropy with the
-number of zero-error public messages of the same horizon, expressed in
-nats. The observers must specify the writable alphabet, authorized
-interfaces and admitted continuations. The bounded fixed-size record
-examples prove exact decoding results for their instruments.
+The observation-selected carrier and pixel calibration fix the screen
+area $A_{202}$. A geometric identification of that screen with the
+observer's four-dimensional de Sitter horizon gives
+$\Lambda=12\pi/A_{202}$ directly. A microscopic derivation instead uses
+a premise identifying the horizon's quarter-area entropy with the
+logarithm of the number of zero-error public messages there. The bounded
+record examples prove exact decoding results for their specified
+writable alphabets, interfaces and continuations.
+
+On the exact spatially flat expanding de Sitter branch, an ingoing
+radial null front at areal radius $R$ satisfies $\dot R=H_\Lambda R-c$
+in comoving proper time. This follows from $R=a\chi$ and
+$\dot\chi=-c/a$ for a radial null ray. A vanishing drift at the
+calibrated screen identifies $R=c/H_\Lambda$ and therefore identifies
+the horizon area. If the drift is bounded by $\epsilon$, the vacuum
+rate lies in $[(c-\epsilon)/R,(c+\epsilon)/R]$. In a general expanding
+background, zero ingoing expansion identifies a marginal sphere and
+does not establish the limiting event horizon.
+
+On a four-dimensional de Sitter static patch, normalize time by the
+central observer's proper clock. A stationary beacon at areal radius
+$r$ has proper period $T_{\rm emit}$ and delivers the same successive
+crests with period $T_{\rm rec}$ on the central clock. For the static
+metric with horizon radius $R$, their ratio obeys
+$q^2=(T_{\rm emit}/T_{\rm rec})^2=1-r^2/R^2$.%
+\footnote{D.~Anninos, S.~A.~Hartnoll and D.~M.~Hofman,
+\emph{Static Patch Solipsism}, \href{https://arxiv.org/abs/1109.4942}
+{arXiv:1109.4942}, equations (1)--(2).}
+With independently measured shell area $A_s=4\pi r^2$, the same patch's
+horizon area is $A_{\rm H}=A_s/(1-q^2)$. Thus the independently decoded
+capacity $M_0$ and the quarter-area assignment predict the shell
+comparison
+\[
+  A_s = 4\ell_\star^2\log M_0\,(1-q^2).
+\]
+Held shell measurements can compare the inferred area across directions
+and radii. This test assumes the static branch and a common proper scale.
+The record assignment also requires identifying the code's write and
+read interfaces with the causal boundary of that observer. Spherical
+carrier topology alone leaves this identification undetermined.
+
+The same area has a readback using only the central clock and two proper
+area measurements. A causal diamond bounded by events on the central
+worldline at proper time separation $T$ has a maximal round waist at
+tortoise radius $cT/2$. Its area is
+$A_D(T)=A_{\rm H}\tanh^2(cT/(2R))$, where $A_{\rm H}=4\pi R^2$.%
+\footnote{T.~Jacobson and M.~R.~Visser, \emph{Gravitational Thermodynamics of
+Causal Diamonds in (A)dS}, \href{https://arxiv.org/abs/1812.01596}
+{arXiv:1812.01596}, sections 2 and 5.1.}
+The deficit $A_{\rm H}-A_D(T)$ is nonnegative and bounded by
+$4A_{\rm H}e^{-cT/R}$, since $\cosh x\ge e^x/2$.
+Writing $A_1=A_D(T)>0$ and $A_2=A_D(2T)$, the hyperbolic tangent
+double-angle identity gives $A_2(1+A_1/A_{\rm H})^2=4A_1$. Thus the
+observers can compare $A_1/(2\sqrt{A_1/A_2}-1)$ with the area assigned to
+the horizon records. The finite inference uses the ratio of two durations
+on one clock. It takes the static branch and the proper waist areas as
+inputs. A flat round diamond has $A_2=4A_1$ and unbounded waist area as
+the duration increases.
+An independent decoder on the same boundary with $S=\log M_0$ predicts
+the held area $A_2=4A_1/(1+A_1/(4\ell_\star^2S))^2$ under the quarter-area
+assignment. Thus the observed second area can test the proposed connection
+between geometric area and writable records. Its fractional departure
+from the flat ratio is bounded by $2A_1/A_{\rm H}$.
 
 There is a conditional acceleration theorem here. For freely falling
 comoving observers on a four-dimensional vacuum FLRW Einstein branch
@@ -478,6 +546,22 @@ These comparisons retain the horizon, drag-ruler and background assumptions.%
 The profiles and posterior reconstruction are in
 \nolinkurl{model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/}.}
 
+The physical vacuum amplitude is rigid at fixed level,
+$\Omega_\Lambda h^2=(H_\Lambda/100\ {\rm km\,s^{-1}\,Mpc^{-1}})^2=0.305449$.
+The measured $G$ and the pixel calibration fix it to about
+$2\times10^{-5}$, and adjacent levels differ by a factor of four.
+Planck 2018 gives $0.3107$ and the DESI DR2 BAO+CMB chains give $0.3240$.
+These two amplitudes share data with the level selection and test the
+pixel and horizon identification within the selected level. On the flat
+dust-plus-vacuum branch $H_0=H_\Lambda/\sqrt{1-\Omega_m}$. The Planck
+matter fraction $0.3153\pm0.0073$ gives
+$H_0=66.79\pm0.36\ {\rm km\,s^{-1}\,Mpc^{-1}}$. The SH0ES distance-ladder
+value $73.04\pm1.04$~\cite{riess2022} would need $\Omega_m=0.427$ and a
+comoving age of 11.7 Gyr. The Pantheon+ supernova matter fraction
+$0.334\pm0.018$~\cite{brout2022} gives $H_0=67.7\pm0.9$. The Planck
+matter fraction, the distance-ladder rate and the supernova matter
+fraction did not enter the level selection.
+
 Kinematically, if the scale factor never accelerates through redshift
 $z_b$, then $u=(1+z)D_H/r_d$ cannot increase with $z$ there.
 In flat geometry $u$ is the slope of $D_M/r_d$ against $\log(1+z)$.
@@ -509,6 +593,28 @@ residuals $0.3636364$ and $3.2727282$ in the rest and fastest frames at
 radius $1/8192$. The two-frame vacuum estimate is within
 $1.2\times10^{-7}$ of zero. The shell law, proper-volume rod survey and
 pressureless mass ledger specify the scope of this comparison.
+
+\paragraph{Capacity drift on the fixed carrier.}
+The declared carrier has a fixed cell count, so $N=5P_\star4^{202}$ can
+drift only through the calibrated pixel and
+$w+1=\tfrac13\,d\log P_\star/d\log a$. The grain relation
+$P=\varphi+\sqrt\pi\,\alpha$, with $\varphi$ the golden ratio and
+$\alpha$ the fine-structure constant, gives
+\[
+ \frac{d\log N}{d\log\alpha}=\frac{P_\star-\varphi}{P_\star}=+0.00793,
+ \qquad
+ w+1=0.00264\,\frac{d\log\alpha}{d\log a}.
+\]
+Optical clock comparisons give
+$\dot\alpha/\alpha=(1.0\pm1.1)\times10^{-18}$ per year~\cite{lange2021}.
+With $1/H_0=14.64$ Gyr this gives $w_0+1=(3.9\pm4.3)\times10^{-11}$.
+A departure of the size $w_0\approx-0.75$ found in DESI fits with
+evolving $w$ would need $\dot\alpha/\alpha\approx6.5\times10^{-9}$ per
+year. The event-area and Hubble-area capacity histories below, and the
+capacity scalar that completes them, describe alternative carriers whose
+capacity varies. The declared carrier excludes them. A confirmed evolving
+$w$ would contradict the fixed carrier together with its pixel
+calibration and horizon identification.
 
 \paragraph{Radiation-era capacity histories.}
 With conserved matter and ideal radiation, the gamma-one future-event
@@ -921,6 +1027,25 @@ Records}.
 Planck Collaboration (2020). Planck 2018 results. X. Constraints on inflation.
 \emph{Astronomy \& Astrophysics} \textbf{641}, A10.
 \url{https://arxiv.org/abs/1807.06211}.
+
+\bibitem{lange2021}
+R.~Lange, N.~Huntemann, J.~M.~Rahm, C.~Sanner, H.~Shao, B.~Lipphardt,
+Chr.~Tamm, S.~Weyers and E.~Peik (2021). Improved limits for violations of
+local position invariance from atomic clock comparisons.
+\emph{Physical Review Letters} \textbf{126}, 011102.
+\url{https://arxiv.org/abs/2010.06620}.
+
+\bibitem{riess2022}
+A.~G.~Riess et al.\ (2022). A comprehensive measurement of the local value
+of the Hubble constant with 1~km~s\(^{-1}\)~Mpc\(^{-1}\) uncertainty from
+the Hubble Space Telescope and the SH0ES team.
+\emph{Astrophysical Journal Letters} \textbf{934}, L7.
+\url{https://arxiv.org/abs/2112.04510}.
+
+\bibitem{brout2022}
+D.~Brout et al.\ (2022). The Pantheon+ analysis: cosmological constraints.
+\emph{Astrophysical Journal} \textbf{938}, 110.
+\url{https://arxiv.org/abs/2202.04077}.
 
 \bibitem{ophsynthesis}
 B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, B.~Cassie, P.~Nguyen, J.~Kim,

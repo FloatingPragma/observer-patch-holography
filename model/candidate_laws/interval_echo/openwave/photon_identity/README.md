@@ -42,6 +42,8 @@ On the finite quantized Maxwell comparison, a charged circuit at one end of an o
 
 The globally neutral excess–vacancy pair is a different native preparation. On the blank seam background its entire spectrum costs at least 80 native energy units above the uniform unit-filled reference. Adjacent pairs can reach a neighboring cell with nonzero probability. [Neutral-pair formation and transport](native_emission/NEUTRAL_PAIR.md)
 
+On the strict level-202 geometry, a three-window bench transmits a source-dependent change in a remote vacancy’s position and local energy reads across two written interfaces. Each window keeps its prepared vacancy. A diagonal interaction on written collars couples the preloaded material. On a separately re-prepared unit-filled host the one-pair formation gap of at least 80 persists for every joint parity of the strict written matching. [Written-level-202 response and gap bound](../row_11_spectrum/wide_written_interfaces/README.md)
+
 ## Which signal could be a photon?
 
 The registered Interval Echo ranging experiment sends a prepared material double along a reciprocally serviced route. Its departure, reflection, return and remote trigger are material records. They establish message delivery and optical timing under the supplied services. The two signs of the written-field probe instead report a local seam response following autonomous field evolution in the extension. Their opposite responses measure charge coupling. Circular polarization would require a calibrated rotation about a measured direction of travel acting on the same sourced mode. [Registered optical apparatus](../../../../experiments/interval_echo_optics/README.md) · [Written-field experiment](../electron_field/README.md)

@@ -1,0 +1,131 @@
+{
+  "camb_version": "1.6.6",
+  "anchor": {
+    "source": "https://wiki.cosmos.esa.int/planck-legacy-archive/images/6/6f/Result_table_2018_68pc_v2.pdf",
+    "likelihood": "Planck TT,TE,EE+lowE+lensing, base flat LambdaCDM",
+    "theta_star_rad": 0.010411,
+    "theta_star_error_rad": 3.1e-06,
+    "fitted_parameter": "H_Lambda_km_s_Mpc"
+  },
+  "supplied_background": {
+    "omega_b": 0.02237,
+    "omega_cdm": 0.12,
+    "spectral_redshift_exponent": 1.0,
+    "background_runner": "acoustic_geometry.background"
+  },
+  "held_BAO": {
+    "source": "https://arxiv.org/abs/2503.14738",
+    "observations": 13,
+    "mean_sha256": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "covariance_sha256": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+  },
+  "fixed_level_202": {
+    "H_Lambda_km_s_Mpc": 55.26745,
+    "observables": {
+      "H0": 66.97015,
+      "rdrag_Mpc": 147.10262,
+      "rstar_Mpc": 144.44204,
+      "zstar": 1089.9193,
+      "theta_star_rad": 0.010400228
+    },
+    "held_BAO_predictions": [
+      8.0951546,
+      13.561285,
+      22.813433,
+      17.773579,
+      20.220169,
+      22.077113,
+      17.602178,
+      28.173279,
+      14.081325,
+      30.369558,
+      12.892413,
+      8.6190695,
+      39.28212
+    ],
+    "held_BAO_chi2": 41.739266,
+    "vacuum_rate_source": "../results.json, grid[L=202]",
+    "theta_star_residual_in_reported_errors": -3.4747871
+  },
+  "central": {
+    "input_theta_star_rad": 0.010411,
+    "H_Lambda_km_s_Mpc": 55.702826,
+    "observables": {
+      "H0": 67.329895,
+      "rdrag_Mpc": 147.10262,
+      "rstar_Mpc": 144.44204,
+      "zstar": 1089.9193,
+      "theta_star_rad": 0.010411
+    },
+    "held_BAO_predictions": [
+      8.0596724,
+      13.504714,
+      22.744686,
+      17.705698,
+      20.172256,
+      22.000299,
+      17.570542,
+      28.087577,
+      14.065113,
+      30.281536,
+      12.879967,
+      8.6153476,
+      39.188113
+    ],
+    "held_BAO_chi2": 30.656634
+  },
+  "lower_angle": {
+    "input_theta_star_rad": 0.0104079,
+    "H_Lambda_km_s_Mpc": 55.577372,
+    "observables": {
+      "H0": 67.226142,
+      "rdrag_Mpc": 147.1026,
+      "rstar_Mpc": 144.44209,
+      "zstar": 1089.9187,
+      "theta_star_rad": 0.0104079
+    },
+    "held_BAO_predictions": [
+      8.0698776,
+      13.520988,
+      22.764489,
+      17.72523,
+      20.186068,
+      22.022407,
+      17.579668,
+      28.11225,
+      14.069793,
+      30.306879,
+      12.883561,
+      8.6164235,
+      39.215185
+    ],
+    "held_BAO_chi2": 33.597502
+  },
+  "upper_angle": {
+    "input_theta_star_rad": 0.0104141,
+    "H_Lambda_km_s_Mpc": 55.828055,
+    "observables": {
+      "H0": 67.433535,
+      "rdrag_Mpc": 147.1026,
+      "rstar_Mpc": 144.44205,
+      "zstar": 1089.9192,
+      "theta_star_rad": 0.0104141
+    },
+    "held_BAO_predictions": [
+      8.0495033,
+      13.488497,
+      22.724931,
+      17.686228,
+      20.158471,
+      21.978258,
+      17.561431,
+      28.062974,
+      14.060438,
+      30.256264,
+      12.876378,
+      8.6142735,
+      39.161115
+    ],
+    "held_BAO_chi2": 27.925058
+  }
+}

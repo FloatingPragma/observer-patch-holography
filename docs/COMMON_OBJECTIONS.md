@@ -97,12 +97,12 @@ diagnostics, not a closed-loop measurement.
 The intended claim runs the other way: a unique, complete closure map would expose the
 hypothesis to a sharp landing test. The repository has global uniqueness certificates
 for each declared incomplete pixel map; the completed physical Thomson map is the open
-object. The capacity statement is conditional on the source-derived public checkpoint packet,
-whole-fiber scalarization, a unique physical zero of the finite-size slack, and the two named
-horizon and EW/Higgs bridge receipts. The corpus
-therefore does not prove that the strange-loop closure hypothesis admits at most one
-physical `(P, N)`; that no-landscape statement is an open corollary of the
-closure program.
+object. The cosmological capacity is a calibration: the observation-selected level-202 carrier and the
+pixel give `N = 5 P 4^202`, and the vacuum amplitude `Omega_Lambda h^2 = 0.305449` is rigid,
+since adjacent levels differ by a factor four. A measured amplitude outside that value tests the
+pixel and the horizon identification directly. The corpus does not prove that the strange-loop
+closure hypothesis admits at most one physical pixel `P`; that statement is an open corollary of
+the closure program.
 
 Arming the exposure is open work. The historical v2 target is externally timestamped,
 but the V1 execution was not target-blind.

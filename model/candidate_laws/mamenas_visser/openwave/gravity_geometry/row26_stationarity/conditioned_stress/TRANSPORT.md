@@ -26,7 +26,18 @@ Each station took 2^43 simulated offers per source arm per named pair; the two e
 
 The measurements establish transport of finite, balanced work to companion receivers and transfer of a pair-source contrast into their *joint* deposit records on the same conditioned cell. They supply an independent operational readout of a source already known to alter that cell’s entropy and area at fixed reconstructed volume. They do not identify a conserved spacetime momentum flux, a stress tensor, an astronomical mass profile, or its ordinary gravitational coupling. Extending the link requires a finite implication for the same readout, preparation and proper geometry. The separate spectral Gibbs collar and transported-pair apparatus use other stocks.
 
-Replay from this directory:
+## Metered controller work on the volume arms
+
+The uncompensated source supplies independent clock-volume bounds at strengths ±1/64 and ±1/32. For those same preparations the acquisition keeps the ordinary veto and the intervention’s seam class, sign, admission, and refusal. One supplied work control pays an independently clocked ladder quantum on a retained plus sign from a matched seam. A second pays it on the corresponding minus sign. Each payment exchanges one rung from the supply to a receiver. Both arms keep the source and store outcomes fixed on every start. [Original volume calibration](../../row19_overlap/equilibrium_charge/README.md) · [Joint source flags and work counts](control-work.json)
+
+At strengths ±1/32 the inferred negative slope of store plus controller work is **[−1.8070, −1.7154]** for the plus-paid control and **[+1.7155, +1.8070]** for the minus-paid control, in chart energy per cubed tick. Both stations resolve the opposite signs. The ±1/64 comparison gives the same sign reversal with wider bounds. The intervals combine both stations, the independent ladder read, the prior store bounds and the volume intervals. The union bound gives at least 97.5% simultaneous coverage. These controls demonstrate exactly which co-occurrence the work meter must join to the volume record. Determining pressure on the original source requires the corresponding work reads on its actual controller, reset and veto apparatus and a proper-volume calibration. [Work-meter implementation](control_work.py)
+
+```sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error \
+  -m model.candidate_laws.mamenas_visser.openwave.gravity_geometry.row26_stationarity.conditioned_stress.control_work
+```
+
+Replay the store acquisition from this directory:
 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 ../../../../../../../.venv/bin/python -B transport.py

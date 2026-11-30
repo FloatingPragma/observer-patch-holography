@@ -1,0 +1,258 @@
+{
+  "single_triplet": {
+    "forward": [
+      {
+        "station_seed": 282251,
+        "cohort_seed": 282351,
+        "hand_radians": -1.570796523792344,
+        "self_and_cross_calibration_minus_counts": [
+          4222128730004,
+          3484379111466,
+          7685045275570
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334069229872016,
+        "original_starts": 16777216,
+        "self_banks_ready": 1865360,
+        "ready_but_no_grant": 1790590,
+        "granted": 74770,
+        "granted_yes": 74770,
+        "granted_no": 0,
+        "conditional_yes_probability": 1.0,
+        "dephased_conditional_yes_probability": 0.5
+      },
+      {
+        "station_seed": 282263,
+        "cohort_seed": 282363,
+        "hand_radians": -1.5707971220659935,
+        "self_and_cross_calibration_minus_counts": [
+          4222125027701,
+          3484379776925,
+          7685046233152
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334072245588019,
+        "original_starts": 16777216,
+        "self_banks_ready": 1864146,
+        "ready_but_no_grant": 1789537,
+        "granted": 74609,
+        "granted_yes": 74609,
+        "granted_no": 0,
+        "conditional_yes_probability": 1.0,
+        "dephased_conditional_yes_probability": 0.5
+      }
+    ],
+    "reverse": [
+      {
+        "station_seed": 282251,
+        "cohort_seed": 283351,
+        "hand_radians": 1.570796523792344,
+        "self_and_cross_calibration_minus_counts": [
+          4222128730004,
+          3484379111466,
+          7685045275570
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334069229872016,
+        "original_starts": 16777216,
+        "self_banks_ready": 1864842,
+        "ready_but_no_grant": 1790309,
+        "granted": 74533,
+        "granted_yes": 0,
+        "granted_no": 74533,
+        "conditional_yes_probability": 0.0,
+        "dephased_conditional_yes_probability": 0.5
+      },
+      {
+        "station_seed": 282263,
+        "cohort_seed": 283363,
+        "hand_radians": 1.5707971220659935,
+        "self_and_cross_calibration_minus_counts": [
+          4222125027701,
+          3484379776925,
+          7685046233152
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334072245588019,
+        "original_starts": 16777216,
+        "self_banks_ready": 1863715,
+        "ready_but_no_grant": 1789274,
+        "granted": 74441,
+        "granted_yes": 0,
+        "granted_no": 74441,
+        "conditional_yes_probability": 0.0,
+        "dephased_conditional_yes_probability": 0.5
+      }
+    ],
+    "parked": [
+      {
+        "station_seed": 282251,
+        "cohort_seed": 284351,
+        "hand_radians": 0.0,
+        "self_and_cross_calibration_minus_counts": [
+          4222128730004,
+          3484379111466,
+          7685045275570
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334069229872016,
+        "original_starts": 16777216,
+        "self_banks_ready": 1865929,
+        "ready_but_no_grant": 1790880,
+        "granted": 75049,
+        "granted_yes": 37662,
+        "granted_no": 37387,
+        "conditional_yes_probability": 0.5,
+        "dephased_conditional_yes_probability": 0.5
+      },
+      {
+        "station_seed": 282263,
+        "cohort_seed": 284363,
+        "hand_radians": 0.0,
+        "self_and_cross_calibration_minus_counts": [
+          4222125027701,
+          3484379776925,
+          7685046233152
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334072245588019,
+        "original_starts": 16777216,
+        "self_banks_ready": 1865166,
+        "ready_but_no_grant": 1790475,
+        "granted": 74691,
+        "granted_yes": 37231,
+        "granted_no": 37460,
+        "conditional_yes_probability": 0.5,
+        "dephased_conditional_yes_probability": 0.5
+      }
+    ]
+  },
+  "spin_and_logical_label": {
+    "forward": [
+      {
+        "station_seed": 282251,
+        "cohort_seed": 282451,
+        "hand_radians": -1.5707965164821085,
+        "self_and_cross_calibration_minus_counts": [
+          4382832488286,
+          3442273994666,
+          7744344566057
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334069193023333,
+        "original_starts": 268435456,
+        "self_banks_ready": 3312742,
+        "ready_but_no_grant": 3301238,
+        "granted": 11504,
+        "granted_yes": 11504,
+        "granted_no": 0,
+        "conditional_yes_probability": 1.0,
+        "dephased_conditional_yes_probability": 0.5
+      },
+      {
+        "station_seed": 282263,
+        "cohort_seed": 282463,
+        "hand_radians": -1.5707971210046396,
+        "self_and_cross_calibration_minus_counts": [
+          4382828738920,
+          3442274657079,
+          7744345524446
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334072240238056,
+        "original_starts": 268435456,
+        "self_banks_ready": 3314919,
+        "ready_but_no_grant": 3303476,
+        "granted": 11443,
+        "granted_yes": 11443,
+        "granted_no": 0,
+        "conditional_yes_probability": 1.0,
+        "dephased_conditional_yes_probability": 0.5
+      }
+    ],
+    "reverse": [
+      {
+        "station_seed": 282251,
+        "cohort_seed": 283451,
+        "hand_radians": 1.5707965164821085,
+        "self_and_cross_calibration_minus_counts": [
+          4382832488286,
+          3442273994666,
+          7744344566057
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334069193023333,
+        "original_starts": 268435456,
+        "self_banks_ready": 3314885,
+        "ready_but_no_grant": 3303240,
+        "granted": 11645,
+        "granted_yes": 0,
+        "granted_no": 11645,
+        "conditional_yes_probability": 0.0,
+        "dephased_conditional_yes_probability": 0.5
+      },
+      {
+        "station_seed": 282263,
+        "cohort_seed": 283463,
+        "hand_radians": 1.5707971210046396,
+        "self_and_cross_calibration_minus_counts": [
+          4382828738920,
+          3442274657079,
+          7744345524446
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334072240238056,
+        "original_starts": 268435456,
+        "self_banks_ready": 3313509,
+        "ready_but_no_grant": 3302080,
+        "granted": 11429,
+        "granted_yes": 0,
+        "granted_no": 11429,
+        "conditional_yes_probability": 0.0,
+        "dephased_conditional_yes_probability": 0.5
+      }
+    ],
+    "parked": [
+      {
+        "station_seed": 282251,
+        "cohort_seed": 284451,
+        "hand_radians": 0.0,
+        "self_and_cross_calibration_minus_counts": [
+          4382832488286,
+          3442273994666,
+          7744344566057
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334069193023333,
+        "original_starts": 268435456,
+        "self_banks_ready": 3311450,
+        "ready_but_no_grant": 3299860,
+        "granted": 11590,
+        "granted_yes": 5791,
+        "granted_no": 5799,
+        "conditional_yes_probability": 0.5,
+        "dephased_conditional_yes_probability": 0.5
+      },
+      {
+        "station_seed": 282263,
+        "cohort_seed": 284463,
+        "hand_radians": 0.0,
+        "self_and_cross_calibration_minus_counts": [
+          4382828738920,
+          3442274657079,
+          7744345524446
+        ],
+        "phase_hand_calibration_shots_per_bank": 17592186044416,
+        "posted_hand_contrast": 0.9334072240238056,
+        "original_starts": 268435456,
+        "self_banks_ready": 3313838,
+        "ready_but_no_grant": 3302500,
+        "granted": 11338,
+        "granted_yes": 5626,
+        "granted_no": 5712,
+        "conditional_yes_probability": 0.5,
+        "dephased_conditional_yes_probability": 0.5
+      }
+    ]
+  }
+}

@@ -32,7 +32,7 @@ A declared transverse oscillator on the seam-current completion has a material i
 
 ## Required constructions
 
-- **Finite source:** source-derived scalar amplitude, shape, clock, release surface, and background capacity, including the reserve-generator receipt that the tilt theorem consumes.
+- **Finite source:** source-derived scalar amplitude, shape, clock and release surface on the calibrated level-202 background capacity, including the reserve-generator receipt that the tilt theorem consumes.
 - **Record-production profile:** the law that selects how many records a comoving cell produces per conformal tick, which is the expansion history on the sourced family; the flat family supplies the form of the count measure and no profile.
 - **Physical causal carrier:** physically identified events and links on a compatible refinement, with exact order reflection or a uniformly vanishing causal discrepancy, calibrated count-to-volume convergence, and compatible source directions. The conservative-record flat limit uses a specified population, local read law and layer duration. Its ancestry-count clock reconstructs relative geometric duration; selecting the law and identifying a common physical clock remain additional.
 - **Continuum promotion:** independently calibrated count-to-volume density, independent dimension and manifoldlikeness tests, stable topology, and a unique Lorentzian limit. Smooth Einstein promotion additionally needs either same-family tensor-curvature convergence or the matched timelike small-ball identification; scalar-curvature convergence alone is diagnostic.

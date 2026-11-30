@@ -1,0 +1,197 @@
+{
+  "center_source_sha256": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+  "registered_protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "level": 202,
+  "local_replay": {
+    "center_sweeps_matched": 3,
+    "center_comparison_banks_matched": 99,
+    "center_detector_bits_matched": 72,
+    "certified_core_owners": 4,
+    "included_halo_owners": 31,
+    "core_words_changed_in_passive_collision": 3,
+    "common_sign_banks_in_passive_collision": 396,
+    "common_detector_bits_in_passive_collision": 288,
+    "eligible_sample_owners": 4,
+    "conditional_federated_native_checkpoint_bits_per_sweep": 32,
+    "conditional_completed_federated_writer_bits": 4,
+    "designated_site_samples": [
+      {
+        "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+        "source_word": 2250,
+        "designated_internal_seam": 0,
+        "native_first_bank": 65,
+        "changed_draw_first_bank": 165
+      },
+      {
+        "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623753",
+        "source_word": 2459,
+        "designated_internal_seam": 1,
+        "native_first_bank": 248,
+        "changed_draw_first_bank": 164
+      },
+      {
+        "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "source_word": 1024,
+        "designated_internal_seam": 3,
+        "native_first_bank": 130,
+        "changed_draw_first_bank": 167
+      },
+      {
+        "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623759",
+        "source_word": 1322,
+        "designated_internal_seam": 0,
+        "native_first_bank": 228,
+        "changed_draw_first_bank": 166
+      }
+    ]
+  },
+  "selectable_writer_simulated_counts": [
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "sent_bit": 0,
+      "exclusive_receiver_port": 1,
+      "starts": 65536,
+      "first_acknowledgement_in_each_bank": [
+        65266,
+        269,
+        1,
+        0
+      ],
+      "all_erasure_records": 0,
+      "all_erasures_if_opening_bank_is_reused": 270,
+      "wrong_nonerasures": 0
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "sent_bit": 1,
+      "exclusive_receiver_port": 7,
+      "starts": 65536,
+      "first_acknowledgement_in_each_bank": [
+        65271,
+        265,
+        0,
+        0
+      ],
+      "all_erasure_records": 0,
+      "all_erasures_if_opening_bank_is_reused": 265,
+      "wrong_nonerasures": 0
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623753",
+      "sent_bit": 0,
+      "exclusive_receiver_port": 5,
+      "starts": 65536,
+      "first_acknowledgement_in_each_bank": [
+        65288,
+        248,
+        0,
+        0
+      ],
+      "all_erasure_records": 0,
+      "all_erasures_if_opening_bank_is_reused": 248,
+      "wrong_nonerasures": 0
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623753",
+      "sent_bit": 1,
+      "exclusive_receiver_port": 10,
+      "starts": 65536,
+      "first_acknowledgement_in_each_bank": [
+        65282,
+        253,
+        1,
+        0
+      ],
+      "all_erasure_records": 0,
+      "all_erasures_if_opening_bank_is_reused": 254,
+      "wrong_nonerasures": 0
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "sent_bit": 0,
+      "exclusive_receiver_port": 0,
+      "starts": 65536,
+      "first_acknowledgement_in_each_bank": [
+        65281,
+        254,
+        1,
+        0
+      ],
+      "all_erasure_records": 0,
+      "all_erasures_if_opening_bank_is_reused": 255,
+      "wrong_nonerasures": 0
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "sent_bit": 1,
+      "exclusive_receiver_port": 2,
+      "starts": 65536,
+      "first_acknowledgement_in_each_bank": [
+        65284,
+        251,
+        1,
+        0
+      ],
+      "all_erasure_records": 0,
+      "all_erasures_if_opening_bank_is_reused": 252,
+      "wrong_nonerasures": 0
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623759",
+      "sent_bit": 0,
+      "exclusive_receiver_port": 1,
+      "starts": 65536,
+      "first_acknowledgement_in_each_bank": [
+        65264,
+        268,
+        4,
+        0
+      ],
+      "all_erasure_records": 0,
+      "all_erasures_if_opening_bank_is_reused": 272,
+      "wrong_nonerasures": 0
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623759",
+      "sent_bit": 1,
+      "exclusive_receiver_port": 5,
+      "starts": 65536,
+      "first_acknowledgement_in_each_bank": [
+        65281,
+        254,
+        1,
+        0
+      ],
+      "all_erasure_records": 0,
+      "all_erasures_if_opening_bank_is_reused": 255,
+      "wrong_nonerasures": 0
+    }
+  ],
+  "whole_level_202_bank_budget_if_every_cell_eligible": {
+    "enabled_cells": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+    "minimum_eight_shot_banks_for_99_percent_complete_read": 52,
+    "previous_budget_success_ceiling": 0.53125,
+    "sufficient_budget_success_floor": 0.9951171875
+  },
+  "min_unlike_seams_over_all_nonconstant_cell_words": 5,
+  "ideal_fair_ensemble_eligible_fraction": "2047/2048",
+  "mean_writable_nats_per_cell_in_ideal_fair_ensemble_with_complete_ledger": 0.6928087297881875,
+  "complete_core_census": {
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+    "owner_order_sha256": "23bd75721888712d3c78ce87c9fc1aab9375827058a33fac4957a22b0e947dfd",
+    "sector_words_sha256": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+    "core_owners": 10003960,
+    "all_zero_cell_words": 2438,
+    "all_one_cell_words": 2368,
+    "enabled_cells": 9999154,
+    "collected_ledger_writable_bits_on_completed_trials": 9999154,
+    "collected_ledger_writable_nats_on_completed_trials": 6930885.403084699,
+    "collected_checkpoint_fresh_bank_bits_per_sweep": 79993232,
+    "finite_reliable_writer": {
+      "enabled_cells": "9999154",
+      "minimum_eight_shot_banks_for_99_percent_complete_read": 4,
+      "previous_budget_success_ceiling": 0.5816095892671775,
+      "sufficient_budget_success_floor": 0.9976718905381858
+    }
+  }
+}

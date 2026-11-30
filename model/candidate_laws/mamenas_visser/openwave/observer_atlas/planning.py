@@ -47,7 +47,7 @@ def roadmap(route, grades):
 
     priorities = json.loads(Path(__file__).with_name("priorities.json").read_text())
     first = [
-        Task(f'priority-{item["row"]}', item["graph_title"], "/" + item["evidence"],
+        Task(item.get("key", f'priority-{item["row"]}'), item["graph_title"], "/" + item["evidence"],
              heading=item["task"], row=item["row"], effort=item["effort"],
              outcome=item["decision"], observed=item.get("observed", ""),
              observed_source=item.get("observed_source", ""))

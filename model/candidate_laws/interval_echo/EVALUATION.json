@@ -847,7 +847,7 @@
   {
    "id": "PR-51",
    "name": "common screen-electroweak load and capacity bridge",
-   "statement": "The A5-invariant screen-load line and the electroweak scalar order-unit line are identified by one refinement-natural positive unital readout, and the same load is attached to the global capacity action of the conditional N closure.",
+   "statement": "The A5-invariant screen-load line and the electroweak scalar order-unit line are identified by one refinement-natural positive unital readout.",
    "type": "structural_rule",
    "role": "law",
    "status": "open",
@@ -1404,7 +1404,7 @@
   {
    "id": "PR-91",
    "name": "de Sitter capacity-horizon and shock-coefficient dictionary",
-   "statement": "Fixed total screen and observer capacity is identified with the de Sitter horizon area, the capacity ledger with observer mass, and the shock coefficient with a physical scale, on an inhabited source-bound Einstein branch.",
+   "statement": "On the inhabited source-bound Einstein branch of the declared level-202 carrier, whose fixed total screen capacity and horizon area are supplied by the census, the pixel calibration and the horizon identification, the capacity ledger is identified with observer mass and the shock coefficient with a physical scale.",
    "type": "derivable",
    "role": "law",
    "status": "open",
@@ -1532,7 +1532,7 @@
   {
    "id": "PR-105",
    "name": "record capacity equals de Sitter horizon entropy",
-   "statement": "The correctable public-record capacity N selected on the refinement family equals, in nats, the entropy A/(4 l*^2) of one de Sitter causal horizon whose area observers measure on the same process.",
+   "statement": "The correctable public-record capacity of the declared level-202 screen equals, in nats, the quarter-area entropy A/(4 l*^2) of the same horizon. At fixed census this is the statement that the correctable public epsilon-capacity rate per carrier cell, under a frozen continuation menu, equals P/4 nats and that the whole-screen capacity is extensive, log M = (P/4) C + o(C).",
    "type": "derivable",
    "role": "law",
    "status": "open",
@@ -2095,17 +2095,7 @@
   {
    "id": "PR-139",
    "name": "dark-energy density inverse to record capacity",
-   "statement": "The dark-energy density is kappa/N(a) with one constant kappa (the de Sitter capacity relation Lambda l_P^2 = 3 pi/N with constant l_P), the record capacity N is fixed (or monotone) across the scored cosmological range, and the physical equation of state is the FRW continuity-defined effective fluid w = -1 - (1/3) dln rho/dln a.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-141",
-   "name": "source return map fixes the closure quantity",
-   "statement": "The native source realizes a return map on the closure quantity (record capacity N or pixel P) that the simulator side and the simulated side both read, with exactly one fixed point; the reserve weight on the six seam classes is invariant under every Z6 shift; and the admissible completions of the all-rung capacity contract are specified, including whether the reversible identity completion belongs to them.",
+   "statement": "The dark-energy density is kappa/N(a) with one constant kappa (the de Sitter capacity relation Lambda l_P^2 = 3 pi/N with constant l_P), and the physical equation of state is the FRW continuity-defined effective fluid w = -1 - (1/3) dln rho/dln a.",
    "type": "derivable",
    "role": "law",
    "status": "open",
@@ -2812,6 +2802,16 @@
    "statement": "The radiation-free benchmark sets the matter fraction at a=1 to the Planck 2018 base flat Lambda-CDM benchmark value 0.3153 and conserves pressureless matter thereafter.",
    "type": "calibration",
    "role": "designer",
+   "status": "open",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "id": "PR-207",
+   "name": "Calibrated level-202 screen is the observer's de Sitter horizon",
+   "statement": "The complete level-202 screen, with calibrated area P l*^2 per cell, is the causal horizon of the observer's four-dimensional de Sitter branch: its total area C P l*^2 equals 12 pi / Lambda as observers measure it on the same process, for example by static-shell lapse, ingoing null tangency or causal-diamond waist readbacks.",
+   "type": "derivable",
+   "role": "law",
    "status": "open",
    "evidence": [],
    "note": ""

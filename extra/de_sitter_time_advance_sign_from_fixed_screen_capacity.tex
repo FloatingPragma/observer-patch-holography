@@ -321,6 +321,22 @@ For transfers of \(2\%\), \(5\%\), and \(10\%\),
 \log(0.95)=-0.051293\ldots,\qquad
 \log(0.90)=-0.105361\ldots.
 \]
+The fraction \(f\) refers to the dimension count \(M_0=e^N\), so these
+transfers lower the entropy maximum by at most about a tenth of a nat out
+of \(N\). Under the de Sitter dictionary, an observer of mass \(m\) lowers the
+horizon entropy, to first order in \(m\), by
+\[
+ \frac{2\pi mc^2}{\hbar H_\Lambda}=\frac{mc^2}{k_BT_{\rm dS}}
+ \simeq2.99\times10^{69}\ \text{nats per kilogram}
+\]
+at the vacuum rate \(H_\Lambda=1.79110\times10^{-18}\,\mathrm s^{-1}\) of
+the carrier of Section~\ref{sec:eos}. This decrement is the fraction
+\(r_s/R\) of \(N\), with \(r_s=2Gm/c^2\) and \(R=c/H_\Lambda\), and it
+corresponds to \(1-f=\exp\bigl(-2\pi mc^2/(\hbar H_\Lambda)\bigr)\). The
+Schwarzschild--de Sitter family ends at the Nariai mass
+\(c^2/(3G\sqrt\Lambda)\simeq4.338\times10^{52}\,\mathrm{kg}\), where the
+black-hole and cosmological horizons each carry \(N/3\).
+
 The exact finite order and its analytic interpolation are the budget statements
 relevant to the shock sign. Proposition~\ref{prop:hessian} supplies compatible
 negative homogeneous curvature, while also showing why the transfer result
@@ -344,7 +360,12 @@ Theorem~\ref{thm:transfersign} supplies the corresponding conditional sign
 mechanism. Identifying the capacity coordinate \(c_{\mathrm{obs}}\) with the
 observer mass used in the gravitational shock calculation is an additional
 physical dictionary. The finite entropy theorem and transfer law establish
-none of these identifications.
+none of these identifications. On the observation-selected carrier of
+Section~\ref{sec:eos}, fixity of the total screen capacity is a property of
+the declared carrier, and the identification with horizon area is the pixel
+calibration together with the geometric identification of the screen with
+the observer's horizon. The identification of the capacity ledger with
+observer mass and of the shock coefficient with a physical scale are open.
 
 \section{Conditional icosahedral spectrum}
 \label{sec:spectrum}
@@ -473,6 +494,20 @@ Lemma~\ref{lem:linegraph} closes the port-versus-edge ambiguity once the
 nearest-neighbour Laplacian premise is accepted. It does not establish that
 premise.
 
+\paragraph{Refined screens.}
+Proposition~\ref{prop:spectrum} concerns one twelve-port cell. On the
+screens obtained by replacing each icosahedral face by four triangles at
+every refinement level \(L\), the ratio of the \(\mathbf5\) block to the
+rotation triplet converges to \(2.9909\) on both the port graph and the
+cell graph, with an error of order \(4^{-L}\). Under the same two
+assumptions the normalized \(\mathbf5\) shock eigenvalue is about \(3.982\),
+against the smooth \(\ell=2\) value \(4\), and the \(\ell=3\) band splits
+into a triplet near \(9.11\) and a quartet near \(10.69\) around the smooth
+value \(10\). The residual splitting comes from the twelve fivefold cone
+points, which every level keeps, so it persists at \(L=202\). The
+refinement-limit alternative is therefore the declared case, and its
+spectrum is not rotationally exact.
+
 \section{The repair generator has a different domain}
 
 Let \(X_r\) be the configuration space at fixed sector structure, with
@@ -557,6 +592,7 @@ horizon attachment. The conditional shock-spectrum identification must
 keep its metric and representation premises.
 
 \section{The fixed-capacity equation of state}
+\label{sec:eos}
 
 The capacity reading of the cosmological-constant term supplies a
 conditional branch test through the dark-energy equation of state, and its
@@ -597,8 +633,13 @@ retrospective DESI chain comparisons are given in the prediction ledger and
 cosmological analysis \cite{ophladder,ophcosmoledger,desidr2}. They are not
 direct measurements of capacity. The identity
 $N=3\pi/(\Lambda\ell_P^2)$ converts a cosmological posterior into a capacity
-posterior only after the de Sitter entropy dictionary is assumed; it does
-not select $N$.
+posterior only after the de Sitter entropy dictionary is assumed. The
+icosahedral carrier at refinement level \(202\), selected from distance and
+clock records, has \(C=20\cdot4^{202}\) cells. With the calibrated pixel
+\(P_\star=1.6309682414\), the area of one cell in units of \(\ell_P^2\), it
+supplies \(N_{202}=CP_\star/4\simeq3.369\times10^{122}\) nats. The
+corresponding vacuum amplitude lies \(4.284\) posterior standard deviations
+below the DESI DR2 BAO+CMB flat \(\Lambda\)CDM mean~\cite{desidr2}.
 
 The continuity relation defines \(w\) from a supplied density history and
 supplies no work measurement: consensus about identical fixed-volume records
@@ -608,30 +649,24 @@ spaced energy readings identify the response within a family with \(\alpha\ge0\)
 which excludes \(w=-1\) at positive energy, and an additive energy offset changes
 \(p/\rho\) while leaving pressure unchanged~\cite{ophobservers}.
 
-A second conditional diagnostic composes the capacity law with the local
-electroweak-closure tangent. It requires three extra physical premises: (B1)
-the closure capacity is the same physical \(N\); (B2) the finite closure
-relation is an epochwise physical law; and (B3) physical evolution selects the
-committed root branch and co-variation convention while the local clock reads
-the same homogeneous cosmological \(\alpha\) with the required time map. The
-mathematical derivative is interval-certified independently of those physical
-premises. An outward-rounded implicit-function calculation proves the selected
-declared root branch continuously differentiable for
-\(\lvert\Delta\ln\alpha\rvert\le10^{-5}\), with
+A second conditional diagnostic uses the grain relation of the declared
+carrier. With the integer level fixed, \(N_{202}=5P\,4^{202}\) can drift only
+through the calibrated pixel. The gauge-width relation
+\(P=\varphi+\sqrt\pi\,\alpha\), with \(\varphi=(1+\sqrt5)/2\), gives
 \[
- \frac{\mathrm d\ln N}{\mathrm d\ln\alpha}
- \in[-0.214173865,-0.206176031],\qquad
- \frac{\mathrm d\ln\alpha}{\mathrm d\ln N}
- \in[-4.850224325,-4.669103775].
+ \frac{\mathrm d\ln N}{\mathrm d\ln\alpha}=\frac{P-\varphi}{P}=+0.00793,
+ \qquad
+ w+1=0.00264\,\frac{\mathrm d\ln\alpha}{\mathrm d\ln a}.
 \]
-The reciprocal is formed only after zero is excluded. Using the conservative
-slope bound and \(H_0=67.4\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\), all three
-physical premises together let the optical-clock drift limit imply
-\(\lvert1+w_0\rvert\le6.94\times10^{-10}\)~\cite{filzinger2023}. The static
-closure solver does not select the physical cosmic branch, and its certified
-local domain cannot be extrapolated over the order-one changes suggested by
-some CPL histories. The diagnostic restricts but does not empty the monotone
-branch.
+The optical-clock rate
+\(\dot\alpha/\alpha=(1.0\pm1.1)\times10^{-18}\) per year~\cite{lange2021},
+with the level-202 Hubble time \(1/H_0=14.64\) Gyr, gives
+\(w_0+1=(3.9\pm4.3)\times10^{-11}\). A departure \(w_0\approx-0.75\) of the
+size suggested by some CPL fits would need
+\(\dot\alpha/\alpha\approx6.5\times10^{-9}\) per year. The estimate is first
+order and assumes that the grain relation holds epoch by epoch with the
+measured \(\alpha\). The archived electroweak-bridge capacity route has the
+comparison tangent \([-0.2142,-0.2062]\).
 
 \section{Claim boundary}
 
@@ -656,8 +691,8 @@ exact regular line-graph theorem \\
 Icosahedral shock spectrum &
 conditional on exact discrete gauge transport and the scaled
 nearest-neighbour Laplacian identification \\
-Shock coefficient and physical screen attachment &
-not derived \\
+Shock coefficient and capacity-to-mass dictionary &
+not derived; the declared carrier fixes the screen size \\
 Static-patch trace representation &
 excluded from the claim; the cited trace obstruction stands \\
 \bottomrule
@@ -684,7 +719,8 @@ dimension-changing generator is not excluded. The graph-spectrum statement
 concerns the scaled nearest-neighbour icosahedral port Laplacian and its line
 graph under exact gauge transport. Weighted, longer-range, refinement-limit,
 and other source-derived kinetic operators are possible and require their
-own spectra. Rotational covariance of a refinement limit is a premise.
+own spectra. On the declared refinement the fivefold cone points break
+rotational covariance at the level computed in Section~\ref{sec:spectrum}.
 
 These boundaries delimit one trace interpretation, one fixed-sector
 generator, and one conditional finite kinetic operator. The exact finite
@@ -737,12 +773,13 @@ FloatingPragma,
 \emph{Cosmology postdiction ledger}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2074/code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md}
 
-\bibitem{filzinger2023}
-M.~Filzinger et al.,
-\emph{Improved Limits on the Coupling of Ultralight Bosonic Dark Matter to
-Photons from Optical Atomic Clock Comparisons},
-Phys. Rev. Lett. \textbf{130}, 253001 (2023).
-\url{https://doi.org/10.1103/PhysRevLett.130.253001}
+\bibitem{lange2021}
+R.~Lange, N.~Huntemann, J.~M.~Rahm, C.~Sanner, H.~Shao, B.~Lipphardt,
+Chr.~Tamm, S.~Weyers, and E.~Peik,
+\emph{Improved Limits for Violations of Local Position Invariance from Atomic
+Clock Comparisons},
+Phys. Rev. Lett. \textbf{126}, 011102 (2021).
+\url{https://doi.org/10.1103/PhysRevLett.126.011102}
 
 \end{thebibliography}
 

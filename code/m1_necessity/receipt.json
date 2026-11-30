@@ -1033,7 +1033,7 @@
           "gated_initial_spectrum_amplitude_and_tilt_inputs"
         ],
         "disposition": "existing_contract_retained_without_automatic_transfer",
-        "original_claim_sha256": "8493d556e018ef623b680d5a40527dfd07433f816f5274230b5781af4b78ad5d"
+        "original_claim_sha256": "4728d4e3594b8ca765dbbfeb9c92d0880701eadec48f315f94c9ae1e836329e2"
       },
       "OPH-COSMO-FLRW-RECORD-DENSITY": {
         "assumptions": [
@@ -1050,7 +1050,7 @@
           "public_measurement_transcription_provenance"
         ],
         "disposition": "existing_contract_retained_without_automatic_transfer",
-        "original_claim_sha256": "07b444e59c5fcd3e83be371f08c135529b1c02d622b938a9ab1d110a9a738040"
+        "original_claim_sha256": "d6ce88b4d8831e15be3c1d7e62106147bb384b05485ed83b5a6c065f3bf3521e"
       },
       "OPH-COSMO-SCREEN-SPECTRUM": {
         "assumptions": [
@@ -1086,7 +1086,7 @@
           "continuity_defined_effective_fluid_reading"
         ],
         "disposition": "existing_contract_retained_without_automatic_transfer",
-        "original_claim_sha256": "8d8a8e478c201a4fd476f2ff3a017ce13433574b8b1e33718b238d6e72c5091d"
+        "original_claim_sha256": "be3241a6a32543bab0d92beaee32f14adaa53f14ca2bd125a35d04421dc2ef35"
       },
       "OPH-DM-COLLAR-PREMISE-DERIVATION": {
         "assumptions": [
@@ -1430,7 +1430,7 @@
           "continuum_diamond_kernel_identity"
         ],
         "disposition": "existing_contract_retained_without_automatic_transfer",
-        "original_claim_sha256": "7611d0d76e25f958226c9bd08115460adfb626612c4a0123911b11812f6903a5"
+        "original_claim_sha256": "ff4884fc1bb1813280f36b0790ba42d14793c8618f3b030bc25607f2ed8f49d2"
       },
       "OPH-GR-D5A-ABSOLUTE-EINSTEIN": {
         "assumptions": [
@@ -1461,7 +1461,7 @@
           "declared_pixel_map"
         ],
         "disposition": "existing_contract_retained_without_automatic_transfer",
-        "original_claim_sha256": "85b70160733478a5f4b638465d922647b70e508f57cf10a5ba169b604771dc7f"
+        "original_claim_sha256": "512b9309cc30421df24b68b3a1ae90716b69042e556fd8c93c8e829c835d2d8e"
       },
       "OPH-GR-DS-DISCRETE-SHOCK-SPECTRUM": {
         "assumptions": [
@@ -1987,7 +1987,7 @@
       },
       {
         "from": "OPH-DE-FIXED-CAPACITY-WLAW",
-        "role": "Supplies the capacity closure Lambda l_star^2 = 3 pi / N_star used in the Einstein-branch input with N_star read from measured Lambda; no dark-energy verdict is inherited.",
+        "role": "Supplies the capacity relation Lambda l_star^2 = 3 pi / N_star used in the Einstein-branch input with N_star from the level-202 census and the calibrated pixel; no dark-energy verdict is inherited.",
         "to": "OPH-COSMO-BOLTZMANN-TRANSPORT-REDUCTION"
       },
       {

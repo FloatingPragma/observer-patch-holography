@@ -11,6 +11,11 @@ level-202 sphere. Each cut includes one extra gateway ring per sweep to cover
 all influences on the reported core under the registered schedule.
 [Experiment and record format](../../model/experiments/mamenas_visser_formation/LSS202.md)
 
+The [cut audit](../../model/experiments/mamenas_visser_formation/lss202_geometry/AUDIT.md)
+verifies the recorded geometry and the boundary argument. It also gives an
+exact symmetry outside the archive where equally scoring gateway ports yield
+different material-clock readings.
+
 ## 1,000-sweep archive
 
 ### Simulation card
@@ -223,6 +228,17 @@ per-file mirror. `mirror-verification.json` records this check. The original
 34.6 GB compressed bundle and its SHA-256 sidecar are in
 `s3://oph-model-sim-universe-20261123/mamenas-visser/formation/`.
 
+## Interval Echo strict repair on level 202
+
+On the same certified radius-2,582 carrier, the strict Interval Echo service
+records 44,826,134 writes in or incident to 10,003,960 reported owners. The
+last write occurs at round 81, and the terminal scan finds zero ready seams.
+The archived records recover every cut through round 1,000. The authorized
+S3 range reader reproduces all 1,001 center cuts and the two shared center
+gateway repairs. [Exact reduction and query](../../model/experiments/interval_echo_consensus/lss202/README.md) ·
+[Run receipt](../../model/experiments/interval_echo_consensus/lss202/results.json) ·
+[Atlas access card](https://floatingpragma.ai/experiments/lss202-data.html#interval-echo-1000)
+
 ## Interval Echo strict repair on level 13
 
 | Field | Run specification |
@@ -385,3 +401,34 @@ aws --region us-east-1 s3 cp "s3://cadence-advantage-20260928-09c6e2/local-archi
 printf '%s  %s\n' 273af296ca9882a5ed4f65965db31aae0dd2fdd26585caae429291b679b9a9bc "$FILE" | sha256sum --check
 tar --zstd -xf "$FILE"
 ```
+
+## Analyses using the archive
+
+The full sector census finds isolated single-mark sources and reconstructs
+closed inter-owner routes on the certified carrier. The charged continuation
+uses independently calibrated clocks and a joint work read. The photon
+search uses selected archived loops with a supplied moving reference. Its
+small deposited fragments support local replay. [Sector census and route
+audit](../../model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/sector_scan/README.md) ·
+[Charged continuation](../../model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/README.md) ·
+[Retained phase on archived routes](../../model/candidate_laws/mamenas_visser/openwave/row_29/moving_reference/README.md)
+
+## What a collision record would require
+
+The formation pass keeps initial sector labels fixed. It compares overlapping
+stocks and records both stations’ polarization clicks after each booked
+sweep. Those histories can nominate active contact windows and junctions.
+An effective collision record needs two independently identified arrivals,
+an interaction, and correlated outgoing readings joined by the observers on
+their calibrated local clocks. The sweep index orders bookings on the
+simulator. Connecting it to either observer's advancing clock requires a
+clock calibration. [Formation kernel](../../model/experiments/mamenas_visser_formation/lss202_cpu/kernel.cpp)
+
+A prepared collider can use a certified junction with two retained incoming
+routes. Each arm verifies the incident charge and direction before the
+common contact. Downstream stations compare outgoing charge, energy and
+momentum and the controller's work on that event. Single-arm, delayed-arrival
+and ordinary-exchange controls distinguish scattering from coincidences and
+detector effects. The declared Mamenas–Visser particle–hole experiment gives
+a positive control for opposite-defect removal and same-product energy
+export. [Matched exterior read](../../model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md)

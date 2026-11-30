@@ -1,0 +1,95 @@
+{
+  "scope": "Fresh checks supporting the triage and proposed metadata correction; no new G6 or filing clearance.",
+  "checks": [
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/submission_readiness/new_material/check_center.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.24990129101206549,
+      "stdout": "{\n  \"scope\": \"Fresh bounded check of downloaded center files; not a full 370GB replay or independent source implementation.\",\n  \"archived_sha256_matches\": [\n    \"center.records.json\",\n    \"center.clock.json\"\n  ],\n  \"center_sweeps\": 1000,\n  \"all_record_bit_ranges_and_coincidence_sets_valid\": true,\n  \"first_48_sweeps_equal_local_wide_reference\": true,\n  \"port0_replayed_detector_bits\": 2000,\n  \"port0_detector_mismatches\": 0,\n  \"port0_reference_visits\": 3599.9390106598676,\n  \"port0_count_distribution\": [\n    557,\n    623,\n    868,\n    1066,\n    1886\n  ],\n  \"dependencies\": [\n    \"numpy\",\n    \"current candidate.py (unchanged from OW08 source90ac)\",\n    \"formation dynamic_slice.rotation and wide_draws\"\n  ],\n  \"reading_scope\": \"theorem-decoded native internal reference visits, not an independent new spin-analyzer acquisition, continuous-time full-M3 calibration, or same-product energy export\",\n  \"source_digests\": {\n    \"/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/candidate.py\": \"1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9\",\n    \"model/experiments/mamenas_visser_formation/dynamic_slice.py\": \"e7a73fd32518861241dfde5abd5129ed6163247733c389ee4a2f8c6b1e4d2212\",\n    \"model/candidate_laws/mamenas_visser/openwave/row_11/long_slice/wide_trajectory.npz\": \"19a1ac5c7a914243a9b74bc2aba32f3e28ba248132e4acc65bebc87d9032ccd7\"\n  },\n  \"downloaded_digests\": {\n    \"complete.json\": \"46fa044135da29e5b6a49315618e48b225de1edc2d24f52a66af2f8894fc2a34\",\n    \"center.records.json\": \"6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a\",\n    \"center.clock.json\": \"bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e\",\n    \"archive.sha256\": \"08c3fdeebb1fd0d210523aea53cc87ceb1c73627dc7261ecf4ab6119759d1c75\",\n    \"mv-catalog.json\": \"2a9d80c4da3e37c145ffe7084f2763ba8ff6d4bc641988cb711ba6bb56114e2b\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "model/candidate_laws/mamenas_visser/openwave/stock_transport",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure"
+      ],
+      "exit_code": 0,
+      "seconds": 2.466636416007532,
+      "stdout": "....                                                                     [100%]\n4 passed in 0.95s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-I",
+        "-B",
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/openwave/2026-11-30-row-08-under-preparation/verify_package.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.14923275000182912,
+      "stdout": "{\n  \"payload_files\": 150,\n  \"scientific_files\": 85,\n  \"upstream_files\": 8,\n  \"requested_rows\": [\n    \"OW-08\"\n  ],\n  \"filing_status\": \"HOLD: public immutable source, task/timing disposition, hosted simulator verification and final exact-version release audit.\",\n  \"submittable\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/headline.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.04181575000984594,
+      "stdout": "Native writer, work receiver and all held separations pass the count read.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-m",
+        "model",
+        "evaluate",
+        "--check"
+      ],
+      "exit_code": 1,
+      "seconds": 1.4924654999922495,
+      "stdout": "stale evaluation files: model/candidate_laws/mamenas_visser/EVALUATION.json, model/evaluation/EVIDENCE.md; run python -m model evaluate --write\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "tools/check_docs_policy.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.04630704197916202,
+      "stdout": "docs policy OK: 29 files, 0 known violation(s) exempted\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "tools/check_private_links.py"
+      ],
+      "exit_code": 0,
+      "seconds": 3.7066485000250395,
+      "stdout": "private links: 0 file(s)\n",
+      "stderr": ""
+    }
+  ],
+  "sealed_manifest_unchanged": "b1b832d7ff603f5abeaff8a267f31463700bbd2ca563bc34870d58b63a502a35",
+  "scorecard_fix_receipt": "SCORECARD_FIX.json",
+  "reviewer_independence": "Integrator checks reuse the named author modules; no new independent scientific implementation is claimed.",
+  "full_370GB_replay_performed": false,
+  "additional_confirmatory_run_performed": false,
+  "external_mutations": []
+}

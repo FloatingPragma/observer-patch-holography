@@ -1,0 +1,387 @@
+{
+  "law": "Mamenas–Visser",
+  "scope": "initial sector records and certified topology, with no flight or product read",
+  "cut": {
+    "level": 202,
+    "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "radius": 2582,
+    "sweeps": 1000,
+    "core_owners": 10003960,
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097"
+  },
+  "verified_record_digests": {
+    "words": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+    "owner_bytes": "23bd75721888712d3c78ce87c9fc1aab9375827058a33fac4957a22b0e947dfd"
+  },
+  "selection": "Remove the donor cell from the clear graph when testing receiver separation.",
+  "singleton_donors": 29380,
+  "singletons_with_fewer_than_two_clear_outlets": 16550,
+  "counts": {
+    "multiple_accessible_clear_gateways": 12830,
+    "distinct_remote_clear_components": 12803,
+    "two_distinct_components_with_remote_gateway": 2456,
+    "disjoint_components_with_at_least_one_interowner_cycle": 9,
+    "two_distinct_components_with_interowner_cycle": 0
+  },
+  "receiver_patterns": [
+    {
+      "disjoint_components": 1,
+      "components_with_further_gateway": 1,
+      "components_with_interowner_cycle": 0,
+      "donors": 27
+    },
+    {
+      "disjoint_components": 2,
+      "components_with_further_gateway": 0,
+      "components_with_interowner_cycle": 0,
+      "donors": 3630
+    },
+    {
+      "disjoint_components": 2,
+      "components_with_further_gateway": 1,
+      "components_with_interowner_cycle": 0,
+      "donors": 4908
+    },
+    {
+      "disjoint_components": 2,
+      "components_with_further_gateway": 1,
+      "components_with_interowner_cycle": 1,
+      "donors": 3
+    },
+    {
+      "disjoint_components": 2,
+      "components_with_further_gateway": 2,
+      "components_with_interowner_cycle": 0,
+      "donors": 1586
+    },
+    {
+      "disjoint_components": 2,
+      "components_with_further_gateway": 2,
+      "components_with_interowner_cycle": 1,
+      "donors": 2
+    },
+    {
+      "disjoint_components": 3,
+      "components_with_further_gateway": 0,
+      "components_with_interowner_cycle": 0,
+      "donors": 576
+    },
+    {
+      "disjoint_components": 3,
+      "components_with_further_gateway": 1,
+      "components_with_interowner_cycle": 0,
+      "donors": 1228
+    },
+    {
+      "disjoint_components": 3,
+      "components_with_further_gateway": 1,
+      "components_with_interowner_cycle": 1,
+      "donors": 2
+    },
+    {
+      "disjoint_components": 3,
+      "components_with_further_gateway": 2,
+      "components_with_interowner_cycle": 0,
+      "donors": 696
+    },
+    {
+      "disjoint_components": 3,
+      "components_with_further_gateway": 2,
+      "components_with_interowner_cycle": 1,
+      "donors": 1
+    },
+    {
+      "disjoint_components": 3,
+      "components_with_further_gateway": 3,
+      "components_with_interowner_cycle": 0,
+      "donors": 170
+    },
+    {
+      "disjoint_components": 3,
+      "components_with_further_gateway": 3,
+      "components_with_interowner_cycle": 1,
+      "donors": 1
+    }
+  ],
+  "cycle_witnesses": [
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357521013400",
+      "donor_core_row_zero_based": 2958344,
+      "marked_port": 1,
+      "sector_word": 2,
+      "clear_outlets": 3,
+      "receivers": [
+        {
+          "donor_outlet_port": 0,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357521014116",
+          "receiver_core_row_zero_based": 2959060,
+          "receiver_port": 3,
+          "remote_owners": 11,
+          "remote_clear_gateways": 11,
+          "interowner_cycle_rank": 1
+        },
+        {
+          "donor_outlet_port": 2,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357521013403",
+          "receiver_core_row_zero_based": 2958347,
+          "receiver_port": 1,
+          "remote_owners": 1,
+          "remote_clear_gateways": 0,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 8,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357521013424",
+          "receiver_core_row_zero_based": 2958368,
+          "receiver_port": 10,
+          "remote_owners": 1,
+          "remote_clear_gateways": 0,
+          "interowner_cycle_rank": 0
+        }
+      ]
+    },
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522965127",
+      "donor_core_row_zero_based": 3714977,
+      "marked_port": 5,
+      "sector_word": 32,
+      "clear_outlets": 3,
+      "receivers": [
+        {
+          "donor_outlet_port": 1,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522965125",
+          "receiver_core_row_zero_based": 3714975,
+          "receiver_port": 2,
+          "remote_owners": 1,
+          "remote_clear_gateways": 0,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 10,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522965126",
+          "receiver_core_row_zero_based": 3714976,
+          "receiver_port": 8,
+          "remote_owners": 2,
+          "remote_clear_gateways": 1,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 3,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522965124",
+          "receiver_core_row_zero_based": 3714974,
+          "receiver_port": 0,
+          "remote_owners": 9,
+          "remote_clear_gateways": 9,
+          "interowner_cycle_rank": 1
+        }
+      ]
+    },
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357523919761",
+      "donor_core_row_zero_based": 4336735,
+      "marked_port": 0,
+      "sector_word": 1,
+      "clear_outlets": 2,
+      "receivers": [
+        {
+          "donor_outlet_port": 10,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357523919772",
+          "receiver_core_row_zero_based": 4336746,
+          "receiver_port": 8,
+          "remote_owners": 7,
+          "remote_clear_gateways": 7,
+          "interowner_cycle_rank": 1
+        },
+        {
+          "donor_outlet_port": 1,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357523919842",
+          "receiver_core_row_zero_based": 4336816,
+          "receiver_port": 2,
+          "remote_owners": 1,
+          "remote_clear_gateways": 0,
+          "interowner_cycle_rank": 0
+        }
+      ]
+    },
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546067970",
+      "donor_core_row_zero_based": 5474022,
+      "marked_port": 2,
+      "sector_word": 4,
+      "clear_outlets": 2,
+      "receivers": [
+        {
+          "donor_outlet_port": 3,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546074113",
+          "receiver_core_row_zero_based": 5480165,
+          "receiver_port": 0,
+          "remote_owners": 10,
+          "remote_clear_gateways": 10,
+          "interowner_cycle_rank": 1
+        },
+        {
+          "donor_outlet_port": 1,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546067971",
+          "receiver_core_row_zero_based": 5474023,
+          "receiver_port": 2,
+          "remote_owners": 1,
+          "remote_clear_gateways": 0,
+          "interowner_cycle_rank": 0
+        }
+      ]
+    },
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546439132",
+      "donor_core_row_zero_based": 5840560,
+      "marked_port": 10,
+      "sector_word": 1024,
+      "clear_outlets": 2,
+      "receivers": [
+        {
+          "donor_outlet_port": 2,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546439126",
+          "receiver_core_row_zero_based": 5840554,
+          "receiver_port": 1,
+          "remote_owners": 1,
+          "remote_clear_gateways": 0,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 8,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546439135",
+          "receiver_core_row_zero_based": 5840563,
+          "receiver_port": 10,
+          "remote_owners": 9,
+          "remote_clear_gateways": 9,
+          "interowner_cycle_rank": 1
+        }
+      ]
+    },
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546897315",
+      "donor_core_row_zero_based": 6298743,
+      "marked_port": 10,
+      "sector_word": 1024,
+      "clear_outlets": 3,
+      "receivers": [
+        {
+          "donor_outlet_port": 2,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546897313",
+          "receiver_core_row_zero_based": 6298741,
+          "receiver_port": 1,
+          "remote_owners": 2,
+          "remote_clear_gateways": 1,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 8,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546897314",
+          "receiver_core_row_zero_based": 6298742,
+          "receiver_port": 10,
+          "remote_owners": 3,
+          "remote_clear_gateways": 2,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 0,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546897312",
+          "receiver_core_row_zero_based": 6298740,
+          "receiver_port": 3,
+          "remote_owners": 8,
+          "remote_clear_gateways": 8,
+          "interowner_cycle_rank": 1
+        }
+      ]
+    },
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357549051520",
+      "donor_core_row_zero_based": 8368267,
+      "marked_port": 11,
+      "sector_word": 2048,
+      "clear_outlets": 3,
+      "receivers": [
+        {
+          "donor_outlet_port": 2,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357549050176",
+          "receiver_core_row_zero_based": 8366923,
+          "receiver_port": 1,
+          "remote_owners": 1,
+          "remote_clear_gateways": 0,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 8,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357549051523",
+          "receiver_core_row_zero_based": 8368270,
+          "receiver_port": 10,
+          "remote_owners": 7,
+          "remote_clear_gateways": 7,
+          "interowner_cycle_rank": 1
+        },
+        {
+          "donor_outlet_port": 0,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357549051712",
+          "receiver_core_row_zero_based": 8368459,
+          "receiver_port": 3,
+          "remote_owners": 1,
+          "remote_clear_gateways": 0,
+          "interowner_cycle_rank": 0
+        }
+      ]
+    },
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357561605664",
+      "donor_core_row_zero_based": 9890530,
+      "marked_port": 2,
+      "sector_word": 4,
+      "clear_outlets": 2,
+      "receivers": [
+        {
+          "donor_outlet_port": 10,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357561604368",
+          "receiver_core_row_zero_based": 9889234,
+          "receiver_port": 8,
+          "remote_owners": 5,
+          "remote_clear_gateways": 4,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 3,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357561605667",
+          "receiver_core_row_zero_based": 9890533,
+          "receiver_port": 0,
+          "remote_owners": 11,
+          "remote_clear_gateways": 11,
+          "interowner_cycle_rank": 1
+        }
+      ]
+    },
+    {
+      "donor_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357561614661",
+      "donor_core_row_zero_based": 9899527,
+      "marked_port": 3,
+      "sector_word": 8,
+      "clear_outlets": 2,
+      "receivers": [
+        {
+          "donor_outlet_port": 10,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357561614669",
+          "receiver_core_row_zero_based": 9899535,
+          "receiver_port": 8,
+          "remote_owners": 3,
+          "remote_clear_gateways": 2,
+          "interowner_cycle_rank": 0
+        },
+        {
+          "donor_outlet_port": 1,
+          "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357561614706",
+          "receiver_core_row_zero_based": 9899572,
+          "receiver_port": 2,
+          "remote_owners": 8,
+          "remote_clear_gateways": 8,
+          "interowner_cycle_rank": 1
+        }
+      ]
+    }
+  ]
+}

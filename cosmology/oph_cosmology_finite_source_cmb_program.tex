@@ -171,6 +171,10 @@ For a nonzero nonnegative radial covariance, this identity forces
 A_\zeta=\frac{A_q}{\pi^{3/2}Z_q^2(k_\star R_\star)^\theta}
 \frac{\Gamma(3/2+\theta/2)}{\Gamma(1+\theta/2)}.
 \end{equation}
+Refinement supplies the dilations only in steps \(s\in(\ln2)\mathbb Z\).
+Unless the identity is shown for continuous \(s\), the spectrum is fixed
+only up to a factor periodic in \(\ln k\) with period \(\ln2\), and Planck
+searches for log-periodic primordial features can test that modulation.
 The tomography branch obtains uniqueness from complete radial cross-covariances.
 A finite prior selects a conditional radial continuation. Every finite branch
 publishes its singular spectrum, null basis, finite-window error, positivity
@@ -642,6 +646,10 @@ off-diagonal covariance and no contact terms. Removing the dipole retains
 \(c+ds^2\) freedom. A finite family of separate screen marginals does
 not supply the common bulk or unbounded coverage: positive perturbations
 supported beyond the largest measured chord preserve all those marginals.
+With \(\Lambda>0\) an observer never receives signals from beyond the
+future visibility limit, about 19.4 Gpc comoving, so records cannot
+supply unbounded radii. The bounded version leaves the covariance at
+separations beyond twice the largest radius undetermined.
 The detailed radial theorem and its explicit positive-baseline control
 therefore strengthen the conditional inverse statement without identifying
 a load record as curvature. A bulk reading of the screen needs a radial
@@ -922,10 +930,15 @@ The conditional whole-screen value $\Lambda\ell_{\rm P}^2=2.7973\times
 expanding de Sitter chart, equality of the outward and inward conformal
 flight distances gives $2e^{-Ht_{\rm reflect}}=e^{-Ht_{\rm send}}+
 e^{-Ht_{\rm return}}$. The instantaneous redshift at reflection is then
-$z=(e^{2HD/c}-1)/2$. With one Planck time per tick the screen assignment
-gives $Ht_{\rm P}=9.6562\times10^{-62}$. A four-tick pulse cannot
+$z=(e^{2HD/c}-1)/2$. With one Planck time per tick, a trial clock, the
+screen assignment gives $Ht_{\rm P}=9.6562\times10^{-62}$. The
+cell-energy convention assigns one link of length $\sqrt{P_\star}\,\ell_{\rm P}$
+to each tick of $\sqrt{P_\star}\,t_{\rm P}$ and gives
+$H\tau_{\rm tick}=\sqrt{\pi/5}\,2^{-202}\approx1.2332\times10^{-61}$,
+independent of $P_\star$ and $\ell_{\rm P}$, with a doubling interval of
+$5.6207\times10^{60}$ ticks. On either clock a four-tick pulse cannot
 resolve the corresponding shift at ten light-ticks. Over the vacuum
-doubling interval of $7.1782\times10^{60}$ ticks the predicted range
+doubling interval of $7.1782\times10^{60}$ trial ticks the predicted range
 there grows from ten light-ticks to twenty to the displayed precision.
 The receiver instead records a twenty-tick round trip at both epochs.
 All 95 late ranges are constant. The last closure in the timing
@@ -985,8 +998,10 @@ with the change in its gravitational mass $\Delta M$. In radar units,
 $w=\Delta E\,\tau/\hbar$ and $g=G\Delta M/(c^3\tau)$. Provided
 $\Delta E=\Delta M c^2$ and the radar signal realizes the effective light
 cone, $g/w=(t_{\rm P}/\tau)^2$. The reference dimer returns after two
-flips, giving $w=\pi$ for one flip per tick. A one-Planck-time tick
-therefore predicts $g=\pi$ for the same pair of preparations. An
+flips, giving $w=\pi$ for one flip per tick. A one-Planck-time trial tick
+therefore predicts $g=\pi$ for the same pair of preparations. The
+cell-energy tick $\tau=\sqrt{P_\star}\,t_{\rm P}$ gives
+$g=\pi/P_\star\approx1.9262$. An
 independent gravitational measurement of this gap would test the prediction.
 
 \subsection{Does a degree-six screen contrast reach a detector?}

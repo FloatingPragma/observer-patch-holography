@@ -179,6 +179,7 @@ Standard Model multiplet.
 ## Evidence, Data And Writing Policies
 
 - [OPH simulation archives](research/LSS202_DATA.md) gives simulation cards, observer record formats, and retrieval commands for the Mamenas–Visser, Interval Echo and historical datasets.
+- [Interval Echo dressed-charge recoil](../model/candidate_laws/interval_echo/openwave/row_11_spectrum/broad_recoil/README.md#retrieve-and-inspect-the-records) gives the protocol, private S3 records and replay for the prepared-guide sweep.
 - [Hadron Data Policy](policies/HADRON.md) defines provenance and promotion rules for the hadronic pipeline.
 - [Writing Style Guide](policies/STYLE_GUIDE.md) defines the project’s reader-facing prose conventions.
 - [OpenWave Submission Guidelines](OPENWAVE_SUBMISSION_GUIDELINES.md) bind research,

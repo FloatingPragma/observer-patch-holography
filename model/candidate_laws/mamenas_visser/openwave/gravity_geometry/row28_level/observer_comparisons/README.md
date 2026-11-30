@@ -1,5 +1,9 @@
 # Do the clocks used to infer the cosmological constant agree?
 
+The [center clock comparison](NATIVE_CLOCK.md) uses one CMB acoustic anchor,
+scores held DESI distances, and records which native clock and expansion
+premises are needed to transfer the physical scale.
+
 **Level 202 can fit the galaxy and microwave measurements if the relation between two observable clocks changes by about 1% at spectral redshift one.** This percentage comes from fitting the sky. Mamenas–Visser now predicts the two-clock signal for specified native emitters. A smaller spectral booking rate at emission can reproduce the required sign and magnitude on some routes; deriving the observed source population and agreement between astronomical lines remains open. When the exponent is free, including the supernova clock measurement puts the level **1.45–1.82 posterior standard deviations below** the inferred mean, depending on the treatment of supernova population drift. Using ordinary redshift gives the originally reported **4.28**. Both results assume a flat, constant-vacuum background. [Numerical comparison](cmb-reweight.json) · [Observer comparison figure](observer-comparison.svg)
 
 ## Which observations produce the discrepancy?

@@ -1,0 +1,367 @@
+{
+  "schema": "oph.mv.submission_new_material_triage.v1",
+  "date": "2026-11-30",
+  "reviewer": "Codex /root (integrator; no independent G6 clearance claimed)",
+  "rer_head": "2e7c327a5010d59e459f403bac60438c32e874d4",
+  "scope": "Screen all31Mamenas-Visser row assessments and inspect key new studies for existing filing blockers. Law-specific review; no cross-law award transfer.",
+  "inputs_sha256": {
+    "docs/research/LSS202_DATA.md": "6405f0a604e6593e9661e8def3c69057ceb6d247d0c0d8ce5fea360a5d1a6ca9",
+    "../experiment-atlas/lss202-data.html": "73300d625e1ffec9179aeac44bd1d993a3391ca43e569713c445104b23b6f538",
+    "model/candidate_laws/mamenas_visser/openwave/assessments.json": "e64ef98b4bfc08c3754f10ff9036ff0c665ab9ec5abf357950e08d31eca46f53",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/README.md": "ec007804b58a1e095fe609ef074760fbb685722448b6431b207666105be7e7d3",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+    "model/candidate_laws/mamenas_visser/openwave/stock_transport/README.md": "edbf76bce2acf1366c663c91216187e80fddff0b8dffeb6f3759393b82800993",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/README.md": "f2997883d7e9d44ab1b5b2c2e6c31cce4fe289bfb9082a5f2d5b7ed638534a26",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/mobile_witness/README.md": "57a1570dd6c2a24d955836c1fbb4fb4d7e259a035790ba1c718c2733c3d61420",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/README.md": "5fd9382524174b97b42900ee66251e013c09972aad1a118a6b8c2e5b16f55ec1",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/particle_hostile_audit/REVIEW.md": "0acd6e59dd6152cf09703e0078f127792479eb30a98f2628065f6f16ad67cca1",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/README.md": "2cfc968dcfba2769d830c982b4405ab1829e577603aa8f5692bd83864fd887af",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/README.md": "cd93909837d04e8e56c8ada3e7c607d18dda0312ce9bc1c37dbf44e88a84530e",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/CHOICES.md": "a54e31f6c452f9c5e850a7182f15fa96d271af6c23c0c79df9f77c13c3bf10b4",
+    "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/sector_scan/README.md": "3a9e25c206b6f96cd27d6331c7bd041e05abdddacf6ea5d630273f188d82a5bb",
+    "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/README.md": "a52df14300a271cec289356e6b355ec29e73098b6ddba466c21c3db5bb516f52",
+    "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/same_arrival_recoil/README.md": "345649623d760391e03405d02d18dfbc70b5cd3c2ae06a9ed4f21b9a8ece6798",
+    "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/same_arrival_recoil/ENERGY.md": "9f54b3334ed720d61f3ca4005e4fd262cbe1deddfb024a4297a41233f81fd0fc",
+    "model/candidate_laws/mamenas_visser/openwave/row_29/moving_reference/README.md": "f31aa8d74920837c165abcd1a3c892a829b7843f47a96a98c04509c4701ce087",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/THEOREM_REVIEW.md": "bda4f9e8a2436021c3014a49164eeb9fb9029dc0d8a6437696af5f1fea7bb37a",
+    "model/experiments/mamenas_visser_formation/LSS202.md": "d4dcd94e5a6a664be4e7b079a6fa0133623cb771010f1af2c70c46b49daf1340",
+    "model/experiments/mamenas_visser_formation/lss202_geometry/AUDIT.md": "1e745ff5f116256ae401a39905361e49bfdf8ad0f9cd07d53207d47598cbf2a7",
+    "model/experiments/mamenas_visser_formation/lss202_cpu/kernel.cpp": "bd8e5c581299a7b4c4c1661b6a887575ea738e11dbb41444727966dd82828e2e",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/released_energy_receiver/README.md": "7fb33803f6465ffeb4ae2a8fed4a9a2ab59b5b6ad559ca88e8e6fc95a2da2ff2",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/independent_rod/README.md": "d8ebf985d04d8e7434bce07d77467041f279b85d3e494da493eee1e19237da55"
+  },
+  "ow08_sealed_manifest_sha256": "b1b832d7ff603f5abeaff8a267f31463700bbd2ca563bc34870d58b63a502a35",
+  "ow08_scientific_source": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "current_source_closure_changed_paths": [
+    "AGENTS.md",
+    "model/candidate_laws/mamenas_visser/SPEC.md",
+    "model/candidate_laws/mamenas_visser/openwave/AGENTS.md",
+    "model/experiments/interval_echo_consensus/modular_standard.py"
+  ],
+  "public_retrieval": "public-check.json",
+  "bounded_archive_check": "center-check.json",
+  "row_screen": {
+    "OW-01": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Face-order transport and a scalar-flux test on a measured one-mark sphere donor",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_01/gauge_flux/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "On one sphere donor carrying a calibrated material unit, observers distinguish the order of two closed routes on all ten face pairs. A separately monitored scalar flux leaves every sharply resolved marked history invariant. Removing intermediate sector measurements restores charge-dependent interference. A static split into half-units of the calibrated material is excluded. Its primitive electromagnetic coupling remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-02": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Opposite-winding recoil and two-store energy measurements on 18 freely formed singletons",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_02/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "On 18 freely formed one-mark donors the observers exchanged cyclic momentum. The common phase on opposite windings is below 0.03582 radians after one ring offer on the matched analyzer. Two cold stores and the departing mark's residual account for one mean internal energy rung. An arbitrary energy per mark leaves the complete removal record invariant. The daughter-selected guide gives 37.92 MeV/c\u00b2 on a reoriented chart if the Z-like reference sets the scale and both chart units have equal duration. The isolated electron rest energy remains open. Independent readers calibrated both cyclic impulse signs and zero on the same 18 donors and bounded signed native displacement below 0.0452 ring edges. On the open rail, calibrated gradients leave the native position law unchanged. The supplied coherent guide gives signed travel and energy increments with independently forecast clock readings. On the open radar-ranged path, opposite calibrated phase gradients give equal native position laws, while a supplied guide resolves motion and a clock contrast. On the 240 held sphere donors the signed retained comparison transfers a placement phase into the arriving marked orbital. Initial location recording and registered fresh delivery erase the effect. Native four-momentum remains open. The retained phase-sensitive arrival reaches a neighbouring owner on 201 eligible archived routes after two to five contacts. The first sign and far orbital read resolve the launch phase while the sign-and-position laws are phase-independent. On 189 of 201 eligible gateway routes both stations resolve a phase-dependent internal clock-store gain using the first comparison sign. The retained store reads half of the independently measured source contrast. The physical linear momentum and rest-to-moving energy premise remains open. A supplied coherent gateway exit resolves a phase-dependent endpoint difference on 190 of 197 archived routes. Separate local clock counts predict the effect and earlier cold-store counts predict it on 111 matching seams. Physical linear impulse and a free rest-to-moving energy increment remain open. The supplied gateway exit gives a resolved later spatial fringe on all 197 eligible routes. The native onward comparison carries half the independently measured position contrast and gives equal hop probabilities at a fixed input location. Independent reciprocal linear impulse and free kinetic energy remain open. On the same 197 gateway exits, reciprocal link-phase kicks give a guide-clock increment in [0.13179, 0.15193] supplied guide energy units. Local site-and-rung records and the complete native sign-and-address records at 182 onward contacts follow kick-invariant laws. The physical linear impulse and free-material increment remain open on one common shell. Both stations measure opposite material and support translation shifts on 197 coherent gateway exits. An independently measured spatial fringe forecasts the full no-pulse bin spectrum. A three-bin input aperture excludes wrap and establishes ordinary signed impulse balance on the supplied chart. The physical linear-momentum and free-material energy calibration remains open. Two intact level-12 and level-13 gateway releases on an independently ranged supplied guide close the signed optical and material winding ledger. Independent free clock differences agree with red and blue optical transfers on their circular guide branches, and the finite recoil masses agree with independent standing lines. Native free-band and translation identification remain open. On all 197 coherent gateway exits both stations verify keyed return over the scheduled link. Opposite signed spatial readings in the held cohorts vanish under the sharp retained booking on each sign. The second booking repeats the recorded parity. A supplied unsharp visibility of 0.6 preserves the predicted fraction 0.8. Pooled local clock-rung frequencies agree across kicks. Native free momentum and energy remain open. The same two archived optical releases carry a calibrated kick-odd orbital contrast after the native exit sign and location are recorded. The next port receives one quarter of the contrast. The first native positive-sign rate differs at zero and nonzero kick magnitudes, excluding an unconditional coherent free continuation on that scheduled span. A different preparation or registered route must establish both native translation and its free energy change. Both payloads of the two held optical releases return to adjacent ports of the original owner through seven selected native bookings. The measured return frequency agrees with 1/128 per gateway arrival. The supplied reassembly recovers the original first-sign-weighted site contrast and late fringe. A distinct clear challenge follows the clear payload and disappears on its reset. Native free momentum and energy remain open. On both optical releases two disjoint two-hop native paths preserve the held phase with a common public tape over two Fourier modes and their coherent superpositions. The marks reach the second layer on one quarter of gateway arrivals. This witnessed instrument uses prepared clear destinations, a collective layer read and a joint terminal analyzer. A repeatable longitudinal free clock and momentum calibration remain open. On both archived gateway releases a prepared ten-port native cycle gives a coherent countershift with a joint exchange-or-stay receiver, supplied coin and idle mark reference. The two stations measure opposite rail displacements and two nonzero winding magnitudes with both signs. Separate cyclic and seam-clock readings predict held one- and two-period fringes on all three marked rungs. The longitudinal impulse and free-energy calibration in physical units remain open. On the same two disjoint paths the unchanged reverse comparison reveals the input lane through the prior parity of the vacant pair. Clear-sector balancing restores equal tape weights on the two selected closed returns and leaves the actual marked rotations. Independent clock counts resolve 1.13373 radians per active period, while matched return amplitudes agree across input lane phases. The separate dispersive cyclic guide needs a same-band momentum and free-energy calibration. On the identical accepted cyclic branch a supplied folded optical loop closes the signed photon and material winding ledger at two magnitudes. Independent photon and free material phase clocks agree within the pulse allowance. The finite cyclic inverse agrees with the standing line at both momenta, while the exact unit-speed continuum mass intervals are disjoint on this chart. A same-line calibration across independently ranged refinements remains open. On both gateway cycles a separately clocked tunable probe records equal and opposite signed winding on the same event as the selected material line. Both signed material clock changes agree with the opposite probe clock changes within the finite drive allowance, at both nonzero winding magnitudes. Probe loss and measured cyclic phase infer the separate standing angle. Coarse exact ordinary-shell scale intervals are disjoint, leaving physical calibration and refinement open. At both held optical impulses the same source retains its measured standing phase across a staggered half-step refinement. Independent photon and material clocks resolve increased moving phase and a reduced squared-shell discrepancy at both momenta. The boundary-only control preserves the coarse phase on the same timing grid. A separately assembled native route still needs a source and unit transfer. From the same archive releases the twenty-port cycle crosses six reciprocal gateways each and preserves the orbital at the first foreign owner in both directions. The independently compared supplied fixtures give the same held signed optical recoil and material clock on the measured branch. The new aperture distinguishes +3 from the old -2 alias. The drive and reference work ledger remains open for isolated-energy attachment. On the same extended cyclic recoil a separately read supplied refocused grating store receives the measured photon loss at both held impulses, while the earlier material phase gain persists with the same local rung. A running-store phase suppresses the moving line, distinguishing these controller schedules. The native gateway inverse restores the measured rung distribution on the audited pair. The independently clocked receiver on the same released circular branch resolves positive gaps at both moving magnitudes and zero on the standing line. The support takes the signed winding, and the switching store loses the receiver gain within the measured intervals. Passive isolated material energy and the total work balance remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-03": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Orbital flight histories under the all-encounter and negative-sign clocks",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_03/free_carried_clock/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "Both observers follow the orbital hand of a freely moving single mark using either all encounters or only negative comparison signs. The measured orbital ensemble has no persistent nonzero frequency on either counter. Its logged path retains a recoverable rotation. A supplied repeated rotation oscillates. An independently weighed object with a self-starting Compton clock remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-04": {
+      "local_grade": "demonstrated",
+      "measurement": {
+        "label": "Blinded polarization localization on matched free histories and a homogeneous-material channel test",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
+        "kind": "record",
+        "observer": "Two independently seeded simulated laboratories blind to source address until they commit their localization decisions.",
+        "instrument": "Homogeneous-material Choi comparison, then a terminal two-copy SWAP purity receiver on every port with a fixed threshold and independent sector census.",
+        "clock": "0, 1, 11, 37 and 150 free service bookings, including idle offers.",
+        "outcomes": "Each simulated lab recovered the hidden launch port across all 60 orientations at every stop. Quarter exchange and erasure each gave zero recovered launch ports at 150 bookings."
+      },
+      "assessment_note": "A retained negative comparison protects one material unit against every common coherent cell-symmetric two-register repair preserving endpoint exchange. Recording the occupied address before a competing gate restores measurable doubling. Reversible coupling to clear auxiliary qutrits can also double it, with the changed auxiliary symmetry directly recorded. The registered finite persistence result holds. Independent provenance of the mixed-endpoint rule remains open. The hostile audit confirms the bounded finite result and full-credit HOLD under A6/C7/D6: the independent origin of the paired mixed-endpoint rule is unestablished, and historical D3/G1 timing is absent. Matched-history localization, mobile survival and later retained-sign number protection retain separate source/instrument scopes.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-05": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Coincident charge and polarization at a separate clear receiver",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_05/charged_receiver/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "At the geographical neighbor of a circularly prepared charged donor, observers see half the signed polarization on average. Sorting by delivered charge shows the full signal travels with the mark. The separate clear receiver reads zero. A calibrated orbital-transfer contact sends half to the clear receiver at unchanged charge positions. Intrinsic exterior dipole and Larmor response remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-06": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Calibrated pair angular-momentum projector on charged ejecta",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "Two charge-one orbitals extracted from the same filled reference have a measured antisymmetric exchange sector. In the calibrated vector chart this is precisely the pair\u2019s spin-one subspace. Independently extracted partners with matching single-core records give a different pair result. Single-donor polarimeters track a prepared orbital hand. Field-carried angular momentum \u210f/2 for an independently identified electron remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-07": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Independent-host and matched-marginal controls through a physical exchange",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "Through a physical exchange, 334,096,431 of 334,096,432 common-host ejecta pairs gave a negative calibrated comparison. Individually matched ejecta from separate hosts gave about one third, and identical independent clocks gave zero. The comparison certifies entanglement of the common-host pair. Intrinsic exchange or full-turn minus for an independently identified electron, or a dynamically selected half-turn, remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-08": {
+      "local_grade": "demonstrated",
+      "measurement": {
+        "label": "Same-pair charge cancellation and conserved neutral observer-time energy export",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "The native retained AB comparison removes measured opposite unit finite Coulomb-source defects. On the same completed source histories, neutral positive generator-energy reaches the same port in an identical exterior cell, with probability 0.003086384432 on all original starts. Registered native fractional service, independent material hands and full-M3 process records discharge the finite Stone generator premise; the unknown-register wire intertwines that exact flow and restores source/helper stocks. The independently fixed sharp SWAP/Lueders primitive and prior OW-30 wire provide the recorded construction ancestry. This closes the literal finite primary annihilation-to-neutral-energy-export chain; identified photons and positronium multiplicities are follow-on. Local scientific closure does not constitute upstream award, source-pin eligibility or full-row G6 filing clearance.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-09": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Same native neutral decay product with measured light transport inertia",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "The actual fixed-booking native f/e source releases its measured collector specimen with probability1/2 and retains the cooled donor. The same finite Coulomb-current instrument gives zero source-minus-host excess, with a resolved opposite-sector standard; its all-input block theorem joins the actual weak source and guide. Actual spatial SWAP fringes, two-lag flight records, a common strong hand and the same rod give finite curvature inertia below0.052506504321 of the independently fixed native reference on the finest board, hence below1/19. Eight actual native turns reverse the ordering above3.569849495 reference inertias. The complete prior axial-guide source menu, all windings and failures remain in the census, with target-aware history disclosed. These records establish the finite same-source/current/inertia implication; eV values, universal SM/weak identification and an unforced Lorentz rest-mass interpretation are outside that claim. Full-credit clearance is HOLD under guideline A6: ancestry fixes values within the weak-source task, but the record does not independently fix selecting that task/menu for the lightness target. Retaining all measured outcomes does not discharge that choice. The finite measurement chain is preserved; no universal mass or charge premise is reopened.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-10": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Three-flavour flight and independent charged-endpoint angle reconstruction",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-10",
+        "kind": "mixed"
+      },
+      "assessment_note": "On the supplied guide the three tags oscillate and their independently calibrated production and detection counts give mixing angles about 34.29\u00b0, 15.55\u00b0 and 39.63\u00b0 in the declared ordering. Every assignment of the electron tag gives |Ue3|\u00b2 at least 0.07049, outside the registered physical upper target of 0.02364. The native flight contrast against a blank is at most 0.00571 in total variation. Physical PMNS angles on native neutrinos remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-11": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Exact number of charged-band minima, recoil ratios and an all-starts frequency test",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_11/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "On the each-turn charged return both labs measure three ordered, disjoint positive gaps and a strictly positive kinetic coefficient for each. The OPH phase shell proves precisely one minimum per role in the released parity band. All 180 held moving counts agree. On the reoriented fine chart the recoil ratios are 1 : 206.7585 : 3477.3370 and 1 : 206.7265 : 3476.7989. The all-starts, energy-only classifier exceeds 0.77384 accuracy on the monitored material. Without the equality measurements the same operator has just two common poles and every energy-only classifier has accuracy at most 0.647787. The monitored three-minimum result is complete. Three intrinsic charged-lepton species are still open. The mass-blind assay on 18 formed donors records zero matched charge-and-daughter transfers across three cadences. Intermediate orbital recording changes ordinary orbital and exchange readings. The retained face distinguishes the two circular neutral inputs from phase records on the arriving charge. An intermediate location record removes the distinction. Charged parent and daughter assignments remain open. On 240 held archive donors both stations assign 144 orbital tags. The held level-13 daughter frequencies imply a strict cycle under the coherent, axial and recorded-route comparisons, which excludes a descending order for those tags. Independently heralded orthogonal parent lines still cycle at both levels. The axial control reverses the cycle. On recorded routes a transported frame recovers the original line. Equal row and column arrival totals force any strict asymmetry of the raw flagged matrix to form a cycle. For matched circular parents and receivers two strict coherent-emission arrows fix the orbital order 2 \u2192 1 \u2192 0 at both levels and stations. Cartesian readers give a cycle on the same face and neutral input. Direct crossed-basis reads differ from calibrated forecasts using saved line records. At fixed circular parent and daughter readers the upper and lower neutral inputs give opposite orbital rankings at both levels and stations even after balancing the eight sign histories at the same far arrival. The fixed axial parent gives identical exact charge-location histories under reversal while the daughter law changes. The recorded-route control removes the directions. At calibrated advance-meter gain near 0.60, the opposite circular orders and a same-event helicity-sensitive daughter contrast survive under both indications. A sharp meter resolves neither order. The finite square-root pointer identity gives the surviving contrast on the supplied face. Two calibrated partial advance gains reconstruct the route probabilities and interference, verified against a third held gain and independent sharp records. One upper-helicity daughter requires a negative unadvanced rate in a passive noisy-tag model while its sharp route rate is positive. Three independently calibrated terminal probes read signed material transfer with the daughter and contact signs. The transfer sums to zero on the three-site face. The fixed axial parent's helicity-dependent daughter gap exceeds 4.045 percentage points at matched terminal transfer and signs. Recorded routes bound the gap below 0.01004 points. Independent charged-species identities and species-sensitive current remain open. After matching the held face transfer and contact signs, a separately calibrated phase reference distinguishes all three orbital labels on two-mark outcomes with adjacent gaps above 5.40 percentage points. The signed collection rates differ by less than 0.234 points and are exactly equal by opposite-sector exchange. The independent species-sensitive current remains open. A supplied coherent continuation distinguishes the three held orbital labels among actual one-mark collections with the same three observed signs. Adjacent collection gaps exceed 3.723 percentage points. The copied-sector, copied-sign and parked-turn controls bound them below 1.132 points. The finite balance identity gives one-half collection for every label when the final pointer outcomes are pooled. Independent species identities and a physical current coupling remain open. The supplied sign controller exchanges the output registers before detection. Including all continuation signs, adjacent raw one-mark collection gaps exceed 4.299 percentage points. The reversed actuator reverses the order, while transparent and copied controls have raw gaps below 0.216 points. Independent species identities and intrinsic current coupling remain open. For 240 held donors, a calibrated 64-service process and the four-block finite contraction bound give a maximum receiver-event difference of 0.373796 percentage points among the three orbital tags with the forward service word withheld. The terminal charge and impulse stay fixed. A receiver given the word distinguishes all tags. An independent species marker and its current coupling remain open. The mass-blind USB census covers 989 singly marked donors and all 29,670 incident triangle schedules. The selected actual transfer has a resolved real orbital contrast at every donor. All signed charge records are identical for conjugate marked preparations against the real archived hosts. A separate shared-unit comparison excludes all 3,317,040 native spectral triples and all four independently weighed optical triples. The reoriented monitored guide remains compatible. Independent native species labels remain open. The held native cold decay graph excludes all six assignments on the calibrated one-seam spectra. A resolved positive neutral line costs over 0.20447 radians per tick above the full charged span. The supplied resonant receiver orders all three anonymous tags through the required edges. The same-event face work instrument counts 513,225 lower-rung transfers with two independently read positive clear collectors. Every such event is work driven, with a bound exceeding 1.08437 radians per tick. Physical species identification and a native lower-energy product remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-12": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Fractional impulse and independent five-port holonomy at every native address",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_12/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "The momentum and kinetic-work readers recover \u22121/3 and +2/3 on the given distributed coupling at all twelve central ports. The same rim supports both charges. Conversely, changing the rim at fixed charge changes the sign of the observed cyclic amplitude. A referenced open-path phase changes when only the bypass shifts. Recovering the electrical fraction from a quark string's own partial winding remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-13": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Measured three-colour correlations and the separated-fragment control",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-13",
+        "kind": "mixed"
+      },
+      "assessment_note": "On the registered faces the archived product has determinant fidelity at most 0.003541. A prepared determinant survives above 0.996831 even at separated sites. A retained colour comparator can herald a determinant above 0.99992 with its measured refusals. A binding response and identification of the three constituents as quarks in that same material remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-14": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Nominated proton and neutron ordering and held signed charge-radius profiles",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-14",
+        "kind": "mixed"
+      },
+      "assessment_note": "Two costs order the nominated neutral face above the charged face by factors near 1.05258 and 1.16290. Held neutral faces give +0.03587 and +0.03599 fm\u00b2 on the calibrated repair-centred charge ruler. This is opposite the neutron's observed signed mean-square radius. A common rest-energy and electric profile for the same baryon remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-15": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Two neutron forecasts from an independently fixed proton anchor",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-15",
+        "kind": "mixed"
+      },
+      "assessment_note": "Normalizing the two selected measures of native repair effort to the proton gives neutron predictions near 987.6 and 1091.1 MeV. Both exclude 939.565 MeV at their stated counting resolution. Connected breakup work is insensitive to independent per-word energy offsets. An absolute formation-energy measurement for each nucleon remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-16": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Six-site quadrupole and compound return compared with separately timed fragments",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-16",
+        "kind": "mixed"
+      },
+      "assessment_note": "The near pn axial material quadrupole resolves to [0.59016, 0.59964] in material-charge times edge-squared units. Both laboratories predict all 36 held compound returns from the product of separate fragment readings over the six configurations. The matched factorized service gives zero connected binding phase for this coherent implementation. A below-threshold bound deuteron with a calibrated electric quadrupole remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-17": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "An exterior-triggered daughter with a changed nuclear charge count, preserved internal colour and two exterior material polarizations",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "Opening the six-face nucleus to an identified material donor raises the counted second-sector constituents from eight to nine across the same eighteen nuclear ports. The retained daughter preserves its internal three-stock colour. Two live Fourier readings and the recorded exchange identify complementary polarizations on the outgoing ports. An independent clock fixes their signed levels. At eight ready contacts 231,449 and 232,243 of two independent banks of 2,097,152 original nuclei gave the changed daughter. An independently identified isotope binding curve, excitation energies and spontaneous halo daughter lifetime on a physical clock remain open. Two ordinary catalogue faces can prepare the requisite exterior donor resource. The tested chart-spin assignment also disagrees with ground-state lithium-6.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-18": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Colour-pair production work and a failed held heavy\u2013light splitting",
+        "source": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mesons/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "The supplied colour-pair apparatus resolves formation energy and heavy\u2013light substitution. Its calibrated splitting fails on the held heavy family. A common preparation identifying pion and kaon sources and the strange parent-to-proton-plus-pion decay is still missing.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-19": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Pair-only source, independently measured regional modular energy and boundary-area deficit",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_19/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "At fixed single-port marginals, a native pair comparison adds 0.00087989 nats of regional modular energy and reduces the boundary of a volume-matched cell by 0.00086031 squared ticks. Separate transported stocks deliver positive pointer recoil. Properly normalized overlap stress, pressure and astronomical source distributions at ordinary coupling remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-20": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Electric potential from a marker\u2019s directed return time, local clocks and link currents",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_20/FAR_FIELD.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "Both source placements give the exact cell potential 1/(10r) \u2212 4/45 when the detector shells are centered on the emitter. One unit of current crosses each nested cell cut. Independent local mechanical and clock readings also recover signed and fractional source responses on matched stocks. On 20, 80 and 320 cells the calibrated mean inward time determines all 113 source-centered shell voltages without a field fit. Both detectors in both simulated labs include the predictions throughout. The original inverse-round-trip test misses its far prediction on all three boards. The compact surface potential agrees with the twelve held exterior angular readings on 80 and 320 cells. A separate three-coordinate marker coincidence gives the bulk Coulomb coefficient in guide units. The coupling of one elementary charge to a three-dimensional physical field at the observed electric strength remains open. A census of the three registered carriers found no independent interior receiver for the calibrated charge construction.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-21": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Speed-independent pulse clock, contraction and a physical home reunion in five collinear frames",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "On a scheduled collinear path, the geometric mean of two independently emitted and locally decoded pulse-count differences measures proper duration without a velocity input. All ten frame pairs at two speeds and both directions preserve the finite interval. Both enrolled moving rods contract to 4/5 at relative speed 3/5. Two materially different pulse-triggered hands and full histories reunite at home on a supplied adjacent-port carrier. On a pair of histories with equal proper time the ungated native hand gives a response difference of 0.85792\u20130.87558. This closes the collinear metric and the triggered scalar phase on the opposed pulse network. The law's physical action and an invariant signal bound for all paths remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-22": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Measured charge transport writes stored link parity whose minimum work rises linearly at fixed charges",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "Moving a charge through a calibrated material link changes its retained exchange parity. On the enrolled field, two fixed charges at graph distance d require at least d odd links and a shortest path attains d. Across 39 distance increments the simultaneous 99% bounds span 0.9710\u20131.0286 work units per gateway. Leaving a supplied second pair at the pins returns the link work to zero. The positive work is in a measured binary-flux sector. Full credit requires an approximately linear static potential near 1 GeV/fm between identified colour charges. Inferring it from this link meter also requires an independent way to bound screening and transfer its work and distance units. Two stations resolved a collective matched-spectrum fusion contrast on transported stock, with all results predicted by ordinary three-stock permutation statistics. The recorded sharp gateway erases centre-twist sensitivity on the actual work-writing arrivals. The post-arrival phase reader resolves a separately installed orientation on both pin and vacancy. A fixed cyclic receiver resolves opposite signed contrasts on equal-spectrum arrivals, as predicted by independent Cartesian coherence counts. An identified nontrivial cyclic holonomy remains open. Native retained backtracking and three laps of the tested triangles alter the home polarization counts on the work-writing pins. An independently calibrated inverse pulse restores the parked readings, which leaves a source-generated encoded cyclic transport open. Trace-pair receiver counts exclude cubic phase differences across the tested individual triangle words and their independent two-copy products on the same faces. A coherent encoding with a common path record remains open. Opposite routes with common public records give a resolved fringe on the supplied coherent controller. An orthogonal direction record removes it, and the independent clear-host overlaps account for the writer imaginary reading. With real hosts, independent circular counts predict the phase carried by a supplied plated mark on the shared record. The cubed relative pulse alters the parked reading on every resolved branch. A phase generated by the work-writing source remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-23": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Core-radius cutoff response and fixed-aperture momentum test",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_23/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "The fitted odd-channel coefficient changes by 10% near the measured core when the aperture changes. At fixed full aperture all 1,752 informative returns agree with a constant interaction. The 1,200 core-window measurements bound its complex variation below 1.92%. A scale-dependent physical force coupling remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-24": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "A charged daughter and sequential recapture of its emitted energy on the same socket",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "The cooled, conserving apparatus registers a lowest-role daughter plus a positive neutral-reservoir mode in 212,738 and 212,360 of 1,048,576 starts in the two laboratories at 192 services. The shorter stops exclude irreversible single-rate decay at fixed efficiency and branching fraction. Native muon/electron identification and a physical neutral coproduct with the same transition remain open. On the level-13 socket two consecutive probes recapture the emitted gap on 7.34225% of all launches, with zero double captures. The same records do not determine individual neutral masses or multiplicities. The actual neutral emission joins a conserved one-mark transfer in the supplied retained circuit, and a held phase analyzer distinguishes it from the opposite circular standard on the arriving charge.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-25": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Mirrored source, spin detector and same-event charge-transfer census",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_25/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "A tilted receiver resolves a handed signal on 24 of 30 mirror pairs. Reversing the receiver reverses the sign. A neutral linear receiver gives zero signed correlation and no same-event transported material was recorded. Identified neutron, proton, electron and antineutrino records in a common parity-violating decay remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-26": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Strict fixed-volume entropy ceiling and measured area contraction on the conditioned cell",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_26/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "A twelve-reader cell has a strict local maximum of entropy plus priced area across all 4,094 fixed-volume word directions. Independent ordinary records give 1.01428 to 1.01615 nats per squared clock tick. A held pair source increases entropy and reduces area. The ordinary price changes with preparation. A common proper geometry, conserved matter stress and two-body attraction at a derived strength remain open. On the uncompensated volume arms the joint store deposits change and their sum stays constant within error, leaving the full-cycle pressure term open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-27": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Source-dependent receiver times and normalized material-pulse directions",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_27/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "Two clocks detect source-dependent receiver times. At a held natural junction the raw directional redistribution is accounted for by total attenuation. Across two emissions and two instruments, the normalized outlet fraction changes by less than 0.90 percentage points in magnitude at the stated confidence. Mass-sourced common proper time and gravitational bending remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-28": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Material-clock stopping times, complete shared sign histories and observed acoustic distances",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_28/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "A certified antipodal gateway prevents whole-screen first-turn completion on the level-202 angular construction. Among 32 registered addresses 21 are silent, giving a one-sided 99% complete-record floor of 0.447529 nats per triangle at 256 comparisons on the independent-stock ensemble. The level-202 prediction is 4.2843 posterior SD below the original flat constant-vacuum DESI+CMB mean. Replaying every released acoustic likelihood reproduces its \u03c7\u00b2 within 0.00047. Horizon identification and an independent area price remain open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-29": {
+      "local_grade": "open",
+      "measurement": {
+        "label": "Zero-winding Maxwell test on the pentagons transmitting two source contrasts",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_29/maxwell_modes/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "Two independent source tilts affect distant receivers. On the identical pentagons the temporal curvature of the uniform circular mode is 0.52722\u20130.82804 where Maxwell requires zero. Removing the measured clock rotation passes the zero-mode check but leaves the winding contrast below 0.00741. The same receiver resolves this contrast on the coherent-translation control. Native transverse electric and magnetic fields obeying Maxwell remain open. A separate retained SWAP instrument transports the marked qutrit's reference correlations through four native hops and resolves a coherent one-edge position split. An intervening location record or ordinary delivered-sector service erases the spatial interference on that test.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-30": {
+      "local_grade": "partial",
+      "measurement": {
+        "label": "Dispersion of ordinary matter and the range of its public booking signal",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_30/autonomous_modes/README.md",
+        "kind": "mixed"
+      },
+      "assessment_note": "The prepared retained guide obeys the finite wave relation. On an independently specified formation calendar all 72 ordinary temporal comparisons agree with the rest return and all 18 moving retained comparisons exclude the real undamped three-stop recurrence. An actual decay can trigger polarized remote material and shared booking notices under uniform native service. Opposite circular sources yield identical ordinary remote records. At the recorded 320-cell owner-0 source the material reaches four owners and its directly incident public signs can reach nine. Original gateway records on the level-13 sphere also confine material at the enrolled origin to four owners, with measurable shared booking signs across its boundary. A freely propagating matter-wave shell remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    },
+    "OW-31": {
+      "local_grade": "demonstrated",
+      "measurement": {
+        "label": "Four hydrogen-like bound standing modes on the supplied radial probe, with all three higher bindings within 5%",
+        "source": "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/README.md",
+        "kind": "mixed",
+        "observer": "Two independently seeded simulated stations compare signed source, splitter and terminal address registers on the same radial instrument.",
+        "instrument": "Three retained native guide tags set a local hit/miss charge mixture. Sharp exchange and axial/circular hand readouts determine the admitted finite propagator. Joint source, address, adjacent odd signs and small-region return records check it.",
+        "clock": "One symmetric pulse period on a 479-contact radial rail. The source collector is at 2^20 signed guide contacts with two independent fair admissions. All 716 grant factors and zero observed full-length survivors are included.",
+        "outcomes": "Four stationary modes have 0, 1, 2 and 3 nodes. The simultaneous two-station envelopes for excited/ground bindings are [0.245017,0.245967], [0.108024,0.108877] and [0.059598,0.060410]. Closing the source removes all four negative bindings. The finite ratios follow from measured primitive operations."
+      },
+      "assessment_note": "Four standing levels on the 479-contact radial probe give binding fractions 0.245491, 0.108445 and 0.059999 at the far collector. All three agree within 5% of the hydrogen series. On a separate full three-coordinate probe the first two dipole-visible transitions depend measurably on which previously calibrated exchange clock is used. The hydrogen-like spectrum is established on the specified radial apparatus. The independent origin of the radial coupling, charge admission and far collector that give the successful law-level prediction remains open.",
+      "scope": "Triage from current assessment and selected linked studies; not a fresh independent full-row G6 audit."
+    }
+  },
+  "full_row_clearances_issued": [],
+  "frozen_packet_changed": false,
+  "external_mutations": [],
+  "shared_generated_reports": "Read-only regeneration diff shows additional evidence links in the current shared checkout; no changed row grades. Stored under workspace_diagnostics/. No generated file was overwritten."
+}

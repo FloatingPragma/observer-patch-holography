@@ -1,0 +1,142 @@
+{
+  "reviewer": "Codex /root/ow28_fresh_readiness",
+  "date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "scope": "Independent scientific readiness review with level202 explicitly accepted as declared input; no new exact outgoing G6 clearance.",
+  "head_at_final_binding": "2e7c327a5010d59e459f403bac60438c32e874d4",
+  "upstream_head": "6112a1137702854cfc87213d30f25e3d95df664d",
+  "literal_criterion": "Lambda from the model own mechanism, never fitted; every remaining gap and falsification named.",
+  "user_guideline_path": "/Users/muellerberndt/Projects/oph-meta/openwave-push/b/AJ_J_packet_audits/J_ROW_09/work/tree/reverse-engineering-reality/docs/OPENWAVE_SUBMISSION_GUIDELINES.md",
+  "user_guideline_equals_current": true,
+  "source_sha256": {
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "6c96e875ef13395e0f86eaa1a9bec81df898d20449162a3cace557fc8b667ed8",
+    "model/cosmology.py": "3647de1533bc882fd2bf98ec625e755199300b83ee92a23218d6324776b1eb1e",
+    "model/executable_model/spherical_carrier.py": "1b45698d7803ea6285eb7617a9c42ef01c029e3748483fbd0741a14802ec35dd",
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean": "d468be078541ebec84004856174ec67a567cc84c4d3d3c2833b9fc21dd848f92",
+    "paper/tex_fragments/CLOSURE_PRINCIPLE.tex": "06db2ab70586b9f2a1f394f00948fafc132465c6f4483d1130ae9f1aec6ba4ba",
+    "paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex": "36e58db1c13ebe784043a29cddb5c115c2b3dc4a07f8961d67464969ad73a67f",
+    "paper/screen_microphysics_and_observer_synchronization.tex": "7c2c425466a3601fe7dd23084d3f4ae67f7c36698f4c87085cb56abcfd24f9e5",
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.tex": "ef0f953fafa2e339c774fee297af48a263a1d6407a340e31e0c82c526feb2ed9",
+    "model/candidate_laws/mamenas_visser/openwave/row_28/README.md": "02e869b31c9a6d84ededc9183e67b590996635991a2d8d551c6fa7700cc69dbc",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md": "8ce5e733806a49266a4f00b095fd7035770b2a3c271da8fc6c20ff3a59f21b6f",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/README.md": "6ab92669059574793d18a491b0f34d1a04accab9234755a882b1cd34c8f30e9e",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/PROOF.md": "581f008ef8599edbff80b935aeef942e295c596adbd0ed2ed4f2ed5cd7ff3e83",
+    "model/candidate_laws/mamenas_visser/openwave/submission_preparation/active_sources/OW-28/FILING.md": "5aacb4290e35a5be6a2a23c008aee845ce2d0ed5a16b78a12c14a698cdbf75cd",
+    "model/candidate_laws/mamenas_visser/openwave/row_28/submission/DESIGN.md": "aa97c0984ce87695f1c666ea2ba39e02bfaf2008ed23aec34bb6a3956cd2d43f",
+    "model/candidate_laws/mamenas_visser/openwave/row_28/submission/METHOD_NOTE.md": "2d5f0e62caf7cbed8ea41fc78c35dedd7c7ab7a550f7443724b0ff5544d05582"
+  },
+  "review_markdown_sha256": "a08b6597d5a9b4a8d8f631583b2077091901dcba42106d60b1375bb9268cbc49",
+  "verdict": "HOLD_PHYSICAL_AREA_HORIZON_ATTACHMENT",
+  "fixed202_accepted": true,
+  "native_level_selector_required_by_this_review": false,
+  "fixed_calculation": "PASS",
+  "physical_full_credit_expected": false,
+  "first_open_implication": "The measured proper-area and correctable shared-record entropy on this actual observer construction are those of one physical deSitter horizon.",
+  "theorem_premises": [
+    "area=C202*Pstar*lP^2",
+    "entropy=area/(4*lP^2)",
+    "same horizon area=12*pi/Lambda",
+    "vacuum four-dimensional FLRW Einstein branch and comoving proper-time interpretation for acceleration"
+  ],
+  "standing_gates": {
+    "A2": "OPEN physical criterion attachment",
+    "A4": "OPEN same-source operational horizon and area attachment",
+    "A6": "OPEN physical map/choice ancestry; accepted202 treated as declared datum, its observational ancestry retained",
+    "C1": "OPEN independent physical area/horizon transfer and stated calibration uncertainty",
+    "G8": "HOLD full criterion",
+    "E1": "PASS scoped bounded record checks; not outgoing package clearance"
+  },
+  "checks": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "-m",
+        "model",
+        "cosmology"
+      ],
+      "cwd": "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality",
+      "exit_code": 0,
+      "seconds": 0.25261141700320877,
+      "stdout": "{\n  \"level\": 202,\n  \"carrier\": {\n    \"cells\": 826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320,\n    \"ports\": 9915839531853728984278729620491565597426070244464218289269731929116086868544670187377838156595729272713868180375350374563840,\n    \"internal_seams\": 24789598829634322460696824051228913993565175611160545723174329822790217171361675468444595391489323181784670450938375936409600,\n    \"shared_gateways\": 1239479941481716123034841202561445699678258780558027286158716491139510858568083773422229769574466159089233522546918796820480,\n    \"triangulation_vertices\": 413159980493905374344947067520481899892752926852675762052905497046503619522694591140743256524822053029744507515639598940162,\n    \"base_edge_links\": 6427752177035961102167848369364650410088811975131171341205504\n  },\n  \"calibration\": {\n    \"selection\": \"observation-selected uniform fourfold sphere\",\n    \"area_per_cell_lP2\": \"1.6309682414\",\n    \"Planck_length_m\": \"1.616255E-35\",\n    \"horizon\": \"whole-screen area entropy is the correctable capacity of one de Sitter horizon\",\n    \"arithmetic_digits_are_measurement_precision\": false\n  },\n  \"conditional_vacuum\": {\n    \"area_m2\": \"352057427445725374852971763581679360846533783656791677.970021\",\n    \"entropy_nats\": \"3.36925403401501575906693497844983711374307044856805712259915E+122\",\n    \"entropy_bits\": \"4.86080608636859806746686210315811334024505945151354399721136E+122\",\n    \"Lambda_lP2\": \"2.79728921168292538862469248428478114264003443140618049931466E-122\",\n    \"Lambda_m_minus_2\": \"1.07082279492283597513035630965147402396262735587913996302508E-52\",\n    \"H_Lambda_per_second\": \"1.79109606335183491343646466911383087433087075535111322876408E-18\",\n    \"H_Lambda_km_s_Mpc\": \"55.2674496898219874429379476884414043195625273537206514309568\",\n    \"horizon_radius_m\": \"167379329414063989333077603.726137705663399071682930421744500\",\n    \"horizon_time_Gyr\": \"17.6920090789146487863335861568380550756596513782373924312363\",\n    \"vacuum_doubling_time_Gyr\": \"12.2631662114906437648428906640422497632767231790700037698498\",\n    \"vacuum_acceleration_per_second2\": \"3.20802510815444022568778314528960494268471909146090773504610E-36\",\n    \"vacuum_energy_density_J_m3\": \"5.15649778980213793926384404669348405603367230485071917936074E-10\",\n    \"de_Sitter_temperature_K\": \"2.17736826787759252802043202215403800141227206155374857600402E-30\"\n  },\n  \"conditional_dust_history\": {\n    \"matter_fraction_at_a1\": \"0.3153\",\n    \"matter_to_vacuum_ratio_at_a1\": \"0.460493646852636191032569008324813787060026288885643347451439\",\n    \"H0_km_s_Mpc\": \"66.7912022116911818751062579568993153133433052532021460412953\",\n    \"comoving_age_at_a1_Gyr\": \"13.9182524745621703836828691606170090272323134268737577346984\",\n    \"acceleration_transition_redshift\": \"0.63155649926977379984940118239251551985482478166250795889823\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py"
+      ],
+      "cwd": "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/row_28/submission",
+      "exit_code": 0,
+      "seconds": 0.4381085420027375,
+      "stdout": "L=202 N=3.36925403e+122 nats, Lambda=1.07082279e-52 m^-2, H_Lambda=55.2674497 km/s/Mpc\nL=212 N=3.53291892e+128 nats, Lambda=1.0212162e-58 m^-2, H_Lambda=0.0539721188 km/s/Mpc\nDESI 59891 rows; offset -4.28429 posterior SD; ever-stop upper 5.74075e-09; HOLD\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "check.py"
+      ],
+      "cwd": "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks",
+      "exit_code": 0,
+      "seconds": 2.3671409579983447,
+      "stdout": "Verified both material clocks, 78,090 CMB records, all 59,891 published DESI likelihoods and four original Sloan fits.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "check.py",
+        "--swap-forest"
+      ],
+      "cwd": "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks",
+      "exit_code": 1,
+      "seconds": 0.4307842919952236,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/check.py\", line 349, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/check.py\", line 342, in main\n    ncmb, njoint = verify_sky(opt.swap_forest)\n                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/check.py\", line 213, in verify_sky\n    verify_distances(cmb, joint, arr, sky, swap)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/check.py\", line 157, in verify_distances\n    close(\n    ~~~~~^\n        value,\n        ^^^^^^\n    ...<2 lines>...\n        8e-6,\n        ^^^^^\n    )\n    ^\n  File \"/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/check.py\", line 34, in close\n    require(\n    ~~~~~~~^\n        isclose(value, expected, abs_tol=tol, rel_tol=tol),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        f\"{label}: measured {value:.12g}, expected {expected:.12g}\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/check.py\", line 30, in require\n    raise ValueError(message)\nValueError: original coordinate likelihood CMB row 0, channel 10: measured 254301.295776, expected 0.778132855892\n"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
+      ],
+      "cwd": "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/Lean",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "scope": "Compiled this finite implication module; no full Lean rebuild claimed."
+    }
+  ],
+  "independent_arithmetic": {
+    "method": "Independent standard-library Decimal evaluation; no producer module imports. Constants and physical equalities are inputs, not independently measured here.",
+    "cells": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+    "capacity_nats": "3.36925403401501575906693497844983711374307044856805712259915E+122",
+    "lambda_m_minus2": "1.07082279492283597513035630965147402396262735587913996302509E-52",
+    "H_lambda_km_s_Mpc": "55.2674496898219874429379476884414043195625273537206514309571",
+    "H0_with_supplied_Omega_m_0_3153": "66.7912022116911818751062579568993153133433052532021460412958",
+    "lambda_si_relative_standard_uncertainty_from_lP_alone": "0.0000222737129970208908866484558439107690308769346421202099916164",
+    "fixed_level_area_sensitivity": {
+      "1.60557": {
+        "lambda": "1.08776196035447264152856080152697075542026059152932158450861E-52",
+        "H_lambda": "55.7028677340324130745229957835688831206614747822143087986896"
+      },
+      "1.53731": {
+        "lambda": "1.13606102262154714342521115852213179890855312067295005980544E-52",
+        "H_lambda": "56.9261025315903966240238605929685899011359003774426362516355"
+      }
+    },
+    "match_producer": true
+  },
+  "readiness_limits": "No independent physical horizon acquisition or full candidate replay performed. Survey replay uses original authored check and helper clock_readings.analyse; this is reproduction, not an independent survey implementation. The Decimal reconstruction imports no producer module. Lean module was freshly compiled.",
+  "file_edits": "Only /private/tmp reports/scripts written; no shared source, data, grade or frozen packet edited.",
+  "external_mutations": []
+}

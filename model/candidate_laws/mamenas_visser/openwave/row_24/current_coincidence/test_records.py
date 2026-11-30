@@ -1,4 +1,5 @@
 """Count-only checks of both coincidence instruments and their original-start denominators."""
+import gzip
 import json
 from pathlib import Path
 
@@ -115,3 +116,40 @@ def test_coherent_arrival_from_independent_overlap():
             else:
                 assert abs(shift) < 1e-12
     assert min(line_shifts) < -.04 and max(line_shifts) > .07
+
+
+def test_held_release_joins_source_and_charge_counts():
+    doc = json.loads(gzip.decompress((HERE / "held_release.json.gz").read_bytes()))
+    starts = doc["starts_per_station_arm_donor"]
+    assert [(d["origin"]["level"], d["origin"].get("sweep")) for d in doc["donors"]] == [
+        (13, None)
+    ] * 9 + [(202, 48), (202, 1000)]
+    rates = {
+        "emitted": {"retained": 5 / 128, "route_recorded": 3 / 128, "posted_service": 0},
+        "host": {"retained": 9 / 128, "route_recorded": 5 / 128, "posted_service": 0},
+    }
+    for donor in doc["donors"]:
+        for lab in donor["stations"]:
+            assert sum(lab["parent_charged_line_counts"]) == starts
+            for source, arms in lab["controls"].items():
+                admitted_line = 2 if source == "emitted" else 1
+                for arm, panel in arms.items():
+                    source_counts = np.array(panel["source_sign_parent_and_collector_line_counts"])
+                    admitted = np.array(panel["admitted_by_source_sign"])
+                    assert source_counts.sum() == starts
+                    assert sum(row[-1] for row in panel["joint_counts"]) == admitted.sum()
+                    if source == "emitted":
+                        np.testing.assert_array_equal(admitted, source_counts[:, 1, admitted_line])
+                    else:
+                        assert np.all(admitted <= source_counts[:, 1, admitted_line])
+                    for sign, word, flag, location, marked, clear_a, clear_b, count in panel["joint_counts"]:
+                        assert count > 0 and all(0 <= v < 3 for v in (location, marked, clear_a, clear_b))
+                        assert 0 <= word < 8 and (flag < 3 if arm == "route_recorded" else flag == 3)
+                        if arm == "posted_service":
+                            assert location == 0
+                        if word == 0 and location == 2:
+                            assert (clear_a == 2) + (clear_b == 2) == int(source == "emitted")
+                    plus = sum(r[-1] for r in panel["joint_counts"] if r[1] == 0 and r[3] == 2)
+                    assert plus == panel["events"]["charge_arrival_plus_word"]
+                    lower, upper = band(plus, starts)
+                    assert lower <= rates[source][arm] <= upper

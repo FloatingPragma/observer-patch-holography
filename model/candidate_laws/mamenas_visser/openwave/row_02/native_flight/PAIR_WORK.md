@@ -14,6 +14,8 @@ There is a distinct check when the resting reference has the **same** material c
 
 The outstanding experiment puts one independent calorimeter around the physical release, books zero, one and two dynamically held sources, and reads the released energy on **the same scale for all three**. An energy-carrying sink must be independently calibrated for two deposits, with source-off, finite capacity and any pump work included. Returning the whole apparatus to a common measured reference lets the observers form \(W_{AB}-W_A-W_B+W_0\). Finite local-energy bounds could also fix this connected work once their premises are measured on the same excitation. The existing phase, sector and single-stock work readings do not fix that quantity on this law. [Finite endpoint and connected-work theorem](../../../../../../Lean/Screen/EndpointGroundWork.lean)
 
+The shared receiver follow-up now compares all four loads on 18 archived singletons. It tracks the marks through both source addresses and the complete outlet inventory. A separate four-level control resolves two different pair outputs while matching the single loads. [Same-apparatus receiver qualification](../rest_work_boundary/README.md)
+
 Replay from the RER repository root.
 
 ~~~sh

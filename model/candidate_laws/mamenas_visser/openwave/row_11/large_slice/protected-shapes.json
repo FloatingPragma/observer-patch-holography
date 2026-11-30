@@ -1,0 +1,1467 @@
+{
+  "source": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+  "etag": "\"e87e151f30d7ce0763530a4e244db944-7365\"",
+  "words_sha256": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+  "click_sweep_sha256": {
+    "1": "2aba601101867f0fb92fe2008b8169b77b59d80afb500cc948674ee59a7e25b0",
+    "1000": "edf6809f31914a0b6ed5b3aa768751824ea1b2a52cfa99bc44bee9c98c5de044"
+  },
+  "reader_totals": {
+    "1": {
+      "port_comparisons": 120047520,
+      "clicks_A": 47247846,
+      "clicks_B": 47253962,
+      "both_clicks": 30751599
+    },
+    "1000": {
+      "port_comparisons": 120047520,
+      "clicks_A": 80028385,
+      "clicks_B": 80028619,
+      "both_clicks": 64021172
+    }
+  },
+  "core_owners": 10003960,
+  "distinct_addressed_words": 4096,
+  "shapes": [
+    {
+      "word": "000000000000",
+      "marks": 0,
+      "owners": 2438,
+      "example_row": 6491,
+      "example_word": "000000000000",
+      "sweep_1_both_clicks_clear_marked": [
+        110,
+        0
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        15619,
+        0
+      ]
+    },
+    {
+      "word": "100000000000",
+      "marks": 1,
+      "owners": 29380,
+      "example_row": 145,
+      "example_word": "001000000000",
+      "sweep_1_both_clicks_clear_marked": [
+        104446,
+        3570
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        173095,
+        15652
+      ]
+    },
+    {
+      "word": "110000000000",
+      "marks": 2,
+      "owners": 73024,
+      "example_row": 100,
+      "example_word": "000000110000",
+      "sweep_1_both_clicks_clear_marked": [
+        312375,
+        14530
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        389132,
+        77807
+      ]
+    },
+    {
+      "word": "101000000000",
+      "marks": 2,
+      "owners": 73911,
+      "example_row": 159,
+      "example_word": "000100000001",
+      "sweep_1_both_clicks_clear_marked": [
+        335025,
+        18283
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        394095,
+        78716
+      ]
+    },
+    {
+      "word": "011000000000",
+      "marks": 2,
+      "owners": 14709,
+      "example_row": 944,
+      "example_word": "000000000110",
+      "sweep_1_both_clicks_clear_marked": [
+        62823,
+        3715
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        78400,
+        15690
+      ]
+    },
+    {
+      "word": "111000000000",
+      "marks": 3,
+      "owners": 147086,
+      "example_row": 96,
+      "example_word": "111000000000",
+      "sweep_1_both_clicks_clear_marked": [
+        630511,
+        47527
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        706226,
+        235550
+      ]
+    },
+    {
+      "word": "111100000000",
+      "marks": 4,
+      "owners": 36905,
+      "example_row": 474,
+      "example_word": "100100001001",
+      "sweep_1_both_clicks_clear_marked": [
+        141756,
+        14659
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        157476,
+        78530
+      ]
+    },
+    {
+      "word": "110010000000",
+      "marks": 3,
+      "owners": 146054,
+      "example_row": 12,
+      "example_word": "000100100001",
+      "sweep_1_both_clicks_clear_marked": [
+        630491,
+        46845
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        700856,
+        233928
+      ]
+    },
+    {
+      "word": "111010000000",
+      "marks": 4,
+      "owners": 73679,
+      "example_row": 15,
+      "example_word": "010010001001",
+      "sweep_1_both_clicks_clear_marked": [
+        281923,
+        29771
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        313949,
+        157391
+      ]
+    },
+    {
+      "word": "110110000000",
+      "marks": 4,
+      "owners": 72560,
+      "example_row": 494,
+      "example_word": "000011100010",
+      "sweep_1_both_clicks_clear_marked": [
+        277661,
+        29034
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        309782,
+        154480
+      ]
+    },
+    {
+      "word": "001110000000",
+      "marks": 3,
+      "owners": 49119,
+      "example_row": 266,
+      "example_word": "001010000001",
+      "sweep_1_both_clicks_clear_marked": [
+        207182,
+        9519
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        235582,
+        78361
+      ]
+    },
+    {
+      "word": "101110000000",
+      "marks": 4,
+      "owners": 146479,
+      "example_row": 52,
+      "example_word": "001010010001",
+      "sweep_1_both_clicks_clear_marked": [
+        569279,
+        46020
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        623629,
+        313230
+      ]
+    },
+    {
+      "word": "111110000000",
+      "marks": 5,
+      "owners": 146178,
+      "example_row": 102,
+      "example_word": "011000100110",
+      "sweep_1_both_clicks_clear_marked": [
+        476184,
+        57120
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        545303,
+        389407
+      ]
+    },
+    {
+      "word": "100011000000",
+      "marks": 3,
+      "owners": 146528,
+      "example_row": 5,
+      "example_word": "000010000101",
+      "sweep_1_both_clicks_clear_marked": [
+        616661,
+        41153
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        702866,
+        234350
+      ]
+    },
+    {
+      "word": "110011000000",
+      "marks": 4,
+      "owners": 146459,
+      "example_row": 137,
+      "example_word": "000101001100",
+      "sweep_1_both_clicks_clear_marked": [
+        560238,
+        41115
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        625412,
+        312787
+      ]
+    },
+    {
+      "word": "101011000000",
+      "marks": 4,
+      "owners": 146037,
+      "example_row": 69,
+      "example_word": "010010000101",
+      "sweep_1_both_clicks_clear_marked": [
+        560153,
+        53267
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        622397,
+        311620
+      ]
+    },
+    {
+      "word": "011011000000",
+      "marks": 4,
+      "owners": 73345,
+      "example_row": 66,
+      "example_word": "000000011110",
+      "sweep_1_both_clicks_clear_marked": [
+        280683,
+        26693
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        312492,
+        156201
+      ]
+    },
+    {
+      "word": "111011000000",
+      "marks": 5,
+      "owners": 146832,
+      "example_row": 9,
+      "example_word": "110100101000",
+      "sweep_1_both_clicks_clear_marked": [
+        489677,
+        53244
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        547953,
+        391471
+      ]
+    },
+    {
+      "word": "100111000000",
+      "marks": 4,
+      "owners": 72950,
+      "example_row": 133,
+      "example_word": "110100000100",
+      "sweep_1_both_clicks_clear_marked": [
+        280342,
+        26407
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        310875,
+        155272
+      ]
+    },
+    {
+      "word": "110111000000",
+      "marks": 5,
+      "owners": 146866,
+      "example_row": 172,
+      "example_word": "000110110100",
+      "sweep_1_both_clicks_clear_marked": [
+        490088,
+        52768
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        548230,
+        391349
+      ]
+    },
+    {
+      "word": "111111000000",
+      "marks": 6,
+      "owners": 73077,
+      "example_row": 310,
+      "example_word": "101101100001",
+      "sweep_1_both_clicks_clear_marked": [
+        202864,
+        26417
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        233577,
+        233408
+      ]
+    },
+    {
+      "word": "100010100000",
+      "marks": 3,
+      "owners": 49084,
+      "example_row": 1064,
+      "example_word": "001000010100",
+      "sweep_1_both_clicks_clear_marked": [
+        214981,
+        18223
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        235326,
+        78339
+      ]
+    },
+    {
+      "word": "110010100000",
+      "marks": 4,
+      "owners": 73141,
+      "example_row": 3,
+      "example_word": "000000110101",
+      "sweep_1_both_clicks_clear_marked": [
+        275952,
+        32787
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        312180,
+        155850
+      ]
+    },
+    {
+      "word": "101010100000",
+      "marks": 4,
+      "owners": 146753,
+      "example_row": 20,
+      "example_word": "101000011000",
+      "sweep_1_both_clicks_clear_marked": [
+        556964,
+        59249
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        625963,
+        313363
+      ]
+    },
+    {
+      "word": "011010100000",
+      "marks": 4,
+      "owners": 146967,
+      "example_row": 58,
+      "example_word": "011001001000",
+      "sweep_1_both_clicks_clear_marked": [
+        567209,
+        59456
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        627589,
+        313366
+      ]
+    },
+    {
+      "word": "111010100000",
+      "marks": 5,
+      "owners": 147027,
+      "example_row": 82,
+      "example_word": "100110001010",
+      "sweep_1_both_clicks_clear_marked": [
+        462334,
+        70546
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        548727,
+        392211
+      ]
+    },
+    {
+      "word": "001110100000",
+      "marks": 4,
+      "owners": 72653,
+      "example_row": 292,
+      "example_word": "001110000100",
+      "sweep_1_both_clicks_clear_marked": [
+        280158,
+        13916
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        309689,
+        154897
+      ]
+    },
+    {
+      "word": "101110100000",
+      "marks": 5,
+      "owners": 147037,
+      "example_row": 19,
+      "example_word": "000001111010",
+      "sweep_1_both_clicks_clear_marked": [
+        490564,
+        46400
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        549267,
+        392324
+      ]
+    },
+    {
+      "word": "111110100000",
+      "marks": 6,
+      "owners": 73177,
+      "example_row": 47,
+      "example_word": "001011011001",
+      "sweep_1_both_clicks_clear_marked": [
+        188574,
+        28645
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        234323,
+        234375
+      ]
+    },
+    {
+      "word": "111101100000",
+      "marks": 6,
+      "owners": 24263,
+      "example_row": 10,
+      "example_word": "011001100110",
+      "sweep_1_both_clicks_clear_marked": [
+        62783,
+        9198
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        77955,
+        77387
+      ]
+    },
+    {
+      "word": "110011100000",
+      "marks": 5,
+      "owners": 146994,
+      "example_row": 56,
+      "example_word": "000101101010",
+      "sweep_1_both_clicks_clear_marked": [
+        479957,
+        58887
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        548303,
+        392446
+      ]
+    },
+    {
+      "word": "101011100000",
+      "marks": 5,
+      "owners": 146688,
+      "example_row": 87,
+      "example_word": "011101000001",
+      "sweep_1_both_clicks_clear_marked": [
+        479824,
+        64862
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        547244,
+        391733
+      ]
+    },
+    {
+      "word": "011011100000",
+      "marks": 5,
+      "owners": 146513,
+      "example_row": 14,
+      "example_word": "000010001111",
+      "sweep_1_both_clicks_clear_marked": [
+        482519,
+        64910
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        546682,
+        391310
+      ]
+    },
+    {
+      "word": "111011100000",
+      "marks": 6,
+      "owners": 146963,
+      "example_row": 25,
+      "example_word": "111110000010",
+      "sweep_1_both_clicks_clear_marked": [
+        389464,
+        64912
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        470423,
+        470144
+      ]
+    },
+    {
+      "word": "010111100000",
+      "marks": 5,
+      "owners": 146777,
+      "example_row": 88,
+      "example_word": "101010000110",
+      "sweep_1_both_clicks_clear_marked": [
+        479723,
+        65467
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        548374,
+        390613
+      ]
+    },
+    {
+      "word": "110111100000",
+      "marks": 6,
+      "owners": 146618,
+      "example_row": 24,
+      "example_word": "100101010110",
+      "sweep_1_both_clicks_clear_marked": [
+        388284,
+        64663
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        469005,
+        468366
+      ]
+    },
+    {
+      "word": "001111100000",
+      "marks": 5,
+      "owners": 146794,
+      "example_row": 6,
+      "example_word": "001100101001",
+      "sweep_1_both_clicks_clear_marked": [
+        496008,
+        41242
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        548066,
+        391354
+      ]
+    },
+    {
+      "word": "101111100000",
+      "marks": 6,
+      "owners": 147619,
+      "example_row": 267,
+      "example_word": "100011110001",
+      "sweep_1_both_clicks_clear_marked": [
+        407518,
+        53372
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        472465,
+        473293
+      ]
+    },
+    {
+      "word": "011111100000",
+      "marks": 6,
+      "owners": 146109,
+      "example_row": 23,
+      "example_word": "011011000110",
+      "sweep_1_both_clicks_clear_marked": [
+        402875,
+        53156
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        467228,
+        467369
+      ]
+    },
+    {
+      "word": "111111100000",
+      "marks": 7,
+      "owners": 146493,
+      "example_row": 64,
+      "example_word": "111111010000",
+      "sweep_1_both_clicks_clear_marked": [
+        306602,
+        52973
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        390526,
+        546465
+      ]
+    },
+    {
+      "word": "110011110000",
+      "marks": 6,
+      "owners": 73712,
+      "example_row": 4,
+      "example_word": "001010010111",
+      "sweep_1_both_clicks_clear_marked": [
+        203167,
+        27379
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        235786,
+        236075
+      ]
+    },
+    {
+      "word": "101011110000",
+      "marks": 6,
+      "owners": 73242,
+      "example_row": 16,
+      "example_word": "111010000110",
+      "sweep_1_both_clicks_clear_marked": [
+        197483,
+        35738
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        234402,
+        234590
+      ]
+    },
+    {
+      "word": "011011110000",
+      "marks": 6,
+      "owners": 24494,
+      "example_row": 212,
+      "example_word": "011011110000",
+      "sweep_1_both_clicks_clear_marked": [
+        66355,
+        11944
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        78186,
+        78743
+      ]
+    },
+    {
+      "word": "111011110000",
+      "marks": 7,
+      "owners": 146158,
+      "example_row": 27,
+      "example_word": "100110111001",
+      "sweep_1_both_clicks_clear_marked": [
+        315207,
+        60655
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        389561,
+        545096
+      ]
+    },
+    {
+      "word": "111111110000",
+      "marks": 8,
+      "owners": 36456,
+      "example_row": 407,
+      "example_word": "111110011001",
+      "sweep_1_both_clicks_clear_marked": [
+        58687,
+        12463
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        77652,
+        155003
+      ]
+    },
+    {
+      "word": "110011001000",
+      "marks": 5,
+      "owners": 145851,
+      "example_row": 13,
+      "example_word": "010110101000",
+      "sweep_1_both_clicks_clear_marked": [
+        480873,
+        53489
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        544154,
+        388986
+      ]
+    },
+    {
+      "word": "101011001000",
+      "marks": 5,
+      "owners": 146225,
+      "example_row": 1,
+      "example_word": "110010101000",
+      "sweep_1_both_clicks_clear_marked": [
+        461426,
+        70700
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        545915,
+        390032
+      ]
+    },
+    {
+      "word": "111011001000",
+      "marks": 6,
+      "owners": 146212,
+      "example_row": 34,
+      "example_word": "110101001010",
+      "sweep_1_both_clicks_clear_marked": [
+        388843,
+        64920
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        468285,
+        467746
+      ]
+    },
+    {
+      "word": "010111001000",
+      "marks": 5,
+      "owners": 29266,
+      "example_row": 350,
+      "example_word": "110000101010",
+      "sweep_1_both_clicks_clear_marked": [
+        97396,
+        11776
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        109284,
+        77933
+      ]
+    },
+    {
+      "word": "110111001000",
+      "marks": 6,
+      "owners": 146319,
+      "example_row": 125,
+      "example_word": "111000110001",
+      "sweep_1_both_clicks_clear_marked": [
+        408119,
+        59977
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        468513,
+        468825
+      ]
+    },
+    {
+      "word": "101111001000",
+      "marks": 6,
+      "owners": 146486,
+      "example_row": 44,
+      "example_word": "101100100101",
+      "sweep_1_both_clicks_clear_marked": [
+        389747,
+        65042
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        468926,
+        468936
+      ]
+    },
+    {
+      "word": "111111001000",
+      "marks": 7,
+      "owners": 146385,
+      "example_row": 11,
+      "example_word": "001011111100",
+      "sweep_1_both_clicks_clear_marked": [
+        318306,
+        61237
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        390421,
+        546715
+      ]
+    },
+    {
+      "word": "111010101000",
+      "marks": 6,
+      "owners": 73080,
+      "example_row": 205,
+      "example_word": "010010110101",
+      "sweep_1_both_clicks_clear_marked": [
+        184007,
+        38511
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        233133,
+        234533
+      ]
+    },
+    {
+      "word": "001110101000",
+      "marks": 5,
+      "owners": 146742,
+      "example_row": 142,
+      "example_word": "110001000011",
+      "sweep_1_both_clicks_clear_marked": [
+        498506,
+        29856
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        548448,
+        392109
+      ]
+    },
+    {
+      "word": "101110101000",
+      "marks": 6,
+      "owners": 146380,
+      "example_row": 67,
+      "example_word": "001000110111",
+      "sweep_1_both_clicks_clear_marked": [
+        397142,
+        47868
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        468183,
+        468544
+      ]
+    },
+    {
+      "word": "011110101000",
+      "marks": 6,
+      "owners": 145880,
+      "example_row": 123,
+      "example_word": "010100101110",
+      "sweep_1_both_clicks_clear_marked": [
+        413595,
+        42787
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        466639,
+        467526
+      ]
+    },
+    {
+      "word": "111110101000",
+      "marks": 7,
+      "owners": 146996,
+      "example_row": 2,
+      "example_word": "001101111001",
+      "sweep_1_both_clicks_clear_marked": [
+        308124,
+        55428
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        391492,
+        548412
+      ]
+    },
+    {
+      "word": "101011101000",
+      "marks": 6,
+      "owners": 73702,
+      "example_row": 32,
+      "example_word": "101011101000",
+      "sweep_1_both_clicks_clear_marked": [
+        186032,
+        38531
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        235437,
+        235688
+      ]
+    },
+    {
+      "word": "111011101000",
+      "marks": 7,
+      "owners": 145860,
+      "example_row": 114,
+      "example_word": "010110010111",
+      "sweep_1_both_clicks_clear_marked": [
+        296846,
+        72201
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        389014,
+        545639
+      ]
+    },
+    {
+      "word": "001111101000",
+      "marks": 6,
+      "owners": 146635,
+      "example_row": 21,
+      "example_word": "001111101000",
+      "sweep_1_both_clicks_clear_marked": [
+        416524,
+        43067
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        469267,
+        469755
+      ]
+    },
+    {
+      "word": "101111101000",
+      "marks": 7,
+      "owners": 146571,
+      "example_row": 22,
+      "example_word": "011000110111",
+      "sweep_1_both_clicks_clear_marked": [
+        307041,
+        55073
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        390804,
+        547902
+      ]
+    },
+    {
+      "word": "011111101000",
+      "marks": 7,
+      "owners": 146742,
+      "example_row": 45,
+      "example_word": "110111011000",
+      "sweep_1_both_clicks_clear_marked": [
+        334826,
+        51066
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        391360,
+        548175
+      ]
+    },
+    {
+      "word": "111111101000",
+      "marks": 8,
+      "owners": 147224,
+      "example_row": 31,
+      "example_word": "011001110111",
+      "sweep_1_both_clicks_clear_marked": [
+        238492,
+        51940
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        314232,
+        628818
+      ]
+    },
+    {
+      "word": "110100111000",
+      "marks": 6,
+      "owners": 73401,
+      "example_row": 77,
+      "example_word": "010110011100",
+      "sweep_1_both_clicks_clear_marked": [
+        213436,
+        16271
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        234901,
+        235301
+      ]
+    },
+    {
+      "word": "011100111000",
+      "marks": 6,
+      "owners": 72801,
+      "example_row": 54,
+      "example_word": "101100100011",
+      "sweep_1_both_clicks_clear_marked": [
+        211106,
+        15846
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        232123,
+        232388
+      ]
+    },
+    {
+      "word": "111100111000",
+      "marks": 7,
+      "owners": 146737,
+      "example_row": 157,
+      "example_word": "111010010011",
+      "sweep_1_both_clicks_clear_marked": [
+        342542,
+        34466
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        390805,
+        548063
+      ]
+    },
+    {
+      "word": "110110111000",
+      "marks": 7,
+      "owners": 146714,
+      "example_row": 7,
+      "example_word": "110011110010",
+      "sweep_1_both_clicks_clear_marked": [
+        325229,
+        45593
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        391336,
+        548661
+      ]
+    },
+    {
+      "word": "111110111000",
+      "marks": 8,
+      "owners": 72786,
+      "example_row": 35,
+      "example_word": "111111100001",
+      "sweep_1_both_clicks_clear_marked": [
+        121210,
+        18451
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        155690,
+        310364
+      ]
+    },
+    {
+      "word": "111001111000",
+      "marks": 7,
+      "owners": 146372,
+      "example_row": 120,
+      "example_word": "111001111000",
+      "sweep_1_both_clicks_clear_marked": [
+        324486,
+        45127
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        389226,
+        546450
+      ]
+    },
+    {
+      "word": "111101111000",
+      "marks": 8,
+      "owners": 73346,
+      "example_row": 308,
+      "example_word": "111001001111",
+      "sweep_1_both_clicks_clear_marked": [
+        121654,
+        18248
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        156772,
+        312709
+      ]
+    },
+    {
+      "word": "111011111000",
+      "marks": 8,
+      "owners": 73548,
+      "example_row": 446,
+      "example_word": "011011110101",
+      "sweep_1_both_clicks_clear_marked": [
+        118780,
+        26816
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        156765,
+        313734
+      ]
+    },
+    {
+      "word": "110111111000",
+      "marks": 8,
+      "owners": 146583,
+      "example_row": 62,
+      "example_word": "111010010111",
+      "sweep_1_both_clicks_clear_marked": [
+        254996,
+        43198
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        312543,
+        624381
+      ]
+    },
+    {
+      "word": "101111111000",
+      "marks": 8,
+      "owners": 73031,
+      "example_row": 68,
+      "example_word": "100111011011",
+      "sweep_1_both_clicks_clear_marked": [
+        117878,
+        26460
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        155779,
+        311486
+      ]
+    },
+    {
+      "word": "111111111000",
+      "marks": 9,
+      "owners": 146566,
+      "example_row": 155,
+      "example_word": "110101101111",
+      "sweep_1_both_clicks_clear_marked": [
+        174718,
+        35603
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        234390,
+        702760
+      ]
+    },
+    {
+      "word": "110011001100",
+      "marks": 6,
+      "owners": 48595,
+      "example_row": 244,
+      "example_word": "010110101100",
+      "sweep_1_both_clicks_clear_marked": [
+        139091,
+        11081
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        155550,
+        155515
+      ]
+    },
+    {
+      "word": "101011001100",
+      "marks": 6,
+      "owners": 49017,
+      "example_row": 437,
+      "example_word": "110011001010",
+      "sweep_1_both_clicks_clear_marked": [
+        130902,
+        22279
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        156642,
+        156513
+      ]
+    },
+    {
+      "word": "111011001100",
+      "marks": 7,
+      "owners": 146042,
+      "example_row": 141,
+      "example_word": "001101111100",
+      "sweep_1_both_clicks_clear_marked": [
+        326487,
+        46630
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        389828,
+        545617
+      ]
+    },
+    {
+      "word": "010111001100",
+      "marks": 6,
+      "owners": 29560,
+      "example_row": 998,
+      "example_word": "001110100011",
+      "sweep_1_both_clicks_clear_marked": [
+        87680,
+        4569
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        94508,
+        94662
+      ]
+    },
+    {
+      "word": "110111001100",
+      "marks": 7,
+      "owners": 146228,
+      "example_row": 38,
+      "example_word": "101011000111",
+      "sweep_1_both_clicks_clear_marked": [
+        351303,
+        26708
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        389810,
+        546173
+      ]
+    },
+    {
+      "word": "111111001100",
+      "marks": 8,
+      "owners": 146015,
+      "example_row": 26,
+      "example_word": "111111000011",
+      "sweep_1_both_clicks_clear_marked": [
+        260940,
+        31183
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        312088,
+        623031
+      ]
+    },
+    {
+      "word": "101010101100",
+      "marks": 6,
+      "owners": 29172,
+      "example_row": 101,
+      "example_word": "101001011100",
+      "sweep_1_both_clicks_clear_marked": [
+        74376,
+        15391
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        93162,
+        93592
+      ]
+    },
+    {
+      "word": "111010101100",
+      "marks": 7,
+      "owners": 147057,
+      "example_row": 71,
+      "example_word": "101101011010",
+      "sweep_1_both_clicks_clear_marked": [
+        301690,
+        73519
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        392694,
+        550056
+      ]
+    },
+    {
+      "word": "101110101100",
+      "marks": 7,
+      "owners": 29470,
+      "example_row": 60,
+      "example_word": "101000110111",
+      "sweep_1_both_clicks_clear_marked": [
+        63105,
+        8340
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        78657,
+        110056
+      ]
+    },
+    {
+      "word": "111110101100",
+      "marks": 8,
+      "owners": 146856,
+      "example_row": 138,
+      "example_word": "001111010111",
+      "sweep_1_both_clicks_clear_marked": [
+        245282,
+        39959
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        312639,
+        625910
+      ]
+    },
+    {
+      "word": "111011101100",
+      "marks": 8,
+      "owners": 146362,
+      "example_row": 17,
+      "example_word": "110010110111",
+      "sweep_1_both_clicks_clear_marked": [
+        236753,
+        54069
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        311674,
+        624065
+      ]
+    },
+    {
+      "word": "011111101100",
+      "marks": 8,
+      "owners": 73336,
+      "example_row": 57,
+      "example_word": "111100111010",
+      "sweep_1_both_clicks_clear_marked": [
+        138839,
+        11249
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        156200,
+        312633
+      ]
+    },
+    {
+      "word": "111111101100",
+      "marks": 9,
+      "owners": 145940,
+      "example_row": 30,
+      "example_word": "111110111010",
+      "sweep_1_both_clicks_clear_marked": [
+        180314,
+        25791
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        233445,
+        700798
+      ]
+    },
+    {
+      "word": "101011111100",
+      "marks": 8,
+      "owners": 73401,
+      "example_row": 79,
+      "example_word": "010111011011",
+      "sweep_1_both_clicks_clear_marked": [
+        115775,
+        34899
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        156716,
+        313308
+      ]
+    },
+    {
+      "word": "111011111100",
+      "marks": 9,
+      "owners": 146838,
+      "example_row": 216,
+      "example_word": "011111110011",
+      "sweep_1_both_clicks_clear_marked": [
+        175023,
+        39703
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        234628,
+        705229
+      ]
+    },
+    {
+      "word": "110111111100",
+      "marks": 9,
+      "owners": 48574,
+      "example_row": 242,
+      "example_word": "111011110011",
+      "sweep_1_both_clicks_clear_marked": [
+        65381,
+        6548
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        77795,
+        233177
+      ]
+    },
+    {
+      "word": "111111111100",
+      "marks": 10,
+      "owners": 73274,
+      "example_row": 61,
+      "example_word": "101111111011",
+      "sweep_1_both_clicks_clear_marked": [
+        59214,
+        8679
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        78113,
+        390982
+      ]
+    },
+    {
+      "word": "111111101010",
+      "marks": 9,
+      "owners": 48781,
+      "example_row": 42,
+      "example_word": "101011111101",
+      "sweep_1_both_clicks_clear_marked": [
+        56541,
+        17009
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        78061,
+        233647
+      ]
+    },
+    {
+      "word": "111111111010",
+      "marks": 10,
+      "owners": 73421,
+      "example_row": 115,
+      "example_word": "011111011111",
+      "sweep_1_both_clicks_clear_marked": [
+        56589,
+        13889
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        78279,
+        391703
+      ]
+    },
+    {
+      "word": "111111110110",
+      "marks": 10,
+      "owners": 14660,
+      "example_row": 0,
+      "example_word": "111111110110",
+      "sweep_1_both_clicks_clear_marked": [
+        11261,
+        2286
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        15596,
+        78045
+      ]
+    },
+    {
+      "word": "111111111110",
+      "marks": 11,
+      "owners": 29204,
+      "example_row": 236,
+      "example_word": "111111111101",
+      "sweep_1_both_clicks_clear_marked": [
+        11275,
+        2173
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        15657,
+        171359
+      ]
+    },
+    {
+      "word": "111111111111",
+      "marks": 12,
+      "owners": 2368,
+      "example_row": 8765,
+      "example_word": "111111111111",
+      "sweep_1_both_clicks_clear_marked": [
+        0,
+        32
+      ],
+      "sweep_1000_both_clicks_clear_marked": [
+        0,
+        15171
+      ]
+    }
+  ]
+}
