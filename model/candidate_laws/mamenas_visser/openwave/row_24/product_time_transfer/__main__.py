@@ -13,9 +13,9 @@ from pathlib import Path
 import numpy as np
 
 from model.experiments.mamenas_visser_formation import reference
-from ...observer_atlas.smart_batch.records import radius
+from ...observer_atlas.smart_batch.records import counts, radius
 from ...row_11.native_face_census.measure import faces
-from .coverage import compatible, maximum
+from .coverage import STEPS, compatible, maximum
 from .global_bound import cover
 
 HERE = Path(__file__).parent
@@ -71,16 +71,16 @@ def turn(edge_index, negative):
     return sum(reference.operators(*edge, negative, 8))
 
 
-def native_words(row, face, index):
+def native_words(row, face, index, sectors=(1, 0, 0)):
     """Chronological products of the five incident internal visits per port."""
     if row["sweep"] != index+1 or len(row["sign_banks"]) != 33:
         raise ValueError("Wrong booking date or width")
     turns = [np.eye(3) for _ in face]
     for j in (reversed(range(30)) if index % 2 else range(30)):
         edge = reference.mv.LABELLING[j]
-        for k, port in enumerate(face):
+        for k, (port, bit) in enumerate(zip(face, sectors, strict=True)):
             if port in edge:
-                sector = slice(3, 6) if k == 0 else slice(0, 3)
+                sector = slice(3*bit, 3*bit+3)
                 rotor = turn(j, row["sign_banks"][j].bit_count())[sector, sector]
                 turns[k] = rotor @ turns[k]
     return turns
@@ -89,6 +89,58 @@ def native_words(row, face, index):
 def tick_counts(first, second, station, ports):
     label = "click_word_" + station
     return tuple(((first[label] >> p) & 1) + ((second[label] >> p) & 1) for p in ports)
+
+
+def rotation_angle(rotor):
+    np.testing.assert_allclose(rotor.imag, 0, atol=2e-12, rtol=0)
+    np.testing.assert_allclose(np.linalg.det(rotor), 1, atol=2e-12, rtol=0)
+    np.testing.assert_allclose(rotor.T @ rotor, np.eye(3), atol=2e-12, rtol=0)
+    return float(np.arccos(np.clip((rotor.trace().real-1)/2, -1, 1)))
+
+
+def terminal_work(release, ports, history, incoming, timing, factor):
+    """Reprice the retained output rungs on their own local clear clocks."""
+    date = release["sweep"]
+    if tuple(release["face"]) != ports:
+        raise ValueError("Release addresses differ from the clock enrollment")
+    # A mark at the third port leaves the first two clear. The source carries
+    # the original marked ruler with the mark; clear analyzers stay at their ports.
+    home, receiver, destination = ports
+    first, second = [native_words(history[i], (home,), i, (0,))[0] for i in (date-1, date)]
+    angle = rotation_angle(second @ first)
+    raw, bands = [], []
+    for seed, previous, watches in zip((24017901, 24017902), incoming, timing, strict=True):
+        rng = np.random.default_rng(seed)
+        banks = [counts(rng, [(1+h)/2, (1-h)/2], SHOTS).tolist() for h in (cos(angle), sin(angle))]
+        lo, hi = phase({"ramsey_counts": banks}, angle)
+        a, b = watches[0]
+        bands.append([previous[0], scaled((lo/b, hi/a)), previous[1]])
+        raw.append(banks)
+    work = {}
+    for name, weight in (("nominal", Fraction(1)), ("trigger_stretch", 1/factor)):
+        work[name] = {}
+        for m, a, b in STEPS:
+            work[name][f"{m},{a},{b}"] = [
+                [floor(weight*(a*q+b*r)-m*P), ceil(weight*(a*Q+b*R)-m*p)]
+                for (p, P), (q, Q), (r, R) in bands
+            ]
+    arm_counts = {}
+    for name, arm in release["arms"].items():
+        draws = arm["draws_first_refusal_then_words"]
+        counts_by_step = {key: [0, 0] for key in work["nominal"]}
+        for j, (_, levels, crossing, shifts) in enumerate(arm["phase_and_energy_words"], 1):
+            if crossing and 3 <= levels[2] < 5 and all(v in (1, 2) for v in levels[:2]):
+                m, a, b = 5-levels[2], levels[0], levels[1]
+                if shifts != [-m, a, b, 0]:
+                    raise ValueError("Reported rung shifts differ from the terminal levels")
+                for station, bank in enumerate(draws):
+                    counts_by_step[f"{m},{a},{b}"][station] += bank[j]
+        if list(map(sum, zip(*counts_by_step.values()))) != arm["observed_joined"]:
+            raise ValueError("Terminal-address decoder disagrees with the joined record count")
+        arm_counts[name] = counts_by_step
+    return {"sweep": date, "marked_from_to": [home, destination], "clear_ports": [home, receiver],
+            "clear_home_ramsey_counts": raw, "rates_times_1e9": bands,
+            "work_times_1e9": work, "joined_counts_by_step": arm_counts}
 
 
 def check_face(book, ports):
@@ -128,14 +180,8 @@ def acquire(archive=CENTER, range_sample=None):
     for date in range(1, len(history)):
         book = books[str(date)]
         check_face(book, ports)
-        actual = []
-        for before, after in zip(daily[date-1], daily[date], strict=True):
-            rotor = after @ before
-            # For a proper three-dimensional rotation trace = 1 + 2 cos(theta).
-            np.testing.assert_allclose(rotor.imag, 0, atol=2e-12, rtol=0)
-            np.testing.assert_allclose(np.linalg.det(rotor), 1, atol=2e-12, rtol=0)
-            np.testing.assert_allclose(rotor.T @ rotor, np.eye(3), atol=2e-12, rtol=0)
-            actual.append(float(np.arccos(np.clip((rotor.trace().real-1)/2, -1, 1))))
+        actual = [rotation_angle(after @ before)
+                  for before, after in zip(daily[date-1], daily[date], strict=True)]
         rate_bounds, outcomes = [], []
         for station, node, watches in zip("AB", book["clocks"], timing, strict=True):
             angles = [phase(raw, truth) for raw, truth in zip(node["phase_banks"], actual, strict=True)]
@@ -201,7 +247,8 @@ def acquire(archive=CENTER, range_sample=None):
              "same_trigger_steps_elsewhere": [int(k) for k, v in admitted.items()
                                               if int(k) != date and step in v],
              "any_steps": admitted}
-    return {"archive_sha256": CENTER_HASH, "phase_receipt_sha256": PHASE_HASH,
+    terminal = terminal_work(source["joined_release"], ports, history, separate[date-1], timing, factor)
+    return {"archive_sha256": CENTER_HASH, "phase_receipt_sha256": PHASE_HASH, "terminal_work": terminal,
             "owner": str(owner["owner"]), "ports": list(ports), "groups": groups,
             "grouped_upper_bound": sum(g["max"] for g in groups), "global_cover": result,
             "shared_rate_cover": shared_cover, "trigger_clock_control": fixed,

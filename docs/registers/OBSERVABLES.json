@@ -7778,7 +7778,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The muon decays into an electron and two neutrinos with a mean lifetime of about 2.2 microseconds.",
-   "why": "Fixed clock conversions admit passive balance on at most 10 of 999 shared centre windows, and the locally ticked spectra exclude balance on all 544 jointly readable windows.",
+   "why": "Fixed conversions admit balance on at most 10 of 999 incoming clock windows, while the joined release at sweep 179 has positive work on the measured outgoing clear ports under both tested time standards.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/NeutralEjecta.lean",

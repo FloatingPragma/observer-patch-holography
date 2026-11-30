@@ -3,12 +3,14 @@
 from fractions import Fraction
 from itertools import combinations, product
 import json
+import gzip
+from math import atan2
 from random import Random
 
 import numpy as np
 import pytest
 
-from .__main__ import (CENTER, CENTER_HASH, RECEIPT, SHOTS, acquire, check_face,
+from .__main__ import (CENTER, CENTER_HASH, PHASES, RECEIPT, SHOTS, acquire, check_face,
                        check_sample, native_words, phase, read_bound, tick_counts)
 from .coverage import compatible, maximum, strips
 from .global_bound import cover, profile
@@ -16,6 +18,30 @@ from .global_bound import cover, profile
 
 def test_complete_archived_receipt():
     assert json.dumps(acquire(), separators=(",", ":"), sort_keys=True) + "\n" == RECEIPT.read_text("utf-8")
+
+
+def test_release_uses_the_two_clear_output_addresses():
+    parent = json.loads(gzip.decompress(PHASES.read_bytes()))
+    out = json.loads(RECEIPT.read_bytes())["terminal_work"]
+    release = parent["joined_release"]
+    home, left, right = release["face"]
+    assert out["marked_from_to"] == [home, right]
+    assert out["clear_ports"] == [home, left]
+    window = parent["compared"]["centre"]["windows_by_address"][str(release["sweep"])]
+    for i, (rates, raw) in enumerate(zip(out["rates_times_1e9"], out["clear_home_ramsey_counts"], strict=True)):
+        old = window["clocks"][i]["rate_enclosures"]
+        # Incoming clear port 7 has become the marked destination. Its rate
+        # must not silently price either clear output on this release.
+        (a,b),(c,d) = raw
+        estimate = atan2(c-d, a-b) / 10
+        assert rates[1][0] <= estimate * 10**9 <= rates[1][1]
+        assert rates[2][0] <= old[1][0] * 10**9 <= rates[2][1]
+        assert rates[1][0] > old[2][1] * 10**9
+    for arm, bank_counts in out["joined_counts_by_step"].items():
+        assert list(map(sum, zip(*bank_counts.values()))) == release["arms"][arm]["observed_joined"]
+    for settings, minimum in (("nominal", 0.05349), ("trigger_stretch", 0.04979)):
+        for banks in out["work_times_1e9"][settings].values():
+            assert min(lo for lo, _ in banks) > minimum * 10**9
 
 
 def vertices(panels):
