@@ -4,7 +4,7 @@
 
 Each experiment tests the next measurable premise of an existing finite theorem. Credit the implication when the joint observer records establish that premise on the stated construction, carrying the calibration and count uncertainties through the result. [Research instructions](../AGENTS.md)
 
-The research plan has two dependency graphs. [Smart](http://127.0.0.1:8765/planning/smart) ranks ready experiments by outstanding OpenWave rows per estimated setup effort. Its row grades come from the [law’s assessment register](../assessments.json). [Showy](http://127.0.0.1:8765/planning/showy) leads with the three charged-lepton masses held out from fitting and shows parallel paths to the full spectrum. Select a graph node to reach its checklist item or issue group. [Cross-row theorem review](THEOREM_REVIEW.md)
+The research plan has two dependency graphs. [Smart](http://127.0.0.1:8765/planning/smart) ranks ready experiments by outstanding OpenWave rows per estimated setup effort. Its row grades come from the [law’s assessment register](../assessments.json). [Showy](http://127.0.0.1:8765/planning/showy) starts with two 10M comparisons in parallel. One asks whether the optical source loses energy that a matched receiver absorbs. The other asks whether a freely released charged excitation carries a donor-specific tag and a signed current. Each successful source measurement unlocks its own momentum comparison. All three charged-lepton masses remain held out. Smart also lists the distinct release and source-selection decisions for the OW-08, OW-04 and OW-09 preparations. Select a graph node to reach its checklist item or issue group. [Cross-row theorem review](THEOREM_REVIEW.md)
 
 The first Smart batch compared matched-spectrum fusion, open-path recoil, the interior receiver attachment, continuity on the actual emitted product, and volume-dependent work. The five receipt banks and the exact scope of each result are available with the replay command. [Smart route first batch](smart_batch/README.md)
 
@@ -42,7 +42,7 @@ Completed Smart comparisons are crossed out in the checklist, with open successo
 
 Each route has a numbered experiment checklist with the records to compare, any prerequisite experiment, and evidence links. Checks save in the browser. [Smart checklist](http://127.0.0.1:8765/planning/smart#checklist) · [Showy checklist](http://127.0.0.1:8765/planning/showy#checklist)
 
-Generate the GitHub Pages snapshot from the RER root. The destination is the `experiment-atlas` submodule beside RER.
+Generate the GitHub Pages snapshot from the RER root. The destination is the `experiment-atlas` submodule beside RER. When those pages already exist, the export updates the route diagrams, checklists, row register and baseline evidence while preserving the authored simulation sections and menus.
 
 ```sh
 .venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.observer_atlas.export_site ../experiment-atlas

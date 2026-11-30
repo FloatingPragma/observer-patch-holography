@@ -15,17 +15,17 @@ class Followup:
 
 
 SMART_OUTCOMES = {
-    "colour-records": "Read a native centre-sensitive contrast, fractional impulse and unfiltered singlet fusion on the same transported stocks. Compare conjugate endpoints with matched spectra and routing-vacancy controls.",
-    "charged-records": "Compare signed charge, spatial rotation and exchange on freely formed donors. Use independent momentum and clock–energy records at held kicks to test whether the same source meets the finite mass-shell premises.",
-    "field-records": "Compare moving clocks and directional receiver records on the independently ranged construction. Verify transfer of the rod and clock across held source and motion settings.",
-    "gravity-records": "Measure proper volume, pressure, area and exterior clock or flight records on matched ordinary material. Determine whether independently calibrated ordinary stress enters the finite geometry implication on that construction.",
-    "decay-records": "On the same retained events, record parent and daughter tags, neutral energy and the signed charge census. Compare the source-off and changed-current controls and keep every refusal.",
+    "colour-records": "Freeze a conjugate-pair preparation and a centre-sensitive reader that distinguishes the arriving stock from a routing blank. Compare the unfiltered pair witness, fractional signed response and recoverable work on the same transported pair. Advance to a separation scan when the colour reading tracks the source.",
+    "charged-records": "Enroll a freely formed carrier through a source-linked charge or daughter tag that persists on held bookings. Check it with a clear receiver and a marked-peer control. On that same arrival, measure signed physical charge, momentum and free-energy increment with apparatus work recorded. Use the spin and exchange tests on the enrolled carrier.",
+    "field-records": "Check that the independently ranged rod and clock transfer to held motion settings. At an optical receiver compare source energy loss, receiver absorption and independently measured work on the same emission. Use the two-hop sign response and longitudinal-reference experiment as controls. A source-linked absorbed mode qualifies for the transverse dispersion test.",
+    "gravity-records": "On the same proper ball, combine the measured work slope with independently ranged volume and area. Test whether that ordinary stress meets the finite stress-to-geometry premises at the ordinary coupling. Carry the errors to the predicted exterior clock or flight comparison.",
+    "decay-records": "Use the qualified current meter on one source whose daughter label persists on held dates. On the same emission compare parent loss, daughter gain, both neutral-product energy readings and apparatus work. Include source-off and changed-current histories and all refusals.",
 }
 
 
 SMART_FOLLOWUPS = (
     Followup("priority-2-native-even-work", "Measure a phase-even response and independent work on a fixed native flight word",
-             "Compare both winding signs and two held magnitudes on a native flight whose terminal winding agrees with launch and whose clock increments agree across hold times. Join an independent energy receiver and the full switching and preparation work to those same releases.",
+             "Screen a new native flight word for preserved winding and a stable moving-minus-standing clock increment at one and two periods. If both checks pass, read opposite signs at two held magnitudes and meter the energy, preparation and switching work on the same releases. The tested five- and seven-port returns change winding and clock rate.",
              (), "/sources/held_native_recoil", (2,), effort=3),
     Followup("confinement-work", "Close the colour-force comparison · OW-12, OW-22",
              "Vary pin separation for the identified colour pair. Compare held static work and screening, with independently measured distance and energy units, against the binary-parity control.",
@@ -37,7 +37,7 @@ SMART_FOLLOWUPS = (
              "Measure breakup and formation work on identified singlets. Compare held proton and neutron masses and charge profiles, deuteron binding and quadrupole, isotope levels and halo signatures, and pion/kaon thresholds and decay records.",
              ("colour-records",), "#branch-2", (13, 14, 15, 16, 17, 18), effort=3),
     Followup("field-benchmarks", "Test electric and transverse field predictions · OW-20, OW-21, OW-23, OW-29",
-             "Compare held Coulomb work, inertial-frame records and transverse phase on the same ranged apparatus. Vary physical momentum at fixed aperture to separate running from detector geometry.",
+             "Compare held Coulomb work and inertial-frame records on the ranged apparatus. For an energy-linked optical emission, measure frequency against independently read momentum near zero, with two transverse polarizations and fixed aperture. Test the gap and slopes across held momenta.",
              ("field-records",), "#branch-3", (20, 21, 23, 29), effort=3),
     Followup("wave-and-orbitals", "Test matter dispersion and native bound levels · OW-30, OW-31",
              "Compare held matter arrivals and phases at multiple momenta. On the law-generated radial interaction, compare transition frequencies and their selection rules with the scoped hydrogen-like result.",
@@ -49,7 +49,7 @@ SMART_FOLLOWUPS = (
              "On identified neutron stock, compare same-event proton, electron and neutral-product counts and signed currents against mirrored and source-off arms.",
              ("decay-records", "hadron-bindings"), "#assessment-ow-25", (25,)),
     Followup("lepton-spectrum", "Weigh three independently identified charged leptons · OW-11",
-             "Measure held recoil and standing lines on all three identified roles with a common reader. Compare both dimensionless mass ratios with all three target masses withheld from fitting.",
+             "Weigh the three independently identified charged carriers with the same recoil and rest-line readers. Keep all three target masses out of fitting and propagate joint calibration uncertainty into both ratios. The fixed X/Y/Z orbital ranking fails the required identity check.",
              ("charged-records",), "/planning/showy#lepton-shells", (11,), effort=3),
     Followup("neutrino-mixing", "Resolve neutral flavour at held baselines · OW-09, OW-10",
              "Identify production and detection flavour tags on the measured light neutral family. Compare the held distance and energy dependence of the transition counts with the blank and changed-current controls.",
@@ -67,16 +67,19 @@ SMART_FOLLOWUPS = (
 
 
 SHOWY_OUTCOMES = {
-    "charged-species": "Measure a native neutral product spectrum below a candidate charged drop on their common clock. Join both individual neutral product reads and a compensating current to the same charged daughter, with an independent work check. Test all six family assignments with masses held out.",
-    "native-four-momentum": "Calibrate a shared nonzero clock line on an inter-owner receiver. Read reciprocal longitudinal impulse, free energy and a separate work ledger on the same marked arrival. Test the physical shell at smaller windings with independently calibrated rods and clocks.",
+    "photon-absorption": "Test a collective neutral emission at 7,961,444/8. Read source loss, independently clocked absorber gain at 7,961,449/10, and apparatus work on the same event. Use the second-hop shared signs as timing controls. Compare ordinary service with a blank, a parked contact and the prepared transfer. Advance a mode when a positive receiver gain above the blank is attributed to the measured source loss after accounting for apparatus work, and the event balance closes within uncertainty. A null result retires this source and absorber pairing.",
+    "electron-release": "Use the one-unit X source at 6,396,870/8 as a charge reference for a distributed excitation. Calibrate an independent current reader and test whether a receiver initially at baseline records a signed excess matching the source loss and the same donor’s independent tag under ordinary repair. Record work and compare with a preloaded peer, an empty source and the direct retained transfer. Enrol verified free arrivals for weighing and flavour tests.",
+    "photon-dispersion": "Measure two independent polarizations transverse to the absorbed mode’s independently measured momentum and test coupling to the calibrated electromagnetic current. Use the observer’s clock for frequency and reserve low momenta to test a common slope and bound the zero-momentum gap. Apply the finite photon implication on that emission wherever the measured premises hold.",
+    "charged-species": "Freeze a charged-family discriminator from signed currents or downhill decays on the enrolled free sources. For each decay, join the charged daughter, both neutral product energies and apparatus work on a common clock. Test the six assignments with lepton masses held out. Report which names the readings distinguish.",
+    "native-four-momentum": "On the freely arriving donor, measure momentum with an independently calibrated impulse ruler and determine the free-energy increment from its own clock or work exchange. Read the apparatus work separately. A nonzero increment and momentum on this same carrier enter the finite mass-shell inference. Test held impulses and record calibration uncertainties.",
     "lepton-shells": "Weigh all three tagged sources with the common meter. Compare independently measured recoils at held momenta with the resting lines and record whether each source meets the finite mass-shell hypotheses.",
     "lepton-masses": "Record all three internally measured rest masses, both independent ratios and their joint uncertainties, with the target masses held out. For a MeV/c² result, show the transfer from an independent physical standard.",
-    "neutral-tags": "On the four collector geometries, join native neutral production and the receiver's signed current to independent charged flavour tags. Read the same arrival on a phase-sensitive clock and count unmatched events.",
-    "colour-tags": "Compare the same one-port spectra at different joint colour correlations, then test fractional impulse and held flavour tags on the admitted transported stocks.",
-    "boson-tags": "On native launches compare transverse polarization, both charged weak-current signs and a charge-preserving neutral-probe response. Test a connected scalar signal against the stationary trace and record its couplings on the same mode.",
+    "neutral-tags": "Choose the native neutral source independently of the target inertia or mixing angles. Match source and absorber clocks on the same interval, and tag the partner by a signed charged-current interaction. Check the existing neutral guide and count unmatched intervals before assigning a flavour.",
+    "colour-tags": "On an enrolled bridge, compare a source-dependent colour-centre response with the empty receiving reference and its conjugate. Separate fundamental and adjoint alternatives on that same transported response before testing a physical electric unit and held quark flavours.",
+    "boson-tags": "Use a calibrated signed receiver to tag a native weak vertex and test its polarity against real and reversed-reference controls. For a scalar source, preselect a connected coupling and a transient or broadened line window independently of the held readings. Test the source, blank and injected line on the same clock.",
     "neutral-flights": "Compare held distance and energy bins under the matched flavour dictionary. Record the independently inferred oscillation phases and their uncertainties with the blank and changed-current controls.",
     "hadron-thresholds": "Record independent production thresholds and binding work on identified bound states. Freeze the quark mass scheme and scale before testing held scattering or decay records.",
-    "boson-resonances": "Measure near-zero-momentum dispersion for the photon and colour field, and rest thresholds or recoil for both W signs, Z and the scalar on identified native modes.",
+    "boson-resonances": "Measure a spin-one threshold or recoil on each signed weak vertex and on the neutral vector response. Test a scalar pole on the source with the measured matter or vector coupling. Use held clock windows for each candidate.",
     "neutrino-spectrum": "Compare a held recoil or threshold measurement to the inferred splittings. Record constraints on the absolute scale and distinguish each mass estimate from its bound.",
     "quark-spectrum": "Publish six flavour masses in the frozen scheme and scale with held proton and neutron masses. Record whether an independent confinement-sensitive comparison agrees.",
     "boson-spectrum": "Record massless limits for the photon and all eight colour channels, masses for both W signs and Z, and a Higgs resonance mass tied to its independently identified couplings.",
@@ -84,7 +87,8 @@ SHOWY_OUTCOMES = {
 
 
 SHOWY_ORDER = (
-    "charged-species", "native-four-momentum", "lepton-shells", "lepton-masses",
+    "photon-absorption", "electron-release",
+    "photon-dispersion", "charged-species", "native-four-momentum", "lepton-shells", "lepton-masses",
     "neutral-tags", "colour-tags", "boson-tags",
     "neutral-flights", "hadron-thresholds", "boson-resonances",
     "neutrino-spectrum", "quark-spectrum", "boson-spectrum",

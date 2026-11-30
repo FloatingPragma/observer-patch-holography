@@ -8,6 +8,7 @@ from textwrap import wrap
 
 from .checklists import SHOWY_ORDER, SHOWY_OUTCOMES, SMART_FOLLOWUPS, SMART_OUTCOMES
 from .roadmaps import BRANCHES, SHOWY_DEMONSTRATED, SHOWY_RECORDED, SHOWY_STAGES, SMART_COMPLETED, SMART_JOINS, Task
+from .submission_route import SUBMISSION_ROUTE
 
 
 ROUTES = {
@@ -15,6 +16,8 @@ ROUTES = {
     "showy": ("Showy", "Measure the particle spectrum"),
 }
 STATIC_PAGES = {"smart": "index.html", "showy": "showy.html"}
+PLAN_BEGIN = "<!-- atlas:plan start -->"
+PLAN_END = "<!-- atlas:plan end -->"
 
 STATUSES = ("demonstrated", "partial", "open")
 
@@ -88,8 +91,9 @@ def diagram(route, grades, *, inline=False):
     captions = {start.key: "", goal.key: ""}
     counts = Counter(row["status"] for row in grades.values())
     demonstrated = counts["demonstrated"] if route == "smart" else len(SHOWY_DEMONSTRATED)
+    baseline_label = f"{demonstrated} demonstrated" if route == "smart" else f"{demonstrated} scoped results"
     statuses = {
-        start.key: [("demonstrated", f"{demonstrated} demonstrated")] if demonstrated else [],
+        start.key: [("demonstrated", baseline_label)] if demonstrated else [],
         goal.key: [("open", "Open")] if route == "showy" or counts["open"] or counts["partial"] else [],
     }
     branches = {f"branch-{index}": branch for index, branch in enumerate(BRANCHES)}
@@ -105,12 +109,16 @@ def diagram(route, grades, *, inline=False):
                 if col == 1:
                     caption = f"{row + 1} · {caption}"
             else:
-                is_lepton = task.key in {"lepton-tags", "mass-reader", "charged-species", "native-four-momentum",
-                                         "lepton-shells", "lepton-masses"}
-                scale = 1 if is_lepton else 0.28
+                lead = task.key in {"photon-absorption", "electron-release", "photon-dispersion",
+                                    "charged-species", "native-four-momentum", "lepton-shells", "lepton-masses"}
+                scale = 1 if lead else 0.28
                 caption = "All target masses held out" if task.key == "lepton-masses" else ""
-                if col == 3 and row > 0:
-                    row += 1  # The recoil meter joins the top lane.
+                if col == 1 and row >= 2:
+                    row += 1  # Align the other families with their downstream experiments.
+                elif col == 3:
+                    row = 1.5 if row == 0 else row + 2
+                elif col == 4:
+                    row = 1.5
             if task.completed:
                 statuses[task.key] = [("demonstrated", "Run recorded")]
             elif task.key in branches:
@@ -204,6 +212,29 @@ def diagram(route, grades, *, inline=False):
     return "".join(parts) + "</g></svg>"
 
 
+def next_experiments(route):
+    if route == "showy":
+        text = ('Run the <a href="#photon-absorption">photon absorption test</a> and the '
+                '<a href="#electron-release">charged-source release test</a> in parallel on the archived 10M '
+                'bookings. Start a dispersion or mass measurement only when a receiver can attribute '
+                'the energy or charge to the same freely emitted excitation.')
+    else:
+        text = ('Start the physics work with <a href="#priority-2-reference-work">charged-reference loading work</a> '
+                'and <a href="#priority-22-pairing-excess-work">recoverable work on a colour pair</a>. '
+                'The five parallel comparisons are ranked by how many outstanding rows can reuse their records per '
+                'estimated setup effort. A shared input can advance several rows, each with its own proof obligations.')
+    return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
+
+
+def submission_readiness():
+    entries = "".join(
+        f'<li><strong>OW-{step.row:02} · {escape(step.title)}.</strong> {escape(step.established)} '
+        f'{escape(step.next_step)} <a href="{escape(step.source, quote=True)}">Preparation</a></li>'
+        for step in SUBMISSION_ROUTE
+    )
+    return f'<section id="submission-readiness"><h2>Submission readiness</h2><ul>{entries}</ul></section>'
+
+
 def page(route, grades, titles, *, static=False):
     stages, reach = roadmap(route, grades)
     label, title = ROUTES[route]
@@ -224,15 +255,15 @@ def page(route, grades, titles, *, static=False):
     if route == "smart":
         counts = Counter(row["status"] for row in grades.values())
         summary = f'<p id="source" class="plan-summary">Local grades {badges(count_parts(counts))}</p>'
-        issues_link = '<a href="#completed">Completed</a><a href="#issues">Issues</a>'
+        issues_link = '<a href="#submission-readiness">Submission readiness</a><a href="#completed">Completed</a><a href="#issues">Issues</a>'
         issues = issue_register(stages[-1], grades, titles, static=static)
     else:
         results = " · ".join(
-            escape(name) if static else f'<a href="{href}">{escape(name)}</a>'
+            f'<a href="{escape(evidence_url(href, grades, static), quote=True)}">{escape(name)}</a>'
             for name, href in SHOWY_DEMONSTRATED
         )
-        summary = f'<p id="baseline" class="plan-summary">{badges([("demonstrated", "Demonstrated")])} {results}</p>'
-        issues_link = ""
+        summary = f'<p id="baseline" class="plan-summary">{badges([("demonstrated", "Measured premises")])} {results}</p>'
+        issues_link = '<a href="#completed">Completed</a>'
         issues = ""
 
     graph = diagram(route, grades, inline=True)
@@ -249,12 +280,16 @@ def page(route, grades, titles, *, static=False):
 </header>
 <div class="plan-title">
   <h1 id="goal">{title}</h1>
-  <nav aria-label="Page">{issues_link}<a href="#checklist">Checklist</a>{atlas_link}</nav>
+  <nav aria-label="Page"><a href="#next-experiments">Next experiments</a>{issues_link}<a href="#checklist">Checklist</a>{atlas_link}</nav>
 </div>
 {summary}
+{PLAN_BEGIN}
+{next_experiments(route)}
+{submission_readiness() if route == "smart" else ""}
 <div class="plan-scroll" tabindex="0" aria-label="Scrollable dependency graph">{graph}</div>
 {checks}
 {issues}
+{PLAN_END}
 </main>{script}</body></html>'''
 
 
@@ -279,6 +314,26 @@ def rank_followups(first, joins, grades, reach):
     return ordered
 
 
+def evidence_url(href, grades, static):
+    if not static or not href.startswith("/"):
+        return href
+    if href.startswith("/planning/showy#"):
+        return STATIC_PAGES["showy"] + "#" + href.split("#", 1)[1]
+    if not href.startswith("/sources/"):
+        return ""
+    key = href.removeprefix("/sources/")
+    if key.startswith("plan_") and key[5:] in grades:
+        path = grades[key[5:]]["demonstrated_measurement"]["source"]
+    else:
+        # Use the same source registry as the loopback atlas.
+        from .serve import RER, SOURCES
+
+        if key not in SOURCES:
+            return ""
+        path = SOURCES[key][1].relative_to(RER).as_posix()
+    return "https://github.com/FloatingPragma/observer-patch-holography/blob/main/" + path
+
+
 def checklist(route, first, joins, tasks, grades, reach, *, static):
     if route == "smart":
         groups = (
@@ -291,10 +346,11 @@ def checklist(route, first, joins, tasks, grades, reach, *, static):
     else:
         ordered = [tasks[key] for key in SHOWY_ORDER]
         groups = (
+            ("Start here · photon and electron", ordered[:2]),
+            ("After a source-linked arrival", ordered[2:7]),
+            ("Other families · independent comparisons", ordered[7:10]),
+            ("Complete the spectrum", ordered[10:]),
             ("Completed Showy experiments", SHOWY_RECORDED),
-            ("Lepton masses · next comparisons", ordered[:4]),
-            ("Other families · start in parallel", ordered[4:7]),
-            ("Complete the spectrum", ordered[7:]),
         )
         outcomes = SHOWY_OUTCOMES
         guidance = "Completed runs have a strikethrough. Keep all three target lepton masses out of fitting."
@@ -307,6 +363,8 @@ def checklist(route, first, joins, tasks, grades, reach, *, static):
     for index, (heading, items) in enumerate(groups):
         anchor = ' id="priorities"' if index == 0 else ""
         if route == "smart" and items is SMART_COMPLETED:
+            anchor = ' id="completed"'
+        if route == "showy" and items is SHOWY_RECORDED:
             anchor = ' id="completed"'
         parts.append(f'<h3{anchor}>{escape(heading)}</h3><ol class="plan-checklist" start="{numbers[items[0].key]}">')
         for item in items:
@@ -324,8 +382,8 @@ def checklist(route, first, joins, tasks, grades, reach, *, static):
                 if item.row is not None:
                     refs.append(f'<a href="#assessment-ow-{item.row:02}">Row status</a>')
                 if item.observed:
-                    source = (f' <a href="{escape(item.observed_source, quote=True)}">Record</a>'
-                              if item.observed_source and not static else "")
+                    record = evidence_url(item.observed_source, grades, static)
+                    source = f' <a href="{escape(record, quote=True)}">Record</a>' if record else ""
                     summary = "Previous result" if item.row is not None else "Scope"
                     scope = f'<details><summary>{summary}</summary><p>{escape(item.observed)}{source}</p></details>'
             else:
@@ -336,10 +394,8 @@ def checklist(route, first, joins, tasks, grades, reach, *, static):
                 links = ", ".join(f'<a href="#{key}" aria-label="Experiment {numbers[key]}">{numbers[key]}</a>'
                                   for key in item.after)
                 refs.append(f"After {links}")
-            href = item.evidence
-            if static and href.startswith("/planning/showy#"):
-                href = STATIC_PAGES["showy"] + "#" + href.split("#", 1)[1]
-            if not static or not href.startswith("/"):
+            href = evidence_url(item.evidence, grades, static)
+            if href:
                 refs.append(f'<a href="{escape(href, quote=True)}">Evidence</a>')
             references = f'<p class="plan-note">{" · ".join(refs)}</p>' if refs else ""
             attributes = " checked disabled" if completed else ""

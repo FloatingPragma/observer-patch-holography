@@ -4,8 +4,8 @@
     "key": "priority-2-reference-work",
     "effort": 3,
     "graph_title": "Calibrate complete rest work",
-    "task": "Measure complete rest work against a common reference",
-    "decision": "Independently measure how the held copy changes the energy cost of loading the charged reference, or establish that difference from a complete local energy ledger. A native neutral converter with full apparatus accounting would directly compare complete removal on the four load arms.",
+    "task": "Measure the change in reference loading work with a second copy present",
+    "decision": "Read the work of loading the same empty receiver with the second copy absent and present. Include the source, receiver and controller in each work balance. Combine the difference with the measured relocation gaps using the four-load identity. If the loading cost is available only through an additive-energy theorem, verify its support on this apparatus.",
     "evidence": "sources/pair_removal_spectroscopy",
     "observed": "Native retained exchange couples the archived source to port 1. Independently calibrated orbital clocks predict both exchange-sign records. A phase shared by all placements at the same inventory leaves every result invariant.",
     "observed_source": "/sources/pair_removal_spectroscopy"
@@ -16,7 +16,7 @@
     "effort": 3,
     "graph_title": "Meter work with both link ends",
     "task": "Test recoverable excess work tied to the link pairing at fixed separation",
-    "decision": "Keep both local occupations and the input energy fixed. Enroll a work receiver at both link ends and compare the coherent and copied link preparations with the parked gateway on the same retained starts. Keep the output pairing reads and the cold receivers' energy balance.",
+    "decision": "Enroll cold work receivers at both ends of one link. Match local occupations, input energy and separation across coherent and copied pairs, and park the gateway on a third arm. Read the pairing witness and net recoverable work on the same starts. Require a pairing-dependent difference before varying separation to test confinement.",
     "evidence": "sources/interacting_link",
     "observed": "The highest cold receiver rung heralds the native exchange into the link pair. Copying the link levels removes the pairing witness while the complete local work law agrees.",
     "observed_source": "/sources/interacting_link"
@@ -26,7 +26,7 @@
     "effort": 3,
     "graph_title": "Range a bulk charge receiver",
     "task": "Attach and independently range an interior charge receiver",
-    "decision": "Enroll a keyed receiver on the original single-charge source with a through-interior route and an independent light or material ruler. Transfer the work calibration and compare held arrival and work records.",
+    "decision": "Claim an interior baseline only when a keyed receiver answers through the proposed interior route and an independent light or material ruler ranges the same endpoints. Then transfer the original charge-source work calibration and predict held arrival and work readings.",
     "evidence": "sources/independent_bulk_rod",
     "observed": "Two authenticated surface surveys on each held carrier force incompatible round-sphere radii. The original straight Euclidean obstruction also survives, alongside the successful timed tetrahedron control.",
     "observed_source": "/sources/independent_bulk_rod"
@@ -36,7 +36,7 @@
     "effort": 3,
     "graph_title": "Measure pressure on the source",
     "task": "Meter the original controller along the volume change",
-    "decision": "Read work on the original gate, veto and reset apparatus with each source sign and admission record. Join it to the store readings and independently calibrated proper-volume changes to infer the total-work slope at opposite strains.",
+    "decision": "Read work on the original gate, veto and reset apparatus, including refused starts. Join those records to store work at opposite strains of the same source. Independently range the two proper volumes and propagate their uncertainties into the pressure inferred from the total-work slope.",
     "evidence": "sources/conditioned_transport",
     "observed": "Two metered controller controls give opposite signs of the work slope on the same clock-volume and store records. The actual controller and proper-volume calibrations decide the pressure inference.",
     "observed_source": "/sources/conditioned_transport"
@@ -44,9 +44,9 @@
   {
     "row": 24,
     "effort": 2,
-    "graph_title": "Trace charge continuity",
-    "task": "Find an excitation that carries the charge in registered service",
-    "decision": "Identify a carrier that moves charge under native delivery. Join the cooled parent, charged daughter, neutral line and complementary charge readings on the same starts and compare them with the held recorded-route and host-only controls.",
+    "graph_title": "Test a local charge current",
+    "task": "Test whether a collective excitation carries a conserved charge under ordinary service",
+    "decision": "Choose a collective charge reading and a separate signed flux meter before testing held bookings. Compare loss and gain across a fixed boundary with the time-integrated flux, including reversals and source-off trials. A local continuity match qualifies that meter for the parent, daughter and neutral-product test.",
     "evidence": "sources/held_current_release",
     "observed": "A delayed Fourier pointer outcome restores one third of the unrecorded sign, charge-arrival and orbital law on the upper emission. Pooling all pointer results recovers the sharp route law. Registered product service still gives zero transfers.",
     "observed_source": "/sources/held_current_release"
