@@ -214,12 +214,12 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('Retained optical phase reaches a third owner. Matching the final X and scalar records can leave different work histories. '
-                'The next tests seek <a href="#photon-dispersion">a free propagation phase and transverse pair on the received line</a>, '
-                '<a href="#native-four-momentum">motion work independent of phase selection</a>, '
-                '<a href="#neutral-tags">a protected charged-partner label</a> and '
-                '<a href="#boson-tags">a native scalar return with matched timed fields</a>. '
-                '<a href="#archive-ranged-optical-steps">Read the four latest experiments</a>.')
+        text = ('The ranged optical line has a longitudinal component. The metered X switch, the shared marked tag and the controlled scalar return establish separate finite premises. '
+                'The next tests seek <a href="#photon-dispersion">a different transverse receiver mode</a>, '
+                '<a href="#native-four-momentum">independent momentum and a ruler-independent work increment</a>, '
+                '<a href="#neutral-tags">a selective current that carries the tag beyond the separate turn</a> and '
+                '<a href="#boson-tags">native field correction with matched separate work records</a>. '
+                '<a href="#archive-cold-optical-carrier-phase">Read the four latest experiments</a>.')
     else:
         text = ('Read <a href="#priority-2-independent-post-echo-field">an independent field after the lender echo</a>, '
                 'test <a href="#priority-22-matched-bridge-phase-residual">the marked phase against a matched bridge reference</a>, '

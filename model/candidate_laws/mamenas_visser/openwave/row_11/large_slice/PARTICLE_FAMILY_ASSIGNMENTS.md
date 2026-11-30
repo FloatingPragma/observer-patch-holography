@@ -190,6 +190,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** The transported clock reference keeps the charged partner label under the held service. Both independently read clock bases have positive overlap in every bin. Their conserved fixed labels reduce to a constant on the marked triplet. [Marked partner tag transport](lean_lepton_evidence/marked_tag_transport/README.md)
 - **Weak bosons and scalar.** In each earlier route pair, matched persistent link values conceal a difference in the held timed electric and face readings. A supplied thresholded work record gives a one-half wrong-command rate at the same X tag and scalar flag. [Timed scalar field comparison](boson_search/scalar_timed_field_return/README.md)
 
+### Carrier phase, pooled work and controlled returns
+
+- **Photon.** The passive vacuum-relative phase is bounded by 0.04041 rad after the final cold stop. The independently calibrated extra turn produces a resolved phase. Two paths into the same pickup carry the same polarization, with longitudinal probability above 0.24035 on the common last chord. [Cold carrier phase and polarization](boson_search/cold_optical_carrier_phase/README.md)
+- **Electron.** The next booked X switch exchanges orbital work on 8.962% of tagged X arrivals with all phase records pooled. Every exchange has a matching transfer in the supplied meter, and both same-ruler controls give zero work. Native physical momentum and free kinetic work remain open. [Pooled X work](lepton_search/x_pooled_work/README.md)
+- **Neutral leptons.** On 1,498 enrolled appointments, the marked arrival and spectator preserve the joint trace, antisymmetric and symmetric traceless labels through the common turn. A single-port turn changes the label, and changing just the spectator alters the trace rate. [Collective partner tag](lean_lepton_evidence/collective_partner_tag/README.md)
+- **Weak bosons and scalar.** Local face pulses starting at appointment 12 of sweep 1000 match all eight timed field returns and the net work. A separate read of the correction store distinguishes both commands. The pulse source and store are supplied. [Booked scalar field correction](boson_search/scalar_booked_field_control/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
