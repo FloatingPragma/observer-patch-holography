@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "source_echo_scalar": ("Echo the lender contour and read the source, scratch and refund", OPENWAVE / "row_02/source_echo_scalar/README.md"),
+    "bridge_material_holonomy": ("Compare both cyclic return phases with separate bridge work meters", OPENWAVE / "row_22/bridge_material_holonomy/README.md"),
+    "live_comparison_specimen": ("Compare the implemented material exchange with a phase-sensitive joint read", OPENWAVE / "row_20/live_comparison_specimen/README.md"),
+    "native_material_sink": ("Test the complete enrolled material rotor channel for controller heat", OPENWAVE / "gravity_geometry/row26_stationarity/native_material_sink/README.md"),
     "held_oriented_lender_source": ("Hold an oriented neighbour while conjugating only the lender probe", OPENWAVE / "row_02/held_oriented_lender_source/README.md"),
     "native_coherent_sector_bridge": ("Read the transported neutral orientation on an unchanged marked sector", OPENWAVE / "row_22/native_coherent_sector_bridge/README.md"),
     "native_phase_reference": ("Audit the native comparison interface against an independent material return", OPENWAVE / "row_20/native_phase_reference/README.md"),

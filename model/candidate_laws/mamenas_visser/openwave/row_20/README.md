@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+The registered half-exchange control delivers both local phase quadratures and a mean half-rung pickup on the formed source. Rolling the source clock shifts pickup from appointment 1 to 4 and rotates the received phase. Pooling both sharp comparison signs gives the same material law. Supplied reversible controls preserve the separate endpoint laws and give opposite joint currents. [Registered exchange and comparison specimen audit](live_comparison_specimen/README.md)
+
 The literal formation collar reproduces the archived comparison and terminal records and exports sharp sign bytes. Independent native material clocks resolve opposite phase orientations around a reciprocal gateway return, with identical shared sign laws. Supplied pre-commit phases can then disagree on the auxiliary current while fitting the same ordinary records. [Native phase reference and sign interface](native_phase_reference/README.md)
 
 A supplied partial phase read before sharp commitment gives a tagged current of magnitude 0.6 on the admitted one-rung releases. A quarter-turn of the pointer phase moves the response from Y to X while preserving the entire sharp sign law. A fresh sharp commitment erases it, and the original sign-only ordinary delivery has zero corrected pickup. [Before-sign current and independent dwell](before_sign_current/README.md)

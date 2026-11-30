@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4144,
+  "surface_count": 4152,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -7181,6 +7181,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_material_sink/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_material_sink/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_refresh_work/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -10911,6 +10921,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/source_echo_scalar/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/source_echo_scalar/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_02/submission/CELL.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -13216,6 +13236,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/live_comparison_specimen/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_20/live_comparison_specimen/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_20/local_work_pickup/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -13442,6 +13472,16 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_22/archive_phase/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/bridge_material_holonomy/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/bridge_material_holonomy/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

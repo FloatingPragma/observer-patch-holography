@@ -1,5 +1,7 @@
 # Does separating the colour pair advance a clock?
 
+The triangle carries separately calibrated marked and neutral work readings after the original four-debit admission. On the three-offer upper all-plus return, the two held limbs give phase intervals around −0.419 and −0.153 radians with both bridge batteries ready, excluding a common phase and either cubic root. Zero marked work restores the limb's local polarization read. [Metered bridge phase and marked polarimeter](bridge_material_holonomy/README.md)
+
 A retained native triangle transfers the independent neutral emitter's orientation to the marked port-9 return on the four-work code. Conjugating the probe reverses the marked reading. The copied route, parked middle rotation and ordinary posted service each remove it. An independent cubic address phase leaves the local marked polarimeter unchanged. [Coherent orientation bridge and complete records](native_coherent_sector_bridge/README.md)
 
 On the four-work code, the independently emitted conjugate probes give opposite signed contact readings near ±0.110 in the work-matched clear comparison. The marked source keeps zero signed phase because its sector is orthogonal to the delivered neutral line. Both sectors register the supplied cyclic route phase with matched work. [Independent circular emission and fixed-work contact](native_nonreal_material_contact/README.md)

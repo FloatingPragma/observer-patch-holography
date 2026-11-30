@@ -32,6 +32,8 @@ Two precommit phases agree on every sharp sign law. A supplied partial read give
 
 The native replay matches 29,760 comparison bits and 2,880 terminal bits. Material phases reverse at the same paired sharp count law. Two supplied phase links produce opposite tagged currents from the same native records. [Observer records and finite implication](../row_20/native_phase_reference/README.md)
 
+The implemented exchange control exposes a transported material phase and calibrated energy pickup. Matched material marginals admit different joint currents in the coherent controls, so the transported stock cannot supply the missing comparison phase by itself. [Observer records and finite implication](../row_20/live_comparison_specimen/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
@@ -63,6 +65,8 @@ At four zero debits the positive-sign unchanged-output pair has probability one 
 The transported circular line gives a signed reading of about 0.110 in magnitude on the matched clear reference. Conjugation or reversing the contact order flips its sign. The marked code gives zero because its sector overlap is zero. [Observer records and finite implication](../row_22/native_nonreal_material_contact/README.md)
 
 The retained far triangle transfers the neutral orientation to the marked return. Its signed mean reverses under conjugation and vanishes on the near, copied and ordinary controls. The four recorded work debits precede the bridge. [Observer records and finite implication](../row_22/native_coherent_sector_bridge/README.md)
+
+The two returned limbs give different phases even with all three recorded rungs and both bridge work readings restored. Both cubic targets are excluded on that comparison. Clear and marked work have separate gaps. [Observer records and finite implication](../row_22/bridge_material_holonomy/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -100,6 +104,8 @@ Endogenous signs on both archived triangles resolve orbital quadratures that rev
 
 The fixed circular neighbour produces probe-even signed responses of about 0.02749 and 0.02668. Reversing the neighbour flips the response. Acceptance and fringe contrast reject a purely terminal scalar on both gateways. [Observer records and finite implication](../row_02/held_oriented_lender_source/README.md)
 
+The supplied coherent inverse restores both source and sign tape and cancels the contour phase. Copying the tape reduces the fringe to about one third and leaves orbital work. An external calibrated scalar survives full return. [Observer records and finite implication](../row_02/source_echo_scalar/README.md)
+
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
 The twelve-tag cell supplies local stationarity. The independent cap-composition test supplies a separate exclusion: the mean modular collar changes linearly with the number of independent identical copies, while the signed-action standard deviation has the required square-root scaling. A changed comparison erases the collar and preserves the action distribution. Consequently the fluctuation measurement alone cannot identify gravitational coupling to the collar. Establish ordinary stress and geometry on a common preparation first. If the collar and the changed-comparison control can be implemented on that same region, compare their independently normalized active-source readings, including pressure, at the same ordinary coupling. The gravity subtraction theorem additionally requires the proper-ball boost and collar scaling with radius. Finding those premises on common material could serve both ordinary and excess gravity. A galaxy-level comparison also requires the spatial source distribution. [Stationarity implication](../gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md) · [Finite composition theorem and changed comparison](../gravity_geometry/row19_overlap/astronomical_identification/README.md) · [Measured overlap work and gravity premises](../gravity_geometry/row19_overlap/README.md)
@@ -113,6 +119,8 @@ The full negative count leaves about 3.17 nats per centre word. A degenerate exp
 The peer recovers all 27,648 matched gateway words. Level-13 comparison bits agree while endpoint-local meter bits can differ. Two changed internal words give the same later observer records. [Retained peer words and internal controls](../gravity_geometry/row26_stationarity/controller_record_custody/README.md)
 
 All 27,648 reciprocal words clear on correct-copy reset. Returning or dumping the released rungs gives distinct net work on the same ranged volumes. A native internal bit exchange hides a full bit-gap difference from later detector records. [Observer records and finite implication](../gravity_geometry/row26_stationarity/refresh_cycle_ledger/README.md)
+
+The 409-owner wide replay regenerates 4,711,680 internal bits and 471,168 detector bits. Every paired outer clock population agrees before and after each turn. A separate supply transfers a resolved positive gap on the same centre preparation. [Observer records and finite implication](../gravity_geometry/row26_stationarity/native_material_sink/README.md)
 
 ## Measured premises and their domains
 

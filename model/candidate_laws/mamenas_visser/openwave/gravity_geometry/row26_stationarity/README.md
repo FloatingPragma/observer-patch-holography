@@ -1,5 +1,7 @@
 # OW-26 · Can boundary measurements supply the microscopic stationarity premise?
 
+Full archive regeneration excludes the enrolled resident rotor means as the sole sink of positive refresh work. Both independently calibrated stations resolve a supplied work payment on the same centre preparation. [Native material and separate work store](native_material_sink/README.md)
+
 The complete write and reset budget separates a returned rung from a dumped one on the same authenticated reciprocal comparison. The two supplied completions have distinct work per measured volume change. The positional reset energy also changes on a held native same-count control. [Calibrated register cycle and finite inference](refresh_cycle_ledger/README.md)
 
 An addressed peer archive recovers all 27,648 shared eight-bit gateway words on the wide level-202 cut. The level-13 comparison bits agree while many local detector fields differ. Two admissible changes to one internal word give identical later native records. The records identify what remains available for controlled refresh, and a physical work and heat measurement is required for the original mechanism. [Native comparison record custody](controller_record_custody/README.md)
