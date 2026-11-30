@@ -1,15 +1,22 @@
 # Correctable Public-Record Capacity Specification
 
-This specification records the finite instrument and terminal-fiber capacity
-contracts. The universe-size selection use of the scalar return map is
-historical. Its original formulation is in the [capacity archive](../../docs/archive/global_capacity_selection/README.md).
-The current cosmological carrier is specified by the observation-selected
-level 202.
+This is the Pro5 acceptance contract for the direct OPH capacity readback. The
+finite construction is exact. Physical N closure remains conditional until a
+source-derived packet and a finite-size selector receipt satisfy the contract.
 
-The evaluator keeps the instrument types explicit:
-`M_0(q)=alpha(G_q)` is a multiplicative code size and its logarithm
-is the instrument's capacity in nats. Comparison with a supplied carrier
-dimension is a finite saturation test.
+Neither the operational resolution, the measured cosmological constant, nor
+the electroweak/Higgs bridge belongs to the producer cone.
+
+The official universe-level equation, after whole-fiber scalarization, is
+
+```text
+N = log M_0(U_N).
+```
+
+The finite evaluator keeps the types explicit. `M_0(q)=alpha(G_q)` is a
+multiplicative code size. After whole-fiber scalarization,
+`M_0(U_N)=F_hat_r,0(exp(N))` is the multiplicative universe readback, and its
+logarithm is compared with `N`.
 
 ## 1. Frozen capacity coordinate
 

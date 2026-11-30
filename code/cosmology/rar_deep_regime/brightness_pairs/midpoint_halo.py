@@ -13,7 +13,7 @@ from . import outer_requirement as sample
 
 HERE = sample.HERE
 PROTOCOL = (
-    HERE.parents[3] / "openwave/interval_echo/row_19/selected_collar/MIDPOINT_BULK.md"
+    HERE.parents[3] / "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/MIDPOINT_BULK.md"
 )
 
 

@@ -1,6 +1,8 @@
 # Cosmology postdiction ledger
 
-Generated deterministically by `code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py`; the JSON artifact is `code/cosmology/postdiction_ledger/runtime/cosmology_postdiction_ledger.json` (sha256 `d1117a38e6c288c3b62aeb34a6ffcf36efbe68b9a7060b95736fe01a8b432a6f`, rows digest `c056d9650c242d035369ac048fbf518c38741956f9939c8a48d06589c88ee76a`).
+Generated deterministically by `code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py`; the JSON artifact is `code/cosmology/postdiction_ledger/runtime/cosmology_postdiction_ledger.json` (sha256 `5ab7453e96df45407ec99d77cd29d6a31407629745b0801f16ad0dc6869d00e7`, rows digest `c056d9650c242d035369ac048fbf518c38741956f9939c8a48d06589c88ee76a`).
+
+The [level-202 cosmological benchmark](../../../model/README.md#cosmological-carrier-and-calibrated-postdictions) reports the exact carrier inventory and the calibrated horizon, vacuum and clock postdictions. The reserve-based capacity comparisons below are retained as historical results of this ledger's original contract.
 
 This ledger promotes nothing. Every comparison is on seen data; no row is a frozen prediction, a score, or evidence for or against OPH. Every number is read mechanically from `public_inputs.json`, `corpus_inputs.json`, or a pinned parent receipt. Sigma distances are signed as theory minus measurement over the quoted one-sigma uncertainty. The fixed verdict rule is: |sigma| < 2 consistent; 2 <= |sigma| < 3 tension; |sigma| >= 3 exceeds_three_sigma_diagnostic; an upper-bound row is consistent exactly when the theory value lies below the bound; rows without a comparison contract are not_evaluable. The (w0, wa) rows use the two-sided normal equivalent of a two-degree-of-freedom Gaussian Mahalanobis distance.
 

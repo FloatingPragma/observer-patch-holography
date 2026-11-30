@@ -39,7 +39,7 @@ COLOUR_MULTIPLICITIES = WALL.with_name("multiplicity.json")
 BELT = WALL.parents[1] / "belt_walls"
 INTACT_COLOUR = BELT / "intact.json"
 WALL_TURN = BELT / "multiplets.json"
-NEUTRAL_GUIDE = RER / "openwave/interval_echo/row_09/full_band/results.json"
+NEUTRAL_GUIDE = RER / "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/full_band/results.json"
 PHOTON = (
     RER
     / "model/candidate_laws/interval_echo/openwave/photon_identity/quantum_transfer/results.json"

@@ -1,0 +1,13 @@
+# Complete primary and exact evidence
+
+| Published clause | Observer record and finite implication | Scientific disposition |
+| --- | --- | --- |
+| A particle and its conjugate | Independently enrolled hosts and actual source stocks have opposite unit finite Coulomb-source excess. The all-input native Coulomb-clock identity attaches their recorded sectors, with nonzero calibrated gain. | PASS on the declared finite source dictionary; no universal SM species assignment. |
+| Pair annihilation | The actual retained AB postcomparison source word returns to its eligible host word. Both regional excess markers vanish. The same physical registers continue; a different delivered specimen is a distinct control. | PASS. Mandatory sharp comparison and Lueders delivery precede this use. |
+| Radiation / energy departure | Positive source generator gaps follow from the registered continuous full-M3 group in independently read observer time. The signed unknown-register wire intertwines every source observable to an identical exterior clock. The same completed charged events give source loss and recipient gain with source/helpers restored. Original-start probability is(1−2^-20)^12/324. | PASS finite neutral energy export, at the literal primary's unidentified-radiation scope. |
+| Law contribution | Theta=0 keeps charge/material transport and the same full outcome alphabet, but the actual source-time group is identity and every same-sector generator gap vanishes. Native source phase and positive energy distinguish the models. | PASS for positive source-energy clause; source-only disabled-turn tests phase separately. |
+| Positronium two/three-photon channels | The published simplest test explicitly lists these as follow-up. No channel assignment or photon identification is inferred from tags. | Follow-up, not a missing primary clause. |
+
+The bounded headline reconstructs original-start charge/departure counts, complete source-clock probabilities and phase intervals, actual mismatched-clock context records, matched source/remote ledgers and the changed-law detector laws. Generic finite Lean consumers cover generator uniqueness, center cancellation, eigenspace export and null-flow zero energy. Source-specific matrix identities, finite permutations, exact full-instrument probabilities and independent component reconstructions discharge those antecedents.
+
+Local scientific primary closure and an upstream award are distinct. A public immutable exact source and outgoing-version G6/release gates must be met before filing. The broader global observable requiring universal antiparticles, physical SM labels and positronium channels retains its separate status.

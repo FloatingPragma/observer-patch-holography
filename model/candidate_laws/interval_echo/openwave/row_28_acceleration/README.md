@@ -10,7 +10,14 @@ OPH gives a reason a global parameter could enter that description. For a null d
 
 A different OPH mechanism could reproduce the same astronomical observations. The test would specify its predictions for those same recorded quantities, propagation channels and uncertainties. Here the positive result is more local: changing routes account for a transient increase in the elapsed time reported by an observer. A two-reflector experiment below distinguishes those delays from a common homogeneous scale on this apparatus.
 
-OPH proposes a self-contained readback $N=\log M_0(\mathfrak U_N)$. Here $M_0$ is the maximum number of endogenously writable public messages distinguishable with zero error for the declared joint observers and continuations. A checked finite example closes at code size 24. Distinct extensions of that example give different sets of fixed capacities. A separate declared repair-cost map has a unique macroscopic root, with $N≈3.30294×10^{122}$ and conditional $Λℓ_★^2≈2.85345×10^{-122}$. A physical determination needs the actual federation to generate that map and those records to count its horizon entropy. [Direct construction and fixed-point checks](CAPACITY_CLOSURE.md)
+Earlier global capacity proposals and the RC-LOAD price are archived
+comparisons. The active cosmological benchmark takes the
+observation-selected level 202 as its carrier input. The finite
+zero-error observer capacity and the identification of that capacity
+with one horizon's area entropy retain their separate premises. The
+Interval Echo controls below retain their own source and calibration.
+[Current model](../../../../README.md) ·
+[Earlier proposals](../../../../../docs/archive/global_capacity_selection/README.md)
 
 There is also a test on the effective Einstein branch that does not start with a horizon. If observers reconstruct the scalar curvature $R$ and independently calibrate the trace $T$ of the non-vacuum stress tensor and $G$, the trace equation gives $4Λ=R+8πGT$ in units $c=1$. The residual must agree on held regions and histories. If the effective geometry is homogeneous and isotropic, the equivalent acceleration test with that matter convention is $3\ddot a/a=Λ-4πG(ρ+3p)$. On the vacuum branch, this gives the exact implication $\ddot a/a = π c^2/(Nℓ_★^2)>0$ in ordinary units. The growing solution also requires initially expanding comoving observers. In spatially flat expanding de Sitter, a comoving volume grows as $e^{3Hτ}$ while the horizon radius $c/H$ and its entropy stay fixed. An observer must specify which region is being ranged. These routes require measurements from the same process. A signal delay alone leaves the stress and curvature terms undetermined.
 

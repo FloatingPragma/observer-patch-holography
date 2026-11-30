@@ -322,7 +322,7 @@ def registered_pair_release(energy):
     seed = int.from_bytes(key[8:16], "big")
     calculated = pair_release(energy, home, times, True, launch_index=launch_index,
                               seed=seed, record_draw_hash=True)
-    file = HERE.parents[2] / "openwave/interval_echo/row_04/registered_release.json"
+    file = HERE.parents[2] / "model/candidate_laws/interval_echo/openwave/review_packets/row_04/registered_release.json"
     payload = file.read_bytes()
     archived = json.loads(payload)
     if (archived["registration_commit"] != commit or archived["cell"] != home

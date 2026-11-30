@@ -4,7 +4,7 @@ from hashlib import sha256
 import json
 
 ROOT=Path(__file__).resolve().parents[2]
-BASE=ROOT/'openwave/mamenas_visser'
+BASE=ROOT/'model/candidate_laws/mamenas_visser/openwave/review_packets'
 COMMIT='90ac4204bdada0145c3ace0bc8599ff4e0d5845b'
 
 

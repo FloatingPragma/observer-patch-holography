@@ -1125,7 +1125,7 @@
       ]
     },
     {
-      "path": "openwave/interval_echo/README.md",
+      "path": "model/candidate_laws/interval_echo/openwave/review_packets/README.md",
       "heading": "## Bound constituents, moving lengths and atomic levels",
       "scope": "Conditional finite-model comparison in the named research lane, with the preparation, calibration and physical-identification boundaries stated in the table's package.",
       "label_column": "Row",
@@ -2400,7 +2400,7 @@
       ]
     },
     {
-      "path": "openwave/interval_echo/row_09/development_headline/README.md",
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/development_headline/README.md",
       "heading": "# Offline replay of exposed Row 9 records",
       "label_column": "Comparison",
       "comparison_column": "Comparison",
@@ -2420,7 +2420,7 @@
       ]
     },
     {
-      "path": "openwave/interval_echo/row_30/local_research/README.md",
+      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/local_research/README.md",
       "heading": "## What the observers recover",
       "label_column": "Arm",
       "comparison_column": "Measured gapped waves",
@@ -2488,26 +2488,6 @@
       ]
     },
     {
-      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/development_headline/README.md",
-      "heading": "# Offline replay of exposed Row 9 records",
-      "label_column": "Comparison",
-      "comparison_column": "Comparison",
-      "rows": [
-        {
-          "label": "Rail and exchange herald",
-          "role": "conditional_branch"
-        },
-        {
-          "label": "Whole positive clock grid",
-          "role": "conditional_branch"
-        },
-        {
-          "label": "Signed aperture",
-          "role": "conditional_branch"
-        }
-      ]
-    },
-    {
       "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_19/README.md",
       "heading": "## Two rings give an observable target",
       "label_column": "Radius, kpc",
@@ -2527,54 +2507,6 @@
           "lane": {
             "kind": "registry_claim",
             "claim_id": "OPH-GR-SOURCE-DIRECTION-EINSTEIN-COMPOSITION"
-          }
-        }
-      ]
-    },
-    {
-      "path": "model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/local_research/README.md",
-      "heading": "## What the observers recover",
-      "label_column": "Arm",
-      "comparison_column": "Measured gapped waves",
-      "rows": [
-        {
-          "label": "Native ramp, 320 dimers",
-          "role": "conditional_branch",
-          "lane": {
-            "kind": "registry_claim",
-            "claim_id": "OPH-QFT-FINITE-TWO-SITE-ISING-HILBERT-DYNAMICS"
-          }
-        },
-        {
-          "label": "Native ramp, 768 dimers",
-          "role": "conditional_branch",
-          "lane": {
-            "kind": "registry_claim",
-            "claim_id": "OPH-QFT-FINITE-TWO-SITE-ISING-HILBERT-DYNAMICS"
-          }
-        },
-        {
-          "label": "Bounded alternate gap, 320 dimers",
-          "role": "conditional_branch",
-          "lane": {
-            "kind": "registry_claim",
-            "claim_id": "OPH-QFT-FINITE-TWO-SITE-ISING-HILBERT-DYNAMICS"
-          }
-        },
-        {
-          "label": "Bounded alternate gap, 768 dimers",
-          "role": "conditional_branch",
-          "lane": {
-            "kind": "registry_claim",
-            "claim_id": "OPH-QFT-FINITE-TWO-SITE-ISING-HILBERT-DYNAMICS"
-          }
-        },
-        {
-          "label": "Reduced unlike cost, 320 dimers",
-          "role": "conditional_branch",
-          "lane": {
-            "kind": "registry_claim",
-            "claim_id": "OPH-QFT-FINITE-TWO-SITE-ISING-HILBERT-DYNAMICS"
           }
         }
       ]
@@ -5476,7 +5408,7 @@
       ]
     },
     {
-      "path": "openwave/mamenas_visser/particle_parallel_research/evidence/row_08/modal_attachment/README.md",
+      "path": "model/candidate_laws/mamenas_visser/openwave/review_packets/particle_parallel_research/evidence/row_08/modal_attachment/README.md",
       "heading": "# Which spatial mode belongs to each native clock?",
       "label_column": "Comparison",
       "comparison_column": "Comparison",
@@ -5512,7 +5444,7 @@
       ]
     },
     {
-      "path": "openwave/mamenas_visser/particle_parallel_research/evidence/row_09/native_energy_transfer/README.md",
+      "path": "model/candidate_laws/mamenas_visser/openwave/review_packets/particle_parallel_research/evidence/row_09/native_energy_transfer/README.md",
       "heading": "# A source-linked clock-gap transfer",
       "label_column": "Measured reference",
       "comparison_column": "Measured reference",
@@ -5544,7 +5476,7 @@
       ]
     },
     {
-      "path": "openwave/mamenas_visser/row_09_native_energy_transfer/payload/README.md",
+      "path": "model/candidate_laws/mamenas_visser/openwave/review_packets/row_09_native_energy_transfer/payload/README.md",
       "heading": "# A source-linked clock-gap transfer",
       "label_column": "Measured reference",
       "comparison_column": "Measured reference",
@@ -5576,7 +5508,7 @@
       ]
     },
     {
-      "path": "openwave/mamenas_visser/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md",
+      "path": "model/candidate_laws/mamenas_visser/openwave/review_packets/row_09_submission/dependencies/model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md",
       "heading": "## Which output, rod and exterior meet the premises?",
       "label_column": "Board",
       "comparison_column": "Measured held value minus fitted \\(B+A/r\\), envelope of the two labs",
@@ -5619,6 +5551,482 @@
           "lane": {
             "kind": "registry_claim",
             "claim_id": "OPH-GEOMETRY-PORT-CHARGE-MINIMAL-COUPLING"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/charged_gateway_phase/README.md",
+      "heading": "# A neighbouring owner reads the phase on the arriving charge",
+      "label_column": "Shared comparison",
+      "comparison_column": "Shared comparison",
+      "rows": [
+        {
+          "label": "Opposite signs resolved by both receivers",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Smallest simultaneous 99% lower bound on either signed mean magnitude, given far arrival",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        },
+        {
+          "label": "Largest observed difference in far arrival frequencies between phases",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Initial location recorded",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Registered fresh comparison and delivery at the gateway",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/common_recoil/README.md",
+      "heading": "# A common clock and signed recoil meter on the formed charged stocks",
+      "label_column": "Shared comparison",
+      "comparison_column": "Shared comparison",
+      "rows": [
+        {
+          "label": "Admitted joint impulse trials on the formed donors",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Material recoil −1, 0, +1 in cyclic Fourier bins",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GEOMETRY-COMPOSITE-MOMENTUM-COVARIANCE"
+          }
+        },
+        {
+          "label": "Correct one-edge challenge echoes",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Independent Ramsey clock rate in radians per posted offer",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Upper bound on native impulse-conditioned spatial phase, both readers",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Upper bound on the corresponding native displacement",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Lower bound on either opposed displacement in the coherent control at tick 3",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GEOMETRY-COMPOSITE-MOMENTUM-COVARIANCE"
+          }
+        },
+        {
+          "label": "Largest point-estimate difference between the two held detector readings",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/cyclic_optical_recoil/README.md",
+      "heading": "# Optical recoil on the measured cyclic phase shell",
+      "label_column": "Material winding magnitude",
+      "comparison_column": "Measured photon energy loss",
+      "rows": [
+        {
+          "label": "1",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GEOMETRY-KINEMATIC-MASS-SHELL"
+          }
+        },
+        {
+          "label": "2",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GEOMETRY-KINEMATIC-MASS-SHELL"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/gateway_native_parity/README.md",
+      "heading": "# Native exit bookings select parity and erase the signed spatial reading",
+      "label_column": "Observer comparison",
+      "comparison_column": "Observer comparison",
+      "rows": [
+        {
+          "label": "Hold the kicked charge without booking the exit",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Book the sharp retained comparison",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Repeat the same native booking",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Copy the exit address before booking",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Use a calibrated unsharp pointer",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Record the marked rung jointly",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/gateway_reciprocal_impulse/README.md",
+      "heading": "# Reciprocal impulse on the coherent gateway release",
+      "label_column": "Comparison",
+      "comparison_column": "Comparison",
+      "rows": [
+        {
+          "label": "No pulse",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Opposite paired pulses",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Guarded pulses",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Unguarded pulses",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Material-only pulse",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Copy the exit address",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Immediate positions",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/native_recoil_records/README.md",
+      "heading": "# Native orbital records from the optical phase challenge",
+      "label_column": "Measured signed contrast at the larger phase magnitude",
+      "comparison_column": "Measured signed contrast at the larger phase magnitude",
+      "rows": [
+        {
+          "label": "Level 12, circular-extreme Y",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        },
+        {
+          "label": "Level 13, circular-extreme X",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/parallel_native_band/README.md",
+      "heading": "# A common public tape for two native handoffs",
+      "label_column": "Observer comparison",
+      "comparison_column": "Observer comparison",
+      "rows": [
+        {
+          "label": "First move, per original gateway arrival",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Both moves, per original gateway arrival",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Held exit X contrast after both moves, level 12",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        },
+        {
+          "label": "Held exit X contrast after both moves, level 13",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        },
+        {
+          "label": "Absolute X or Y after copying the terminal lane, pooled over successful tapes",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Difference in a first sign rate for localized inputs, original unrotated clear stocks",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/released_energy_receiver/README.md",
+      "heading": "# Cold receiver and switching work after optical release",
+      "label_column": "Observer comparison",
+      "comparison_column": "Observer comparison",
+      "rows": [
+        {
+          "label": "Selected receiver ladder step",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Hot upper-line fraction, refocused switch",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Independently clocked receiver gain",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Scheduled material phase drop",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/repeated_native_clock/README.md",
+      "heading": "# Repeating the native handoff and reading its clock",
+      "label_column": "Observer comparison",
+      "comparison_column": "Observer comparison",
+      "rows": [
+        {
+          "label": "Unchanged first reverse booking, after two active outward moves",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Calibrated empty-pair SWAP mean after each clear plate",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Selected return rate, per gateway arrival",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Independent Cartesian active-period angle",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Selected circular lines at one and two periods",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Active versus parked full held clock",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Difference between matched complex clock returns at even, odd and quarter-turn inputs",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/level202_slice/README.md",
+      "heading": "## What the two stations read",
+      "label_column": "Shared observer comparison",
+      "comparison_column": "Shared observer comparison",
+      "rows": [
+        {
+          "label": "Retained contact signs joined to charge arrival on the native face",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Active arm with a calibrated work store",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Idle control with the turns parked",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Energy requirement for the active events",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/shared_route_record/README.md",
+      "heading": "# A measurable phase on two routes with one public record",
+      "label_column": "Shared comparison",
+      "comparison_column": "Shared comparison",
+      "rows": [
+        {
+          "label": "Largest observed difference between fixed-direction public bins, per original start",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Smallest simultaneous lower bound on all-positive coherent X",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Coherent X with only the middle pulse active",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Independently forecast X for that middle-pulse word",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Largest resolved lower bound on absolute Y on the writer bench, with the phase plate off",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Upper bound on absolute Y on the level‑13 archive material, with the phase plate off",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        },
+        {
+          "label": "Largest upper bound on absolute fringe with the private direction record",
+          "role": "conditional_branch"
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/transported_phase/README.md",
+      "heading": "# Which phase can observers read after a gateway arrival?",
+      "label_column": "Conditional comparison on actual arrivals",
+      "comparison_column": "Conditional comparison on actual arrivals",
+      "rows": [
+        {
+          "label": "Lower bound on absolute Y for the installed terminal ±120° phase",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        },
+        {
+          "label": "Upper bound on absolute Y when the terminal order is recorded",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Upper bound on the change under gateway twist alone, all tested terminal settings",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Fewest arrivals in a setting, each with 4,194,304 starts",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_29/emitted_plane/README.md",
+      "heading": "# Do the two emitted lines make a transverse polarization pair?",
+      "label_column": "Delivered line on the same clock",
+      "comparison_column": "Clock gap in radians per booked reference tick",
+      "rows": [
+        {
+          "label": "First excited rung",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-EM-DISPERSION-ARMING-INTERFACE"
+          }
+        },
+        {
+          "label": "Second excited rung",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-EM-DISPERSION-ARMING-INTERFACE"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_29/sector_reach/README.md",
+      "heading": "## Independent receiver arms",
+      "label_column": "Gate and sector calibration",
+      "comparison_column": "Measured click differences, stations I and II",
+      "rows": [
+        {
+          "label": "Central antipodal, ports 1 to 2, both first triplet",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-EM-DISPERSION-ARMING-INTERFACE"
+          }
+        },
+        {
+          "label": "Central nonantipodal, ports 10 to 8, second to first triplet",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-EM-DISPERSION-ARMING-INTERFACE"
+          }
+        },
+        {
+          "label": "Held nonantipodal, ports 10 to 8, both first triplet",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-EM-DISPERSION-ARMING-INTERFACE"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_29/wide_dispersion/README.md",
+      "heading": "# Wavelength and clock records on five level-202 loops",
+      "label_column": "Word and reference",
+      "comparison_column": "Word and reference",
+      "rows": [
+        {
+          "label": "Native, uncorrected",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Same native reads, independently demodulated",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Supplied compensated coherent translation",
+          "role": "conditional_branch"
+        },
+        {
+          "label": "Supplied translation with 0.23-radian mixing",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-EM-DISPERSION-ARMING-INTERFACE"
           }
         }
       ]

@@ -8,7 +8,7 @@ from scipy.linalg import eigh
 from scipy.special import jv
 
 from model.executable_model import federation
-from openwave.interval_echo.row_08.continuous_receivers import measure as continuous
+from model.candidate_laws.interval_echo.openwave.review_packets.row_08.continuous_receivers import measure as continuous
 from .. import experiment, wall_flight
 from ..daughter_spectrum import measure as daughter
 

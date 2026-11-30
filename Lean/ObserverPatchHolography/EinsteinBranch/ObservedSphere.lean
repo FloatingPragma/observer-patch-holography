@@ -52,6 +52,25 @@ theorem vacuum_amplitude {ell area entropy curvature : ℝ}
     linarith [Real.pi_pos]
   exact (eq_div_iff entropy_ne).2 (by simpa [mul_comm] using h)
 
+/-- Once the measured area and public-record entropy are the horizon
+readings of this carrier, the vacuum amplitude follows from the census. -/
+theorem calibrated_level202_amplitude {pixel ell area entropy curvature : ℝ}
+    (ell_ne : ell ≠ 0) (curvature_ne : curvature ≠ 0)
+    (area_readback : area = cells level * (pixel * ell ^ 2))
+    (entropy_readback : entropy = area / (4 * ell ^ 2))
+    (horizon_area : area = 12 * Real.pi / curvature) :
+    curvature * ell ^ 2 = 3 * Real.pi / (cells level * pixel / 4) := by
+  rw [← horizon_entropy ell_ne area_readback entropy_readback]
+  exact vacuum_amplitude ell_ne curvature_ne entropy_readback horizon_area
+
+/-- With the separately calibrated matter-to-vacuum ratio at the observer's
+present epoch, the flat dust-plus-vacuum clock gives a present rate. -/
+theorem present_clock_rate {vacuum ratio measured : ℝ}
+    (ratio_nonneg : 0 ≤ ratio)
+    (clock_readback : measured = vacuum * Real.sqrt (1 + ratio)) :
+    measured ^ 2 = vacuum ^ 2 * (1 + ratio) := by
+  rw [clock_readback, mul_pow, Real.sq_sqrt (by linarith)]
+
 /-- Adjacent level rates bracket the interval for the declared calibrated
 vacuum-rate family; strict antitonicity excludes all other levels. -/
 theorem interval_identifies_level (rate : ℕ → ℝ) (decreasing : StrictAnti rate)
@@ -73,6 +92,8 @@ theorem interval_identifies_level (rate : ℕ → ℝ) (decreasing : StrictAnti 
 assert_no_sorry observed_cells
 assert_no_sorry horizon_entropy
 assert_no_sorry vacuum_amplitude
+assert_no_sorry calibrated_level202_amplitude
+assert_no_sorry present_clock_rate
 assert_no_sorry interval_identifies_level
 
 end OPH.EinsteinBranch.ObservedSphere

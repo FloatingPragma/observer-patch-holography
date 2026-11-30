@@ -9,8 +9,8 @@ from pathlib import Path
 
 import numpy as np
 
-from openwave.interval_echo.row_19.selected_collar import midpoint_clocks as clocks
-from openwave.interval_echo.row_19.selected_collar import parked_energy_charge as source
+from model.candidate_laws.interval_echo.openwave.review_packets.row_19.selected_collar import midpoint_clocks as clocks
+from model.candidate_laws.interval_echo.openwave.review_packets.row_19.selected_collar import parked_energy_charge as source
 from .ordinary import compare as ordinary_signals
 
 HERE = Path(__file__).resolve().parent

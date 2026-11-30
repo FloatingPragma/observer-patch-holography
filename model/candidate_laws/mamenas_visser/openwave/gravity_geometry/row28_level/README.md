@@ -2,6 +2,16 @@
 
 The original Planck benchmark and the independent distance-and-age scale test each select **level 202** as the sole uniform fourfold icosahedral screen on the stated branch. Its capacity has decimal exponent **122**. The flagship and vacuum papers give the screen formula explicitly. A separate distance and galaxy-clock comparison here returns the same unique integer without using the Planck cosmological parameters or a calibrated sound horizon. The source rule that chooses a physical level and the operational conversion of its records into proper horizon area are distinct from this astronomical determination. [Flagship screen construction](../../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L1) · [Vacuum and expansion theorem](../../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L401)
 
+The cosmological simulator now uses this observation-selected integer as
+its carrier premise. Run `python -m model cosmology` from the repository
+root for the exact census and conditional postdictions. With the displayed
+area assignment, the vacuum horizon time is 17.6920 Gyr. With the Planck
+matter fraction 0.3153 on the stated flat dust-plus-vacuum clock history,
+the present expansion rate is 66.7912 km/s/Mpc and the elapsed proper
+time of a comoving observer is 13.9183 Gyr. The 4.284-standard-deviation
+amplitude discrepancy remains part of the calibration record.
+
+
 The precision comparison depends on how observers relate spectral redshift to clocks. Standard CMB data by themselves put level 202 only 0.35 posterior standard deviations below the mean. Adding BAO gives 4.28. A fitted spectral change predicts a standardized event-duration stretch of 1.9804 at measured redshift one. Allowing that change and including the independent supernova width measurement puts the level 1.45–1.82 posterior standard deviations below the mean, depending on how population drift is modelled. The native two-clock experiment measures different return times, and the identification with astronomical clocks remains open. [Measurements, finite clock check and replay](observer_comparisons/README.md)
 
 ## Which integer?
@@ -17,7 +27,7 @@ The whole-screen construction begins with 20 faces, replaces every face with fou
 
 Planck's published flat-ΛCDM central parameters $H_0=67.36$ km/s/Mpc and $\Omega_\Lambda=0.6847$ imply $N=3.31259\times10^{122}$ and $\Lambda=1.08914\times10^{-52}$ m⁻². The level-202 value of Λ is 1.682% lower, within the benchmark's approximate 2.7% uncertainty. The dimensionless screen value is $\Lambda_{202}\ell_P^2=2.7972892117\times10^{-122}$. [Planck cosmological parameters](https://arxiv.org/abs/1807.06209) · [Full calculation](results.json)
 
-The continuous repair-pricing and electroweak proposals give a second check of the scale. Using their own source pixel, finite presence, Poisson, RC-LOAD and the electroweak baseline give fractional levels 201.98329, 201.98503, 201.98566 and 202.03405. Every branch lies in the logarithmic nearest-level basin $[N_{202}/2,2N_{202}]$. None of their exact central capacities equals $5P4^{202}$. RC-LOAD is 1.9684% lower and the electroweak bridge is 4.8340% higher. A physical rounding or finite-band law would have to specify how either continuous output selects a permitted sphere. The source documents explicitly identify the branches as conditional and target-exposed. [Pricing input](../../../../interval_echo/openwave/row_28_acceleration/anchor_calibration/rc_load_source_only_certificate.json) · [Other source branches](../../../../../../code/capacity_readback/manifests/n_closure_branch_certificate.json)
+The archived continuous repair-pricing and electroweak proposals provide a historical comparison. Using their own source pixel, finite presence, Poisson, RC-LOAD and the electroweak baseline give fractional levels 201.98329, 201.98503, 201.98566 and 202.03405. Every branch lies in the logarithmic nearest-level basin $[N_{202}/2,2N_{202}]$. None of their exact central capacities equals $5P4^{202}$. RC-LOAD is 1.9684% lower and the electroweak bridge is 4.8340% higher. A physical rounding or finite-band law would have to specify how either continuous output selects a permitted sphere. The source documents explicitly identify the branches as conditional and target-exposed. [Pricing input](../../../../interval_echo/openwave/row_28_acceleration/anchor_calibration/rc_load_source_only_certificate.json) · [Other source branches](../../../../../../code/capacity_readback/manifests/n_closure_branch_certificate.json)
 
 ## A sound-ruler-free test across every level
 
@@ -46,7 +56,7 @@ The proposed canonical-area allocation is **0.4077421 nats per carrier cell**. T
 
 The registered native service acts on a supplied level. For every finite level the specified formation has nonzero probability of heralding only first-triplet x preparations. Their self and inter-port SWAP signs are then positive, with zero subsequent contrast. This is an explicit admissible history of the registered preparation on each level. Global census distinguishes their sizes; the transition law allows them all. A mechanical cosmological selection could come from an additional source-level closure or physical horizon condition. The OpenWave criterion asks for that mechanism before crediting Λ as intrinsic. [Official criterion](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion)
 
-## Intrinsic selection and two clocks
+## Archived pricing and the two-clock test
 
 With the same source certificate in the continuous price and the integer screen formula, the price corresponds to depth **201.985659**. The continuous root lies strictly between two whole levels. An independently decoded microscopic repair bit establishes a native information writer; the extensive information density alone gives no size dependence from which to choose the horizon. The separate spectroscopy experiment sends a repeatable transition and a polarization transient along the same gateway, including a small intrinsic blueshift superposed on a supplied common expansion. [Intrinsic pricing and native writer](intrinsic/README.md) · [Same-path measurement and population comparison](../spectral_duration/README.md)
 

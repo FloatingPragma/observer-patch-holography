@@ -1,25 +1,18 @@
 # Correctable Public-Record Capacity
 
-Exact finite contracts, controls, and archived candidate audits for the OPH
-capacity map. The canonical producer (label Pro5) is
+On a declared observer instrument, the compound confusability graph gives
+the largest code its authorized recipients can read without error. For a
+complete terminal fiber, the finite evaluator retains every attainable
+code size and reports a scalar when all terminal quotients give the same
+answer. The logarithm of the code size is capacity in nats.
 
-```text
-N = log M_0(U_N),
-F_set,r,epsilon(D) = {M_epsilon(q): q in Omega_tilde(r,D)},
-M_0(q) = alpha(G_q).
-```
-
-The first line is the direct global proposal; the next two lines are its typed
-finite implementation.
-
-The operational resolution, electroweak/Higgs bridge, and measured
-cosmological constant are independent downstream comparisons. They never
-define the direct map. The bounded counterfamily has verdict
-`NOT_EVALUABLE_INCOMPLETE_CAPACITY_SOURCE_ANTECEDENT`. The
-generation-register packet supplies exact all-rung capacity arithmetic and
-finite source-contract checks on rungs one through six. Universal all-rung
-membership in the complete A1--A3 source contract and the executable-to-Lean
-membership bridge are open. No universe-level physical `N` is emitted.
+The former global size-selection proposal is archived. Historical
+receipts remain reproducible against the original readback specification.
+The cosmological simulator takes level 202 as an observer-calibrated
+carrier input. The finite controls below test how observers establish
+recoverable capacity, including the horizon-record premise.
+[Current benchmark](../../model/README.md#cosmological-carrier-and-calibrated-postdictions) ·
+[Archived global proposal](../../docs/archive/global_capacity_selection/README.md)
 
 The independent finite (A_5) control is summarized in
 [`A5_FINITE_CONTROL_STATUS_2026-07-20.md`](A5_FINITE_CONTROL_STATUS_2026-07-20.md).
@@ -36,7 +29,7 @@ Two receivers on the twenty-owner Interval Echo board also test what a missing o
   exact channel contract, decoder-search correctness argument, independent
   replay and exhaustive controls, and downstream receipt comparison for the
   public-checkpoint numerical repair under issue #1033.
-- [`F_READBACK_SPEC.md`](F_READBACK_SPEC.md) is the Pro5 acceptance contract:
+- [`F_READBACK_SPEC.md`](F_READBACK_SPEC.md) preserves the original Pro5 contract for replay:
   complete terminal fiber, atom readouts, endogenous reachability, frozen
   publicness, global joint kernels, compound confusability graph, exact and
   approximate correctable capacity, carrier saturation, scalarization,

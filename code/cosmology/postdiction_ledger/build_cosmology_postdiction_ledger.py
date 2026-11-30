@@ -1349,6 +1349,10 @@ def render_markdown(receipt: dict[str, Any], receipt_sha256: str) -> str:
         f"the JSON artifact is `{PACKAGE}/{RECEIPT_NAME}` (sha256 `{receipt_sha256}`, "
         f"rows digest `{receipt['rows_sha256']}`).",
         "",
+        "The [level-202 cosmological benchmark](../../../model/README.md#cosmological-carrier-and-calibrated-postdictions) "
+        "reports the exact carrier inventory and the calibrated horizon, vacuum and clock postdictions. "
+        "The reserve-based capacity comparisons below are retained as historical results of this ledger's original contract.",
+        "",
         "This ledger promotes nothing. Every comparison is on seen data; no row is a "
         "frozen prediction, a score, or evidence for or against OPH. Every number is "
         "read mechanically from `public_inputs.json`, `corpus_inputs.json`, or a pinned "

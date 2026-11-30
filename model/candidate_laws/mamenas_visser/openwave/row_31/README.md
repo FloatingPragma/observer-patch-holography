@@ -2,9 +2,9 @@
 
 **OW-31 is locally Partial.** Two distinguishable mobile colours form a spatially bound standing wave on the monitored cycle. Its clock resolves attenuation with zero phase advance. On the separate central-source preparation the second and third proposed hydrogen-like binding energies both lie in a measured spectral gap. A hydrogenic energy series is unestablished. [Bound-pair records](../row_17/results.json) · [Central-source counts and booking tapes](results.json) · [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L137)
 
-[Two material references and the passive all-sign clock](material_reference/README.md) · [Earlier local review](../../../../../openwave/mamenas_visser/row_31/README.md)
+[Two material references and the passive all-sign clock](material_reference/README.md) · [Earlier local review](../review_packets/row_31/README.md)
 
-A central source now produces a damped resonance on the same moving mark. A separate calibrated exposure also couples that mark to diffusing electric tags. [Moving clock and central-source spectroscopy](central_probe/README.md) · [Current local packet](../../../../../openwave/mamenas_visser/row_31_premises/README.md)
+A central source now produces a damped resonance on the same moving mark. A separate calibrated exposure also couples that mark to diffusing electric tags. [Moving clock and central-source spectroscopy](central_probe/README.md) · [Current local packet](../review_packets/row_31_premises/README.md)
 
 ## Clock on a moving bound pair
 

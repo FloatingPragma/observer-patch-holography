@@ -2,6 +2,22 @@
 
 **The three minima and their mass hierarchy are demonstrated on the each-turn charged-return guide. OW-11 is Partial on Mamenas–Visser.** The daughter counts independently order three preparations as light, middle and upper. Two laboratories' recoil measurements on the reoriented fine chart give **1 : 206.7585 : 3477.3370** and **1 : 206.7265 : 3476.7989**. A frequency-only detector on the same input can identify about 77.5% of the launch tags when each return is observed and about 64.8% when the comparison is deferred. The latter difference distinguishes the contribution of the measurement to the three physical readouts. [Design](DESIGN.md) · [New counts, held predictions and source digest](results.json) · [Three-tag daughter and recoil records](../../../../experiments/mamenas_visser_family_measurements/electron_prediction/cyclic_service/README.md)
 
+The archived one-mark donors support a separate mass-blind test. Across three recording cadences, neither station records the compensated source-to-receiver daughter event. Recording the intermediate orbital changes the ordinary line and exchange readings. The blind decoder assigns no native family role. [Charge, spin, exchange and daughter records](mass_blind/README.md)
+
+On these same 18 donors, a retained three-contact face produces charge arrivals. The arriving orbital phase distinguishes opposite circular neutral standards with up to 1.11814 percentage points of total variation per start. Copying the route before the last contact erases this distinction. An independent charged-parent and daughter assignment remains open. [Mass-blind arrivals and control](arriving_tags/README.md)
+
+On 240 held sphere donors, both stations independently assign 144 charged orbital tags. Their level-13 daughter records strictly favour 0 → 1 → 2 → 0 on the supplied face, including in the axial and route-recording controls. The finite direction implication excludes an ordering of these three tags on that instrument. [Held formation excerpts and daughter records](held_daughter_order/README.md)
+
+Exact Cartesian parent heralds still give a cycle at both levels. The axial input now reverses it. With a recorded route, the transported frame reads the original charged line on every arrival. The balanced-arrival theorem shows why any strict directional asymmetry in the raw flagged matrix must form a cycle. [Heralded parent comparison and finite balance theorem](heralded_parent_order/README.md)
+
+With matched circular parent and daughter readers, both stations resolve 2 → 1 → 0 on the coherent emitted arm at both levels. Two strict arrows suffice to fix that order by the finite direction theorem. The matched Cartesian arm cycles. With the parent preparation held fixed, the alternate-basis readings also differ from predictions obtained by reprocessing saved line records. The established order is for the specified orbital instrument. [Calibrated alternate readers and controls](matched_axis_order/README.md)
+
+Keeping the circular readers fixed and reversing the incident neutral helicity reverses the two directed daughter comparisons. Both rankings follow from the finite direction implication on their respective inputs, even after conditioning on the same final charge arrival and equally weighting the eight sign histories. Independent charged-species identification remains open. [Helicity intervention and signed charge census](neutral_helicity_order/README.md)
+
+A separately calibrated partial advance meter can read intermediate material occupancy and preserve the opposite orbital orders on the same daughter events. Both meter indications retain a resolved daughter contrast at gain near 0.60, while a sharp meter leaves no resolved order. The finite instrument relation specifies the surviving interference for this meter. [Joint advance and daughter records](advance_meter_order/README.md)
+
+Two partial advance settings recover both route contributions and their interference. Independent sharp records and a third held gain verify the reconstruction. For one selected daughter, a passive noisy-tag inversion requires a negative unadvanced rate, while the independently measured sharp rate is positive. [Route reconstruction and finite probability exclusion](advance_history_reconstruction/README.md)
+
 ## Which premise gives exactly three minima?
 
 Let \(g_j\) be a standing phase read on charged role \(j\) per accepted material service. On the measured translating guide the two-service word has trace \(2\cos(2g_j)\cos(2q)\). The finite OPH phase-shell theorem implies
@@ -32,3 +48,27 @@ OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mame
 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_11
 (cd Lean && lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_11/BandMinima.lean)
 ~~~
+
+Three calibrated terminal probes read signed material transfer on the same events as the charged daughter. The transfer balances across the face. At the same signed transfer and contact signs the axial parent's daughter still gives a helicity gap above 4.045 percentage points. Copying the route bounds the gap below 0.01004 points. [Terminal transfer and daughter records](terminal_impulse_daughter/README.md)
+
+An independently calibrated phase reference after the matched face delivery resolves all three orbital labels in the two-mark outputs. The same probe gives equal signed collection probabilities for all three daughters, with measured gaps below 0.234 percentage points. The finite opposite-sector comparison fixes the equality on actual transfer outcomes. [Daughter discrimination and signed collection](current_probe_tradeoff/README.md)
+
+A supplied coherent continuation resolves one-mark collection differences among the three orbital labels at fixed recorded signs. Adjacent gaps exceed 3.723 percentage points, while the copied and parked controls bound their gaps below 1.132 points. Pooling final quadrature outcomes gives one-half collection for every label by the finite balance identity. [Coherent collection and balance](coherent_probe_exit/README.md)
+
+A supplied sign controller acts on both registers before the terminal rotor reading. With every continuation outcome counted, adjacent orbital collection gaps exceed 4.299 percentage points. Transparent and copied control gaps stay below 0.216 points. Relabeling saved positions alone does not change either raw rotor reading. [Active collection and finite alignment](feedforward_probe_exit/README.md)
+
+After 256 forward native services the terminal mark and impulse stay fixed. Withholding the chosen sequence bounds all receiver-event gaps between the three original tags below 0.374 percentage points on the calibrated assembly. Keeping the word preserves the full orbital read in the transported frame. [Native service and orbital memory](native_service_memory/README.md)
+
+The full frozen USB windows contain 989 singleton donors. The mass-blind search compares all 29,670 retained triangle schedules and resolves an orbital-dependent transfer on each donor's selected signed event. All of the charge records agree for conjugate preparations against the real archived clear references. Pooling signs erases the orbital dependence. A separate shared-scale check excludes every triple in the registered 272-line native dictionary and all four triples from independently weighed optical returns. The supplied reoriented monitored guide remains compatible with both physical ratios. [Exhaustive face comparison](native_face_census/README.md) · [Shared-scale screen](ratio_census/README.md)
+
+A local replay generates level-14 formation histories, including three singly marked sources, using at most ten cells' booking dynamics per record. The same algorithm matches all 283 sampled histories on My Passport. [Sparse formation replay and records](sparse_formation/README.md)
+
+Four connected level-202 slices supplied fresh marked donors. They reproduce orbital-dependent charge transfer on the retained face. The lower charged rung with two excited collectors occurs in the work-assisted arm. The calibrated idle arm records zero such events. [Level-202 slice and two-station records](level202_slice/README.md)
+
+The longer aligned eight-shot schedule now has a 24-sweep level-202 trajectory over 235 reporting cells. A fixed-halo density solver independently reproduces all shared signs and detector bits. A chopped boundary alters the reported clicks. [Audited dynamic slice](long_slice/README.md)
+
+The mass-blind level-202 search reads 643,584 contact banks. Some gateway clocks allow one neutral excitation energetically. The measured gaps exclude two copies on the same clock. The held cold gateway gives balanced transfers with inherited charged and clear rungs. [Contact-clock census and held cold comparison](seam_search/README.md) · [Separate two-law launch-phase comparator](../../../../experiments/lepton_law_comparison/README.md)
+
+A matched positive control reconstructs level-202 endpoint stocks from the 48-sweep records. On three same-sector gateways, two receivers jointly read a lower source rung and an excited destination rung in 2,096,137 heralded transfers. Both cold-source and separate-delivery controls give zero. [Registered neutral clock transfer](particle_control/README.md)
+
+The same-event cold graph on the held native seam rules out all six assignments on its calibrated spectra. The smallest resolved neutral gap exceeds the full charged span by more than 0.20447 radians per tick. The supplied resonant router validates the required downward graph. On the triangle, two separate clear collectors can excite on the same downward transfer when the work store supplies energy. The observed gaps require more than 1.08437 radians per tick of work on those events. [Cold decay graph](decay_graph/README.md) · [Two independent collector reads](two_collector_work/README.md)

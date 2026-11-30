@@ -77,13 +77,13 @@
   "law": {
    "fulfilled": 0,
    "partial": 0,
-   "open": 143,
+   "open": 142,
    "fails": 0
   },
   "designer": {
    "fulfilled": 0,
    "partial": 0,
-   "open": 31,
+   "open": 33,
    "fails": 0
   },
   "import": {
@@ -246,8 +246,8 @@
   },
   {
    "id": "PR-17",
-   "name": "proposed fundamental numerical parameters P and N",
-   "statement": "P and N are the two proposed fundamental free numerical parameters. The screen-grain proposal P = phi + sqrt(pi)/A_T(P) has an interval-certified fixed point, and the capacity proposal N = log M_0(U_N) is not evaluable on the incomplete source antecedent.",
+   "name": "Local screen-grain calibration",
+   "statement": "The local screen-grain ratio P specifies the area per cell in Planck areas once physical map selection, typed same-quantity identification and Thomson endpoint transport are established.",
    "type": "numerical_input",
    "role": "designer",
    "status": "open",
@@ -1246,18 +1246,8 @@
   },
   {
    "id": "PR-126",
-   "name": "complete target-blind capacity readback",
-   "statement": "For the direct capacity map N = log M_0(U_N), every terminal quotient is reachable with a completeness certificate for its fiber, the correctable capacity is equal on every state of one complete terminal fiber, and every counted public record ends an endogenous history that reads no capacity label, target record, measured Lambda, rho_op or electroweak value. Record algebras supply the atom readouts of the public sections, every authorized continuation supplies a complete joint checkpoint kernel, the compound confusability graph carries every support-overlap edge with a decoder certificate for M_epsilon(q), refinements create no new confusability, and trial-universe constructors do not expose the expected readback.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-127",
-   "name": "Capacity-closure slack selector",
-   "statement": "An exact transfer or fiber recurrence, or a sharp seam theorem with its subleading term and regulator control, gives a slack law with s(D*) = 0 < s(D) for every other admissible carrier dimension D, which selects the universe capacity.",
+   "name": "Complete target-blind finite capacity readback",
+   "statement": "For a declared finite instrument, the observable record atoms, authorized joint checkpoint kernels and complete support-overlap graph determine the correctable capacity, without reading a target capacity.",
    "type": "derivable",
    "role": "law",
    "status": "open",
@@ -1266,8 +1256,8 @@
   },
   {
    "id": "PR-128",
-   "name": "capacity readback branch choices",
-   "statement": "The capacity readback selects one branch on each declared menu: BR-1 reserve semantics (Poisson survival e^(-P/24), presence survival 1 - P/24, or no exclusion), BR-2 reserve attachment (one unit per equal-area cell, or reserve priced on the 3K shared edges), BR-3 count effect of the readback record (X+, X0, X-, X=), BR-4 subfederation marking (K0, K1, K2), BR-5 symmetry quotient (S-, S0, S+) and BR-6 the Cap_read family (CAP-L and three alternatives, CAP-B barred).",
+   "name": "Declared settings of a finite capacity instrument",
+   "statement": "Capacity comparisons retain the preparation, allowed readings and continuations, marking and relabeling convention of the same finite instrument.",
    "type": "declared",
    "role": "designer",
    "status": "open",
@@ -1860,6 +1850,26 @@
    "statement": "The same physical sector supplies production and decay amplitudes with a gauge-independent complex resonance pole, a positive width and channel residues compatible with its quantum numbers and predicted couplings.",
    "type": "derivable",
    "role": "law",
+   "status": "open",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "id": "PR-205",
+   "name": "Observation-selected spherical subdivision level 202",
+   "statement": "The cosmological simulator is supplied with the observation-selected uniform level L=202: four child triangles per parent, twenty root faces, and one echosahedron per triangle. The observational selection uses the common area and horizon calibration with the stated flat dust-plus-vacuum clock and tracer model.",
+   "type": "calibration",
+   "role": "designer",
+   "status": "open",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "id": "PR-206",
+   "name": "Present matter fraction in the flat background benchmark",
+   "statement": "The radiation-free benchmark sets the matter fraction at a=1 to the Planck 2018 base flat Lambda-CDM benchmark value 0.3153 and conserves pressureless matter thereafter.",
+   "type": "calibration",
+   "role": "designer",
    "status": "open",
    "evidence": [],
    "note": ""

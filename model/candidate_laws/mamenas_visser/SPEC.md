@@ -2,6 +2,17 @@
 
 Piotr Mamenas and Maarten Visser’s law assigns a six-level register to each of the 12 ports of an icosahedral cell with 30 seams and 20 faces. Two rank-three projectors $P_0,P_1$ resolve the register into two sectors. A port observer can commit its sector label and later compare it with a second reading. Within either sector the observer can also compare a phase with a prepared reference. [Implementation](candidate.py) · [Port calibration](../../experiments/mamenas_visser/README.md#declared-construction)
 
+## Cosmological carrier input
+
+The cosmological benchmark uses the uniform level-202 subdivision selected
+by compared astronomical distances and clocks on the stated calibrated
+branch. The law acts at the declared level of each experiment. The
+cosmological census is exact, and computing native addresses uses the
+certified local formation instrument. Horizon entropy attaches only
+when the calibrated area and recoverable records refer to the same
+physical horizon. [Whole-screen comparison](openwave/gravity_geometry/row28_level/README.md) ·
+[Level-202 formation instrument](../../experiments/mamenas_visser_formation/sphere_slice.py)
+
 ## A booked seam
 
 For port $p$, let $v_p$ be its unnormalized icosahedral coordinate, $\widehat{v}(x)=v\times x$, and $\sigma$ replace the golden ratio in the coordinates by its algebraic conjugate. The proposal allows a Hermitian $Q_p$. The registered experiments use $Q_p=0$. On an ordered seam $e=(a,b)$, set

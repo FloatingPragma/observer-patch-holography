@@ -79,6 +79,12 @@ chosen using comparison data are calibration inputs;
 agreement with those inputs is not an independent prediction. Changes to the
 construction or interpretation must preserve that input ancestry.
 
+For the cosmological benchmark, treat level 202 as an observation-selected
+carrier input. Cite the distance and clock records that select the integer.
+Carry the cell-area, physical horizon capacity and comoving clock premises
+through the finite postdictions. The archived size-selection proposals are
+historical comparisons. [Executable cosmology benchmark](model/README.md#cosmological-carrier-and-calibrated-postdictions)
+
 ## Progress tracking
 
 Progress is tracked in two places, described in
@@ -116,6 +122,12 @@ Mamenas-Visser results. Each assessment names the actual law, preparation and
 observer instrument; a result transfers only through an explicit proved
 connection on the claimed domain.
 
+Use the [OpenWave submission archive](openwave/README.md) for exact packages
+filed, finalized for filing, or explicitly requested for submission preparation.
+Start each package name with its date and row; append `under-preparation` for
+a preparation. Keep working research drafts, HOLD reviews and additional
+experiments in the tested law's OpenWave directory.
+
 Any work aimed at a row of the OpenWave comparison table follows the
 [OpenWave submission guidelines](docs/OPENWAVE_SUBMISSION_GUIDELINES.md):
 research toward a row, a row packet, an audit, and every pull request to
@@ -129,6 +141,9 @@ openwave-labs/openwave. Read them in full before such work.
   OpenWave mark and does not make a row submittable. The OpenWave maintainers
   decide the pin and every cell, and a row computed on a law other than the
   pinned candidate needs a pin move.
+- Submit each result row in a separate pull request. A row's PR may include
+  its required law repin. Assess readiness and audit the final package for
+  each row independently.
 - Do not claim that a law produces a property when the evidence only shows a
   consequence of something supplied by construction. Every claimed test answers
   what possible run outcome would falsify it, and runs a changed law that keeps

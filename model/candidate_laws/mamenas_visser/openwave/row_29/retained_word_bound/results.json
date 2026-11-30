@@ -1,0 +1,377 @@
+{
+  "physical_cycle": [
+    0,
+    1,
+    5,
+    4,
+    2,
+    3,
+    9,
+    8,
+    6,
+    7,
+    10,
+    11
+  ],
+  "alternating_calendar": {
+    "ordered_physical_contacts": [
+      [
+        1,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "exact_uniform_amplitude_derivative_imaginary_coefficient": "0",
+    "twist_diagnostic": [
+      {
+        "twist": 0.25,
+        "surviving_amplitude": 0.999566035012,
+        "phase_per_word": 0.0,
+        "loss_per_twist_squared": 0.00694344
+      },
+      {
+        "twist": 0.125,
+        "surviving_amplitude": 0.9998914969801,
+        "phase_per_word": 0.0,
+        "loss_per_twist_squared": 0.006944193
+      },
+      {
+        "twist": 0.0625,
+        "surviving_amplitude": 0.9999728735092,
+        "phase_per_word": 0.0,
+        "loss_per_twist_squared": 0.006944382
+      },
+      {
+        "twist": 0.03125,
+        "surviving_amplitude": 0.9999932183313,
+        "phase_per_word": 0.0,
+        "loss_per_twist_squared": 0.006944429
+      }
+    ]
+  },
+  "all_contact_calendar": {
+    "ordered_physical_contacts": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "exact_uniform_amplitude_derivative_imaginary_coefficient": "0",
+    "twist_diagnostic": [
+      {
+        "twist": 0.25,
+        "surviving_amplitude": 0.9975079992699,
+        "phase_per_word": -1.31114643e-05,
+        "loss_per_twist_squared": 0.039872012
+      },
+      {
+        "twist": 0.125,
+        "surviving_amplitude": 0.9993752212974,
+        "phase_per_word": -1.6486525e-06,
+        "loss_per_twist_squared": 0.039985837
+      },
+      {
+        "twist": 0.0625,
+        "surviving_amplitude": 0.99984369413,
+        "phase_per_word": -2.06385e-07,
+        "loss_per_twist_squared": 0.040014303
+      },
+      {
+        "twist": 0.03125,
+        "surviving_amplitude": 0.9999609165823,
+        "phase_per_word": -2.58076e-08,
+        "loss_per_twist_squared": 0.04002142
+      }
+    ]
+  },
+  "supplied_dimer_translation": [
+    {
+      "twist": 0.25,
+      "phase_per_word": 0.0416666666667
+    },
+    {
+      "twist": 0.125,
+      "phase_per_word": 0.0208333333333
+    },
+    {
+      "twist": 0.0625,
+      "phase_per_word": 0.0104166666667
+    },
+    {
+      "twist": 0.03125,
+      "phase_per_word": 0.0052083333333
+    }
+  ],
+  "archived_observer_crosscheck": {
+    "archive_sha256": "19325b970c0d3202bae877138c61ab8936b708d2235407287bd9d8bc0b5db5e6",
+    "original_starts_per_bank": 1048576,
+    "simultaneous_contrast_radius": 0.004829748612203396,
+    "labs": [
+      {
+        "seed": 301127,
+        "modes": [
+          {
+            "winding": 0,
+            "spatial_XY": [
+              0.3329639434814453,
+              -0.0002498626708984375
+            ],
+            "word_1_XY": [
+              1.0,
+              0.0010833740234375
+            ],
+            "word_2_XY": [
+              1.0,
+              0.0013523101806640625
+            ],
+            "single_frequency_residual_lower": -0.02419539600433085
+          },
+          {
+            "winding": 1,
+            "spatial_XY": [
+              0.16644287109375,
+              0.2884073257446289
+            ],
+            "word_1_XY": [
+              0.7494745254516602,
+              0.0006256103515625
+            ],
+            "word_2_XY": [
+              0.5628728866577148,
+              -0.0020513534545898438
+            ],
+            "single_frequency_residual_lower": 0.4200932623034872
+          },
+          {
+            "winding": 2,
+            "spatial_XY": [
+              -0.16654396057128906,
+              0.28873252868652344
+            ],
+            "word_1_XY": [
+              0.24922561645507812,
+              0.00022220611572265625
+            ],
+            "word_2_XY": [
+              0.06323432922363281,
+              -0.0010395050048828125
+            ],
+            "single_frequency_residual_lower": 0.9293163235724902
+          }
+        ]
+      },
+      {
+        "seed": 301129,
+        "modes": [
+          {
+            "winding": 0,
+            "spatial_XY": [
+              0.33371543884277344,
+              -0.000152587890625
+            ],
+            "word_1_XY": [
+              1.0,
+              -0.001422882080078125
+            ],
+            "word_2_XY": [
+              1.0,
+              0.000881195068359375
+            ],
+            "single_frequency_residual_lower": -0.02419539600433085
+          },
+          {
+            "winding": 1,
+            "spatial_XY": [
+              0.16704177856445312,
+              0.2884950637817383
+            ],
+            "word_1_XY": [
+              0.7496519088745117,
+              2.288818359375e-05
+            ],
+            "word_2_XY": [
+              0.5627565383911133,
+              -0.00047397613525390625
+            ],
+            "single_frequency_residual_lower": 0.4194416468111082
+          },
+          {
+            "winding": 2,
+            "spatial_XY": [
+              -0.16665077209472656,
+              0.2894163131713867
+            ],
+            "word_1_XY": [
+              0.25075531005859375,
+              -0.000263214111328125
+            ],
+            "word_2_XY": [
+              0.0626993179321289,
+              -1.811981201171875e-05
+            ],
+            "single_frequency_residual_lower": 0.9272221248884159
+          }
+        ]
+      }
+    ]
+  }
+}

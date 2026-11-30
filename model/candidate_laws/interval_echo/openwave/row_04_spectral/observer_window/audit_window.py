@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 
-BOARD = "openwave/interval_echo/row_04/FEDERATION_LEVEL0.npz"
+BOARD = "model/candidate_laws/interval_echo/openwave/review_packets/row_04/FEDERATION_LEVEL0.npz"
 ARCHIVE = "model/candidate_laws/interval_echo/openwave"
 INPUTS = {
     BOARD: "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",

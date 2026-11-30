@@ -1,0 +1,106 @@
+{
+  "schema": "oph.mv.matched_clock_wire_review.v1",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "producer_author": false,
+    "provided_prior_interface_feedback": true,
+    "prior_related_component_reviewer": true,
+    "independence": "Independent source-population, geometry/permutation, retry, count-ledger and phase-law reconstruction using candidate primitive and carrier geometry; no matchedwire/particlehole/frame/observer_time producer imports. Prior advice/reviews disclosed; no independent design origin or physical acquisition claimed."
+  },
+  "source_manifest_sha256": "2b43b9b1cc37f18ec3ff20718563c1d78692296e4f88f35449c75e0f788dbc99",
+  "source_hashes": {
+    "__init__.py": "b47004c393bdaa2197da4b0de99fc001005dfc29b5f0fc41cf4af894d2792d19",
+    "__main__.py": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+    "PROTOCOL.md": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+    "README.md": "a2864f6af44ca0b90df606a47f058ea0342a32edc71009a6ed757dcd7e066e39",
+    "MatchedWire.lean": "e15b088480984fd6e430462e6ee3f4bb8256c32026e12050a4cfd93f4a1b769c",
+    "test_wire.py": "5c57a50df194aa9d8cdccd1943cfc61f6ce5bc3e3180d0f7a415b6ce4c1bbb77",
+    "results.json": "95b08a5e6aa6709e9e69650b4990f8bdc245ff94f14cd53a210fe0db46693dfe"
+  },
+  "dependency_hashes": {
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md": "78e87f420c94020d87b304151446357eb4420dc888f817d4eab6d3cb12d84ecb",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "model/experiments/mamenas_visser_formation/reference.py": "ec981d923a89ce56a1bea04d4a86fc155d2363a60ea85a5ee389bc8efc6954a6",
+    "model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/attachment.py": "e1bfba032ff0a64465d3f4ef3e158b3da688c27bd236397496cefa7ae605eafe",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/REVIEW.json": "af05fce6ccc0513c334c6200726d9214c5b75a59aba163fcddaa3daaf8ebdab6",
+    "Lean/Dynamics/StoneConverse.lean": "12894f7096df29168643cc6afb87aaafc1f2ccdee968e9de5738f09ab2305849",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2"
+  },
+  "review_markdown_sha256": "56e95a14f46e3f68f196827102208b0d278461823a9d9d8cd4fdea1e0ac33956",
+  "scoped_verdict": "PASS",
+  "literal_OW08_primary_scientific_verdict": "PASS on the declared retained-observer source/time/wire construction",
+  "full_credit_verdict": "HOLD_PENDING_SEPARATE_FULL_G6_AND_PIN_AUDIT",
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "checks": {
+    "final_producer_check_exit": 0,
+    "pytest_passed": 4,
+    "lean_exit": 0,
+    "independent_source_fates": 4536,
+    "independent_terminal_fates_per_board": 4920,
+    "independent_phase_control_banks": 32,
+    "native_population_probability_residual_max": 4.321e-13,
+    "terminal_probability_residual_max": 4.322e-13,
+    "phase_probability_residual_max": 5.001e-13,
+    "wire_primitives_each": 12,
+    "federation_count": 3,
+    "all_original_denominators": true,
+    "integer_energy_ledgers": true,
+    "signed_retry_examples": true,
+    "source_digests_current": true
+  },
+  "qualified_counts": [
+    827759,
+    828842,
+    830245,
+    828989,
+    827723,
+    829539
+  ],
+  "claim_verdicts": [
+    {
+      "claim": "Same charged pair defects disappear and neutral positive source-generator energy reaches exterior",
+      "verdict": "PASS on declared construction and literal primary"
+    },
+    {
+      "claim": "Actual fullunknownM3 source-flow intertwiner and matched native endpoint clock",
+      "verdict": "PASS"
+    },
+    {
+      "claim": "Retaining required sharpSWAP postcomparison specimens supplies a new annihilation coupling",
+      "verdict": "No; fixed SPEC sharp comparison and L\u00fcders delivery precede this row"
+    },
+    {
+      "claim": "Matched-clock readout/independent OW30 wire alone implies A6 failure",
+      "verdict": "No; specified ancestry lines pass, complete filing audit remains separate"
+    },
+    {
+      "claim": "Spontaneous free photon, identified Maxwell species, positronium or intrinsic e\u00b1 masses",
+      "verdict": "Not claimed or needed for literal primary"
+    }
+  ],
+  "findings": [
+    {
+      "id": "M1",
+      "issue": "Nonreproducible raw multinomial streams and floating aggregate summaries",
+      "status": "Verified resolved",
+      "resolution": "Canonical categorical sampler and integer displayed-weight ledger; independent final --check and tests pass."
+    }
+  ],
+  "unresolved_scientific_findings": [],
+  "upstream_actions": []
+}

@@ -3,7 +3,7 @@
 import numpy as np
 from scipy.sparse.linalg import expm_multiply
 
-from openwave.interval_echo.row_19.selected_collar import midpoint_clocks as clocks
+from model.candidate_laws.interval_echo.openwave.review_packets.row_19.selected_collar import midpoint_clocks as clocks
 
 
 def compare(adjacency, lap, ports, times):

@@ -1,0 +1,29 @@
+{
+  "title": "M10.2: reproduce one signed source for static rows 1, 2 and 7",
+  "pull_request": "https://github.com/openwave-labs/openwave/pull/723",
+  "opened_at_utc": "2026-11-15T02:50:07Z",
+  "merged_at_utc": "2026-11-15T15:17:11Z",
+  "platform_diff_base": "0e8f626fde3658620e445c28c606a8edac18caf5",
+  "platform_head": "8f551e4b183e2a638e72bfede4d683ab0fe970c2",
+  "platform_merge_commit": "d3029c5e430054be9d37f8f38c0e4a7297544eb5",
+  "author_source_commit": "c330c6e7f23506b5f87c339cd73906928c1a7cd9",
+  "author_evidence_path": "code/openwave_static_signed_source",
+  "platform_files": [
+    "openwave/xperiments/m10_oph/__M10_model_briefing.md",
+    "openwave/xperiments/m10_oph/research/data/m10_2_receipt.json",
+    "openwave/xperiments/m10_oph/research/data/m10_2_replay.json",
+    "openwave/xperiments/m10_oph/research/data/m10_2_transport_check.json",
+    "openwave/xperiments/m10_oph/research/findings/m10_2_method_note.md",
+    "openwave/xperiments/m10_oph/research/findings/m10_2_submission_audit.md",
+    "openwave/xperiments/m10_oph/research/m10_roadmap.md",
+    "openwave/xperiments/m10_oph/research/m10_theory_canonical.md",
+    "openwave/xperiments/m10_oph/research/scripts/m10_2_replay.py",
+    "openwave/xperiments/m10_oph/research/scripts/m10_2_transport_check.py",
+    "openwave/xperiments/m10_oph/research/tasks/m10_2_task_details.md"
+  ],
+  "platform_commits": [
+    "e6aa42aff71d43fa6592cbfc4f87d08f28773f39",
+    "72060630b99aebdb25c3b2e7f2e2b2202c065045",
+    "8f551e4b183e2a638e72bfede4d683ab0fe970c2"
+  ]
+}

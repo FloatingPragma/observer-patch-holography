@@ -51,6 +51,14 @@ The direct six-dimensional implementation reproduced 80,640 readings across the 
 
 ## Reading the complete archive
 
+The [local replay](local.py) generates the primary two-sweep records at a selected address from the formation protocol and seed. It can also check the resulting bytes against the USB. The [level-14 sample](../../candidate_laws/mamenas_visser/openwave/row_11/sparse_formation/README.md) documents the dependency bound and fresh records from the larger sphere.
+
+The [sphere slice](sphere_slice.py) reads a connected neighborhood and emits the native donor record format, including reciprocal ports and both sweeps. At level 202 it uses certified angular assignments and a declared wide-address source. The [level-202 charged-particle pilot](../../candidate_laws/mamenas_visser/openwave/row_11/level202_slice/README.md) gives the preparation, shared records and observer comparisons.
+
+The [dynamic slice](dynamic_slice.py) runs the aligned eight-shot schedule for a chosen number of sweeps and reports all core booking and detector words. Its [audit and level-202 trajectory](../../candidate_laws/mamenas_visser/openwave/row_11/long_slice/README.md) include whole small-sphere archive replays, an independent density solver and a deliberately clipped boundary control.
+
+The [Large Slice Simulator](LSS202.md) runs the same level-202 preparation with cached, certified geometry and compiled parallel bookings. It records 48 sweeps on 100,234 owners and reproduces the archived readings in their shared subregion.
+
 From the root of the USB archive, Python 3.11 or later can display one history, a matched control, a tabulation of a shape, or verify the full archive against its manifest.
 
 ```sh
