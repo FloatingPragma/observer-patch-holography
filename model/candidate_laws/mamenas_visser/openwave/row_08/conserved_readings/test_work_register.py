@@ -2,6 +2,7 @@ import numpy as np
 import pytest
 
 from . import work_register as meter
+from . import placement_work as placement
 
 
 def test_native_sign_is_lost_on_a_sharp_work_record():
@@ -21,6 +22,18 @@ def test_native_sign_is_lost_on_a_sharp_work_record():
         expected[order, 1] = expected[1-order, 2*order] = .5
         np.testing.assert_allclose(joint, expected, atol=1e-14)
         assert abs(state.reshape(2, 3)[order, 1])**2 == 1
+
+
+def test_pointer_price_matches_one_ended_clock_on_both_archived_sources():
+    _, price = meter.native_amplitudes()
+    evidence = placement.run()
+    for station in evidence["stations"]:
+        for source in station["sources"].values():
+            intervals = source["intervals"]
+            for name, predicted in (("spectator_clear", price), ("spectator_marked", price),
+                                    ("return_held", -price), ("both_held", 0.)):
+                for low, high in intervals[name]:
+                    assert low <= predicted <= high
 
 
 def test_visibility_with_independent_complex_pointer_and_conjugate_quadrature():

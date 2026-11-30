@@ -23,9 +23,9 @@ SUBMISSION_ROUTE = (
         "Antimatter and annihilation",
         "Opposite source charges disappear and a matched receiver records neutral transfer "
         "of preloaded orbital energy at the booked source seam. The local row assessment is Partial. "
-        "A parked field meter records work with or without the collision.",
-        "Measure a loss of pair-formation or field energy on the release that delivers "
-        "the neutral excitation. Full-credit filing remains on hold.",
+        "Each matched receiver gain balances a preloaded source loss. Cold defects can disappear without a rung change.",
+        "Compare a field or work record written before or during impact on otherwise matched cold orders. "
+        "Their first retained sign erases the ordering information from every later detector.",
         "/sources/ow08_fixed_receiver",
     ),
     SubmissionStep(
