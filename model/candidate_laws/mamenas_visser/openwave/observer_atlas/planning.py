@@ -229,10 +229,10 @@ def next_experiments(route):
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 
 
-def submission_readiness():
+def submission_readiness(grades, *, static=False):
     entries = "".join(
         f'<li><strong>OW-{step.row:02} · {escape(step.title)}.</strong> {escape(step.established)} '
-        f'{escape(step.next_step)} <a href="{escape(step.source, quote=True)}">Preparation</a></li>'
+        f'{escape(step.next_step)} <a href="{escape(evidence_url(step.source, grades, static), quote=True)}">Evidence and filing assessment</a></li>'
         for step in SUBMISSION_ROUTE
     )
     return f'<section id="submission-readiness"><h2>Submission readiness</h2><ul>{entries}</ul></section>'
@@ -288,7 +288,7 @@ def page(route, grades, titles, *, static=False):
 {summary}
 {PLAN_BEGIN}
 {next_experiments(route)}
-{submission_readiness() if route == "smart" else ""}
+{submission_readiness(grades, static=static) if route == "smart" else ""}
 <div class="plan-scroll" tabindex="0" aria-label="Scrollable dependency graph">{graph}</div>
 {checks}
 {issues}

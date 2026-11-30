@@ -41,6 +41,8 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("row24-fixed-clock-coverage", "Bound passive product dates with two local clock conversions", "/sources/product_time_transfer", row=24,
+         outcome="On the level-202 centre, at most 10 of 999 two-sweep windows admit passive balance of the incoming clocks with shared rate intervals and any fixed positive pair of conversions. The independent local click clocks exclude balance on all 544 windows jointly readable at both stations.", completed=True),
     Task("priority-2-independent-post-echo-field", "Read the restored lender with a fresh probe outside the echo", "/sources/independent_post_echo_field", row=2,
          outcome="The outside native contact gives an oriented response but changes both return acceptance and the conditional fringes. The complete source, cold and lender return occurs on 0.416 of single-contact starts versus 0.998 in the supplied scalar control.", completed=True),
     Task("priority-22-matched-bridge-phase-residual", "Compare both marked limbs against their matched neutral routes", "/sources/matched_bridge_phase_residual", row=22,
@@ -48,7 +50,7 @@ SMART_COMPLETED = (
     Task("priority-20-live-shared-current-pointer", "Recover the shared current by joining two local tags and phase records", "/sources/shared_current_pointer", row=20,
          outcome="On the supplied split comparison, the joined four records give one signed unit per enrolled source, reversed with the source. Withholding either tag gives zero. Endpoint energy laws retain the mean half-rung pickup.", completed=True),
     Task("priority-24-native-collective-two-product", "Compare collective marked and two-clear clocks on the same release", "/sources/collective_block_clocks", row=24,
-         outcome="Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. The closest centre case gives joined charge and clear readings with positive work. Stretching the clear timing changes the independent clock records.", completed=True),
+         outcome="Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. At sweep 179 the duration stretch balances the incoming spectra. Pricing the joined readings at the two outgoing clear ports gives positive work on both time standards.", completed=True),
     Task("priority-2-source-echo-scalar", "Echo the lender contour and read the source, scratch and refund", "/sources/source_echo_scalar", row=2,
          outcome="The supplied coherent inverse restores both source and sign tape and cancels the contour phase. Copying the tape reduces the fringe to about one third and leaves orbital work. An external calibrated scalar survives full return.", completed=True),
     Task("priority-22-bridge-material-holonomy", "Compare both cyclic return phases with separate bridge work meters", "/sources/bridge_material_holonomy", row=22,

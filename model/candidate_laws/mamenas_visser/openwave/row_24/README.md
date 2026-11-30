@@ -73,6 +73,8 @@ The calibrated heavy-light study measured 225 integer mixed differences consiste
 
 ## OW-24
 
+On the level-202 centre, at most 10 of 999 two-sweep windows admit passive balance of the incoming clocks with shared rate intervals and any fixed positive pair of conversions. The independent local click clocks exclude balance on all 544 windows jointly readable at both stations. [Clock intervals, click words and finite certificate](product_time_transfer/README.md)
+
 The same-source product test also isolates the two-neutral-product premise. One recorded bath mode can represent one massive product or a pair with the same total energy. Its spectral-mode count alone fixes neither interpretation. [Multiplicity and individual-charge counterexamples](../observer_metrology/decay_products/README.md)
 
 **Can the measured conversion be assigned a muon lifetime?**
@@ -100,7 +102,7 @@ A supplied second socket lets the original conserving source leave two independe
 
 Across the full native single-seam clock catalogue, both stations exclude an exact match between any marked drop and two positive clear increments on 7,200 indexed comparisons. On the original level-202 marked face the retained controls produce a lower signed daughter and both occupied clear outputs, with a measured nonzero work requirement on every such record. [Independent gaps, signed crossing and work records](independent_native_gap_pairs/README.md)
 
-Two-sweep clock products separate every indexed marked drop from the two clear rises in 9,464 comparisons with resolved local clocks. On the closest centre case, the signed lower marked arrival and two positive pickups still require positive apparatus work. A supplied timing rescaling closes the apparent gap and is resolved by the independent timing measurements. [Collective clock and release evidence](collective_block_clocks/README.md)
+Two-sweep clock products separate every indexed marked drop from the two clear rises in 9,464 comparisons with resolved local clocks. At sweep 179 the supplied timing rescaling balances the incoming clocks. The clear outputs at ports 10 and 0 give work above 0.05349 chart units per visit on the nominal standard and above 0.04979 with that rescaling. [Collective clock and release evidence](collective_block_clocks/README.md)
 
 ## Counts, calibration and replay
 
