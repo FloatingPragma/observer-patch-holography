@@ -1,5 +1,7 @@
 # OW-26 · Can boundary measurements supply the microscopic stationarity premise?
 
+The same archived comparison words support zero-work reversible export and positive temperature-calibrated erasure in two supplied instruments. Holding the full negative count leaves 3.171–3.175 nats per centre word and 3.403 nats on the held owners. The native refresh cost requires a physical measurement of which records are actually removed and where the heat goes. [Complete controller refresh comparison](controller_word_refresh/README.md)
+
 The archived level-202 centre reproduces 240,000 comparison bits and 24,000 detector bits. The original real-stock material has zero mean work on fixed calibrated clocks. Replays on independently prepared cold stocks require a resolved external debit on 182 appointments. Copying the supplied battery record can prevent refund. [Centre work and independently metered refresh](native_refresh_work/README.md)
 
 Two reciprocal range clocks give a common dilation volume in a supplied orthogonal fixture. Independently metered work predicts the held pressure secant there. A compensated strain changes work at identical fixture volume, and swapping the kept and refused reset routes reverses work at fixed geometry. The original controller energy and proper geometry on that same native source remain open. [Ranged dilation, held work and finite implications](ranged_strain_work/README.md)

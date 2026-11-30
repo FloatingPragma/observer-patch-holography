@@ -6518,6 +6518,30 @@
           }
         }
       ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/work_compatible_centre/README.md",
+      "heading": "## Read the observer records",
+      "label_column": "Keyed offers",
+      "comparison_column": "Visibility with midpoint copied",
+      "rows": [
+        {
+          "label": "2",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        },
+        {
+          "label": "3",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-OPERATIONAL-PHASE-INTERFACE"
+          }
+        }
+      ]
     }
   ]
 }

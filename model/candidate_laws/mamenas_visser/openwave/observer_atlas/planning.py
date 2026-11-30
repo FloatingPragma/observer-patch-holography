@@ -214,16 +214,16 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The prepared optical receiver reads energy and phase on the same arrival. The dressed X step resolves a phase left ambiguous by the full turn. '
-                'The next tests seek <a href="#photon-absorption">native source and pickup attachment</a>, '
-                '<a href="#native-four-momentum">physical momentum and free work on X</a>, '
-                '<a href="#colour-tags">a repeatable material centre phase</a> and <a href="#boson-tags">a native scalar and signed charge action</a>. '
-                '<a href="#archive-weak-scalar-overlap">Read the four latest experiments</a>.')
+        text = ('The complete donor boundary accounts for the enrolled optical signal. An independent store pays for the prepared X phase. '
+                'The next tests seek <a href="#photon-absorption">a phase-bearing receiver input beyond the outgoing words</a>, '
+                '<a href="#native-four-momentum">native work and impulse on a free arrival</a>, '
+                '<a href="#neutral-tags">a native charge transfer with coherent side records</a> and <a href="#boson-tags">a native signed weak and common neutral action</a>. '
+                '<a href="#archive-optical-posting-frontier">Read the four latest experiments</a>.')
     else:
-        text = ('Calibrate <a href="#priority-2-same-cycle-charge-standard">the cross-sector work reference</a>, '
-                'test <a href="#priority-22-collective-native-centre">a collective centre operation</a>, '
-                'compare <a href="#priority-20-source-removal-field">field work against source-removed replay</a>, '
-                'and follow <a href="#priority-24-daughter-selector-transport">the daughter address and neutral outlet</a>. '
+        text = ('Read <a href="#priority-2-lender-field-ledger">the native lender field ledger</a>, '
+                'qualify <a href="#priority-22-exact-centre-echo">an exact cubic echo with sharp work</a>, '
+                'measure <a href="#priority-20-aperture-propagation">field propagation beyond the fixed aperture</a>, '
+                'and attach <a href="#priority-24-individual-outlet-aperture">individual counters to the neutral outlet</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

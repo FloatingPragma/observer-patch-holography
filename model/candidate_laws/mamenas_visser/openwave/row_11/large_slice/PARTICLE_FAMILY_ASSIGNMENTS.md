@@ -127,6 +127,27 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Colour.** At fixed winding, the held transported marked action has normalized Frobenius distance above 0.598 from a scalar. The same observer comparison distinguishes opposite supplied cubic phases. [Matched winding and material](../../row_22/matched_winding_colour/README.md)
 - **Weak bosons and scalar.** Equal sharp-address records and equal overlap magnitudes admit opposite complex phases. A separate common reference forecasts and the held charge echo resolves compensated step probabilities of about 0.067 and 0.933 on the supplied instrument. [Independent scalar overlap](boson_search/weak_scalar_overlap/README.md)
 
+### Independent response, work and phase comparisons
+
+- **Photon.** The live ordinary receiving analyzer responds to the polar donor change on 197 of 320 held appointments in both banks. The azimuthal change leaves the posted words and receiver law unchanged. One overlap scalar determines the entire ordinary one-booking response. [Posted optical response](boson_search/posted_response_rank/README.md)
+- **Electron.** Two supplied X guides share a stationary reference, quarter-turn energy and the same signed step readings. They give different work on both held moving settings. An independent half-turn energy calibrates both couplings on the stated two-step family. [Kinetic range comparison](lepton_search/x_kinetic_range/README.md)
+- **Neutral leptons.** Keeping either individual sign preserves conditional Bell fidelity above 0.9917 and charge contrast above 0.034 on the prepared held transfers. Keeping their product yields the same conditional phase law as copying both signs. [Partial sign records](lean_lepton_evidence/NEUTRAL_SIGN_RECORD_BUDGET.md)
+- **Colour.** An antisymmetric pair gives one-quarter acceptance after a relative 120-degree turn and on both rate-matched cubic phase controls. The independent signed phase read distinguishes these cases. [Antisymmetric pair transport](../../row_22/antisymmetric_transport/README.md)
+
+### Successive readings and complete output records
+
+- **Photon.** Across 304 held pairs, an azimuthal source change preserves the first word and changes the second in 42 pairs under the recorded draws. Both banks resolve two directions in ordinary terminal reads on 58 pairs. Freezing both words removes the effect. [Two optical bookings](boson_search/two_posted_responses/README.md)
+- **Electron.** Doubling an independently timed exposure multiplies the rate of the same X arriving two steps away by about 15.33 in the nearest guide and 3.917 in the direct two-step guide. The prepared ordinary and one-contact controls give zero distance-two events. [Short X exposure](lepton_search/x_short_exposure_work/README.md)
+- **Neutral leptons.** A public eight-offer tally keeps Bell fidelity above 0.988 and signed partner contrast above 0.046 when the padding returns to a common coherent reference. Separate padding records lower the fidelity ceiling below 0.946 even when both counts are used for phase correction. [Public tally and padding records](lean_lepton_evidence/NEUTRAL_COUNT_RECORD.md)
+- **Weak bosons and scalar.** The independently measured opposite-address probability predicts an equal-neutral dark rate of 1/36 on the rotated, count-matched scalar control. Selecting only the original charge address conceals the lifted neutral response. [Complete scalar echo](boson_search/scalar_neutral_echo/README.md)
+
+### Which instruments account for the observed changes?
+
+- **Photon.** Fixing the active word leaves changed comparisons at both passive donor links across the 320 held appointments. Fixing all three words makes all enrolled exterior records agree while the donor detector stays responsive. [Complete outgoing word comparison](boson_search/optical_posting_frontier/README.md)
+- **Electron.** A supplied probe puts opposite phases on the adjacent X words, with the independently read store paying each gain. The ordinary hold gives zero measured work on both local pointers and no resolved extra phase drift. [Probe work on X](lepton_search/x_probe_work/README.md)
+- **Neutral leptons.** Both signs occur in 1,490 of 1,498 mixed native words. On the prepared two-count instrument, coherent padding gives fidelity above 0.9926 while recording the live signs limits phase-corrected fidelity to below 0.971 with the same normalized charge contrast. [Complete native sign words](lean_lepton_evidence/native_sign_word/README.md)
+- **Weak bosons and scalar.** All 12 enrolled native word comparisons give a trivial triplet phase. The marked and clear references distinguish the supplied signed weak and common mark phases from an offset that reproduces the one-mark read. [Marked and clear phase comparison](boson_search/neutral_mark_reference/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
