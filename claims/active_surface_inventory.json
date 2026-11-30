@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 3940,
+  "surface_count": 3947,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -10506,6 +10506,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/held_native_recoil/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_02/linear_recoil/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12066,6 +12071,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/photon_routes.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/transverse_coincidence.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/NEUTRAL_SOURCE_MATCH.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12082,6 +12097,16 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/DIRECT_X_ARRIVAL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/ELECTRON_ROLE_HISTORY.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12121,7 +12146,17 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/electron_spin_charge.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/four_collectors/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/spectator_x_recoil.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

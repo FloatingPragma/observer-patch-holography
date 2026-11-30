@@ -76,6 +76,7 @@ SOURCES = {
     "ranged_release": ("Ranged recoil, free phase and work on the aligned release", OPENWAVE / "row_02/ranged_release/README.md"),
     "matched_native_flight": ("Opposite-winding clocks on matched native flight", OPENWAVE / "row_02/matched_native_flight/README.md"),
     "direction_mixing": ("Shared native appointments and opposite-flight comparisons", OPENWAVE / "row_02/direction_mixing/README.md"),
+    "held_native_recoil": ("Held native recoil phase and winding", OPENWAVE / "row_02/held_native_recoil/README.md"),
     "rest_work_boundary": ("Common rest-work receiver and complete inventory", OPENWAVE / "row_02/rest_work_boundary/README.md"),
     "local_rest_work": ("Separated singleton work and dependence on the two loads", OPENWAVE / "row_02/local_rest_work/README.md"),
     "pair_removal_spectroscopy": ("Differential removal and same-material echo", OPENWAVE / "row_02/pair_removal_spectroscopy/README.md"),

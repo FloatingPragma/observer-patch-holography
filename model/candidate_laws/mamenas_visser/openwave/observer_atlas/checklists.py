@@ -25,8 +25,8 @@ SMART_OUTCOMES = {
 
 SMART_FOLLOWUPS = (
     Followup("priority-2-native-even-work", "Measure a phase-even response and independent work on a fixed native flight word",
-             "Keep the common orbital and spatial references. Test a fixed edge word with a different return schedule. Join both winding returns to an independent work receiver and compare the copied-address and supplied-selector controls at the same range.",
-             (), "/sources/direction_mixing", (2,), effort=3),
+             "Compare both winding signs and two held magnitudes on a native flight whose terminal winding agrees with launch and whose clock increments agree across hold times. Join an independent energy receiver and the full switching and preparation work to those same releases.",
+             (), "/sources/held_native_recoil", (2,), effort=3),
     Followup("confinement-work", "Close the colour-force comparison · OW-12, OW-22",
              "Vary pin separation for the identified colour pair. Compare held static work and screening, with independently measured distance and energy units, against the binary-parity control.",
              ("colour-records",), "#assessment-ow-22", (12, 22)),

@@ -30,6 +30,8 @@ Matched native exchanges preserve the charged winding on two ranges. The clock a
 
 One fixed native word sends the mark to both neighbouring receivers and the shared sign counts depend on the prepared winding. The even clock gap contains zero. The supplied selector yields a gap that reverses with its phase plate and disappears with a copied edge label. [Shared native word and coherent selector](../row_02/direction_mixing/README.md)
 
+An active native turn resolves an even gap on the circular line. Completed records change the winding and give different phase rates at one and two periods. The held five-port gap ratio misses the finite shell bound. A common winding and a stable energy line are required before the independent work comparison. [Held native recoil records and finite theorem](../row_02/held_native_recoil/README.md)
+
 The common rest-work receiver sees the two launch addresses clear and the receiver excited on the same histories. Both original marks remain in the outlets. The four load arms preserve the complete material count, while supplied controls resolve a pair-only work change. The direct OW-02 route now tests complete work against an independently calibrated reference. [Shared receiver and finite inventory boundary](../row_02/rest_work_boundary/README.md)
 
 Two authenticated level-13 singleton stations have disjoint work support across 77 owner hops. Their measured local dial and switch terms are exactly additive. A shared receiver responds jointly to both loads. [Separated local work and finite implication](../row_02/local_rest_work/README.md)

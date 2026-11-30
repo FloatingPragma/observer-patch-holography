@@ -59,6 +59,15 @@ def path_records(wave):
     return np.array([size(b), size(c), size(b - 1j*c) / 2, size(b + 1j*c) / 2])
 
 
+def branch_state(prepared, matrix, retained, sign, phase):
+    if retained:
+        state = contact(prepared, (1, 2), sign, matrix)
+    else:
+        state = np.einsum("uj,vk,ijk->iuv", matrix, matrix, prepared)
+    state[:, :, 3:] *= phase
+    return state
+
+
 def assay(stocks, basis, turn, arm):
     """Joint (contact sign, oriented phase, initial/final rung, independent store) law."""
     retained = arm.startswith("retained")
@@ -71,13 +80,8 @@ def assay(stocks, basis, turn, arm):
     tally = np.zeros((2, 2, 3, 3, 5))
     totals = np.zeros((2, 4))
     for branch, sign in enumerate((1, -1) if retained else (1,)):
-        if retained:
-            state = contact(prepared, (1, 2), sign, matrix)
-            rotation = matrix[3:, 3:] if sign < 0 else np.eye(3)
-        else:
-            state = np.einsum("uj,vk,ijk->iuv", matrix, matrix, prepared)
-            rotation = matrix[3:, 3:]
-        state[:, :, 3:] *= phase
+        state = branch_state(prepared, matrix, retained, sign, phase)
+        rotation = np.eye(3) if retained and sign > 0 else matrix[3:, 3:]
         totals[branch] = path_records(state)
         expected_admission = .5 if retained else 1.
         np.testing.assert_allclose(totals[branch, :2].sum(), expected_admission, atol=1e-13)
@@ -91,15 +95,25 @@ def assay(stocks, basis, turn, arm):
             joint = abs(lifted[:, 5*initial + 2].reshape(3, 5))**2
             np.testing.assert_allclose(joint.sum(axis=1), abs(u[:, initial])**2, atol=1e-13)
             tally[branch, :, initial] = totals[branch, 2:, None, None] * weights[initial] * joint
+            # Independent wave expansion on the actual three-site, two-mark
+            # code after selecting the input rung. Trace the spectator and
+            # clear stock only after both terminal observables have acted.
+            tagged = np.einsum("i,j,k->ijk", stock_vector(stocks[0], True),
+                               stock_vector(basis[:, initial], True), stock_vector(stocks[2], False))
+            b, c = pack(branch_state(tagged, matrix, retained, sign, phase))
+            quadratures = np.stack((b - 1j*c, b + 1j*c)) / np.sqrt(2)
+            resolved = np.einsum("lm,qamc->qalc", basis.conj().T, quadratures)
+            bare_joint = weights[initial] * np.sum(abs(resolved)**2, axis=(1, 3))
+            np.testing.assert_allclose(tally[branch, :, initial].sum(axis=-1), bare_joint, atol=1e-13)
     np.testing.assert_allclose(tally.sum(), 1, atol=2e-13)
     return tally, totals
 
 
 def report(tally, totals, gap):
-    k, l, j = np.indices((3, 3, 5))
-    positive = l > k
-    gain = l - k
-    residual = gain + j - 2
+    initial, final, store = np.indices((3, 3, 5))
+    positive = final > initial
+    gain = final - initial
+    residual = gain + store - 2
     marg = tally.sum(axis=(0,1))
     assert marg[residual != 0].sum() == 0
     station = []
@@ -110,7 +124,7 @@ def report(tally, totals, gap):
         station.append({
             "oriented_phase_plus_minus": obs.sum(axis=(0,2,3,4)).tolist(),
             "raw_positive_energy_increments": int(energy[positive].sum()),
-            "positive_increments_with_store_debit": int(energy[positive & (j < 2)].sum()),
+            "positive_increments_with_store_debit": int(energy[positive & (store < 2)].sum()),
             "nonzero_energy_after_store_work": int(energy[residual != 0].sum()),
         })
     return {

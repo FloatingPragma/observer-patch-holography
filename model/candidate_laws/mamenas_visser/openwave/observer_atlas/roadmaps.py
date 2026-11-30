@@ -212,6 +212,10 @@ SMART_COMPLETED = (
          "/sources/pair_removal_spectroscopy", row=2,
          outcome="The archived mark and vacant port 1 interfere at a retained comparison. Separate clock and orbital counts predict the terminal signs. The reference loading-cost difference remains an independent premise.",
          completed=True),
+    Task("priority-2-held-native-recoil-screen", "Test the native even phase against held windings and repeat periods",
+         "/sources/held_native_recoil", row=2,
+         outcome="An active native turn produces an even phase. Completed records change the winding and disagree on the phase rate at one and two periods. The held five-port gaps fail the doubled-momentum bound.",
+         completed=True),
 )
 
 
