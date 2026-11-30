@@ -23,6 +23,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | W⁺ and W⁻ | All 3,666 marked-peer gateways give exactly the same 81-bin bank-and-endpoint law for raising and lowering inputs. Every gateway responds to either intervention relative to the native control. | The joint reader senses the intervention without identifying its sign. A local circular analyzer distinguishes the prepared sources. A native signed weak vertex and vector pole on the same excitation are open. [All gateways and original top-candidate bin](boson_search/WEAK_AND_SCALAR_IDENTITY.md) |
 | Z and Higgs | At the center and three neighbours, no line selected on the first 500 sweeps predicts the held 500 for the tested scalar or vector-sensitive readings at the registered resolution. A 24-cycle injected signal passes at each clock. | A stationary neutral weak or scalar resonance could not be assigned with these meters and time windows. The result leaves transient and differently coupled modes open. [Held line tests](boson_search/WEAK_AND_SCALAR_IDENTITY.md) |
 
+### Four follow-up experiments on the 1,000-sweep archive
+
+| Candidate | What the new receivers establish |
+| --- | --- |
+| Photon | The ordinary optical gateway can show a coincident source loss and receiver gain. Reading a work store at each end accounts for every such coincidence. The retained two-port pulse carries the full calibrated gap across on 25% of prepared starts. [Optical absorption and work](boson_search/native_absorption/README.md) |
+| Electron | Two regional orbital readings nearly balance for the X donor, yet Y and Z launches give exactly the same receiving increment at the posted count. A fresh clear peer resolves the original X and a signed one-unit current together on 50% of retained starts. The ordinary gateway preserves each endpoint’s sector. [Regional current and orbital tag](lepton_search/native_charge_release/README.md) |
+| Neutrino flavours | Across 2,000 target-independent central gateway dates, 1,498 first partners were marked. Every ordinary charge exchange has probability zero. A two-contact retained control distinguishes the original donor orbital from a matched blank. [First charged partners](lean_lepton_evidence/NEUTRAL_CURRENT.md) |
+| Weak and scalar bosons | A retained receiver reads opposite polarities for the two weak preparations. In a separate replay at matched bookings, seven of eight held donor interventions change the neighbouring pair’s scalar comparison bits. Suppressing the receiving turn removes the response. The damped-line fit loses predictive accuracy on the unperturbed receiver clock. [Signed receiver and scalar coupling](boson_search/vertex_or_transient/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

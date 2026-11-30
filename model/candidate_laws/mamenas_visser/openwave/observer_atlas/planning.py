@@ -214,10 +214,12 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('Run the <a href="#photon-absorption">photon absorption test</a> and the '
-                '<a href="#electron-release">charged-source release test</a> in parallel on the archived 10M '
-                'bookings. Start a dispersion or mass measurement only when a receiver can attribute '
-                'the energy or charge to the same freely emitted excitation.')
+        text = ('The first optical gateway’s two work stores account for the ordinary clock changes. '
+                'The first X gateway’s orbital readings change while its signed sector current is zero. '
+                'Next, test <a href="#photon-absorption">recoverable energy on the responding optical link</a> '
+                'and <a href="#electron-release">signed flux across the charged donor’s boundary</a>. '
+                'A source-linked arrival opens the dispersion or mass measurement. '
+                '<a href="#archive-optical-turn-work">Read the four completed comparisons</a>.')
     else:
         text = ('Start the physics work with <a href="#priority-2-reference-work">charged-reference loading work</a> '
                 'and <a href="#priority-22-pairing-excess-work">recoverable work on a colour pair</a>. '
