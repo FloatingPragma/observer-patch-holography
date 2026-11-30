@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter, deque
+from decimal import Decimal, ROUND_HALF_EVEN
 from fractions import Fraction
 from hashlib import sha256
 from itertools import product
@@ -9,6 +10,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+import sympy as sp
 
 from model.candidate_laws.mamenas_visser import candidate as law
 from model.executable_model.carrier import federation
@@ -227,8 +229,11 @@ def coherent_arrivals(arm, passage_probability):
     """Terminal +/-/other probabilities without a source-sign or orbital-level selection."""
     modes, gaps, _ = references()
     result = {}
-    q = float(passage_probability)
+    q = sp.Rational(passage_probability.numerator, passage_probability.denominator)
     for band, basis in enumerate(modes):
+        # Closed form from the ordered seam's two conjugate icosahedral frames.
+        gap = sp.pi * sp.sqrt(3) * (sp.sqrt(5) + (1 if band == 0 else -1)) / 20
+        close(gaps[band][2] - gaps[band][1], float(gap))
         ground, low, high = basis.T
         hot = (low + high) / np.sqrt(2)
         cold = modes[1-band][:, 0]
@@ -242,22 +247,27 @@ def coherent_arrivals(arm, passage_probability):
             source = branches((0, 1), turn_enabled=(case != "turn_off"))
             returned = sum(law.channel(kraus, initial) for kraus in source)
             local = law.marginals(returned)[arm]
-            remote = q * local + (1-q) * np.outer(ground, ground.conj())
+            remote = float(q) * local + float(1-q) * np.outer(ground, ground.conj())
             banks = {}
-            fringe = (1 + np.exp(-1j * (gaps[band][2] - gaps[band][1]))) / 2
+            x, y = (1 + sp.cos(gap)) / 2, -sp.sin(gap) / 2
             if case == "turn_off":
-                fringe = 1.
+                x, y = 1, 0
             if case == "incoherent":
-                fringe = 0.
-            for axis, phase, component in (("X", 1., np.real), ("Y", 1j, np.imag)):
+                x, y = 0, 0
+            for axis, phase, component in (("X", 1., x), ("Y", 1j, y)):
                 rays = [(low + sign * phase * high) / np.sqrt(2) for sign in (1, -1)]
                 projectors = [np.outer(ray, ray.conj()) for ray in rays]
                 projectors.append(np.eye(6) - sum(projectors))
                 prob = [law.probability(remote, effect) for effect in projectors]
                 close(sum(prob), 1)
-                close(prob[0] + prob[1], q / 2)
-                close(prob[0] - prob[1], q * component(fringe) / 2)
-                banks[axis] = [round(v, 14) for v in prob]
+                exact = (q * (1 + component) / 4, q * (1 - component) / 4, 1 - q / 2)
+                np.testing.assert_allclose(prob, [float(v) for v in exact], atol=2e-14, rtol=0)
+                # Dyadic probabilities can be exactly halfway between printed decimals.
+                # Round the certified formula, keeping the matrix test above independent.
+                banks[axis] = [
+                    float(Decimal(str(sp.N(v, 50))).quantize(Decimal("1e-14"), rounding=ROUND_HALF_EVEN))
+                    for v in exact
+                ]
             result[f"{band}/{case}"] = banks
     return result
 

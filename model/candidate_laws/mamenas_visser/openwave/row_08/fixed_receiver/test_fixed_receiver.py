@@ -10,6 +10,9 @@ from model.candidate_laws.mamenas_visser.openwave.row_08.fixed_receiver import m
 def test_complete_receiver_record():
     data = measure.run()
     assert data == json.loads((measure.HERE / "results.json").read_bytes())
+    # At length 14 both exact dyadic entries lie halfway between display decimals.
+    tied = data["observations_by_path_length"]["14"]["coherent_launch_remote_plus_minus_other"]
+    assert tied["0/turn_off"]["X"] == [0.00003051757812, 0.0, 0.99996948242188]
     for route in data["routes"]:
         edges = len(route["path"]) - 1
         expected = Fraction(1, 648 * 2**edges)
