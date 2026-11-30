@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+A commissioned order of three native triangle turns gives a weak key on the adjacent material and reserve meter of the archived level-202 optical circuit. The posted comparison reproduces the complete contrast. Every ordinary appointment has zero corrected incoming work, and the opposite pickup's meter law is key independent at a separately measured seven-offer range. [Ordinary gateway work and independent range](ordinary_loop_pickup/README.md)
+
 A biased local work store independently reads a private key on the supplied spanning-face action of the certified optical circuit. It reads the adjacent and distant keys at the same field step despite their distinct echo and material ranges. The original local-face action has zero key contrast. [Local receiver and independent range](local_work_pickup/README.md)
 
 A commissioned two-ended receiver recovers a fresh phase key exactly only after comparing both local records. The join time follows the independently calibrated report route on the charge board and the level-13 and level-202 cuts. The complete far marginal is key independent before the report. [Collective receiver and timed readout](coincidence_receiver/README.md)

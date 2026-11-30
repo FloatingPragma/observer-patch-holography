@@ -41,6 +41,14 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("priority-2-native-return-work", "Enroll the native return slots and compare recorded electric work", "/sources/native_split_return", row=2,
+         outcome="One clear binary port cannot return two charge units. Two retained ports each carry one; ordinary first contact gives zero. A neutral field loop adds 0.09375 chart units at the same return and transport readings.", completed=True),
+    Task("priority-22-native-colour-drive", "Resolve the paired drive debit with two independent work records", "/sources/resolved_work_history", row=22,
+         outcome="Opposite orbital phases leave the independent work law unchanged at both posted ranges. The joint work meter can distinguish the phases, and independently copying the debits suppresses the held late fringe.", completed=True),
+    Task("priority-20-native-local-work-key", "Check local work from an ordinary loop before endpoint reports", "/sources/ordinary_loop_pickup", row=20,
+         outcome="Ordinary loop order changes the adjacent raw meter, but the measured local reserve covers the gain exactly. The opposite raw meter has equal laws at the two keys. The retained comparison resolves a work key.", completed=True),
+    Task("priority-24-emission-bond", "Join timed daughter flux with neutral heat from one parent", "/sources/daughter_reservoir", row=24,
+         outcome="Both matched source charts give about 5.507% joint arrivals at 192 exposures, with equal signed loss, gain and flux on the dressed link. All 33,670 two-mode sums miss the emitted line in each original dictionary.", completed=True),
     Task("priority-2-compensator-work", "Calibrate compensating electric work at both return placements", "/sources/compensator_field", row=2,
          outcome="On the authenticated 77-hop corridor, the three reference work terms are 0.3, 0.2 and 0.2 chart energy units with a common neutral return. Separate local returns give zero. An added drive debit leaves the field reading unchanged.", completed=True),
     Task("priority-22-interaction-work", "Meter the held pair's drive and compare a supplied shared interaction", "/sources/held_drive_work", row=22,
@@ -289,22 +297,22 @@ SMART_COMPLETED = (
 
 SMART_JOINS = (
     Task("colour-records", "Identify colour on moving material",
-         "/sources/interacting_link", ("priority-22-native-colour-drive",), status="partial",
+         "/sources/interacting_link", ("priority-22-independent-colour-work",), status="partial",
          observed="The native battery resolves the same pairing contrast after both ranged preparations. The net readout depends on the sign reset. In the 10M shortlist all 78 original readers admit both a triplet-ray and an adjoint-tensor description.",
          observed_source=f"{MV_EVIDENCE}/row_22/lean_10m_evidence/COLOUR_IDENTITY.md"),
     Task("charged-records", "Identify and weigh charged matter",
-         "/sources/pair_removal_spectroscopy", ("priority-2-native-return-work",), status="partial",
+         "/sources/pair_removal_spectroscopy", ("priority-2-closed-return-cycle",), status="partial",
          observed="The 10M X donor has a calibrated finite charge and reaches a clear port under retained service. The direct generator reading has zero rung change. The fixed X label also loses its first-booking rank on later dates.",
          observed_source="/sources/archived_species_tests"),
     Task("field-records", "Compare moving clocks and field probes",
-         "/sources/single_source_axes", ("priority-20-native-local-work-key",), status="partial",
+         "/sources/single_source_axes", ("priority-20-even-work-source",), status="partial",
          observed="Surface arrivals predict held work. Both ranging clocks respond to gateway diversion, and the relay cut erases the distant key. On the 10M optical route, two-hop shared signs respond to the source while the distant terminal detectors stay fixed.",
          observed_source=f"{CUT_EVIDENCE}/boson_search/photon_routes.md"),
     Task("gravity-records", "Attach stress to measured geometry",
-         "/sources/gravity_chain", ("priority-26-physical-strain-work", "priority-20-native-local-work-key"), status="open", effort=3,
+         "/sources/gravity_chain", ("priority-26-physical-strain-work", "priority-20-even-work-source"), status="open", effort=3,
          observed="The fixed-volume entropy and area implication applies to the conditioned cell. Kept and refused payments give opposite work slopes, and the second calibrated clock reverses the volume contrast."),
     Task("decay-records", "Join current and daughter records",
-         "/sources/plan_OW-09", ("priority-24-emission-bond",), status="partial",
+         "/sources/plan_OW-09", ("priority-24-native-daughter-products",), status="partial",
          observed="Retained service carries the X orbital to a clear port. On its ordinary booking the source loses axial population with zero receiver gain. A conserved multi-port reading is needed for a decay-current inference.",
          observed_source="/sources/held_current_release"),
 )

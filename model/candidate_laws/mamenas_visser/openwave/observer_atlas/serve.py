@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "native_split_return": ("Enroll the native return slots and compare recorded electric work", OPENWAVE / "row_02/native_split_return/README.md"),
+    "resolved_work_history": ("Resolve the paired drive debit with two independent work records", OPENWAVE / "row_22/resolved_work_history/README.md"),
+    "ordinary_loop_pickup": ("Check local work from an ordinary loop before endpoint reports", OPENWAVE / "row_20/ordinary_loop_pickup/README.md"),
+    "daughter_reservoir": ("Join timed daughter flux with neutral heat from one parent", OPENWAVE / "row_24/daughter_reservoir/README.md"),
     "compensator_field": ("Calibrate compensating electric work at both return placements", OPENWAVE / "row_02/compensator_field/README.md"),
     "held_drive_work": ("Meter the held pair's drive and compare a supplied shared interaction", OPENWAVE / "row_22/held_drive_work/README.md"),
     "local_work_pickup": ("Test a local work decoder before either endpoint reports", OPENWAVE / "row_20/local_work_pickup/README.md"),
