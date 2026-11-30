@@ -96,6 +96,8 @@ On two disjoint archived seams, supplied retained contacts deliver the original 
 
 On two separately clocked guides, the original one-mode register gives zero double captures in the passive aperture. A supplied converter produces two separable heat pulses from one counted input, with the same joint heat and timing law as the supplied two-neutral control. Separate input counts and signed pickup records distinguish preparations with identical aggregate energy and total charge. [The individual outlet counts and finite exclusions](individual_outlet_aperture/README.md)
 
+A supplied second socket lets the original conserving source leave two independently readable occupations. Its middle launch stays on a three-vertex, single-gap record graph at every visit. The upper control produces two guided deposits on about 2.535% of starts at 192 exposures. Separate signed link records are zero on the original selector and circular carrier. [Two-socket comparison and finite occupation bound](two_socket_cascade/README.md)
+
 ## Counts, calibration and replay
 
 The new comparisons cover the two simulated observers under their original frozen instruments. Per-bin Clopper–Pearson intervals, Hoeffding bounds for independent weighted means, and the exact zero-count bound use a family allowance of 4,096 and total error probability 0.01. Blank reuse across settings is covered by the union bound. For three-outcome flight readouts the probability-difference bound applies to every component before maximizing. For a zero over independent but differently prepared starts, the product of their no-event probabilities is at most \((1-\bar p)^N\) by the arithmetic–geometric mean inequality. The reported pooled upper bound concerns that exposure-weighted mean.

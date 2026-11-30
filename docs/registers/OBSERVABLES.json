@@ -6052,7 +6052,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "The commissioned sequence of native retained signs reads the polarity of a scheduled hold, including a three-register contour. The drive contributes work, and the autonomous signed field and rest-work calibration remain open.",
+   "why": "The replay resolves orbital phase and heating but excludes the charge-only response of the enrolled lender tapes, leaving an independently calibrated autonomous field and absolute rest work open.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -6079,7 +6079,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/same_cycle_charge_standard/SameCycleChargeStandard.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_02/native_lender_calibration/NativeLenderCalibration.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_02/lender_field_ledger/LenderFieldLedger.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/native_handed_field/NativeHandedField.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/native_handed_field/NativeHandedField.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/unbiased_lender_field/UnbiasedLenderField.lean"
    ],
    "model": [
     "model/candidate_laws/mamenas_visser/openwave/row_02/common_recoil/README.md",
@@ -6182,7 +6183,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/lender_field_ledger/records.json.gz",
     "model/candidate_laws/mamenas_visser/openwave/row_02/lender_field_ledger/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_02/native_handed_field/records.json.gz",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/native_handed_field/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/native_handed_field/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/unbiased_lender_field/records.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/unbiased_lender_field/__main__.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7419,7 +7422,7 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "Two static charges interact through a potential that falls as 1/r, with a strength set by alpha.",
-   "why": "The near retained comparison has matching native marked energy references and delivers corrected work on the declared schedule. Ordinary delivery and a common native clock along the far route remain unestablished.",
+   "why": "The calibrated post-comparison pointer has zero directed mean even at finite retained energy transfer, and the tested equal-weight first-moment clock reference mixtures do not span the far paths.",
    "premises": [
     "PR-54"
    ],
@@ -7437,7 +7440,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_20/source_removed_field/FieldRemoval.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_20/native_field_aperture/Aperture.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_20/delayed_field_apertures/DelayedField.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_20/retained_boundary_delay/RetainedBoundaryDelay.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_20/retained_boundary_delay/RetainedBoundaryDelay.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/joint_current_aperture/JointCurrent.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7482,7 +7486,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_20/delayed_field_apertures/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_20/delayed_field_apertures/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_20/retained_boundary_delay/records.json",
-    "model/candidate_laws/mamenas_visser/openwave/row_20/retained_boundary_delay/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_20/retained_boundary_delay/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/joint_current_aperture/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/joint_current_aperture/__main__.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7544,7 +7550,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Quarks are confined by a potential that grows linearly with separation, with a string tension of about 1 GeV/fm.",
-   "why": "Both cubic roots are excluded on the recorded half-order and calibrated return-commutator families. The supplied order-three address route gives a source-blind root. A material-specific native centre and shared work remain open.",
+   "why": "The native real contact distinguishes matched material on the zero-debit code, and the tested contact yields zero signed cubic quadrature while the supplied cyclic reference is source-blind.",
    "premises": [],
    "lean": [
     "Lean/Screen/EndpointGroundWork.lean",
@@ -7563,7 +7569,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_22/collective_native_centre/CollectiveScalar.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_22/work_compatible_centre/WorkCompatibleCentre.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_22/exact_centre_echo/ExactCentreEcho.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_22/native_centre_composition/NativeCentreComposition.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_22/native_centre_composition/NativeCentreComposition.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/material_native_centre/MaterialContact.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7658,7 +7665,10 @@
     "model/candidate_laws/mamenas_visser/openwave/row_22/exact_centre_echo/bounds.py",
     "model/candidate_laws/mamenas_visser/openwave/row_22/native_centre_composition/records.json.gz",
     "model/candidate_laws/mamenas_visser/openwave/row_22/native_centre_composition/__main__.py",
-    "model/candidate_laws/mamenas_visser/openwave/row_22/native_centre_composition/verify.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_22/native_centre_composition/verify.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/material_native_centre/records.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/material_native_centre/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/material_native_centre/verify.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7728,7 +7738,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The muon decays into an electron and two neutrinos with a mean lifetime of about 2.2 microseconds.",
-   "why": "The original passive one-mode guide excludes double capture. A supplied splitter makes a one-slot input reproduce the two-product heat law. Individual product access, native signed daughter transport and a lifetime clock remain open.",
+   "why": "The original middle tag and two addressed sockets conserve one gap, while the upper cascade resolves two outputs and the original low selector carries zero signed link flux.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/NeutralEjecta.lean",
@@ -7745,7 +7755,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_24/daughter_reservoir/JoinedDecay.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_24/original_daughter_carrier/CarrierRecords.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_24/selector_coherence/SelectorCoherence.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_24/individual_outlet_aperture/IndividualOutlet.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_24/individual_outlet_aperture/IndividualOutlet.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/two_socket_cascade/SocketBudget.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7795,7 +7806,10 @@
     "model/candidate_laws/mamenas_visser/openwave/row_24/selector_coherence/records.json.gz",
     "model/candidate_laws/mamenas_visser/openwave/row_24/selector_coherence/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_24/individual_outlet_aperture/records.json.gz",
-    "model/candidate_laws/mamenas_visser/openwave/row_24/individual_outlet_aperture/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_24/individual_outlet_aperture/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/two_socket_cascade/records.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/two_socket_cascade/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/two_socket_cascade/verify.py"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",

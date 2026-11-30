@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+The admitted one-rung retained comparison gives half delivery but zero at the signed post-comparison SWAP commutator pointer. A supplied coherent exchange gives opposite signed readings at the same energy partition, with the joint meter unchanged. Equal-weight mixtures of up to three native seams leave the held opposite route without a common first-moment clock. [Joint current, energy and delay](joint_current_aperture/README.md)
+
 At the adjacent marked gateway, both owners can calibrate the same native reference seam. The retained comparator then delivers corrected work on half the positive inputs, and parking the retained contact moves first arrival from appointment 1 to 4 at the same ordinary word. The matched far control moves from 7 to 10, with supplied chart alignment. The exact catalogue excludes a common fixed native single-seam axis along the certified ring to the far pickup. [Retained boundary delay and chart compatibility](retained_boundary_delay/README.md)
 
 Sixty-four ordinary appointments preserve the matched native words and source-removed receiver readings, with no corrected work. The supplied six-pair field gives delayed corrected work at the independently ranged opposite pickup, rising from 5.10 × 10⁻²³ model units at step eleven to 3.59 × 10⁻⁷ at step forty-eight. The spanning-face control gives earlier pickup support. [Longer held field apertures and ordinary controls](delayed_field_apertures/README.md)

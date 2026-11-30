@@ -41,6 +41,14 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("priority-2-unbiased-lender-field", "Read the unmodified lender tapes with the fixed handed aperture", "/sources/unbiased_lender_field", row=2,
+         outcome="All nine authentic sign prefixes leave the handed contour unchanged. Retained incident turns give a signed orbital response reversed by conjugation. The charge-only component is zero and independently measured orbital work survives the refund.", completed=True),
+    Task("priority-22-material-native-centre", "Test a material-selective native contact on the four-debit code", "/sources/material_native_centre", row=22,
+         outcome="At four zero debits the positive-sign unchanged-output pair has probability one quarter for matching marked material and one sixteenth for clear and orthogonal marked controls. The native signed cubic quadrature is zero.", completed=True),
+    Task("priority-20-native-transported-current", "Join signed current, endpoint energy and delay after native comparison", "/sources/joint_current_aperture", row=20,
+         outcome="At the common near clock, the post-comparison current pointer reads zero for each sharp sign despite a half energy partition. A coherent exchange control gives either signed unit at the same partition. Tested mixtures of up to three native references fail to span either far route.", completed=True),
+    Task("priority-24-native-product-access", "Test separate product counts on two addressed source sockets", "/sources/two_socket_cascade", row=24,
+         outcome="The middle tag and two socket readings conserve one calibrated gap. The prepared upper tag gives two independently guided lines on about 2.535% of starts at exposure 192. The original selector and circular stock give zero signed crossings.", completed=True),
     Task("priority-2-native-handed-field", "Read the lender polarity with retained native signs", "/sources/native_handed_field", row=2,
          outcome="A biased cold return and a third native cold neighbor resolve the two opposite scheduled holds. Copying the intermediate address erases the contrast. The selected-clock work reverses with the hold.", completed=True),
     Task("priority-22-native-centre-composition", "Test independently stopped half-orders and return commutators against both cubic phases", "/sources/native_centre_composition", row=22,
@@ -353,22 +361,22 @@ SMART_COMPLETED = (
 
 SMART_JOINS = (
     Task("colour-records", "Identify colour on moving material",
-         "/sources/interacting_link", ("priority-22-material-native-centre",), status="partial",
+         "/sources/interacting_link", ("priority-22-native-nonreal-material-contact",), status="partial",
          observed="The native battery resolves the same pairing contrast after both ranged preparations. The net readout depends on the sign reset. In the 10M shortlist all 78 original readers admit both a triplet-ray and an adjoint-tensor description.",
          observed_source=f"{MV_EVIDENCE}/row_22/lean_10m_evidence/COLOUR_IDENTITY.md"),
     Task("charged-records", "Identify and weigh charged matter",
-         "/sources/pair_removal_spectroscopy", ("priority-2-unbiased-lender-field",), status="partial",
+         "/sources/pair_removal_spectroscopy", ("priority-2-fresh-native-contour",), status="partial",
          observed="The 10M X donor has a calibrated finite charge and reaches a clear port under retained service. The direct generator reading has zero rung change. The fixed X label also loses its first-booking rank on later dates.",
          observed_source="/sources/archived_species_tests"),
     Task("field-records", "Compare moving clocks and field probes",
-         "/sources/single_source_axes", ("priority-20-native-transported-current",), status="partial",
+         "/sources/single_source_axes", ("priority-20-before-sign-current",), status="partial",
          observed="Surface arrivals predict held work. Both ranging clocks respond to gateway diversion, and the relay cut erases the distant key. On the 10M optical route, two-hop shared signs respond to the source while the distant terminal detectors stay fixed.",
          observed_source=f"{CUT_EVIDENCE}/boson_search/photon_routes.md"),
     Task("gravity-records", "Attach stress to measured geometry",
-         "/sources/gravity_chain", ("priority-26-native-reset-energy", "priority-20-native-transported-current"), status="open", effort=3,
+         "/sources/gravity_chain", ("priority-26-native-reset-energy", "priority-20-before-sign-current"), status="open", effort=3,
          observed="The fixed-volume entropy and area implication applies to the conditioned cell. Kept and refused payments give opposite work slopes, and the second calibrated clock reverses the volume contrast."),
     Task("decay-records", "Join current and daughter records",
-         "/sources/plan_OW-09", ("priority-24-native-product-access",), status="partial",
+         "/sources/plan_OW-09", ("priority-24-native-two-emission-source",), status="partial",
          observed="Retained service carries the X orbital to a clear port. On its ordinary booking the source loses axial population with zero receiver gain. A conserved multi-port reading is needed for a decay-current inference.",
          observed_source="/sources/held_current_release"),
 )

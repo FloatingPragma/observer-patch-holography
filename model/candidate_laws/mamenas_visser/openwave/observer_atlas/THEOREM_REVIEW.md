@@ -26,6 +26,8 @@ Two live source arms preserve 984,064 comparison bits each through 64 appointmen
 
 The near owners share an independently clocked native marked reference. Their retained comparison transfers half the mean marked energy, with scheduled arrival changing from one to four appointments at fixed posted word. [Measured comparison](../row_20/retained_boundary_delay/README.md)
 
+At the common near clock, the post-comparison current pointer reads zero for each sharp sign despite a half energy partition. A coherent exchange control gives either signed unit at the same partition. Tested mixtures of up to three native references fail to span either far route. [Observer records and finite implication](../row_20/joint_current_aperture/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
@@ -51,6 +53,8 @@ The all-zero debit word retains a common phase on both logical limbs. At three o
 Directed bounds exclude both cubic roots on all 526,338 prefix pairs. A held native phase misses by about 0.0000217 radians with reproducible dark counts. The installed root gives zero. [Measured comparison](../row_22/exact_centre_echo/README.md)
 
 Directed bounds exclude both roots on 1,052,676 composition and placement pairs. A near-root commutator is resolved from an exact cyclic address control whose phase appears on marked and clear stocks alike. [Measured comparison](../row_22/native_centre_composition/README.md)
+
+At four zero debits the positive-sign unchanged-output pair has probability one quarter for matching marked material and one sixteenth for clear and orthogonal marked controls. The native signed cubic quadrature is zero. [Observer records and finite implication](../row_22/material_native_centre/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -82,6 +86,8 @@ Opposite link phases give equal native count laws and different handed readings.
 
 A biased cold return and a third native cold neighbor resolve the two opposite scheduled holds. Copying the intermediate address erases the contrast. The selected-clock work reverses with the hold. [Measured comparison](../row_02/native_handed_field/README.md)
 
+All nine authentic sign prefixes leave the handed contour unchanged. Retained incident turns give a signed orbital response reversed by conjugation. The charge-only component is zero and independently measured orbital work survives the refund. [Observer records and finite implication](../row_02/unbiased_lender_field/README.md)
+
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
 The twelve-tag cell supplies local stationarity. The independent cap-composition test supplies a separate exclusion: the mean modular collar changes linearly with the number of independent identical copies, while the signed-action standard deviation has the required square-root scaling. A changed comparison erases the collar and preserves the action distribution. Consequently the fluctuation measurement alone cannot identify gravitational coupling to the collar. Establish ordinary stress and geometry on a common preparation first. If the collar and the changed-comparison control can be implemented on that same region, compare their independently normalized active-source readings, including pressure, at the same ordinary coupling. The gravity subtraction theorem additionally requires the proper-ball boost and collar scaling with radius. Finding those premises on common material could serve both ordinary and excess gravity. A galaxy-level comparison also requires the spatial source distribution. [Stationarity implication](../gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md) · [Finite composition theorem and changed comparison](../gravity_geometry/row19_overlap/astronomical_identification/README.md) · [Measured overlap work and gravity premises](../gravity_geometry/row19_overlap/README.md)
@@ -112,3 +118,5 @@ In the retained arm the actual circular carrier arrives with a heat deposit on a
 The two retained contacts deliver both original registers with neutral heat on about 1.836% of starts at exposure 192. A signed phase survives the arrival and vanishes after address copying. Both link charges remain zero. [Transported selector and neutral phase](../row_24/selector_coherence/README.md)
 
 The original passive outlet gives zero double captures. A single-input thermal splitter and a two-product control have identical heat and timing laws. The input counters and signed charge readings distinguish the supplied completions. [Separate outlet and heat records](../row_24/individual_outlet_aperture/README.md)
+
+The middle tag and two socket readings conserve one calibrated gap. The prepared upper tag gives two independently guided lines on about 2.535% of starts at exposure 192. The original selector and circular stock give zero signed crossings. [Observer records and finite implication](../row_24/two_socket_cascade/README.md)

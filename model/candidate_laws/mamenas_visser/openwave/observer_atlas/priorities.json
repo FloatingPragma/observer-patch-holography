@@ -1,14 +1,14 @@
 [
   {
     "row": 24,
-    "effort": 3,
-    "graph_title": "Enroll separate native product registers",
-    "task": "Attach the count and signed charge meters to a native source outlet",
-    "decision": "Keep the original selector, both independently timed guides and the heat-splitter control. Identify a native outlet with separate incoming occupation records, then compare the individual counts, signed charges and a native charged daughter on the same release.",
-    "evidence": "sources/individual_outlet_aperture",
-    "observed": "The original passive outlet gives zero double captures. A single-input thermal splitter and a two-product control have identical heat and timing laws. The input counters and signed charge readings distinguish the supplied completions.",
-    "observed_source": "/sources/individual_outlet_aperture",
-    "key": "priority-24-native-product-access"
+    "effort": 4,
+    "graph_title": "Find a native two-emission charged source",
+    "task": "Join a native signed daughter to two independently counted outputs",
+    "decision": "Use the two-socket cascade as a sensitivity control. Identify independent products on a source-native release and compare both occupation and signed charge records with daughter gain, parent loss and apparatus work on the same events.",
+    "evidence": "sources/two_socket_cascade",
+    "observed": "The middle tag and two socket readings conserve one calibrated gap. The prepared upper tag gives two independently guided lines on about 2.535% of starts at exposure 192. The original selector and circular stock give zero signed crossings.",
+    "observed_source": "/sources/two_socket_cascade",
+    "key": "priority-24-native-two-emission-source"
   },
   {
     "row": 26,
@@ -23,35 +23,35 @@
   },
   {
     "row": 2,
-    "key": "priority-2-unbiased-lender-field",
+    "key": "priority-2-fresh-native-contour",
     "effort": 3,
-    "graph_title": "Read an unscheduled native field on the lender",
-    "task": "Calibrate a native signed field with the handed aperture while holding the bias fixed",
-    "decision": "Keep the cold contour, degenerate hold and copied-address controls. At fixed reference, independently vary the actual native lender field and compare signed work before and after refund on all four enrolled loads.",
-    "evidence": "sources/native_handed_field",
-    "observed": "A biased cold return and a third native cold neighbor resolve the two opposite scheduled holds. Copying the intermediate address erases the contrast. The selected-clock work reverses with the hold.",
-    "observed_source": "/sources/native_handed_field"
+    "graph_title": "Test a fresh native lender contour",
+    "task": "Resolve a charge-only phase on a closed contour of fresh native records",
+    "decision": "Freeze the positions and cold reference independently. Use fresh neighborhood comparisons and conjugate orbital controls to test the charge-only mean. Compare shared-link work before and after refund with separately metered orbital heating.",
+    "evidence": "sources/unbiased_lender_field",
+    "observed": "All nine authentic sign prefixes leave the handed contour unchanged. Retained incident turns give a signed orbital response reversed by conjugation. The charge-only component is zero and independently measured orbital work survives the refund.",
+    "observed_source": "/sources/unbiased_lender_field"
   },
   {
     "row": 22,
-    "key": "priority-22-material-native-centre",
+    "key": "priority-22-native-nonreal-material-contact",
     "effort": 3,
-    "graph_title": "Identify a material-specific native centre operation",
-    "task": "Find native centre action that survives the source-blind cyclic route control",
-    "decision": "Keep both exact exclusions and the four-debit code. Apply a further source-specific native operation at fixed path, and require the calibrated cubic reading to differ from the clear and routing controls while resolving work.",
-    "evidence": "sources/native_centre_composition",
-    "observed": "Directed bounds exclude both roots on 1,052,676 composition and placement pairs. A near-root commutator is resolved from an exact cyclic address control whose phase appears on marked and clear stocks alike.",
-    "observed_source": "/sources/native_centre_composition"
+    "graph_title": "Enroll a nonreal material contact",
+    "task": "Measure a source-controlled signed quadrature on the matched work code",
+    "decision": "Keep the material-selective real contact and the source-blind cyclic route control. Test whether a transported probe generates a signed phase that distinguishes matching material from orthogonal marked and clear controls while the four work readings agree.",
+    "evidence": "sources/material_native_centre",
+    "observed": "At four zero debits the positive-sign unchanged-output pair has probability one quarter for matching marked material and one sixteenth for clear and orthogonal marked controls. The native signed cubic quadrature is zero.",
+    "observed_source": "/sources/material_native_centre"
   },
   {
     "row": 20,
     "effort": 3,
-    "graph_title": "Attach a native transferred current to an independently ranged path",
-    "task": "Measure a native signed boundary current, energy and delay on the same release",
-    "decision": "Use the qualified near reference and native retained operator. Test whether ordinary delivery carries the calibrated signed current with corrected work, and independently find a common proper ruler and energy reference for a held longer route.",
-    "evidence": "sources/retained_boundary_delay",
-    "observed": "The near owners share an independently clocked native marked reference. Their retained comparison transfers half the mean marked energy, with scheduled arrival changing from one to four appointments at fixed posted word.",
-    "observed_source": "/sources/retained_boundary_delay",
-    "key": "priority-20-native-transported-current"
+    "graph_title": "Test current before committing the comparison sign",
+    "task": "Retain a phase-sensitive partial record before reading the sharp comparison sign",
+    "decision": "Use the near clock and independently metered endpoint energy with a locally measured dwell. Test a phase-sensitive partial native comparison for a signed current before the sharp sign erases that quadrature.",
+    "evidence": "sources/joint_current_aperture",
+    "observed": "At the common near clock, the post-comparison current pointer reads zero for each sharp sign despite a half energy partition. A coherent exchange control gives either signed unit at the same partition. Tested mixtures of up to three native references fail to span either far route.",
+    "observed_source": "/sources/joint_current_aperture",
+    "key": "priority-20-before-sign-current"
   }
 ]
