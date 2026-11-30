@@ -41,6 +41,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Neutral leptons | A real source change modifies the receiving intensity on an active link, while ordinary delivery gives identical laws for conjugate circular offers and zero sector current. On prepared retained copies a charged exchange and the original donor phase are jointly resolved on one quarter of all starts. [Signed phase and current](lean_lepton_evidence/NEUTRAL_PHASE_CURRENT.md) |
 | Scalar bosons | Two independent simulated count banks resolve scalar changes at 20 of 77 held appointments with equal elapsed receiver-clock records. Suppressing the receiving turn removes the dependence. The selected damped line fails the held test. The finite trace theorem identifies the rotational scalar on this construction. [Matched-clock scalar](boson_search/equal_clock_scalar/README.md) |
 
+### Active receiver, gauge phase and partner selectivity
+
+| Candidate | New observer comparison |
+| --- | --- |
+| Photon | The active bridge changes the distant material rung law on 83 of 155 paired appointments. The receiver produces all 155 from its own preparation and a copy of the posted counts. Separate work records account for the coincident losses and gains at the ordinary contact. [Material and work](boson_search/active_material_work/README.md) |
+| Electron | Opposite closed gauge currents on the dressed X cell give identical ordinary bookings and terminal clicks at the same calibrated load. A supplied phase reference distinguishes the two currents. [Dressed flux](lepton_search/dressed_flux/README.md) |
+| Neutral leptons | The retained receiver reads both the original neutral label and either independently calibrated marked orbital label on the same exchange. All four acceptance probabilities equal one quarter. A changed interaction selects matching tags, establishing that the instrument can distinguish the missing partner selectivity. [Partner comparison](lean_lepton_evidence/NEUTRAL_PARTNER_SELECTIVITY.md) |
+| Scalar bosons | A separately calibrated one-port material meter responds at equal clock times on both gateways. Common rotations preserve the trace scalar and change the material reading through its calibrated range. Averaging the probe axes removes its donor contrast. [Material coupling probe](boson_search/scalar_material_probe/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
