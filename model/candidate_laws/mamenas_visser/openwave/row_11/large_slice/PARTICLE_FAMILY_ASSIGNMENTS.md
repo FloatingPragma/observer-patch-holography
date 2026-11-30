@@ -134,6 +134,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** Keeping either individual sign preserves conditional Bell fidelity above 0.9917 and charge contrast above 0.034 on the prepared held transfers. Keeping their product yields the same conditional phase law as copying both signs. [Partial sign records](lean_lepton_evidence/NEUTRAL_SIGN_RECORD_BUDGET.md)
 - **Colour.** An antisymmetric pair gives one-quarter acceptance after a relative 120-degree turn and on both rate-matched cubic phase controls. The independent signed phase read distinguishes these cases. [Antisymmetric pair transport](../../row_22/antisymmetric_transport/README.md)
 
+### Successive readings and complete output records
+
+- **Photon.** Across 304 held pairs, an azimuthal source change preserves the first word and changes the second in 42 pairs under the recorded draws. Both banks resolve two directions in ordinary terminal reads on 58 pairs. Freezing both words removes the effect. [Two optical bookings](boson_search/two_posted_responses/README.md)
+- **Electron.** Doubling an independently timed exposure multiplies the rate of the same X arriving two steps away by about 15.33 in the nearest guide and 3.917 in the direct two-step guide. The prepared ordinary and one-contact controls give zero distance-two events. [Short X exposure](lepton_search/x_short_exposure_work/README.md)
+- **Neutral leptons.** A public eight-offer tally keeps Bell fidelity above 0.988 and signed partner contrast above 0.046 when the padding returns to a common coherent reference. Separate padding records lower the fidelity ceiling below 0.946 even when both counts are used for phase correction. [Public tally and padding records](lean_lepton_evidence/NEUTRAL_COUNT_RECORD.md)
+- **Weak bosons and scalar.** The independently measured opposite-address probability predicts an equal-neutral dark rate of 1/36 on the rotated, count-matched scalar control. Selecting only the original charge address conceals the lifted neutral response. [Complete scalar echo](boson_search/scalar_neutral_echo/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

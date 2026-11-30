@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4064,
+  "surface_count": 4068,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -12286,6 +12286,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/scalar_neutral_echo/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/scalar_neutral_mixing/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12302,6 +12307,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/two_hop_work/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/two_posted_responses/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12327,6 +12337,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/NEUTRAL_AXIS_LEAKAGE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/NEUTRAL_COUNT_RECORD.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12512,6 +12527,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_passive_calorimetry/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_short_exposure_work/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

@@ -214,11 +214,11 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The ordinary optical receiver depends on one measured overlap per booking. The prepared X guides need two independent energy settings. '
-                'The next tests seek <a href="#photon-absorption">an independent native optical response</a>, '
-                '<a href="#native-four-momentum">native kinetic work and ranged momentum</a>, '
-                '<a href="#neutral-tags">a charge-changing native transfer with a one-sign record</a> and <a href="#colour-tags">a transported common centre action</a>. '
-                '<a href="#archive-antisymmetric-transport">Read the four latest experiments</a>.')
+        text = ('Successive ordinary optical bookings recover a second source direction through the posted words. Clocked X arrivals distinguish the two supplied kinetic ranges. '
+                'The next tests seek <a href="#photon-absorption">a source response at fixed posted words</a>, '
+                '<a href="#native-four-momentum">native kinetic work with independent timing</a>, '
+                '<a href="#neutral-tags">a native charge transfer with verified side records</a> and <a href="#boson-tags">a native neutral stabilizer on the signed output</a>. '
+                '<a href="#archive-neutral-count-record">Read the four latest experiments</a>.')
     else:
         text = ('Enroll <a href="#priority-2-native-lender-calibration">a native charge and work lender</a>, '
                 'test <a href="#priority-22-work-compatible-centre">a scalar with both work records</a>, '
