@@ -8,7 +8,7 @@ The replay reconstructs the closed 14-owner region and reproduces every center s
 
 On the active gateway, rotating the writer within its original opposite sector keeps every sign and receiver statistic unchanged. The two matched-sector tags have per-shot negative probabilities zero and one half. The table gives the center's marginal click probabilities by summing over all nine possible negative counts. The addressed detector outcomes are listed as separate recorded pairs. The control keeps the orthogonal tag's bank while suppressing the recipient turn.
 
-| Sweep | Center reference visits | Aligned click probability | Orthogonal click probability | Recorded aligned → orthogonal clicks | Orthogonal, turn held |
+| Sweep | Center clock visits | Aligned click probability | Orthogonal click probability | Recorded aligned → orthogonal clicks | Orthogonal, turn held |
 | ---: | ---: | ---: | ---: | --- | --- |
 | 130 | 472.291811837 | 0.68026809 | 0.78980301 | (1,0) → (1,0) | (1,0) |
 | 133 | 483.156828461 | 0.08183628 | 0.22511724 | (0,1) → (1,1) | (0,1) |

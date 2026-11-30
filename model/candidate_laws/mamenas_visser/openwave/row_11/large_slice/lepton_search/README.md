@@ -8,7 +8,7 @@ The scan checks all four observation array digests, verifies that the reported o
 
 The use of two independent collector clocks improves the energy budget. It still leaves a nonzero energy mismatch for every resolved falling line in this construction.
 
-| Clock comparison | Positive-drop assignments | Exact energy matches |
+| Clock pairing | Positive-drop assignments | Exact energy matches |
 | --- | ---: | ---: |
 | One charged ruler and two independent clear rulers, eight realized clock classes | 2,304 | 0 |
 | One charged ruler and two independent clear rulers, twelve possible active clock classes | 7,488 | 0 |

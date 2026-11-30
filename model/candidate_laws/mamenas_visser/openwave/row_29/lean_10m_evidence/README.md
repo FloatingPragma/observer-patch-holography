@@ -153,7 +153,7 @@ The first 500 dates determine the principal axis without using the
 source launch label. The next 500 compare that frozen prediction with
 an isotropic source using squared error in the signed overlap reading.
 
-| Center port | Estimated axis error after revealing the launch | Measured launch fidelity with the registered axis | Held improvement over isotropy |
+| Center port | Estimated axis error after revealing the launch | Recorded launch fidelity with the registered axis | Held improvement over isotropy |
 | --- | ---: | ---: | ---: |
 | 3 | 1.04° | 0.996 ± 0.130 | 0.0911 ± 0.0337 |
 | 1 | 1.60° | 0.972 ± 0.131 | 0.0909 ± 0.0342 |

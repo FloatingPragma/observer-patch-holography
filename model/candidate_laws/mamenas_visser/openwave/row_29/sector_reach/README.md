@@ -48,7 +48,7 @@ Both archived preparations give a source-dependent comparison at the far gateway
 
 At the source, two orthogonal polarizations in the waiting stock's sector have the same initial overlap with the receiver. The aligned source makes every first-gateway sign positive. Each orthogonal source gives probability one half per shot for a negative. A held arm uses an orthogonal source and keeps its first comparison while withholding the turn. The relay then makes fresh comparisons on its internal path. Each endpoint on the second gateway has an antipodal generator, so that comparison can respond to the relay and the material turn is exactly the identity. The two orthogonal source arms give identical count laws at all stops because their first count laws agree. Marginalization over the complete nine-outcome bank at each contact gives the predictions.
 
-| Archived route | Relay ports in order | Far comparison event | Forecast change, percentage points | Range across both orthogonal arms and both stations |
+| Archived route | Relay ports in order | Far event | Forecast change, percentage points | Range across both orthogonal arms and both stations |
 | --- | --- | --- | ---: | ---: |
 | Level 13 | 10 → 7 → 8 → 3 | Zero through two negative shots | +0.1084 | +0.0996 to +0.1082 |
 | Level 202 | 8 → 1 → 0 | Four through eight negative shots | +0.1772 | +0.1752 to +0.1820 |

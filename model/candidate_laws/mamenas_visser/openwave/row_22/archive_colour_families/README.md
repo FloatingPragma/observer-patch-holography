@@ -8,7 +8,7 @@ The mass-blind screen reads every reported sector word and tests each of the ech
 
 The source excerpt contains all 4,000 owner-sweeps of public booking bytes and both original click words. It comes from ETag-pinned byte ranges of the run archive. Reconstruction regenerates all 96,000 original click bits from the preparation, posted turns and registered draws. The two independently seeded assay stations add simulated local colour-tag measurements at sweeps 1, 48 and 1,000, for 42 station panels. They set each analyzer using the recorded public turn at its port. The supplied determinant and its classically permuted mixture share uniform one-port marginals and the same tagged sectors. The supplied trace pair and its dephased mixture share their marginals and sectors too. The archived turn transcript is held fixed on each arm. The controls test the detector’s ability to distinguish a joint correlation under those turns. [Full counts and source excerpt](records.json.gz) · [Recorded formation operations](../../../../../experiments/mamenas_visser_formation/dynamic_slice.py)
 
-| Comparison | Native archival preparation | Matched loss-of-coherence control | Supplied positive control |
+| Case | Native archival preparation | Matched loss-of-coherence control | Supplied positive control |
 | --- | ---: | ---: | ---: |
 | Three-port determinant fidelity | ≤ 0.015814 | ≤ 0.238745 | ≥ 0.936745 |
 | Two-port trace fidelity | [0.324184, 0.344120] | [0.323793, 0.343337] | ≥ 0.992545 |

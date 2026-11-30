@@ -8,7 +8,7 @@ Use the original face at ports 1, 5 and 9 and its four-move route to center port
 
 The occupied gateway and the cold receiver each retain both native signs. All three endpoint observers then record matched-basis tags on the same starts as the work level. The raw receipt keeps the face refusals, route stays, refused link-preparation signs and all three work levels. The highest receiver level occurs on about **2.06 per million original starts** in the occupied arm after summing the arrival words and the two new signs. Both seeded stations resolve the result separately by sign. Bounds in the table enclose the simultaneous 99% counting intervals over the full signed cohorts.
 
-| Preparation and selected record | Fidelity with original partner | Fidelity with link reference |
+| Preparation and selected record | Fidelity with original partner | Fidelity with the link record |
 | --- | ---: | ---: |
 | Gateway parked, all cold-receiver records | 0.33709 [0.33610, 0.33806] | — |
 | Occupied gateway, receiver level 2 | [0.11889, 0.14591] | 2/3 [0.65699, 0.67646] |

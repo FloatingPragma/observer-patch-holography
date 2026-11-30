@@ -10,7 +10,7 @@ The paired commitment cuts are immediately before the gateway passes at sweeps 1
 
 On independent copies of the center stocks at the matching cuts, the return meter gives the following intervals. The long-side column is a lower bound. The two-leg column is the upper bound on the sum of the other measured sides in that face. Distances use the independently calibrated ruler clock's half-rate tick. The elapsed figures identify its preparations on the center clock in reference visits. The two meters retain their own units.
 
-| Center cut | Reference visits | Finite inconsistent faces of 20 | Witness face | Long side | Other two sides | Forced collapsed faces using local routes |
+| Center cut | Clock visits | Finite inconsistent faces of 20 | Witness face | Long side | Other two sides | Forced collapsed faces using local routes |
 | --- | ---: | ---: | --- | ---: | ---: | ---: |
 | Before gateway sweep 132 | 479.290803058 | 10 | (3,8,9) | ≥ 41.47920 | ≤ 2.79704 | 5 |
 | Before gateway sweep 133 | 483.156828461 | 12 | (0,1,5) | ≥ 22.67758 | ≤ 2.76086 | 7 |
