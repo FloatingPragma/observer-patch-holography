@@ -1,0 +1,41 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Angular momentum carried by the exterior field | Register the proposed Mamenas–Visser observer comparison for OW-06. | Row-specific design, source and pre-run terms |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,25 @@
++# M10.5 · OW-06 · Angular momentum J (spin ℏ/2)
++
++## Proposed outcome
++
++> field-carried J = ℏ/2 on the electron state. [Official simplest test](https://github.com/openwave-labs/openwave/blob/6112a1137702854cfc87213d30f25e3d95df664d/MODELS.md#L106)
++
++The author proposes testing this row on the six-level Mamenas–Visser candidate. The implementation, source preparation and preserved observer comparisons are traceable to [the author repository](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/review_packets/row_06/transport_01/OW-06.zip). The M10.4 column currently scores Interval Echo. Any subsequent result proposal must identify and audit the Mamenas–Visser pin and this row separately.
++
++## Known pilot observations
++
++On one exterior stock two laboratories measured tilted angular means +0.500623 and +0.499980 in spin-one units. Their zero bin contained 37.440% and 37.447% of admitted donations. On the calibrated pair the negative two-orbital projector selects collective spin one. These are measured angular records on specific preparations.
++
++A half-unit mean on a three-outcome reader and two algebraic spin factors are established. A field-carried angular momentum of ℏ/2 on one electron preparation requires separately calibrated field angular momentum on that source.
++
++The signed circular data at row 6,396,870 port 8 and its marked spectators admit a projective spinor description. At 28 reference turns (6.3668 radians) the ordinary triplet was bright with probability 0.99825; the supplied spinor reference was bright with probability 0.00044. The distinct reference outcomes preserve the ambiguity of the particle assignment.
++
++## Proposed experiment and decision
++
++Isolate a charged source and integrate calibrated field angular-momentum readings on enclosing surfaces around its motion. Compare two orientations and surface radii with an independent ℏ standard. Close the finite spin representation premises for the same release.
++
++Retain the zero outcome and other angular bins. Calibrate against an actual spin-one tilted source and a half-unit reference. Require the enclosure and orientation data to distinguish a projected spin-one mean from the inferred half-unit field.
++
++Before confirmatory acquisition, attach the exact instrument code, source domain, selection rule, all denominators, counting budget and simultaneous error bounds to the registered task. Record the immutable pre-run source, qualification tests and independently held source or history. The earlier observations are historical. Their replay checks the reported counts. Any future claim names the construction tested and carries calibration uncertainty through the finite implication.
++
++[Historical method and observer readouts](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_06/transverse_doublet/README.md) · [Archive study](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/spectator-spin-lift.json)

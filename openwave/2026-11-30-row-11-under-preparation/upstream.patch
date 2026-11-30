@@ -1,0 +1,35 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Charged-lepton minima | Proposed Mamenas–Visser observer comparison for OW-11. Do three independently named charged carriers have the three required recoil minima? | Source and protocol freeze |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,19 @@
++# M10.5 · Charged-lepton minima
++
++## Proposed task and preparation
++
++Do three independently named charged carriers have the three required recoil minima? This design concerns OW-11 on the Mamenas–Visser candidate. The scored column uses Interval Echo. Registration of this design requests no change to the candidate pin or the score. [Platform criterion](../../../../../MODELS.md#simplest-test-per-criterion)
++
++## Known input
++
++On a monitored guide two laboratories obtain ratios close to 1, 207 and 3477. Removing the intermediate equality reads changes the number of resolved poles. This preparation and its target ratios are disclosed. The measurements and target values are known to the designers. They enter the task as exploratory evidence. [Author's pinned observer comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_11/README.md)
++
++## Observer comparison
++
++Select arrivals by their charge and decay records with the recoil values masked. At each accepted arrival compare physical momentum, free-energy increment and apparatus work on the same clock. Count missed and refused arrivals. Compare the monitored guide with free propagation under the same law.
++
++## Decision
++
++A positive result needs three independently assigned charged minima and two held mass ratios compatible with the stated targets under one unit calibration. A viable fit obtained only by sorting recoil values, changing the apparatus between families, or ignoring injected work fails that test.
++
++The result record must identify the candidate-law version, source preparation, operational calibration, and error on each compared quantity. Before acquiring a confirmatory sample, publish the runnable protocol with immutable inputs, sample sizes or full enumeration, uncertainty thresholds, controls and all exclusion rules. This design records the open comparison. It contains no confirmatory run or cell request.

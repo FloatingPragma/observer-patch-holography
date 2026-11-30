@@ -1,0 +1,41 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Phase of an independently released core | Register the proposed Mamenas–Visser observer comparison for OW-07. | Row-specific design, source and pre-run terms |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,25 @@
++# M10.5 · OW-07 · Spin-½ statistics (720° double cover)
++
++## Proposed outcome
++
++> a measured sign of −1 under a 2π rotation or under the exchange of two cores; a half turn that the dynamics selects against a polar control earns partial. [Official simplest test](https://github.com/openwave-labs/openwave/blob/6112a1137702854cfc87213d30f25e3d95df664d/MODELS.md#L107)
++
++The author proposes testing this row on the six-level Mamenas–Visser candidate. The implementation, source preparation and preserved observer comparisons are traceable to [the author repository](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/review_packets/row_07/transport_01/OW-07.zip). The M10.4 column currently scores Interval Echo. Any subsequent result proposal must identify and audit the Mamenas–Visser pin and this row separately.
++
++## Known pilot observations
++
++After a physical exchange and recorded material-turn correction, common-host ejecta gave a negative comparison in 334,096,431 of 334,096,432 admitted pairs. The independent-source control with the same individual records gave about one third. The measured negativity witnesses pair entanglement in the preparation.
++
++The common-host exchange sign is established. The independent controls admit a source-entanglement explanation. A physical −1 under whole-core 2π rotation or exchange of independent cores remains open. The official partial alternative also needs a dynamical half turn against a polar control.
++
++At the 10M singleton gateway the near-full-turn interference is bright for the ordinary triplet reader and dark for a supplied spinor reference. Local polarization and a chosen projective lift alone leave the whole-core sign unresolved.
++
++## Proposed experiment and decision
++
++Prepare two independently released cores, match the measured single-core tags and use a coherent exchange versus a path-matched no-exchange reference. Alternatively turn the whole single core by exactly 2π against an unturned reference. Record the signed fringe, all failure counts and a calibrated global phase reference.
++
++Keep the prepared common-host antisymmetric pair as a positive control. Compare a polar reference and a path-dephased arm. A minus confined to entangled siblings, a supplied spinor or an addressed internal factor leaves the full row open.
++
++Before confirmatory acquisition, attach the exact instrument code, source domain, selection rule, all denominators, counting budget and simultaneous error bounds to the registered task. Record the immutable pre-run source, qualification tests and independently held source or history. The earlier observations are historical. Their replay checks the reported counts. Any future claim names the construction tested and carries calibration uncertainty through the finite implication.
++
++[Historical method and observer readouts](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_07/charged_exchange/README.md) · [Archive study](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/spectator-spin-lift.json)

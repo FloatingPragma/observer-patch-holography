@@ -1,0 +1,255 @@
+{
+  "source_archive_excerpt_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "A_B_C_row_ports": [
+    [
+      6396870,
+      8
+    ],
+    [
+      6396871,
+      10
+    ],
+    [
+      6396871,
+      0
+    ]
+  ],
+  "observed_negative_counts_AB_sweep1_BC_sweep2": [
+    2,
+    4
+  ],
+  "native_AB_minus_probability_by_launch_X_Y_Z": [
+    0.19001145317309387,
+    0.4134450434242648,
+    0.39654350340264133
+  ],
+  "native_rung_gap_rad_per_reference_turn": 0.22738553251363558,
+  "diagnostic_trials_per_station_arm": 65536,
+  "arms": {
+    "posted": {
+      "B_C_position_weights": [
+        1.0000000000000002,
+        0.0
+      ],
+      "phase_plus_minus_by_branch_per_start": [
+        [
+          0.5000000000000001,
+          0.5000000000000001
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "probability_raw_positive_rung_increment": 0.018975105090376355,
+      "mean_rung_change_radians": 3.186424656834012e-18,
+      "probability_nonzero_increment_after_store_work": 0.0,
+      "observed_diagnostics_per_station": [
+        {
+          "oriented_phase_plus_minus": [
+            32688,
+            32848
+          ],
+          "raw_positive_energy_increments": 1242,
+          "positive_increments_with_store_debit": 1242,
+          "nonzero_energy_after_store_work": 0
+        },
+        {
+          "oriented_phase_plus_minus": [
+            32869,
+            32667
+          ],
+          "raw_positive_energy_increments": 1265,
+          "positive_increments_with_store_debit": 1265,
+          "nonzero_energy_after_store_work": 0
+        }
+      ]
+    },
+    "posted_parked": {
+      "B_C_position_weights": [
+        1.0000000000000002,
+        0.0
+      ],
+      "phase_plus_minus_by_branch_per_start": [
+        [
+          0.5000000000000001,
+          0.5000000000000001
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "probability_raw_positive_rung_increment": 6.575006997209495e-31,
+      "mean_rung_change_radians": -1.5344594703737986e-33,
+      "probability_nonzero_increment_after_store_work": 0.0,
+      "observed_diagnostics_per_station": [
+        {
+          "oriented_phase_plus_minus": [
+            32856,
+            32680
+          ],
+          "raw_positive_energy_increments": 0,
+          "positive_increments_with_store_debit": 0,
+          "nonzero_energy_after_store_work": 0
+        },
+        {
+          "oriented_phase_plus_minus": [
+            32818,
+            32718
+          ],
+          "raw_positive_energy_increments": 0,
+          "positive_increments_with_store_debit": 0,
+          "nonzero_energy_after_store_work": 0
+        }
+      ]
+    },
+    "retained": {
+      "B_C_position_weights": [
+        0.5,
+        0.5000000000000001
+      ],
+      "phase_plus_minus_by_branch_per_start": [
+        [
+          0.25000000000000006,
+          0.25000000000000006
+        ],
+        [
+          0.25,
+          0.25
+        ]
+      ],
+      "probability_raw_positive_rung_increment": 0.009487552545188176,
+      "mean_rung_change_radians": 1.6024572742298704e-18,
+      "probability_nonzero_increment_after_store_work": 0.0,
+      "observed_diagnostics_per_station": [
+        {
+          "oriented_phase_plus_minus": [
+            32926,
+            32610
+          ],
+          "raw_positive_energy_increments": 640,
+          "positive_increments_with_store_debit": 640,
+          "nonzero_energy_after_store_work": 0
+        },
+        {
+          "oriented_phase_plus_minus": [
+            32737,
+            32799
+          ],
+          "raw_positive_energy_increments": 637,
+          "positive_increments_with_store_debit": 637,
+          "nonzero_energy_after_store_work": 0
+        }
+      ]
+    },
+    "retained_parked": {
+      "B_C_position_weights": [
+        0.5000000000000001,
+        0.5000000000000001
+      ],
+      "phase_plus_minus_by_branch_per_start": [
+        [
+          0.25000000000000006,
+          0.25000000000000006
+        ],
+        [
+          0.25000000000000006,
+          0.25000000000000006
+        ]
+      ],
+      "probability_raw_positive_rung_increment": 6.575006997209495e-31,
+      "mean_rung_change_radians": -1.5344594703737986e-33,
+      "probability_nonzero_increment_after_store_work": 0.0,
+      "observed_diagnostics_per_station": [
+        {
+          "oriented_phase_plus_minus": [
+            32841,
+            32695
+          ],
+          "raw_positive_energy_increments": 0,
+          "positive_increments_with_store_debit": 0,
+          "nonzero_energy_after_store_work": 0
+        },
+        {
+          "oriented_phase_plus_minus": [
+            32787,
+            32749
+          ],
+          "raw_positive_energy_increments": 0,
+          "positive_increments_with_store_debit": 0,
+          "nonzero_energy_after_store_work": 0
+        }
+      ]
+    },
+    "retained_phase_plate": {
+      "B_C_position_weights": [
+        0.5,
+        0.5000000000000001
+      ],
+      "phase_plus_minus_by_branch_per_start": [
+        [
+          0.5000000000000001,
+          0.0
+        ],
+        [
+          4.369972936977063e-33,
+          0.5000000000000001
+        ]
+      ],
+      "probability_raw_positive_rung_increment": 0.009487552545188177,
+      "mean_rung_change_radians": 1.593212328417006e-18,
+      "probability_nonzero_increment_after_store_work": 0.0,
+      "observed_diagnostics_per_station": [
+        {
+          "oriented_phase_plus_minus": [
+            32856,
+            32680
+          ],
+          "raw_positive_energy_increments": 630,
+          "positive_increments_with_store_debit": 630,
+          "nonzero_energy_after_store_work": 0
+        },
+        {
+          "oriented_phase_plus_minus": [
+            32818,
+            32718
+          ],
+          "raw_positive_energy_increments": 645,
+          "positive_increments_with_store_debit": 645,
+          "nonzero_energy_after_store_work": 0
+        }
+      ]
+    }
+  },
+  "source_provenance_controls": [
+    {
+      "first_gateway": "archived_posted_turn",
+      "B_orbital_squared_overlaps_XY_XZ_YZ": [
+        0.9999999999999998,
+        0.9999999999999998,
+        0.9999999999999998
+      ],
+      "joint_momentum_rung_store_tv_relative_to_X": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "first_gateway": "explicit_A_B_exchange",
+      "B_orbital_squared_overlaps_XY_XZ_YZ": [
+        4.333342374871281e-34,
+        3.0814879110195774e-33,
+        3.2548216060144286e-32
+      ],
+      "joint_momentum_rung_store_tv_relative_to_X": [
+        0.0,
+        0.1104549155861389,
+        0.01411583128242354
+      ]
+    }
+  ],
+  "B_clear_blank_aperture_acceptance": 0,
+  "scope": "The archive supplies addresses, native antecedent, turns and reader bits. The joint arrival-phase, rung and work instrument runs on repeated preparations. The phase quadrature is a calibrated channel coordinate. It does not by itself supply a physical momentum unit."
+}

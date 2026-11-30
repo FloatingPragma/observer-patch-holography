@@ -1,0 +1,4493 @@
+{
+  "source_sha256": "9850610860126337898d9c5bcdc2302b2fc095a8c8ae8e0a640a8498a541f142",
+  "archive_sweeps_verified": [
+    1,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    1000
+  ],
+  "distinct_original_signed_draws_verified": 29664,
+  "original_terminal_bits_verified": 2880,
+  "impulses": 31,
+  "donor": 9322124,
+  "receiver": 9322116,
+  "parked_internal_native_seam": [
+    10,
+    11
+  ],
+  "parked_endpoint_port": 10,
+  "receiver_internal_clock_port": 1,
+  "exterior_reciprocal_rows_in_report_order": [
+    [
+      9322116,
+      9322118
+    ],
+    [
+      9322116,
+      9322137
+    ],
+    [
+      9322121,
+      9322124
+    ],
+    [
+      9322124,
+      9322126
+    ]
+  ],
+  "exterior_sector_pairs_in_report_order": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "paired_counterfactual_exterior_sign_bits": 8928,
+  "paired_counterfactual_exterior_sign_changes": 0,
+  "local_wave_boundary_witness": {
+    "receiver_rows": [
+      9322118,
+      9322137
+    ],
+    "native_impulse_sweep": 501,
+    "witness_sweep": 504,
+    "field": "Probability difference at each owner's unique active port terminal reader",
+    "foreign_witness_centered_temporal_change": 0,
+    "foreign_witness_mass_term": 0,
+    "normalized_three_neighbor_laplacian_absolute": 0.028995361
+  },
+  "four_exterior_reader_rows": [
+    9322118,
+    9322121,
+    9322126,
+    9322137
+  ],
+  "all_exterior_terminal_probability_changes": 0,
+  "route_evidence": "One active adjacent material receiver. All four exits from the two-owner component have identity turns for every comparison outcome. Shared signs on those exits are separately tested.",
+  "lags_with_any_difference_across_31_starts": [
+    {
+      "receiver_max_terminal_probability_change": 12,
+      "receiver_terminal_bits_changed": 1,
+      "active_shared_bits_changed": 13,
+      "lag": 0,
+      "trials_with_exterior_shared_sign_difference": 0
+    },
+    {
+      "receiver_max_terminal_probability_change": 21,
+      "receiver_terminal_bits_changed": 5,
+      "active_shared_bits_changed": 17,
+      "lag": 1,
+      "trials_with_exterior_shared_sign_difference": 0
+    },
+    {
+      "receiver_max_terminal_probability_change": 24,
+      "receiver_terminal_bits_changed": 9,
+      "active_shared_bits_changed": 19,
+      "lag": 2,
+      "trials_with_exterior_shared_sign_difference": 0
+    },
+    {
+      "receiver_max_terminal_probability_change": 24,
+      "receiver_terminal_bits_changed": 10,
+      "active_shared_bits_changed": 16,
+      "lag": 3,
+      "trials_with_exterior_shared_sign_difference": 0
+    },
+    {
+      "receiver_max_terminal_probability_change": 26,
+      "receiver_terminal_bits_changed": 12,
+      "active_shared_bits_changed": 16,
+      "lag": 4,
+      "trials_with_exterior_shared_sign_difference": 0
+    },
+    {
+      "receiver_max_terminal_probability_change": 26,
+      "receiver_terminal_bits_changed": 16,
+      "active_shared_bits_changed": 14,
+      "lag": 5,
+      "trials_with_exterior_shared_sign_difference": 0
+    },
+    {
+      "receiver_max_terminal_probability_change": 26,
+      "receiver_terminal_bits_changed": 19,
+      "active_shared_bits_changed": 20,
+      "lag": 6,
+      "trials_with_exterior_shared_sign_difference": 0
+    },
+    {
+      "receiver_max_terminal_probability_change": 26,
+      "receiver_terminal_bits_changed": 20,
+      "active_shared_bits_changed": 15,
+      "lag": 7,
+      "trials_with_exterior_shared_sign_difference": 0
+    },
+    {
+      "receiver_max_terminal_probability_change": 26,
+      "receiver_terminal_bits_changed": 20,
+      "active_shared_bits_changed": 20,
+      "lag": 8,
+      "trials_with_exterior_shared_sign_difference": 0
+    }
+  ],
+  "individual_paired_interventions": [
+    {
+      "impulse_sweep": 501,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.829156198,
+          "donor_max_terminal_probability_change": 0.311171842,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.829156198,
+          "donor_max_terminal_probability_change": 0.024951779,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.736822321,
+          "donor_max_terminal_probability_change": 0.302675751,
+          "receiver_max_terminal_probability_change": 0.037608162,
+          "receiver_active_port_probability_change": -0.037608162,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.736822321,
+          "donor_max_terminal_probability_change": 0.127492528,
+          "receiver_max_terminal_probability_change": 0.086986083,
+          "receiver_active_port_probability_change": -0.086986083,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.382319546,
+          "donor_max_terminal_probability_change": 0.218799242,
+          "receiver_max_terminal_probability_change": 0.015019603,
+          "receiver_active_port_probability_change": -0.015019603,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.040631941,
+          "donor_max_terminal_probability_change": 0.66989425,
+          "receiver_max_terminal_probability_change": 0.109489006,
+          "receiver_active_port_probability_change": -0.109489006,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.515285363,
+          "donor_max_terminal_probability_change": 0.312968676,
+          "receiver_max_terminal_probability_change": 0.075497369,
+          "receiver_active_port_probability_change": -0.075497369,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 32.989938785,
+          "donor_max_terminal_probability_change": 0.638563099,
+          "receiver_max_terminal_probability_change": 0.177097321,
+          "receiver_active_port_probability_change": 0.073521277,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 36.726761106,
+          "donor_max_terminal_probability_change": 0.456325604,
+          "receiver_max_terminal_probability_change": 0.026491355,
+          "receiver_active_port_probability_change": -0.006276455,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 517,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.0,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.829156198,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.091325097,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.57879369,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.670118787,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.499274984,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.144772209,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.406941108,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 38.83995381,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 533,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.433012702,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 7.98617605,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.815332248,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.24834495,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 20.539339398,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 25.539339398,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.843149018,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.134143467,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 38.425137915,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 549,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 3.949306844,
+          "donor_max_terminal_probability_change": 0.507124441,
+          "receiver_max_terminal_probability_change": 0.106693048,
+          "receiver_active_port_probability_change": -0.106693048,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.040631941,
+          "donor_max_terminal_probability_change": 0.363282852,
+          "receiver_max_terminal_probability_change": 0.001772257,
+          "receiver_active_port_probability_change": -0.001772257,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.040631941,
+          "donor_max_terminal_probability_change": 0.338174919,
+          "receiver_max_terminal_probability_change": 0.005970816,
+          "receiver_active_port_probability_change": -0.005970816,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.515285363,
+          "donor_max_terminal_probability_change": 0.189265114,
+          "receiver_max_terminal_probability_change": 0.186162314,
+          "receiver_active_port_probability_change": -0.186162314,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.422951487,
+          "donor_max_terminal_probability_change": 0.69175339,
+          "receiver_max_terminal_probability_change": 0.520852996,
+          "receiver_active_port_probability_change": -0.520852996,
+          "active_shared_bits_changed": 5,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.252107684,
+          "donor_max_terminal_probability_change": 0.485669838,
+          "receiver_max_terminal_probability_change": 0.069879478,
+          "receiver_active_port_probability_change": 0.069879478,
+          "active_shared_bits_changed": 5,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 30.514276584,
+          "donor_max_terminal_probability_change": 0.425266653,
+          "receiver_max_terminal_probability_change": 0.440358622,
+          "receiver_active_port_probability_change": 0.440358622,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 33.776445483,
+          "donor_max_terminal_probability_change": 0.459917749,
+          "receiver_max_terminal_probability_change": 0.62365926,
+          "receiver_active_port_probability_change": 0.422857633,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 38.080255103,
+          "donor_max_terminal_probability_change": 0.514494663,
+          "receiver_max_terminal_probability_change": 0.24532841,
+          "receiver_active_port_probability_change": -0.24532841,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 565,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.487468593,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.920481295,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.749637492,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 16.273975291,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 20.103131489,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 24.761443884,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.419756279,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.248912477,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 38.340237574,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 581,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 5.0,
+          "donor_max_terminal_probability_change": 0.543915591,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.078509926,
+          "donor_max_terminal_probability_change": 0.052359117,
+          "receiver_max_terminal_probability_change": 0.015110822,
+          "receiver_active_port_probability_change": -0.015110822,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.078509926,
+          "donor_max_terminal_probability_change": 0.183888453,
+          "receiver_max_terminal_probability_change": 0.007059036,
+          "receiver_active_port_probability_change": 0.007059036,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 16.815332248,
+          "donor_max_terminal_probability_change": 0.404261168,
+          "receiver_max_terminal_probability_change": 0.136171984,
+          "receiver_active_port_probability_change": 0.136171984,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.460829472,
+          "donor_max_terminal_probability_change": 0.354870604,
+          "receiver_max_terminal_probability_change": 0.058741109,
+          "receiver_active_port_probability_change": 0.058741109,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 25.580980118,
+          "donor_max_terminal_probability_change": 0.511396175,
+          "receiver_max_terminal_probability_change": 0.1554263,
+          "receiver_active_port_probability_change": 0.1554263,
+          "active_shared_bits_changed": 5,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 30.226477343,
+          "donor_max_terminal_probability_change": 0.163911123,
+          "receiver_max_terminal_probability_change": 0.221895274,
+          "receiver_active_port_probability_change": -0.221895274,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.226477343,
+          "donor_max_terminal_probability_change": 0.320587121,
+          "receiver_max_terminal_probability_change": 0.252412039,
+          "receiver_active_port_probability_change": -0.252412039,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 37.871974567,
+          "donor_max_terminal_probability_change": 0.559004939,
+          "receiver_max_terminal_probability_change": 0.14133543,
+          "receiver_active_port_probability_change": 0.05759896,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 597,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.433012702,
+          "donor_max_terminal_probability_change": 0.363446655,
+          "receiver_max_terminal_probability_change": 0.035077255,
+          "receiver_active_port_probability_change": -0.035077255,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.433012702,
+          "donor_max_terminal_probability_change": 0.516523827,
+          "receiver_max_terminal_probability_change": 0.039999492,
+          "receiver_active_port_probability_change": -0.039999492,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.128194303,
+          "donor_max_terminal_probability_change": 0.055829667,
+          "receiver_max_terminal_probability_change": 0.727434315,
+          "receiver_active_port_probability_change": 0.727434315,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.390363203,
+          "donor_max_terminal_probability_change": 0.536798339,
+          "receiver_max_terminal_probability_change": 0.296808626,
+          "receiver_active_port_probability_change": 0.296808626,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.865016625,
+          "donor_max_terminal_probability_change": 0.4215244,
+          "receiver_max_terminal_probability_change": 0.539946734,
+          "receiver_active_port_probability_change": 0.042355488,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.298029327,
+          "donor_max_terminal_probability_change": 0.837118371,
+          "receiver_max_terminal_probability_change": 0.993732815,
+          "receiver_active_port_probability_change": 0.494058981,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 5
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 30.298029327,
+          "donor_max_terminal_probability_change": 0.776135588,
+          "receiver_max_terminal_probability_change": 0.839103611,
+          "receiver_active_port_probability_change": 0.839103611,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 5
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.943526551,
+          "donor_max_terminal_probability_change": 0.929623161,
+          "receiver_max_terminal_probability_change": 0.475260968,
+          "receiver_active_port_probability_change": 0.475260968,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.418179973,
+          "donor_max_terminal_probability_change": 0.551321727,
+          "receiver_max_terminal_probability_change": 0.54524272,
+          "receiver_active_port_probability_change": -0.54524272,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 613,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.474653422,
+          "donor_max_terminal_probability_change": 0.395290407,
+          "receiver_max_terminal_probability_change": 0.016994808,
+          "receiver_active_port_probability_change": 0.016994808,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.132965817,
+          "donor_max_terminal_probability_change": 0.672624094,
+          "receiver_max_terminal_probability_change": 0.029720217,
+          "receiver_active_port_probability_change": 0.029720217,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.962122015,
+          "donor_max_terminal_probability_change": 0.389126318,
+          "receiver_max_terminal_probability_change": 0.159892351,
+          "receiver_active_port_probability_change": 0.159892351,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.869788139,
+          "donor_max_terminal_probability_change": 0.198150041,
+          "receiver_max_terminal_probability_change": 0.426712664,
+          "receiver_active_port_probability_change": -0.426712664,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.948298065,
+          "donor_max_terminal_probability_change": 0.442691361,
+          "receiver_max_terminal_probability_change": 0.241086542,
+          "receiver_active_port_probability_change": -0.241086542,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.593795289,
+          "donor_max_terminal_probability_change": 0.276362575,
+          "receiver_max_terminal_probability_change": 0.543480013,
+          "receiver_active_port_probability_change": 0.543480013,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.081263882,
+          "donor_max_terminal_probability_change": 0.792001313,
+          "receiver_max_terminal_probability_change": 0.526635273,
+          "receiver_active_port_probability_change": 0.526635273,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.081263882,
+          "donor_max_terminal_probability_change": 0.710105513,
+          "receiver_max_terminal_probability_change": 0.610382715,
+          "receiver_active_port_probability_change": -0.610382715,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.739576277,
+          "donor_max_terminal_probability_change": 0.813460312,
+          "receiver_max_terminal_probability_change": 0.434238396,
+          "receiver_active_port_probability_change": -0.434238396,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 629,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 3.920481295,
+          "donor_max_terminal_probability_change": 0.247283792,
+          "receiver_max_terminal_probability_change": 0.096979529,
+          "receiver_active_port_probability_change": 0.096979529,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.565978519,
+          "donor_max_terminal_probability_change": 0.2342544,
+          "receiver_max_terminal_probability_change": 0.103052335,
+          "receiver_active_port_probability_change": -0.103052335,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.395134717,
+          "donor_max_terminal_probability_change": 0.480720983,
+          "receiver_max_terminal_probability_change": 0.233553984,
+          "receiver_active_port_probability_change": -0.233553984,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 18.395134717,
+          "donor_max_terminal_probability_change": 0.532847031,
+          "receiver_max_terminal_probability_change": 0.225521255,
+          "receiver_active_port_probability_change": 0.225521255,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 23.395134717,
+          "donor_max_terminal_probability_change": 0.871800203,
+          "receiver_max_terminal_probability_change": 0.324907946,
+          "receiver_active_port_probability_change": 0.324907946,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.515285363,
+          "donor_max_terminal_probability_change": 0.692180384,
+          "receiver_max_terminal_probability_change": 0.25637337,
+          "receiver_active_port_probability_change": -0.049272203,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 30.451777036,
+          "donor_max_terminal_probability_change": 0.848745826,
+          "receiver_max_terminal_probability_change": 0.541221213,
+          "receiver_active_port_probability_change": -0.156557546,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 6
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.755586656,
+          "donor_max_terminal_probability_change": 0.40728888,
+          "receiver_max_terminal_probability_change": 0.805831025,
+          "receiver_active_port_probability_change": 0.176082672,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 5
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.584742853,
+          "donor_max_terminal_probability_change": 0.259546065,
+          "receiver_max_terminal_probability_change": 0.664046594,
+          "receiver_active_port_probability_change": -0.050007142,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 645,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.474653422,
+          "donor_max_terminal_probability_change": 0.294980818,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.949306844,
+          "donor_max_terminal_probability_change": 0.210418772,
+          "receiver_max_terminal_probability_change": 0.006821057,
+          "receiver_active_port_probability_change": 0.006821057,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.423960266,
+          "donor_max_terminal_probability_change": 0.131834627,
+          "receiver_max_terminal_probability_change": 0.141992919,
+          "receiver_active_port_probability_change": 0.141992919,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.714954715,
+          "donor_max_terminal_probability_change": 0.10869401,
+          "receiver_max_terminal_probability_change": 0.009438599,
+          "receiver_active_port_probability_change": 0.009438599,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 22.147967416,
+          "donor_max_terminal_probability_change": 0.225651,
+          "receiver_max_terminal_probability_change": 0.009704267,
+          "receiver_active_port_probability_change": -0.009704267,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 27.147967416,
+          "donor_max_terminal_probability_change": 0.274585356,
+          "receiver_max_terminal_probability_change": 0.170196809,
+          "receiver_active_port_probability_change": 0.170196809,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.451777036,
+          "donor_max_terminal_probability_change": 0.115563584,
+          "receiver_max_terminal_probability_change": 0.190562726,
+          "receiver_active_port_probability_change": 0.190562726,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.40108388,
+          "donor_max_terminal_probability_change": 0.266686516,
+          "receiver_max_terminal_probability_change": 0.097767932,
+          "receiver_active_port_probability_change": -0.097767932,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.875737302,
+          "donor_max_terminal_probability_change": 0.318110452,
+          "receiver_max_terminal_probability_change": 0.094796415,
+          "receiver_active_port_probability_change": -0.094796415,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 661,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 5.0,
+          "donor_max_terminal_probability_change": 0.23964937,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.262168899,
+          "donor_max_terminal_probability_change": 0.197944355,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.736822321,
+          "donor_max_terminal_probability_change": 0.260929348,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 18.395134717,
+          "donor_max_terminal_probability_change": 0.309680781,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 22.828147419,
+          "donor_max_terminal_probability_change": 0.47793822,
+          "receiver_max_terminal_probability_change": 0.093512363,
+          "receiver_active_port_probability_change": 0.093512363,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 27.657303616,
+          "donor_max_terminal_probability_change": 0.511870472,
+          "receiver_max_terminal_probability_change": 0.055497819,
+          "receiver_active_port_probability_change": -0.055497819,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 32.315616011,
+          "donor_max_terminal_probability_change": 0.296126103,
+          "receiver_max_terminal_probability_change": 0.234415776,
+          "receiver_active_port_probability_change": 0.234415776,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 36.394125938,
+          "donor_max_terminal_probability_change": 0.559376986,
+          "receiver_max_terminal_probability_change": 0.386637278,
+          "receiver_active_port_probability_change": 0.386637278,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 40.301792061,
+          "donor_max_terminal_probability_change": 0.717867029,
+          "receiver_max_terminal_probability_change": 0.345774872,
+          "receiver_active_port_probability_change": -0.345774872,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 677,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.0,
+          "donor_max_terminal_probability_change": 0.415193536,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.078509926,
+          "donor_max_terminal_probability_change": 0.078139952,
+          "receiver_max_terminal_probability_change": 0.202500088,
+          "receiver_active_port_probability_change": -0.202500088,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.078509926,
+          "donor_max_terminal_probability_change": 0.253839278,
+          "receiver_max_terminal_probability_change": 0.444492608,
+          "receiver_active_port_probability_change": -0.444492608,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.907666124,
+          "donor_max_terminal_probability_change": 0.294814648,
+          "receiver_max_terminal_probability_change": 0.468316148,
+          "receiver_active_port_probability_change": -0.468316148,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 22.382319546,
+          "donor_max_terminal_probability_change": 0.599552817,
+          "receiver_max_terminal_probability_change": 0.509650511,
+          "receiver_active_port_probability_change": -0.04543628,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.28998567,
+          "donor_max_terminal_probability_change": 0.410625588,
+          "receiver_max_terminal_probability_change": 0.442530776,
+          "receiver_active_port_probability_change": -0.044466034,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 5
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 30.935482894,
+          "donor_max_terminal_probability_change": 0.353626468,
+          "receiver_max_terminal_probability_change": 0.663772855,
+          "receiver_active_port_probability_change": -0.663772855,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 6
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.01399282,
+          "donor_max_terminal_probability_change": 0.544701911,
+          "receiver_max_terminal_probability_change": 0.62388914,
+          "receiver_active_port_probability_change": 0.598787308,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.672305215,
+          "donor_max_terminal_probability_change": 0.599000086,
+          "receiver_max_terminal_probability_change": 0.678713185,
+          "receiver_active_port_probability_change": 0.678713185,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 5
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 693,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.262168899,
+          "donor_max_terminal_probability_change": 0.246122921,
+          "receiver_max_terminal_probability_change": 0.009140475,
+          "receiver_active_port_probability_change": 0.009140475,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.091325097,
+          "donor_max_terminal_probability_change": 0.152601608,
+          "receiver_max_terminal_probability_change": 0.594989248,
+          "receiver_active_port_probability_change": -0.594989248,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.749637492,
+          "donor_max_terminal_probability_change": 0.430717222,
+          "receiver_max_terminal_probability_change": 0.180612377,
+          "receiver_active_port_probability_change": -0.08489722,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 18.57879369,
+          "donor_max_terminal_probability_change": 0.339212972,
+          "receiver_max_terminal_probability_change": 0.517897932,
+          "receiver_active_port_probability_change": 0.517897932,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 23.066262283,
+          "donor_max_terminal_probability_change": 0.810941634,
+          "receiver_max_terminal_probability_change": 0.305623484,
+          "receiver_active_port_probability_change": -0.017793118,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 27.1992281,
+          "donor_max_terminal_probability_change": 0.190748064,
+          "receiver_max_terminal_probability_change": 0.49173541,
+          "receiver_active_port_probability_change": -0.045793229,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.673881522,
+          "donor_max_terminal_probability_change": 0.490275359,
+          "receiver_max_terminal_probability_change": 0.395879249,
+          "receiver_active_port_probability_change": 0.395879249,
+          "active_shared_bits_changed": 5,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.96487597,
+          "donor_max_terminal_probability_change": 0.551679026,
+          "receiver_max_terminal_probability_change": 0.212052112,
+          "receiver_active_port_probability_change": -0.212052112,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 40.26868559,
+          "donor_max_terminal_probability_change": 0.877743639,
+          "receiver_max_terminal_probability_change": 0.44187971,
+          "receiver_active_port_probability_change": -0.44187971,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 709,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.433012702,
+          "donor_max_terminal_probability_change": 0.277804479,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.262168899,
+          "donor_max_terminal_probability_change": 0.332070515,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.262168899,
+          "donor_max_terminal_probability_change": 0.162006647,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 15.957350501,
+          "donor_max_terminal_probability_change": 0.399218965,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 20.26116012,
+          "donor_max_terminal_probability_change": 0.141048898,
+          "receiver_max_terminal_probability_change": 0.097706892,
+          "receiver_active_port_probability_change": 0.097706892,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 24.339670047,
+          "donor_max_terminal_probability_change": 0.719790881,
+          "receiver_max_terminal_probability_change": 0.023526735,
+          "receiver_active_port_probability_change": -0.023526735,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 28.601838946,
+          "donor_max_terminal_probability_change": 0.499097784,
+          "receiver_max_terminal_probability_change": 0.170377353,
+          "receiver_active_port_probability_change": -0.170377353,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 33.430995144,
+          "donor_max_terminal_probability_change": 0.21279064,
+          "receiver_max_terminal_probability_change": 0.160967002,
+          "receiver_active_port_probability_change": 0.160967002,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 37.55114579,
+          "donor_max_terminal_probability_change": 0.616196235,
+          "receiver_max_terminal_probability_change": 0.221944538,
+          "receiver_active_port_probability_change": 0.093620205,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 725,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.078509926,
+          "donor_max_terminal_probability_change": 0.111044567,
+          "receiver_max_terminal_probability_change": 0.025363781,
+          "receiver_active_port_probability_change": 0.025363781,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.736822321,
+          "donor_max_terminal_probability_change": 0.134586391,
+          "receiver_max_terminal_probability_change": 0.142493186,
+          "receiver_active_port_probability_change": -0.142493186,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.382319546,
+          "donor_max_terminal_probability_change": 0.59955038,
+          "receiver_max_terminal_probability_change": 0.201417568,
+          "receiver_active_port_probability_change": -0.201417568,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.856972968,
+          "donor_max_terminal_probability_change": 0.512098556,
+          "receiver_max_terminal_probability_change": 0.185741068,
+          "receiver_active_port_probability_change": 0.185741068,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.686129165,
+          "donor_max_terminal_probability_change": 0.421561163,
+          "receiver_max_terminal_probability_change": 0.064619503,
+          "receiver_active_port_probability_change": 0.041506591,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.119141867,
+          "donor_max_terminal_probability_change": 0.634168369,
+          "receiver_max_terminal_probability_change": 0.304477893,
+          "receiver_active_port_probability_change": -0.05687692,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.119141867,
+          "donor_max_terminal_probability_change": 0.596052143,
+          "receiver_max_terminal_probability_change": 0.476755237,
+          "receiver_active_port_probability_change": -0.476755237,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.777454262,
+          "donor_max_terminal_probability_change": 0.832003912,
+          "receiver_max_terminal_probability_change": 0.450858785,
+          "receiver_active_port_probability_change": 0.450858785,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.252107684,
+          "donor_max_terminal_probability_change": 0.353080244,
+          "receiver_max_terminal_probability_change": 0.819715308,
+          "receiver_active_port_probability_change": 0.819715308,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 741,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 5.0,
+          "donor_max_terminal_probability_change": 0.00273142,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.433012702,
+          "donor_max_terminal_probability_change": 0.057562722,
+          "receiver_max_terminal_probability_change": 0.071778475,
+          "receiver_active_port_probability_change": 0.071778475,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.907666124,
+          "donor_max_terminal_probability_change": 0.433543399,
+          "receiver_max_terminal_probability_change": 0.083032348,
+          "receiver_active_port_probability_change": -0.083032348,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 18.382319546,
+          "donor_max_terminal_probability_change": 0.347892737,
+          "receiver_max_terminal_probability_change": 0.011226292,
+          "receiver_active_port_probability_change": 0.011226292,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 23.211475743,
+          "donor_max_terminal_probability_change": 0.548502115,
+          "receiver_max_terminal_probability_change": 0.118134513,
+          "receiver_active_port_probability_change": 0.118134513,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.856972968,
+          "donor_max_terminal_probability_change": 0.360480701,
+          "receiver_max_terminal_probability_change": 0.202476204,
+          "receiver_active_port_probability_change": 0.202476204,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.147967416,
+          "donor_max_terminal_probability_change": 0.764267709,
+          "receiver_max_terminal_probability_change": 0.135020442,
+          "receiver_active_port_probability_change": 0.099404924,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.977123614,
+          "donor_max_terminal_probability_change": 0.582506107,
+          "receiver_max_terminal_probability_change": 0.194713347,
+          "receiver_active_port_probability_change": -0.061381508,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 40.239292514,
+          "donor_max_terminal_probability_change": 0.550519909,
+          "receiver_max_terminal_probability_change": 0.702546413,
+          "receiver_active_port_probability_change": -0.702546413,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 757,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.31662479,
+          "donor_max_terminal_probability_change": 0.437994395,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.407949887,
+          "donor_max_terminal_probability_change": 0.030906757,
+          "receiver_max_terminal_probability_change": 0.004158616,
+          "receiver_active_port_probability_change": -0.004158616,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.053447112,
+          "donor_max_terminal_probability_change": 0.268506043,
+          "receiver_max_terminal_probability_change": 0.480970288,
+          "receiver_active_port_probability_change": -0.480970288,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 16.486459814,
+          "donor_max_terminal_probability_change": 0.255027461,
+          "receiver_max_terminal_probability_change": 0.442999998,
+          "receiver_active_port_probability_change": -0.442999998,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 20.961113236,
+          "donor_max_terminal_probability_change": 0.512048202,
+          "receiver_max_terminal_probability_change": 0.279849851,
+          "receiver_active_port_probability_change": -0.040686455,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 25.264922855,
+          "donor_max_terminal_probability_change": 0.752535472,
+          "receiver_max_terminal_probability_change": 0.658183472,
+          "receiver_active_port_probability_change": 0.658183472,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.739576277,
+          "donor_max_terminal_probability_change": 0.798815415,
+          "receiver_max_terminal_probability_change": 0.575223907,
+          "receiver_active_port_probability_change": 0.575223907,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 33.385073502,
+          "donor_max_terminal_probability_change": 0.434509666,
+          "receiver_max_terminal_probability_change": 0.497622412,
+          "receiver_active_port_probability_change": 0.024250007,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 38.385073502,
+          "donor_max_terminal_probability_change": 0.221228271,
+          "receiver_max_terminal_probability_change": 0.65028927,
+          "receiver_active_port_probability_change": -0.11501807,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 773,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 3.829156198,
+          "donor_max_terminal_probability_change": 0.006306095,
+          "receiver_max_terminal_probability_change": 0.027003991,
+          "receiver_active_port_probability_change": -0.027003991,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 7.907666124,
+          "donor_max_terminal_probability_change": 0.240806608,
+          "receiver_max_terminal_probability_change": 0.188546276,
+          "receiver_active_port_probability_change": -0.00904791,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.382319546,
+          "donor_max_terminal_probability_change": 0.099755444,
+          "receiver_max_terminal_probability_change": 0.221682462,
+          "receiver_active_port_probability_change": -0.013642335,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.02781677,
+          "donor_max_terminal_probability_change": 0.151629136,
+          "receiver_max_terminal_probability_change": 0.286428731,
+          "receiver_active_port_probability_change": -0.286428731,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.460829472,
+          "donor_max_terminal_probability_change": 0.165608198,
+          "receiver_max_terminal_probability_change": 0.370236395,
+          "receiver_active_port_probability_change": 0.140233495,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.119141867,
+          "donor_max_terminal_probability_change": 0.580872578,
+          "receiver_max_terminal_probability_change": 0.395426831,
+          "receiver_active_port_probability_change": -0.395426831,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 30.239292514,
+          "donor_max_terminal_probability_change": 0.726904185,
+          "receiver_max_terminal_probability_change": 0.531643653,
+          "receiver_active_port_probability_change": -0.511247211,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.068448711,
+          "donor_max_terminal_probability_change": 0.23674085,
+          "receiver_max_terminal_probability_change": 0.327344671,
+          "receiver_active_port_probability_change": -0.103685339,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 38.59278651,
+          "donor_max_terminal_probability_change": 0.468355236,
+          "receiver_max_terminal_probability_change": 0.586344009,
+          "receiver_active_port_probability_change": 0.174289165,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 6
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 789,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 3.658312395,
+          "donor_max_terminal_probability_change": 0.238303298,
+          "receiver_max_terminal_probability_change": 0.000268581,
+          "receiver_active_port_probability_change": -0.000268581,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.658312395,
+          "donor_max_terminal_probability_change": 0.051883893,
+          "receiver_max_terminal_probability_change": 0.147326145,
+          "receiver_active_port_probability_change": -0.016474924,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.487468593,
+          "donor_max_terminal_probability_change": 0.14533525,
+          "receiver_max_terminal_probability_change": 0.247935003,
+          "receiver_active_port_probability_change": -0.247935003,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.487468593,
+          "donor_max_terminal_probability_change": 0.708279809,
+          "receiver_max_terminal_probability_change": 0.346366857,
+          "receiver_active_port_probability_change": -0.27699586,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 22.31662479,
+          "donor_max_terminal_probability_change": 0.53648038,
+          "receiver_max_terminal_probability_change": 0.789160958,
+          "receiver_active_port_probability_change": -0.241192988,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.436775437,
+          "donor_max_terminal_probability_change": 0.531831949,
+          "receiver_max_terminal_probability_change": 0.714932424,
+          "receiver_active_port_probability_change": 0.300205983,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 6
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.556926083,
+          "donor_max_terminal_probability_change": 0.765887186,
+          "receiver_max_terminal_probability_change": 0.970209577,
+          "receiver_active_port_probability_change": 0.093760947,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 6
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 33.64825118,
+          "donor_max_terminal_probability_change": 0.725218885,
+          "receiver_max_terminal_probability_change": 0.937460095,
+          "receiver_active_port_probability_change": 0.004152344,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 5
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 37.64825118,
+          "donor_max_terminal_probability_change": 0.55243192,
+          "receiver_max_terminal_probability_change": 0.606247159,
+          "receiver_active_port_probability_change": -0.106464895,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 805,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 3.474653422,
+          "donor_max_terminal_probability_change": 0.156971826,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.132965817,
+          "donor_max_terminal_probability_change": 0.40895305,
+          "receiver_max_terminal_probability_change": 0.020142021,
+          "receiver_active_port_probability_change": -0.020142021,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.132965817,
+          "donor_max_terminal_probability_change": 0.350689365,
+          "receiver_max_terminal_probability_change": 0.037919064,
+          "receiver_active_port_probability_change": 0.037919064,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 16.607619239,
+          "donor_max_terminal_probability_change": 0.761988352,
+          "receiver_max_terminal_probability_change": 0.067681054,
+          "receiver_active_port_probability_change": -0.067681054,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.253116463,
+          "donor_max_terminal_probability_change": 0.523866282,
+          "receiver_max_terminal_probability_change": 0.074049303,
+          "receiver_active_port_probability_change": -0.074049303,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 25.727769885,
+          "donor_max_terminal_probability_change": 0.897768764,
+          "receiver_max_terminal_probability_change": 0.142096697,
+          "receiver_active_port_probability_change": 0.142096697,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.989938785,
+          "donor_max_terminal_probability_change": 0.749029963,
+          "receiver_max_terminal_probability_change": 0.013881533,
+          "receiver_active_port_probability_change": -0.000159907,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.252107684,
+          "donor_max_terminal_probability_change": 0.530747734,
+          "receiver_max_terminal_probability_change": 0.070693393,
+          "receiver_active_port_probability_change": 0.070693393,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 37.726761106,
+          "donor_max_terminal_probability_change": 0.473440823,
+          "receiver_max_terminal_probability_change": 0.421606997,
+          "receiver_active_port_probability_change": 0.421606997,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 821,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 3.290994449,
+          "donor_max_terminal_probability_change": 0.019390203,
+          "receiver_max_terminal_probability_change": 0.046747003,
+          "receiver_active_port_probability_change": 0.046747003,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 6.949306844,
+          "donor_max_terminal_probability_change": 0.093745843,
+          "receiver_max_terminal_probability_change": 0.260179345,
+          "receiver_active_port_probability_change": 0.260179345,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 11.382319546,
+          "donor_max_terminal_probability_change": 0.132425313,
+          "receiver_max_terminal_probability_change": 0.110920535,
+          "receiver_active_port_probability_change": 0.110920535,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 15.686129165,
+          "donor_max_terminal_probability_change": 0.311153461,
+          "receiver_max_terminal_probability_change": 0.687351254,
+          "receiver_active_port_probability_change": 0.687351254,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 19.451777036,
+          "donor_max_terminal_probability_change": 0.306703809,
+          "receiver_max_terminal_probability_change": 0.301676776,
+          "receiver_active_port_probability_change": -0.127943993,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 24.280933234,
+          "donor_max_terminal_probability_change": 0.336980591,
+          "receiver_max_terminal_probability_change": 0.283674332,
+          "receiver_active_port_probability_change": 0.055374644,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 28.584742853,
+          "donor_max_terminal_probability_change": 0.457853199,
+          "receiver_max_terminal_probability_change": 0.756741428,
+          "receiver_active_port_probability_change": 0.332620291,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 5
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 33.059396275,
+          "donor_max_terminal_probability_change": 0.589381024,
+          "receiver_max_terminal_probability_change": 0.756778761,
+          "receiver_active_port_probability_change": -0.756778761,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 7
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 37.71770867,
+          "donor_max_terminal_probability_change": 0.877563546,
+          "receiver_max_terminal_probability_change": 0.376659007,
+          "receiver_active_port_probability_change": -0.308495706,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 837,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.487468593,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.607619239,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.082272661,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 16.911428859,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.344441561,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 24.989938785,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 28.819094982,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 33.819094982,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 37.726761106,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 853,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.829156198,
+          "donor_max_terminal_probability_change": 0.461321722,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.31662479,
+          "donor_max_terminal_probability_change": 0.120720477,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.974937186,
+          "donor_max_terminal_probability_change": 0.363957491,
+          "receiver_max_terminal_probability_change": 0.04516176,
+          "receiver_active_port_probability_change": -0.04516176,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 18.804093383,
+          "donor_max_terminal_probability_change": 0.15295864,
+          "receiver_max_terminal_probability_change": 0.088237908,
+          "receiver_active_port_probability_change": 0.064007718,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 23.462405778,
+          "donor_max_terminal_probability_change": 0.355045536,
+          "receiver_max_terminal_probability_change": 0.196859008,
+          "receiver_active_port_probability_change": -0.196859008,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 27.766215398,
+          "donor_max_terminal_probability_change": 0.55983607,
+          "receiver_max_terminal_probability_change": 0.1715323,
+          "receiver_active_port_probability_change": 0.1715323,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.135719773,
+          "donor_max_terminal_probability_change": 0.396081958,
+          "receiver_max_terminal_probability_change": 0.121195456,
+          "receiver_active_port_probability_change": 0.121195456,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.781216997,
+          "donor_max_terminal_probability_change": 0.270077749,
+          "receiver_max_terminal_probability_change": 0.208325928,
+          "receiver_active_port_probability_change": -0.037962943,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 40.255870419,
+          "donor_max_terminal_probability_change": 0.80861753,
+          "receiver_max_terminal_probability_change": 0.156743167,
+          "receiver_active_port_probability_change": 0.033805696,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 869,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.30380962,
+          "donor_max_terminal_probability_change": 0.361203636,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.594804068,
+          "donor_max_terminal_probability_change": 0.197818439,
+          "receiver_max_terminal_probability_change": 0.199853877,
+          "receiver_active_port_probability_change": 0.199853877,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.240301293,
+          "donor_max_terminal_probability_change": 0.287139345,
+          "receiver_max_terminal_probability_change": 0.250703596,
+          "receiver_active_port_probability_change": 0.250703596,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.885798517,
+          "donor_max_terminal_probability_change": 0.345114523,
+          "receiver_max_terminal_probability_change": 0.19502854,
+          "receiver_active_port_probability_change": -0.19502854,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.08445909,
+          "donor_max_terminal_probability_change": 0.563711573,
+          "receiver_max_terminal_probability_change": 0.308313244,
+          "receiver_active_port_probability_change": -0.308313244,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 25.388268709,
+          "donor_max_terminal_probability_change": 0.487229809,
+          "receiver_max_terminal_probability_change": 0.144172206,
+          "receiver_active_port_probability_change": -0.144172206,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.862922131,
+          "donor_max_terminal_probability_change": 0.452427649,
+          "receiver_max_terminal_probability_change": 0.274984474,
+          "receiver_active_port_probability_change": 0.274984474,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.337575553,
+          "donor_max_terminal_probability_change": 0.569897,
+          "receiver_max_terminal_probability_change": 0.078406053,
+          "receiver_active_port_probability_change": -0.078406053,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.166731751,
+          "donor_max_terminal_probability_change": 0.613164363,
+          "receiver_max_terminal_probability_change": 0.322555361,
+          "receiver_active_port_probability_change": -0.104503343,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 885,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 5.0,
+          "donor_max_terminal_probability_change": 0.124287462,
+          "receiver_max_terminal_probability_change": 0.001899706,
+          "receiver_active_port_probability_change": -0.001899706,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.474653422,
+          "donor_max_terminal_probability_change": 0.296093585,
+          "receiver_max_terminal_probability_change": 0.22049436,
+          "receiver_active_port_probability_change": -0.10635092,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.907666124,
+          "donor_max_terminal_probability_change": 0.230717007,
+          "receiver_max_terminal_probability_change": 0.274363106,
+          "receiver_active_port_probability_change": -0.274363106,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 18.553163348,
+          "donor_max_terminal_probability_change": 0.519356409,
+          "receiver_max_terminal_probability_change": 0.198437494,
+          "receiver_active_port_probability_change": 0.157854701,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 23.02781677,
+          "donor_max_terminal_probability_change": 0.433107165,
+          "receiver_max_terminal_probability_change": 0.473595721,
+          "receiver_active_port_probability_change": 0.473595721,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 27.686129165,
+          "donor_max_terminal_probability_change": 0.685661346,
+          "receiver_max_terminal_probability_change": 0.496819151,
+          "receiver_active_port_probability_change": 0.496819151,
+          "active_shared_bits_changed": 5,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 32.33162639,
+          "donor_max_terminal_probability_change": 0.524969673,
+          "receiver_max_terminal_probability_change": 0.651211565,
+          "receiver_active_port_probability_change": -0.651211565,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 36.622620838,
+          "donor_max_terminal_probability_change": 0.516031765,
+          "receiver_max_terminal_probability_change": 0.722638428,
+          "receiver_active_port_probability_change": -0.722638428,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 41.280933234,
+          "donor_max_terminal_probability_change": 0.606319781,
+          "receiver_max_terminal_probability_change": 0.32810054,
+          "receiver_active_port_probability_change": -0.32810054,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 4
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 901,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.474653422,
+          "donor_max_terminal_probability_change": 0.165589878,
+          "receiver_max_terminal_probability_change": 0.017349911,
+          "receiver_active_port_probability_change": 0.017349911,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.423960266,
+          "donor_max_terminal_probability_change": 0.353884799,
+          "receiver_max_terminal_probability_change": 0.103599643,
+          "receiver_active_port_probability_change": -0.103599643,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.856972968,
+          "donor_max_terminal_probability_change": 0.647197788,
+          "receiver_max_terminal_probability_change": 0.082111473,
+          "receiver_active_port_probability_change": 0.082111473,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 16.856972968,
+          "donor_max_terminal_probability_change": 0.346980191,
+          "receiver_max_terminal_probability_change": 0.010392059,
+          "receiver_active_port_probability_change": -0.010392059,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.33162639,
+          "donor_max_terminal_probability_change": 0.453995519,
+          "receiver_max_terminal_probability_change": 0.118989682,
+          "receiver_active_port_probability_change": -0.118989682,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 24.843149018,
+          "donor_max_terminal_probability_change": 0.461267236,
+          "receiver_max_terminal_probability_change": 0.200340132,
+          "receiver_active_port_probability_change": -0.200340132,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.843149018,
+          "donor_max_terminal_probability_change": 0.279622461,
+          "receiver_max_terminal_probability_change": 0.139539935,
+          "receiver_active_port_probability_change": 0.139539935,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.31780244,
+          "donor_max_terminal_probability_change": 0.139817117,
+          "receiver_max_terminal_probability_change": 0.142233741,
+          "receiver_active_port_probability_change": 0.142233741,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 38.579971339,
+          "donor_max_terminal_probability_change": 0.330724102,
+          "receiver_max_terminal_probability_change": 0.087109994,
+          "receiver_active_port_probability_change": -0.087109994,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 917,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.829156198,
+          "donor_max_terminal_probability_change": 0.100856912,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.962122015,
+          "donor_max_terminal_probability_change": 0.357261424,
+          "receiver_max_terminal_probability_change": 0.106140262,
+          "receiver_active_port_probability_change": 0.106140262,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.882603309,
+          "donor_max_terminal_probability_change": 0.205542561,
+          "receiver_max_terminal_probability_change": 0.119042274,
+          "receiver_active_port_probability_change": 0.119042274,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 16.64825118,
+          "donor_max_terminal_probability_change": 0.312194058,
+          "receiver_max_terminal_probability_change": 0.025032639,
+          "receiver_active_port_probability_change": 0.025032639,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 20.768401826,
+          "donor_max_terminal_probability_change": 0.445892786,
+          "receiver_max_terminal_probability_change": 0.028265168,
+          "receiver_active_port_probability_change": 0.028265168,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 25.426714222,
+          "donor_max_terminal_probability_change": 0.614338563,
+          "receiver_max_terminal_probability_change": 0.694006714,
+          "receiver_active_port_probability_change": 0.113946842,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 29.363205895,
+          "donor_max_terminal_probability_change": 0.383793749,
+          "receiver_max_terminal_probability_change": 0.894657761,
+          "receiver_active_port_probability_change": -0.894657761,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 32.796218597,
+          "donor_max_terminal_probability_change": 0.656098369,
+          "receiver_max_terminal_probability_change": 0.363616506,
+          "receiver_active_port_probability_change": -0.194956065,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 36.916369243,
+          "donor_max_terminal_probability_change": 0.521251729,
+          "receiver_max_terminal_probability_change": 0.73625522,
+          "receiver_active_port_probability_change": -0.002253122,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 933,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.474653422,
+          "donor_max_terminal_probability_change": 0.050515445,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.30380962,
+          "donor_max_terminal_probability_change": 0.138655614,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 14.30380962,
+          "donor_max_terminal_probability_change": 0.386255702,
+          "receiver_max_terminal_probability_change": 0.089179426,
+          "receiver_active_port_probability_change": 0.089179426,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 18.949306844,
+          "donor_max_terminal_probability_change": 0.345135151,
+          "receiver_max_terminal_probability_change": 0.208381488,
+          "receiver_active_port_probability_change": 0.208381488,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 22.28998567,
+          "donor_max_terminal_probability_change": 0.240879867,
+          "receiver_max_terminal_probability_change": 0.258226418,
+          "receiver_active_port_probability_change": 0.258226418,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.239292514,
+          "donor_max_terminal_probability_change": 0.262220905,
+          "receiver_max_terminal_probability_change": 0.165218233,
+          "receiver_active_port_probability_change": -0.165218233,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 30.713945936,
+          "donor_max_terminal_probability_change": 0.326640679,
+          "receiver_max_terminal_probability_change": 0.290446484,
+          "receiver_active_port_probability_change": -0.290446484,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.188599357,
+          "donor_max_terminal_probability_change": 0.607163484,
+          "receiver_max_terminal_probability_change": 0.600936397,
+          "receiver_active_port_probability_change": 0.600936397,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.017755555,
+          "donor_max_terminal_probability_change": 0.369766495,
+          "receiver_max_terminal_probability_change": 0.584081317,
+          "receiver_active_port_probability_change": 0.129350898,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 949,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.658312395,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.30380962,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.382319546,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.673313995,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 22.106326696,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.197651794,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.197651794,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.855964189,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 40.685120386,
+          "donor_max_terminal_probability_change": 0.0,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 965,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.829156198,
+          "donor_max_terminal_probability_change": 0.099301317,
+          "receiver_max_terminal_probability_change": 0.256583146,
+          "receiver_active_port_probability_change": 0.256583146,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 9.31662479,
+          "donor_max_terminal_probability_change": 0.164419765,
+          "receiver_max_terminal_probability_change": 0.159470263,
+          "receiver_active_port_probability_change": -0.159470263,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 13.407949887,
+          "donor_max_terminal_probability_change": 0.07308042,
+          "receiver_max_terminal_probability_change": 0.142169809,
+          "receiver_active_port_probability_change": 0.142169809,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.528100534,
+          "donor_max_terminal_probability_change": 0.152247001,
+          "receiver_max_terminal_probability_change": 0.230874147,
+          "receiver_active_port_probability_change": 0.230874147,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 22.002753956,
+          "donor_max_terminal_probability_change": 0.182760136,
+          "receiver_max_terminal_probability_change": 0.060264458,
+          "receiver_active_port_probability_change": 0.060264458,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 26.490222548,
+          "donor_max_terminal_probability_change": 0.8951044,
+          "receiver_max_terminal_probability_change": 0.133081696,
+          "receiver_active_port_probability_change": 0.02387206,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 31.319378746,
+          "donor_max_terminal_probability_change": 0.390818455,
+          "receiver_max_terminal_probability_change": 0.143960543,
+          "receiver_active_port_probability_change": 0.108472637,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 35.22704487,
+          "donor_max_terminal_probability_change": 0.751581497,
+          "receiver_max_terminal_probability_change": 0.233302645,
+          "receiver_active_port_probability_change": 0.233302645,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 39.163536543,
+          "donor_max_terminal_probability_change": 0.664080107,
+          "receiver_max_terminal_probability_change": 0.417606108,
+          "receiver_active_port_probability_change": 0.409279119,
+          "active_shared_bits_changed": 3,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        }
+      ]
+    },
+    {
+      "impulse_sweep": 981,
+      "lags": [
+        {
+          "lag": 0,
+          "receiver_baseline_clock_elapsed": 4.30380962,
+          "donor_max_terminal_probability_change": 0.092535319,
+          "receiver_max_terminal_probability_change": 0.0,
+          "receiver_active_port_probability_change": 0.0,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 1,
+          "receiver_baseline_clock_elapsed": 8.040631941,
+          "donor_max_terminal_probability_change": 0.040426975,
+          "receiver_max_terminal_probability_change": 0.020309147,
+          "receiver_active_port_probability_change": -0.020309147,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 2,
+          "receiver_baseline_clock_elapsed": 12.869788139,
+          "donor_max_terminal_probability_change": 0.456698862,
+          "receiver_max_terminal_probability_change": 0.053515356,
+          "receiver_active_port_probability_change": 0.047274331,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 3,
+          "receiver_baseline_clock_elapsed": 17.528100534,
+          "donor_max_terminal_probability_change": 0.679801737,
+          "receiver_max_terminal_probability_change": 0.048664417,
+          "receiver_active_port_probability_change": 0.010177774,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 4,
+          "receiver_baseline_clock_elapsed": 21.64825118,
+          "donor_max_terminal_probability_change": 0.742136463,
+          "receiver_max_terminal_probability_change": 0.300477998,
+          "receiver_active_port_probability_change": -0.300477998,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 0
+        },
+        {
+          "lag": 5,
+          "receiver_baseline_clock_elapsed": 25.781216997,
+          "donor_max_terminal_probability_change": 0.394318044,
+          "receiver_max_terminal_probability_change": 0.139890061,
+          "receiver_active_port_probability_change": 7.2542e-05,
+          "active_shared_bits_changed": 1,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 1
+        },
+        {
+          "lag": 6,
+          "receiver_baseline_clock_elapsed": 30.781216997,
+          "donor_max_terminal_probability_change": 0.438338467,
+          "receiver_max_terminal_probability_change": 0.212375869,
+          "receiver_active_port_probability_change": -0.187238514,
+          "active_shared_bits_changed": 2,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 7,
+          "receiver_baseline_clock_elapsed": 34.688883121,
+          "donor_max_terminal_probability_change": 0.848985748,
+          "receiver_max_terminal_probability_change": 0.718938136,
+          "receiver_active_port_probability_change": -0.718938136,
+          "active_shared_bits_changed": 0,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 2
+        },
+        {
+          "lag": 8,
+          "receiver_baseline_clock_elapsed": 38.767393047,
+          "donor_max_terminal_probability_change": 0.503489592,
+          "receiver_max_terminal_probability_change": 0.376568291,
+          "receiver_active_port_probability_change": -0.178197362,
+          "active_shared_bits_changed": 4,
+          "exterior_shared_bits_changed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiver_terminal_bits_changed": 3
+        }
+      ]
+    }
+  ]
+}

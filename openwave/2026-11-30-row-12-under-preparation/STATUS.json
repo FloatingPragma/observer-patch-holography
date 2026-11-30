@@ -1,0 +1,36 @@
+{
+  "row": "OW-12",
+  "title": "Quarks",
+  "criterion": "fractional charge as partial winding on a quark string",
+  "regime": "static",
+  "official_base": "6112a1137702854cfc87213d30f25e3d95df664d",
+  "official_candidate": "Interval Echo M10.4",
+  "published_cell": "not yet tested",
+  "candidate": "Mamenas–Visser",
+  "candidate_source": "5a012463eaf8404116e509783dc16146beb2fc9f",
+  "evidence_source": "5a012463eaf8404116e509783dc16146beb2fc9f",
+  "local_research_grade": "partial",
+  "preparation": "registration-only draft",
+  "readiness": "HOLD",
+  "filed": false,
+  "criteria_conclusion": "Fractional impulse is measured on a calibrated coupling. Its assignment to a quark string’s own partial winding remains open.",
+  "next_test": "Prepare a mobile string, freeze endpoint references and an independently calibrated electric probe, and read partial winding and fractional force on the same constituent. Alter only the winding at fixed apparatus and repeat with a shifted bypass. A fixed charge under a genuine winding change, or a fraction controlled only by the reference, would reject the assignment.",
+  "outgoing_patch": "upstream.patch",
+  "cover": "PR_DRAFT.md",
+  "evidence_manifest": "EVIDENCE.sha256",
+  "verified_replay": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_12 --check",
+    "exit_code": 0,
+    "observation": "row_12: reproduced results.json. The 10M colour-face detector also reproduced the published conditional bounds from its retained excerpt."
+  },
+  "outgoing_sha256": {
+    "PR_DRAFT.md": "2de93753368af5a11277777aabe3bf853857f4bae6bd8b459feece498c59d97b",
+    "upstream.patch": "c1a2ec4dbfa7dc09034216de5d1d91ceac27cfc129923aecc456186ebcdb1ba0"
+  },
+  "native_identity_followup": {
+    "manifest": "NATIVE_EVIDENCE.sha256",
+    "manifest_sha256": "1f4fff1d535cb92cb184a4ff96563e721feb6a0fb85fa7880b03c06f727ec3f2",
+    "custody": "Local working snapshot after the pinned preparation. The older source commit does not include this follow-up.",
+    "scope": "Candidate-discrimination evidence. Full-row filing remains on HOLD."
+  }
+}

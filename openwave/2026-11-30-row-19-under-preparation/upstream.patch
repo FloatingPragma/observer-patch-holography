@@ -1,0 +1,35 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Stable neutral massive excitation | Proposed Mamenas–Visser observer comparison for OW-19. Can a single freely released candidate be shown stable, neutral and massive? | Source and protocol freeze |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,19 @@
++# M10.5 · Stable neutral massive excitation
++
++## Proposed task and preparation
++
++Can a single freely released candidate be shown stable, neutral and massive? This design concerns OW-19 on the Mamenas–Visser candidate. The scored column uses Interval Echo. Registration of this design requests no change to the candidate pin or the score. [Platform criterion](../../../../../MODELS.md#simplest-test-per-criterion)
++
++## Known input
++
++Observers resolve a change in joint modular readings at fixed marginal distributions. Positive pointer recoils were measured on separate transported preparations. The measurements and target values are known to the designers. They enter the task as exploratory evidence. [Author's pinned observer comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_19/README.md)
++
++## Observer comparison
++
++Select one released candidate by records independent of its recoil. Verify persistence or a finite persistence implication on that preparation, measure its signed electric response against positive and negative standards, and measure its mass on the same tagged material with independent momentum and energy calibration. Run a blank and a charged reference through the same instruments.
++
++## Decision
++
++Require shared records that establish stability, electric neutrality within calibrated sensitivity and positive mass for the same excitation. A neutral overlap reading joined to recoil of a different preparation cannot close the test. Astronomical abundance is outside this row's simplest criterion.
++
++The result record must identify the candidate-law version, source preparation, operational calibration, and error on each compared quantity. Before acquiring a confirmatory sample, publish the runnable protocol with immutable inputs, sample sizes or full enumeration, uncertainty thresholds, controls and all exclusion rules. This design records the open comparison. It contains no confirmatory run or cell request.

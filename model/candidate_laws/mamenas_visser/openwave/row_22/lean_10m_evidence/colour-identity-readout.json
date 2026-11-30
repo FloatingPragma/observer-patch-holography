@@ -1,0 +1,250 @@
+{
+  "enrollment_sha256": "54d1f4b0a085f9eeac83fbc5e929648c982b9a0c50c1cfe4f65846434dad3cd5",
+  "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "word_sha256": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+  "reader_words_sha256": {
+    "1": "2aba601101867f0fb92fe2008b8169b77b59d80afb500cc948674ee59a7e25b0",
+    "1000": "edf6809f31914a0b6ed5b3aa768751824ea1b2a52cfa99bc44bee9c98c5de044"
+  },
+  "nominated_owners": 78,
+  "unique_active_links": 78,
+  "owners_replayed": 156,
+  "distinct_active_links_by_low_high_sector": [
+    [
+      21,
+      17
+    ],
+    [
+      14,
+      26
+    ]
+  ],
+  "sweeps": 1000,
+  "replayed_internal_and_active_link_comparison_signs": 38064000,
+  "replayed_two_station_terminal_bits": 3744000,
+  "original_click_bits_checked_at_sweeps_1_and_1000": 7488,
+  "different_replayed_signs_or_clicks": 0,
+  "upper_bound_numerical_difference_each_conditional_probability": 1e-10,
+  "rebooked_source_sensitivity": {
+    "scope": "Counterfactual receiver probability with the enrolled donor aligned or orthogonal to its actual arriving peer, marginalized over the fresh eight-sign bank. RMS over each half of the original appointment histories; shortlist was selected retrospectively.",
+    "links_with_nonzero_rms_both_windows": 47,
+    "opposite_sector_links_with_zero_rms_both_windows": 31,
+    "clear_links_ranked": 21,
+    "largest_first_window_clear_link": {
+      "donor_row_port": [
+        9322124,
+        10
+      ],
+      "receiver_row_port": [
+        9322116,
+        8
+      ],
+      "rms_click_probability_changes_sweeps_1_500_and_501_1000": [
+        0.281562343,
+        0.2746075
+      ],
+      "frozen_bank_contrast": 0
+    }
+  },
+  "reference_arm_predictions_cosine_quadrature_by_triality": {
+    "0": [
+      1.0,
+      0.5
+    ],
+    "1": [
+      0.25,
+      0.066987298
+    ],
+    "-1": [
+      0.25,
+      0.933012702
+    ]
+  },
+  "strongest_clear_link_controlled_bypass_sweep_1000": {
+    "protocol": "Intervention immediately after the native receiving port's last external turn, with a fresh coherent bypass label. Three accepted physical comparisons with Cartesian material axes carry hand phases +a,+a,-2a. Conditional on the commissioned hand settings and the supplied auxiliary preparation.",
+    "example_receiver_polarization_probabilities": [
+      0.049156081,
+      0.701050766,
+      0.249793154
+    ],
+    "starts_per_lab_per_source_and_hand": 72057594037927936,
+    "all_three_returns_probability_per_start_given_hand_settings": "1 / 23409^3",
+    "cohorts": "Seeded binomial laboratory counts sampled from the exact finite probabilities; intermediate offered starts analytically marginalized.",
+    "continuous_law_hand_labs": [
+      {
+        "hand_calibration_seed": 507341,
+        "cohort_seed": 507347,
+        "minus_AA_BB_AB": [
+          4382828560828,
+          603306276471,
+          8640629836057
+        ],
+        "measured_hand_contrast": 1.1822833255,
+        "relative_hand_radians": 2.0943944776,
+        "arms": {
+          "commissioned": {
+            "original_receiver": {
+              "conditional_cosine_and_quadrature": [
+                0.250000068,
+                0.066987259
+              ],
+              "accepted": 5625,
+              "quadrature_yes": 390,
+              "quadrature_no": 5235,
+              "other_starts": 72057594037922311
+            },
+            "fresh_blank": {
+              "conditional_cosine_and_quadrature": [
+                0.250000271,
+                0.066987142
+              ],
+              "accepted": 5626,
+              "quadrature_yes": 376,
+              "quadrature_no": 5250,
+              "other_starts": 72057594037922310
+            }
+          },
+          "opposite_hand": {
+            "original_receiver": {
+              "conditional_cosine_and_quadrature": [
+                0.250000068,
+                0.933012741
+              ],
+              "accepted": 5506,
+              "quadrature_yes": 5128,
+              "quadrature_no": 378,
+              "other_starts": 72057594037922430
+            },
+            "fresh_blank": {
+              "conditional_cosine_and_quadrature": [
+                0.250000271,
+                0.933012858
+              ],
+              "accepted": 5763,
+              "quadrature_yes": 5374,
+              "quadrature_no": 389,
+              "other_starts": 72057594037922173
+            }
+          },
+          "parked": {
+            "original_receiver": {
+              "conditional_cosine_and_quadrature": [
+                1.0,
+                0.5
+              ],
+              "accepted": 5645,
+              "quadrature_yes": 2841,
+              "quadrature_no": 2804,
+              "other_starts": 72057594037922291
+            },
+            "fresh_blank": {
+              "conditional_cosine_and_quadrature": [
+                1.0,
+                0.5
+              ],
+              "accepted": 5521,
+              "quadrature_yes": 2688,
+              "quadrature_no": 2833,
+              "other_starts": 72057594037922415
+            }
+          }
+        }
+      },
+      {
+        "hand_calibration_seed": 507349,
+        "cohort_seed": 507359,
+        "minus_AA_BB_AB": [
+          4382829000614,
+          603306074837,
+          8640631359993
+        ],
+        "measured_hand_contrast": 1.1822834606,
+        "relative_hand_radians": 2.0943947788,
+        "arms": {
+          "commissioned": {
+            "original_receiver": {
+              "conditional_cosine_and_quadrature": [
+                0.250000035,
+                0.066987278
+              ],
+              "accepted": 5690,
+              "quadrature_yes": 365,
+              "quadrature_no": 5325,
+              "other_starts": 72057594037922246
+            },
+            "fresh_blank": {
+              "conditional_cosine_and_quadrature": [
+                0.25000014,
+                0.066987217
+              ],
+              "accepted": 5500,
+              "quadrature_yes": 324,
+              "quadrature_no": 5176,
+              "other_starts": 72057594037922436
+            }
+          },
+          "opposite_hand": {
+            "original_receiver": {
+              "conditional_cosine_and_quadrature": [
+                0.250000035,
+                0.933012722
+              ],
+              "accepted": 5668,
+              "quadrature_yes": 5288,
+              "quadrature_no": 380,
+              "other_starts": 72057594037922268
+            },
+            "fresh_blank": {
+              "conditional_cosine_and_quadrature": [
+                0.25000014,
+                0.933012783
+              ],
+              "accepted": 5805,
+              "quadrature_yes": 5399,
+              "quadrature_no": 406,
+              "other_starts": 72057594037922131
+            }
+          },
+          "parked": {
+            "original_receiver": {
+              "conditional_cosine_and_quadrature": [
+                1.0,
+                0.5
+              ],
+              "accepted": 5690,
+              "quadrature_yes": 2814,
+              "quadrature_no": 2876,
+              "other_starts": 72057594037922246
+            },
+            "fresh_blank": {
+              "conditional_cosine_and_quadrature": [
+                1.0,
+                0.5
+              ],
+              "accepted": 5383,
+              "quadrature_yes": 2661,
+              "quadrature_no": 2722,
+              "other_starts": 72057594037922553
+            }
+          }
+        }
+      }
+    ],
+    "eight_shot_grid_control": {
+      "setting": "One minus out of eight, repeated 22 times on seam (2,3); each phase comparison conditions on the indicated hand settings.",
+      "positive_hand_radians_mod_2pi": 2.104100785,
+      "maximum_residual_from_exact_centre_over_input_rays": 0.019411061,
+      "original_receiver_cosine_and_quadrature": [
+        0.248967237,
+        0.067631134
+      ],
+      "fresh_blank_cosine_and_quadrature": [
+        0.245809157,
+        0.069434075
+      ]
+    },
+    "incoherent_reference_arm_quadrature": 0.5,
+    "interpretation": "The commissioned near-centre interferometer couples to the native receiving triplet. A fresh blank triplet gives the same centre fringe in the exact-centre limit. On a fixed native crossing sign the peer still carries its local rotated stock. No source-generated colour action on an emitted and reabsorbed carrier has been isolated."
+  },
+  "scope": "Sharp-sector product formation. Reconstructed intermediate records are distinguished from the two original archived detector epochs. The equivalent adjoint tensor is a polarization observable of the ray, not evidence for a gluon particle."
+}

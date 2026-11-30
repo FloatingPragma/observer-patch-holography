@@ -1,0 +1,30 @@
+{
+  "row": 19,
+  "title": "Dark matter candidate",
+  "criterion": "a stable neutral massive state",
+  "regime": "static",
+  "candidate": "Mamenas–Visser",
+  "candidate_source": "5a012463eaf8404116e509783dc16146beb2fc9f",
+  "law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "upstream_base": "6112a1137702854cfc87213d30f25e3d95df664d",
+  "m10_adopted_candidate": "Interval Echo M10.4",
+  "m10_mark": "🚧",
+  "local_research_grade": "Open",
+  "row_verdict": "HOLD",
+  "package_verdict": "HOLD",
+  "release_authorized": false,
+  "filed": false,
+  "result_changes": [],
+  "prospective_patch": "upstream.patch",
+  "prospective_paths": [
+    "openwave/xperiments/m10_oph/research/m10_roadmap.md",
+    "openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md"
+  ],
+  "first_unmet_premise": "Follow one freely released candidate with independent readers. Check its neutral response using calibrated opposite signs and a dark reference, verify its persistence or an exact finite persistence premise, and measure a positive vacuum-referenced inertial rest energy on that very carrier. Keep lost arrivals, parked controls and apparatus work in the comparison. The literal OpenWave test is complete if these three properties hold together. Cosmological abundance or a galactic gravity fit is a separate claim.",
+  "evidence_manifest": "EVIDENCE.sha256",
+  "replay_receipt": "REPLAY.json",
+  "outgoing_sha256": {
+    "PR_DRAFT.md": "a3210f0e60234229b026658cff7277f8cd7700f0f582ddcf77c372f5f9e7b14d",
+    "upstream.patch": "d20a4ce4b743910508b1b95def0a044c09ef7a68fe396aeb6804bbf23d2a8488"
+  }
+}

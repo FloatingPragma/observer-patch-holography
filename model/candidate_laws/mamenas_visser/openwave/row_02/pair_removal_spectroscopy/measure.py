@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from ...observer_atlas.smart_batch.records import counts, digest, radius
+from ...row_11.large_slice.lepton_search import spectator_work_meter as lss
 from ..local_rest_work import measure as separated
 from ..released_energy_receiver import control_reset as clock
 
@@ -27,7 +28,23 @@ MODES = {
     "common_timing": (0, ANGLE, 0),
     "material_timing": (0, 0, ANGLE),
 }
-BALANCED = np.array([[1, 1], [1, -1]]) / np.sqrt(2)
+
+
+# Code order on each line: marked/dark and clear/bright.
+RAILS = tuple((2 * (j + 3), 2 * j + 1) for j in range(3))
+
+
+def conversion_pulse(area, axis=0.0):
+    coupling = np.zeros((12, 12), complex)
+    for material, neutral in RAILS:
+        coupling[neutral, material] = np.exp(1j * axis)
+        coupling[material, neutral] = np.exp(-1j * axis)
+    supported = coupling @ coupling
+    return np.eye(12) + (np.cos(area) - 1) * supported - 1j * np.sin(area) * coupling
+
+
+PULSE = conversion_pulse(pi / 4)[np.ix_(RAILS[0], RAILS[0])]
+
 check = separated.check
 
 
@@ -51,10 +68,19 @@ def native_controls(edge):
                 check(gate[distinguish], 0)
                 joint = np.kron(gate, np.eye(2)).reshape(36, 2, 36, 2)
                 check(joint[:, bright, :, 0], 0)
+    sharp = (np.eye(36) - swap) / 2
+    for i in range(3):
+        for j in range(3, 6):
+            original, exchanged = 6 * j + i, 6 * i + j
+            check(sharp[exchanged, original], -0.5)
+    transfer = np.diag([1, 0])
+    midpoint = PULSE @ PULSE
+    assert np.max(abs(midpoint @ transfer - transfer @ midpoint)) > 0.9
     return {
         "joint_material_basis_inputs": 36,
         "bright_pointer_from_dark": 0,
         "changes_of_total_marked_occupation": 0,
+        "selected_marked_to_reservoir_move_per_sign": 0.25,
     }
 
 
@@ -62,22 +88,26 @@ def pulse_law(marked, cleared, time, phase, *, echo=False):
     """Read the concrete two-pulse amplitudes and the neutral pointer labels."""
     rate = np.asarray([marked, cleared])
     half = np.exp(-1j * time * rate / 2)
-    initial = BALANCED[:, 0] * half
+    initial = PULSE[:, 0] * half
     # This supplied inversion must interchange both rays with a common phase.
-    middle = initial[::-1] if echo else initial
+    middle = PULSE @ PULSE @ initial if echo else initial
     delay = middle * half
     settings = (phase, phase - pi / 2)
     probabilities = []
     for angle in settings:
         after_delay = np.array([delay[0], delay[1] * np.exp(1j * angle)])
-        terminal = BALANCED @ after_delay
+        terminal = PULSE.conj().T @ after_delay
         probabilities.append(abs(terminal) ** 2)
     output = np.array(probabilities)
     check(output.sum(axis=-1), 1)
     # Stored labels are marked/dark and clear/excited. The signed X and Y
     # means therefore reconstruct the phase on this same transition.
     expected = phase if echo else (marked - cleared) * time + phase
-    check(output[:, 0] - output[:, 1], [np.cos(expected), np.sin(expected)])
+    expected_sign = -1 if echo else 1
+    check(
+        output[:, 0] - output[:, 1],
+        expected_sign * np.array([np.cos(expected), np.sin(expected)]),
+    )
     return output
 
 
@@ -182,6 +212,103 @@ def reduce_banks(modes):
     return summary
 
 
+def calibrate_converter(rng, basis):
+    """Test the full proposed material/neutral gate and both midpoint phases."""
+    coordinate = np.kron(basis, np.eye(2))
+    arms = {}
+    for label, axis in (("matched_axis", 0.0), ("rotated_midpoint_axis", 0.17)):
+        code = conversion_pulse(pi / 4, axis)
+        gate = coordinate @ code @ coordinate.conj().T
+        check(gate.conj().T @ gate, np.eye(12))
+        code = coordinate.conj().T @ gate @ coordinate
+        middle = code @ code
+        check(middle, conversion_pulse(pi / 2, axis))
+        reads = []
+        for slots in RAILS:
+            outside = sorted(set(range(12)) - set(slots))
+            check(code[np.ix_(outside, slots)], 0)
+            pulse = code[np.ix_(slots, slots)]
+            midpoint = middle[np.ix_(slots, slots)]
+            check(abs(pulse) ** 2, np.full((2, 2), 0.5))
+            check(abs(midpoint) ** 2, np.array([[0, 1], [1, 0]]))
+            # The launch and read keep the same declared neutral phase.
+            # A relative midpoint rotation appears twice in the fringe.
+            design = (
+                PULSE.conj().T
+                @ np.diag([1, np.exp(1j * theta)])
+                @ midpoint
+                @ PULSE[:, 0]
+                for theta in (0, -pi / 2)
+            )
+            quads = [
+                counts(rng, abs(terminal) ** 2, STARTS).tolist() for terminal in design
+            ]
+            phase, uncertainty = read_phase([pair[::-1] for pair in quads])
+            observed = float(np.angle(phase))
+            assert abs(observed - 2 * axis) <= uncertainty
+            if axis:
+                assert observed > uncertainty
+            reads.append(
+                {
+                    "input_then_single_pulse_level": [
+                        counts(rng, abs(v) ** 2, STARTS).tolist() for v in pulse.T
+                    ],
+                    "input_then_midpoint_level": [
+                        counts(rng, abs(v) ** 2, STARTS).tolist() for v in midpoint.T
+                    ],
+                    "midpoint_phase_quadratures": quads,
+                    "relative_phase_interval": [
+                        observed - uncertainty,
+                        observed + uncertainty,
+                    ],
+                }
+            )
+        arms[label] = reads
+    return arms
+
+
+def large_slice_candidate():
+    """Qualify the supplied reader on the authenticated first 10M candidate stock."""
+    _, words, stocks, capture_sha256 = lss.enrolled()
+    assert int(words[0]) == 1 << 8
+    edge = lss.lab.PORTS
+    rotations = [lss.lab.sim.rotation(*edge, count) for count in range(9)]
+    number = np.diag(np.repeat([0, 1], 3))
+    total = np.kron(number, np.eye(6)) + np.kron(np.eye(6), number)
+    swap = np.eye(36).reshape(6, 6, 36).swapaxes(0, 1).reshape(36, 36)
+    for turn in rotations:
+        check(turn[:3, 3:], 0)
+        check(turn[3:, :3], 0)
+        for sign in (1, -1):
+            member = np.kron(turn, turn) @ (np.eye(36) + sign * swap) / 2
+            check(member @ total, total @ member)
+    basis = np.zeros((6, 6), complex)
+    gaps = []
+    for start in (0, 3):
+        block = slice(start, start + 3)
+        eigenvalues, vectors = np.linalg.eig(rotations[1][block, block])
+        order = np.argsort(np.angle(eigenvalues))[::-1]
+        phases = np.angle(eigenvalues[order])
+        check(phases, [phases[0], 0, -phases[0]])
+        basis[block, block] = vectors[:, order]
+        gaps.append(float(phases[0]))
+    levels = abs(basis[3:, 3:].conj().T @ stocks[0, 8]) ** 2
+    check(levels.sum(), 1)
+    rng = np.random.default_rng(294891)
+    banks = station_banks(rng, levels, gaps)
+    return {
+        "site": [6396870, 8],
+        "peer": [6396871, 10],
+        "capture_sha256": capture_sha256,
+        "native_settings_checked": len(rotations),
+        "clear_and_marked_gap_per_one_negative_turn": gaps,
+        "source_populations": levels.tolist(),
+        "supplied_reader_counts": banks,
+        "derived": reduce_banks(banks),
+        "configuration_calibration": calibrate_converter(rng, basis),
+    }
+
+
 def run():
     singleton = separated.singleton
     archived = json.loads(gzip.decompress(singleton.ARCHIVE.read_bytes()))
@@ -209,7 +336,13 @@ def run():
                 "counts": banks,
                 "derived": reduce_banks(banks),
             }
-        stations.append({"independent_clocks": reference, "active_station": ports})
+        stations.append(
+            {
+                "independent_clocks": reference,
+                "active_station": ports,
+                "converter_calibration": calibrate_converter(rng, basis),
+            }
+        )
     paths = (
         HERE / "DESIGN.md",
         Path(__file__),
@@ -217,6 +350,8 @@ def run():
         separated.RECEIPT,
         Path(separated.__file__),
         Path(clock.__file__),
+        Path(lss.__file__),
+        lss.lab.RECEIPT,
     )
     return {
         "schema": "oph.mamenas-visser.ow02.pair-removal-spectroscopy.v1",
@@ -228,9 +363,11 @@ def run():
         "neutral_pointer_spacing": OSCILLATOR,
         "independent_reference_transition": REFERENCE_GAP,
         "outcomes": [[1, 0], [0, 1]],
+        "coupled_basis_rails": RAILS,
         "seeds": SEEDS,
         "starts_per_basis": STARTS,
         "stations": stations,
+        "level_202_candidate": large_slice_candidate(),
     }
 
 

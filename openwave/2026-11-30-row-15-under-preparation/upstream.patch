@@ -1,0 +1,35 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Absolute nucleon masses | Proposed Mamenas–Visser observer comparison for OW-15. Can one independently calibrated energy instrument weigh both identified nucleons? | Source and protocol freeze |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,19 @@
++# M10.5 · Absolute nucleon masses
++
++## Proposed task and preparation
++
++Can one independently calibrated energy instrument weigh both identified nucleons? This design concerns OW-15 on the Mamenas–Visser candidate. The scored column uses Interval Echo. Registration of this design requests no change to the candidate pin or the score. [Platform criterion](../../../../../MODELS.md#simplest-test-per-criterion)
++
++## Known input
++
++Anchoring two proposed repair-effort meters to the proton gives inconsistent neutron predictions, both outside the neutron target. Breakup alone is invariant under independent energy offsets. The measurements and target values are known to the designers. They enter the task as exploratory evidence. [Author's pinned observer comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-15)
++
++## Observer comparison
++
++Fix an energy standard independent of either target mass. Measure the energy required to form each independently tagged nucleon from the same reference, including reservoir and apparatus work, and carry the calibration through both masses. Keep proton and neutron mass labels concealed during candidate selection.
++
++## Decision
++
++Compare both masses with 938.3 and 939.6 MeV at the precision of the platform test, with the joint error and an offset control. If the same apparatus records allow arbitrary independent per-species energy offsets, those records do not fix the masses.
++
++The result record must identify the candidate-law version, source preparation, operational calibration, and error on each compared quantity. Before acquiring a confirmatory sample, publish the runnable protocol with immutable inputs, sample sizes or full enumeration, uncertainty thresholds, controls and all exclusion rules. This design records the open comparison. It contains no confirmatory run or cell request.

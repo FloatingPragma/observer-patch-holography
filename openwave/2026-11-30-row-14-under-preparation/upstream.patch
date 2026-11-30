@@ -1,0 +1,35 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Nucleon ordering and charge profile | Proposed Mamenas–Visser observer comparison for OW-14. Can the same identified nucleons supply mass ordering and the neutron charge profile? | Source and protocol freeze |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,19 @@
++# M10.5 · Nucleon ordering and charge profile
++
++## Proposed task and preparation
++
++Can the same identified nucleons supply mass ordering and the neutron charge profile? This design concerns OW-14 on the Mamenas–Visser candidate. The scored column uses Interval Echo. Registration of this design requests no change to the candidate pin or the score. [Platform criterion](../../../../../MODELS.md#simplest-test-per-criterion)
++
++## Known input
++
++Two repair-cost meters order nominated neutral and charged faces, and the neutral faces have a positive signed mean-square charge radius on the tested ruler. The measurements and target values are known to the designers. They enter the task as exploratory evidence. [Author's pinned observer comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_16/README.md#row-14)
++
++## Observer comparison
++
++Label proton and neutron candidates by independently measured electric charge and constituent records. On those same candidates compare rest-energy increments to a common reference and record the signed radial charge distribution around a physically defined centre. Retain alternative centres, all radii and both laboratories' uncertainties.
++
++## Decision
++
++Require a heavier neutron and positive core with negative shell on the matched material. A mass proxy or moment of the wrong sign cannot establish both clauses. The signed profile should be reported directly, including any disagreement with its integrated moment.
++
++The result record must identify the candidate-law version, source preparation, operational calibration, and error on each compared quantity. Before acquiring a confirmatory sample, publish the runnable protocol with immutable inputs, sample sizes or full enumeration, uncertainty thresholds, controls and all exclusion rules. This design records the open comparison. It contains no confirmatory run or cell request.

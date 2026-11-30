@@ -1,0 +1,33 @@
+{
+  "candidate": "Mamenas–Visser",
+  "rer_revision": "5a012463eaf8404116e509783dc16146beb2fc9f",
+  "date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "commands": [
+    {
+      "cwd": ".",
+      "command": ".venv/bin/python -B model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/headline.py",
+      "exit_code": 0,
+      "output": "east: 231449/2097152 intact-source charge exits at eight ready opportunities; target fidelity >= 0.998915; 38928/77588 upper neutral transfers; spin-one <= 0.000305.\nwest: 232243/2097152 intact-source charge exits at eight ready opportunities; target fidelity >= 0.998918; 38423/77194 upper neutral transfers; spin-one <= 0.000305."
+    },
+    {
+      "cwd": ".",
+      "command": "env OPENBLAS_NUM_THREADS=1 .venv/bin/python -B model/candidate_laws/mamenas_visser/openwave/row_17/verify.py",
+      "exit_code": 0,
+      "output": "Exact site-word spectra verified. Top cell factors at alternating winding: {1: x, 2: 16*x - 5, 3: 256*x**2 - 160*x + 13, 4: 256*x**2 - 160*x + 13}"
+    },
+    {
+      "cwd": "model/candidate_laws/mamenas_visser/openwave/review_packets/row_17_physical_audit",
+      "command": "../../../../../../.venv/bin/python -B verify_manifest.py",
+      "exit_code": 0,
+      "output": "Verified 32 packet files."
+    },
+    {
+      "cwd": "model/candidate_laws/mamenas_visser/openwave/review_packets/row_17_physical_audit",
+      "command": "../../../../../../.venv/bin/python -B replay.py",
+      "exit_code": 0,
+      "output": "173101 pair_cell_fragments phase difference 0.000637 +/- 0.11478\n173101 lower_pair_dissociated phase difference -0.002359 +/- 0.011729\n173101 lower-edge departures 524149 wrong-energy probability < 2.069e-05 six-stock departures 139 fresh-pilot departures 65831\n173117 pair_cell_fragments phase difference -0.000608 +/- 0.11549\n173117 lower_pair_dissociated phase difference 0.000885 +/- 0.011726\n173117 lower-edge departures 524105 wrong-energy probability < 2.069e-05 six-stock departures 126 fresh-pilot departures 65477\nFinite threshold zero in the tested meter. The helium-6 beta daughter and physical half-life remain unestablished.\n{\n  \"tritium_assignment_pulse_prediction_intervals_MeV\": [\n    [\n      6.27018733678746,\n      6.39736014520724\n    ],\n    [\n      6.269064730906527,\n      6.396211442739622\n    ]\n  ],\n  \"largest_ideal_MeV\": 6.3336581563001\n}"
+    }
+  ],
+  "scope": "Historical frozen instruments and detector banks; any LSS excerpt replay prints the archived face census and regenerates the detector bank on the retained words. A fresh census requires the original topology and full word member."
+}

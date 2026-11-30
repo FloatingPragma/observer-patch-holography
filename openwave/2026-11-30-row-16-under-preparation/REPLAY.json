@@ -1,0 +1,27 @@
+{
+  "candidate": "Mamenas–Visser",
+  "rer_revision": "5a012463eaf8404116e509783dc16146beb2fc9f",
+  "date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "commands": [
+    {
+      "cwd": ".",
+      "command": "env OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_16 --check",
+      "exit_code": 0,
+      "output": "row_16: reproduced results.json"
+    },
+    {
+      "cwd": ".",
+      "command": ".venv/bin/python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_16/test_fragments.py",
+      "exit_code": 0,
+      "output": "....                                                                     [100%]\n4 passed in 0.44s"
+    },
+    {
+      "cwd": ".",
+      "command": "env OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_22.archive_colour_families.measure",
+      "exit_code": 0,
+      "output": "{\n  \"census\": {\n    \"local_seams_by_mark_count\": {\n      \"0\": 75039633,\n      \"1\": 150069059,\n      \"2\": 75010108\n    },\n    \"owners\": 10003960,\n    \"owners_with_faces_by_mark_count\": {\n      \"0\": 7444057,\n      \"1\": 9833088,\n      \"2\": 9832070,\n      \"3\": 7443223,\n      \"both 1 and 2\": 9666004\n    },\n    \"triangular_faces\": {\n      \"000\": 25012270,\n      \"001\": 25027449,\n      \"010\": 25015866,\n      \"011\": 25012531,\n      \"100\": 24999141,\n      \"101\": 25010082,\n      \"110\": 25003990,\n      \"111\": 24997871\n    }\n  },\n  \"summary\": {\n    \"cubic_centre_dark_lower\": 0.402224,\n    \"face_fidelity\": {\n      \"native\": [\n        0.0,\n        0.015814\n      ],\n      \"permutation mixture\": [\n        0.0,\n        0.238745\n      ],\n      \"supplied determinant\": [\n        0.936745,\n        1.0\n      ]\n    },\n    \"face_panels\": 21,\n    \"pair_fidelity\": {\n      \"dephased trace pair\": [\n        0.323793,\n        0.343337\n      ],\n      \"native\": [\n        0.324184,\n        0.34412\n      ],\n      \"supplied trace pair\": [\n        0.992545,\n        1.0\n      ]\n    },\n    \"simulated_station_panels\": 42\n  }\n}"
+    }
+  ],
+  "scope": "Historical frozen instruments and detector banks; any LSS excerpt replay prints the archived face census and regenerates the detector bank on the retained words. A fresh census requires the original topology and full word member."
+}

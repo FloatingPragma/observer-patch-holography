@@ -30,6 +30,18 @@ def test_contexts_and_drift_controls():
     assert report["native_controls"]["changes_of_total_marked_occupation"] == 0
     assert report["native_controls"]["bright_pointer_from_dark"] == 0
     for station in report["stations"]:
+        arms = station["converter_calibration"]
+        for name, phase in (("matched_axis", 0), ("rotated_midpoint_axis", 0.34)):
+            assert len(arms[name]) == len(report["coupled_basis_rails"]) == 3
+            for orbital in arms[name]:
+                assert all(
+                    sum(row) == n for row in orbital["input_then_single_pulse_level"]
+                )
+                assert orbital["input_then_midpoint_level"] == [[0, n], [n, 0]]
+                lo, hi = orbital["relative_phase_interval"]
+                assert lo <= phase <= hi
+                if phase:
+                    assert lo > 0
         for port in station["active_station"].values():
             for arm, contexts in port["counts"].items():
                 physical, _, private = report["mode_parameters"][arm]

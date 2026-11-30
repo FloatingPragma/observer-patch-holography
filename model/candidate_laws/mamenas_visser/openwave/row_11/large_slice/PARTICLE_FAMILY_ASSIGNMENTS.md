@@ -1,0 +1,207 @@
+# Particle-family assignments on the 10M Mamenas–Visser cut
+
+The 10M search gives detector families, candidate addresses and conditional
+assignments for the 17 elementary particle types in the RER inventory. The
+strongest individual lepton nomination is **orbital X for the terminal
+electron-like role at row 6,396,870, port 8**. The strongest reproducible
+colour shortlist has **78 owners** where both archived readers saw exactly
+the same signed, nonuniform change with equal readings on opposite ports.
+No native species yet has a source-linked measurement that distinguishes
+its physical identity. The assignments below state what would change that
+verdict on the respective candidate. [Pinned records and all shortlisted rows](family-assignment-screen.json) · [Individual tests and gauge-field matches](individual-family-assignments.json)
+
+## Species tests on named arrivals
+
+The electron-like ordering and colour shortlist give addresses at which competing explanations can be tested on the same bookings. The following comparisons use a second reader, a differently calibrated source or a finite equivalence to distinguish what each address measures.
+
+| Proposed family | Test on the same records | Identification at the tested resolution |
+| --- | --- | --- |
+| Electron, muon, tau | At 6,396,870/8 the original two shared banks plus both donor readers favour X over Y by 74.13 to 1 and X over Z by 94.87 to 1 under the three calibrated launches. All 776 strict-order gateways admit only scalar operators commuting with every tested orbital effect. | The X preparation accounts best for this arrival. Three distinct protected labels on this single orbital are incompatible with those effects. At the same arrival the calibrated recoil aperture accepts neither momentum quadrature. Two energy ledgers fitting all booked readings assign different energies to X relative to an empty reference. [Launch likelihoods](lepton_search/SINGLETON_IDENTITY_TEST.md) · [Recoil and empty-reference energy](lepton_search/SINGLETON_X_RECOIL.md) |
+| Electron, muon and tau neutrinos | No single eight-shot booking matches the three weak-source clocks from the independently weighed decay apparatus. Across 1,001,000 link intervals, six center intervals and eight neighbouring intervals match one of its phase bands. None match at both ends of the same link and interval. | The prepared neutral specimen retains its inertia measurement. Repreparing the first matching stocks and retaining a shared comparison gives a neutral orbital transfer probability of 0.035198 per original start. The two original central links supply neither the weighed specimen’s matched clock nor a flavour tag. [Source and receiver search](lean_lepton_evidence/NEUTRAL_SOURCE_MATCH.md) |
+| All six quark flavours and gluon | On the 78 shortlisted bridges, a triplet ray and its centre-neutral polarization tensor predict identical booked readings. A clear-to-clear link from 9,322,124/10 to 9,322,116/8 gives RMS receiver contrast 0.28156 and 0.27461 under parallel versus orthogonal rebooking in the two 500-sweep windows. | The receiver is sensitive to the source through the shared feedback. These comparisons admit both descriptions. A coherent colour-centre probe gives 0.0669873 on this receiver and 0.0669872 on a blank. A source-dependent triality response, electrical calibration and a flavour tag are open. [Exact comparison and strongest address](../../row_22/lean_10m_evidence/COLOUR_IDENTITY.md) |
+| Photon | On the two center links the entire single-port polarization has a positive mean longitudinal component for every fixed momentum direction. On the active clear bridge independent transverse launch directions give a resolved remote linear-polarization response, and a separately prepared circular reference distinguishes the signs. | Parking one native donor repair changes the neighbouring reader’s click probability on 26 of 31 starts by the eighth subsequent sweep. All four exits preserve their comparison records. The measured intensity fails the free nearest-neighbour wave equation at two exterior readers. Independent momentum and gapless dispersion on a freely emitted mode remain open. [Center-link test](boson_search/PHOTON_TRANSVERSE_SIGNS.md) · [Active bridge and circular reference](boson_search/PHOTON_TRANSVERSE_SIGNS.md#two-transverse-linear-polarizations-on-an-active-link) · [Propagation on the native schedule](boson_search/ACTIVE_PROPAGATION.md) |
+| W⁺ and W⁻ | All 3,666 marked-peer gateways give exactly the same 81-bin bank-and-endpoint law for raising and lowering inputs. Every gateway responds to either intervention relative to the native control. | The joint reader senses the intervention without identifying its sign. A local circular analyzer distinguishes the prepared sources. A native signed weak vertex and vector pole on the same excitation are open. [All gateways and original top-candidate bin](boson_search/WEAK_AND_SCALAR_IDENTITY.md) |
+| Z and Higgs | At the center and three neighbours, no line selected on the first 500 sweeps predicts the held 500 for the tested scalar or vector-sensitive readings at the registered resolution. A 24-cycle injected signal passes at each clock. | A stationary neutral weak or scalar resonance could not be assigned with these meters and time windows. The result leaves transient and differently coupled modes open. [Held line tests](boson_search/WEAK_AND_SCALAR_IDENTITY.md) |
+
+The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
+
+## Which gauge representations match
+
+On the prepared collective probe, the first material branch has colour
+Casimir $4/3$, positive colour triality and weak isospin zero. The
+compatible Standard Model matter labels in the pre-breaking dictionary
+are $u_R$ and $d_R$, including their generation copies. A signed physical
+hypercharge calibration would distinguish the up-type and down-type
+possibilities. One branch with one central charge cannot supply both
+hypercharges at once. The second material branch has colour Casimir zero,
+weak isospin one and zero central charge. It matches the internal weak
+triplet used by the W current. Its spacetime spin and any particle mass
+require additional readings.
+
+Among the prepared detector operators, the eight colour-adjoint directions
+match the gluon current, the three weak-adjoint directions match the W
+current, and the two invariant operator directions share the singlet
+signature of the B current. That last match is degenerate with any neutral
+invariant comparison. The weak spin-two sector and the two colour/weak
+cross-block sectors have no elementary match in this dictionary. A full
+weak turn gives $+1$ throughout this code. The matter doublet required for
+left-handed quarks and leptons, and the scalar doublet used for the Higgs,
+are additional source premises. [Computed matches](individual_family_assignments.py) · [Executable matter representation](current_matter_readout.py) · [OPH field dictionary](../../../../../../code/defect_particle_classes/PROOF.md) · [Electroweak representations](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-standard-model.pdf)
+
+The prepared $SU(3)$ current gives an operational distinction between the
+fundamental colour response of a quark and the adjoint response of a gluon.
+An individual quark assignment also needs flavour. The prepared weak
+current acts through $SO(3)$, which has Lie algebra $\mathfrak{su}(2)$.
+The left-handed matter doublets of the Standard Model carry the distinct
+spin-half weak representation. In the electroweak theory the Higgs vacuum
+selects the unbroken electric generator $Q=T_3+Y$ in the convention used
+here, and the neutral field mixing depends on the gauge couplings. In
+the Mamenas–Visser apparatus $C$ is a measured relative phase generator.
+Calibrating $C$ as physical hypercharge, finding the symmetry-breaking
+source, and measuring the neutral propagating modes on that source are
+separate experiments. [Prepared representation checks](current_matter_readout.py) · [OPH gauge theorem](../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex) · [PDG electroweak review](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-standard-model.pdf)
+
+## Which archived observer records have each response pattern
+
+For each owner we used its twelve public sector readings. For each terminal
+reader we also formed twelve signed changes in clicks from sweep 1 to sweep
+1,000. We interpreted these twelve numbers as weights on the twelve commands
+of the calibrated collective comparator. This choice gives a reproducible
+search for records with particular gauge-response patterns. A pulse generated
+by the native material still requires a source and a receiver measuring its
+transport on their clocks.
+
+| Response of the calibrated comparator | Protected shapes of 96 | Owners by protected word | Owners by reader A's change |
+| --- | ---: | ---: | ---: |
+| Zero | 1 | 2,438 | 1,175 |
+| Uniform, central direction only | 1 | 2,368 | 541 |
+| Colour quadrupole after removing the mean | 6 | 151,487 | 37,411 |
+| Coupled colour and weak rotations after removing the mean | 4 | 156,344 | 42,038 |
+| Quadrupole and rotations together | 84 | 9,691,323 | 9,922,795 |
+| **All owners** | **96** | **10,003,960** | **10,003,960** |
+
+Equal weights on opposite ports cancel both ordinary rotation responses.
+Variation among the six pair sums then drives the five symmetric traceless
+colour directions. Constant pair sums remove this quadrupole. For the
+integer weights in these records the two odd rotation sums are related by
+golden-coordinate conjugation, so one vanishes exactly when the other does.
+We checked all 15,625 possible vectors of opposite-pair differences for the
+signed click changes. A lone pure weak rotation is unavailable from this
+particular integer weighting. [Chart, exact mask enumeration and full-core screen](family_assignment_screen.py)
+
+Reader A alone nominated **37,411** colour-quadrupole changes. On those
+same addresses B's mean signed change along A's traceless pattern was
+**+0.2348 ± 0.0169** (99%, rounded outward on a scale from −1 to +1).
+The independent B readings establish a reproducible directional component
+in the group. Pairing A with the B observations of every other owner
+with the identical twelve protected labels gives mean +0.0944. B also
+assigned the pure quadrupole category at **365** sites. The different-owner
+pairing gives 172.48 expected category matches. Both readers agreed on the
+exact signed pattern at **78** of the 365 sites. At the first exact match,
+row **49,508**, both readers changed by +1 on ports **0, 1, 2, 3, 9, 10**
+and by zero elsewhere. None of the 365 jointly nominated sites share a
+direct gateway with each other. This adjacency test compares two widely
+separated sweeps and has no intervening emission or arrival time. The
+nomination counts are counts of owner records. [Two-reader cross-table, address list and topology check](family-assignment-screen.json)
+
+**What reached the neighbor of row 49,508.** Its polarization-changing
+gateway joins port 10 to row **49,497**, port **8**. Both ports are marked.
+We replayed the two owners for all 1,000 sweeps and reproduced all 96
+original endpoint bits at the two enrolled stops. On the final appointment,
+changing only the incoming donor polarization from aligned with the peer to
+orthogonal changed the peer's predicted click probability from **48.36% to
+74.26%**. At sweep 500 the same test gave **48.09% and 17.17%**. These are
+controlled forecasts averaged over the eight native comparison draws. The
+dependence is carried by the shared comparison count. Holding that count
+fixed gives exactly the same receiver turn for either source. This establishes
+source-sensitive signaling at an enrolled native contact. The donor’s
+twelve-port quadrupole and the marked gateway's polarization are distinct
+observables. Detecting an adjoint excitation would require identifying that
+same transported response in the colour comparison.
+[Two-owner replay](../../row_22/lean_10m_evidence/colour_candidate_bridge.py) · [Dated receiver probabilities](../../row_22/lean_10m_evidence/colour-candidate-bridge.json)
+
+**A candidate in the first physical triplet.** Following the active gateway
+from each of the 78 exact candidates gives 21 clear–clear, 26 marked–marked
+and 31 mixed-sector links. Within the same-sector links, nine marked–marked
+and **one clear–clear** link have an identical nonzero gateway click change
+on both readers at both endpoints. The clear link joins **4,576,878/10 to
+4,576,925/8**, in the physical triplet used for the prepared colour analyzer.
+Replaying the same incoming peer stock at sweep 48 gave peer click
+probabilities of **80.18%** for an aligned donor and **98.23%** for an
+orthogonal donor. The observed final-sweep comparison had zero negative signs,
+so its realized turn was the identity. The shared-bank mechanism distinguishes
+incoming polarization at this address. Its original readers have yet to
+measure an adjoint transformation of the transmitted signal.
+[Clear-sector candidate and controls](../../row_22/lean_10m_evidence/colour-candidate-bridge-clear.json)
+
+## Individual particle hypotheses
+
+| Target | Heuristic assignment in the tested records | What decides the individual name |
+| --- | --- | --- |
+| Electron, positron | At 6,396,870/8, X is terminal on the original X-axis paired detector. It is the electron-like role if the directional order represents a physical charged decay. | Establish the carrier's calibrated charge sign, recoil or daughter energy, and independent work on a native release. Reversing the charge identifies the conjugate hypothesis. |
+| Muon, tau and conjugates | At that same address, Y is middle (muon-like) and Z upper (tau-like) under the same role hypothesis. The pairing control interchanges Y and Z. | Separate the two by calibrated mass or tagged decays on the same carriers. The archived binary click does not give an event-by-event flavour tag. |
+| Electron, muon and tau neutrinos and conjugate channels | Four independently enrolled collector circuits have nine prepared neutral arms. Each remains compatible with all three flavour names on its orbital readout. | Tag production or absorption with its corresponding charged lepton. The two clear collectors of the lead charged source are exactly insensitive to the controlled launch under ordinary service. |
+| Up, charm, top | A marked constituent has material charge $+2/3$ against a one-mark face reference. This is the up-type hypothesis. The prepared fundamental triplet supplies the corresponding colour analyzer. | Establish fractional electric charge and fundamental triality on the same native carrier, then resolve flavour by a tagged interaction or independent mass. All three names remain tied on the face readings. |
+| Down, strange, bottom | A clear constituent gives $-1/3$ on the same reference, giving the down-type hypothesis. A two-mark reference instead gives conjugate constituent proposals of $+1/3$ and $-2/3$. | Fix a common electric reference and test signed triality and flavour on that constituent. The closed face-count rules on the ordinary protected register all have zero colour triality. |
+| Gluon (eight colour components) | The two center links 7,940,505/3 → 7,940,506/0 and 7,940,505/1 → 7,940,500/2 distinguish five real detector components in the prepared colour adjoint. The 78 exact endpoint patterns are concrete colour-sensitive targets. | Establish an emitted and absorbed, propagating adjoint response on the same excitation. The real link readings are insensitive to the other three components and to conjugating the colour-centre phase. |
+| W⁺, W⁻ | The prepared weak triplet has distinguishable raising and lowering currents. On 9,000 held marked-port dates, the original linear reader has **exactly equal** probabilities for the two signs. A fresh circular reader separates the signs on those same preparations. | Attach a signed weak vertex and a massive vector pole to the same native excitation. The terminal linear records cannot resolve the sign. |
+| Photon | The center's two remote overlap-sign readers distinguish its linear polarization. A separately prepared neutral reference has a current combination that leaves it fixed. | Join emission and remote absorption to two transverse polarizations and gapless dispersion at measured momentum on the same mode. |
+| Z | A second neutral current changes the prepared reference and can be read against the fixed one. Both candidate neutral currents still have to be attached to the native material. | Establish neutral weak coupling, electroweak mixing and a massive vector pole on the same mode. The present current comparison leaves the physical mixing angle free. |
+| Higgs | The center and three neighbors have a measurable rotational scalar. Its shared pair weight changed from 0.249 to 0.113. None of four selected scalar oscillations reproduced on held clocks. | Identify a native scalar pole coupled to the matter or weak vector channel. The prepared weak triplet has integer isospin. |
+
+For the separate hadron controls, row **7,940,505**, face **(0,7,10)**,
+has material charge zero on the one-mark reference (neutron-like). Row
+**7,940,493**, face **(0,1,7)**, has material charge +1 (proton-like).
+The archive contains 75,042,456 one-mark and 75,026,603 two-mark faces.
+The ordinary tested triples have determinant fidelity at most 0.015814.
+An assignment to a nucleon also needs native colour binding, calibrated
+electric charge and spacetime spin one-half. [Original colour and hadron comparisons](../../row_22/archive_colour_families/README.md)
+
+## How far the individual labels survive controls
+
+**Charged leptons.** All 3,666 marked-to-marked singleton gateways were
+tested. Of the 776 with a strict three-launch directional order and distinct
+peer rates, all placed X at the terminal end of the original X-axis detector.
+The remaining ranks were Y then Z at **224** and Z then Y at **552**.
+On these same 776 gates, using Y as the peer analyzer left 642 unresolved,
+and using Z left 572 unresolved. Neither alternate analyzer gave a strict
+order at 6,396,870/8. A blind three-launch decoder recovered the known X
+preparation on **3,102 of 3,666** original four-bit endpoint records.
+Its 328 Y and 236 Z calls are known errors. The role nominations apply to
+the supplied X/Y/Z launch comparison. They provide no likelihood for the
+birth of a muon or tau. [All six orders and analyzer controls](lepton_search/particle_family_readout.py) · [Work and charged-daughter test](lepton_search/SHARED_SPECTATORS.md) · [Four neutral targets](lepton_search/four_collectors/README.md)
+
+**Colour and weak currents.** At each of the two passive colour links,
+4,000 held exchange signs independently resolve the five real adjoint
+components in the chosen basis. All ten coefficient intervals contain the
+calibrated value one and exclude zero. On the separate weak test, two
+fresh circular analyzers gave **3,048 versus 0** clicks for raising versus
+lowering per station, out of 9,000 per sign. For the neutral control, let
+$C$ be the instrument's central generator. On a prepared four-stock
+colour singlet with lowest weak weight, $T_3+C/3$ leaves the source fixed
+and $C/3-T_3$ changes its relative phase. The coefficient $1/3$ follows
+from **this prepared reference**. Relating it to physical hypercharge,
+photon–Z mixing or a mass requires independent measurements.
+[Colour detector test](../../row_22/lean_10m_evidence/particle_family_readout.py) · [Signed ladders and neutral reference](boson_search/particle_family_readout.py) · [PDG colour representations](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-qcd.pdf)
+
+The native and prepared scopes above matter to the finite implication. The
+OPH particle theorem can supply a species distinction once its exact
+premises hold for the excitation being named. A measurement on a different
+source, including a prepared guide whose masses agree after anchoring, needs
+an identified transfer to the native carrier. [OPH particle theorem](../../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex) · [Prepared mass calibrations](MASS_CALIBRATION.md)
+
+## Replay
+
+Use the pinned topology and the three raw little-endian word blocks from the
+10M archive. The last two blocks are the complete two-reader words at sweeps
+1 and 1,000. Paths below refer to local copies. The census checks sizes and
+digests before reading any nominations. [Archive card and range access](../../../../../../docs/research/LSS202_DATA.md) · [Original block layout](protected_shape_readout.py)
+
+```sh
+PKG=model.candidate_laws.mamenas_visser.openwave.row_11.large_slice
+.venv/bin/python -B -m "${PKG}.family_assignment_screen" --topology full.topology.npz --files words.bin sweep-1.bin sweep-1000.bin
+.venv/bin/python -B -m "${PKG}.individual_family_assignments" full.topology.npz sweep-1.bin
+BRIDGE=model.candidate_laws.mamenas_visser.openwave.row_22.lean_10m_evidence.colour_candidate_bridge
+.venv/bin/python -B -m "$BRIDGE" --files words.bin sweep-1.bin sweep-1000.bin --topology full.topology.npz
+.venv/bin/python -B -m "$BRIDGE" --files words.bin sweep-1.bin sweep-1000.bin --topology full.topology.npz --first-clear
+```

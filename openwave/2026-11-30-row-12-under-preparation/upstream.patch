@@ -1,0 +1,35 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Fractional quark charge | Proposed Mamenas–Visser observer comparison for OW-12. Does an independently read partial winding of a string fix its electrical fraction? | Source and protocol freeze |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,19 @@
++# M10.5 · Fractional quark charge
++
++## Proposed task and preparation
++
++Does an independently read partial winding of a string fix its electrical fraction? This design concerns OW-12 on the Mamenas–Visser candidate. The scored column uses Interval Echo. Registration of this design requests no change to the candidate pin or the score. [Platform criterion](../../../../../MODELS.md#simplest-test-per-criterion)
++
++## Known input
++
++A distributed coupling returns charges of minus one third and plus two thirds on the same rim. A calibrated bypass can shift the reported open-path phase independently of the rim. The measurements and target values are known to the designers. They enter the task as exploratory evidence. [Author's pinned observer comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/5a012463eaf8404116e509783dc16146beb2fc9f/model/candidate_laws/mamenas_visser/openwave/row_12/README.md)
++
++## Observer comparison
++
++Read a quark-string candidate's partial winding and electric flux on the same excitation using an electric-unit reference. Fix endpoints and loop closure from common observer records. Vary the bypass and the supplied coupling separately while preserving the string preparation.
++
++## Decision
++
++Require a reproducible signed fractional electrical response fixed by the string winding. If changing only the reference path or charge assignment changes the inferred fraction while the physical string measurements agree, the proposed inference fails.
++
++The result record must identify the candidate-law version, source preparation, operational calibration, and error on each compared quantity. Before acquiring a confirmatory sample, publish the runnable protocol with immutable inputs, sample sizes or full enumeration, uncertainty thresholds, controls and all exclusion rules. This design records the open comparison. It contains no confirmatory run or cell request.

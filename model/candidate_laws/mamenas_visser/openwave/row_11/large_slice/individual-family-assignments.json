@@ -1,0 +1,472 @@
+{
+  "targets": {
+    "u": {
+      "target": "Up",
+      "family": "Quarks",
+      "test": "marked constituent on one-mark reference"
+    },
+    "d": {
+      "target": "Down",
+      "family": "Quarks",
+      "test": "clear constituent on one-mark reference"
+    },
+    "s": {
+      "target": "Strange",
+      "family": "Quarks",
+      "test": "clear constituent on one-mark reference"
+    },
+    "c": {
+      "target": "Charm",
+      "family": "Quarks",
+      "test": "marked constituent on one-mark reference"
+    },
+    "b": {
+      "target": "Bottom",
+      "family": "Quarks",
+      "test": "clear constituent on one-mark reference"
+    },
+    "t": {
+      "target": "Top",
+      "family": "Quarks",
+      "test": "marked constituent on one-mark reference"
+    },
+    "e": {
+      "target": "Electron",
+      "family": "Charged leptons",
+      "test": "terminal charged-orbital role"
+    },
+    "mu": {
+      "target": "Muon",
+      "family": "Charged leptons",
+      "test": "middle charged-orbital role"
+    },
+    "tau": {
+      "target": "Tau",
+      "family": "Charged leptons",
+      "test": "upper charged-orbital role"
+    },
+    "nu-e": {
+      "target": "Electron neutrino",
+      "family": "Active neutrinos",
+      "test": "neutral collector linked to electron"
+    },
+    "nu-mu": {
+      "target": "Muon neutrino",
+      "family": "Active neutrinos",
+      "test": "neutral collector linked to muon"
+    },
+    "nu-tau": {
+      "target": "Tau neutrino",
+      "family": "Active neutrinos",
+      "test": "neutral collector linked to tau"
+    },
+    "photon": {
+      "target": "Photon",
+      "family": "Gauge bosons",
+      "test": "transverse gapless neutral current"
+    },
+    "gluon": {
+      "target": "Gluon",
+      "family": "Gauge bosons",
+      "test": "colour-adjoint current and transfer"
+    },
+    "W": {
+      "target": "W boson",
+      "family": "Gauge bosons",
+      "test": "opposite signed weak ladders"
+    },
+    "Z": {
+      "target": "Z boson",
+      "family": "Gauge bosons",
+      "test": "massive neutral current and mixing"
+    },
+    "H": {
+      "target": "Higgs boson",
+      "family": "Scalar boson",
+      "test": "scalar matter or vector coupling and pole"
+    }
+  },
+  "prepared_reference_matches": {
+    "material_branch_1": {
+      "dimension": 3,
+      "colour_C2": "4/3",
+      "weak_C2": "0",
+      "triality": 1,
+      "pre_breaking_gauge_labels_compatible": [
+        "u_R",
+        "d_R"
+      ]
+    },
+    "material_branch_2": {
+      "dimension": 3,
+      "colour_C2": "0",
+      "weak_C2": "2",
+      "triality": 0,
+      "pre_breaking_gauge_labels_compatible": [
+        "W"
+      ]
+    },
+    "operator_C0_W0": {
+      "dimension": 2,
+      "colour_C2": "0",
+      "weak_C2": "0",
+      "triality": 0,
+      "pre_breaking_gauge_labels_compatible": [
+        "B"
+      ]
+    },
+    "operator_C3_W0": {
+      "dimension": 8,
+      "colour_C2": "3",
+      "weak_C2": "0",
+      "triality": 0,
+      "pre_breaking_gauge_labels_compatible": [
+        "G"
+      ]
+    },
+    "operator_C0_W2": {
+      "dimension": 3,
+      "colour_C2": "0",
+      "weak_C2": "2",
+      "triality": 0,
+      "pre_breaking_gauge_labels_compatible": [
+        "W"
+      ]
+    },
+    "operator_C0_W6": {
+      "dimension": 5,
+      "colour_C2": "0",
+      "weak_C2": "6",
+      "triality": 0,
+      "pre_breaking_gauge_labels_compatible": []
+    },
+    "cross_block": {
+      "dimension": 9,
+      "colour_C2": "4/3",
+      "weak_C2": "2",
+      "triality": 1,
+      "pre_breaking_gauge_labels_compatible": []
+    },
+    "adjoint_cross_block": {
+      "dimension": 9,
+      "colour_C2": "4/3",
+      "weak_C2": "2",
+      "triality": -1,
+      "pre_breaking_gauge_labels_compatible": []
+    }
+  },
+  "lepton_gateway_tests": {
+    "marked_core_gateways": 3666,
+    "original_two_station_endpoint_bits": 14664,
+    "original_launch": "X",
+    "classified_levels": [
+      "X",
+      "Y",
+      "Z",
+      "tie"
+    ],
+    "original_first_sweep_calls": {
+      "X": 3102,
+      "Y": 328,
+      "Z": 236,
+      "tie": 0
+    },
+    "expected_call_fractions_for_each_anonymous_input": [
+      [
+        0.8354311,
+        0.10291193,
+        0.06165697,
+        0.0
+      ],
+      [
+        0.21234174,
+        0.58431017,
+        0.20334809,
+        0.0
+      ],
+      [
+        0.27249726,
+        0.38165823,
+        0.34584452,
+        0.0
+      ]
+    ],
+    "strict_terminal_middle_upper_orders": {
+      "XYZ": 224,
+      "XZY": 552,
+      "YXZ": 0,
+      "YZX": 0,
+      "ZXY": 0,
+      "ZYX": 0
+    },
+    "terminal_role_on_same_X_selected_gates_for_peer_analyzers_X_Y_Z": [
+      {
+        "X": 776
+      },
+      {
+        "unresolved": 642,
+        "X": 128,
+        "Y": 2,
+        "Z": 4
+      },
+      {
+        "unresolved": 572,
+        "X": 200,
+        "Y": 4
+      }
+    ],
+    "enrolled_singleton": {
+      "source_row_port": [
+        6396870,
+        8
+      ],
+      "peer_row_port": [
+        6396871,
+        10
+      ],
+      "original_click_counts_source_peer": [
+        1,
+        0
+      ],
+      "likelihood_given_X_Y_Z": [
+        0.4425483092484418,
+        0.32709589887943913,
+        0.40159062282428665
+      ],
+      "decoded_launch": "X",
+      "terminal_middle_upper_tag_order": "XYZ",
+      "orders_for_peer_analyzers_X_Y_Z": [
+        "XYZ",
+        null,
+        null
+      ]
+    }
+  },
+  "colour_link_tests": [
+    {
+      "centre_row_port": [
+        7940505,
+        3
+      ],
+      "peer_row_port": [
+        7940506,
+        0
+      ],
+      "held_original_signs": 4000,
+      "singlet_and_adjoint_coefficients": {
+        "trace": {
+          "fit": 1.023638,
+          "simultaneous_99_error": 0.189914
+        },
+        "g1": {
+          "fit": 0.989034,
+          "simultaneous_99_error": 0.467476
+        },
+        "g3": {
+          "fit": 0.951062,
+          "simultaneous_99_error": 0.471609
+        },
+        "g4": {
+          "fit": 1.117882,
+          "simultaneous_99_error": 0.489427
+        },
+        "g6": {
+          "fit": 0.958079,
+          "simultaneous_99_error": 0.454651
+        },
+        "g8": {
+          "fit": 1.156571,
+          "simultaneous_99_error": 0.453143
+        }
+      },
+      "zero_columns_on_real_reference": [
+        "g2",
+        "g5",
+        "g7"
+      ],
+      "distinct_centre_phase_intensity_forecasts": 1
+    },
+    {
+      "centre_row_port": [
+        7940505,
+        1
+      ],
+      "peer_row_port": [
+        7940500,
+        2
+      ],
+      "held_original_signs": 4000,
+      "singlet_and_adjoint_coefficients": {
+        "trace": {
+          "fit": 0.99242,
+          "simultaneous_99_error": 0.188401
+        },
+        "g1": {
+          "fit": 0.980437,
+          "simultaneous_99_error": 0.466808
+        },
+        "g3": {
+          "fit": 1.052637,
+          "simultaneous_99_error": 0.487632
+        },
+        "g4": {
+          "fit": 0.926897,
+          "simultaneous_99_error": 0.465724
+        },
+        "g6": {
+          "fit": 1.047501,
+          "simultaneous_99_error": 0.440313
+        },
+        "g8": {
+          "fit": 1.109936,
+          "simultaneous_99_error": 0.51363
+        }
+      },
+      "zero_columns_on_real_reference": [
+        "g2",
+        "g5",
+        "g7"
+      ],
+      "distinct_centre_phase_intensity_forecasts": 1
+    }
+  ],
+  "weak_and_neutral_tests": {
+    "archive": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+    "etag": "\"e87e151f30d7ce0763530a4e244db944-7365\"",
+    "enrollment": [
+      {
+        "row": 7940505,
+        "marked_ports": [
+          10
+        ]
+      },
+      {
+        "row": 7940493,
+        "marked_ports": [
+          1,
+          3,
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "row": 7940500,
+        "marked_ports": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "row": 7940506,
+        "marked_ports": [
+          1,
+          3,
+          5,
+          8,
+          10
+        ]
+      }
+    ],
+    "orientation_center_row_and_port": [
+      7940505,
+      10
+    ],
+    "orientation_bookings": [
+      {
+        "sweep": 1,
+        "pair": [
+          0,
+          10
+        ],
+        "bank": 130
+      },
+      {
+        "sweep": 1,
+        "pair": [
+          2,
+          10
+        ],
+        "bank": 76
+      }
+    ],
+    "original_binary_terminal_readings_checked": 96000,
+    "held_sweeps": [
+      501,
+      1000
+    ],
+    "held_marked_port_dates": 9000,
+    "original_held_reader_clicks_A_B": [
+      5817,
+      5868
+    ],
+    "max_signed_ladder_original_axis_probability_difference": 0.0,
+    "native_vs_complete_ladder_probability_rms_difference": 0.36958974,
+    "complete_ladder_last_turn_mixture_fraction_scores_A_B": [
+      -0.00080407,
+      0.00411614
+    ],
+    "simultaneous_99_score_half_width": 0.049364,
+    "positive_circular_tag_per_start_forecasts_raise_lower": [
+      0.33986377,
+      0.0
+    ],
+    "fresh_circular_tag_clicks_raise_lower_per_station": {
+      "926733": [
+        3048,
+        0
+      ],
+      "926737": [
+        3048,
+        0
+      ]
+    },
+    "fresh_trials_per_station_and_sign": 9000,
+    "neutral_weak_turn_and_scalar_phase_sensitivity_rank_of_two": 1,
+    "prepared_neutral_stabilizer": {
+      "one_code_neutral_mixed_gram_coefficient_zero_for_every_input": true,
+      "joint_material": "three colour-branch stocks in a determinant and one lowest weak triplet weight",
+      "gram_order_central_weak": [
+        [
+          9.0,
+          -3.0
+        ],
+        [
+          -3.0,
+          1.0
+        ]
+      ],
+      "stabilized_central_weak_coefficients": [
+        "1/3",
+        "1"
+      ],
+      "displaced_central_weak_coefficients": [
+        "1/3",
+        "-1"
+      ],
+      "prepared_quadrature_fixed_displaced_inverse_rates": [
+        0.5,
+        1.0,
+        0.0
+      ],
+      "fresh_comparator_clicks_by_station": {
+        "411821": [
+          32954,
+          65536,
+          0
+        ],
+        "411833": [
+          32694,
+          65536,
+          0
+        ]
+      },
+      "fresh_prepared_trials_per_arm": 65536
+    }
+  }
+}

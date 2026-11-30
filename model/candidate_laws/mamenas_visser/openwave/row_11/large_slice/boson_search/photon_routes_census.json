@@ -1,0 +1,281 @@
+{
+  "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "archived_sector_word_sha256": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+  "archived_owner_count": 10003960,
+  "first_collar_checked": 7749,
+  "maximum_active_degree_each_core_and_first_collar": 1,
+  "distinct_core_active_pairs": 5000043,
+  "sector_mismatched_core_active_pairs": 2500841,
+  "active_edges_exiting_reported_core": 3874,
+  "same_sector_pairs_missing_any_exterior_word_by_sector": [
+    983,
+    964
+  ],
+  "complete_same_sector_pairs_by_sector_low_eligible_exits_high_eligible_exits": [
+    [
+      [
+        450463,
+        257264,
+        41963
+      ],
+      [
+        256686,
+        146470,
+        23880
+      ],
+      [
+        42107,
+        24181,
+        3852
+      ]
+    ],
+    [
+      [
+        452437,
+        257049,
+        42393
+      ],
+      [
+        258023,
+        146364,
+        23853
+      ],
+      [
+        42413,
+        23919,
+        3938
+      ]
+    ]
+  ],
+  "maximal_candidate_selection": "Clear endpoints; both same-sector passive exits internally reachable at each end. Minimize maximum center distance, then lower owner address. No terminal outcomes used.",
+  "maximum_center_distance_enrolled_pair": 25,
+  "enrolled_owners": [
+    {
+      "row": 7961437,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644690",
+      "sector_word": 2646,
+      "internal_clock_port": 1,
+      "role": "leaf"
+    },
+    {
+      "row": 7961438,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644691",
+      "sector_word": 1301,
+      "internal_clock_port": 0,
+      "role": "leaf_peer"
+    },
+    {
+      "row": 7961443,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644696",
+      "sector_word": 2779,
+      "internal_clock_port": 1,
+      "role": "leaf_peer"
+    },
+    {
+      "row": 7961444,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644697",
+      "sector_word": 2608,
+      "internal_clock_port": 1,
+      "role": "donor"
+    },
+    {
+      "row": 7961446,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644699",
+      "sector_word": 3890,
+      "internal_clock_port": 0,
+      "role": "leaf"
+    },
+    {
+      "row": 7961447,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644700",
+      "sector_word": 3914,
+      "internal_clock_port": 0,
+      "role": "leaf_peer"
+    },
+    {
+      "row": 7961449,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644702",
+      "sector_word": 448,
+      "internal_clock_port": 0,
+      "role": "receiver"
+    },
+    {
+      "row": 7961450,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644703",
+      "sector_word": 1003,
+      "internal_clock_port": 1,
+      "role": "leaf"
+    },
+    {
+      "row": 7961969,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548645222",
+      "sector_word": 36,
+      "internal_clock_port": 0,
+      "role": "leaf"
+    },
+    {
+      "row": 7961970,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548645223",
+      "sector_word": 1392,
+      "internal_clock_port": 1,
+      "role": "leaf_peer"
+    }
+  ],
+  "enrolled_links": [
+    [
+      0,
+      1,
+      1,
+      1,
+      8,
+      10,
+      true
+    ],
+    [
+      0,
+      6,
+      2,
+      0,
+      0,
+      3,
+      false
+    ],
+    [
+      2,
+      4,
+      1,
+      2,
+      8,
+      10,
+      true
+    ],
+    [
+      3,
+      6,
+      0,
+      2,
+      8,
+      10,
+      true
+    ],
+    [
+      3,
+      4,
+      1,
+      0,
+      0,
+      3,
+      false
+    ],
+    [
+      3,
+      8,
+      2,
+      0,
+      2,
+      1,
+      false
+    ],
+    [
+      5,
+      7,
+      1,
+      2,
+      10,
+      8,
+      true
+    ],
+    [
+      6,
+      7,
+      1,
+      1,
+      1,
+      2,
+      false
+    ],
+    [
+      8,
+      9,
+      1,
+      1,
+      10,
+      8,
+      true
+    ]
+  ],
+  "exterior_identity_gateways": [
+    [
+      0,
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      0,
+      2,
+      1
+    ],
+    [
+      2,
+      2,
+      0,
+      3
+    ],
+    [
+      4,
+      1,
+      1,
+      2
+    ],
+    [
+      5,
+      0,
+      1,
+      2
+    ],
+    [
+      5,
+      2,
+      3,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      3
+    ],
+    [
+      8,
+      2,
+      3,
+      0
+    ],
+    [
+      9,
+      0,
+      2,
+      1
+    ],
+    [
+      9,
+      2,
+      0,
+      3
+    ]
+  ]
+}

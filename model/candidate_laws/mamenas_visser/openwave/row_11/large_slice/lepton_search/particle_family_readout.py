@@ -22,25 +22,28 @@ def two_readers(probability):
 def compare(pair, source_frame, reference):
     minus = np.clip((1 - (reference @ source_frame) ** 2) / 2, 0, 1)
     joint = np.zeros((3, 3, 3))  # source count, receiver count, input orbital
-    tag_with_peer = np.zeros((3, 3))
-    remote = np.zeros(3)
+    tag_with_peer = np.zeros((3, 3, 3))  # peer analyzer axis, source terminal tag, launch tag
+    remote = np.zeros((3, 3))
     for n in range(9):
         weight = comb(8, n) * minus**n * (1 - minus) ** (8 - n)
         turn = roles.sim.rotation(*pair, n)[3:, 3:].real
         tag = (turn @ source_frame) ** 2
         source_click = np.clip(1 - tag[0], 0, 1)
-        peer_click = np.clip(1 - (turn @ reference)[0] ** 2, 0, 1)
-        joint += np.einsum("ai,b,i->abi", two_readers(source_click), two_readers(peer_click), weight)
-        tag_with_peer += tag * (weight * peer_click)
-        remote += weight * peer_click
+        peer_click = np.clip(1 - (turn @ reference) ** 2, 0, 1)
+        joint += np.einsum("ai,b,i->abi", two_readers(source_click), two_readers(peer_click[0]), weight)
+        tag_with_peer += np.einsum("ji,i,a->aji", tag, weight, peer_click)
+        remote += np.outer(peer_click, weight)
     np.testing.assert_allclose(joint.sum(axis=(0, 1)), np.ones(3), atol=2e-13)
-    margin, ranked = roles.direction(tag_with_peer)
-    order = (
-        "".join("XYZ"[i] for i in ranked)
-        if margin > 1e-10 and min(np.diff(np.sort(remote))) > 1e-10
-        else None
-    )
-    return joint, order
+    orders = []
+    for table, rates in zip(tag_with_peer, remote, strict=True):
+        margin, ranked = roles.direction(table)
+        order = (
+            "".join("XYZ"[i] for i in ranked)
+            if margin > 1e-10 and min(np.diff(np.sort(rates))) > 1e-10
+            else None
+        )
+        orders.append(order)
+    return joint, orders
 
 
 def decoded(likelihood):
@@ -80,6 +83,7 @@ def run(topology_path, sweep_clicks):
     clicks = np.frombuffer(payload, dtype="<u2").reshape(len(core), 2)
     labels_out = ("X", "Y", "Z", "tie")
     role_counts = Counter()
+    terminal_by_peer_axis = [Counter() for _ in range(3)]
     held_calls = Counter()
     expected_calls = np.zeros((3, 4))
     target = {}
@@ -90,9 +94,12 @@ def run(topology_path, sweep_clicks):
         p, q = d["marked_port"], gate["receiver_port"]
         assert words[ia] == 1 << p and (int(words[ib]) >> q) & 1
         pair = (p, q) if a < b else (q, p)
-        probabilities, role = compare(pair, frames[ia, p], frames[ib, q, :, 0])
+        probabilities, orders = compare(pair, frames[ia, p], frames[ib, q, :, 0])
+        role = orders[0]
         if role:
             role_counts[role] += 1
+            for counts, order in zip(terminal_by_peer_axis, orders, strict=True):
+                counts[order[0] if order else "unresolved"] += 1
         for likelihood in probabilities.reshape(9, 3):
             expected_calls[:, labels_out.index(decoded(likelihood))] += likelihood
         i = int(((clicks[rows[ia]] >> p) & 1).sum())
@@ -107,6 +114,7 @@ def run(topology_path, sweep_clicks):
                 "likelihood_given_X_Y_Z": likelihood.tolist(),
                 "decoded_launch": decoded(likelihood),
                 "terminal_middle_upper_tag_order": role,
+                "orders_for_peer_analyzers_X_Y_Z": orders,
             }
     n = len(selected)
     assert (
@@ -126,6 +134,7 @@ def run(topology_path, sweep_clicks):
         "strict_terminal_middle_upper_orders": {
             "".join(k): role_counts["".join(k)] for k in permutations("XYZ")
         },
+        "terminal_role_on_same_X_selected_gates_for_peer_analyzers_X_Y_Z": terminal_by_peer_axis,
         "enrolled_singleton": target,
     }
 

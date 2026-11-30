@@ -1,0 +1,30 @@
+{
+  "row": "OW-15",
+  "title": "Baryons: exact masses",
+  "criterion": "938.3 / 939.6 MeV from the field",
+  "regime": "static",
+  "official_base": "6112a1137702854cfc87213d30f25e3d95df664d",
+  "official_candidate": "Interval Echo M10.4",
+  "published_cell": "not yet tested",
+  "candidate": "Mamenas–Visser",
+  "candidate_source": "5a012463eaf8404116e509783dc16146beb2fc9f",
+  "evidence_source": "5a012463eaf8404116e509783dc16146beb2fc9f",
+  "local_research_grade": "open",
+  "preparation": "registration-only draft",
+  "readiness": "HOLD",
+  "filed": false,
+  "criteria_conclusion": "The two tested energy rules miss the neutron when anchored on the proton. An absolute field-derived mass for either identified nucleon remains open.",
+  "next_test": "Independently identify both nucleons. Measure field formation energies relative to a common vacuum with a clock or energy calibration fixed independently of either target mass. Test 938.3 and 939.6 MeV as held targets with propagated uncertainty. A per-word offset undetected by the reference would invalidate the absolute inference.",
+  "outgoing_patch": "upstream.patch",
+  "cover": "PR_DRAFT.md",
+  "evidence_manifest": "EVIDENCE.sha256",
+  "verified_replay": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model.experiments.mamenas_visser_family_measurements.nucleons.mass --check",
+    "exit_code": 0,
+    "observation": "All nucleon calibration and breakup detector banks match."
+  },
+  "outgoing_sha256": {
+    "PR_DRAFT.md": "6d72a494b7ab8480cee69868ae5cb02ed600551d92fa90f2da3a1f123847a1ba",
+    "upstream.patch": "570f5bbd67fc779548d36709e53a7ba4620decef6c07d332ef4fec136bf912ab"
+  }
+}

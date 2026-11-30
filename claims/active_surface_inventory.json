@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 3931,
+  "surface_count": 3940,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -10586,6 +10586,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/pair_removal_spectroscopy/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_02/parallel_native_band/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12026,7 +12031,17 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/PARTICLE_FAMILY_ASSIGNMENTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/PARTICLE_SEARCH.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/ACTIVE_PROPAGATION.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12036,7 +12051,22 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/PHOTON_TRANSVERSE_SIGNS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/WEAK_AND_SCALAR_IDENTITY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/NEUTRAL_SOURCE_MATCH.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12071,7 +12101,17 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/SINGLETON_IDENTITY_TEST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/SINGLETON_ROLES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/SINGLETON_X_RECOIL.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12752,6 +12792,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_22/interacting_link/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/lean_10m_evidence/COLOUR_IDENTITY.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
