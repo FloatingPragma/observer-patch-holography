@@ -32,6 +32,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Neutrino flavours | Across 2,000 target-independent central gateway dates, 1,498 first partners were marked. Every ordinary charge exchange has probability zero. A two-contact retained control distinguishes the original donor orbital from a matched blank. [First charged partners](lean_lepton_evidence/NEUTRAL_CURRENT.md) |
 | Weak and scalar bosons | A retained receiver reads opposite polarities for the two weak preparations. In a separate replay at matched bookings, seven of eight held donor interventions change the neighbouring pair’s scalar comparison bits. Suppressing the receiving turn removes the response. The damped-line fit loses predictive accuracy on the unperturbed receiver clock. [Signed receiver and scalar coupling](boson_search/vertex_or_transient/README.md) |
 
+### Two-hop work, boundary current and matched clocks
+
+| Candidate | New observer comparison |
+| --- | --- |
+| Photon | Two distant observers re-read source-dependent signs on 640 paired appointments. Every accumulated rung came from the receiver’s local supply. The prepared retained relay balances a one-rung source loss with an unaided gain at the remote pickup on one quarter of starts. [Two-hop work ledger](boson_search/two_hop_work/README.md) |
+| Electron | An oriented counting field reads zero charge flux at every ordinary X gateway setting. Replacing X by Y changes 677 held shared bits on the preloaded peer. In the retained control the same-event X-tagged flux is one unit on half the starts in either direction. [Boundary meter and controls](lepton_search/boundary_flux/README.md) |
+| Neutral leptons | A real source change modifies the receiving intensity on an active link, while ordinary delivery gives identical laws for conjugate circular offers and zero sector current. On prepared retained copies a charged exchange and the original donor phase are jointly resolved on one quarter of all starts. [Signed phase and current](lean_lepton_evidence/NEUTRAL_PHASE_CURRENT.md) |
+| Scalar bosons | Two independent simulated count banks resolve scalar changes at 20 of 77 held appointments with equal elapsed receiver-clock records. Suppressing the receiving turn removes the dependence. The selected damped line fails the held test. The finite trace theorem identifies the rotational scalar on this construction. [Matched-clock scalar](boson_search/equal_clock_scalar/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

@@ -47,7 +47,7 @@ def baseline_words(records, owners):
     return {t: (np.asarray(bank[t]), np.asarray(clicks[t])) for t in dates}
 
 
-def run(impulses=IMPULSES):
+def run(impulses=IMPULSES, *, record_booking=None):
     topology = json.loads(CENSUS.read_bytes())
     owners = topology["enrolled_owners"]
     links = topology["enrolled_links"]
@@ -85,7 +85,17 @@ def run(impulses=IMPULSES):
     rays[:, :, 0] = 1
     baseline_clock = np.zeros(len(rows))
 
-    def step(ray, t, interrupt, local_u, edge_u, terminal_u):
+    def step(
+        ray,
+        t,
+        interrupt,
+        local_u,
+        edge_u,
+        terminal_u,
+        *,
+        block_receiver=False,
+        source_turn=None,
+    ):
         internal_masks = np.empty((len(rows), 30), dtype=np.uint8)
         ticks = np.zeros(len(rows))
         for j in range(30) if t % 2 == 0 else reversed(range(30)):
@@ -103,8 +113,13 @@ def run(impulses=IMPULSES):
                 ray[:, port] = (inside[j, counts, tags[:, port]] @ prev[:, :, None])[
                     :, :, 0
                 ]
-                if interrupt and j == parked and port == donor_port:
-                    ray[donor, port] = prev[donor]
+                if j == parked and port == donor_port:
+                    if source_turn is not None:
+                        source_turn.append(
+                            (prev[donor], ray[donor, port].copy(), int(counts[donor]))
+                        )
+                    if interrupt:
+                        ray[donor, port] = prev[donor]
         signs = []
         chances = []
         for i, (a, b, ls, rs, p, q, active) in enumerate(links):
@@ -116,6 +131,8 @@ def run(impulses=IMPULSES):
             if active:
                 count = int(bits.sum())
                 for owner, port in ((a, p), (b, q)):
+                    if block_receiver and i == live and owner == peer:
+                        continue
                     ray[owner, port] = (
                         gateways[i, count, tags[owner, port]] @ ray[owner, port]
                     )
@@ -137,11 +154,15 @@ def run(impulses=IMPULSES):
         terminal_u = draw(t, sim.READER, 0, addresses, 24).reshape(len(rows), 2, 12)
         if t in impulses:
             perturb = rays.copy()
+            if record_booking is not None:
+                disconnected = rays.copy()
+                disconnected_perturb = rays.copy()
             first = t
             origin = baseline_clock.copy()
             traces = []
+        source_turn = [] if record_booking is not None and t in impulses else None
         masks, signs, chances, intensity, clicks, ticks = step(
-            rays, t, False, local_u, edge_u, terminal_u
+            rays, t, False, local_u, edge_u, terminal_u, source_turn=source_turn
         )
         baseline_clock += ticks
         if t + 1 in archive:
@@ -158,6 +179,41 @@ def run(impulses=IMPULSES):
             np.testing.assert_array_equal(alt_clicks[remote], clicks[remote])
             other = [i for i in range(len(links)) if i not in tracked]
             np.testing.assert_array_equal(alt_p[other], chances[other])
+            if record_booking is not None:
+                _, cut, cut_chances, *_ = step(
+                    disconnected,
+                    t,
+                    False,
+                    local_u,
+                    edge_u,
+                    terminal_u,
+                    block_receiver=True,
+                )
+                _, cut_parked, cut_parked_chances, *_ = step(
+                    disconnected_perturb,
+                    t,
+                    t == first,
+                    local_u,
+                    edge_u,
+                    terminal_u,
+                    block_receiver=True,
+                )
+                record_booking(
+                    start=first + 1,
+                    lag=t - first,
+                    source_turn=source_turn,
+                    native=signs,
+                    parked=changed,
+                    disconnected=cut,
+                    disconnected_parked=cut_parked,
+                    probabilities=chances,
+                    parked_probabilities=alt_p,
+                    disconnected_probabilities=cut_chances,
+                    disconnected_parked_probabilities=cut_parked_chances,
+                    clocks=baseline_clock - origin,
+                    native_material=rays,
+                    parked_material=perturb,
+                )
             delta = alt_p[tracked] - chances[tracked]
             traces.append(
                 {
