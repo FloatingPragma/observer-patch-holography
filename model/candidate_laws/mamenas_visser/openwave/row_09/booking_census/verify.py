@@ -1,5 +1,6 @@
 """Read the retained banks with independent spin-one and two-level formulas."""
 import gzip
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -7,9 +8,24 @@ from pathlib import Path
 import numpy as np
 
 
+RECEIPT = Path(__file__).with_name("records.json.gz")
+PAYLOAD_SHA256 = "25c696540e50dbb65117fa35a77a5063deddc98d890261096fcb0ebb22a611ff"
+
+
 def require(ok, message):
     if not ok:
         raise ValueError(message)
+
+
+def authenticate(payload):
+    require(hashlib.sha256(payload).hexdigest() == PAYLOAD_SHA256,
+            "Published station receipt differs from the archived acquisition")
+
+
+def read_receipt(path=RECEIPT):
+    raw = gzip.decompress(path.read_bytes())
+    authenticate(raw)
+    return json.loads(raw)
 
 
 def close(got, expected):
@@ -42,11 +58,13 @@ def gap(x):
     return math.pi * (1 + math.sqrt(5)) * math.sqrt(x*(4+x)) / 40
 
 
-def source_panels(panels):
+def source_panels(panels, seed):
     require([p["negatives"] for p in panels] == list(range(9)), "Incomplete booking census")
     n = 2**20
     bookings = counts([p["original_starts"] for p in panels], (9,), n)
     weights = np.array([math.comb(8, k)/256 for k in range(9)])
+    require(np.array_equal(bookings, np.random.default_rng(seed).multinomial(n, weights)),
+            "Booking counts do not belong to the declared station seed")
     require(np.max(abs(bookings/n - weights)) <= radius(n)/2, "Unexpected witness counts")
     require(panels[0] == {"negatives": 0, "original_starts": int(bookings[0]),
                           "degenerate_refusals": int(bookings[0])}, "Zero gap counted as a decay")
@@ -141,6 +159,11 @@ def spatial(bank, q):
         require(n == audit_stages(arm["terminal_stops"], 2**40, stages), "Wrong pilot population")
         close(arm["native_plate_phase"], delta)
         require(n > 0, "No spatial admissions")
+        # A coincident phase can survive a loss of visibility. Check each
+        # quadrature's native SWAP-minus frequency on the enrolled stock.
+        expected_minus = (1 - math.cos(q + delta)) / len(a)
+        require(abs(c[1]/n - expected_minus) <= radius(n)/2,
+                "Fringe counts reject the enrolled spatial coherence")
         z.append(1-32*c[1]/n)
         errors.append(16*radius(n))
     bounds = phase_bounds(z, math.hypot(*errors))
@@ -154,6 +177,8 @@ def current(bank, g, q, lag):
     draws = counts(bank["launch_terminal_rail_counts"], (2, 2), n)
     require(n > 0, "Empty current bank")
     account(bank, n, 2**63)
+    require(all(type(s["launch_rail"]) is int and s["launch_rail"] in (0, 1)
+                for s in bank["terminal_stops"]), "Unknown refusal cohort")
     for arm in range(2):
         stops = [s for s in bank["terminal_stops"] if s["launch_rail"] == arm]
         stages = prep_stages() + [({"kind": "launch_polarizer_refusal", "A_index": j},
@@ -222,8 +247,8 @@ def verify(data):
             close(data["resolution"][field], value)
         else:
             require(data["resolution"][field] == value, "Wrong bank-size boundary")
-    for lab in data["labs"].values():
-        source_panels(lab["source"])
+    for seed, lab in data["labs"].items():
+        source_panels(lab["source"], int(seed))
         ref, timer = flight(lab["fixed_reference"], gap(2))
         require(set(lab["flights_by_capped_k"]) == {"1","2","3","4"}, "Missing heavy or light flight")
         for key, panel in lab["flights_by_capped_k"].items():
@@ -248,5 +273,5 @@ def verify(data):
 
 
 if __name__ == "__main__":
-    verify(json.loads(gzip.decompress(Path(__file__).with_name("records.json.gz").read_bytes())))
+    verify(read_receipt())
     print("Verified the booking census, both stations and the measured inertia intervals")

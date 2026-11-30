@@ -70,7 +70,34 @@ def test_corrupted_sources(records, corruption):
         draws[1][2] -= 1
         draws[0][0] += 1
     with pytest.raises(ValueError):
-        verify.source_panels(panels)
+        verify.source_panels(panels, 390091)
+
+
+def test_duplicated_station_and_substituted_receipt(records, tmp_path):
+    with pytest.raises(ValueError, match="station seed"):
+        verify.source_panels(records["labs"]["390091"]["source"], 390097)
+    copy_path = tmp_path / "copy.json.gz"
+    changed = {**records, "labs": dict.fromkeys(records["labs"], records["labs"]["390091"])}
+    copy_path.write_bytes(gzip.compress(json.dumps(changed).encode()))
+    with pytest.raises(ValueError, match="archived acquisition"):
+        verify.read_receipt(copy_path)
+
+
+def test_correct_phase_with_half_visibility(records):
+    pilot = copy.deepcopy(records["labs"]["390091"]["fixed_reference"]["windings"]["1"]["spatial"])
+    values, errors = [], []
+    for arm in pilot["banks"].values():
+        n = sum(arm["draws"])
+        original = 1 - 32 * arm["draws"][1] / n
+        minus = round(n * (1 - original / 2) / 32)
+        arm["draws"] = [n - minus, minus]
+        values.append(1 - 32 * minus / n)
+        errors.append(16 * verify.radius(n))
+    pilot["q_interval_99"] = verify.phase_bounds(values, math.hypot(*errors))
+    q = math.tau / 32
+    assert pilot["q_interval_99"][0] < q < pilot["q_interval_99"][1]
+    with pytest.raises(ValueError, match="spatial coherence"):
+        verify.spatial(pilot, q)
 
 
 @pytest.mark.parametrize("corruption", ["one_flip", "mislabel_loss", "missing_rail"])

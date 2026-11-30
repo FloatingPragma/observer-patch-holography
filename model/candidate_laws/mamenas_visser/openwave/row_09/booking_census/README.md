@@ -37,7 +37,7 @@ The eight-sign protocol exhausts its settings without selecting on lightness. It
 
 ## Replay
 
-From the repository root, run the stored-bank decoder and regenerate the experiment. The source snapshot is the public center extract checked into the repository. Neither command requires network access.
+The decoder authenticates the stored acquisition, binds each station to its own booking seed and tests the absolute SWAP-minus frequency in each fringe arm. Attenuating both arms can preserve the phase while changing these frequencies. The second command regenerates every station on its declared seed and compares its counts and decoded readings with the published acquisition. Both commands use the checked-in public central extract and run offline.
 
 ```sh
 python -B -O -m model.candidate_laws.mamenas_visser.openwave.row_09.booking_census.verify

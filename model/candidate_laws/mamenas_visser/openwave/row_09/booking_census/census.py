@@ -94,7 +94,7 @@ def menu():
 
 def archive_census(path=CENTER):
     raw = path.read_bytes()
-    if hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest() != CENTER_SHA:
+    if hashlib.sha256(raw).hexdigest() != CENTER_SHA:
         raise ValueError("Central observer extract differs from its archived digest")
     (owner,) = json.loads(raw)["owners"]
     history = owner["history"]

@@ -143,6 +143,8 @@ def canonical(result):
 
 
 def main():
+    from .verify import authenticate, read_receipt, verify
+
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--write", action="store_true")
@@ -150,17 +152,16 @@ def main():
     args = parser.parse_args()
     record = canonical(run())
     if args.write:
+        verify(record)
         payload = json.dumps(record, separators=(",", ":"), allow_nan=False).encode()
+        authenticate(payload)
         RECEIPT.write_bytes(gzip.compress(payload, mtime=0))
     if args.check:
-        saved = json.loads(gzip.decompress(RECEIPT.read_bytes()))
-        from .verify import verify
+        saved = read_receipt(RECEIPT)
         verify(saved)
         verify(record)
-        # The geometry and actual eight-sign acquisition precede all fresh draws.
-        for key in ("menu", "archive", "resolution"):
-            if saved[key] != record[key]:
-                raise ValueError(f"Changed law, archive or resource limit: {key}")
+        if saved != record:
+            raise ValueError("Seeded replay differs from the published station counts or readings")
     print(json.dumps({"resolution": record["resolution"], "archive_by_k": record["archive"]["total_by_k"],
                       "measured": {s: {k: p["ratio_intervals"] for k, p in lab["flights_by_capped_k"].items()}
                                    for s, lab in record["labs"].items()}}, indent=2))
