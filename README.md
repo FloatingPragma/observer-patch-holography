@@ -36,126 +36,79 @@ and built that process is a mathematically guaranteed fixed point of the
 history, and it exists in our subjective future just as our past exists. The
 [basis](docs/BASIS.md) states this closure hypothesis in full.
 
-## The search for the repair law
-
-The open problem of the project is the native repair law: the one local rule
-that every observer follows when it compares its records with a neighbour,
-which says how a disagreement is repaired and what the repair leaves behind in
-memory. Everything else is in place. The finite theorems say how three
-directions of space, the rules of quantum measurement, the forces of the
-Standard Model and Einstein's gravity come about once their premises hold. So
-the law has one job: fulfil those premises, all of them together, on one
-process.
-
-The shared [scorecard template](model/evaluation/SCORECARD.md) gives the criteria for this construction.
-
-- **Fixed:** the carrier, a sphere of echosahedral cells in which each cell is
-  one observer and its twelve ports are its interfaces, and the premises of the
-  finite theorems, listed in the [observables register](docs/registers/OBSERVABLES.json).
-- **Free:** anything a designer can build in the simulating universe may be
-  calibrated so that the observers' records match ours: couplings,
-  preparations, feedback, readouts.
-- **Forbidden:** putting in by hand what the theorems derive or what observers
-  measure, such as particle masses, the number of space dimensions or a
-  spatial lattice.
-- **Together:** where two theorems talk about the same thing, the law supplies
-  one record, one clock and one response for both. The stress that observers
-  read from their clocks is the stress carried by the excitations that move,
-  and the gauge currents act on those same excitations.
-
-Once a law and its calibrations are frozen, held observer records test the predicted field, clocks, OpenWave phenomena and the identity of every Standard Model particle. The inventory requires measured distinctions among species, including their spins, charges and interactions.
-
-### Two laws under review
-
-Two repair laws compete on the same carrier. [Interval Echo](model/candidate_laws/interval_echo/README.md) is the main candidate. It runs the contrast-memory seam repair and gives each patch a finite clock that travels with it through local handoffs. Its close competitor is the [Mamenas-Visser law](model/candidate_laws/mamenas_visser/README.md), discovered by Piotr Mamenas and Maarten Visser. Each port carries a register with two sectors. The sector label is a public yes-or-no record, and a phase inside the sector turns as the seam is serviced. Two defects released on one cell are read at their original ports after any number of native seam operations. The turning phase gives observers a clock they can compare with Interval Echo's count of accepted repairs.
-
-Each law has its own scorecard against the shared criteria and its own research lane for [OpenWave](https://github.com/openwave-labs/openwave), an open platform that runs candidate models side by side and judges them on the same falsifiable criteria. The two lanes keep their evidence apart, and every result names the law, preparation and instrument it was measured on. A scorecard grade is our own assessment of a law. OpenWave's maintainers grade their own table. They run Interval Echo as the pinned OPH model and awarded it partial credit for particle stability.
-
-| Law | Role | Scorecard | OpenWave research |
-| --- | --- | --- | --- |
-| [Interval Echo](model/candidate_laws/interval_echo/README.md) | Main candidate | [Interval Echo scorecard](model/candidate_laws/interval_echo/SCORECARD.md) | [Rows, filings and reviews](model/candidate_laws/interval_echo/openwave/README.md) |
-| [Mamenas-Visser](model/candidate_laws/mamenas_visser/README.md) | Close competitor | [Mamenas-Visser scorecard](model/candidate_laws/mamenas_visser/SCORECARD.md) | [Rows](model/candidate_laws/mamenas_visser/openwave/) |
-
-The [OpenWave submission archive](openwave/README.md) records the exact outgoing packages by row and date.
-
-Two observers can also compare a phase that disappears when either measures the two components of a field by themselves. A third port gives them a shared reference. Their detector counts distinguish the declared weak and hypercharge action from a reversed generator and a doubled hypercharge. A separate material wave gives more distant hits for one launch after a single local observation, and more for the opposite launch after a second observation during flight. [Two readings of a traveling wave](model/candidate_laws/interval_echo/openwave/row_30_collective/committed_heads/during_flight/README.md) · [Three-port electroweak measurement](model/experiments/interval_echo_gauge/scalar_grammar/README.md)
-
-Two simulated observers can send a charge carrying three coherent winding states. Changing how they name and phase their local arms reproduces all 90 measured count banks. A separate probe at the receiving port distinguishes like from unlike charges. Covering the two output ports with one meter gives zero net charge. Two smaller meters resolve its opposite charges. From measurements on one sign, a two-state quantum model predicts 48 fresh detector readings on both signs. A second apparatus using the charge itself as an interferometer recovers the same winding state. Its lowest propagating band approaches 16 in guide energy units, and a full turn of the detected winding gives positive phase. In a separate finite quantized Maxwell model, charged source and receiver circuits distinguish the two windings of a one-quantum packet through local measurements. On the Einstein branch, tidal arm readings distinguish two classical gravitational-wave polarizations that leave all ten Einstein readings unchanged. [Three-state charge readout](model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/cyclic_charge/README.md) · [Charged families in two gauge frames](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md) · [Photon](model/candidate_laws/interval_echo/openwave/photon_identity/README.md) · [Graviton](model/candidate_laws/interval_echo/openwave/graviton_identity/README.md)
-
-**Can observers operate the Standard Model gauge group?** On a prepared five-level system they can. Changing the order of two port operations changed what the receivers saw. The measured frequencies follow the gauge calculation, and an exact proof shows that the twelve available currents generate the connected group in the limit of repeated code checks. The two magnetic fluxes and charge weights are settings of the apparatus. [Detector records and proof](model/experiments/interval_echo_gauge/port_phases/README.md)
-
-**What energy reached the detector?** In a simulated collision, a receiving patch flagged the arrival of one excitation. Comparing it with a separately prepared ground reference resolved three possible energies. Changing the reference shifted all three by the measured amount. All 8.25 million accepted arrivals kept their one-excitation reading. [Clock experiment and reference controls](model/candidate_laws/interval_echo/openwave/row_03_clock/free_end/ROUTING.md)
-
-**Can observers predict heat flow before heating either end?** We connected four small energy registers and watched energy move back and forth at equal temperatures. Those fluctuations predicted how much heat would flow after warming one end. Reversing the temperature difference gave the predicted response. Disconnecting one end kept the fluctuations and stopped the steady flow. [Measurements, error bounds and replay](model/experiments/interval_echo_consensus/refinement_cooling/dimer_band/heat_transport/README.md)
-
-Two observers can tell which phase a source gave a split unit by comparing local records. With no shared reference they guess at chance. Sharing one more split unit raises their accuracy to 75%, and sharing two raises it to 85%. The simulation reaches the accuracy predicted from the number of reference units they have. [Phase experiment and exact bound](model/experiments/interval_echo_consensus/inventory_effects/shared_reference/README.md)
-
-**Can one quantum field tell us how another one gravitates?** In a simulation with Einstein gravity built in, we calibrated on one field and predicted what radar and a boundary-area meter would read for a second. With two coupled fields, changing their shared quantum state changed both readings, even though each field looked the same on its own. [Experiment, controls and replay](code/matched_einstein_limit/quantum_scalar_radar/README.md)
-
-**Does the repair network produce that gravity?** A flying probe can tell when two nearby seams share a memory. An ordinary matter source and a seam memory can store the same extra energy and give very different probe readings. We can measure the scattering. The next gravity test is to measure directional stress and curvature independently for those same sources. [Native source and probe experiment](model/experiments/interval_echo_einstein_station/shared_geometry_probe/README.md)
-
-Every candidate law runs on the same fixed carrier and has a scorecard in its own
-folder. To compare the laws against the shared criteria, run
-
-```sh
-python -m model evaluate
-```
-
-Besides Interval Echo and Mamenas-Visser, the contrast-memory reference, the scalar channel and the experimental variants have their own cards. The candidate index gives the requirements for registering a law. [Candidate scorecards](model/candidate_laws/CANDIDATE.md) · [Shared template](model/evaluation/SCORECARD.md)
-
 ## Research focus
 
-Our current focus is the [executable model](model/README.md) and its repair
-law. The hardware is the fixed sphere of echosahedral cells. The open question
-is which local repair law, run on that hardware, gives observers whose shared
-records reproduce the observed Universe. Two laws are under review: Interval Echo, the main candidate, and its close competitor Mamenas-Visser. The theory around the model is in place: the closure
-principle, the theorem library and the finite constructions below.
+The hardware of the model is fixed: a sphere of echosahedral cells, where each
+cell is one observer and its twelve ports are its interfaces. The open piece is
+the repair law, the one local rule an observer follows when its records
+disagree with a neighbour's. Our research is a series of experiments that put
+candidate repair laws to the test. Each one prepares something on the sphere,
+lets the law run, and asks what the simulated observers read from their own
+detectors and whether they agree.
 
-Progress is tracked in two places. The [candidate scorecards](model/candidate_laws/CANDIDATE.md)
-give the assessment of each law against the shared requirements. The
+Two laws compete on the same carrier. [Interval Echo](model/candidate_laws/interval_echo/README.md)
+is the main candidate, and the [Mamenas-Visser law](model/candidate_laws/mamenas_visser/README.md),
+found by Piotr Mamenas and Maarten Visser, is its close competitor. Each law
+has a [scorecard](model/candidate_laws/CANDIDATE.md) against the
+[shared criteria](model/evaluation/SCORECARD.md), the
 [research status page](https://status.floatingpragma.ai/) lists every
-observable OPH must reproduce and every premise of its finite theorems the
-model has to confirm, and links each one to its Lean proofs, model evidence
-and papers.
+observable OPH has to reproduce, and the laws also compete on
+[OpenWave](https://github.com/openwave-labs/openwave), an open platform that
+runs candidate models side by side.
 
-**What the observers inside experience.** The state of the simulation does
-not contain the physical Universe. Its ports, seams and cells are the hardware
-of a computation, and they are no space. Space, time, fields and particles are
-how the observers inside describe the records they agree on. The native cell has a rank-three slow response. On Interval Echo’s programmed scalar instrument, observers recovered three binary spatial directions from eight anonymously labeled stations. The chart predicted 24 held clock-stopped detector distributions with a largest absolute discrepancy of 0.001022. Refining that routing program gives a flat 3+1D free-wave limit on bounded times and momentum bands. On the freely evolving federation, a shared three-dimensional metric and an interacting four-dimensional conformal field theory are open. [Scalar chart and continuum theorem](model/experiments/seam_program/CLOCKED_FIELD.md) · [Geometry evidence](model/evaluation/EVIDENCE.md#patch-05) · [Gravity requirements](model/evaluation/EVIDENCE.md#g1)
+## What the observers find
 
-A change in the alternating orientation of loaded port pairs travels between cells when the connecting memories stay coherent. Observers measured its wavelength using one set of detector readings and predicted another. On three reserved boards, every measured spatial profile passed while the wavelengths used to launch the waves failed. Two local coupling measurements predicted 22 frequencies within 0.000575 in dimer-clock units. [Experiment and independent spatial test](model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md)
+The observers in the model live inside a computation. Its ports, seams and
+cells are hardware, and they are no space. Space, time, fields and particles
+are how the observers describe the records they agree on, and that
+description turns out to look a lot like our world.
 
-A history can be a common terminal record of local repairs. If a nonnegative disagreement measure decreases by a fixed amount at every accepted repair, its initial value bounds the number of accepted repairs. A polynomial running-time bound also requires bounds on that initial value and the cost of finding and serving the repairs. Uniqueness requires overlapping repairs to reach a common endpoint on the public records. Interval Echo tests that condition on a two-seam fork. A polynomial bound for its unique federation-wide history is open. [Reference specification](model/candidate_laws/contrast_memory_spherical_v1/SPEC.md) · [Interval Echo repair-order test](model/candidate_laws/interval_echo/CONSENSUS.md)
+- **A 3+1D continuum.** Observers reconstruct three directions of space from
+  the clocks and detectors of stations they cannot tell apart by name.
+  Refining how their signals are routed gives a flat continuum of three space
+  dimensions and one time in which free waves travel, and the theorem library
+  shows that the observers' readouts have a relativistic 3+1D description.
+  [Chart and continuum theorem](model/experiments/seam_program/CLOCKED_FIELD.md)
+- **Particles that hold together.** A pair of loads written on one seam stays a
+  pair, with a probability that a theorem bounds on spheres of any size, and
+  it travels from seam to seam. The same law without the agreement energy
+  loses it. OpenWave's maintainers gave the main candidate partial credit for
+  particle stability.
+- **A photon candidate.** A charge parked on one cell changes what a probe
+  several cells away records, and the opposite charge reverses the response.
+  Cut the field in between and the effect is gone. The probes find a single
+  oscillating component at the lowest frequency, and energy released at the
+  source reaches distant receivers that stay silent without it.
+  [Photon search](model/candidate_laws/interval_echo/openwave/photon_identity/README.md)
+- **Electrons and their heavier cousins.** Send one unit of charge with its
+  spin around an interacting ring, and two receivers on the far side read both
+  the sign of the charge and the spin, entangled with a reference the sender
+  kept. In the field construction for the charged leptons, observers whose
+  frames are calibrated differently agree that one preparation holds three
+  distinct charged lines, one per family.
+  [Electron on a ring](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md)
+  · [Three charged families](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md)
+- **Waves you can predict.** A change in the orientation of loaded port pairs
+  travels from cell to cell. Two local coupling measurements predict its
+  frequencies, and on three reserved boards every measured spatial profile
+  passed its test.
+  [Experiment](model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md)
+- **Operating the Standard Model's forces.** On a prepared five-level system,
+  changing the order of two port operations changes what the receivers see,
+  and the measured frequencies follow the gauge calculation.
+  [Detector records and proof](model/experiments/interval_echo_gauge/port_phases/README.md)
+- **Heat from fluctuations.** Energy jiggling between four small registers at
+  equal temperature predicts how much heat flows once one end is warmed.
+  Reversing the temperature difference gives the predicted response.
+  [Measurements](model/experiments/interval_echo_consensus/refinement_cooling/dimer_band/heat_transport/README.md)
+- **Gravity.** With Einstein gravity built into a simulation, observers
+  calibrate on one quantum field and predict what radar and an area meter read
+  for a second. Tidal arms tell the two polarizations of a gravitational wave
+  apart. [Radar experiment](code/matched_einstein_limit/quantum_scalar_radar/README.md)
+  · [Graviton search](model/candidate_laws/interval_echo/openwave/graviton_identity/README.md)
 
-**What can observers recognize of the electron?** On an eight-site interacting ring, a sender adds or removes one material unit and keeps a spin reference. After free flight, two neighboring receivers halfway around the ring read the signed unit and recover spin entangled with that reference in the same trial. Their Bell overlap is 0.735, compared with 0.180 with the source parked. Identifying an electron or positron requires electric charge, calibrated rest mass and the lightest charged-lepton assignment on this branch. [Local records and controls](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md) · [Formation energy and recoil](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/README.md)
-
-**What distinguishes the matter and gravity measurements?** On the registered material a local colour filter accepts both endpoints of a travelling orbital qubit. One quarter of the first arrival is a colour triplet. The independent gravity experiment compares an ordinary source and an equal-energy seam control. A curvature assignment requires a separate distance or area reading. [Colour and transport](model/experiments/interval_echo_gauge/singlet_flight/README.md) · [Universal coupling](model/evaluation/EVIDENCE.md#g6) · [Replay the experiments](REPRODUCE.md#replaying-the-matter-and-gravity-experiments)
-
-The contrast-memory reference and the scalar channel supplied the following observer records. Interval Echo uses the same contrast-memory interaction and a clock filter calibrated to a guided reunion comparison.
-
-- **Particles that hold together.** A pair of loads written on one seam is
-  read as a pair at any chosen first reading of a fresh run, with a probability that a theorem
-  bounds on carriers of any size, and it moves from seam to seam. The same
-  law without the agreement energy loses the pair.
-- **A clock inside an object.** An object held on four seams swings at one
-  fixed pitch after a pulse. An observer reads that pitch from its own
-  counts, in units of its own reference, and reads the same number a second
-  way from the two levels of the object.
-- **A record that persists on empty ports.** A note left in the memory of
-  a seam with nothing around it is never erased by the law. It holds no
-  material load, its observers read its level, and matter that reaches it sticks to
-  it. Its physical electric neutrality is a separate open question.
-- **Looking changes what comes later.** Asking "is a pair there?" and asking
-  "where is it?" give the same first answer and different later records.
-- **Twelve force currents.** A selected port service gives twelve generators of Standard Model Lie-algebra type. Plain accessible controls give seventeen visible directions. Global gauge symmetry and matter representations require further evidence.
-
-These outputs plug into the theorem library wherever an output has the form
-of a premise: the cell is the carrier of the three-direction theorem, the
-readings are projective instruments of the measurement theorems, and the
-observers compare clocks through shared records. The
-[evidence ledger](model/evaluation/EVIDENCE.md#full-premise-register) records which premises each
-candidate fulfils, and the [research status page](https://status.floatingpragma.ai/)
-shows what the program reproduces.
+The [evidence ledger](model/evaluation/EVIDENCE.md#full-premise-register)
+records which premises of the finite theorems each candidate fulfils.
 
 ## What comes out
 

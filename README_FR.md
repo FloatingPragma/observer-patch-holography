@@ -54,57 +54,87 @@ effectives que les observateurs conviennent d’employer. L’état du programme
 son paramètre de temps calculent ces lectures. Ils ne forment aucun second
 univers à côté d’elles.**
 
-## La recherche de la loi de réparation
+## Axe de recherche
 
-Le problème ouvert du projet est la loi de réparation native : la règle locale
-unique que suit chaque observateur lorsqu’il compare ses registres à ceux d’un
-voisin, qui dit comment un désaccord est réparé et ce que la réparation laisse
-en mémoire. Tout le reste est en place. Les théorèmes finis disent comment trois
-directions d’espace, les règles de la mesure quantique, les forces du Modèle
-standard et la gravitation d’Einstein apparaissent dès que leurs prémisses sont
-remplies. La loi n’a donc qu’une tâche : remplir ces prémisses, toutes ensemble,
-sur un seul processus.
+Le matériel du modèle est fixe : une sphère de cellules échosaédriques, où
+chaque cellule est un observateur et ses douze ports sont ses interfaces. La
+pièce ouverte est la loi de réparation, la règle locale qu’un observateur
+suit quand ses registres divergent de ceux d’un voisin. Notre recherche est
+une série d’expériences qui mettent les lois de réparation candidates à
+l’épreuve. Chacune prépare quelque chose sur la sphère, laisse la loi
+tourner, puis regarde ce que les observateurs simulés lisent sur leurs propres
+détecteurs et s’ils sont d’accord.
 
-La [grille d’évaluation commune](model/evaluation/SCORECARD.md) précise les critères (en anglais).
+Deux lois s’affrontent sur le même support. [Interval Echo](model/candidate_laws/interval_echo/README.md)
+est le candidat principal, et la [loi de Mamenas-Visser](model/candidate_laws/mamenas_visser/README.md),
+trouvée par Piotr Mamenas et Maarten Visser, est sa concurrente proche. Chaque
+loi a son [tableau d’évaluation](model/candidate_laws/CANDIDATE.md) face aux
+[critères communs](model/evaluation/SCORECARD.md), la
+[page d’état de la recherche](https://status.floatingpragma.ai/) liste chaque
+observable que l’OPH doit reproduire, et les lois s’affrontent aussi sur
+[OpenWave](https://github.com/openwave-labs/openwave), une plateforme ouverte
+qui fait tourner des modèles candidats côte à côte.
 
-- **Fixé :** le support, une sphère de cellules échosaédriques dans laquelle
-  chaque cellule est un observateur et ses douze ports sont ses interfaces, et
-  les prémisses des théorèmes finis, listées dans le
-  [registre des observables](docs/registers/OBSERVABLES.json).
-- **Libre :** tout ce qu’un concepteur peut construire dans l’univers qui
-  simule peut être calibré pour que les registres des observateurs
-  correspondent aux nôtres : couplages, préparations, rétroactions, lectures.
-- **Interdit :** introduire à la main ce que les théorèmes dérivent ou ce que
-  les observateurs mesurent, comme les masses des particules, le nombre de
-  dimensions d’espace ou un réseau spatial.
-- **Ensemble :** là où deux théorèmes parlent de la même chose, la loi fournit
-  un seul registre, une seule horloge et une seule réponse pour les deux. La
-  contrainte que les observateurs lisent sur leurs horloges est celle que
-  portent les excitations qui se déplacent, et les courants de jauge agissent
-  sur ces mêmes excitations.
+## Ce que trouvent les observateurs
 
-Une fois qu’une loi satisfait les exigences, elle est figée, et les registres
-de ses observateurs disent quelles particules existent, avec quels spins,
-quelles charges et quels rapports de masse. C’est la prédiction de la
-recherche : une loi trouvée à partir des seules prémisses, dont les observateurs
-découvrent ensuite nos particules.
+Les observateurs du modèle vivent à l’intérieur d’un calcul. Ses ports,
+coutures et cellules sont du matériel, et ils ne sont pas de l’espace.
+L’espace, le temps, les champs et les particules sont la façon dont les
+observateurs décrivent les registres sur lesquels ils s’accordent, et cette
+description ressemble beaucoup à notre monde.
 
-**Un champ quantique peut-il nous dire comment un autre gravite ?** Dans une simulation où la gravité d’Einstein est prescrite, nous avons étalonné les instruments sur un champ et prédit les mesures radar et d’aire pour un second. Modifier la corrélation entre deux champs couplés change ces deux mesures, alors que chaque champ pris isolément donne les mêmes résultats. [Expérience, témoins et commandes](code/matched_einstein_limit/quantum_scalar_radar/README.md)
+- **Un continuum 3+1D.** Les observateurs reconstruisent trois directions de
+  l’espace à partir des horloges et des détecteurs de stations qu’ils ne
+  peuvent pas distinguer par leur nom. En affinant l’acheminement de leurs
+  signaux, on obtient un continuum plat de trois dimensions d’espace et une de
+  temps où des ondes libres se propagent, et la bibliothèque de théorèmes
+  montre que les lectures des observateurs admettent une description
+  relativiste en 3+1D.
+  [Carte et théorème du continuum](model/experiments/seam_program/CLOCKED_FIELD.md)
+- **Des particules qui tiennent.** Une paire de charges écrite sur une couture
+  reste une paire, avec une probabilité qu’un théorème borne sur des sphères de
+  toute taille, et elle voyage de couture en couture. La même loi sans
+  l’énergie d’accord la perd. Les responsables d’OpenWave ont accordé au
+  candidat principal un crédit partiel pour la stabilité des particules.
+- **Un candidat pour le photon.** Une charge garée sur une cellule change ce
+  qu’enregistre une sonde à plusieurs cellules de distance, et la charge
+  opposée inverse la réponse. Si l’on coupe le champ entre les deux, l’effet
+  disparaît. Les sondes trouvent une seule composante oscillante à la plus
+  basse fréquence, et l’énergie libérée à la source atteint des récepteurs
+  lointains qui restent muets sans elle.
+  [Recherche du photon](model/candidate_laws/interval_echo/openwave/photon_identity/README.md)
+- **L’électron et ses cousins plus lourds.** Envoyez une unité de charge avec
+  son spin autour d’un anneau en interaction : deux récepteurs de l’autre côté
+  lisent le signe de la charge et le spin, intriqué avec une référence que
+  l’émetteur a gardée. Dans la construction de champ des leptons chargés, des
+  observateurs dont les repères sont calibrés différemment s’accordent sur le
+  fait qu’une même préparation contient trois lignes chargées distinctes, une
+  par famille.
+  [Électron sur un anneau](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md)
+  · [Trois familles chargées](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md)
+- **Des ondes prévisibles.** Un changement d’orientation des paires de ports
+  chargées voyage de cellule en cellule. Deux mesures locales de couplage
+  prédisent ses fréquences, et sur trois plateaux réservés chaque profil
+  spatial mesuré a passé son test.
+  [Expérience](model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md)
+- **Manipuler les forces du Modèle standard.** Sur un système préparé à cinq
+  niveaux, changer l’ordre de deux opérations de port change ce que voient les
+  récepteurs, et les fréquences mesurées suivent le calcul de jauge.
+  [Registres de détecteur et preuve](model/experiments/interval_echo_gauge/port_phases/README.md)
+- **La chaleur à partir des fluctuations.** L’énergie qui va et vient entre
+  quatre petits registres à température égale prédit combien de chaleur
+  circule une fois qu’une extrémité est réchauffée. Inverser la différence de
+  température donne la réponse prédite.
+  [Mesures](model/experiments/interval_echo_consensus/refinement_cooling/dimer_band/heat_transport/README.md)
+- **La gravité.** Dans une simulation où la gravité d’Einstein est intégrée,
+  les observateurs se calibrent sur un champ quantique et prédisent ce que
+  lisent un radar et un mesureur d’aire pour un second. Des bras de marée
+  distinguent les deux polarisations d’une onde gravitationnelle.
+  [Expérience radar](code/matched_einstein_limit/quantum_scalar_radar/README.md)
+  · [Recherche du graviton](model/candidate_laws/interval_echo/openwave/graviton_identity/README.md)
 
-**Le réseau de réparation produit-il cette gravité ?** Une sonde en vol détecte la mémoire partagée par deux coutures voisines. Une source matérielle ordinaire et une mémoire de couture peuvent stocker la même énergie supplémentaire et agir très différemment sur la sonde. Nous mesurons cette diffusion. Il reste à mesurer indépendamment la contrainte directionnelle et la courbure pour les mêmes sources. [Source et sonde sur le réseau](model/experiments/interval_echo_einstein_station/shared_geometry_probe/README.md)
-
-Chaque loi candidate tourne sur le même support fixe et possède son propre
-tableau d’évaluation. La commande ci-dessous compare les lois selon la grille
-commune. [Tableaux par loi](model/candidate_laws/CANDIDATE.md) · [Grille d’évaluation](model/evaluation/SCORECARD.md)
-
-```sh
-python -m model evaluate
-```
-
-Le candidat principal est [Interval Echo](model/candidate_laws/interval_echo/README.md). Un observateur formé de plusieurs cellules transporte sa mémoire et son horloge. La loi de mémoire de contraste sert de référence et le canal scalaire a sa propre évaluation. Les nouveaux candidats sont bienvenus :
-un candidat est un dossier avec un fichier `candidate.py`, et
-[CANDIDATE.md](model/candidate_laws/CANDIDATE.md#adding-a-candidate) dit ce
-qu’il déclare.
+Le [registre des preuves](model/evaluation/EVIDENCE.md#full-premise-register)
+indique quelles prémisses des théorèmes finis chaque candidat remplit.
 
 ## L’hypothèse exécutable
 
@@ -121,68 +151,6 @@ hypothèses, et leur transfert au modèle exige une identification démontrée.
 L’[hypothèse](docs/OPH_EXECUTABLE_HYPOTHESIS.md) dit ce qui
 compterait comme un succès : les registres des observateurs du modèle doivent
 reproduire ce que mesurent les observateurs de notre monde.
-
-## Axe de recherche
-
-Notre axe actuel est le [modèle exécutable](model/README.md) et sa loi de
-réparation. Le matériel est la sphère fixe de cellules échosaédriques. La
-question ouverte est de savoir quelle loi de réparation locale, exécutée sur ce
-matériel, donne des observateurs dont les enregistrements partagés reproduisent
-l’Univers observé. Le candidat principal, Interval Echo, utilise la réparation par mémoire de contraste et transporte l’horloge d’un observateur fini de cellule en cellule. La théorie qui l’entoure est en place :
-le principe de clôture, la bibliothèque de théorèmes et les constructions finies.
-
-Les progrès sont suivis à deux endroits. Les [tableaux d’évaluation](model/candidate_laws/CANDIDATE.md)
-donnent les résultats par loi. La [page d’état de la recherche](https://status.floatingpragma.ai/)
-(en anglais) liste chaque observable qu’OPH doit reproduire et chaque prémisse
-de ses théorèmes finis que le modèle doit confirmer, avec ses preuves Lean, les
-résultats du modèle et les articles.
-
-**Ce que vivent les observateurs intérieurs.** L’état de la simulation ne
-contient pas l’Univers physique. Ses ports, ses coutures et ses cellules sont
-le matériel d’un calcul, et ils ne sont pas un espace. L’espace, le temps, les
-champs et les particules sont la manière dont les observateurs intérieurs
-décrivent les registres dont ils conviennent. La cellule native possède une réponse lente de rang trois. Sur l’instrument scalaire programmé d’Interval Echo, les observateurs ont retrouvé trois directions spatiales binaires à partir de huit stations anonymisées. Cette reconstruction a prédit 24 distributions de détection à des lectures d’horloge réservées au test, avec un écart absolu maximal de 0,001022. Le raffinement du routage donne une limite d’onde libre en espace-temps plat à 3+1 dimensions, pour des temps et des bandes d’impulsion bornés. Sur la fédération en évolution libre, la métrique spatiale commune et une théorie conforme des champs en quatre dimensions avec interactions restent à établir. [Reconstruction et limite scalaire](model/experiments/seam_program/CLOCKED_FIELD.md) · [Mesures de géométrie](model/evaluation/EVIDENCE.md#patch-05) · [Hypothèses de gravitation](model/evaluation/EVIDENCE.md#g1)
-
-Une histoire peut être le registre terminal commun de réparations locales. Si chaque réparation acceptée diminue d’une quantité fixe une mesure positive ou nulle du désaccord, la valeur initiale de cette mesure borne le nombre de réparations acceptées. Une borne polynomiale sur le temps de calcul exige aussi des bornes sur cette valeur initiale et sur le coût de la recherche et de l’exécution des réparations. Pour que le résultat soit unique, les réparations qui se chevauchent doivent pouvoir aboutir au même registre public. Interval Echo teste cette condition sur deux coutures. Une borne polynomiale pour l’histoire unique de toute la fédération reste une question ouverte. [Spécification de référence](model/candidate_laws/contrast_memory_spherical_v1/SPEC.md) · [Expérience sur l’ordre des réparations](model/candidate_laws/interval_echo/CONSENSUS.md)
-
-**Que reconnaissent les observateurs de l’électron ?** Sur un anneau de huit sites en interaction, un émetteur ajoute ou retire une unité de matière et conserve une référence de spin. Après propagation libre, deux détecteurs voisins, à l’opposé de la source, lisent l’unité signée et retrouvent un spin intriqué avec cette référence au cours du même essai. La fidélité à la paire de Bell vaut 0,735, contre 0,180 avant propagation. Identifier l’électron ou le positron exige encore de mesurer la charge électrique et la masse au repos étalonnée de cette branche, puis d’établir sa place de lepton chargé le plus léger. [Mesures locales et témoins](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md) · [Énergie de formation et recul](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/README.md)
-
-**Que distinguent les mesures de matière et de gravitation ?** Sur le matériau d’Interval Echo, un filtre local de couleur accepte les deux extrémités du trajet d’un qubit orbital. Un quart du premier signal reçu appartient au triplet de couleur. L’expérience de gravitation compare une source ordinaire à une couture témoin de même énergie. Pour attribuer la réponse à la courbure, il faut mesurer une distance ou une aire avec un instrument indépendant. [Couleur et transport](model/experiments/interval_echo_gauge/singlet_flight/README.md) · [Couplage universel](model/evaluation/EVIDENCE.md#g6) · [Reproduire les expériences](REPRODUCE.md#replaying-the-matter-and-gravity-experiments)
-
-Les observations suivantes proviennent de la loi de mémoire de contraste et du canal scalaire. Interval Echo ajoute à la première une horloge étalonnée sur des retrouvailles guidées. Pour ces expériences, le processus de
-réparation reproduit des valeurs et des structures observables réelles, dans
-les descriptions effectives des observateurs qui habitent le calcul :
-
-- **Des particules qui tiennent ensemble.** Une paire de charges écrite sur
-  une couture peut être lue sur d’autres coutures. Pour toute durée
-  d’évolution libre choisie avant la mesure, un théorème borne la probabilité
-  de manquer la paire à la première lecture, quelle que soit la taille du support. La même loi sans l’énergie d’accord perd
-  la paire.
-- **Une horloge dans un objet.** Un objet tenu sur quatre coutures oscille à
-  une hauteur fixe après une impulsion. Un observateur lit cette hauteur dans
-  ses propres comptages, en unités de sa propre référence, et retrouve le même
-  nombre par une seconde voie, à partir des deux niveaux de l’objet.
-- **Une trace qui persiste sur des ports vides.** Une note laissée
-  dans la mémoire d’une couture, sans rien autour, n’est jamais effacée par
-  la loi. Ses ports ne portent aucune charge matérielle, ses observateurs
-  lisent son niveau et la matière qui l’atteint s’y attache. Sa neutralité
-  électrique physique reste à établir.
-- **Regarder change la suite.** Demander « une paire est-elle là ? » et
-  demander « où est-elle ? » donnent la même première réponse et des registres
-  ultérieurs différents.
-- **Douze courants de force.** Avec un service de port déclaré, la réponse
-  des ports d’une cellule a douze générateurs dotés de l’algèbre des forces
-  du Modèle standard. Les commandes ordinaires donnent dix-sept directions
-  visibles. La symétrie de jauge globale et les représentations de la matière
-  restent à établir.
-
-Ces sorties se branchent sur la bibliothèque de théorèmes. Un théorème
-s’applique au modèle partout où une sortie du modèle a la forme de sa
-prémisse : la cellule est le support du théorème des trois directions,
-ses lectures sont les instruments projectifs des théorèmes de la mesure, et ses observateurs comparent leurs horloges par des registres
-partagés, comme l’exigent les théorèmes d’horloge. Le
-[registre des observables](docs/registers/OBSERVABLES.json) (en
-anglais) liste ce que le modèle reproduit et ce qui est ouvert.
 
 ## Ce qui en sort
 
