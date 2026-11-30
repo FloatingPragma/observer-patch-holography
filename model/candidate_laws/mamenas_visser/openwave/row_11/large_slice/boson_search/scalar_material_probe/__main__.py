@@ -139,7 +139,7 @@ def observe(p, exposures, pair_stocks, turn, calibration):
     }
 
 
-def replay(pair, design):
+def replay(pair, design, *, read=observe):
     (
         rows,
         ports,
@@ -234,7 +234,7 @@ def replay(pair, design):
                 np.testing.assert_array_equal(
                     (draws < intensity[:, None, :]) @ (1 << np.arange(12)), terminal
                 )
-    counts, same_scalar = observe(
+    counts, same_scalar = read(
         np.array(scalar), np.array(eligible), np.array(pair_stocks), meter, calibration
     )
     return {

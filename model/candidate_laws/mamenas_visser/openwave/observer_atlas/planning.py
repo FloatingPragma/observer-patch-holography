@@ -214,11 +214,12 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The active optical receiver’s material reading can be reproduced from the booking. '
-                'The ordinary X records admit opposite closed gauge-current dressings. '
-                'Next, look for <a href="#photon-absorption">a native arrival with independent energy balance</a> '
-                'and <a href="#electron-release">a native reading of signed current on the charged arrival</a>. '
-                '<a href="#archive-active-optical-material">Read the four latest experiments</a>.')
+        text = ('The prepared optical relay carries joint polarization above the ordinary cut bound. '
+                'The collective scalar clock resolves a calibrated response on both marked gateways. '
+                'The next tests attach those instruments to <a href="#photon-absorption">native absorption</a> '
+                'and an <a href="#boson-tags">electroweak coupling</a>, and look for '
+                '<a href="#electron-release">shared signed current on the X arrival</a>. '
+                '<a href="#archive-history-triality">Read the four latest experiments</a>.')
     else:
         text = ('Start the physics work with <a href="#priority-2-reference-work">charged-reference loading work</a> '
                 'and <a href="#priority-22-pairing-excess-work">recoverable work on a colour pair</a>. '

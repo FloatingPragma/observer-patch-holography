@@ -1,0 +1,12 @@
+{
+  "schema": "scalar-clock-native-common-turns-v1",
+  "replay": "../scalar_material_probe/design.json",
+  "posts_minus_count": 4,
+  "ordered_seams": "all 60 orientations of the 30 internal cell edges",
+  "repetitions": [0, 3, 7],
+  "weight_calibration": "set the sum of weights to one and solve for zero average Ramsey coherence on the independent antisymmetric and symmetric traceless references",
+  "held": "compare every paired receiving appointment whose two elapsed-clock histograms agree in the original two-route replay; retain all comparison outcomes",
+  "shots_per_lab_arm": 1048576,
+  "count_seeds": [742351, 135799],
+  "calibration_seeds": [369779, 699791]
+}

@@ -50,6 +50,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Neutral leptons | The retained receiver reads both the original neutral label and either independently calibrated marked orbital label on the same exchange. All four acceptance probabilities equal one quarter. A changed interaction selects matching tags, establishing that the instrument can distinguish the missing partner selectivity. [Partner comparison](lean_lepton_evidence/NEUTRAL_PARTNER_SELECTIVITY.md) |
 | Scalar bosons | A separately calibrated one-port material meter responds at equal clock times on both gateways. Common rotations preserve the trace scalar and change the material reading through its calibrated range. Averaging the probe axes removes its donor contrast. [Material coupling probe](boson_search/scalar_material_probe/README.md) |
 
+### Joint polarization, fresh current and collective scalar readout
+
+| Candidate | New observer comparison |
+| --- | --- |
+| Photon | The complete ordinary booking transcript bounds the unconditioned polarization score by admission for independently prepared material on opposite sides of the cut. The prepared retained relay gives score 3/4 with admission 1/4. Erasing its phase preserves admission and gives score 1/4. [Joint polarization and rung read](boson_search/posted_polarization/README.md) |
+| Electron | Fresh ordinary bookings give a nonzero net change on 24 of 30 orthogonal preparations with the orbital meter. Exact additive conservation on the full calibration family would force each positive-weight booking to have zero regional current. A retained comparison resolves signed orbital exchange. [Charge conservation across fresh bookings](lepton_search/fresh_charge_conservation/README.md) |
+| Colour | The two disjoint 500-sweep windows independently force zero conserved triality on all 60 mixed faces for a shared decoder using two adjacent full booking bytes. A separately supplied persistent link gives opposite nonzero face classes. [Two-booking colour test](../../row_22/lean_10m_evidence/HISTORY_TRIALITY.md) |
+| Scalar bosons | A prepared rotation-invariant collective clock calibrated on spin-sector standards resolves 52 of 162 and 31 of 103 held scalar changes at equal elapsed times. A one-port control resolves none. The clock couples to the rotational scalar on these preparations. [Collective scalar clock](boson_search/collective_scalar_clock/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
