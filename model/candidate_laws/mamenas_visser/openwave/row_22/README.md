@@ -1,5 +1,7 @@
 # Does separating the colour pair advance a clock?
 
+Directed enclosures of the defining rotations exclude both exact cubic phases on all 526,338 independent pairs of archived moved and home prefixes. At two keyed offers and stops 405/463 the common zero-debit echo misses its root by about 0.0000217 radians. Matched root lamps and copied midpoint work resolve the distinction. [Exact exclusion and complete sharp-work records](exact_centre_echo/README.md)
+
 On a complementary two-copy code, the complete zero-debit word supports both logical limbs and the forward/adjoint reading has one common phase. At three keyed offers and 196 sweeps it differs from the negative cubic root by 0.002710 radians. Copying the intermediate work words cuts the visibility to about 0.0515. [Work-compatible two-copy echo and root comparison](work_compatible_centre/README.md)
 
 A collective code with the circular line on either endpoint gives distinct native phases on the held pair. At three keyed offers and 128 sweeps these are 2.075914 and 2.200349 radians. A real tuned rotation gives an exact cubic scalar on the coherent code, while two sharp work batteries change that comparison's phase law. The supplied after-drive scalar keeps both debit laws. [Collective circular code and metered comparison](collective_native_centre/README.md)

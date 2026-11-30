@@ -221,10 +221,10 @@ def next_experiments(route):
                 '<a href="#boson-tags">a native implementation of the commanded scalar step</a>. '
                 '<a href="#archive-shared-gap-polarization">Read the four latest experiments</a>.')
     else:
-        text = ('Read <a href="#priority-2-lender-field-ledger">the native lender field ledger</a>, '
-                'qualify <a href="#priority-22-exact-centre-echo">an exact cubic echo with sharp work</a>, '
-                'measure <a href="#priority-20-aperture-propagation">field propagation beyond the fixed aperture</a>, '
-                'and attach <a href="#priority-24-individual-outlet-aperture">individual counters to the neutral outlet</a>. '
+        text = ('Find <a href="#priority-2-native-handed-field">a native signed field read on the lender</a>, '
+                'test <a href="#priority-22-native-centre-composition">a distinct native centre composition</a>, '
+                'measure <a href="#priority-20-native-field-delay">a native source-linked delay</a>, '
+                'and identify <a href="#priority-26-native-retained-records">the native controller’s retained record and work</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 
