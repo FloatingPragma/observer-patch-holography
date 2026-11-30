@@ -1,5 +1,7 @@
 # OPH and the executable-model hypothesis
 
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
 The model also makes predictions through finite implications. An experiment establishes the precursor from records that observers can compare. If a theorem on that construction takes precisely this precursor and all other hypotheses are satisfied, the resulting observable is proved within the theorem's domain. [Premise closure](../AGENTS.md#closing-a-physical-premise)
 
 The main candidate law of the [executable model](../model/README.md) is

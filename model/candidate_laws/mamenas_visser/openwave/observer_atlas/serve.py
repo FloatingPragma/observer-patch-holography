@@ -321,6 +321,7 @@ SOURCES = {
     "electron_packet_review": ("Independent decisions on the seven electron packets", OPENWAVE / "electron_submission/REVIEW.md"),
     "electron_transport": ("Recoil, free clocks, stability and charged exchange", OPENWAVE / "electron_transport/README.md"),
     "electron_transport_review": ("Independent reviews of the seven current electron rows", OPENWAVE / "electron_transport/REVIEW.md"),
+    "neutral_booking_census": ("Neutral release over the eight-sign booking menu", OPENWAVE / "row_09/booking_census/README.md"),
     "electron_transport_bundle_download": ("Download all current row packets and sources (.zip)", OPENWAVE / "electron_transport/BUNDLE.zip"),
     "electron_transport_science_download": ("Download the six current experiments (.zip)", OPENWAVE / "electron_transport/SCIENCE.zip"),
     "electron_observations": ("Source-matched electron measurements", OPENWAVE / "electron_observations/README.md"),

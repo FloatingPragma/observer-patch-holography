@@ -41,9 +41,10 @@ SUBMISSION_ROUTE = (
         9,
         "Light neutral decay products",
         "On the selected decay source the collected excitation has zero excess charge "
-        "and an upper bound of 0.05251 on transport inertia relative to the reference.",
-        "Choose eligible sources independently of the lightness target, including heavy "
-        "alternatives. Measure emission, charge and inertia on all eligible settings and retain refusals.",
+        "and an upper bound of 0.05251 on transport inertia relative to the reference. "
+        "The finite eight-sign calculation gives three lighter settings. Seeded readouts retain heavy settings and refusals.",
+        "Enroll parent transitions by an independent clock. Keep the donor and measure charge "
+        "and two-lag flight on its daughter across all eligible settings.",
         ARCHIVE + "2026-11-30-row-09-under-preparation/README.md",
     ),
 )

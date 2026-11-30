@@ -6542,6 +6542,54 @@
           }
         }
       ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/README.md",
+      "heading": "# Which neutral products can an eight-sign booking release?",
+      "label_column": "Negative signs in eight",
+      "comparison_column": "Envelope of four replay intervals",
+      "rows": [
+        {
+          "label": "0",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-MAMENAS-VISSER-NEUTRAL-BOOKING-CENSUS"
+          }
+        },
+        {
+          "label": "1",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-MAMENAS-VISSER-NEUTRAL-BOOKING-CENSUS"
+          }
+        },
+        {
+          "label": "2",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-MAMENAS-VISSER-NEUTRAL-BOOKING-CENSUS"
+          }
+        },
+        {
+          "label": "3",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-MAMENAS-VISSER-NEUTRAL-BOOKING-CENSUS"
+          }
+        },
+        {
+          "label": "4–8",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-MAMENAS-VISSER-NEUTRAL-BOOKING-CENSUS"
+          }
+        }
+      ]
     }
   ]
 }

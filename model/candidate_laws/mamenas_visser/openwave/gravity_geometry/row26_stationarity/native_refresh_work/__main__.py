@@ -28,6 +28,11 @@ EPS = 2e-10
 RUNGS = np.arange(3)
 
 
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
 def archive_replay():
     """Read the true centre tape and verify all of its original observations."""
     manifest = {
@@ -38,16 +43,16 @@ def archive_replay():
         )
     }
     for path in (CENTER, CLOCK):
-        assert digest(path) == manifest[path.name]
+        require(digest(path) == manifest[path.name], f"Archive checksum mismatch: {path.name}")
     cfg = formation.read_protocol(PROTOCOL)
     setup = json.loads(CENTER.read_bytes())
     clock = json.loads(CLOCK.read_bytes())
     [owner] = setup["owners"]
     history = owner["history"]
     center, word = int(owner["owner"]), int(owner["sector_word"])
-    assert word == clock["sector_word"] == 1024
-    assert setup["run"]["records_sha256"] == clock["source_array_hashes"]
-    assert setup["run"]["topology_digest"] == clock["topology_digest"]
+    require(word == clock["sector_word"] == 1024, "Mismatched clock preparation")
+    require(setup["run"]["records_sha256"] == clock["source_array_hashes"], "Mismatched archive run")
+    require(setup["run"]["topology_digest"] == clock["topology_digest"], "Mismatched topology")
     q = (word >> np.arange(12)) & 1
     material = np.where(q[:, None], formation.Y, formation.X).astype(complex)
     draw = formation.wide_draws(setup["run"]["level"])
@@ -56,13 +61,13 @@ def archive_replay():
     for g in clock["gateways"]:
         slot, p, s = g["slot"], g["center_port"], g["peer_port"]
         peer, other_slot = formation.peer(cfg, 202, center, slot)
-        assert formation.peer(cfg, 202, peer, other_slot) == (center, slot)
+        require(formation.peer(cfg, 202, peer, other_slot) == (center, slot), "Nonreciprocal gateway")
         edge = (p, s) if center < peer else (s, p)
         endpoints.append((slot, p, *edge))
     held = {}
     for i, row in enumerate(history):
         date = i + 1
-        assert row["sweep"] == date
+        require(row["sweep"] == date, "Reordered observation window")
         order = range(len(seams)) if i % 2 == 0 else reversed(range(len(seams)))
         readings = {}
         for seam in order:
@@ -72,7 +77,7 @@ def archive_replay():
             negative = (1 - abs(np.vdot(material[p], material[s])) ** 2) / 2
             bits = draw(i, formation.INTERNAL, seam, (center,), formation.SHOTS)[0]
             word_read = sum(int(y < negative) << k for k, y in enumerate(bits))
-            assert word_read == recorded
+            require(word_read == recorded, f"Archive booking mismatch at sweep {date}, seam {seam}")
             selected = material[[p, s]].copy()
             operator = formation.rotation(p, s, n)
             material[[p, s]] = selected @ operator.T
@@ -89,7 +94,7 @@ def archive_replay():
         )
         if date in DATES:
             held[date] = readings
-    assert set(held) == set(DATES)
+    require(set(held) == set(DATES), "Missing held dates")
     return (
         {
             "centre_owner": str(center),
@@ -154,10 +159,10 @@ def energy_preserving_battery(seam, n, sector, native_chart):
     raw = abs(next_step[positions]) ** 2
     copied = after_copy[positions]
     for readout in (raw, copied):
-        assert abs(readout.sum() - 1) < EPS
-    assert abs(copied[0] - np.sum(raw**2)) < EPS
+        require(abs(readout.sum() - 1) < EPS, "Incomplete battery readout")
+    require(abs(copied[0] - np.sum(raw**2)) < EPS, "Copied-record refund mismatch")
     departure = [(r, 4 - r) for r in (0, 1, 2)]
-    assert [tuple(scan[:, r, 4 - r]) for r in (0, 1, 2)] == departure
+    require([tuple(scan[:, r, 4 - r]) for r in (0, 1, 2)] == departure, "Wrong material/reserve pairing")
     return raw, copied, departure
 
 
@@ -166,7 +171,7 @@ def observed(rng, expected):
     np.testing.assert_allclose(bank / N, expected, atol=radius(N), rtol=0)
     mean = float(bank @ RUNGS / N)
     r = radius(N, width=2)
-    assert abs(mean - expected @ RUNGS) <= r
+    require(abs(mean - expected @ RUNGS) <= r, "Mean outside counting allowance")
     return bank.tolist(), Band(mean - r, mean + r)
 
 
@@ -205,22 +210,22 @@ def acquire():
                         for batch in (before, after)
                     ]
                     for weights in stock:
-                        assert abs(weights[0] - weights[2]) < EPS
-                        assert abs(weights @ RUNGS - 1) < EPS
+                        require(abs(weights[0] - weights[2]) < EPS, "Unequal conjugate-rung weights")
+                        require(abs(weights @ RUNGS - 1) < EPS, "Native mean differs from one rung")
                     pre, post = [observed(rng, weights) for weights in stock]
                     measured = (post[1] - pre[1]) * energy_bands[p]
-                    assert measured.covers(0)
+                    require(measured.covers(0), "Resolved work on the original material")
                     forward, copied, terminal = energy_preserving_battery(
                         seam, n, int(sectors[p]), tuple(basis.ravel())
                     )
                     reserve_debit = [4 - b for _, b in terminal]
-                    assert reserve_debit == RUNGS.tolist()
+                    require(reserve_debit == RUNGS.tolist(), "Incorrect reserve debit")
                     work_sample, work = observed(rng, forward)
                     copy_sample, residue = observed(rng, copied)
                     unread_return, returned = observed(rng, np.array([1.0, 0.0, 0.0]))
-                    assert returned.covers(0)
+                    require(returned.covers(0), "Unread inverse failed")
                     if n == 0:
-                        assert work.covers(0) and residue.covers(0)
+                        require(work.covers(0) and residue.covers(0), "Idle turn changed work or refund")
                     mean_work.append(work * energy_bands[p])
                     recover_fail.append(1 - copy_sample[0] / N)
                     summary["reads"].append(
@@ -243,9 +248,9 @@ def acquire():
                 summary["copied_refund_failure_rates"] = recover_fail
                 tables[f"{date}/{seam}"] = summary
         resolved = sum(v["both_cold_gain_is_resolved"] for v in tables.values())
-        assert resolved > 0
+        require(resolved > 0, "No resolved two-endpoint gain")
         largest = max(tables, key=lambda k: tables[k]["total_cold_work_interval"][0])
-        assert tables[largest]["total_cold_work_interval"][0] > 0
+        require(tables[largest]["total_cold_work_interval"][0] > 0, "Unresolved largest debit")
         greatest[seed] = {
             "largest_resolved_debit_setting": largest,
             "both_cold_gain_resolved_settings": resolved,
@@ -263,6 +268,23 @@ def acquire():
     }
 
 
+def check_receipt(stored, regenerated):
+    """Allow eigensolver roundoff only in the model's total-variation diagnostic."""
+    saved, fresh = json.loads(stored), json.loads(regenerated)
+    field = "archived_readout_total_variation"
+    for station, run in fresh["stations"].items():
+        for key, bank in run["held_banks"].items():
+            old = saved["stations"][station]["held_banks"][key]
+            for original, repeat in zip(old["reads"], bank["reads"], strict=True):
+                a, b = original[field], repeat[field]
+                require(type(a) is float and type(b) is float and abs(a - b) <= 1e-12,
+                        f"Changed {field} at {station}/{key}")
+                original[field] = b
+    # JSON comparison also distinguishes integer detector counts from floats.
+    require(json.dumps(saved, sort_keys=True, allow_nan=False) ==
+            json.dumps(fresh, sort_keys=True, allow_nan=False), "Changed observer or calibration record")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
@@ -273,7 +295,7 @@ def main():
     if args.write:
         OUT.write_bytes(gzip.compress(encoded, mtime=0))
     else:
-        assert gzip.decompress(OUT.read_bytes()) == encoded
+        check_receipt(gzip.decompress(OUT.read_bytes()), encoded)
     print("Verified centre words, native material energetics and refresh controls.")
 
 
