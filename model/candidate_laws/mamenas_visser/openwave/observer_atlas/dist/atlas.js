@@ -555,7 +555,7 @@ function updateMeter(r) {
       const w=r.matchedClockWire;
       $("#meter-readings").innerHTML+=section("Same-pair export to an identical native port clock",dataTable(["Owners · charged one-hot channel","Station A · completed / original","Station B · completed / original"],Object.keys(w.summary).map((key,i)=>[
         [20,80,320][i],...w.labs.map(l=>l[key].qualified_count.toLocaleString()+" / "+l[key].original_starts.toLocaleString())]))+
-        para("The computed original-start probability is "+w.summary["0"].complete_charged_one_hot_original_probability.toFixed(12)+". The same events remove opposite finite Coulomb-source defects and deliver positive neutral generator-energy, with equal source loss and receiver gain. Both source bands are tested. The prior unknown-register wire preserves the entire source flow and restores helper states; its collection apparatus and design ancestry have a separate filing assessment."));
+        para("The computed original-start probability is "+w.summary["0"].complete_charged_one_hot_original_probability.toFixed(12)+". The same events remove opposite finite Coulomb-source defects and deliver positive neutral generator-energy, with equal source loss and receiver gain. Both source bands are tested. The fixed-receiver controls trace that energy to the incoming orbital excitation. The local row assessment is Partial and full-credit filing is on hold: energy released by the disappearing defects is unestablished.") + sourceLinks(["ow08_fixed_receiver", "ow08_status"]));
     }
     if (r.sourceObserverTime) {
       const t=r.sourceObserverTime;

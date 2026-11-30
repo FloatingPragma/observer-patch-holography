@@ -31,6 +31,7 @@ SOURCES = {
     "independent_post_echo_field": ("Read the restored lender with a fresh probe outside the echo", OPENWAVE / "row_02/independent_post_echo_field/README.md"),
     "matched_bridge_phase_residual": ("Compare both marked limbs against their matched neutral routes", OPENWAVE / "row_22/matched_bridge_phase_residual/README.md"),
     "shared_current_pointer": ("Recover the shared current by joining two local tags and phase records", OPENWAVE / "row_20/shared_current_pointer/README.md"),
+    "product_time_transfer": ("Test two clock conversions on all archived centre windows", OPENWAVE / "row_24/product_time_transfer/README.md"),
     "collective_block_clocks": ("Compare collective marked and two-clear clocks on the same release", OPENWAVE / "row_24/collective_block_clocks/README.md"),
     "source_echo_scalar": ("Echo the lender contour and read the source, scratch and refund", OPENWAVE / "row_02/source_echo_scalar/README.md"),
     "bridge_material_holonomy": ("Compare both cyclic return phases with separate bridge work meters", OPENWAVE / "row_22/bridge_material_holonomy/README.md"),
@@ -271,9 +272,11 @@ SOURCES = {
     "polarized_ceiling": ("Twelve-tag stationary cell", OPENWAVE / "gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md"),
     "switch_work": ("OW-02 switching work", OPENWAVE / "row_02/conversion_calibration/SWITCH_WORK.md"),
     "held_transfer": ("OW-26 held strain comparison", OPENWAVE / "gravity_geometry/row26_stationarity/proper_ball/HELD_TRANSFER.md"),
-    "ow08_status": ("OW-08 local decision", REVIEW_PACKETS / "row_08_submission/STATUS.json"),
+    "ow08_status": ("OW-08 scientific filing assessment", OPENWAVE / "submission_readiness/REVIEW.md"),
+    "ow08_fixed_receiver": ("OW-08 fixed receiver and energy provenance", OPENWAVE / "row_08/fixed_receiver/README.md"),
+    "repair_fixed_points": ("Tracial repair calibration and fixed points", OPENWAVE / "row_04/number_closure/README.md"),
     "ow09_status": ("OW-09 local decision", REVIEW_PACKETS / "row_09_submission/STATUS.json"),
-    "ow08_full_packet": ("OW-08 full local submission packet", REVIEW_PACKETS / "row_08_submission/README.md"),
+    "ow08_full_packet": ("Frozen OW-08 source/time/wire packet", REVIEW_PACKETS / "row_08_submission/README.md"),
     "ow09_full_packet": ("OW-09 full local submission packet", REVIEW_PACKETS / "row_09_submission/README.md"),
     "law": ("Law and clock specification", LAW / "SPEC.md"),
     "shapes": ("Protected shape records", DEFECTS / "catalogue.json"),
@@ -669,7 +672,7 @@ def observer_metrology(targets):
             evidence.append(source_key)
         study = {**card, "key": key, "sources": evidence}
         if key == "antimatter":
-            evidence.append("ow08_full_packet")
+            evidence.extend(("ow08_status", "ow08_fixed_receiver", "ow08_full_packet"))
             sample = json.loads((folder / "results.json").read_bytes())
             study["pairRecords"] = {k: sample[k] for k in ("summary", "labs", "stops", "shots")}
             study["related"] = ["decay_products", "conserved_charge", "electron_identity"]
@@ -724,7 +727,11 @@ def observer_metrology(targets):
                          for level,bank in lab["all_start_collection"].items()} for lab in sample["labs"].values()]}
             for filename in ("README.md", "PROTOCOL.md", "results.json", "MatchedWire.lean", "REVIEW.md", "REVIEW.json"):
                 source_key="matched_wire_"+filename.replace(".","_").lower()
-                SOURCES[source_key]=("Same-pair matched-clock export · "+filename,location / filename)
+                if filename.startswith("REVIEW."):
+                    review_folder = REVIEW_PACKETS / "row_08_submission/evidence/row_08/matched_clock_wire"
+                    SOURCES[source_key] = ("Frozen source/time/wire review · " + filename, review_folder / filename)
+                else:
+                    SOURCES[source_key] = ("Same-pair matched-clock export · " + filename, location / filename)
                 evidence.append(source_key)
         if key == "decay_products":
             evidence.append("ow09_full_packet")

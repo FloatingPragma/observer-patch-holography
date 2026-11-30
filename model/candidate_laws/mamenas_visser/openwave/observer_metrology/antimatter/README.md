@@ -1,6 +1,6 @@
 # Conjugate pairs and annihilation
 
-The [separate particle–hole construction](../../row_08/particle_hole/README.md) gives native opposite-charge cancellation and neutral clock-excitation departure with complete enrollment records. Its local OW-08 assessment is Partial; positive work-energy on the same modes is the full-credit attachment. The circular-conjugate source measured below retains its own charge and radiation limitations.
+The [separate particle–hole construction](../../row_08/particle_hole/README.md) gives native opposite-charge cancellation and neutral clock-excitation departure with complete enrollment records. Its local OW-08 assessment is Partial. The [fixed receiver](../../row_08/fixed_receiver/README.md) traces the exported orbital energy to the incoming excitation; a contribution released by the disappearing defects is unestablished. The circular-conjugate source measured below retains its own charge and radiation limitations.
 
 On this same pair source, every conserved additive one-port charge meter gives the two conjugates equal readings. The alternative signed-polarization meter drifts by 0.362738933282 on an allowed native service. This rejects that proposed opposite-charge attachment. It adds no charge-family requirement to a narrower pair-to-radiation claim. [Charge-closure test and scope](../../row_08/charge_closure/README.md) · [Held local review packet](../../review_packets/row_08/README.md)
 

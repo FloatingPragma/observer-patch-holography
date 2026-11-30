@@ -1,6 +1,6 @@
 # Mamenas–Visser local OpenWave reviews
 
-[Submission readiness of the three demonstrated Atlas rows](../submission_readiness/REVIEW.md): OW-04 and OW-31 have substantive full-credit blockers; OW-08 has a supported scientific primary and open filing gates.
+[Submission readiness of OW-04, OW-08 and OW-31](../submission_readiness/REVIEW.md): all three filings are on hold. OW-08 establishes neutral transfer of preloaded orbital energy; a contribution released by the disappearing defects is unestablished. The frozen reviews below retain their exact source and verdict scope.
 
 | Study | Evidence and decision |
 | --- | --- |
