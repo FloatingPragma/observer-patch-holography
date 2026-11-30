@@ -214,16 +214,16 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The prepared field comparison isolates the support needed for a remote pickup. Independent electric reads forecast the X crossings. '
-                'The next tests seek <a href="#photon-absorption">native cross-owner field support</a>, '
-                '<a href="#electron-release">prelaunch X circulation reads</a>, '
-                '<a href="#neutral-tags">a coherent signed flavour current</a> and a <a href="#colour-tags">centre read with a matched winding reference</a>. '
-                '<a href="#archive-cross-owner-field">Read the four latest experiments</a>.')
+        text = ('The prepared neutral transfer gives both phase and partner contrast. A paired field term gives remote work on the booked gateway. '
+                'The next tests seek <a href="#photon-absorption">native pairwise field support</a>, '
+                '<a href="#electron-release">work above the parked X baseline</a>, '
+                '<a href="#neutral-tags">a native coherent charged current</a> and <a href="#boson-tags">a scalar coupling on the signed weak action</a>. '
+                '<a href="#archive-neutral-sign-eraser">Read the four latest experiments</a>.')
     else:
-        text = ('Compare <a href="#priority-2-closed-return-cycle">complete work with restored split returns</a>, '
-                'calibrate <a href="#priority-22-independent-colour-work">a source-linked colour reader</a>, '
-                'measure <a href="#priority-20-even-work-source">source-dependent local work</a>, '
-                'and compare <a href="#priority-26-physical-strain-work">native work under independently ranged strain</a>. '
+        text = ('Compare <a href="#priority-2-charge-sector-floor">marked and clear cold energy floors</a>, '
+                'authenticate <a href="#priority-22-protected-native-centre">a protected native centre read</a>, '
+                'enroll <a href="#priority-20-marked-native-delivery">an ordinary marked energy transfer</a>, '
+                'and find <a href="#priority-26-native-controller-reservoir">the original controller energy store</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

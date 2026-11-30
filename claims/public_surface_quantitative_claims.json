@@ -6422,6 +6422,102 @@
           }
         }
       ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ranged_strain_work/README.md",
+      "heading": "## Range and work measured separately",
+      "label_column": "Signed strain strength",
+      "comparison_column": "Measured pressure secant",
+      "rows": [
+        {
+          "label": "1/64",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D5"
+          }
+        },
+        {
+          "label": "1/32",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D5"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_02/closed_return_cycle/README.md",
+      "heading": "# Work across the preparation and return cut",
+      "label_column": "Connected work comparison in chart units",
+      "comparison_column": "Station B",
+      "rows": [
+        {
+          "label": "Electrical holding with the gradient",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GEOMETRY-PORT-CHARGE-MINIMAL-COUPLING"
+          }
+        },
+        {
+          "label": "Electrical holding with the triangle",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GEOMETRY-PORT-CHARGE-MINIMAL-COUPLING"
+          }
+        },
+        {
+          "label": "Material holding from the forward cut with the triangle",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-THERMO-MODULAR-ENERGY-ADDITIVITY"
+          }
+        },
+        {
+          "label": "Material holding from the forward cut with the pair store",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-THERMO-MODULAR-ENERGY-ADDITIVITY"
+          }
+        },
+        {
+          "label": "Material holding from returned work with the pair store",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-THERMO-MODULAR-ENERGY-ADDITIVITY"
+          }
+        },
+        {
+          "label": "Material holding from signed reverse work with the pair store",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-THERMO-MODULAR-ENERGY-ADDITIVITY"
+          }
+        },
+        {
+          "label": "Net cycle with the triangle, all starts",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-THERMO-FOUR-LAW-PACKAGE"
+          }
+        },
+        {
+          "label": "Net cycle with the pair store, all starts",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-THERMO-FOUR-LAW-PACKAGE"
+          }
+        }
+      ]
     }
   ]
 }

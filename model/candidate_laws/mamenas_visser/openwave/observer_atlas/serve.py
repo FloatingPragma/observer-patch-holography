@@ -28,6 +28,14 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "native_cut_calorimetry": ("Weigh native returned orbitals at the held preparation cut", OPENWAVE / "row_02/native_cut_calorimetry/README.md"),
+    "local_centre_witness": ("Read the sensing phase locally before the routing comparison", OPENWAVE / "row_22/local_centre_witness/README.md"),
+    "formed_source_work": ("Audit the actual formed source and energy-matched receivers", OPENWAVE / "row_20/formed_source_work/README.md"),
+    "original_daughter_carrier": ("Follow the original circular carrier and its neutral heat", OPENWAVE / "row_24/original_daughter_carrier/README.md"),
+    "closed_return_cycle": ("Meter forward work and refunds through a closed split-return cycle", OPENWAVE / "row_02/closed_return_cycle/README.md"),
+    "referenced_colour_work": ("Calibrate the ternary centre reading with independent work meters", OPENWAVE / "row_22/referenced_colour_work/README.md"),
+    "phase_even_work_pickup": ("Compare hot and cold source work at two archived pickup ranges", OPENWAVE / "row_20/phase_even_work_pickup/README.md"),
+    "ranged_strain_work": ("Read complete supplied work on independently clocked strain arms", OPENWAVE / "gravity_geometry/row26_stationarity/ranged_strain_work/README.md"),
     "native_split_return": ("Enroll the native return slots and compare recorded electric work", OPENWAVE / "row_02/native_split_return/README.md"),
     "resolved_work_history": ("Resolve the paired drive debit with two independent work records", OPENWAVE / "row_22/resolved_work_history/README.md"),
     "ordinary_loop_pickup": ("Check local work from an ordinary loop before endpoint reports", OPENWAVE / "row_20/ordinary_loop_pickup/README.md"),
@@ -160,6 +168,10 @@ SOURCES = {
     "x_work_readout": ("Independent electric circulation forecast of X work", OPENWAVE / "row_11/large_slice/lepton_search/x_work_readout/README.md"),
     "winding_colour_reference": ("Colour quadratures from a supplied electric winding", OPENWAVE / "row_22/winding_colour_reference/README.md"),
     "neutral_partner_fidelity": ("Partner selectivity and Bell fidelity on one marked transfer", OPENWAVE / "row_11/large_slice/lean_lepton_evidence/NEUTRAL_PARTNER_FIDELITY.md"),
+    "neutral_sign_eraser": ("Partner selectivity and phase with coherent sign labels", OPENWAVE / "row_11/large_slice/lean_lepton_evidence/NEUTRAL_SIGN_ERASER.md"),
+    "gateway_pair_field": ("Pairwise field support across the booked gateways", OPENWAVE / "row_11/large_slice/boson_search/gateway_pair_field/README.md"),
+    "weak_scalar_record": ("Same scalar counts and different weak charge echoes", OPENWAVE / "row_11/large_slice/boson_search/weak_scalar_record/README.md"),
+    "x_passive_calorimetry": ("Recoverable work on returned and parked X", OPENWAVE / "row_11/large_slice/lepton_search/x_passive_calorimetry/README.md"),
     "archive_particle_premises": ("Lean particle and force premises on the 10-million-cell archive", OPENWAVE / "row_11/large_slice/LEAN_PARTICLE_PREMISES.md"),
     "archive_mass_calibration": ("Held mass and clock calibrations on archived sphere settings", OPENWAVE / "row_11/large_slice/MASS_CALIBRATION.md"),
     "archive_boson_search": ("W, Z, scalar, photon and colour comparisons on nine archive settings", OPENWAVE / "row_11/large_slice/boson_search/README.md"),

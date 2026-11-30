@@ -113,6 +113,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Colour | The prepared 27-level winding reference resolves opposite quarter-turn probabilities of 0.08302 and 0.91698 on the same X material and Gauss load. A blank with the same closed shift reproduces the fringe. [Winding reference](../../row_22/winding_colour_reference/README.md) |
 | Neutral leptons | On the same prepared charge-selected arrivals, equal signs give conditional Bell fidelity above 0.991. Opposite signs give a charge-rate imbalance above 0.908 and Bell fidelity below 0.676. The registered intervals cover both labs and all seven held bookings at 99%. [Same-event partner and phase read](lean_lepton_evidence/NEUTRAL_PARTNER_FIDELITY.md) |
 
+### Held phase, work and scalar-instrument comparisons
+
+- **Photon.** A supplied pair of local curl measurements at the marked gateway gives remote pickup work of about 0.0000022135 model units. Separating the two measurements in the field action keeps the local blocks and gives zero work in the same window. [Gateway pair field](boson_search/gateway_pair_field/README.md)
+- **Electron.** The matched cold receiver gains half a rung on average from both the returned and parked X tag. Detuning leaves the rung law unchanged while changing the clock-energy balance. [X pickup calorimetry](lepton_search/x_passive_calorimetry/README.md)
+- **Neutral leptons.** One coherent sign projection gives crossed-versus-matching charge contrast above 0.036 and Bell fidelity above 0.992 on the same prepared held transfers, with simultaneous 99% coverage. Copying the signs preserves relative contrast and reduces fidelity. [Coherent exchange signs](lean_lepton_evidence/NEUTRAL_SIGN_ERASER.md)
+- **Weak bosons and scalar.** Equal scalar clicks at the two sharp addresses admit different compensated charge echoes. The rotated preparation returns a scalar click and the original X tag at the opposite charged address on one seventy-second of starts. [Scalar and weak echo](boson_search/weak_scalar_record/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
