@@ -3,11 +3,13 @@ import gzip
 import hashlib
 import json
 from importlib import import_module
+from math import atan2, log, sqrt
 import sys
 
 import numpy as np
 
 from . import __main__ as study
+from ..conditioned_stress import control_work
 
 
 SHA256 = "4604af06f9d8c391444fb6e6994cfe6d3f7b1824ee4602e399ad3a47738fb300"
@@ -31,28 +33,67 @@ def ranges(panel, reads):
                 raise ValueError("Range differs from the observed tick count")
 
 
-def check(data, reads, laws):
+def work_calibration(meter):
+    n = control_work.CLOCK_STARTS
+    plus = meter["plus"]
+    if len(plus) != 2 or any(type(v) is not int or not 0 <= v <= n for v in plus):
+        raise ValueError("Invalid work clock counts")
+    x, y = (2*v/n - 1 for v in plus)
+    gap = atan2(y, x) / control_work.EXPOSURE
+    error = 4 * sqrt(study.controller.FAMILY_LOG / (2*n)) / control_work.EXPOSURE
+    np.testing.assert_allclose(meter["gap"], gap, atol=1e-12, rtol=0)
+    np.testing.assert_allclose(meter["gap_interval"], [gap-error, gap+error], atol=1e-12, rtol=0)
+    if gap <= error:
+        raise ValueError("Work clock is unresolved")
+
+
+def source_counts(bank, reference):
+    flags = np.asarray(bank["word_flag_counts"])
+    veto = bank["veto_by_mask"]
+    if (flags.shape != (3, 4096, 4) or flags.dtype.kind not in "iu" or flags.min() < 0
+            or flags.max() > study.STARTS or len(veto) != 63
+            or any(type(v) is not int or not 0 <= v <= study.STARTS for v in veto)):
+        raise ValueError("Incomplete word or veto bank")
+    if int(flags.sum()) + sum(veto) != study.STARTS:
+        raise ValueError("Lost source starts")
+    before = int(flags[1:].sum())
+    words = flags[2].sum(axis=1)
+    after = int(words.sum())
+    if (after <= 0 or before != bank["original_kept_count"] or after != bank["word_matching_count"]
+            or flags[2, :, 1].sum() != bank["matched_plus_kept_after_matching"]):
+        raise ValueError("Work or clock attached to a different cohort")
+    tv = np.abs(words/after - reference).sum()/2
+    bound = sqrt((len(words)*log(2) + study.controller.FAMILY_LOG)/(2*after))
+    np.testing.assert_allclose([bank["matched_word_reference_total_variation"],
+                                bank["matched_word_reference_total_variation_bound"]],
+                               [tv, bound], atol=1e-12, rtol=0)
+    if tv >= bound:
+        raise ValueError("Matching fails on the measured twelve-tag distribution")
+    return before, after
+
+
+def check(data, reads, bench):
     c = study.controller
+    if set(data["stations"]) != {str(seed) for seed in study.SEEDS}:
+        raise ValueError("Missing work station")
+    laws = bench.signs()[0]
     for station in data["stations"].values():
+        work_calibration(station["work_meter"])
         scales = station["calibration"]
         ranges(scales, reads)
         banks = station["banks"]
+        keys = {str(a) for a in study.ARMS}
+        if set(banks) != keys:
+            raise ValueError("Missing preparation")
+        cohorts = {key: source_counts(bank, bench.P0) for key, bank in banks.items()}
         volumes = []
         for field, matched in (("unmatched_stopped_counts", False), ("matched_stopped_counts", True)):
             panels = station[field]
-            sizes = {}
-            for key, panel in panels.items():
+            if set(panels) != keys:
+                raise ValueError("Missing clock preparation")
+            for panel in panels.values():
                 ranges(panel, reads)
-                bank = banks[key]
-                flags = np.asarray(bank["word_flag_counts"])
-                if flags.shape != (3, 4096, 4) or flags.dtype.kind not in "iu" or flags.min() < 0:
-                    raise ValueError("Incomplete source words")
-                if int(flags.sum()) + sum(bank["veto_by_mask"]) != study.STARTS:
-                    raise ValueError("Lost source starts")
-                sizes[key] = int(flags[2 if matched else 1:].sum())
-                denominator = bank["word_matching_count" if matched else "original_kept_count"]
-                if sizes[key] != denominator or flags[2, :, 1].sum() != bank["matched_plus_kept_after_matching"]:
-                    raise ValueError("Work or clock attached to a different cohort")
+            sizes = {key: after if matched else before for key, (before, after) in cohorts.items()}
             volumes.append(study.volume_ranges(panels, scales, sizes, laws, reads))
         for a in c.STRAINS:
             plus, minus = str(a), str(-a)
@@ -80,7 +121,7 @@ def main():
         reads = import_module("readouts")
     finally:
         sys.path.remove(str(study.controller.SOURCE))
-    check(json.loads(payload), reads, bench.signs()[0])
+    check(json.loads(payload), reads, bench)
     print("Both stations reproduce the archived work contrast and both volume comparisons from their counts.")
 
 

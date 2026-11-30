@@ -21,7 +21,7 @@ The observed work can depend on which decision produced the matched word even wh
 
 From the repository root:
 
-The stored-bank reader recovers the published volume and work intervals directly from both stations’ counts. The acquisition command also tests byte-for-byte regeneration of the sampled stopped-clock words. Across numerical environments fresh draws can differ while both chart conclusions agree. The published counts and their checksum identify the original measurement.
+The stored-bank reader checks matching against the ordinary distribution of all 4,096 twelve-tag words and recovers the work quantum from the two quadrature counts. It propagates this clock calibration into the work interval and recovers both volume contrasts from the recorded stops. The acquisition command also tests byte-for-byte regeneration of the sampled stopped-clock words. Across numerical environments fresh draws can differ while both chart conclusions agree. The published counts and their checksum identify the original measurement.
 
 ```sh
 python -B -O -m model.candidate_laws.mamenas_visser.openwave.gravity_geometry.row26_stationarity.word_matched_work.read_counts
