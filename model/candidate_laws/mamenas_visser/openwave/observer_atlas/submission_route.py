@@ -17,6 +17,12 @@ ARCHIVE = (
     "29f59ca89f5f701ee1feae795ff6d163fb082f2f/openwave/"
 )
 
+TESTS = (
+    "https://github.com/FloatingPragma/observer-patch-holography/blob/"
+    "053a94d253d1929737a05f9bb621f86d7e352359/model/candidate_laws/mamenas_visser/openwave/"
+)
+
+
 SUBMISSION_ROUTE = (
     SubmissionStep(
         8,
@@ -26,7 +32,7 @@ SUBMISSION_ROUTE = (
         "demonstration have been replayed.",
         "Measure defect formation or field energy and its loss into the neutral mode. "
         "Both hot input classes supply the orbital energy seen by the fixed receiver.",
-        ARCHIVE + "README.md#reproducing-the-first-result-from-the-public-evidence-checkout",
+        TESTS + "row_08/fixed_receiver/README.md",
     ),
     SubmissionStep(
         4,
@@ -35,7 +41,7 @@ SUBMISSION_ROUTE = (
         "The theorem extends its persistence to every finite common word of the specified release.",
         "The original repair calibration covers the first five active contacts of a tracial hole. "
         "Establish the independent basis of the recurrent pair service before filing.",
-        ARCHIVE + "2026-11-30-row-04-under-preparation/README.md",
+        TESTS + "row_04/number_closure/README.md#a-stability-test-from-the-original-mismatch-repair-experiment",
     ),
     SubmissionStep(
         9,
