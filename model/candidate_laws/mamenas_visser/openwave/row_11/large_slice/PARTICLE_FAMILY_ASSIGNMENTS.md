@@ -68,6 +68,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Neutral leptons | Two retained comparisons at the mixed seam resolve matching versus crossed prepared orbital tags in the joint parity and one-mark exchange score. Both pooled rates equal one half. Copying the intermediate route removes the contrast. [Two-appointment partner return](lean_lepton_evidence/NEUTRAL_PARTNER_RETURN.md) |
 | Scalar bosons | The trace clock changes on both marked gateways. The tested real weak-triplet action with a marked-load phase has zero neutral cross term and no unbroken neutral combination across 530 preparations. A supplied doublet gives both signatures. [Neutral mixing on the scalar clocks](boson_search/scalar_neutral_mixing/README.md) |
 
+### Closed paths, neutral tag closure and weak half-turns
+
+| Candidate | New observer comparison |
+| --- | --- |
+| Photon | None of the four returns on the six-edge loop responds in 320 held appointments. A least-squares balanced forecast predicts a nonzero return in 229. The active return's calibrated material law is unchanged, and its local store pays every ordinary gain. [Closed optical return](boson_search/closed_return/README.md) |
+| Electron | The prepared X returns have equal terminal material loads and opposite persistent face fluxes. Each oriented flux occurs on one eighth of starts under its respective schedule. The ordinary face has zero measured circulation. [Persistent X loop](lepton_search/persistent_x_loop/README.md) |
+| Neutral leptons | Five of seven held bookings give a click on the third axial line of the frozen neutral chart. The signed return distinguishes opposite input phases at the same populations on those five dates. [Neutral tag closure](lean_lepton_evidence/NEUTRAL_AXIS_LEAKAGE.md) |
+| Scalar and weak bosons | The common triplet pair actions commute under the two perpendicular half-turns throughout both scalar-clock panels. The supplied weak doublet reverses sign under the opposite order. The finite relation excludes an exact weak doublet on this fixed common pair action. [Weak half-turn order](boson_search/weak_order_doublet/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

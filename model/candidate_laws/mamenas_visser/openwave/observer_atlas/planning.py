@@ -214,12 +214,12 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The prepared X exchange carries signed Gauss flux on the same trial as its orbital tag. '
-                'A retained neutral return resolves a tag-dependent parity score. '
-                'The next tests look for <a href="#electron-release">a native persistent current</a>, '
-                '<a href="#photon-absorption">a balanced optical return path</a> and '
-                '<a href="#boson-tags">an electroweak representation attached to the scalar clock</a>. '
-                '<a href="#archive-optical-gateway-gauss">Read the four latest experiments</a>.')
+        text = ('The prepared X loop distinguishes persistent flux at identical final load. '
+                'The held optical loop and weak-order comparisons delimit the ordinary instruments. '
+                'The next tests look for <a href="#electron-release">a native flux record on X</a>, '
+                '<a href="#photon-absorption">a source-linked balanced optical field</a> and '
+                '<a href="#boson-tags">a native weak doublet action</a>. '
+                '<a href="#archive-optical-closed-return">Read the four latest experiments</a>.')
     else:
         text = ('Start the physics work with <a href="#priority-2-reference-work">charged-reference loading work</a> '
                 'and <a href="#priority-22-pairing-excess-work">recoverable work on a colour pair</a>. '

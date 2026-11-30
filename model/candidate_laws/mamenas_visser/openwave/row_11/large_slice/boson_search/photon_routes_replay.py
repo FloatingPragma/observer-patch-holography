@@ -47,11 +47,17 @@ def baseline_words(records, owners):
     return {t: (np.asarray(bank[t]), np.asarray(clicks[t])) for t in dates}
 
 
-def run(impulses=IMPULSES, *, record_booking=None):
-    topology = json.loads(CENSUS.read_bytes())
+def run(impulses=IMPULSES, *, record_booking=None, topology=None, source=None):
+    census_bytes = (
+        CENSUS.read_bytes() if topology is None else json.dumps(topology, sort_keys=True).encode()
+    )
+    source_bytes = (
+        SOURCE.read_bytes() if source is None else json.dumps(source, sort_keys=True).encode()
+    )
+    topology = json.loads(census_bytes)
     owners = topology["enrolled_owners"]
     links = topology["enrolled_links"]
-    archive = baseline_words(json.loads(SOURCE.read_bytes()), owners)
+    archive = baseline_words(json.loads(source_bytes), owners)
     addresses = tuple(int(o["address"]) for o in owners)
     words = np.asarray([o["sector_word"] for o in owners])
     rows = [o["row"] for o in owners]
@@ -327,8 +333,8 @@ def run(impulses=IMPULSES, *, record_booking=None):
             }
         )
     return {
-        "census_sha256": sha256(CENSUS.read_bytes()).hexdigest(),
-        "fetched_records_sha256": sha256(SOURCE.read_bytes()).hexdigest(),
+        "census_sha256": sha256(census_bytes).hexdigest(),
+        "fetched_records_sha256": sha256(source_bytes).hexdigest(),
         "baseline_archive_sweeps": sorted(archive),
         "original_distinct_comparison_bits_checked": len(archive)
         * (len(rows) * 30 + len(links))
