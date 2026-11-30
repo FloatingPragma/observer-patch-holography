@@ -178,7 +178,7 @@ Standard Model multiplet.
 
 ## Evidence, Data And Writing Policies
 
-- [Level-202 formation observer data](research/LSS202_DATA.md) gives the Mamenas–Visser archives and commands for selected S3 ranges and full slices.
+- [OPH simulation archives](research/LSS202_DATA.md) gives simulation cards, observer record formats, and retrieval commands for the Mamenas–Visser, Interval Echo and historical datasets.
 - [Hadron Data Policy](policies/HADRON.md) defines provenance and promotion rules for the hadronic pipeline.
 - [Writing Style Guide](policies/STYLE_GUIDE.md) defines the project’s reader-facing prose conventions.
 - [OpenWave Submission Guidelines](OPENWAVE_SUBMISSION_GUIDELINES.md) bind research,
