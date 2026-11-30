@@ -220,10 +220,10 @@ def next_experiments(route):
                 '<a href="#neutral-tags">charged partners on a transported phase reference</a>. '
                 '<a href="#archive-x-loop-work">Read the four latest experiments</a>.')
     else:
-        text = ('Start the physics work with <a href="#priority-2-reference-work">charged-reference loading work</a> '
-                'and <a href="#priority-22-pairing-excess-work">recoverable work on a colour pair</a>. '
-                'The five parallel comparisons are ranked by how many outstanding rows can reuse their records per '
-                'estimated setup effort. A shared input can advance several rows, each with its own proof obligations.')
+        text = ('Compare a <a href="#priority-24">multi-port charge and boundary flux</a>, '
+                '<a href="#priority-2-charge-conversion">complete rest work</a> and '
+                '<a href="#priority-22-held-work">holding work at calibrated separations</a>. '
+                'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 
 

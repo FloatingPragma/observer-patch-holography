@@ -20,6 +20,8 @@ On the asymmetric control, holding area, volume and integrated curvature fixed s
 
 A fresh stress test gives one more constraint on the ordinary matter readout. Across three source variations the determinant of the two measured repair-energy magnitude bands and the independent modular score is **−0.0571082 [−0.0645020, −0.0497146]**. Any fixed additive price on those bands would give exactly zero. [Fresh counts, finite implication and candidate scope](../gravity_geometry/row26_stationarity/interior_balance/README.md#can-a-common-repair-energy-price-account-for-the-source)
 
+The compensated entropy and area implication applies on the source's clock chart. For pressure on its uncompensated arms, all-start records isolate the controller's signed retained-minus-refused work term. Two renewal clocks give opposite volume changes after independently matching the ordinary seam lengths. A physical work slope requires the original controller's calibrated net costs and a proper-volume change on this source. [Controller records, clocks and finite implication](../gravity_geometry/row26_stationarity/controller_volume/README.md)
+
 The full-cell measurements, raw-count audit and Lean proofs replay from the RER root with the repository Python environment.
 
 ~~~sh

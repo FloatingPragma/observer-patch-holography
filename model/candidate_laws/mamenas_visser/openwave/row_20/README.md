@@ -1,5 +1,9 @@
 # Does an electric source change a distant clock?
 
+At fixed stations, changing the enabled home gateway changes the authenticated range and the retained-marker transit on the charge board and on documented cuts of the level-13 and level-202 carriers. Cutting the intermediate relays erases every distant reply with a successful adjacent control. [Terminal relay cut and independent clocks](relay_cut/README.md)
+
+The retained material marker and the authenticated relay clock give incompatible range scales on the intact 320-owner board. The held third port resolves the difference at both stations. [Two rulers at the charge ports](independent_rod/README.md#a-material-ruler-at-the-same-charge-ports)
+
 On the 320-cell federation an independent first-arrival forecast covers all 22 held test-body work readings with the original calibrated source. A spherical logarithm covers fourteen. Inverse-distance forecasts from the surveyed chord or the relay clock cover two each. The independently ranged relays and the work receivers occupy a screen. [Larger-board results](boundary_arrival/README.md#one-source-and-reference-on-the-320-cell-board)
 
 A single mechanically calibrated source on the intact federation gave different work at two receivers with identical measured source and reference ranges. [Three radar directions and held test-body work](single_source_axes/README.md)

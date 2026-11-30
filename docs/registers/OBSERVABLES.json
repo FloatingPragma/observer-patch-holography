@@ -6052,7 +6052,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "Local storage predicts both resting transfers, while measured recoil excludes the tested electron assignments and a physical charged spin carrier with matching rest and recoil remains to be identified.",
+   "why": "Native loading and return conserve total inventory across all nine settings, while independently calibrated control rates and work resolve a supplied cross-inventory energy shift.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -6065,7 +6065,11 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/PhysicalScale.lean",
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/WindowEscape.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/LocalReturn.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/LocalReturn.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/smart_batch/ObserverComparisons.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/held_native_recoil/HeldRecoil.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/pair_removal_spectroscopy/NativeReference.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/reversible_charging/ChargingContrast.lean"
    ],
    "model": [
     "model/candidate_laws/mamenas_visser/openwave/row_02/common_recoil/README.md",
@@ -6141,11 +6145,18 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/results.json",
     "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/pair_removal_spectroscopy/reservoir_odds.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/pair_removal_spectroscopy/reservoir_odds.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/held_native_recoil/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/pair_removal_spectroscopy/native-reference.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/reversible_charging/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/reversible_charging/measure.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
+    "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
+    "paper/executable_observer_construction.tex"
    ]
   },
   {
@@ -7377,13 +7388,15 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "Two static charges interact through a potential that falls as 1/r, with a strength set by alpha.",
-   "why": "A recovery has to produce the inverse-distance law from one elementary charge and derive its strength from the mechanism.",
+   "why": "Changing the enabled gateway alters both ranging clocks at fixed endpoints, while cutting intermediate relays erases the distant key required to enroll an interior charge measurement.",
    "premises": [
     "PR-54"
    ],
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_01_charge/compact_boundary/QuietBoundary.lean",
-    "Lean/Screen/DiscreteCoulombGreen.lean"
+    "Lean/Screen/DiscreteCoulombGreen.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/smart_batch/ObserverComparisons.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/relay_cut/TerminalCut.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7404,11 +7417,16 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/fresh_arrival/README.md",
     "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/radial_probe/results.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/radial_probe/finite_pin/results.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/cycle_flux/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/cycle_flux/results.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/independent_rod/material_ruler.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/independent_rod/material_ruler.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/relay_cut/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/relay_cut/__main__.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
+    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
+    "paper/executable_observer_construction.tex"
    ]
   },
   {
@@ -7465,14 +7483,16 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Quarks are confined by a potential that grows linearly with separation, with a string tension of about 1 GeV/fm.",
-   "why": "Confinement explains why free quarks are never seen, so a model has to produce a linear potential between identified colour charges.",
+   "why": "The native discharge distinguishes pairings at both keyed ranges, while holding work at calibrated physical distances and an independent colour identification are needed for string tension.",
    "premises": [],
    "lean": [
     "Lean/Screen/EndpointGroundWork.lean",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/MobileString.lean",
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/JointMeters.lean",
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/IndependentBanks.lean",
-    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean"
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/smart_batch/ObserverComparisons.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/ranged_extraction/RangedExtraction.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7530,10 +7550,17 @@
     "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/PROOF.md",
     "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/INFERENCE.json",
-    "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/RECORDS.json"
+    "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/RECORDS.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/interacting_link/two_receivers.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/interacting_link/two_receivers.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/interacting_link/transported_discharge.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/ranged_extraction/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/ranged_extraction/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/ranged_extraction/held_calorimetry.py"
    ],
    "papers": [
-    "paper/executable_observer_construction.pdf"
+    "paper/executable_observer_construction.pdf",
+    "paper/executable_observer_construction.tex"
    ]
   },
   {
@@ -7599,7 +7626,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The muon decays into an electron and two neutrinos with a mean lifetime of about 2.2 microseconds.",
-   "why": "Muon decay is the cleanest weak process and fixes the Fermi constant, so a model has to reproduce it on identified states.",
+   "why": "Retained material carries a tagged charge unit, while ordinary bookings change the axial reading without delivering it to the receiver and the physical weak current requires a different identification.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/NeutralEjecta.lean",
@@ -7610,7 +7637,8 @@
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/level_transfer/ObserverTransfer.lean",
     "model/candidate_laws/interval_echo/openwave/row_24_decay/fork/ChargeWitness.lean",
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/RecordTransfer.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/RecordTransfer.lean",
+    "model/candidate_laws/mamenas_visser/openwave/observer_atlas/smart_batch/ObserverComparisons.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7648,11 +7676,14 @@
     "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/results.json",
     "model/candidate_laws/mamenas_visser/openwave/row_24/current_coincidence/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_24/current_coincidence/coherent_arrival.json",
-    "model/candidate_laws/mamenas_visser/openwave/row_24/current_coincidence/extended_routes.json"
+    "model/candidate_laws/mamenas_visser/openwave/row_24/current_coincidence/extended_routes.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/current_coincidence/axial_current.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/current_coincidence/axial_current.py"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-    "paper/executable_observer_construction.pdf"
+    "paper/executable_observer_construction.pdf",
+    "paper/executable_observer_construction.tex"
    ]
   },
   {
@@ -7681,7 +7712,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Masses attract with an inverse-square force of strength G, the Newtonian limit of general relativity.",
-   "why": "Spherical clocks and releases agree at supplied G, while the grounded cubic energy–lapse family with the specified gap and signal speed overshoots the ordinary dimensionless electron gravitational coupling by more than 3.78 × 10^42.",
+   "why": "Ordinary gravitational response matches at supplied G, while the conditioned source requires independently calibrated controller work and proper strain to infer pressure.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean",
@@ -7692,7 +7723,8 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/physical_boundary/Boundary.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/Conditioned.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_volume/ControllerVolume.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7734,9 +7766,13 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/certificate.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/held-results.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/results.json",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/equal_area_control/RECEIPT.json"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/equal_area_control/RECEIPT.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_volume/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_volume/measure.py"
    ],
-   "papers": []
+   "papers": [
+    "paper/executable_observer_construction.tex"
+   ]
   },
   {
    "id": "ow-27-gravity-local-metric",

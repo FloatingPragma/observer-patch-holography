@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "reversible_charging": ("Measure reversible charging across inventories", OPENWAVE / "row_02/reversible_charging/README.md"),
+    "ranged_extraction": ("Compare native extraction at two keyed pair separations", OPENWAVE / "row_22/ranged_extraction/README.md"),
+    "relay_cut": ("Test for a keyed return with intermediate surface relays disabled", OPENWAVE / "row_20/relay_cut/README.md"),
+    "controller_volume": ("Meter all-start controller flags and compare two volume clocks", OPENWAVE / "gravity_geometry/row26_stationarity/controller_volume/README.md"),
     "smart_batch": ("Smart route first batch", HERE / "smart_batch/README.md"),
     "current_coincidence": ("Charged-family and neutral-mode coincidences", OPENWAVE / "row_24/current_coincidence/README.md"),
     "held_current_release": ("Charge and emitted-line records on held sphere donors", OPENWAVE / "row_24/current_coincidence/README.md"),

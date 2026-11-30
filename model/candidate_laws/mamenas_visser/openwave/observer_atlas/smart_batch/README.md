@@ -10,6 +10,15 @@ Two simulated observer stations compared five premises in the Mamenas–Visser A
 | [OW-24](#ow-24--charge-continuity-with-the-actual-neutral-emission) | With the actual emitted product, the circuit gave 7.82% all-positive arrivals at the final port versus 4.69% with the incoming order recorded. Summing over all signs gave 37.5% in both arms. A held phase analyzer distinguished the actual emission from the opposite circular standard. | Coherent route formation under registered service and an independent species-sensitive current record. |
 | [OW-26](#ow-26--work-on-the-uncompensated-volume-arms) | At the negative full-strength setting, the clock-volume change was about −0.003240 tick³. Both stations put additive store-work changes inside ±0.0000453 energy units while resolving a joint-deposit change. | Whole-cycle work and a proper-volume calibration on the same preparation. |
 
+## Four tests on the Smart route
+
+- **OW-02**. The measured four-outcome odds follow the finite inventory. Four, six and eight ports give ratios of 1/4, 4/9 and 9/16. A supplied common bath distinguishes two loading penalties. [Preparation, records and replay](../../row_02/pair_removal_spectroscopy/README.md)
+- **OW-22**. On the transported pair the common weight gains a rung on 3/8 of coherent and 1/4 of copied upper events. Both pairs deliver one half rung to the receivers. The selective gain exceeds the extra sign cost on either supplied reset. [Preparation, records and replay](../../row_22/interacting_link/README.md)
+- **OW-20**. The calibrated marker and keyed echo pass the line-guide test. On the intact 320-owner board their inferred scale intervals at ports 27 and 207 are disjoint at both stations. [Preparation, records and replay](../../row_20/independent_rod/README.md)
+- **OW-24**. The formed X donor loses 0.07683 axial units with zero receiver gain and zero crossings. A retained axial control gives one half for each of the three readings. [Preparation, records and replay](../../row_24/current_coincidence/README.md)
+
+The [finite implications](ObserverComparisons.lean) give the tests for a common activity, total captured work, a common range scale and local continuity.
+
 ## OW-22 · Fusion at matched one-port spectra
 
 For both gateway extractions, the visitor wrote the same link and passed the same null gateway. Each port had the archived line weights approximately (0.49232, 0.25384, 0.25384), checked in separate line banks. For these diagonal preparations the sequential SWAP sign product has mean equal to the probability that all three line labels coincide. Independent labels give the sum of the cubes of the weights. Sharing the two receiver labels gives the sum of squares. Sharing the visitor's label as well gives one. Both stations resolved all three at both exits. The maximum simultaneous counting half-width for the sequential means was 0.00210. This establishes sensitivity to the supplied three-stock correlations on the actual writer and gateway. Ordinary permutation measurements explain the results on every arm. [Counts](ow-22.json.gz) · [Native writer and permutation identity](../../row_22/transported_fusion/README.md)

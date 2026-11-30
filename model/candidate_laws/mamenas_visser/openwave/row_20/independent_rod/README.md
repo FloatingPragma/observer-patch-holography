@@ -47,3 +47,17 @@ OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error \
   "$USB" "$PILOT/pilot.records.npz" "$PILOT/pilot.topology.npz" \
   "$LONG/center.records.json"
 ```
+
+## A material ruler at the same charge ports
+
+Launch a retained material marker at port 0 on the intact 320-owner board. After its first departure, each receiver latches whether the marker reaches it before returning home. Equal offer rates and the measured one-half transfer probability on unlike stocks make the next *move* uniform over incident edges. Skipping waits preserves the order of local visits. Both simulated stations record the joint three-target visit mask for 131,072 independent excursions, including launches that hit none. The keyed two-rail echo at the same ports supplies the other ruler. The charge-source and rotor readings at 27 and 192 come from the registered work experiment. Port 207 is a held range check.
+
+| Port | Keyed half-return ticks $d$ | Probability $p$ of a material visit before return, from the calibrated walk |
+| --- | ---: | ---: |
+| 27 | 5 | 0.123411 |
+| 192 | 4 | 0.159755 |
+| 207 | 9 | 0.102921 |
+
+The material length is proportional to $1/p$: for a walk starting at a single fixed home, $p=1/(d_0 R_{0i})$, where $d_0$ is the home degree and $R_{0i}$ is the effective resistance of the unit-edge network. This also makes the rod proportional to the mean commute duration on this board with a fixed home clock. The harmonic first-hit calculation independently predicts all six measured probabilities across the two stations. On the one-dimensional calibration guide both stations authenticate the three echo lengths and the same forward walker resolves $p=1/d$ at each target. Delivering the original comparison stock preserves the local sign probabilities and parks the marker. A single conversion between the two rulers therefore requires $dp$ to agree. On the charge board the two station intervals for this product lie inside [0.5964, 0.6456] at port 27 and [0.8886, 0.9759] at 207, with the simultaneous binomial allowance. Those intervals are disjoint at each station. This rejects the material-to-relay calibration over the three ports. An interior charge-work claim requires an independently addressed receiving event and a ruler that transfers to it. [Excursion instrument](material_ruler.py) · [Individual trajectory sampler](material_excursions.cpp) · [Joint visit counts](material_ruler.json) · [Common-scale implication](../../observer_atlas/smart_batch/ObserverComparisons.lean)
+
+Replay from the repository root with `OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.observer_atlas.smart_batch.compare 20`.
