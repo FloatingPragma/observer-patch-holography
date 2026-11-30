@@ -288,10 +288,13 @@ def test_mamenas_visser_package_and_historical_id_recover_the_same_evidence():
     assert row['full_credit']['source'].endswith('row_04/independent_release/records.json')
     assert 'model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md' in row['evidence']
     assert 'model/candidate_laws/mamenas_visser/openwave/row_04/results.json' in row['evidence']
-    for key in ('OW-02', 'OW-03'):
+    for key in ('OW-02', 'OW-03', 'OW-08'):
         case = ev.criterion(result, key)
         assert case['status'] == 'partial'
         assert case['demonstrated_measurement']['source'] in case['evidence']
+    pair = ev.criterion(result, 'OW-08')
+    assert pair['demonstrated_measurement']['source'].endswith('row_08/fixed_receiver/README.md')
+    assert 'preloaded energy' in pair['note']
 
 
 def test_readout_matches_the_original_measurement_and_scope_is_preserved():
