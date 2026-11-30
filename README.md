@@ -5,7 +5,7 @@
 <p align="center">
   <img src="assets/oph-schematic.png" alt="Observer Patch Holography schematic. Primitive observers on an icosahedral carrier read, record and act. Overlapping observer patches on a holographic screen agree on shared records, which become shared facts. From inside, one patch encodes a whole history: an emergent spacetime with three space dimensions and one time, where gravity appears as geometry." width="100%">
 </p>
-<p align="center"><b><a href="https://status.floatingpragma.ai/">Research status</a> · <a href="https://philpapers.org/rec/MUEFOC">Synthesis paper</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Paper stack</a> · <a href="https://oph-book.floatingpragma.ai/">Book</a> · <a href="https://floatingpragma.ai/faq/">Reality FAQ</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Notebook</a> · <a href="https://floatingpragma.ai/oph/simulation">Simulation</a></b></p>
+<p align="center"><b><a href="https://philpapers.org/rec/MUEFOC">Synthesis paper</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Paper stack</a> · <a href="https://oph-book.floatingpragma.ai/">Book</a> · <a href="https://floatingpragma.ai/faq/">Reality FAQ</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Notebook</a> · <a href="https://floatingpragma.ai/oph/simulation">Simulation</a></b></p>
 
 <p align="center">
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/ci.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -46,13 +46,13 @@ candidate repair laws to the test. Each one prepares something on the sphere,
 lets the law run, and asks what the simulated observers read from their own
 detectors and whether they agree.
 
-Two laws compete on the same carrier. [Interval Echo](model/candidate_laws/interval_echo/README.md)
-is the main candidate, and the [Mamenas-Visser law](model/candidate_laws/mamenas_visser/README.md),
-found by Piotr Mamenas and Maarten Visser, is its close competitor. Each law
-has a [scorecard](model/candidate_laws/CANDIDATE.md) against the
-[shared criteria](model/evaluation/SCORECARD.md), the
-[research status page](https://status.floatingpragma.ai/) lists every
-observable OPH has to reproduce, and the laws also compete on
+Our primary focus is to find the correct repair law, the one under which the
+simulated spacetime behaves exactly like ours. Two laws are under test on the
+same carrier: [Interval Echo](model/candidate_laws/interval_echo/README.md),
+the main candidate, and the [Mamenas-Visser law](model/candidate_laws/mamenas_visser/README.md),
+found by Piotr Mamenas and Maarten Visser. The public experiments and
+simulation data are at [floatingpragma.ai/experiments](https://floatingpragma.ai/experiments/).
+The goal is to pass verification of the 31 criteria on
 [OpenWave](https://github.com/openwave-labs/openwave), an open platform that
 runs candidate models side by side.
 
@@ -238,8 +238,7 @@ the gentlest introductions.
 
 The most valuable contribution is a candidate law that fulfils more premises
 of the finite theorems on the fixed carrier, or a failure of a candidate shown
-on its observers' records. The [scorecard template](model/evaluation/SCORECARD.md)
-and the
+on its observers' records. The
 [research issues](https://github.com/FloatingPragma/observer-patch-holography/issues?q=is%3Aissue+is%3Aopen+label%3Aprogram%3Aphysics)
 set out the work.
 Main-branch PDFs are source previews; deposited releases
