@@ -30,6 +30,8 @@ At the common near clock, the post-comparison current pointer reads zero for eac
 
 Two precommit phases agree on every sharp sign law. A supplied partial read gives tagged current of magnitude 0.6, with zero pooled current and half energy pickup. Rephasing moves that response to a different quadrature. [Observer records and finite implication](../row_20/before_sign_current/README.md)
 
+The native replay matches 29,760 comparison bits and 2,880 terminal bits. Material phases reverse at the same paired sharp count law. Two supplied phase links produce opposite tagged currents from the same native records. [Observer records and finite implication](../row_20/native_phase_reference/README.md)
+
 ## Colour detection before physical tension · OW-12 and OW-22
 
 The enrolled binary writer obeys a two-defect path theorem. Three identical odd writes remain odd, whereas three fundamental SU(3) centre factors multiply to one. Recalibrating the string tension cannot repair this distinction. At the same time, a measured twist of 120 degrees is visible on a coherent control, while the sharp-sector pair has exactly identical booked records with and without the twist for every finite history of the specified instrument. The fractional-impulse experiment independently allows either central charge on the same surrounding loop. First demonstrate a centre-sensitive endpoint comparison on the actual candidate material and retain its reference. Only then use the existing screening and work meters to test a physical colour interpretation. Centre sensitivity is one discriminator; additional evidence must identify the colour representation. [Finite parity work](../row_22/flux_work/README.md) · [All-history twist proof and control](../row_22/native_twist/PROOF.md) · [Charge and winding controls](../row_12/README.md)
@@ -59,6 +61,8 @@ Directed bounds exclude both roots on 1,052,676 composition and placement pairs.
 At four zero debits the positive-sign unchanged-output pair has probability one quarter for matching marked material and one sixteenth for clear and orthogonal marked controls. The native signed cubic quadrature is zero. [Observer records and finite implication](../row_22/material_native_centre/README.md)
 
 The transported circular line gives a signed reading of about 0.110 in magnitude on the matched clear reference. Conjugation or reversing the contact order flips its sign. The marked code gives zero because its sector overlap is zero. [Observer records and finite implication](../row_22/native_nonreal_material_contact/README.md)
+
+The retained far triangle transfers the neutral orientation to the marked return. Its signed mean reverses under conjugation and vanishes on the near, copied and ordinary controls. The four recorded work debits precede the bridge. [Observer records and finite implication](../row_22/native_coherent_sector_bridge/README.md)
 
 ## Eliminate a blind mass reader · OW-02, OW-09 and OW-21
 
@@ -94,6 +98,8 @@ All nine authentic sign prefixes leave the handed contour unchanged. Retained in
 
 Endogenous signs on both archived triangles resolve orbital quadratures that reverse with the conjugate probe. Their charge-only mean is exactly zero, while a planted scalar is resolved. Orbital work survives refund. [Observer records and finite implication](../row_02/fresh_native_contour/README.md)
 
+The fixed circular neighbour produces probe-even signed responses of about 0.02749 and 0.02668. Reversing the neighbour flips the response. Acceptance and fringe contrast reject a purely terminal scalar on both gateways. [Observer records and finite implication](../row_02/held_oriented_lender_source/README.md)
+
 ## An ordinary calibration shared by two gravity questions · OW-26 and OW-19
 
 The twelve-tag cell supplies local stationarity. The independent cap-composition test supplies a separate exclusion: the mean modular collar changes linearly with the number of independent identical copies, while the signed-action standard deviation has the required square-root scaling. A changed comparison erases the collar and preserves the action distribution. Consequently the fluctuation measurement alone cannot identify gravitational coupling to the collar. Establish ordinary stress and geometry on a common preparation first. If the collar and the changed-comparison control can be implemented on that same region, compare their independently normalized active-source readings, including pressure, at the same ordinary coupling. The gravity subtraction theorem additionally requires the proper-ball boost and collar scaling with radius. Finding those premises on common material could serve both ordinary and excess gravity. A galaxy-level comparison also requires the spatial source distribution. [Stationarity implication](../gravity_geometry/row26_stationarity/conditioned_equilibrium/README.md) · [Finite composition theorem and changed comparison](../gravity_geometry/row19_overlap/astronomical_identification/README.md) · [Measured overlap work and gravity premises](../gravity_geometry/row19_overlap/README.md)
@@ -128,3 +134,5 @@ The two retained contacts deliver both original registers with neutral heat on a
 The original passive outlet gives zero double captures. A single-input thermal splitter and a two-product control have identical heat and timing laws. The input counters and signed charge readings distinguish the supplied completions. [Separate outlet and heat records](../row_24/individual_outlet_aperture/README.md)
 
 The middle tag and two socket readings conserve one calibrated gap. The prepared upper tag gives two independently guided lines on about 2.535% of starts at exposure 192. The original selector and circular stock give zero signed crossings. [Observer records and finite implication](../row_24/two_socket_cascade/README.md)
+
+Both stations separate the marked drop from every two-clear sum in 7,200 indexed comparisons. The archived retained face gives a lower relocated mark and two excited clear pickups only with nonzero work. [Observer records and finite implication](../row_24/independent_native_gap_pairs/README.md)

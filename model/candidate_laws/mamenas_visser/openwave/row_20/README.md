@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+The literal formation collar reproduces the archived comparison and terminal records and exports sharp sign bytes. Independent native material clocks resolve opposite phase orientations around a reciprocal gateway return, with identical shared sign laws. Supplied pre-commit phases can then disagree on the auxiliary current while fitting the same ordinary records. [Native phase reference and sign interface](native_phase_reference/README.md)
+
 A supplied partial phase read before sharp commitment gives a tagged current of magnitude 0.6 on the admitted one-rung releases. A quarter-turn of the pointer phase moves the response from Y to X while preserving the entire sharp sign law. A fresh sharp commitment erases it, and the original sign-only ordinary delivery has zero corrected pickup. [Before-sign current and independent dwell](before_sign_current/README.md)
 
 The admitted one-rung retained comparison gives half delivery but zero at the signed post-comparison SWAP commutator pointer. A supplied coherent exchange gives opposite signed readings at the same energy partition, with the joint meter unchanged. Equal-weight mixtures of up to three native seams leave the held opposite route without a common first-moment clock. [Joint current, energy and delay](joint_current_aperture/README.md)

@@ -221,10 +221,10 @@ def next_experiments(route):
                 '<a href="#boson-tags">a native scalar return with matched timed fields</a>. '
                 '<a href="#archive-ranged-optical-steps">Read the four latest experiments</a>.')
     else:
-        text = ('Hold <a href="#priority-2-held-oriented-lender-source">an independently oriented lender source</a>, '
-                'test <a href="#priority-22-native-coherent-sector-bridge">a native phase-sensitive contact on the marked code</a>, '
-                'enroll <a href="#priority-20-native-comparison-phase-reference">a native precommit phase reference</a>, '
-                'and join <a href="#priority-24-native-two-emission-source">two outputs to a signed daughter</a>. '
+        text = ('Echo <a href="#priority-2-source-echo-scalar">the oriented lender source</a>, '
+                'test <a href="#priority-22-bridge-material-holonomy">a material cyclic phase across the bridge</a>, '
+                'enroll <a href="#priority-20-live-coherent-comparison-record">a live precommit comparison record</a>, '
+                'and identify <a href="#priority-26-identify-native-reset-sink">the native controller energy sink</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

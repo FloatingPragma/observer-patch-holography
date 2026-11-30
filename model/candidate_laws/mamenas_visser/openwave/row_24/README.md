@@ -98,6 +98,8 @@ On two separately clocked guides, the original one-mode register gives zero doub
 
 A supplied second socket lets the original conserving source leave two independently readable occupations. Its middle launch stays on a three-vertex, single-gap record graph at every visit. The upper control produces two guided deposits on about 2.535% of starts at 192 exposures. Separate signed link records are zero on the original selector and circular carrier. [Two-socket comparison and finite occupation bound](two_socket_cascade/README.md)
 
+Across the full native single-seam clock catalogue, both stations exclude an exact match between any marked drop and two positive clear increments on 7,200 indexed comparisons. On the original level-202 marked face the retained controls produce a lower signed daughter and both occupied clear outputs, with a measured nonzero work requirement on every such record. [Independent gaps, signed crossing and work records](independent_native_gap_pairs/README.md)
+
 ## Counts, calibration and replay
 
 The new comparisons cover the two simulated observers under their original frozen instruments. Per-bin Clopper–Pearson intervals, Hoeffding bounds for independent weighted means, and the exact zero-count bound use a family allowance of 4,096 and total error probability 0.01. Blank reuse across settings is covered by the union bound. For three-outcome flight readouts the probability-difference bound applies to every component before maximizing. For a zero over independent but differently prepared starts, the product of their no-event probabilities is at most \((1-\bar p)^N\) by the arithmetic–geometric mean inequality. The reported pooled upper bound concerns that exposure-weighted mean.

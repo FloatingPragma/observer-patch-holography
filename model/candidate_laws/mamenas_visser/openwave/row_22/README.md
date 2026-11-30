@@ -1,5 +1,7 @@
 # Does separating the colour pair advance a clock?
 
+A retained native triangle transfers the independent neutral emitter's orientation to the marked port-9 return on the four-work code. Conjugating the probe reverses the marked reading. The copied route, parked middle rotation and ordinary posted service each remove it. An independent cubic address phase leaves the local marked polarimeter unchanged. [Coherent orientation bridge and complete records](native_coherent_sector_bridge/README.md)
+
 On the four-work code, the independently emitted conjugate probes give opposite signed contact readings near ±0.110 in the work-matched clear comparison. The marked source keeps zero signed phase because its sector is orthogonal to the delivered neutral line. Both sectors register the supplied cyclic route phase with matched work. [Independent circular emission and fixed-work contact](native_nonreal_material_contact/README.md)
 
 At a fixed route and four-zero-debit held word, the native two-contact return gives probability one quarter on marked material and one sixteenth on the clear or orthogonal-standard comparison. The signed phase remains real. A separate cyclic address shift gives the cubic quadrature on both sectors with identical work marginals on its paired controls. [Source-selective contact and cubic comparison](material_native_centre/README.md)
