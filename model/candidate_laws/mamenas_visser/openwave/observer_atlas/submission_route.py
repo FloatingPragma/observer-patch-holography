@@ -21,22 +21,21 @@ SUBMISSION_ROUTE = (
     SubmissionStep(
         8,
         "Antimatter and annihilation",
-        "On the retained preparation, opposite source charges disappear and the same neutral "
-        "product delivers positive energy to a matched receiver. The first sharp comparison "
-        "erases stock order on both signs, and the parked field meter also returns work on bypass.",
-        "Measure the loss of pair-formation or field energy on the release that delivers "
-        "the neutral energy. A fresh confirmation needs an agreed task, public source "
-        "and publication revisions, and an audit of the outgoing row and candidate pin.",
-        ARCHIVE + "README.md#reproducing-the-first-result-from-the-public-evidence-checkout",
+        "Opposite source charges disappear and a matched receiver records neutral transfer "
+        "of preloaded orbital energy at the booked source seam. The local row assessment is Partial. "
+        "A parked field meter records work with or without the collision.",
+        "Measure a loss of pair-formation or field energy on the release that delivers "
+        "the neutral excitation. Full-credit filing remains on hold.",
+        "/sources/ow08_fixed_receiver",
     ),
     SubmissionStep(
         4,
         "Particle stability",
         "The two readers found the hidden polarized port on all 60 tested panels. "
         "The theorem extends its persistence to every finite common word of the specified release.",
-        "Select the mixed-input endpoint rule independently, or prove survival for every "
-        "admissible rule. Freeze fresh releases and have blinded readers locate the excitation.",
-        ARCHIVE + "2026-11-30-row-04-under-preparation/README.md",
+        "The original repair calibration covers the first five active contacts of a tracial hole. "
+        "Establish the independent basis of the recurrent pair service before filing.",
+        "/sources/repair_fixed_points",
     ),
     SubmissionStep(
         9,

@@ -1,6 +1,6 @@
 # New simulation material and submission readiness
 
-**OW-08 remains the first submission candidate.** The new material strengthens its transport explanation and supplies reproducible formation records for context. No newly inspected material clears another complete row for filing. This is a triage of all 31 current Mamenas–Visser assessments and selected recent studies, with fresh bounded checks. It is not a replacement for each row's independent exact-version G6 audit. [Input hashes and row screen](CHECKS.json)
+**This triage applies to the source and assessments bound in its checks.** The [active filing assessment](../REVIEW.md) includes the fixed-receiver energy-provenance result: OW-08 has a local Partial grade and a scientific filing hold. The calculations and source-access checks below retain their recorded scope. [Input hashes and row screen](CHECKS.json)
 
 The observer-first inference remains the rule: a measurement of the exact antecedent on the theorem's construction closes that premise. Once all premises hold, credit the resulting observable. A direct detector of the inferred consequence is unnecessary. A result on a different source, preparation, clock or controller needs an explicit transfer implication. A larger simulation does not establish that transfer by itself.
 
