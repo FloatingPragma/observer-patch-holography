@@ -15,7 +15,7 @@ from .global_bound import cover, profile
 
 
 def test_complete_archived_receipt():
-    assert json.loads(json.dumps(acquire())) == json.loads(RECEIPT.read_bytes())
+    assert json.dumps(acquire(), separators=(",", ":"), sort_keys=True) + "\n" == RECEIPT.read_text("utf-8")
 
 
 def vertices(panels):
@@ -82,6 +82,10 @@ def test_refusals_counts_and_date_binding(tmp_path):
     owner, = raw["owners"]
     sample = {"run": raw["run"], "owners": [dict(owner, history=[owner["history"][i] for i in (0,178,999)])]}
     check_sample(sample, raw)
+    wrong_type = json.loads(json.dumps(sample))
+    wrong_type["owners"][0]["history"][0]["sweep"] = True
+    with pytest.raises(ValueError, match="query"):
+        check_sample(wrong_type, raw)
     sample["owners"][0]["history"] = sample["owners"][0]["history"][::-1]
     with pytest.raises(ValueError, match="query"):
         check_sample(sample, raw)
@@ -96,5 +100,8 @@ def test_refusals_counts_and_date_binding(tmp_path):
     with pytest.raises(ValueError, match="ports"):
         check_face({"triangle": [10, 7, 0], "clocks": [{}, {}]}, (10, 0, 7))
     with pytest.raises(ValueError, match="counts"):
-        phase({"ramsey_counts": [[-1, SHOTS+1], [0, SHOTS]]})
+        phase({"ramsey_counts": [[-1, SHOTS+1], [0, SHOTS]]}, np.pi/2)
+    half = SHOTS//2
+    with pytest.raises(ValueError, match="quadratures"):
+        phase({"ramsey_counts": [[half, half], [half+1, half-1]]}, np.pi/2)
     assert tick_counts({"click_word_A": 2}, {"click_word_A": 4}, "A", (0, 1, 2)) == (0, 1, 1)

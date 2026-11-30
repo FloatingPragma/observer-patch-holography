@@ -7,12 +7,13 @@ from functools import lru_cache
 from hashlib import sha256
 import gzip
 import json
-from math import atan2, ceil, floor, log, pi, sqrt
+from math import atan2, ceil, cos, floor, pi, sin
 from pathlib import Path
 
 import numpy as np
 
 from model.experiments.mamenas_visser_formation import reference
+from ...observer_atlas.smart_batch.records import radius
 from ...row_11.native_face_census.measure import faces
 from .coverage import compatible, maximum
 from .global_bound import cover
@@ -34,7 +35,7 @@ def read_bound(path, expected):
     return data
 
 
-def phase(book):
+def phase(book, expected):
     pairs = book["ramsey_counts"]
     if len(pairs) != 2 or any(len(pair) != 2 or sum(pair) != SHOTS
                                or any(type(n) is not int or n < 0 for n in pair)
@@ -42,16 +43,21 @@ def phase(book):
         raise ValueError("Invalid Ramsey counts")
     x, y = [(a-b)/SHOTS for a, b in pairs]
     angle = atan2(y, x)
-    # Same family and probability-quantization allowance as the source banks.
-    error = 4*(sqrt(log(2*65536/0.01)/(2*SHOTS)) + 2e-12)
+    # A signed quadrature is twice its observed binary proportion minus one.
+    margin = radius(SHOTS)
+    if max(abs(x-cos(expected)), abs(y-sin(expected))) > 2*margin:
+        raise ValueError("Ramsey quadratures disagree with the native rotation")
+    error = 4*margin
     if not 0 < angle-error < angle+error < pi:
         raise ValueError("Phase branch unresolved on this pinned panel")
+    if not angle-error <= expected <= angle+error:
+        raise ValueError("Native phase outside the measured interval")
     return angle-error, angle+error
 
 
-def visits(clock):
-    a, b = phase(clock["one"])
-    c, d = phase(clock["block"])
+def visits(clock, reference_angle):
+    a, b = phase(clock["one"], reference_angle)
+    c, d = phase(clock["block"], 10*reference_angle)
     return c/b, d/a
 
 
@@ -93,11 +99,9 @@ def check_face(book, ports):
 def check_sample(sample, source):
     """Compare the direct packed-archive query with the published centre cut."""
     owner, = source["owners"]
-    sampled, = sample["owners"]
     dates = (1, 179, 1000)
-    if (sample["run"] != source["run"] or
-            sampled["owner"] != owner["owner"] or sampled["sector_word"] != owner["sector_word"] or
-            sampled["history"] != [owner["history"][date-1] for date in dates]):
+    expected = dict(source, owners=[dict(owner, history=[owner["history"][date-1] for date in dates])])
+    if json.dumps(sample, sort_keys=True) != json.dumps(expected, sort_keys=True):
         raise ValueError("Direct range query differs from the enrolled centre records")
 
 
@@ -114,7 +118,10 @@ def acquire(archive=CENTER, range_sample=None):
     if (word != 1 << ports[0] or len(history) != 1000 or
             set(books) != {str(i) for i in range(1, 1000)} or source["clock_trials"] != SHOTS):
         raise ValueError("Wrong enrolled face, calendar or shot count")
-    timing = [[visits(c) for c in station] for station in source["timing_banks_marked_then_both_clear"]]
+    clock_rotor = sum(reference.operators(0, 1, 1, 8))[3:, 3:]
+    reference_angle = float(np.arccos((clock_rotor.trace().real-1)/2))
+    timing = [[visits(c, reference_angle) for c in station]
+              for station in source["timing_banks_marked_then_both_clear"]]
     daily = [native_words(row, ports, i) for i, row in enumerate(history)]
     groups, panel, flags = [], [], Counter()
     date_records, all_rates, separate = [], [], []
@@ -131,9 +138,7 @@ def acquire(archive=CENTER, range_sample=None):
             actual.append(float(np.arccos(np.clip((rotor.trace().real-1)/2, -1, 1))))
         rate_bounds, outcomes = [], []
         for station, node, watches in zip("AB", book["clocks"], timing, strict=True):
-            angles = [phase(raw) for raw in node["phase_banks"]]
-            if any(not lo <= truth <= hi for (lo, hi), truth in zip(angles, actual, strict=True)):
-                raise ValueError(f"Dated native phase outside count enclosure on sweep {date}")
+            angles = [phase(raw, truth) for raw, truth in zip(node["phase_banks"], actual, strict=True)]
             rate_bounds.append([scaled((lo/b, hi/a)) for (lo, hi), (a, b)
                                 in zip(angles, watches, strict=True)])
             ticks = tick_counts(history[date-1], history[date], station, ports)
@@ -213,7 +218,7 @@ def main():
     raw = json.dumps(result, separators=(",", ":"), sort_keys=True) + "\n"
     if args.write:
         RECEIPT.write_text(raw, encoding="utf-8", newline="\n")
-    elif json.loads(raw) != json.loads(RECEIPT.read_bytes()):
+    elif raw != RECEIPT.read_text(encoding="utf-8"):
         raise SystemExit("Clock-transfer receipt differs")
     print("Station hull:", result["global_cover"]["upper"],
           "Common rates:", (result["shared_rate_cover"]["attained"], result["shared_rate_cover"]["upper"]),

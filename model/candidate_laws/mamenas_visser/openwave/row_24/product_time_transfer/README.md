@@ -22,6 +22,8 @@ Requiring one underlying rate in the intersection of both station intervals give
 
 ## Using the local detector as a clock
 
+The terminal clicks come from the full formation run, which also books exterior gateways. The three phase measurements come from separate copies on which the ten internal visits are repeated in order. Their shared sweep labels identify which clock records the calculation pairs. A common proper time for the two apparatuses requires an independent transfer measurement.
+
 Each station can instead use its actual zero, one or two terminal clicks at each port as its count of elapsed ticks in that block. Only a positive count permits division. Both stations obtain three working clocks in 544 windows. Every one of the eight line triples is separated from zero work at each station on all 544. On 320 windows one station stalls and on 135 both stall. All their ticks and admissible triples are retained by date. This is a direct test of the two-sweep optical counting convention. A longer-lived material standard and its transfer to a physical product on the signed release require independent records. OW-24 also requires species identification and a lifetime.
 
 ## Replay
