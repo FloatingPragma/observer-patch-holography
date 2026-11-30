@@ -46,4 +46,8 @@ The book follows the proposed observer history described in its front matter. Th
 
 The shared criteria state what the correct law must do. Each candidate has a scorecard, and the observables register lists what the project reproduces. Physical spectra, a common continuum and the regional entropy and stress estimates required for Einstein dynamics need their own source attachment. [Shared criteria](../model/evaluation/SCORECARD.md) · [Candidate scorecards](../model/candidate_laws/CANDIDATE.md) · [Observables register](../docs/registers/OBSERVABLES.json)
 
+[Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside) explains how
+observer distance and clock records select the level-202 cosmological
+carrier, and which calibrations enter its age and vacuum postdictions.
+
 [Appendix D](47-appendix-d.md) explains reproduction and the scope of the checks.

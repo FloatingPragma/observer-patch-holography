@@ -3,7 +3,7 @@
 This repair under issue #1033 makes the finite evaluator implement the
 existing Pro5 readback definition. It selects no physical source, capacity,
 temperature or clock. The mathematical support criterion in
-`paper/tex_fragments/OBSERVERS_N_CLOSURE_PRO5.tex` already distinguishes exact
+`paper/tex_fragments/PUBLIC_RECORD_CAPACITY.tex` already distinguishes exact
 zero-error recovery from approximate recovery; the old executable did not
 preserve that distinction for sufficiently small positive errors.
 

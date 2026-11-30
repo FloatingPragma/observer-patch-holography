@@ -39,6 +39,7 @@ import ObserverPatchHolography.IcosahedralOrbitStabilizer
 import ObserverPatchHolography.BridgeBoundaries
 import ObserverPatchHolography.EinsteinBranch
 import ObserverPatchHolography.DeSitterCapacityShock
+import ObserverPatchHolography.EinsteinBranch.ObservedSphere
 import EventAlgebra
 import ObserverPatchHolography.YangMillsLemma72
 import ObserverPatchHolography.YangMillsProp81

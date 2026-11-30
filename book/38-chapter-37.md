@@ -88,7 +88,7 @@ The requirement constrains a world and its self-description together. A finite o
 
 Nothing outside supplies the description. Asking what switched the universe on assumes an outside to switch it on from. The demand that picks out this object is the demand that there is no outside. Anybody asking has to supply the outside themselves. Every outside anybody has supplied has needed one of its own.
 
-There is a dividend in that which nobody went looking for. A description obliged to specify the structure it came out of cannot leave a number loose, because a loose number is a second structure answering to the same description, and the fiber has to hold one member. Chapter twenty-nine is where that gets cashed. The grain and the fine-structure constant are written in terms of each other, and the grain also fixes the record capacity and, through it, the cosmological constant. Each version of that loop admits one solution, so a quantity that every other physics has to measure and enter by hand becomes a computed number. The version in which the weak and strong forces take their share of the cell lands two and a half parts per million from the laboratory reading, and the last of that distance is work in progress. Constants are what a world with no outside is not free to leave open.
+Chapter twenty-nine gives two examples of what observers can do with a self-description. The local grain and fine-structure constant have a return map on a declared branch. The level of the cosmological sphere is inferred from distance and clock records. Once observers have selected that integer, the finite geometry fixes the cell count and an independently verified horizon capacity would fix the vacuum term.
 
 ## Three orders
 

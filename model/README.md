@@ -14,6 +14,31 @@ criteria. [Scorecard template](evaluation/SCORECARD.md) · [Candidate scorecards
 
 In the written-field extension a boundary reader follows a signed material load, and a probe detects a confined source 22 cells away. Orbital information can follow the load during transport and stay behind during exchange. On a separate eight-site interacting ring, two neighboring receivers record either signed material unit and recover spin entangled with the sender’s reference on the same trial. An electron assignment requires electric charge and independently calibrated rest mass on the lightest charged-lepton branch. [Written field](candidate_laws/interval_echo/openwave/electron_field/README.md) · [Contact-ring records](candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md)
 
+## Cosmological carrier and calibrated postdictions
+
+The cosmological benchmark takes the observation-selected level **202** as
+a carrier input. Each of the twenty icosahedral faces has four children
+per subdivision and one echosahedron per final triangle. This gives
+exactly **20 × 4²⁰² cells**. Distance ratios and galaxy clock records
+select this integer on the stated area-calibrated horizon and flat
+dust-plus-vacuum branch. The local candidate laws and the smaller replays
+retain their declared levels. [Finite census](executable_model/spherical_carrier.py) ·
+[Distance and clock records](candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md)
+
+Run `python -m model cosmology` for the exact inventory and the
+conditional horizon, vacuum and comoving-clock values. The area and horizon
+identification gives an entropy of **3.369254034 × 10¹²² nats** and
+**Λ ≈ 1.070823 × 10⁻⁵² m⁻²**. The vacuum rate is **55.26745 km/s/Mpc**.
+With the Planck benchmark matter fraction 0.3153, the stated flat
+dust-plus-vacuum history gives **66.7912 km/s/Mpc** at the present epoch
+and a comoving proper age of **13.9183 Gyr**. The vacuum horizon time is
+**17.6920 Gyr**. The joint DESI BAO+CMB flat-ΛCDM comparison places the
+calculated amplitude 4.284 posterior standard deviations below its mean.
+The physical claim requires the calibrated area entropy and the measured
+correctable capacity to describe the same horizon records.
+[Executable postdictions](cosmology.py) ·
+[Horizon implication](../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean)
+
 ## What is where
 
 | Folder | What it holds |

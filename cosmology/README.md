@@ -49,7 +49,17 @@ On the golden source-record family of the spacetime construction, the expansion 
 
 The conditional primordial, background, capacity and dark-sector values are compared with public measurements in the [cosmology postdiction ledger](../code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md), produced deterministically and checked by an independent verifier, with its brackets machine-checked in [Lean](../Lean/ObserverPatchHolography/EinsteinBranch/CosmologyLedgerBrackets.lean); every row is on seen data and carries its class. The tilt FZ-15 and fixed-capacity FZ-13 protocols were frozen on 2026-10-04, with status `frozen_stamped_upgrade_pending` in the [register](../claims/frozen_prediction_register.json); their complete protocols and anchoring requirements govern eligible comparisons. The [primordial registration proposal](../code/cosmology/primordial_freeze/PRIMORDIAL_REGISTRATION_PROPOSAL.md) holds the unadopted tensor FZ-16 and running/isocurvature FZ-17 proposals. The [operative FZ-15 target](../evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md) specifies the tilt comparison.
 
-On the flat constant-vacuum branch, pricing the horizon records fixes a vacuum density once the physical horizon and its length unit are identified. Using an external drag ruler and fitting the matter density to all thirteen DESI DR2 distances gives $\chi^2=17.27$ on nominally twelve degrees of freedom. Using only the radial distance at $z=2.33$ to set matter gives 31.34. When the same noisy calibration is repeated, the tail probability at the all-distance matter fit is 0.140. The physical horizon identification is an input. [Distances, covariance and independent check](../model/candidate_laws/interval_echo/openwave/row_28_acceleration/README.md)
+On the flat constant-vacuum branch, the observation-selected level-202
+carrier fixes the exact census. The calibrated area and physical horizon
+identification give the vacuum amplitude. With the Planck drag ruler
+and the matter coefficient fitted to thirteen DESI DR2 distances,
+the fixed level gives $\chi^2=21.466$ on nominally twelve degrees of
+freedom. Its amplitude lies 4.284 posterior standard deviations below
+the standard flat BAO+CMB mean. The independently calibrated matter
+fraction enters the present age and expansion postdictions. [Executable
+benchmark](../model/cosmology.py) ·
+[Distances and covariance](../model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md)
+
 
 ## Testing the energy carried by overlap records
 

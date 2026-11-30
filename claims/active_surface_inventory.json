@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 3130,
+  "surface_count": 3132,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -236,11 +236,6 @@
       "allowlisted": false
     },
     {
-      "path": "paper/tex_fragments/OBSERVERS_N_CLOSURE_PRO5.tex",
-      "glob": "paper/tex_fragments/*.tex",
-      "allowlisted": false
-    },
-    {
       "path": "paper/tex_fragments/OBSERVERS_REFERENCES.tex",
       "glob": "paper/tex_fragments/*.tex",
       "allowlisted": false
@@ -442,6 +437,11 @@
     },
     {
       "path": "paper/tex_fragments/PROTECTED_RECORD_MEMORY.tex",
+      "glob": "paper/tex_fragments/*.tex",
+      "allowlisted": false
+    },
+    {
+      "path": "paper/tex_fragments/PUBLIC_RECORD_CAPACITY.tex",
       "glob": "paper/tex_fragments/*.tex",
       "allowlisted": false
     },
@@ -897,6 +897,11 @@
     },
     {
       "path": "docs/VIBE_TUTORIAL.md",
+      "glob": "docs/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "docs/archive/global_capacity_selection/README.md",
       "glob": "docs/**/*.md",
       "allowlisted": false
     },
@@ -14917,6 +14922,11 @@
     },
     {
       "path": "Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean",
+      "glob": "Lean/ObserverPatchHolography/**/*.lean",
+      "allowlisted": false
+    },
+    {
+      "path": "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean",
       "glob": "Lean/ObserverPatchHolography/**/*.lean",
       "allowlisted": false
     },

@@ -6,13 +6,14 @@
     python -m model list                    # the candidate laws and their roles
     python -m model evaluate [--write | --check] [--law NAME] [--criterion ID]
     python -m model carrier                 # the checks of the fixed carrier
+    python -m model cosmology               # the declared level-202 cosmology benchmark
 """
 from __future__ import annotations
 
 import json
 import sys
 
-COMMANDS = ('run', 'list', 'evaluate', 'carrier')
+COMMANDS = ('run', 'list', 'evaluate', 'carrier', 'cosmology')
 
 
 def main(argv=None):
@@ -40,6 +41,12 @@ def main(argv=None):
     if command == 'evaluate':
         from .evaluation.evaluate import main as evaluate
         return evaluate(rest)
+    if command == 'cosmology':
+        if rest:
+            raise SystemExit('usage: python -m model cosmology')
+        from .cosmology import postdictions
+        print(json.dumps(postdictions(), indent=2, default=str))
+        return 0
     from .executable_model import carrier, validation
     try:
         result = validation.run(levels=(0, 1, 2))

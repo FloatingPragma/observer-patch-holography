@@ -582,37 +582,13 @@ premises listed for each result.
 The screen-grain proposal
 \(P=\varphi+\sqrt{\pi}/A_T(P)\) has an interval-certified fixed
 point; its laboratory attachment awaits the same-scheme hadronic transport.
-The direct capacity proposal \(N=\log M_0(\mathfrak U_N)\) is not evaluable
-on the incomplete source antecedent. An exact all-rung generation-register
-counterfamily is nonidentifying under its bounded premises, with transported
-controls checked on six finite rungs. Universal membership in the complete
-A1--A3 source class and the executable-to-Lean membership bridge are
-unproved.
-
-A separate common-load branch defines
-\[
-N_0=\pi\exp\!\left(\frac{6\pi}{P\,\alpha_U(P)}\right).
-\]
-On the cited finite collar branch, declared total reserve expectation \(P/4\)
-and six-class equidistribution give presence probability \(P/24\) for each
-declared class, not a load in nats. Physical selection of one blocked class,
-its scalar-weighted presence receipt, and a theorem identifying that
-normalized finite collar-survival factor with the global-capacity survival
-would give
-\[
-N_{\mathrm{pres}}=N_0\left(1-\frac{P}{24}\right).
-\]
-The alternative \(N_{\mathrm{Pois}}=N_0e^{-P/24}\) requires a separate
-mean-count or continuum carrier. The finite source does not select either
-global action. Exact neutral and multiplicative completions of the same local
-survival datum are positive, compose on disconnected cuts and finite
-cut-count regroupings, and disagree after one cut. It also selects neither a
-one-class blocked event, a six-class-total event, nor no capacity action. The
-named-law branch is not evaluable on this declared source class and supplies
-no capacity object for the horizon identity. A stronger target-independent
-source action is required for a positive branch. The comparisons with a Planck
-base-\(\Lambda\)CDM coordinate are retrospective and do not select between
-the branches.
+The cosmological benchmark uses the observation-selected subdivision level
+202. The carrier census is exact. The vacuum postdictions require a
+physical cell area and identification of the correctable records of one
+horizon with its area entropy. The finite public-record theorems establish
+decoding, extension and refinement consequences on the declared source
+families. [Model and calibration](../model/README.md) ·
+[Archive of the earlier global capacity proposals](archive/global_capacity_selection/README.md)
 
 ## Dependency rules
 

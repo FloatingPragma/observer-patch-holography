@@ -4643,22 +4643,15 @@
    "category": "Cosmology",
    "status": "Conditional",
    "what": "The cosmological constant Lambda drives the late-time acceleration of cosmic expansion; its value is about 10⁻¹²² in Planck units.",
-   "why": "With physical de Sitter horizon capacity N, the area and curvature relations give Lambda in Planck units as 3 pi/N, while the physical capacity has yet to be fixed independently.",
+   "why": "On the observation-selected level-202 carrier the assigned horizon entropy gives 2.797289212 times 10⁻¹²², while the physical area and horizon-record calibration still require measurement.",
    "premises": [
+    "PR-205",
     "PR-17",
-    "PR-42",
-    "PR-51",
     "PR-15",
-    "PR-105",
-    "PR-126",
-    "PR-127",
-    "PR-128",
-    "PR-139",
-    "PR-125",
-    "PR-124",
-    "PR-141"
+    "PR-105"
    ],
    "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean",
     "Lean/ObserverPatchHolography/CapacityNonidentifiability.lean",
     "Lean/ObserverPatchHolography/GlobalCapacityAttachment.lean",
     "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/Frame.lean",
@@ -4666,6 +4659,9 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/Level202.lean"
    ],
    "model": [
+    "model/cosmology.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/posterior.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/receiver_capacity/results.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/results.json",
@@ -4716,7 +4712,7 @@
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
     "flagship/from_observer_consensus_to_standard_physics.pdf",
     "docs/FROZEN_PREDICTION_LADDER.md",
-    "paper/tex_fragments/OBSERVERS_N_CLOSURE_PRO5.tex",
+    "paper/tex_fragments/PUBLIC_RECORD_CAPACITY.tex",
     "evidence/custody/falsification/frozen_targets/fz01_2026-07-17/frozen_target_capacity_band_2026-07-17.md",
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
     "paper/observers_are_all_you_need.pdf",
@@ -4892,17 +4888,24 @@
    "kind": "observable",
    "name": "Hubble constant value",
    "category": "Cosmology",
-   "status": "Open",
+   "status": "Conditional",
    "what": "The Hubble constant H0 is the present expansion rate of the Universe, the recession speed per unit distance of nearby galaxies.",
-   "why": "Local and CMB-based determinations of H0 disagree, so a value from OPH's record clocks would bear on the Hubble tension.",
+   "why": "With the level-202 horizon assignment and the benchmark matter fraction, the flat dust-plus-vacuum rate at the present epoch is 66.7912 kilometers per second per megaparsec.",
    "premises": [
-    "PR-15",
-    "PR-170"
+    "PR-205",
+    "PR-206",
+    "PR-17",
+    "PR-105",
+    "PR-112",
+    "PR-15"
    ],
    "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean",
     "Lean/Thermodynamics/PhysicalCalibrationImport.lean"
    ],
    "model": [
+    "model/cosmology.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
     "model/experiments/observer_expansion_reconstruction/README.md",
     "model/experiments/observer_expansion_reconstruction/results.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/README.md",
@@ -4917,6 +4920,7 @@
     "code/capacity_readback/runtime/level202_chronometer_windows.json"
    ],
    "papers": [
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
    ]
   },
@@ -5978,15 +5982,17 @@
    "category": "Dark Sector",
    "status": "Conditional",
    "what": "The dark-energy equation of state w is pressure over density; a cosmological constant has w = -1 and no evolution.",
-   "why": "The continuity equation gives w = -1 for constant physical record capacity, while the source has yet to determine whether capacity evolves.",
+   "why": "On the branch where the level-202 screen keeps the same physical horizon-record capacity across epochs, continuity gives w = -1.",
    "premises": [
     "PR-104",
-    "PR-139"
+    "PR-139",
+    "PR-205"
    ],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean"
    ],
    "model": [
+    "model/cosmology.py",
     "code/cosmology/fixed_capacity_wlaw/README.md",
     "code/cosmology/fixed_capacity_wlaw/official_desi_dr2_chain_audit.py",
     "code/cosmology/fixed_capacity_wlaw/runtime/official_desi_dr2_fz13_retrospective.json",
@@ -5998,8 +6004,8 @@
     "code/cosmology/fixed_capacity_wlaw/FZ13_REGISTRATION_PROPOSAL.md"
    ],
    "papers": [
-    "docs/FROZEN_PREDICTION_LADDER.md",
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
+    "docs/FROZEN_PREDICTION_LADDER.md",
     "cosmology/oph_cosmology_data_likelihood_contracts.pdf",
     "evidence/custody/falsification/frozen_targets/fz13_2026-10-04/target.md",
     "extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf",
@@ -8329,6 +8335,60 @@
    ]
   },
   {
+   "id": "cosmo-horizon-entropy",
+   "kind": "observable",
+   "name": "Cosmological horizon entropy",
+   "category": "Cosmology",
+   "status": "Conditional",
+   "what": "The entropy of a de Sitter horizon is one quarter of its proper area in Planck units.",
+   "why": "The level-202 census and the displayed area calibration assign the horizon 3.369254034 times 10¹²² nats, with its identification as a correctable public-record capacity remaining open.",
+   "premises": [
+    "PR-205",
+    "PR-17",
+    "PR-105"
+   ],
+   "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
+   ],
+   "model": [
+    "model/cosmology.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md"
+   ],
+   "papers": [
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
+    "paper/screen_microphysics_and_observer_synchronization.pdf",
+    "flagship/from_observer_consensus_to_standard_physics.pdf"
+   ]
+  },
+  {
+   "id": "cosmo-comoving-age",
+   "kind": "observable",
+   "name": "Present comoving proper age",
+   "category": "Cosmology",
+   "status": "Conditional",
+   "what": "A comoving observer compares elapsed proper time from the early expansion limit to the epoch at which the present matter fraction is read.",
+   "why": "The level-202 horizon and the benchmark matter fraction give 13.9183 billion years on the flat dust-plus-vacuum branch.",
+   "premises": [
+    "PR-205",
+    "PR-206",
+    "PR-17",
+    "PR-105",
+    "PR-112",
+    "PR-15"
+   ],
+   "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
+   ],
+   "model": [
+    "model/cosmology.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md"
+   ],
+   "papers": [
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
+    "flagship/from_observer_consensus_to_standard_physics.pdf"
+   ]
+  },
+  {
    "id": "PR-01",
    "kind": "premise",
    "name": "confluent terminating repair contract",
@@ -8771,11 +8831,11 @@
   {
    "id": "PR-17",
    "kind": "premise",
-   "name": "proposed fundamental numerical parameters P and N",
+   "name": "Local screen-grain calibration",
    "category": "Calibration inputs",
    "status": "Open",
-   "what": "OPH proposes two fundamental free numbers: a screen-grain parameter P fixed by a self-consistency equation, and a capacity parameter N.",
-   "why": "Couplings and scales derived through OPH's closure maps depend on these two numbers.",
+   "what": "The area assigned to one screen cell is fixed by the local screen-grain parameter P on a declared same-quantity branch.",
+   "why": "Dimensionless local couplings and the area-to-record conversion take their scale from this grain.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/ClosurePreflight.lean"
@@ -8792,7 +8852,7 @@
     "docs/BASIS.md",
     "extra/fine_structure_constant_derivation.pdf"
    ],
-   "statement": "P and N are the two proposed fundamental free numerical parameters. The screen-grain proposal P = phi + sqrt(pi)/A_T(P) has an interval-certified fixed point, and the capacity proposal N = log M_0(U_N) is not evaluable on the incomplete source antecedent.",
+   "statement": "The local screen-grain ratio P specifies the area per cell in Planck areas once physical map selection, typed same-quantity identification and Thomson endpoint transport are established.",
    "premise_kind": "calibration"
   },
   {
@@ -10814,9 +10874,15 @@
    "what": "Total screen and observer capacity is identified with the de Sitter horizon area, and the capacity ledger with observer mass.",
    "why": "It connects OPH's finite capacity to the horizon scale and cosmological constant of an expanding de Sitter universe.",
    "premises": [],
-   "lean": [],
-   "model": [],
+   "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
+   ],
+   "model": [
+    "model/cosmology.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md"
+   ],
    "papers": [
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
     "extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf"
    ],
    "statement": "Fixed total screen and observer capacity is identified with the de Sitter horizon area, the capacity ledger with observer mass, and the shock coefficient with a physical scale, on an inhabited source-bound Einstein branch.",
@@ -11354,10 +11420,14 @@
    "category": "Physical premises",
    "status": "Open",
    "what": "The universe's correctable public-record capacity, in nats, equals the entropy of one de Sitter horizon whose area observers measure.",
-   "why": "It links record capacity to the cosmological constant, letting OPH express dark energy through the size of the record capacity.",
+   "why": "For the level-202 carrier the calibrated area predicts a specific entropy, which must match the capacity of the same recoverable horizon records.",
    "premises": [],
-   "lean": [],
+   "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
+   ],
    "model": [
+    "model/cosmology.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
     "code/capacity_readback/runtime/horizon_record_attachment_verdict.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity.json",
@@ -11365,7 +11435,9 @@
     "code/cosmology/screen_coherence/observer_zero_reach.json",
     "code/cosmology/screen_coherence/refinement_reach.json"
    ],
-   "papers": [],
+   "papers": [
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf"
+   ],
    "statement": "The correctable public-record capacity N selected on the refinement family equals, in nats, the entropy A/(4 l*^2) of one de Sitter causal horizon whose area observers measure on the same process.",
    "premise_kind": "derivable"
   },
@@ -11932,11 +12004,11 @@
   {
    "id": "PR-126",
    "kind": "premise",
-   "name": "complete target-blind capacity readback",
+   "name": "Complete target-blind finite capacity readback",
    "category": "Physical premises",
    "status": "Partial",
-   "what": "The record capacity is read back from complete, reachable terminal states with full decodability certificates and no access to target values.",
-   "why": "These conditions ensure the capacity count, and the cosmological constant read from it, comes from the process without target values leaking in.",
+   "what": "A specified observer instrument identifies its record capacity from reachable terminal records with full decodability certificates.",
+   "why": "A horizon attachment requires a capacity measured on the same recoverable records and admitted continuations.",
    "premises": [],
    "lean": [
     "model/experiments/interval_echo_consensus/screen_count/Checkpoint.lean",
@@ -11975,64 +12047,8 @@
     "paper/observers_are_all_you_need.pdf",
     "paper/screen_microphysics_and_observer_synchronization.pdf"
    ],
-   "statement": "For the direct capacity map N = log M_0(U_N), every terminal quotient is reachable with a completeness certificate for its fiber, the correctable capacity is equal on every state of one complete terminal fiber, and every counted public record ends an endogenous history that reads no capacity label, target record, measured Lambda, rho_op or electroweak value. Record algebras supply the atom readouts of the public sections, every authorized continuation supplies a complete joint checkpoint kernel, the compound confusability graph carries every support-overlap edge with a decoder certificate for M_epsilon(q), refinements create no new confusability, and trial-universe constructors do not expose the expected readback.",
+   "statement": "For a declared finite instrument, the observable record atoms, authorized joint checkpoint kernels and complete support-overlap graph determine the correctable capacity, without reading a target capacity.",
    "premise_kind": "derivable"
-  },
-  {
-   "id": "PR-127",
-   "kind": "premise",
-   "name": "Capacity-closure slack selector",
-   "category": "Physical premises",
-   "status": "Open",
-   "what": "A slack law vanishes at exactly one admissible carrier dimension and is positive at all others, selecting the capacity of the universe.",
-   "why": "It fixes the record capacity, and with it the dark-energy scale, from the process alone.",
-   "premises": [],
-   "lean": [
-    "Lean/ObserverPatchHolography/CapacityNonidentifiability.lean"
-   ],
-   "model": [
-    "code/capacity_readback/runtime/direct_n_closure_verdict.json"
-   ],
-   "papers": [],
-   "statement": "An exact transfer or fiber recurrence, or a sharp seam theorem with its subleading term and regulator control, gives a slack law with s(D*) = 0 < s(D) for every other admissible carrier dimension D, which selects the universe capacity.",
-   "premise_kind": "derivable"
-  },
-  {
-   "id": "PR-128",
-   "kind": "premise",
-   "name": "capacity readback branch choices",
-   "category": "Construction choices",
-   "status": "Partial",
-   "what": "The capacity readback takes one option on each of six declared menus: reserve semantics, attachment, count effect, marking, symmetry quotient and readout family.",
-   "why": "The numerical capacity, and the cosmological constant derived from it, depend on which option is taken on each menu.",
-   "premises": [],
-   "lean": [
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/Frame.lean",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/seam_flags/Loop.lean"
-   ],
-   "model": [
-    "code/capacity_readback/F_CONSTRUCTION_2026-07-14.md",
-    "code/capacity_readback/capacity_semantics_menu_certificate.py",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/PROTOCOL.md",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/README.md",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/VETO_PROTOCOL.md",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/apparatus.py",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/measure.py",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/records.json.gz",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/test_frames.py",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/veto.json.gz",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/veto.py",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/seam_flags/README.md",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/seam_flags/measure.py",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/seam_flags/records.json",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/seam_flags/network.py",
-    "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/seam_flags/network.json.gz"
-   ],
-   "papers": [
-    "paper/screen_microphysics_and_observer_synchronization.pdf"
-   ],
-   "statement": "The capacity readback selects one branch on each declared menu: BR-1 reserve semantics (Poisson survival e^(-P/24), presence survival 1 - P/24, or no exclusion), BR-2 reserve attachment (one unit per equal-area cell, or reserve priced on the 3K shared edges), BR-3 count effect of the readback record (X+, X0, X-, X=), BR-4 subfederation marking (K0, K1, K2), BR-5 symmetry quotient (S-, S0, S+) and BR-6 the Cap_read family (CAP-L and three alternatives, CAP-B barred).",
-   "premise_kind": "declared"
   },
   {
    "id": "PR-129",
@@ -13603,6 +13619,52 @@
    ],
    "statement": "The same physical sector supplies production and decay amplitudes with a gauge-independent complex resonance pole, a positive width and channel residues compatible with its quantum numbers and predicted couplings.",
    "premise_kind": "derivable"
+  },
+  {
+   "id": "PR-205",
+   "kind": "premise",
+   "name": "Observation-selected spherical subdivision level 202",
+   "category": "Calibration inputs",
+   "status": "Demonstrated",
+   "what": "The declared cosmological carrier is the uniform level-202 icosahedral refinement with one echosahedron per refined triangle.",
+   "why": "Compared astronomical distance and clock records select this unique integer on the calibrated branch and fix an exact census of 20 times 4 to the 202 cells.",
+   "premises": [],
+   "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/LevelSelection.lean"
+   ],
+   "model": [
+    "model/executable_model/spherical_carrier.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/results.json"
+   ],
+   "papers": [
+    "paper/screen_microphysics_and_observer_synchronization.pdf",
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
+    "flagship/from_observer_consensus_to_standard_physics.pdf"
+   ],
+   "statement": "The cosmological simulator is supplied with the observation-selected uniform level L=202: four child triangles per parent, twenty root faces, and one echosahedron per triangle. The observational selection uses the common area and horizon calibration with the stated flat dust-plus-vacuum clock and tracer model.",
+   "premise_kind": "calibration"
+  },
+  {
+   "id": "PR-206",
+   "kind": "premise",
+   "name": "Present matter fraction in the flat background benchmark",
+   "category": "Calibration inputs",
+   "status": "Demonstrated",
+   "what": "The present epoch of the stated flat dust-plus-vacuum benchmark uses the Planck matter fraction 0.3153.",
+   "why": "That measured calibration sets the matter term needed to turn the vacuum rate into a present expansion rate and comoving proper age.",
+   "premises": [],
+   "lean": [],
+   "model": [
+    "model/cosmology.py"
+   ],
+   "papers": [
+    "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
+    "flagship/from_observer_consensus_to_standard_physics.pdf"
+   ],
+   "statement": "The radiation-free benchmark sets the matter fraction at a=1 to the Planck 2018 base flat Lambda-CDM benchmark value 0.3153 and conserves pressureless matter thereafter.",
+   "premise_kind": "calibration"
   }
  ]
 }

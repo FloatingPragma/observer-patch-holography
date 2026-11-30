@@ -1,50 +1,62 @@
-\paragraph{Conditional level-202 physical screen.}
-Consider an OPH realization whose admissible whole screens are the uniform
-fourfold refinements of the twenty-face icosahedral sphere. Assume that each
-carrier cell represents one canonical screen cell of physical area
-\(a_{\mathrm{cell}}=P_\star\ell_P^2\), and that the area-law entropy of the
-complete screen equals its correctable public-record capacity in nats.
-These physical identifications give
-\[
- C_L=20\,4^L,\qquad
- N_L=\frac{C_La_{\mathrm{cell}}}{4\ell_P^2}
-     =5P_\star4^L,\qquad L\in\mathbb N_0.
-\]
-The benchmark near \(3.31\times10^{122}\) nats comes from fitting the
-Planck-2018 microwave-background data in flat cosmology with a cosmological
-constant and cold dark matter, then applying
-\(\Lambda=3\Omega_\Lambda H_0^2/c^2\) and the Gibbons--Hawking relation
-\(N=3\pi/(\Lambda\ell_P^2)\). Its uncertainty is about \(2.7\) percent.%
-\footnote{Planck Collaboration, \emph{Planck 2018 results. VI.
-Cosmological parameters}, \href{https://arxiv.org/abs/1807.06209}{arXiv:1807.06209};
-G.\ W.\ Gibbons and S.\ W.\ Hawking, \emph{Cosmological event horizons,
-thermodynamics, and particle creation},
-\href{https://doi.org/10.1103/PhysRevD.15.2738}{Physical Review D 15, 2738 (1977)}.}
-At the displayed gauge-width root \(P_\star=1.6309682414\), this benchmark
-selects \(L=202\) uniquely among integer levels. The adjacent capacities
-\(N_{201}\simeq8.42314\times10^{121}\) and
-\(N_{203}\simeq1.34770\times10^{123}\) nats lie far outside that uncertainty.
-The proposed realization therefore requires a level-202 physical screen
-under the stated premises, with
+\paragraph{The observation-selected level-202 carrier.}
+The cosmological simulator fixes \(L=202\). Its carrier belongs to the
+family obtained by replacing each of twenty icosahedral faces by four
+triangles at every refinement and assigning one echosahedron to each
+triangle. The exact number of cells is \(C_L=20\,4^L\). A chain along an
+original edge has \(2^L\) refined links. On the archived level-13 sphere,
+observers count 8,192 reciprocal links.
+On the cosmological branch, a separate comparison uses two radial
+BAO distances in the same ruler units and stellar differential-age
+records. At fixed cell area and under the flat dust-plus-vacuum
+and tracer assumptions, the 99 percent interval for the vacuum rate is
+\(34.508\)--\(94.555\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\). Levels 201, 202
+and 203 give \(110.535,\ 55.26745,\ 27.63372\) in those units.
+The rate halves on each step, so 202 is the unique admitted integer on
+that branch. The Planck-2018 benchmark also selects 202.%
+\footnote{\href{https://arxiv.org/abs/1807.06209}{Planck 2018 parameters};
+\href{https://arxiv.org/abs/2503.14738}{DESI DR2 radial and transverse distances};
+\href{https://arxiv.org/abs/2511.02730}{DESI galaxy chronometers}.
+The comparison and its interval contract are recorded in
+\nolinkurl{model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/}.}
+
+\paragraph{Horizon and clock postdictions.}
+Give each carrier cell calibrated proper area \(P_\star\ell_P^2\).
+When the complete screen measures one de Sitter horizon and its
+quarter-area entropy is the correctable public-record capacity in nats,
 \begin{align}
- N_{202}&=5P_\star4^{202}
-          \simeq3.3692540340\times10^{122}\ \text{nats},
-          \label{eq:discrete-screen-capacity}\\
- \Lambda_{202}\ell_P^2
-       &=\frac{3\pi}{5P_\star4^{202}}
-          \simeq2.7972892117\times10^{-122}.
-          \label{eq:discrete-screen-lambda}
+ N_{202}&=\frac{C_{202}P_\star}{4}=5P_\star4^{202}
+       \simeq 3.3692540340\times10^{122}\ \mathrm{nats},
+       \label{eq:discrete-screen-capacity}\\
+ \Lambda_{202}\ell_P^2&=\frac{3\pi}{N_{202}}
+       \simeq 2.7972892117\times10^{-122}.
+       \label{eq:discrete-screen-lambda}
 \end{align}
-Using the measured central value
-\(\ell_P=1.616255\times10^{-35}\,\mathrm m\) gives
-\(\Lambda_{202}\simeq1.07082\times10^{-52}\,\mathrm m^{-2}\).%
-\footnote{\href{https://physics.nist.gov/cuu/pdf/all.pdf}{CODATA 2022 recommended
-constants}. The displayed calculation is reproducible with
-\path{code/capacity_readback/discrete_spherical_refinement.py}.}
-The formula for \(\Lambda_{202}\) is exact under these identifications;
-the printed digits use the displayed root and central physical scale.
-This is an observation-selected discrete refinement of the horizon
-benchmark. Spherical topology alone does not enforce the chosen hierarchy,
-and the physical identification \(N_L=\log M_0\) requires an independent
-record-capacity construction. This comparison changes neither the
-electroweak bridge equation nor the native executable dynamics.
+The displayed gauge-width branch has \(P_\star=1.6309682414\).
+With the CODATA central value \(\ell_P=1.616255\times10^{-35}\,\mathrm m\),
+these give \(\Lambda_{202}\simeq1.070823\times10^{-52}\,\mathrm{m}^{-2}\),
+\(H_\Lambda=c\sqrt{\Lambda/3}\simeq1.79110\times10^{-18}\,\mathrm{s}^{-1}\),
+a radius \(c/H_\Lambda\simeq1.67379\times10^{26}\,\mathrm m\), and a
+vacuum horizon time \(1/H_\Lambda\simeq17.6920\,\mathrm{Gyr}\).
+The equivalent horizon entropy is \(4.860806086\times10^{122}\) bits.
+The vacuum density is \(5.15650\times10^{-10}\,\mathrm{J\,m}^{-3}\).
+The de Sitter temperature is \(2.17737\times10^{-30}\,\mathrm K\).
+These are calculational postdictions on one physical calibration.
+The published flat BAO+CMB fit lies \(4.284\) posterior standard deviations
+above the assigned vacuum amplitude under the standard redshift and
+clock interpretation.
+
+For a spatially flat dust-plus-vacuum history, let \(\mu\) be the
+measured matter-to-vacuum ratio at \(a=1\). The rate
+\(H(a)=H_\Lambda\sqrt{1+\mu a^{-3}}\) gives the proper time of a
+comoving observer since the \(a=0\) limit. Integrating \(da/(aH)\) with
+\(u=a^{3/2}/\sqrt{\mu}\) gives
+\[
+ t(a)=\frac{2}{3H_\Lambda}\operatorname{arsinh}
+           \!\left(\frac{a^{3/2}}{\sqrt{\mu}}\right).
+\]
+Using the separate Planck benchmark matter fraction \(0.3153\) gives
+\(H_0\simeq66.7912\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\) and a present
+comoving age \(t(1)\simeq13.9183\,\mathrm{Gyr}\) on this radiation-free
+branch. The age uses matter and clock identifications as well as the
+carrier. The displayed digits are rounded evaluations with the stated
+inputs. The executable calculation is \texttt{python -m model cosmology}.

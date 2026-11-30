@@ -42,7 +42,7 @@ The assumption is that empty space carries an energy density, that the density s
 
 Gravity's local probes are light rays. The vacuum's stress is the same everywhere and looks identical to every observer however fast they are moving, which forces it to be a number times the metric, and the metric evaluated twice on a light-ray direction is the interval of a light ray with itself, which is zero. A light ray is blind to any vacuum energy density whatever, however enormous, by the definition of the probe rather than through a cancellation. Chapter twenty-five got Einstein's equation out of settled small balls read along light rays, and the one term those rays cannot see is the one multiplying the metric. The vacuum's energy never enters the local balance at all, so there is nothing for the zero-point sum to be compared against there.
 
-The term is fixed somewhere else, by the horizon. A horizon can hold only so many records, and the cosmological constant, measured in units of one screen cell, is three pi divided by that count: a small constant is a large count. Chapter twenty-nine counts the capacity at 3.3001 times ten to the hundred and twenty-second, against the 3.3129 times ten to the hundred and twenty-second that the expansion of the sky reports, within four parts in a thousand. The hundred and twenty orders of magnitude were the size of the horizon all along, written in the wrong column.
+The horizon supplies the term when its record capacity is measured. Chapter twenty-nine fixes the carrier at level 202 using the distances and galaxy clocks that observers compare. The calibrated screen has about 3.36925 times ten to the hundred and twenty-second natural units of area entropy. On the physical horizon identification, the cosmological constant in Planck units is three pi divided by that entropy.
 
 ## An ensemble of one
 
@@ -120,7 +120,7 @@ Chapter one read three centuries of physics as a crash log: what was assumed, wh
 |-|-|-|
 | Measurement | A world stocked with definite values, disturbed by an encounter | A commit into the commuting part of an algebra, with the odds forced by additivity |
 | The arrow of time | Direction-blind dynamics plus a special first arrangement | An irreversible write, forward and reverse weights apart by the exponential of the entropy produced |
-| The cosmological constant | A vacuum energy sitting in a spacetime that was there first | Local null data leave one metric term free; the horizon's record capacity fixes it |
+| The cosmological constant | A vacuum energy sitting in a spacetime that was there first | An observation-selected screen fixes the term when its calibrated entropy is the horizon record capacity |
 | Fine-tuning | An ensemble of worlds for this one to be improbable among | Two readings of one cell must agree, and the equation they give has one root |
 | The hierarchy | A fundamental scale entered by hand for a measured one to be compared against | A grain with nothing beneath it, joined to the reference's stiffness by an exponent |
 | Grand unification | A symmetry imposed on the world from outside it | Every relabeling performed by the patch itself, one central dial, and no simple group with room for it |
@@ -128,6 +128,6 @@ Chapter one read three centuries of physics as a crash log: what was assumed, wh
 
 Seven rows expose one recurring assumption: somebody wrote down the stage before writing down anything that happens on it. The wiring supplies records, seams and repair, and every row of the third column is built out of those three.
 
-There is a test that separates a solution from a relabeling. Ask what a solution would have to contain. A misplaced mechanism has to go, and a free parameter has to become the solution of an equation the world cannot avoid. The cosmological constant passes it: the light-ray argument says why local data cannot fix the metric term, and the horizon's capacity, which is a count the settled records keep, fixes it.
+The light-ray argument establishes why the local readings alone leave the metric term free. The cosmological test compares independently calibrated distances and clock records with the level-202 horizon assignment. The discrete comparison selects the level, and the more precise vacuum amplitude tests the physical identification.
 
 Which leaves the picture everybody starts with, the one with a container, a clock running at one rate for everybody, and objects sitting at positions inside it. That picture is the same assumption in domestic form, accurate to more decimal places than any instrument in a house can resolve. Somebody assumed a container and a clock and got the tides out of it, and the precession of the equinoxes, and the mass of the Sun worked out from how long a planet takes to go round it. That is two hundred years of correct answers out of a picture whose opening sentence puts the world inside a box that was never there.
