@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "charge_sector_floor": ("Read the signed cold placement gap and test a reversible work conversion", OPENWAVE / "row_02/charge_sector_floor/README.md"),
+    "protected_native_centre": ("Check the protected phase reference through an untouched local bypass", OPENWAVE / "row_22/protected_native_centre/README.md"),
+    "coherent_gateway_history": ("Compare coherent gateway work before and after source removal", OPENWAVE / "row_20/coherent_gateway_history/README.md"),
+    "native_refresh_work": ("Meter material and reservoir work on the archived centre turns", OPENWAVE / "gravity_geometry/row26_stationarity/native_refresh_work/README.md"),
     "native_cut_calorimetry": ("Weigh native returned orbitals at the held preparation cut", OPENWAVE / "row_02/native_cut_calorimetry/README.md"),
     "local_centre_witness": ("Read the sensing phase locally before the routing comparison", OPENWAVE / "row_22/local_centre_witness/README.md"),
     "formed_source_work": ("Audit the actual formed source and energy-matched receivers", OPENWAVE / "row_20/formed_source_work/README.md"),
@@ -172,6 +176,10 @@ SOURCES = {
     "gateway_pair_field": ("Pairwise field support across the booked gateways", OPENWAVE / "row_11/large_slice/boson_search/gateway_pair_field/README.md"),
     "weak_scalar_record": ("Same scalar counts and different weak charge echoes", OPENWAVE / "row_11/large_slice/boson_search/weak_scalar_record/README.md"),
     "x_passive_calorimetry": ("Recoverable work on returned and parked X", OPENWAVE / "row_11/large_slice/lepton_search/x_passive_calorimetry/README.md"),
+    "weak_scalar_overlap": ("Independent overlap forecasts for the scalar charge echo", OPENWAVE / "row_11/large_slice/boson_search/weak_scalar_overlap/README.md"),
+    "matched_winding_colour": ("Material colour quadratures at fixed electric winding", OPENWAVE / "row_22/matched_winding_colour/README.md"),
+    "paired_field_coherent_arrival": ("Joint field work, energy and phase on the paired return", OPENWAVE / "row_11/large_slice/boson_search/paired_field_coherent_arrival/README.md"),
+    "x_dressed_translation": ("Dressed one-step motion and the complete-turn phase ambiguity", OPENWAVE / "row_11/large_slice/lepton_search/x_dressed_translation/README.md"),
     "archive_particle_premises": ("Lean particle and force premises on the 10-million-cell archive", OPENWAVE / "row_11/large_slice/LEAN_PARTICLE_PREMISES.md"),
     "archive_mass_calibration": ("Held mass and clock calibrations on archived sphere settings", OPENWAVE / "row_11/large_slice/MASS_CALIBRATION.md"),
     "archive_boson_search": ("W, Z, scalar, photon and colour comparisons on nine archive settings", OPENWAVE / "row_11/large_slice/boson_search/README.md"),

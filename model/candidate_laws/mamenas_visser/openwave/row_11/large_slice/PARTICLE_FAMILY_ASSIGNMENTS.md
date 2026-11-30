@@ -120,6 +120,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** One coherent sign projection gives crossed-versus-matching charge contrast above 0.036 and Bell fidelity above 0.992 on the same prepared held transfers, with simultaneous 99% coverage. Copying the signs preserves relative contrast and reduces fidelity. [Coherent exchange signs](lean_lepton_evidence/NEUTRAL_SIGN_ERASER.md)
 - **Weak bosons and scalar.** Equal scalar clicks at the two sharp addresses admit different compensated charge echoes. The rotated preparation returns a scalar click and the original X tag at the opposite charged address on one seventy-second of starts. [Scalar and weak echo](boson_search/weak_scalar_record/README.md)
 
+### Same-arrival phase and work on held preparations
+
+- **Photon.** A supplied transducer calibrated from the paired-field midpoint joins the source debit, receiver credit, unchanged clock stores and Bell fidelity above 0.99294. The split control gives zero paid arrivals. Copying the receiving rail preserves the work rate and lowers fidelity to one half. [Paired field and phase](boson_search/paired_field_coherent_arrival/README.md)
+- **Electron.** The prepared retained X returns restore the charge address and change the signed winding. Two supplied phases give the same complete-turn read and opposite real quadratures on the dressed step. [Dressed X translation](lepton_search/x_dressed_translation/README.md)
+- **Colour.** At fixed winding, the held transported marked action has normalized Frobenius distance above 0.598 from a scalar. The same observer comparison distinguishes opposite supplied cubic phases. [Matched winding and material](../../row_22/matched_winding_colour/README.md)
+- **Weak bosons and scalar.** Equal sharp-address records and equal overlap magnitudes admit opposite complex phases. A separate common reference forecasts and the held charge echo resolves compensated step probabilities of about 0.067 and 0.933 on the supplied instrument. [Independent scalar overlap](boson_search/weak_scalar_overlap/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

@@ -214,16 +214,16 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The prepared neutral transfer gives both phase and partner contrast. A paired field term gives remote work on the booked gateway. '
-                'The next tests seek <a href="#photon-absorption">native pairwise field support</a>, '
-                '<a href="#electron-release">work above the parked X baseline</a>, '
-                '<a href="#neutral-tags">a native coherent charged current</a> and <a href="#boson-tags">a scalar coupling on the signed weak action</a>. '
-                '<a href="#archive-neutral-sign-eraser">Read the four latest experiments</a>.')
+        text = ('The prepared optical receiver reads energy and phase on the same arrival. The dressed X step resolves a phase left ambiguous by the full turn. '
+                'The next tests seek <a href="#photon-absorption">native source and pickup attachment</a>, '
+                '<a href="#native-four-momentum">physical momentum and free work on X</a>, '
+                '<a href="#colour-tags">a repeatable material centre phase</a> and <a href="#boson-tags">a native scalar and signed charge action</a>. '
+                '<a href="#archive-weak-scalar-overlap">Read the four latest experiments</a>.')
     else:
-        text = ('Compare <a href="#priority-2-charge-sector-floor">marked and clear cold energy floors</a>, '
-                'authenticate <a href="#priority-22-protected-native-centre">a protected native centre read</a>, '
-                'enroll <a href="#priority-20-marked-native-delivery">an ordinary marked energy transfer</a>, '
-                'and find <a href="#priority-26-native-controller-reservoir">the original controller energy store</a>. '
+        text = ('Calibrate <a href="#priority-2-same-cycle-charge-standard">the cross-sector work reference</a>, '
+                'test <a href="#priority-22-collective-native-centre">a collective centre operation</a>, '
+                'compare <a href="#priority-20-source-removal-field">field work against source-removed replay</a>, '
+                'and follow <a href="#priority-24-daughter-selector-transport">the daughter address and neutral outlet</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 
