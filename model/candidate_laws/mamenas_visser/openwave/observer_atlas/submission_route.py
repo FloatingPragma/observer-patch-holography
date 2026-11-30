@@ -24,8 +24,8 @@ SUBMISSION_ROUTE = (
         "On the retained preparation, opposite source charges disappear and the same neutral "
         "product delivers positive energy to a matched receiver. The package and hosted "
         "demonstration have been replayed.",
-        "Resolve the draft’s direct links to its exact source and publication revisions, "
-        "settle the task and timing with OpenWave, then audit the outgoing row and candidate pin.",
+        "Measure defect formation or field energy and its loss into the neutral mode. "
+        "Both hot input classes supply the orbital energy seen by the fixed receiver.",
         ARCHIVE + "README.md#reproducing-the-first-result-from-the-public-evidence-checkout",
     ),
     SubmissionStep(
@@ -33,8 +33,8 @@ SUBMISSION_ROUTE = (
         "Particle stability",
         "The two readers found the hidden polarized port on all 60 tested panels. "
         "The theorem extends its persistence to every finite common word of the specified release.",
-        "Select the mixed-input endpoint rule independently, or prove survival for every "
-        "admissible rule. Freeze fresh releases and have blinded readers locate the excitation.",
+        "The original repair calibration covers the first five active contacts of a tracial hole. "
+        "Establish the independent basis of the recurrent pair service before filing.",
         ARCHIVE + "2026-11-30-row-04-under-preparation/README.md",
     ),
     SubmissionStep(
