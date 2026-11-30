@@ -1,5 +1,7 @@
 # OW-26 · Newtonian gravity between masses
 
+On the uncompensated source, matching the full twelve-tag law removes the measured volume contrast on both calibrated clocks, while the selected admission work remains separated from zero. The emitted material law and the controller ledger are independent premises for physical pressure. [Matched source and controller work](../gravity_geometry/row26_stationarity/word_matched_work/README.md)
+
 Two external matched stores receive exactly the energy rungs lost by resident material in a retained comparison on this cell. A held fixed-volume pair intervention changes the joint work deposits with conserved total per event and unchanged mean additive work. [Conditioned-cell work transport](../gravity_geometry/row26_stationarity/conditioned_stress/TRANSPORT.md)
 
 On the conditioned twelve-tag cell, changing the fixed-volume pair source raises the shared word modular reading while the independently clock-calibrated signed native action has exactly zero contrast. Both observers resolve the signed clock standards and their two-turn control. [Same-cell ordinary-action test and collar control](../gravity_geometry/row26_stationarity/conditioned_stress/README.md)

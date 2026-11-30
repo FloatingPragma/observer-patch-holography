@@ -28,6 +28,10 @@ FAMILY_FOLDERS = {"Gauge bosons": "gauge_bosons", "Scalar boson": "scalar_boson"
 PARTICLE = DEFECTS / "particle_search"
 OBSERVER = DEFECTS / "observer_catalogue"
 SOURCES = {
+    "compensator_field": ("Calibrate compensating electric work at both return placements", OPENWAVE / "row_02/compensator_field/README.md"),
+    "held_drive_work": ("Meter the held pair's drive and compare a supplied shared interaction", OPENWAVE / "row_22/held_drive_work/README.md"),
+    "local_work_pickup": ("Test a local work decoder before either endpoint reports", OPENWAVE / "row_20/local_work_pickup/README.md"),
+    "word_matched_work": ("Compare independently metered work on word-matched volume arms", OPENWAVE / "gravity_geometry/row26_stationarity/word_matched_work/README.md"),
     "compensated_pair": ("Compare connected phase on two independent reference placements", OPENWAVE / "row_02/compensated_pair/README.md"),
     "coincidence_receiver": ("Compare a two-ended receiver with a local interior key read", OPENWAVE / "row_20/coincidence_receiver/README.md"),
     "held_work": ("Compare held-pair work, two-end covariance and cold relaxation", OPENWAVE / "row_22/held_work/README.md"),

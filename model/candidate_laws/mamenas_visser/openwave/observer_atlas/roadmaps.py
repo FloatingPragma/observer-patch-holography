@@ -41,6 +41,14 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("priority-2-compensator-work", "Calibrate compensating electric work at both return placements", "/sources/compensator_field", row=2,
+         outcome="On the authenticated 77-hop corridor, the three reference work terms are 0.3, 0.2 and 0.2 chart energy units with a common neutral return. Separate local returns give zero. An added drive debit leaves the field reading unchanged.", completed=True),
+    Task("priority-22-interaction-work", "Meter the held pair's drive and compare a supplied shared interaction", "/sources/held_drive_work", row=22,
+         outcome="A calibrated battery gives the same mean local drive debit for coherent and copied pairs at both keyed ranges. A separate supplied trace-selective switch adds a half-rung difference while preserving the matter law.", completed=True),
+    Task("priority-20-local-key", "Test a local work decoder before either endpoint reports", "/sources/local_work_pickup", row=20,
+         outcome="A supplied spanning face makes the local pickup decode the fresh key at step two on both routes. Ordinary archived pickups and the local-face control give no key. Independent range records distinguish one from seven relay offers.", completed=True),
+    Task("priority-26-controller-contrast", "Compare independently metered work on word-matched volume arms", "/sources/word_matched_work", row=26,
+         outcome="Matching the full twelve-tag word law removes the resolved volume change on both renewal clocks. A separately metered admission payment still changes by 0.011326 to 0.011372 chart energy units per matched word.", completed=True),
     Task("priority-2-charge-conversion", "Compare connected phase on two independent reference placements", "/sources/compensated_pair", row=2,
          outcome="All four connected phase comparisons on the level-13 stations cover zero. The calibrated phase read distinguishes a change at a single reference assignment. Two complete cost assignments remain observationally identical.", completed=True),
     Task("priority-20-interior-ranging", "Compare a two-ended receiver with a local interior key read", "/sources/coincidence_receiver", row=20,
@@ -281,19 +289,19 @@ SMART_COMPLETED = (
 
 SMART_JOINS = (
     Task("colour-records", "Identify colour on moving material",
-         "/sources/interacting_link", ("priority-22-interaction-work",), status="partial",
+         "/sources/interacting_link", ("priority-22-native-colour-drive",), status="partial",
          observed="The native battery resolves the same pairing contrast after both ranged preparations. The net readout depends on the sign reset. In the 10M shortlist all 78 original readers admit both a triplet-ray and an adjoint-tensor description.",
          observed_source=f"{MV_EVIDENCE}/row_22/lean_10m_evidence/COLOUR_IDENTITY.md"),
     Task("charged-records", "Identify and weigh charged matter",
-         "/sources/pair_removal_spectroscopy", ("priority-2-compensator-work",), status="partial",
+         "/sources/pair_removal_spectroscopy", ("priority-2-native-return-work",), status="partial",
          observed="The 10M X donor has a calibrated finite charge and reaches a clear port under retained service. The direct generator reading has zero rung change. The fixed X label also loses its first-booking rank on later dates.",
          observed_source="/sources/archived_species_tests"),
     Task("field-records", "Compare moving clocks and field probes",
-         "/sources/single_source_axes", ("priority-20-local-key",), status="partial",
+         "/sources/single_source_axes", ("priority-20-native-local-work-key",), status="partial",
          observed="Surface arrivals predict held work. Both ranging clocks respond to gateway diversion, and the relay cut erases the distant key. On the 10M optical route, two-hop shared signs respond to the source while the distant terminal detectors stay fixed.",
          observed_source=f"{CUT_EVIDENCE}/boson_search/photon_routes.md"),
     Task("gravity-records", "Attach stress to measured geometry",
-         "/sources/gravity_chain", ("priority-26-controller-contrast", "priority-20-local-key"), status="open", effort=3,
+         "/sources/gravity_chain", ("priority-26-physical-strain-work", "priority-20-native-local-work-key"), status="open", effort=3,
          observed="The fixed-volume entropy and area implication applies to the conditioned cell. Kept and refused payments give opposite work slopes, and the second calibrated clock reverses the volume contrast."),
     Task("decay-records", "Join current and daughter records",
          "/sources/plan_OW-09", ("priority-24-emission-bond",), status="partial",

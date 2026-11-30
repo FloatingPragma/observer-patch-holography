@@ -6052,7 +6052,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "The two-station connected phase covers zero on the enrolled placement grid, while an independent calibration of the three reference work terms is required to infer complete pair rest work.",
+   "why": "The commissioned electric ledger separates the three reference terms from an added drive debit, while complete electron rest work requires the corresponding native field, return and material ledger.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -6070,7 +6070,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/held_native_recoil/HeldRecoil.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_02/pair_removal_spectroscopy/NativeReference.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_02/reversible_charging/ChargingContrast.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/compensated_pair/CompensatedPair.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/compensated_pair/CompensatedPair.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/compensator_field/CompensatorField.lean"
    ],
    "model": [
     "model/candidate_laws/mamenas_visser/openwave/row_02/common_recoil/README.md",
@@ -6154,7 +6155,10 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/reversible_charging/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_02/reversible_charging/measure.py",
     "model/candidate_laws/mamenas_visser/openwave/row_02/compensated_pair/records.json",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/compensated_pair/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/compensated_pair/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/compensator_field/records.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/compensator_field/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/compensator_field/gateways.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7391,7 +7395,7 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "Two static charges interact through a potential that falls as 1/r, with a strength set by alpha.",
-   "why": "Two endpoint records recover the source key as a joint parity, while the booked surface route determines when the paired record can be compared and a local interior receiver remains uncalibrated.",
+   "why": "A commissioned spanning face produces a resolved local work key with endpoint reports withheld, while the original material gives no such key on the tested pickups and the proper range requires separate calibration.",
    "premises": [
     "PR-54"
    ],
@@ -7400,7 +7404,8 @@
     "Lean/Screen/DiscreteCoulombGreen.lean",
     "model/candidate_laws/mamenas_visser/openwave/observer_atlas/smart_batch/ObserverComparisons.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_20/relay_cut/TerminalCut.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_20/coincidence_receiver/CoincidenceReceipt.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_20/coincidence_receiver/CoincidenceReceipt.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/local_work_pickup/LocalPickup.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7427,7 +7432,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_20/relay_cut/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_20/relay_cut/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_20/coincidence_receiver/records.json",
-    "model/candidate_laws/mamenas_visser/openwave/row_20/coincidence_receiver/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_20/coincidence_receiver/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/local_work_pickup/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/local_work_pickup/__main__.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7489,7 +7496,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Quarks are confined by a potential that grows linearly with separation, with a string tension of about 1 GeV/fm.",
-   "why": "Holding and relaxing the archived pair gives equal additive work for coherent and copied preparations, while a separate two-end detector resolves joint correlations at the held placements.",
+   "why": "The commissioned drive ledger gives equal local work for both pairings, while a supplied selective controller changes complete work and a native colour-specific interaction requires independent identification.",
    "premises": [],
    "lean": [
     "Lean/Screen/EndpointGroundWork.lean",
@@ -7499,7 +7506,8 @@
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean",
     "model/candidate_laws/mamenas_visser/openwave/observer_atlas/smart_batch/ObserverComparisons.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_22/ranged_extraction/RangedExtraction.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/HeldWork.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/HeldWork.lean",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/held_drive_work/HeldDriveWork.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7566,7 +7574,10 @@
     "model/candidate_laws/mamenas_visser/openwave/row_22/ranged_extraction/held_calorimetry.py",
     "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/__main__.py",
-    "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/verify.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_22/held_work/verify.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/held_drive_work/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/held_drive_work/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/held_drive_work/verify.py"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7725,7 +7736,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Masses attract with an inverse-square force of strength G, the Newtonian limit of general relativity.",
-   "why": "Ordinary gravitational response matches at supplied G, while the conditioned source requires independently calibrated controller work and proper strain to infer pressure.",
+   "why": "The conditioned source can change the metered controller work at fixed emitted word distribution and clock volume, while physical pressure requires original costs and independent proper strain.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean",
@@ -7737,7 +7748,8 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/conditioned_equilibrium/Conditioned.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_volume/ControllerVolume.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_volume/ControllerVolume.lean",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/word_matched_work/MatchedWord.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7781,7 +7793,9 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/results.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/equal_area_control/RECEIPT.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_volume/records.json",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_volume/measure.py"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_volume/measure.py",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/word_matched_work/records.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/word_matched_work/__main__.py"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"

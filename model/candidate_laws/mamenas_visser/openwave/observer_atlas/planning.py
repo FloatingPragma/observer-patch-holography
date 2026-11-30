@@ -220,8 +220,8 @@ def next_experiments(route):
                 '<a href="#neutral-tags">a coherent signed flavour current</a> and a <a href="#colour-tags">centre read with a matched winding reference</a>. '
                 '<a href="#archive-cross-owner-field">Read the four latest experiments</a>.')
     else:
-        text = ('Calibrate the <a href="#priority-2-compensator-work">rest-work references</a>, '
-                'measure <a href="#priority-22-interaction-work">connected work on colour endpoints</a>, '
+        text = ('Measure <a href="#priority-2-native-return-work">complete work with the native returns</a>, '
+                'identify <a href="#priority-22-native-colour-drive">the colour-dependent drive</a>, '
                 'and compare <a href="#priority-24-emission-bond">the daughter and neutral products on one event</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'

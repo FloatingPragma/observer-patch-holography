@@ -1,16 +1,5 @@
 [
   {
-    "row": 26,
-    "effort": 3,
-    "graph_title": "Calibrate controller work and proper strain",
-    "task": "Meter the signed controller contrast on a properly ranged source",
-    "decision": "Calibrate the plus and minus cost differences between kept and refused starts on the original apparatus. Independently range the two proper volumes on that same source and propagate both calibrations through the stress theorem.",
-    "evidence": "sources/controller_volume",
-    "observed": "The count banks retain all 63 veto masks and all 120 signed booking outcomes. Swapping kept and refused payments reverses the work slope, and the second calibrated clock reverses the volume contrast.",
-    "observed_source": "/sources/controller_volume",
-    "key": "priority-26-controller-contrast"
-  },
-  {
     "row": 24,
     "effort": 3,
     "graph_title": "Read a tagged daughter and neutral together",
@@ -22,36 +11,47 @@
     "key": "priority-24-emission-bond"
   },
   {
-    "row": 2,
-    "key": "priority-2-compensator-work",
+    "row": 26,
     "effort": 3,
-    "graph_title": "Calibrate compensating work",
-    "task": "Calibrate the three compensating work terms against one neutral standard",
-    "decision": "Independently measure the two active-to-reference terms and the reference-to-reference term on the registered placement grid. Test the phase-to-complete-work calibration and propagate all four uncertainties into the active-pair work.",
-    "evidence": "sources/compensated_pair",
-    "observed": "All four connected phase comparisons on the level-13 stations cover zero. The calibrated phase read distinguishes a change at a single reference assignment. Two complete cost assignments remain observationally identical.",
-    "observed_source": "/sources/compensated_pair"
+    "graph_title": "Measure work under physical strain",
+    "task": "Meter native controller work on independently ranged strain arms",
+    "decision": "Measure the original kept and refused controller payments, including refresh, while independently ranging a geometric change with the same source held fixed. Use the word-matched zero-volume comparison as a control before applying the pressure derivative.",
+    "evidence": "sources/word_matched_work",
+    "observed": "Matching the full twelve-tag word law removes the resolved volume change on both renewal clocks. A separately metered admission payment still changes by 0.011326 to 0.011372 chart energy units per matched word.",
+    "observed_source": "/sources/word_matched_work",
+    "key": "priority-26-physical-strain-work"
+  },
+  {
+    "row": 2,
+    "key": "priority-2-native-return-work",
+    "effort": 3,
+    "graph_title": "Meter native returns and drive work",
+    "task": "Enroll the native field and meter complete work with its own neutral returns",
+    "decision": "Use the calibrated placement grid with the original source and driven receiver. Read the actual return charges, the material and drive debits, and the signed midpoint work on the same starts before applying the four-load correction.",
+    "evidence": "sources/compensator_field",
+    "observed": "On the authenticated 77-hop corridor, the three reference work terms are 0.3, 0.2 and 0.2 chart energy units with a common neutral return. Separate local returns give zero. An added drive debit leaves the field reading unchanged.",
+    "observed_source": "/sources/compensator_field"
   },
   {
     "row": 22,
-    "key": "priority-22-interaction-work",
+    "key": "priority-22-native-colour-drive",
     "effort": 3,
-    "graph_title": "Measure connected work on colour endpoints",
-    "task": "Meter an interaction contribution on operationally identified colour endpoints",
-    "decision": "Enroll the held endpoints through an independent centre-sensitive read with a blank reference. Test a change in complete additive work under a shared interaction, with native drive energy and reset costs read at two physical ranges.",
-    "evidence": "sources/held_work",
-    "observed": "The same archived pair has equal additive material and relaxation ledgers after copying the pair at both held placements. At the three-tick placement the two-ended detector distinguishes their 128-sweep joint rung law by total variation 0.35012.",
-    "observed_source": "/sources/held_work"
+    "graph_title": "Read native colour-dependent drive work",
+    "task": "Identify the colour ends and meter the native shared drive",
+    "decision": "Change the transported endpoint colour against a neutral reference while holding the drive's calibration fixed. Read complete native work on the same held pair, with residue and reset. Compare two physical distances after the colour and drive tests pass.",
+    "evidence": "sources/held_drive_work",
+    "observed": "A calibrated battery gives the same mean local drive debit for coherent and copied pairs at both keyed ranges. A separate supplied trace-selective switch adds a half-rung difference while preserving the matter law.",
+    "observed_source": "/sources/held_drive_work"
   },
   {
     "row": 20,
     "effort": 3,
-    "graph_title": "Find a local interior key read",
-    "task": "Find a local receiving event that reads the key before endpoint comparison",
-    "decision": "At a candidate interior address, require a locally committed detector key before either endpoint share arrives. Compare with a fresh-key blank and a supplied local pickup, and use an independent physical range before applying the charge calibration.",
-    "evidence": "sources/coincidence_receiver",
-    "observed": "The supplied coherent pair decodes the key in joined parity while both local readers are at chance. The first joint key becomes available at the booked surface relay times on the charge board and both sphere archives.",
-    "observed_source": "/sources/coincidence_receiver",
-    "key": "priority-20-local-key"
+    "graph_title": "Find a native local work arrival",
+    "task": "Read a local key from native circulation with an independent range",
+    "decision": "On the same enrolled optical source and cold pickup, look for local work driven by an ordinary circulation without a supplied spanning face. Keep endpoint reports absent until the pickup commits and independently time or range the receiving event.",
+    "evidence": "sources/local_work_pickup",
+    "observed": "A supplied spanning face makes the local pickup decode the fresh key at step two on both routes. Ordinary archived pickups and the local-face control give no key. Independent range records distinguish one from seven relay offers.",
+    "observed_source": "/sources/local_work_pickup",
+    "key": "priority-20-native-local-work-key"
   }
 ]

@@ -1,5 +1,7 @@
 # Does an electric source change a distant clock?
 
+A biased local work store independently reads a private key on the supplied spanning-face action of the certified optical circuit. It reads the adjacent and distant keys at the same field step despite their distinct echo and material ranges. The original local-face action has zero key contrast. [Local receiver and independent range](local_work_pickup/README.md)
+
 A commissioned two-ended receiver recovers a fresh phase key exactly only after comparing both local records. The join time follows the independently calibrated report route on the charge board and the level-13 and level-202 cuts. The complete far marginal is key independent before the report. [Collective receiver and timed readout](coincidence_receiver/README.md)
 
 At fixed stations, changing the enabled home gateway changes the authenticated range and the retained-marker transit on the charge board and on documented cuts of the level-13 and level-202 carriers. Cutting the intermediate relays erases every distant reply with a successful adjacent control. [Terminal relay cut and independent clocks](relay_cut/README.md)
