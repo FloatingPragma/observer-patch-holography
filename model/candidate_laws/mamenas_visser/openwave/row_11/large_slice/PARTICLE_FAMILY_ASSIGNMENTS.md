@@ -86,6 +86,15 @@ The electron-like ordering and colour shortlist give addresses at which competin
 | Neutral leptons | The held gate rotations share no fixed two-plane. Both independent transported axial calibrations bound leakage from the circular tags at 0.00000412 per offer across the held panel. [Transported neutral reference](lean_lepton_evidence/NEUTRAL_TRANSPORT_FRAME.md) |
 | Scalar and weak bosons | A local projected code reproduces the weak half-turn order read. The fractional booked action leaks from that same code and the signed charge step is zero. [Local weak code](boson_search/local_weak_code/README.md) |
 
+### Source work, signed phase and coherent charged action
+
+| Candidate | New observer comparison |
+| --- | --- |
+| Photon | Two prepared drives each supply 0.5 model units, with far-face pickup gains of 0.00025635 and 0.00007479 within each prepared port complex. Their ordinary phase-only optical records agree. [Sourced field capture](boson_search/sourced_field_capture/README.md) |
+| Electron | Every one of the three X hops adds field energy. A sharp three-line clock cannot make three successive positive debits in a common unit. The four-line prepared control funds them hop by hop. [Reciprocal X work](lepton_search/x_hop_reciprocity/README.md) |
+| Neutral leptons | An independently read transverse standard gives conditional Bell fidelity above 0.99 on the same one-mark event across all seven prepared dates. An axial-only receiver gives below 0.96. [Held phase reference](lean_lepton_evidence/NEUTRAL_PHASE_FRAME.md) |
+| Scalar and weak bosons | The co-moving, prepared address code closes and reads one-unit charge steps with the coherent weak order response. Recording parity erases the code-slot distinction. A native phase-preserving action and its scalar coupling remain open. [Charged address code](boson_search/charged_address_doublet/README.md) |
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

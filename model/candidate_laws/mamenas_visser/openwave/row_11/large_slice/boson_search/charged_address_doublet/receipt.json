@@ -1,0 +1,285 @@
+{
+  "booking": {
+    "owner": 6396870,
+    "source": 8,
+    "clear_receiver": 9,
+    "sweep": 2,
+    "internal_seam": 28,
+    "posted_bank_hex": "41",
+    "posted_negatives": 2,
+    "previous_gateway_negatives": 2,
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c"
+  },
+  "archived_generator_phase_radians": [
+    -0.217078713423,
+    -0.0,
+    0.217078713423
+  ],
+  "supplied_fractional_angle_radians": 0.217078713423,
+  "calibration": {
+    "calibration_edge": [
+      0,
+      1
+    ],
+    "clock_gain": 0.1815927514,
+    "dark_probabilities_original_mark": [
+      0.0907963757,
+      0.0605309171
+    ],
+    "dark_probabilities_fresh_clear_reference": [
+      0.0605309171,
+      0.0907963757
+    ],
+    "source_minus_clear_reference_coulomb_units": 1.0,
+    "scope": "Calibrated finite Coulomb-source family. On the original marked peer the excess relative to that peer's marked inventory is zero. No SI conversion."
+  },
+  "launches": [
+    "left",
+    "right",
+    "real_superposition",
+    "oriented_superposition"
+  ],
+  "posted_negative_count_controls": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "common_comparison_at_each_posting_count": {
+    "max_escape_probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ordinary_dark": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "supplied_dark": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "supplied_light": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "registered_X_receipt_by_terminal_and_launch": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "right_load_by_launch_before_posted_and_half_turn": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "Y_in_X_receiver_probability": 0.0,
+    "blank_mark_probability": 0.0
+  },
+  "supplied_weak_algebra": {
+    "charge_gain_power_by_terminal_and_launch": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "charge_loss_power_by_terminal_and_launch": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "recorded_parity_by_sign": [
+    {
+      "retained_parity": 1,
+      "offer_probability_for_left_and_right": [
+        0.5,
+        0.5
+      ],
+      "right_load_probability_for_left_and_right": [
+        0.25,
+        0.25
+      ],
+      "unnormalized_density_difference_frobenius": 0.0
+    },
+    {
+      "retained_parity": -1,
+      "offer_probability_for_left_and_right": [
+        0.5,
+        0.5
+      ],
+      "right_load_probability_for_left_and_right": [
+        0.25,
+        0.25
+      ],
+      "unnormalized_density_difference_frobenius": 0.0
+    }
+  ],
+  "fractional_reversal": {
+    "right_charge_and_plus_flux_after_fractional": 0.046387605279,
+    "right_charge_after_coherent_reversal": 0.0,
+    "right_charge_after_flux_copy_and_reversal": 0.088471590711
+  },
+  "simulated_banks": {
+    "starts_per_offer": 1048576,
+    "seeds": [
+      18109,
+      20210
+    ],
+    "rate_order": [
+      "ordinary_dark",
+      "supplied_dark",
+      "right_charge_and_plus_flux_after_fractional",
+      "right_charge_after_coherent_reversal",
+      "right_charge_after_flux_copy_and_reversal",
+      "right_load_with_plus_parity_from_left",
+      "right_load_with_minus_parity_from_right"
+    ],
+    "rates": [
+      0.0,
+      1.0,
+      0.046387605279,
+      0.0,
+      0.088471590711,
+      0.25,
+      0.25
+    ],
+    "counts_by_bank": [
+      [
+        0,
+        1048576,
+        48891,
+        0,
+        92930,
+        262103,
+        261339
+      ],
+      [
+        0,
+        1048576,
+        48717,
+        0,
+        92839,
+        261810,
+        261807
+      ]
+    ],
+    "simultaneous_99_probability_margin": 0.002036725777,
+    "local_charge_meter": {
+      "offered_rates_forward_and_reverse": [
+        [
+          [
+            0.0605309171,
+            0.0907963757
+          ],
+          [
+            0.0907963757,
+            0.0605309171
+          ]
+        ],
+        [
+          [
+            0.0907963757,
+            0.0605309171
+          ],
+          [
+            0.0605309171,
+            0.0907963757
+          ]
+        ]
+      ],
+      "dark_counts_by_bank_direction_before_after_offer": [
+        [
+          [
+            [
+              63149,
+              95383
+            ],
+            [
+              94597,
+              63533
+            ]
+          ],
+          [
+            [
+              95312,
+              63443
+            ],
+            [
+              63687,
+              94992
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              63132,
+              94754
+            ],
+            [
+              95173,
+              63211
+            ]
+          ],
+          [
+            [
+              94818,
+              63264
+            ],
+            [
+              63202,
+              94934
+            ]
+          ]
+        ]
+      ],
+      "signed_steps_by_bank": [
+        [
+          0.997270151168,
+          -0.995316511262
+        ],
+        [
+          1.001776127079,
+          -0.997081089241
+        ]
+      ],
+      "simultaneous_charge_step_margin": 0.134590775977
+    }
+  }
+}

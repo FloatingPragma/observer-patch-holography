@@ -1,0 +1,612 @@
+{
+  "archive": {
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+    "ordinary_history_sha256": "44ade2712c4d753eecab6bc582a956692387649dfdfdbe78df8fcd07f3ca5b19",
+    "replayed_sweeps": 1000,
+    "archive_sign_and_terminal_bits_verified": [
+      1488,
+      240
+    ]
+  },
+  "held_clock_calibration": {
+    "owner": 6396870,
+    "source": 8,
+    "clear_receiver": 9,
+    "sweep": 2,
+    "internal_seam": 28,
+    "posted_bank_hex": "41",
+    "posted_negatives": 2,
+    "previous_gateway_negatives": 2,
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c"
+  },
+  "three_clock_rungs_radians_per_reference_service": [
+    -0.217078713423,
+    -0.0,
+    0.217078713423
+  ],
+  "supplied_field_step_model_units": 0.25,
+  "sweeps": [
+    {
+      "sweep": 1,
+      "orientation": -1,
+      "hop_indices_zero_based": [
+        0,
+        1,
+        21
+      ],
+      "field_gains_on_three_hops": [
+        "19/60",
+        "15/32",
+        "293131986180130524918865303/580284393415022003858964480"
+      ],
+      "field_gains_decimal": [
+        0.31666666666666665,
+        0.46875,
+        0.5051522830986792
+      ],
+      "three_rung_histories_with_at_least_one_unpaid_hop": 81,
+      "minimum_single_hop_deficit_in_three_rung_clock_only": "19/60",
+      "supplied_comparisons": {
+        "matched": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "293131986180130524918865303/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "377/480",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "1/8",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": "0"
+        },
+        "blank": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "377/480",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "detuned": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "115929481085759527864845803/116056878683004400771792896",
+            "293131986180130524918865303/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "377/480",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "stop": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "293131986180130524918865303/580284393415022003858964480",
+            "293131986180130524918865303/580284393415022003858964480"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "377/480",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/4",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "late": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "377/480",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "1/8",
+          "controller_maximum_interim_draw": "377/480",
+          "controller_net_draw_on_full_arrival": "0"
+        },
+        "orthogonal": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "293131986180130524918865303/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "377/480",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": "0"
+        }
+      }
+    },
+    {
+      "sweep": 2,
+      "orientation": 1,
+      "hop_indices_zero_based": [
+        0,
+        20,
+        21
+      ],
+      "field_gains_on_three_hops": [
+        "19/60",
+        "459786333343288835768871/1208925819614629174706176",
+        "344442855588643448058696823/580284393415022003858964480"
+      ],
+      "field_gains_decimal": [
+        0.31666666666666665,
+        0.3803263408584122,
+        0.593575942240267
+      ],
+      "three_rung_histories_with_at_least_one_unpaid_hop": 81,
+      "minimum_single_hop_deficit_in_three_rung_clock_only": "19/60",
+      "supplied_comparisons": {
+        "matched": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "344442855588643448058696823/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "1/8",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": "0"
+        },
+        "blank": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "detuned": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "115929481085759527864845803/116056878683004400771792896",
+            "344442855588643448058696823/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "stop": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "344442855588643448058696823/580284393415022003858964480",
+            "344442855588643448058696823/580284393415022003858964480"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/4",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "late": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "1/8",
+          "controller_maximum_interim_draw": "12639192643318821116387401/18133887294219437620592640",
+          "controller_net_draw_on_full_arrival": "0"
+        },
+        "orthogonal": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "344442855588643448058696823/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": "0"
+        }
+      }
+    },
+    {
+      "sweep": 1000,
+      "orientation": 1,
+      "hop_indices_zero_based": [
+        0,
+        20,
+        21
+      ],
+      "field_gains_on_three_hops": [
+        "19/60",
+        "459786333343288835768871/1208925819614629174706176",
+        "344442855588643448058696823/580284393415022003858964480"
+      ],
+      "field_gains_decimal": [
+        0.31666666666666665,
+        0.3803263408584122,
+        0.593575942240267
+      ],
+      "three_rung_histories_with_at_least_one_unpaid_hop": 81,
+      "minimum_single_hop_deficit_in_three_rung_clock_only": "19/60",
+      "supplied_comparisons": {
+        "matched": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "344442855588643448058696823/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "1/8",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": "0"
+        },
+        "blank": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "detuned": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "115929481085759527864845803/116056878683004400771792896",
+            "344442855588643448058696823/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "stop": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "344442855588643448058696823/580284393415022003858964480",
+            "344442855588643448058696823/580284393415022003858964480"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/4",
+            "0"
+          ],
+          "probability_per_completed_parity_word": {},
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": null
+        },
+        "late": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "49926468011656381585539577/38685626227668133590597632",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "1/8",
+          "controller_maximum_interim_draw": "12639192643318821116387401/18133887294219437620592640",
+          "controller_net_draw_on_full_arrival": "0"
+        },
+        "orthogonal": {
+          "bank_level_on_each_offered_prefix": [
+            "49926468011656381585539577/38685626227668133590597632",
+            "565140295593422089227754903/580284393415022003858964480",
+            "344442855588643448058696823/580284393415022003858964480",
+            "0"
+          ],
+          "field_gain_by_completed_crossings": [
+            "0",
+            "19/60",
+            "12639192643318821116387401/18133887294219437620592640",
+            "49926468011656381585539577/38685626227668133590597632"
+          ],
+          "probability_by_completed_crossings": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/8"
+          ],
+          "probability_per_completed_parity_word": {
+            "+++": "1/64",
+            "++-": "1/64",
+            "+-+": "1/64",
+            "+--": "1/64",
+            "-++": "1/64",
+            "-+-": "1/64",
+            "--+": "1/64",
+            "---": "1/64"
+          },
+          "joint_full_arrival_and_X_probability": "0",
+          "controller_maximum_interim_draw": "0",
+          "controller_net_draw_on_full_arrival": "0"
+        }
+      }
+    }
+  ]
+}
