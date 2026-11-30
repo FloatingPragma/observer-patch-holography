@@ -31,6 +31,7 @@ SOURCES = {
     "independent_post_echo_field": ("Read the restored lender with a fresh probe outside the echo", OPENWAVE / "row_02/independent_post_echo_field/README.md"),
     "matched_bridge_phase_residual": ("Compare both marked limbs against their matched neutral routes", OPENWAVE / "row_22/matched_bridge_phase_residual/README.md"),
     "shared_current_pointer": ("Recover the shared current by joining two local tags and phase records", OPENWAVE / "row_20/shared_current_pointer/README.md"),
+    "product_time_transfer": ("Test two clock conversions on all archived centre windows", OPENWAVE / "row_24/product_time_transfer/README.md"),
     "collective_block_clocks": ("Compare collective marked and two-clear clocks on the same release", OPENWAVE / "row_24/collective_block_clocks/README.md"),
     "source_echo_scalar": ("Echo the lender contour and read the source, scratch and refund", OPENWAVE / "row_02/source_echo_scalar/README.md"),
     "bridge_material_holonomy": ("Compare both cyclic return phases with separate bridge work meters", OPENWAVE / "row_22/bridge_material_holonomy/README.md"),

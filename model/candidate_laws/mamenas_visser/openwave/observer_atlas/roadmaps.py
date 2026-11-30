@@ -41,6 +41,8 @@ CUT_EVIDENCE = f"{MV_EVIDENCE}/row_11/large_slice"
 
 
 SMART_COMPLETED = (
+    Task("row24-fixed-clock-coverage", "Bound passive product dates with two local clock conversions", "/sources/product_time_transfer", row=24,
+         outcome="On the level-202 centre, at most 10 of 999 two-sweep windows admit passive balance with shared rate intervals and any fixed positive pair of clock conversions. The independent local click clocks exclude balance on all 544 windows jointly readable at both stations.", completed=True),
     Task("priority-2-independent-post-echo-field", "Read the restored lender with a fresh probe outside the echo", "/sources/independent_post_echo_field", row=2,
          outcome="The outside native contact gives an oriented response but changes both return acceptance and the conditional fringes. The complete source, cold and lender return occurs on 0.416 of single-contact starts versus 0.998 in the supplied scalar control.", completed=True),
     Task("priority-22-matched-bridge-phase-residual", "Compare both marked limbs against their matched neutral routes", "/sources/matched_bridge_phase_residual", row=22,

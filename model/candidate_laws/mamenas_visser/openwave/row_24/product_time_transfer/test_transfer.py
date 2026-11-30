@@ -5,13 +5,13 @@ from itertools import combinations, product
 import json
 from random import Random
 
+import numpy as np
 import pytest
 
 from .__main__ import (CENTER, CENTER_HASH, RECEIPT, SHOTS, acquire, check_face,
                        check_sample, native_words, phase, read_bound, tick_counts)
 from .coverage import compatible, maximum, strips
 from .global_bound import cover, profile
-import numpy as np
 
 
 def test_complete_archived_receipt():
@@ -98,4 +98,3 @@ def test_refusals_counts_and_date_binding(tmp_path):
     with pytest.raises(ValueError, match="counts"):
         phase({"ramsey_counts": [[-1, SHOTS+1], [0, SHOTS]]})
     assert tick_counts({"click_word_A": 2}, {"click_word_A": 4}, "A", (0, 1, 2)) == (0, 1, 1)
-

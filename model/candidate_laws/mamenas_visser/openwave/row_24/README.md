@@ -73,6 +73,8 @@ The calibrated heavy-light study measured 225 integer mixed differences consiste
 
 ## OW-24
 
+On the level-202 centre, at most 10 of 999 two-sweep windows admit passive balance with shared rate intervals and any fixed positive pair of clock conversions. The independent local click clocks exclude balance on all 544 windows jointly readable at both stations. [Clock intervals, click words and finite certificate](product_time_transfer/README.md)
+
 The same-source product test also isolates the two-neutral-product premise. One recorded bath mode can represent one massive product or a pair with the same total energy. Its spectral-mode count alone fixes neither interpretation. [Multiplicity and individual-charge counterexamples](../observer_metrology/decay_products/README.md)
 
 **Can the measured conversion be assigned a muon lifetime?**

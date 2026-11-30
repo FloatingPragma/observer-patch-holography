@@ -80,4 +80,3 @@ def compatible(rates, left, right):
     (p, P), (q, Q), (r, R) = rates
     return [[m, a, b] for m, a, b in STEPS
             if a*q*left + b*r*right <= m*P and m*p <= a*Q*left + b*R*right]
-
