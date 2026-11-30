@@ -141,6 +141,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** A public eight-offer tally keeps Bell fidelity above 0.988 and signed partner contrast above 0.046 when the padding returns to a common coherent reference. Separate padding records lower the fidelity ceiling below 0.946 even when both counts are used for phase correction. [Public tally and padding records](lean_lepton_evidence/NEUTRAL_COUNT_RECORD.md)
 - **Weak bosons and scalar.** The independently measured opposite-address probability predicts an equal-neutral dark rate of 1/36 on the rotated, count-matched scalar control. Selecting only the original charge address conceals the lifted neutral response. [Complete scalar echo](boson_search/scalar_neutral_echo/README.md)
 
+### Which instruments account for the observed changes?
+
+- **Photon.** Fixing the active word leaves changed comparisons at both passive donor links across the 320 held appointments. Fixing all three words makes all enrolled exterior records agree while the donor detector stays responsive. [Complete outgoing word comparison](boson_search/optical_posting_frontier/README.md)
+- **Electron.** A supplied probe puts opposite phases on the adjacent X words, with the independently read store paying each gain. The ordinary hold gives zero measured work on both local pointers and no resolved extra phase drift. [Probe work on X](lepton_search/x_probe_work/README.md)
+- **Neutral leptons.** Both signs occur in 1,490 of 1,498 mixed native words. On the prepared two-count instrument, coherent padding gives fidelity above 0.9926 while recording the live signs limits phase-corrected fidelity to below 0.971 with the same normalized charge contrast. [Complete native sign words](lean_lepton_evidence/native_sign_word/README.md)
+- **Weak bosons and scalar.** All 12 enrolled native word comparisons give a trivial triplet phase. The marked and clear references distinguish the supplied signed weak and common mark phases from an offset that reproduces the one-mark read. [Marked and clear phase comparison](boson_search/neutral_mark_reference/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
