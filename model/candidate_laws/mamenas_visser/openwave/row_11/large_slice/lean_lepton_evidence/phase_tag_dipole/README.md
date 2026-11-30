@@ -1,0 +1,22 @@
+# Read the transferred charge dipole on phase-tagged arrivals
+
+From the original donor and receiver records on both passive central links, enrol the same first mixed contacts as in the host rejection comparison. For each fixed partner and destination, keep both signs and both source orbital quadratures. After that joint terminal read, offer the receiver's actual stocks to the established retained charge comparison on uniformly booked seams. Compare with independently read copies of the original port word and with ordinary delivery in the measurement sequence. [Original arrivals and sign records](../retained_host_rejection/README.md) · [Finite source comparison](../../../../row_09/current_attachment/README.md)
+
+The earlier source and host filters select the first retained route without an orbital read on the marked partner. No port in the receiver's word is removed or reset. The two outcome bins of the clear quadrature may select different numbers of starts. Compare each bin on its own accepted denominator, stratified by the initial and final marked addresses. At the downstream meter use a separately commissioned clear reference, with an equally probable draw from its three independent orbital axes. Test the gain on sharp clear and marked standards before decoding any of the held field banks. A clear stock gives a mean negative comparison probability of $1/3$, and a marked stock gives $1/2$. The difference measures one finite source unit. Only the aggregate comparison sign is used at this meter.
+
+Choose the age uniformly among the first 512 subsequent local offers and the observed port independently. Keep all four retained sign pairs, phase outcomes and withheld field trials. Use the complete receiver word, with its original background marks, in the average. The repeat banks are seeded draws from finite replay laws. Original 10M histories establish the stocks, setting words and enrolment. Output retention and field acquisition are commissioned comparisons on copies of those preparations.
+
+## Compare the source at the two addresses
+
+The 1,498 dates give three directed transfers. Receiver 7,940,506 gains at port 0 and loses at port 1. Receiver 7,940,500 gains at port 2 and loses at port 3 or 11. Both field banks resolve a loss of one unit and a gain of one unit in each phase bin for all three transfers, with simultaneous 99% source-load radii below 0.048 finite units at every port. All other port intervals contain zero. The corresponding remote sign contrasts, normalized to potential, have magnitudes from 0.04921 to 0.05079. Their radii are below 0.00472. The ordinary continuation agrees with zero at the same remote witnesses. The signs of the two opposite source phase clicks need no change to the dipole forecast. [Complete observer counts, refusals and decoded profiles](receipt.json)
+
+On each retained seam offer the two unlike sector orderings exchange with probability one half. Uniformly booking the 30 seams maps the mean mark inventory by $P=I-L/60$, with $L$ the committed seam Laplacian. The independently checked six-dimensional sign effect is $I/3+Q/6$, where $Q$ is the marked-sector projector. Thus the sign measurement reads the complete port load regardless of the orbital within the measured sector. Subtract the two measured occupation profiles and multiply the mean by $512/60$. With launch excess $\rho$ this finite potential gives $L\phi=\rho-P^{512}\rho$. The replay carries the terminal term, whose magnitude is below $10^{-9}$ in these comparisons. The port relabelling matches the certified Green matrix. [Finite balance and conditional comparison](PhaseTagDipole.lean) · [Discrete Gauss and Green identities](../../../../../../../../Lean/Screen/DiscreteCoulombGreen.lean)
+
+This attaches a signed finite Coulomb-source change to the actual marked partner on the same retained phase-tagged arrival. An independently identified charged species, a flavour-selective interaction and physical electromagnetic calibration remain separate premises. [Charged-current selection theorem](../../../../../../../../Lean/Screen/ChargedCurrentDictionary.lean)
+
+Read-only replay from the research root.
+
+```sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_11.large_slice.lean_lepton_evidence.phase_tag_dipole
+(cd Lean && lake env lean -j1 -DwarningAsError=true ../model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/phase_tag_dipole/PhaseTagDipole.lean)
+```

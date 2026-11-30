@@ -148,6 +148,55 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** Both signs occur in 1,490 of 1,498 mixed native words. On the prepared two-count instrument, coherent padding gives fidelity above 0.9926 while recording the live signs limits phase-corrected fidelity to below 0.971 with the same normalized charge contrast. [Complete native sign words](lean_lepton_evidence/native_sign_word/README.md)
 - **Weak bosons and scalar.** All 12 enrolled native word comparisons give a trivial triplet phase. The marked and clear references distinguish the supplied signed weak and common mark phases from an offset that reproduces the one-mark read. [Marked and clear phase comparison](boson_search/neutral_mark_reference/README.md)
 
+### Retained transfers and independent impulse readings
+
+- **Photon.** The retained comparison transports source phase and both positive clock rungs on six routes from the 10M cut. For each recorded sign transcript the collector gains the same clock gap the donor loses. The two clock lines are distinct. [Same-arrival optical ledger](boson_search/retained_optical_arrival/README.md)
+- **Electron.** Independently keyed side ranges leave two planar X impulses with equal booked phases and the same charge, field and work records. Even on a physical equilateral rod their squared magnitudes differ by a factor of seven. [X impulse calibration](lepton_search/x_radar_impulse/README.md)
+- **Neutral leptons.** Rejecting the host at the clear outlet gives a source tag on about 17.1% of retained starts on both central links. The same tagged exchange keeps both signs and carries the source orbital contrast even when the first route is copied. [Host rejection on the retained exchange](lean_lepton_evidence/retained_host_rejection/README.md)
+- **Weak bosons and scalar.** Two Gauss checks remove every crossing on the bare sign comparator. The supplied link-dressed comparator resolves signed scalar phase with equal weight at both charge addresses on every retained branch. [Scalar sign and charge records](boson_search/scalar_retained_current/README.md)
+
+### Shared-gap responses, range and charged partners
+
+- **Photon.** Two pairs of retained routes resolve a rank-two response at a common gap. Each pair carries longitudinal weight along its gateway chord. At the upper gap every real axis has positive summed longitudinal weight in the tested receiver chart. [Shared-gap optical comparison](boson_search/shared_gap_polarization/README.md)
+- **Electron.** Two three-hop retained paths deliver the tagged X on one eighth of starts and give different orbital phase advances. The full keyed range matrix has no Euclidean conversion by a common length. An independent spatial chord would distinguish the earlier impulse lifts. [Extended X range comparison](lepton_search/x_extended_rod/README.md)
+- **Neutral leptons.** Both phase outcomes retain the same finite Coulomb dipole after each of three measured charge transfers on the two central links. The field bank resolves unit loss and gain with radii below 0.048, including the original background word and refusals. [Phase-tagged dipole](lean_lepton_evidence/phase_tag_dipole/README.md)
+- **Weak bosons and scalar.** A supplied two-order comparison selects either commanded compensated unit step on matched scalar records. A calibrated signed phase repairs both directions of a phase-only mismatch. The rotated count-matched overlap retains a false-command floor of one ninth. [Ordered scalar and charge comparison](boson_search/scalar_ordered_ladder/README.md)
+
+### Spatial readings, booked partner clocks and link circulation
+
+- **Photon.** The lower clock line has even or odd standing parity at both signed apertures on the six retained routes. A turn of either local reference supplies opposite phase contrasts without translating the excitation. Sharp pickup removes the spatial phase contrast. [Signed optical aperture](boson_search/retained_momentum_aperture/README.md)
+- **Electron.** Two native orbital rulers independently predict the held rotor and give disjoint ranges for the same two X chords after normalizing on the same side. A common displacement standard and motion-dependent work remain open. [Matched orbital rulers](lepton_search/x_orbital_rulers/README.md)
+- **Neutral leptons.** Both phase outcomes carry the same finite charge dipole. The originally marked partner clock varies with the booking and accounts for the observed pooled preference up to 1.213 percentage points. At fixed booking the partner and neutral records factor. [Matched partner clock records](lean_lepton_evidence/partner_clock_tags/README.md)
+- **Weak bosons and scalar.** Direct and detour scalar returns carry the same charge step and different circulation. A supplied closed-link correction restores command selection on matched scalar records when a copy of the old field word is absent. [Scalar return circulation](boson_search/scalar_return_circulation/README.md)
+
+### Cold reception, repeated tags and booked return controls
+
+- **Photon.** The long optical fringe resolves upstream phase with the source outlet in the comparison. On cold-source arrivals the accepted receiver map leaves one input amplitude, and every local analyzer loses that upstream signal. [Successive optical apertures](boson_search/successive_optical_apertures/README.md)
+- **Electron.** The first-return range on tagged X depends on booking order. The uniform 8–10 range falls between the orbital rulers and the archived order moves it into the clear interval. Four-move returns with the same monitored visit can carry different field work. [Tagged X return ruler](lepton_search/x_return_ruler/README.md)
+- **Neutral leptons.** The same marked reference resolves three clear orbital tags above 98.70% after 512 prepared rounds. Both sign-history instruments transfer charge on half of starts. Keeping the full signs bounds the remaining two-line coherence below 0.07929. [Repeated partner decoder](lean_lepton_evidence/partner_repeat_decoder/README.md)
+- **Weak bosons and scalar.** Four booked local moves align the field words for the earlier supplied detours in both directions. Late routes reach the destination and leave a field mismatch at the cutoff. Copying one direct link before the correction keeps the wrong-command probability at one half. [Booked scalar return](boson_search/scalar_booked_return/README.md)
+
+### Rebooked absorption, endpoint work and independent partner readings
+
+- **Photon.** Rebooking the gateway after the collector carries the upstream phase to the cold receiver on the two-plus branch. Both accepted location laws agree for the two phase settings, and the local fringes have opposite signs. [Cold optical rebooking](boson_search/cold_optical_rebooking/README.md)
+- **Electron.** Both booked orders give the same Gauss-gradient squared distance to each X endpoint. The supplied full work controller refunds the electric and two-time magnetic surplus on the tagged arrival. Physical displacement and native free work remain open. [Gauss endpoint and refund](lepton_search/x_gauss_endpoint_ruler/README.md)
+- **Neutral leptons.** Two signed clear references predict the originally marked partner's terminal line above 99.82% on transported charge events. A stationary reference leaves the two opposite marked lines indistinguishable. [Independent partner prediction](lean_lepton_evidence/charged_partner_retrodiction/README.md)
+- **Weak bosons and scalar.** The full-cell late search yields 56 correct endpoint returns with distinct field words. One loop restores the direct reading and leaves five others different. Two fixed link comparisons distinguish every tested false return. [Full-cell scalar return](boson_search/scalar_full_cell_return/README.md)
+
+### Multigateway phase, work records and transport of a label
+
+- **Photon.** Retained cold aperture shifts carry phase through two independently ranged owner contacts with idle local turns. The opposite phase settings retain identical acceptance and location rates after four shifts. The final signed contrast exceeds 0.13669. [Ranged optical steps](boson_search/ranged_optical_steps/README.md)
+- **Electron.** Two paths with the same refunded final field and store retain a fringe until the distinguishing third debit is copied. The two phase signs give opposite orbital means on the same arrivals, and their pooled mean is consistent with zero. [X work and phase](lepton_search/x_refund_fringe/README.md)
+- **Neutral leptons.** The transported clock reference keeps the charged partner label under the held service. Both independently read clock bases have positive overlap in every bin. Their conserved fixed labels reduce to a constant on the marked triplet. [Marked partner tag transport](lean_lepton_evidence/marked_tag_transport/README.md)
+- **Weak bosons and scalar.** In each earlier route pair, matched persistent link values conceal a difference in the held timed electric and face readings. A supplied thresholded work record gives a one-half wrong-command rate at the same X tag and scalar flag. [Timed scalar field comparison](boson_search/scalar_timed_field_return/README.md)
+
+### Carrier phase, pooled work and controlled returns
+
+- **Photon.** The passive vacuum-relative phase is bounded by 0.04041 rad after the final cold stop. The independently calibrated extra turn produces a resolved phase. Two paths into the same pickup carry the same polarization, with longitudinal probability above 0.24035 on the common last chord. [Cold carrier phase and polarization](boson_search/cold_optical_carrier_phase/README.md)
+- **Electron.** The next booked X switch exchanges orbital work on 8.962% of tagged X arrivals with all phase records pooled. Every exchange has a matching transfer in the supplied meter, and both same-ruler controls give zero work. Native physical momentum and free kinetic work remain open. [Pooled X work](lepton_search/x_pooled_work/README.md)
+- **Neutral leptons.** On 1,498 enrolled appointments, the marked arrival and spectator preserve the joint trace, antisymmetric and symmetric traceless labels through the common turn. A single-port turn changes the label, and changing just the spectator alters the trace rate. [Collective partner tag](lean_lepton_evidence/collective_partner_tag/README.md)
+- **Weak bosons and scalar.** Local face pulses starting at appointment 12 of sweep 1000 match all eight timed field returns and the net work. A separate read of the correction store distinguishes both commands. The pulse source and store are supplied. [Booked scalar field correction](boson_search/scalar_booked_field_control/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match

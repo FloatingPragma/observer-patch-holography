@@ -1,0 +1,26 @@
+# Cold optical phase across two ranged gateways
+
+Repeated retained plus comparisons carry the lower-gap excitation's two-location phase to a third owner on all six held paths. After four shifted apertures the two received locations lie on that owner and all previous locations are cold. Opposite launch phases give opposite signed readings with a simultaneous 99% lower contrast of 0.13669. The local turns are idle after launch. Parking the sequence before the second gateway gives zero third-owner arrivals. [Replay](__main__.py) · [Observer records](receipt.json.gz) · [Finite iteration](RangedOpticalSteps.lean)
+
+## Enroll two continuations from the 10M archive
+
+Use the retained lower-line aperture on the routes from rows 7,961,446 and 7,961,969 to row 7,961,444. A clear local seam on that middle owner reaches gateway port 8. The certified gateway connects to port 10 on row 7,961,449, whose three clear terminal choices are ports 0, 2 and 11. Use all six paths satisfying these conditions in the enrolled collar. The sixteen held openings give seven local preparation heralds on each path. The replay verifies 29,760 original sign bits and 2,880 original terminal bits. [Held source apertures](../cold_optical_rebooking/README.md) · [Certified collar and byte ranges](../closed_return/README.md)
+
+An independent address-based range calculation encloses each center-to-center chord by fixed-point bounds. The first chords have lengths about $9.81071\times10^{-62}$ and $1.08449\times10^{-61}$ in unit-sphere radius coordinates. The shared second chord is about $1.11493\times10^{-61}$. It is longer than the first by factors of 1.13643916 and 1.02806712 respectively. The ranges fix the two separate owner contacts without assigning the simulation a physical length unit. Independent Ramsey readings commission the lower clock line at the source and the third owner, near 0.88044 radians per reference booking. The third owner uses its own native clear reference seam, ports 0–1 or 2–3 according to the route. Its terminal location analyzers use that commissioned clear-triplet chart. [Level-202 interval geometry](../../../../gravity_geometry/row28_level/level202_gateway/check.py) · [Reference clock instrument](../../../../row_09/native_energy_transfer/README.md)
+
+## Advance the cold aperture and compare its phase
+
+After the initial emission and gateway, prepare either sign of the calibrated relative phase on the same upstream two-location packet. At each shift, offer the forward contact and then the preceding contact, taking the retained plus output on each. Herald the previous location cold and keep the next two locations. This is the chronological comparison that gives two independent amplitudes on the original cold receiver. The code verifies the exact positive SWAP operation on every new port pair, including at the nonantipodal second gateway. At every stage it checks that all the amplitude of the accepted packet occupies the next two enrolled locations. The last two positions lie on the third owner. No additional phase turn is applied along this sequence.
+
+Writing the two amplitudes as $a,b$, each new aperture gives $(a/2+b/4,b/2)$. After $m$ shifts the amplitudes are $2^{-m}(a+mb/2,b)$. The unnormalized signed interference is multiplied by $4^{-m}$. The finite identity accounts for both the accepted amplitude loss and the surviving phase. The receipt keeps both original signs, the fixed retained continuation, the preparation counts and every terminal acceptance or refusal. Address and signed-quadrature readings come from separate copies of the same cold event. [One-step contraction and phase identity](../cold_optical_rebooking/ColdRebooking.lean) · [Repeated finite implication](RangedOpticalSteps.lean)
+
+The two opposite phases give equal exact acceptance and address probabilities at every stop, and opposite signed quadrature probabilities. The joint lower contrast bounds after one through four shifts are 0.52524, 0.34542, 0.22238 and 0.13669. The two phase cohorts give 9,710,206 admitted final quadrature and location readings across both simulated banks. Copying the first aperture address or reversing the last two bookings keeps cold arrivals and gives intervals containing zero for the signed phase. Parking before the second gateway keeps the tested support on the middle owner and gives zero final arrivals.
+
+This selected native retained schedule transports the phase through two independently ranged contacts. Its repeated map changes the relative amplitudes and reduces acceptance. The two launch phases traverse the same ordered locations. A physical momentum and dispersion measurement would require a common length and clock calibration and a free evolution comparison on a transverse pair of this mode. [Original work-corrected retained arrival](../retained_optical_arrival/README.md) · [Finite light-signal premises](../../../../../../../../Lean/Screen/LightSignalMaxwellComposition.lean)
+
+Run from the research root.
+
+```sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_11.large_slice.boson_search.ranged_optical_steps
+(cd Lean && lake env lean -j1 -DwarningAsError=true ../model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/ranged_optical_steps/RangedOpticalSteps.lean)
+```

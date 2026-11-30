@@ -214,16 +214,17 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The complete donor boundary accounts for the enrolled optical signal. An independent store pays for the prepared X phase. '
-                'The next tests seek <a href="#photon-absorption">a phase-bearing receiver input beyond the outgoing words</a>, '
-                '<a href="#native-four-momentum">native work and impulse on a free arrival</a>, '
-                '<a href="#neutral-tags">a native charge transfer with coherent side records</a> and <a href="#boson-tags">a native signed weak and common neutral action</a>. '
-                '<a href="#archive-optical-posting-frontier">Read the four latest experiments</a>.')
+        text = ('The ranged optical line has a longitudinal component. The metered X switch, the shared marked tag and the controlled scalar return establish separate finite premises. '
+                'The next tests seek <a href="#photon-dispersion">a different transverse receiver mode</a>, '
+                '<a href="#native-four-momentum">independent momentum and a ruler-independent work increment</a>, '
+                '<a href="#neutral-tags">a selective current that carries the tag beyond the separate turn</a> and '
+                '<a href="#boson-tags">native field correction with matched separate work records</a>. '
+                '<a href="#archive-cold-optical-carrier-phase">Read the four latest experiments</a>.')
     else:
-        text = ('Read <a href="#priority-2-lender-field-ledger">the native lender field ledger</a>, '
-                'qualify <a href="#priority-22-exact-centre-echo">an exact cubic echo with sharp work</a>, '
-                'measure <a href="#priority-20-aperture-propagation">field propagation beyond the fixed aperture</a>, '
-                'and attach <a href="#priority-24-individual-outlet-aperture">individual counters to the neutral outlet</a>. '
+        text = ('Qualify <a href="#priority-2-nondemolition-probe-coupling">a nondemolition lender probe</a>, '
+                'reconstruct <a href="#priority-22-closed-marked-phase-loop">the marked return phases</a>, '
+                'join <a href="#priority-20-native-reciprocal-current-loop">a native reciprocal current loop</a>, '
+                'and read <a href="#priority-26-nonrotor-native-reservoir">an independent native reservoir</a>. '
                 'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
     return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
 

@@ -1,0 +1,30 @@
+# Retained energy delivery and a signed boundary read on the same release
+
+At the common marked clock, the literal retained comparison delivers **half of an admitted one-rung input in the mean**. The signed boundary commutator reading is **exactly zero** after either retained sign. A supplied coherent exchange gives the same energy partition and a signed reading of **+1 or −1**. The same-release meter distinguishes them. Ordinary delivery gives zero corrected transport and zero signed response. [Design](DESIGN.md) · [Joint outcome record](records.json)
+
+## Which signed current is tested
+
+The adjacent marked owners at rows 7,961,447 and 7,961,450 use independent calibrations of their common native seam (1,8). The measured reference gap is about 0.278843 radians per booked reference turn. The archive replay checks 29,760 archived comparison bits and 2,880 terminal bits. The new comparison uses the sixteen formed source starts, both emitter directions and the two complete 64-book words for each date from the earlier held experiment. The source's spectral reader admits the first excited rung. Ground and two-rung outcomes remain in the outcome record. The retained comparison here is a commissioned continuation of the registered projectors. [Marked clocks and literal comparison](../retained_boundary_delay/README.md) · [Held ordinary and source-removed words](../delayed_field_apertures/README.md)
+
+In the admitted sector a prepared packet has one rung at either end of the gateway. A two-end pointer reads the Hermitian commutator $J=i[N_R,S]$ of right-side occupation $N_R$ and the actual SWAP $S$. This measures the energy-partition response per unit coherent exchange phase. The device couples to both specimens. Each endpoint's local reduced readings give the same probabilities under the two opposite coherent controls, so one endpoint's local readings alone cannot recover the sign. After either retained SWAP sign, $SJS=-J$ makes the projected signed response exactly zero. This is a statement about this post-comparison aperture on the admitted sector. An earlier current during the comparison or a different native field pointer would need its own measurement. [Finite signed and energy identities](JointCurrent.lean)
+
+## Compare the records jointly
+
+The two endpoint observers independently take unsharp local occupation readings at strength **3/5**. The subsequent two-end pointer reads the signed quadrature on that same release. The finite instrument gives a joint read gain of **16/25** after the two weak readings. Separate cold, occupied and opposite-phase calibration banks draw from these predicted outcomes. A sharp location read in the coherent control erases the signed response. Separately checked sharp reserve laws for all nine ordinary posted counts account for the work of the local turns. The same-release weak records reconstruct the mean energy partition and current together. Occupation and current fail to commute, so a sharp occupation record would change the latter reading. [Complete calibration and native local turn controls](records.json)
+
+Hold the ordinary word fixed and admit the retained or supplied comparison at appointment **1** or after three idle appointments at **4**. Both retained schedules first give mean corrected pickup **1/2 rung per admitted input** at their respective opening. The two-end signed response stays zero. Ordinary posted delivery keeps the admitted rung at the emitter. Removing the source gives no admitted input. The changed-law coherent exchange, with the same clock and half delivery, has exact signed readings of opposite sign. Reversing the emitter side reverses those readings again. The computed finite outcome law carries the comparison. Multinomial draws are included to calibrate the decoder and reveal sampling resolution. At the delayed aperture, the four pooled retained estimates have magnitudes below **0.00070** in units of the calibrated joint read. The supplied estimates have magnitudes within **0.00086** of one. The uncertainty of the pooled sampling comparison is below **0.0053** at simultaneous 99% coverage. [Joint pointers, refusal records and held appointments](records.json)
+
+## Test additional native clock references on the longer route
+
+Compare every nonzero equal-weight mixture of one, two or three distinct eligible marked reference seams per owner. The exact catalogue has **849** distinct first-moment operators counted within owners. Only the existing single seam **(1,9)** matches the source and opposite endpoints. Neither side of the enrolled ring admits it on all required owners. This excludes a common first-moment reference route in the tested family. A calibrated clock that changes smoothly through transit and an independently matched proper-distance measurement remain open.
+
+Fresh reciprocal keys give **one** booked half-return offer near and **seven** opposite. The retained-marker means are **1.99902 / 1.99594** and **14.00960 / 13.97559** half-return offers. These readings provide separate contact clocks. The supplied adjacent-pair and spanning fields have their own signed midpoint and work histories. Relating any of these to a physical electric potential still requires native field support on an independently ranged elementary source. The local row remains Partial. The OpenWave M10 cell remains untested in-platform at the checked revision. [Independent range protocol](../relay_cut/README.md) · [Field controls](../delayed_field_apertures/README.md) · [Published M10 cell](https://github.com/openwave-labs/openwave/blob/6112a1137702854cfc87213d30f25e3d95df664d/MODELS.md#L456)
+
+From the RER root, verify the exact outcome calculation, complete replay and finite implication.
+
+```sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error \
+  -m model.candidate_laws.mamenas_visser.openwave.row_20.joint_current_aperture
+(cd Lean && lake env lean -j1 -DwarningAsError=true \
+  ../model/candidate_laws/mamenas_visser/openwave/row_20/joint_current_aperture/JointCurrent.lean)
+```

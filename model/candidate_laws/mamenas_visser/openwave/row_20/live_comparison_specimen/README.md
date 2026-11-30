@@ -1,0 +1,26 @@
+# What the registered exchange delivers
+
+Observers at the two ends of the enrolled level-202 gateway recover both quadratures of a formed source after a held dwell. The existing half-exchange control transfers material and its local clock phase, with a mean pickup gain of half a marked rung per enrolled source. The transfer returns two material registers. Its output agrees with pooling both sharp SWAP comparison signs. The ordinary level-202 formation interface emits comparison signs and terminal words. [Registered exchange implementation](../../../candidate.py) · [Registered control caller](../../../../../experiments/mamenas_visser/__main__.py) · [Ordinary formation interface](../../../../../experiments/mamenas_visser_formation/dynamic_slice.py)
+
+## Observer records
+
+The collar replay agrees with 29,760 archived comparison bits and 2,880 archived terminal bits. Two local laboratories independently range the same reference seam (1,8), each using its own Ramsey counts. At the 16 held dates they take the actually formed material at owner 7961447 or 7961450, keep each of the two held ordinary words unchanged and commission the opposite cold pickup. A positive-band herald resolves standing ground refusals without distinguishing the two marked positive rungs. Local X and Y instruments each return plus, minus or ground on separate copies. The work instruments use separate sharp-rung cohorts and book the native local turn against an independent reserve.
+
+For every held word and both source directions, the immediate pickup reads the source at appointment 1. Parking the exchange for three live source-clock visits keeps the pickup cold at the held appointments through 3 and gives positive pickup at appointment 4. The admitted positive-band quadrature contrast rotates by −0.836527968537 radians, three times the native reference gap with the readout sign convention. For example, at date 515 the half-exchange receiver on admitted source copies records X+iY of approximately −0.08437 + 0.46447i before rolling and 0.28826 + 0.37384i afterwards. These contrasts count cold receiver outcomes, and dividing by the receiver’s one-half acceptance probability recovers the source quadratures. Native product delivery and the source-removed control give zero pickup work. [Archived source preparation](../formed_source_work/README.md) · [Independent reference and prior delayed delivery](../retained_boundary_delay/README.md)
+
+In the half-exchange arm the admitted mean pickup gain runs from 0.52744090 to 0.99988461 marked rungs. Counting ground refusals gives exactly half a rung in expectation per originally enrolled source. The separate local work instruments confirm the floor and ceiling of this reading on sharp one- and two-rung inputs. Each such draw has the full source debit and equal pickup credit, or neither, after the native turn reserves are charged. This holds at all nine possible native booking counts. The repeatable raw banks in this packet are draws from the computed instrument laws. [Design](DESIGN.md) · [Preparation, refusal and readout banks](records.json)
+
+## Comparison phase needs a joint read
+
+Let \(S\) be SWAP and let \(H_R\) meter right-hand energy. The registered half exchange returns the same two-end material law as the sum of the two sharp branches \((I\pm S)/2\) with their signs discarded. Expanding the branches cancels the terms linear in \(S\). The material meters retain the source phase under exchange, and the two-end signed read \(J=i[H_R,S]\) has expectation zero in all the tested ordinary and registered arms.
+
+For a sensitivity control, apply the supplied reversible operations \((I\pm iS)/\sqrt2\) to identical marked releases. Each of the two controls preserves the full separate source and receiver instrument laws of the literal half exchange. At the same appointment the joint meter \(J\) reads opposite signs for the two operations. Its magnitude per admitted source at the held rolled pickup spans 1.05488180 to 1.99976922 in model units. Reversing the source orientation reverses the signed result. The additional two-end meter tests the phase that a coherent comparison could retain. The pooled material output and separate endpoint readings cannot identify that phase. [Finite cancellation, conditional phase and work balance](LiveComparisonSpecimen.lean) · [Native sign and independent phase-reference audit](../native_phase_reference/README.md)
+
+The next experiment requires a separately addressable comparison or return specimen before commitment, with a phase reference an observer can reach independently. Its arrival, source removal and joint energy read should be tested on the same release. The registered alternative here supplies transport on the calibrated gateway. OW-20 remains Partial with the native precommit read, proper far-range calibration and static source law still open.
+
+From the RER root, replay the archived computation and check the finite identities.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_20.live_comparison_specimen
+(cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/mamenas_visser/openwave/row_20/live_comparison_specimen/LiveComparisonSpecimen.lean)
+~~~
