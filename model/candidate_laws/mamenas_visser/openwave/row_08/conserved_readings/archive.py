@@ -31,6 +31,8 @@ def inventory(data, manifest):
         raise ValueError("Missing or repeated sphere level")
     for level, region in data["levels"].items():
         words = region["initial_words"]
+        if any(type(word) is not int or not 0 <= word < 2**12 for word in words):
+            raise ValueError("An initial sector word must encode twelve port bits")
         addresses = sorted(set(range(16)) | {i for i, word in enumerate(words) if word.bit_count() == 1})
         if len(words) != WINDOW or [c["cell"] for c in region["cells"]] != addresses:
             raise ValueError("Incomplete material cohort")
@@ -62,6 +64,8 @@ def load():
 
 
 def compare_bits(observed, probability, seed, address, tags):
+    if not np.isfinite(probability) or not 0 <= probability <= 1:
+        raise ValueError("Invalid reader probability")
     for bit, tag in zip(observed, tags, strict=True):
         if bit != reference.draw(seed, address, tag, probability):
             raise ValueError(f"Archived polarization read differs for seed {seed}, cell {address}, tag {tag}")
@@ -69,13 +73,13 @@ def compare_bits(observed, probability, seed, address, tags):
 
 def polarizations(rays):
     probabilities = np.sum(abs(reference.EFFECT @ rays) ** 2, axis=0)
-    if np.min(probabilities) < -ATOL or np.max(probabilities) > 1+ATOL:
+    if not np.all(np.isfinite(probabilities)) or np.any((probabilities < -ATOL) | (probabilities > 1+ATOL)):
         raise ArithmeticError("Invalid formation polarization probability")
     return probabilities.clip(0, 1)
 
 
 def sweep_cuts(cell):
-    """Replay posted settings; audit only the historically enrolled input's two-reader bits."""
+    """Recompute internal postings and reader bits for the historical enrollment."""
     sectors = sphere.first_word(cell)
     # Columns are initial clear and marked stocks at this port. Keep both
     # possibilities so a physical reversal uses precisely the same posted word.
@@ -87,9 +91,22 @@ def sweep_cuts(cell):
     internal_reads = sphere.archived_clicks(cell)
     seed, address = reference.BASE + cell["level"], cell["cell"]
     cuts = []
+    checked_signs = 0
     for sweep in range(2):
         external = bytes.fromhex(cell["cell_bytes_hex"]["external2" if sweep else "external"])
         for i, (a, b, edge, sign) in enumerate(tape[42*sweep:42*(sweep+1)]):
+            if i < 30:
+                # The comparison uses separate copies of the pre-turn stocks.
+                # In the second sweep the seam indices are visited in reverse.
+                left, right = stocks[a, :, sectors[a]], stocks[b, :, sectors[b]]
+                minus = (1 - abs(np.vdot(left, right))**2) / 2
+                if not np.isfinite(minus) or not -ATOL <= minus <= 0.5:
+                    raise ArithmeticError("Invalid internal comparison probability")
+                tag = 1 + i if sweep == 0 else 192 + (29 - i)
+                expected = -1 if reference.draw(seed, address, tag, max(0., minus)) else 1
+                if sign != expected:
+                    raise ValueError(f"Archived internal comparison sign differs at cell {address}, tag {tag}")
+                checked_signs += 1
             unitary = sum(reference.operators(*edge, int(sign < 0)))
             stocks[a] = unitary @ stocks[a]
             if b < 12:
@@ -108,7 +125,7 @@ def sweep_cuts(cell):
                     compare_bits(bits, polarizations(stocks[a])[sectors[a]], seed, address,
                                  (first_tag, first_tag+1))
         cuts.append(stocks.copy())
-    return cuts
+    return cuts, checked_signs
 
 
 def ordered_bank(left, right):
@@ -134,10 +151,12 @@ def run():
         retained_check(edge)
     cells = []
     totals = Counter()
+    checked_signs = 0
     for level, region in data["levels"].items():
         for cell in region["cells"]:
             sectors = sphere.first_word(cell)
-            cuts = sweep_cuts(cell)
+            cuts, cell_signs = sweep_cuts(cell)
+            checked_signs += cell_signs
             for cut in cuts:
                 for port in cut:
                     np.testing.assert_allclose([np.linalg.norm(law.SECTORS[s] @ port[:, s])**2
@@ -169,6 +188,7 @@ def run():
     return {
         "summary": {
             "cells": n, "internal_bookings": 60*n, "local_gateway_visits": 24*n,
+            "checked_original_internal_comparison_signs": checked_signs,
             "checked_original_polarization_bits": (48+24)*n,
             "neighbor_cases": dict(sorted(totals.items())), "unlike_neighbor_cases": len(unlike),
             "ordinary_unlike_ideal_sector_tv": 1, "retained_first_unlike_tv_each_sign": 0,

@@ -6,6 +6,30 @@ import pytest
 from model.candidate_laws.mamenas_visser.openwave.row_08.conserved_readings import archive
 
 
+@pytest.mark.parametrize("word", [-3, 8195, False, 3.0])
+def test_unretained_sector_words_obey_the_same_twelve_port_alphabet(word):
+    data, _ = archive.load()
+    region = data["levels"]["12"]
+    enrolled = {cell["cell"] for cell in region["cells"]}
+    address = next(i for i in range(len(region["initial_words"])) if i not in enrolled)
+    region["initial_words"][address] = word
+    with pytest.raises(ValueError, match="twelve port bits"):
+        archive.inventory(data, json.loads(archive.MANIFEST.read_bytes()))
+
+
+def test_nonfinite_ray_cannot_return_a_polarization():
+    rays = np.column_stack((archive.reference.X, archive.reference.Y))
+    rays[1, 0] = np.nan
+    with pytest.raises(ArithmeticError, match="polarization probability"):
+        archive.polarizations(rays)
+
+
+@pytest.mark.parametrize(("probability", "bit"), [(np.nan, 0), (np.inf, 1), (-0.1, 0), (1.1, 1)])
+def test_invalid_probability_cannot_reproduce_a_reader_bit(probability, bit):
+    with pytest.raises(ValueError, match="reader probability"):
+        archive.compare_bits([bit], probability, 17, 0, [1])
+
+
 @pytest.fixture(scope="module")
 def comparison():
     return archive.run()
@@ -18,6 +42,7 @@ def test_complete_enrollments_and_released_reads(comparison):
         "ordered_00": 616, "ordered_01": 295, "ordered_10": 278, "ordered_11": 311,
     }
     assert summary["checked_original_polarization_bits"] == 3600
+    assert summary["checked_original_internal_comparison_signs"] == 3000
     assert summary["internal_bookings"] == 3000
     assert summary["local_gateway_visits"] == 1200
     for cell in comparison["cells"]:
@@ -63,4 +88,22 @@ def test_changed_recorded_gateway_click_is_detected():
     raw[0] ^= 0x10
     cell["cell_bytes_hex"]["external2"] = raw.hex()
     with pytest.raises(ValueError, match="polarization read"):
+        archive.sweep_cuts(cell)
+
+
+def test_invalid_incident_stock_cannot_generate_an_internal_sign(monkeypatch):
+    data, _ = archive.load()
+    monkeypatch.setattr(archive.reference, "X", np.full_like(archive.reference.X, np.nan))
+    with pytest.raises(ArithmeticError, match="internal comparison probability"):
+        archive.sweep_cuts(data["levels"]["12"]["cells"][0])
+
+
+@pytest.mark.parametrize("sweep,byte,mask,tag", [("internal", 2, 1, 1), ("internal2", 3, 32, 221)])
+def test_changed_comparison_fails_before_its_posting(sweep, byte, mask, tag):
+    data, _ = archive.load()
+    cell = data["levels"]["12"]["cells"][0]
+    raw = bytearray.fromhex(cell["cell_bytes_hex"][sweep])
+    raw[byte] ^= mask
+    cell["cell_bytes_hex"][sweep] = raw.hex()
+    with pytest.raises(ValueError, match=f"internal comparison sign differs at cell 0, tag {tag}$"):
         archive.sweep_cuts(cell)
