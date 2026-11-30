@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 3999,
+  "surface_count": 4003,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -12126,6 +12126,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/cross_owner_field/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/equal_clock_scalar/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -12207,6 +12212,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/NEUTRAL_CURRENT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lean_lepton_evidence/NEUTRAL_PARTNER_FIDELITY.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -12357,6 +12367,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_loop_work/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/x_work_readout/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -13247,6 +13262,11 @@
     },
     {
       "path": "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_22/winding_colour_reference/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
