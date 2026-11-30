@@ -214,11 +214,12 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The complete donor boundary accounts for the enrolled optical signal. An independent store pays for the prepared X phase. '
-                'The next tests seek <a href="#photon-absorption">a phase-bearing receiver input beyond the outgoing words</a>, '
-                '<a href="#native-four-momentum">native work and impulse on a free arrival</a>, '
-                '<a href="#neutral-tags">a native charge transfer with coherent side records</a> and <a href="#boson-tags">a native signed weak and common neutral action</a>. '
-                '<a href="#archive-optical-posting-frontier">Read the four latest experiments</a>.')
+        text = ('Retained comparison outputs carry optical phase and clock energy on six archived routes. Side phase records leave the physical X impulse ambiguous. '
+                'The next tests seek <a href="#photon-dispersion">two transverse directions at the same received gap</a>, '
+                '<a href="#native-four-momentum">a read that resolves the impulse lifts with native work</a>, '
+                '<a href="#neutral-tags">physical partner tags on the retained charge exchange</a> and '
+                '<a href="#boson-tags">a directional weak step with the scalar and charge link</a>. '
+                '<a href="#archive-retained-optical-arrival">Read the four latest experiments</a>.')
     else:
         text = ('Read <a href="#priority-2-lender-field-ledger">the native lender field ledger</a>, '
                 'qualify <a href="#priority-22-exact-centre-echo">an exact cubic echo with sharp work</a>, '

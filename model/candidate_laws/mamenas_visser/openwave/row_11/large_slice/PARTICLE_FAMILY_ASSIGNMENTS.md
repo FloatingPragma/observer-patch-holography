@@ -148,6 +148,13 @@ The electron-like ordering and colour shortlist give addresses at which competin
 - **Neutral leptons.** Both signs occur in 1,490 of 1,498 mixed native words. On the prepared two-count instrument, coherent padding gives fidelity above 0.9926 while recording the live signs limits phase-corrected fidelity to below 0.971 with the same normalized charge contrast. [Complete native sign words](lean_lepton_evidence/native_sign_word/README.md)
 - **Weak bosons and scalar.** All 12 enrolled native word comparisons give a trivial triplet phase. The marked and clear references distinguish the supplied signed weak and common mark phases from an offset that reproduces the one-mark read. [Marked and clear phase comparison](boson_search/neutral_mark_reference/README.md)
 
+### Retained transfers and independent impulse readings
+
+- **Photon.** The retained comparison transports source phase and both positive clock rungs on six routes from the 10M cut. For each recorded sign transcript the collector gains the same clock gap the donor loses. The two clock lines are distinct. [Same-arrival optical ledger](boson_search/retained_optical_arrival/README.md)
+- **Electron.** Independently keyed side ranges leave two planar X impulses with equal booked phases and the same charge, field and work records. Even on a physical equilateral rod their squared magnitudes differ by a factor of seven. [X impulse calibration](lepton_search/x_radar_impulse/README.md)
+- **Neutral leptons.** Rejecting the host at the clear outlet gives a source tag on about 17.1% of retained starts on both central links. The same tagged exchange keeps both signs and carries the source orbital contrast even when the first route is copied. [Host rejection on the retained exchange](lean_lepton_evidence/retained_host_rejection/README.md)
+- **Weak bosons and scalar.** Two Gauss checks remove every crossing on the bare sign comparator. The supplied link-dressed comparator resolves signed scalar phase with equal weight at both charge addresses on every retained branch. [Scalar sign and charge records](boson_search/scalar_retained_current/README.md)
+
 The physical species count is zero on these tested native assignments. A future same-source measurement that fixes the remaining premise can change that count. The full-credit premise for prepared annihilation in OW-08 is independent of this species inventory. [OpenWave particle preparations](../../../../../../openwave/README.md#mamenasvisser-particle-submissions)
 
 ## Which gauge representations match
