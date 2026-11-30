@@ -214,11 +214,11 @@ def diagram(route, grades, *, inline=False):
 
 def next_experiments(route):
     if route == "showy":
-        text = ('The prepared neutral transfer gives both phase and partner contrast. A paired field term gives remote work on the booked gateway. '
-                'The next tests seek <a href="#photon-absorption">native pairwise field support</a>, '
-                '<a href="#electron-release">work above the parked X baseline</a>, '
-                '<a href="#neutral-tags">a native coherent charged current</a> and <a href="#boson-tags">a scalar coupling on the signed weak action</a>. '
-                '<a href="#archive-neutral-sign-eraser">Read the four latest experiments</a>.')
+        text = ('The prepared optical receiver reads energy and phase on the same arrival. The dressed X step resolves a phase left ambiguous by the full turn. '
+                'The next tests seek <a href="#photon-absorption">native source and pickup attachment</a>, '
+                '<a href="#native-four-momentum">physical momentum and free work on X</a>, '
+                '<a href="#colour-tags">a repeatable material centre phase</a> and <a href="#boson-tags">a native scalar and signed charge action</a>. '
+                '<a href="#archive-weak-scalar-overlap">Read the four latest experiments</a>.')
     else:
         text = ('Calibrate <a href="#priority-2-same-cycle-charge-standard">the cross-sector work reference</a>, '
                 'test <a href="#priority-22-collective-native-centre">a collective centre operation</a>, '
