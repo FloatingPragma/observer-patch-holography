@@ -64,9 +64,13 @@ def measure(candidate):
         errors["squared_generator_on_seams"] = np.linalg.norm(squared - expected)
         offset = 0
     else:
-        if set(labels) != {("port", i) for i in range(12)} or len(labels) != 12:
+        # With species-keyed registers the ports map into the species of the first register.
+        first = tuple(labels[0][2:])
+        carrying = [label for label in labels if tuple(label[2:]) == first]
+        if ({tuple(label[:2]) for label in carrying} != {("port", i) for i in range(12)} or len(carrying) != 12
+                or any(label[0] != "port" for label in labels)):
             raise ValueError(f"{candidate.NAME}: no port-to-response map for this basis")
-        embedding = np.eye(12)[[v for _, v in labels]]
+        embedding = np.array([np.eye(12)[label[1]] * (tuple(label[2:]) == first) for label in labels])
         offset = float(response[0].sum().real)
     centered = response - offset * np.eye(len(response))
     lifted = embedding @ projector
@@ -82,7 +86,8 @@ def measure(candidate):
         raise ArithmeticError(f"{candidate.NAME}: incompatible generator or Gram frame")
     return {
         "port_to_candidate_map": ("unsigned seam-port incidence" if is_seam_response else
-                                  "identity" if np.array_equal(embedding, np.eye(12)) else "registered port order"),
+                                  "identity" if np.array_equal(embedding, np.eye(12)) else
+                                  f"ports of species {first[0]}" if first else "registered port order"),
         "response": "squared frequency minus squared rest level" if is_seam_response else "one-load Hamiltonian",
         "one_load_scalar_offset": offset,
         "lifted_rank": int(rank),

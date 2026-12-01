@@ -92,7 +92,7 @@ A candidate is a package `model/candidate_laws/<name>` with a `candidate.py` tha
 | `NAME`, `TITLE`, `ROLE`, `SUMMARY` | the identifier, the display name, `main` or another role, one sentence |
 | `LABELLING` | the 30 seams of one cell in the candidate's port labelling |
 | `PARAMETERS` | every setting with its value, its provenance (`designed`, `calibrated` or `derived`) and its quantity |
-| `basis(car)`, `generator(car)` | for a generator law, the registers of the one-excitation sector and their generator on the declared carriers |
+| `basis(car)`, `generator(car)` | for a generator law, the registers of the one-excitation sector and their generator on the declared carriers. A register is `('port', p)`, `('seam', (a, b))` or `('wedge', (a, b, c))`. A law with several kinds of load on one port appends a species index, as in `('port', p, 1)`, and couples no two species. |
 | `response(car)` | the generator on the full cell basis. A response on only the seams of a seam-and-wedge basis is the Gram matrix of the generator block with seam rows and wedge columns, in basis order. The harness reconstructs the operator before testing its first nonconstant level. |
 | `represent(rotation, car)` | the action of a port permutation on the registers |
 | `seam_kraus(edge, contrast)`, `PORT_DIMENSION`, `CONTRAST_RANGE` | for a contrast-controlled discrete law, the local Kraus family on an ordered seam, the port register dimension and the supported classical input interval |
