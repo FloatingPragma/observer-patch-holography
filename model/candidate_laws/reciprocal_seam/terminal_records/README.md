@@ -8,7 +8,7 @@ Coupled v2 has a three-cut acquisition. Its chart and signed port exposures can 
 
 We enrolled strict repeat events from the local completion receipts before opening the terminal results. In the complete 320-owner pilot there were 480 repeat appointments: 467 quiet, five strict and eight refused. All five strict pairs arrived with unit loads at all three transfers. Each pair gave opposite signs in every matched cohort. The deposit specifies the same measurement frame for the two ends. A receiving observer's acknowledgment of a pre-choice trial herald would require another service.
 
-The public level-13 and level-202 first shards support a separate comparison. Use every lower forming owner with ordinal in [65536, 131072). Membership depends on the strict receipt. Coverage determines whether both paths can be read. Each traceable pair finished outside its two forming cells, with nonadjacent detector owners.
+The first shards of the retired v1 level-13 and level-202 releases support a separate historical comparison. Use every lower forming owner with ordinal in [65536, 131072). Membership depends on the strict receipt. Coverage determines whether both paths can be read. Each traceable pair finished outside its two forming cells, with nonadjacent detector owners.
 
 | Published shard | Strict repeats | Traceable | Outside shard coverage | Opposite on X, Y, Z | Opposite after reassignment on X, Y, Z |
 |---|---:|---:|---:|---|---|
@@ -58,4 +58,4 @@ python -OB -m model.candidate_laws.reciprocal_seam.terminal_records.detectors
 python -OB -m model.candidate_laws.reciprocal_seam.terminal_records.delft /path/to/data.zip
 ```
 
-For the two public OPH shards, download each level's `records/00000.jlh` from the linked archive and run `python -OB -m model.candidate_laws.reciprocal_seam.replay.shard_pairs level13 /path/to/00000.jlh` or substitute `level202`. The two readers verify the source digests locally. [Archive catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/catalog.json)
+The v1 bulk downloads have been retired. With a saved v1 first shard, run `python -OB -m model.candidate_laws.reciprocal_seam.replay.shard_pairs level13 /path/to/00000.jlh` or substitute `level202`. The reader verifies the original shard length and digest before reconstructing the pairs. The native pilot above can be replayed from the checkout. [Dataset retirement record](../../../../docs/research/LSS202_DATA.md#retired-reciprocal-seam-v1)
