@@ -65,17 +65,28 @@ Every level of every observer is filled with probability 1/2 at the start. Once 
 
 At this filling the settled federations hold the blocks with the labels of Q and of its conjugate, with a few colour triplets or antitriplets that are weak singlets. After repair is complete no write acts, so every content keeps its block. Contents move between observers by the exchange and do not combine: two contents that meet change places.
 
+## Which contents last
+
+A content in a sea of equal contents is untouched by the write when each of its two counts is within one of the count of the sea. Two seas are neutral singlets: the empty content and the full content.
+
+| Sea | Contents that last | Labels |
+| --- | --- | --- |
+| (0, 0) | (1, 0), (0, 1), (1, 1) | d_R; the conjugate of L and the Higgs doublet; Q |
+| (3, 2) | (2, 2), (3, 1), (2, 1) | the conjugate of d_R; L; the conjugate of Q |
+
+The blocks (1, 2), (2, 0), (3, 0) and (0, 2), with the labels of u_R, its conjugate, e_R and its conjugate, are split by the write in both seas. On 320 cells with every level filled with probability 0.05, the contents that remain are the empty one and the three that last in it, for all three seeds; with probability 0.95 they are the full one and the three that last in that. A block with the labels of a colour singlet made of three +2 loads is taken apart into three colour triplets.
+
 ## Candidates by particle
 
 | Particle and conjugate | Closest object | Records of observers | What is missing |
 | --- | --- | --- | --- |
-| **Up quark** · ū | Block (1, 2), a colour triplet and weak singlet of hypercharge 2/3, and one of the two weak components of block (1, 1). Conjugate: block (2, 0). | The two counts name the block. The turns answer as a colour triplet. | Tie with charm and top. A weak direction that separates the components of Q, and travel with colour-singlet scattering. |
+| **Up quark** · ū | Block (1, 2), a colour triplet and weak singlet of hypercharge 2/3, and one of the two weak components of block (1, 1). Conjugate: block (2, 0). | The two counts name the block. The turns answer as a colour triplet. | Tie with charm and top. Blocks (1, 2) and (2, 0) are split by the write in both neutral seas. A weak direction that separates the components of Q, and travel with colour-singlet scattering. |
 | **Down quark** · d̄ | Block (1, 0), a colour triplet and weak singlet of hypercharge −1/3, and the other weak component of block (1, 1). Conjugate: block (2, 2). | As for the up quark. | Tie with strange and bottom. The same two measurements. |
 | **Charm quark** · c̄ | The blocks of the up quark. | The same records as the up quark. | A second copy with a charm-tagged weak transition. |
 | **Strange quark** · s̄ | The blocks of the down quark. | The same records as the down quark. | A second copy with a strangeness-changing transition. |
 | **Top quark** · t̄ | The blocks of the up quark. | The same records as the up quark. | A third copy with its own production and decay records. |
 | **Bottom quark** · b̄ | The blocks of the down quark. | The same records as the down quark. | A third copy with its own production and decay records. |
-| **Electron** · positron | Block (3, 0), a singlet of hypercharge −1, and one of the two weak components of block (3, 1). Conjugate: block (0, 2). | The two counts name the block. Block (3, 1) takes −1 under a full turn of the cell and block (3, 0) takes +1. | A weak direction that separates the charged from the neutral component, electric charge read through a neutral direction, and the sign −1 under a full turn on the singlet. |
+| **Electron** · positron | Block (3, 0), a singlet of hypercharge −1, and one of the two weak components of block (3, 1). Conjugate: block (0, 2). | The two counts name the block. Block (3, 1) takes −1 under a full turn of the cell and block (3, 0) takes +1. | Blocks (3, 0) and (0, 2) are split by the write in both neutral seas. A weak direction that separates the charged from the neutral component, electric charge read through a neutral direction, and the sign −1 under a full turn on the singlet. |
 | **Muon** · antimuon | The blocks of the electron. | The same records as the electron. | A second copy with a decay to the first. |
 | **Tau** · antitau | The blocks of the electron. | The same records as the electron. | A third copy with its own decay records. |
 | **Electron neutrino** · antineutrino channel | The other weak component of block (3, 1). | The count of −3 loads and the sign −1 under a full turn. | Production and detection beside an identified electron. |

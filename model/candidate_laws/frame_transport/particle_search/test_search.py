@@ -33,3 +33,13 @@ def test_the_receipt_is_reproduced_and_every_identification_is_open():
     assert all(row['status'] == 'open' for row in candidate.PARTICLE_IDENTIFICATIONS.values())
     assert RECEIPT['registered_load']['directions_on_the_five_levels']['rank'] == 11
     assert all(run['contents_once_repair_is_complete'] for run in RECEIPT['spheres'].values())
+
+
+def test_four_blocks_are_split_by_the_write_in_both_neutral_seas():
+    report = study.lasting()
+    assert report == RECEIPT['lasting']
+    assert report['neutral_singlet_seas'] == {'(0, 0)': [[0, 1], [1, 0], [1, 1]], '(3, 2)': [[2, 1], [2, 2], [3, 1]]}
+    assert report['split_by_the_write_in_both_seas'] == [[0, 2], [1, 2], [2, 0], [3, 0]]
+    for name, run in report['federations'].items():
+        allowed = {'(0, 0)', '(0, 1)', '(1, 0)', '(1, 1)'} if '0.05' in name else {'(3, 2)', '(3, 1)', '(2, 2)', '(2, 1)'}
+        assert set(run['contents_once_repair_is_complete']) <= allowed

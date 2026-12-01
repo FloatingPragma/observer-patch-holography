@@ -172,7 +172,33 @@ def spheres():
     return out
 
 
-SECTIONS = {'contents': contents, 'writes': writes, 'registered_load': registered_load, 'spheres': spheres}
+def lasting():
+    """Contents that the write leaves alone in a sea of equal contents, and the settled federations at low and high filling."""
+    seas = {}
+    for sea in ((0, 0), (3, 2)):
+        seas[f'({sea[0]}, {sea[1]})'] = [list(b) for b in BLOCKS
+                                         if b != sea and abs(b[0] - sea[0]) <= 1 and abs(b[1] - sea[1]) <= 1]
+    kept = {tuple(b) for blocks in seas.values() for b in blocks} | {(0, 0), (3, 2)}
+    out = {'rule': 'a content in a sea of equal contents is untouched by the write when each of its two counts is within '
+                   'one of the count of the sea',
+           'neutral_singlet_seas': seas, 'split_by_the_write_in_both_seas': [list(b) for b in BLOCKS if b not in kept],
+           'federations': {}}
+    sphere = gateways.Sphere(2)
+    for fill in (0.05, 0.95):
+        for seed in gateways.SEEDS:
+            first, last, records = gateways.run_counts(sphere, seed, fill)
+            after = np.bincount([3 * a + b for a, b in zip(*last)], minlength=12).reshape(4, 3)
+            before = np.bincount([3 * a + b for a, b in zip(*first)], minlength=12).reshape(4, 3)
+            out['federations'][f'filling_{fill}_seed_{seed}'] = {
+                'observers': sphere.cells, 'rounds': len(records),
+                'contents_at_the_start': {f'({a}, {b})': int(before[a, b]) for a in range(4) for b in range(3) if before[a, b]},
+                'contents_once_repair_is_complete': {f'({a}, {b})': int(after[a, b]) for a in range(4) for b in range(3)
+                                                     if after[a, b]}}
+    return out
+
+
+SECTIONS = {'contents': contents, 'writes': writes, 'registered_load': registered_load, 'spheres': spheres,
+            'lasting': lasting}
 
 
 def run():
