@@ -65,6 +65,73 @@
       "seam_observer_pairs_receiving_both_loads": 16484,
       "seam_observer_pairs_with_both_arrivals_at_version_3_or_later": 15899,
       "same_local_material_in_all_arms_in_distant_pairs": 15892,
+      "differing_local_rows_in_late_report_pairs": [
+        {
+          "source": 9,
+          "partner": 22,
+          "observer": 23,
+          "native_endpoint_distance": 1,
+          "changed_local_material_byte_offsets": [
+            5
+          ]
+        },
+        {
+          "source": 50,
+          "partner": 62,
+          "observer": 63,
+          "native_endpoint_distance": 1,
+          "changed_local_material_byte_offsets": [
+            5
+          ]
+        },
+        {
+          "source": 105,
+          "partner": 110,
+          "observer": 242,
+          "native_endpoint_distance": 1,
+          "changed_local_material_byte_offsets": [
+            4
+          ]
+        },
+        {
+          "source": 122,
+          "partner": 277,
+          "observer": 279,
+          "native_endpoint_distance": 1,
+          "changed_local_material_byte_offsets": [
+            4
+          ]
+        },
+        {
+          "source": 160,
+          "partner": 176,
+          "observer": 224,
+          "native_endpoint_distance": 1,
+          "changed_local_material_byte_offsets": [
+            6
+          ]
+        },
+        {
+          "source": 228,
+          "partner": 308,
+          "observer": 311,
+          "native_endpoint_distance": 1,
+          "changed_local_material_byte_offsets": [
+            6
+          ]
+        },
+        {
+          "source": 245,
+          "partner": 253,
+          "observer": 90,
+          "native_endpoint_distance": 1,
+          "changed_local_material_byte_offsets": [
+            4
+          ]
+        }
+      ],
+      "pairs_reached_at_native_wiring_distance_at_least_three_from_both_origins": 15776,
+      "local_material_changed_in_these_native_distant_pairs": 0,
       "orientation_even_score": "(n_source-1)^2 + (n_partner-1)^2 once both sharp initial readings have arrived",
       "distant_observer": {
         "source": 0,
@@ -97,6 +164,16 @@
     "v3-level10": {
       "reporting_observers": 20971520,
       "third_receiver": 115523,
+      "collar_counts_by_sign_copy_reunion_little_endian_bits": [
+        0,
+        945586,
+        473525,
+        473227,
+        947289,
+        0,
+        472860,
+        472653
+      ],
       "material_rows_sha256": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
       "acquired_pairs": 256892,
       "populated_chart_word_axis_cells": 1661,
@@ -777,11 +854,34 @@
           171,
           28
         ]
+      },
+      "held_code_control": {
+        "booked_measured_references": 3528248,
+        "populated_chart_word_blade_cells": 11189,
+        "observed_blades": 24,
+        "raw": {
+          "cells_excluding_calibration": 0,
+          "maximum_deviation_over_simultaneous_bound": 0.64979764947802
+        },
+        "corrected": {
+          "cells_excluding_calibration": 0,
+          "maximum_deviation_over_simultaneous_bound": 0.6037833881234891
+        }
       }
     },
     "v3-level202": {
       "reporting_observers": 13504501,
       "third_receiver": 74141,
+      "collar_counts_by_sign_copy_reunion_little_endian_bits": [
+        0,
+        609386,
+        304630,
+        305440,
+        609711,
+        0,
+        304923,
+        304274
+      ],
       "material_rows_sha256": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
       "acquired_pairs": 164966,
       "populated_chart_word_axis_cells": 1413,
@@ -1462,6 +1562,19 @@
           111,
           85
         ]
+      },
+      "held_code_control": {
+        "booked_measured_references": 2273398,
+        "populated_chart_word_blade_cells": 7536,
+        "observed_blades": 24,
+        "raw": {
+          "cells_excluding_calibration": 0,
+          "maximum_deviation_over_simultaneous_bound": 0.6289648576564036
+        },
+        "corrected": {
+          "cells_excluding_calibration": 0,
+          "maximum_deviation_over_simultaneous_bound": 0.6263002232500852
+        }
       }
     },
     "v2-level13-calibration": {
@@ -2146,6 +2259,19 @@
           11599,
           3864
         ]
+      },
+      "held_code_control": {
+        "booked_measured_references": 225818695,
+        "populated_chart_word_blade_cells": 29370,
+        "observed_blades": 24,
+        "raw": {
+          "cells_excluding_calibration": 0,
+          "maximum_deviation_over_simultaneous_bound": 0.6689647881217436
+        },
+        "corrected": {
+          "cells_excluding_calibration": 0,
+          "maximum_deviation_over_simultaneous_bound": 0.7451824711896905
+        }
       }
     }
   }

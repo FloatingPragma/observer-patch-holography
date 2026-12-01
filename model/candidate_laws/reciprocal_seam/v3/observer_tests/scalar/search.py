@@ -18,6 +18,7 @@ from model.candidate_laws.reciprocal_seam.v3.particles.source_intervention impor
 HERE = Path(__file__).resolve().parent
 RUNS = HERE.parents[1] / "runs"
 SHAPE = (120, 157, 3, 3)
+HELD_SHAPE = (120,157,24)
 V2_COUNTS_HASH = "990c087eb90a0706ed7cf50ff00f4d5ea93e9b8578eb0a4399d8f3c8f1e41c0b"
 
 
@@ -33,7 +34,12 @@ def response_tables(table):
     error = float(np.max(np.abs(orthogonal-np.eye(3))))
     if error > 1e-10 or np.max(np.abs(np.linalg.det(matrices)+1)) > 1e-10:
         raise ValueError("Calibrated word differs from a rotated singlet")
-    return data, {"signed_charts":120, "port_words":157, "arms":2,
+    held_shape = (*HELD_SHAPE,2)
+    held_offset = len(raw)-8*(count+math.prod(held_shape))
+    held = np.frombuffer(raw,dtype="<f8",offset=held_offset,count=math.prod(held_shape)).reshape(held_shape)
+    if held.min() < -1e-12 or held.max() > 1+1e-12:
+        raise ValueError("Invalid held-reference probabilities")
+    return data, held, {"signed_charts":120, "port_words":157, "arms":2,
                   "orthogonal_matrices":len(matrices.reshape(-1,3,3)),
                   "maximum_orthogonality_error":error}
 
@@ -58,12 +64,20 @@ def collect(directory, level):
     rev = np.memmap(directory/"reverse.u8", dtype="u1", mode="r", shape=(n,3))
     mask = None if level == 10 else np.memmap(directory/"core-mask.u8", dtype="u1", mode="r", shape=(n,))
     counts = np.zeros((3, math.prod(SHAPE)), dtype="i8")
+    held_counts = np.zeros((3,math.prod(HELD_SHAPE)),dtype="i8")
+    collars = np.zeros(8,dtype="i8")
     third = 0
     for start in range(0,n,1<<18):
         data = rows[start:start+(1<<18)]
-        take = (data[:,2]==2) & (data[:,22]==1)
+        take = data[:,22]==1
         if mask is not None:
             take &= mask[start:start+len(data)] == 1
+        collars += np.bincount(data[take,44],minlength=8)
+        held = data[take & (data[:,2]==1)]
+        held_positions = np.ravel_multi_index((held[:,24],held[:,29],held[:,30]),HELD_SHAPE)
+        for index,sample in enumerate((held_positions,held_positions[held[:,31]==1],held_positions[held[:,32]==1])):
+            held_counts[index] += np.bincount(sample,minlength=math.prod(HELD_SHAPE))
+        take &= data[:,2]==2
         data = data[take]
         source = start + np.flatnonzero(take)
         if not len(source):
@@ -83,8 +97,10 @@ def collect(directory, level):
         for index, sample in enumerate((positions, positions[(raw==0)|(raw==3)],
                                         positions[(corrected==0)|(corrected==3)])):
             counts[index] += np.bincount(sample, minlength=math.prod(SHAPE))
-    return counts.reshape(3,*SHAPE), {"reporting_observers":receipt["reporting_owners"], "third_receiver":int(third),
-                                      "material_rows_sha256":pins["rows.u8"]}
+    return counts.reshape(3,*SHAPE), held_counts.reshape(3,*HELD_SHAPE), {
+        "reporting_observers":receipt["reporting_owners"], "third_receiver":int(third),
+        "collar_counts_by_sign_copy_reunion_little_endian_bits":collars.tolist(),
+        "material_rows_sha256":pins["rows.u8"]}
 
 
 def search_counts(data, coefficients):
@@ -119,6 +135,23 @@ def search_counts(data, coefficients):
             "largest_cell_deviation_over_simultaneous_bound":float(deviations[worst]),
             "worst_cell_chart_word_active_axis_partner_axis":worst,
             "worst_cell_count_and_equal":[int(n[worst]),int(equal[worst])]}
+    return result
+
+
+def held_control(counts, probabilities):
+    n = counts[0]
+    used = n>0
+    if any(np.any((clicks<0)|(clicks>n)) for clicks in counts[1:]):
+        raise ValueError("Impossible held-stock detections")
+    family_log = math.log(2*(3*2*math.prod(HELD_SHAPE))/.05)
+    result = {"booked_measured_references":int(n.sum()),
+              "populated_chart_word_blade_cells":int(np.count_nonzero(used)),
+              "observed_blades":int(np.count_nonzero(n.sum(axis=(0,1))))}
+    for arm,label in enumerate(("raw","corrected")):
+        widths = np.sqrt(n[used]*family_log/2)
+        deviation = np.abs(counts[1+arm][used]-n[used]*probabilities[...,arm][used])/widths
+        result[label] = {"cells_excluding_calibration":int(np.count_nonzero(deviation>1)),
+                         "maximum_deviation_over_simultaneous_bound":float(deviation.max())}
     return result
 
 
@@ -277,19 +310,22 @@ def main():
     args = cli.parse_args()
     with TemporaryDirectory() as tmp:
         table = args.tables or build_table(Path(tmp))
-        calibration, geometry = response_tables(table)
+        calibration, held_calibration, geometry = response_tables(table)
         out = {"release":"20261201-versioned-v3","table_sha256":TABLE_HASH,"unitary_orbit_audit":geometry,
                "matched_formation_clock_test":clock_controls(Path(tmp),table),"boards":{}}
         for directory,level in ((args.level10,10),(args.level202,202)):
-            records,meta = collect(directory,level)
-            out["boards"][f"v3-level{level}"] = {**meta, **search_counts(records,calibration)}
+            records,held,meta = collect(directory,level)
+            out["boards"][f"v3-level{level}"] = {**meta, **search_counts(records,calibration),
+                "held_code_control":held_control(held,held_calibration)}
         if args.v2_level13_counts:
             if file_hash(args.v2_level13_counts)!=V2_COUNTS_HASH:
                 raise ValueError("Level 13 counts differ from the v2 public manifest")
             with np.load(args.v2_level13_counts) as ar:
                 records = [ar[k].astype("i8") for k in ("formed_n","formed_open_equal","formed_return_equal")]
+                held = [ar[k].astype("i8") for k in ("unformed_n","unformed_open_plus","unformed_return_plus")]
             out["boards"]["v2-level13-calibration"] = {
-                "counts_sha256":V2_COUNTS_HASH, "reporting_observers":20*4**13, **search_counts(records,calibration)}
+                "counts_sha256":V2_COUNTS_HASH, "reporting_observers":20*4**13, **search_counts(records,calibration),
+                "held_code_control":held_control(held,held_calibration)}
         args.output.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
     print("Matched controls",out["matched_formation_clock_test"]["three_arm_comparisons"])
     for name,board in out["boards"].items():

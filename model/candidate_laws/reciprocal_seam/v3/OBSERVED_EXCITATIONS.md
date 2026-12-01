@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam v3 history?
 
+The three systematic searches cover [photon emission and arrival](observer_tests/photon/PHOTON_SEARCH.md), [Higgs-like scalar and vacuum responses](observer_tests/scalar/HIGGS_SEARCH.md), and [electron-compatible weak components](observer_tests/matter/ELECTRON_SEARCH.md). Each search identifies the preparations, detectors and observers it counted. The [booked clock comparison across stocks](clocks/UNITS.md#does-the-clock-frequency-identify-an-excitation) tests whether the prominent frequency could distinguish the candidates.
+
 **A receiving observer has detected one half of a weakly correlated pair formed by the repair law.** The receiver can distinguish its arrival from a matched preparation with the same total load. Identifying an electron requires connecting a species-sensitive measurement to this same excitation. Each row below names who has the record and what the controls allow that observer to infer. [Level 2 matter replay](observer_tests/matter/README.md) · [Level 10 measurements](particles/README.md)
 
 | Proposed correspondence | What the observers measure | What the comparison establishes |
