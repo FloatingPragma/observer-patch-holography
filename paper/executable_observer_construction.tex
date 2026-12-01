@@ -87,7 +87,7 @@ proposal concrete. It names a carrier, the local observers on it and the
 records they hold, a law that is specified before any run, the preparations,
 and complete instruments: every outcome of a reading belongs to the model,
 including the outcomes that count against a claim. This paper specifies one
-such model with three candidate laws on a common carrier. Its main
+such construction and compares candidate laws on a common carrier. Its main
 candidate law, Interval Echo, runs the seam interaction of the reference
 candidate, A-contrast-memory-spherical-v1, at $\kappa=8$ and adds a clock
 that a finite observer carries. The paper proves the central properties of
@@ -145,7 +145,9 @@ own local clocks and records. It does not have to rebuild three dimensions
 inside its state. Section~\ref{sec:joins} lists the finite theorems of the
 theory whose premises the outputs of the model supply, with what follows
 for its observers, and names the outputs that the other theorems consume.
-Section~\ref{sec:scope} lists the supplied parts and the limits.
+Section~\ref{sec:clocked-screen-to-bulk-test} tests a common screen-to-bulk
+readout on Interval Echo and Reciprocal Seam. Section~\ref{sec:scope} lists
+the supplied parts and the limits.
 
 \paragraph{How observers enter.}
 Every physical claim of this paper is a probability of agreed records. The
@@ -5211,6 +5213,99 @@ consume a modular generator with a recovery defect, where the unrecovered
 collar supplies a conserved label \cite{ophdarkmatter}. Each of these names
 an output that a member of the model has to produce before the theorem
 applies to it.
+
+
+\subsection{A clocked screen-to-bulk test on two candidate laws}
+\label{sec:clocked-screen-to-bulk-test}
+
+The complete level-13 runs of Interval Echo and Reciprocal Seam use the
+same spherical carrier. Their finite booked exchanges admit a smooth
+$(2+1)$-dimensional causal description on a spherical screen. The same
+comparison is available in a static $(3+1)$-dimensional extension with
+every instrument at the same fixed radial coordinate. The durations can be chosen
+to accommodate the recorded routes. A dynamical continuum limit
+requires agreement of clocked signal and detector records across
+refinement. The radial product wave of the spacetime paper specifies
+one possible dynamical identification \cite{ophspacetime}.
+
+\paragraph{Signed detector records.}
+Take one stock on the blank spherical carrier. For Interval Echo use its
+degree-corrected one-stock generator
+$H_{\rm I}=L/2+48I$ at $\kappa=8$, as in \eqref{eq:one-load}. For
+Reciprocal Seam use the continuous sum of the local blank contacts,
+$H_{\rm R}=L/2+8\operatorname{diag}(d)$, where $d$ is port degree.
+The latter is a declared test of its local contact. Its published
+large-sphere histories use booked full exchanges. In this test a
+separate isolated one-stock seam supplies an elapsed clock reading.
+Two prepared cohorts give the cosine and sine of its phase from sharp
+port counts. The signal and clock share the supplied dwell.
+
+On each cell use two normalized profiles, uniform over its three
+gateway ports and over its nine interior ports. For a source profile
+$u$ and a detector profile $v$, the receiver compares the arriving
+stock with an independently held phase reference of frequency $E$.
+The plus and minus readings and the quiet complement form a complete
+three-outcome measurement. The signed difference of the first two
+probabilities is
+\[
+ q_{v,u}(t)=p_+(t)-p_-(t)
+  =\operatorname{Re}\langle v,e^{-it(H-EI)}u\rangle.
+\]
+An independent reference phase gives the other quadrature. A product
+wave with $B=A\otimes I+I\otimes B_r$ uses the same two normalized
+orthogonal depth profiles on every angular cell. From one cell's
+gateway profile to a neighbouring cell's interior profile, each term of
+$B$ acts on only one of the two coordinates. The predicted coefficient
+is \mbox{$-q_{v,u}''(0)=\langle v,Bu\rangle=0$}.
+
+\paragraph{The held comparison.}
+For either blank generator, there are $m$ two-hop paths from the
+source gateway profile through the shared gateway to an interior
+port of the receiving cell. The coefficient of each hop is $-1/2$.
+The direct matrix element and the overlap both vanish. Thus
+\[
+ -q_{v,u}''(0)
+   =\langle v,(H-EI)^2u\rangle
+   =\frac{m}{4\sqrt{27}} .
+\]
+The diagonal degree terms and the common reference frequency do not
+enter this coefficient. Checking all $60$, $240$ and $960$ directed
+gateways on the 20-, 80- and 320-cell carriers gives $m\in\{4,5\}$.
+For the first registered gateway the coefficients are $0.192450$,
+$0.240563$ and $0.240563$ respectively, for each law. The finite-wait
+fringe readings reproduce these coefficients within their Taylor
+error bounds.
+
+An asymmetric gateway with four interior neighbours at one end and
+five at the other occurs at every tested level. Between the two depth
+profiles at its endpoints the curvature block has form
+$\left(\begin{smallmatrix}a&b\\ c&0\end{smallmatrix}\right)$
+with $b$ and $c$ positive and $|b-c|=1/(4\sqrt{27})$.
+The difference of its singular values is
+$\sqrt{a^2+(b-c)^2}$. A product predicts equal singular values because
+its cross-cell block is a scalar times the radial identity. This
+discrepancy persists under independent rotations of the same
+normalized two-profile space at each cell.
+
+\paragraph{Spectral and gravity implications.}
+For a separable wave, squared frequencies on two angular and two
+radial modes add. A matched product control predicts its fourth line
+and its held signed responses from three calibration lines. In the
+Reciprocal Seam test the fourth peak on 320 cells was close to the
+prediction ($10.7303$ against $10.7299$ in exchange-clock units),
+while the held detector distributions differed by $0.166$ in mean
+total variation. The exact signed comparison decides the status of
+the direct depth map even when peaks nearly agree. A different
+identification of depth requires its own record test.%
+\footnote{\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/experiments/screen_bulk_depth}{Clocked detector records, matched controls and exact two-law replay}.}
+
+The Einstein tower applies when the same observer process supplies its
+proper-ball geometry, modular and stress comparisons, and their
+consistency and refinement estimates \cite{ophspacetime}. With those
+premises established, its finite gravitational bound follows, and its
+controlled refinement gives the Einstein equation at the stated
+coupling. The depth comparison tests one proposed field readout on
+the route to those premises.
 
 
 \section{Resources and the scope of the computations}
