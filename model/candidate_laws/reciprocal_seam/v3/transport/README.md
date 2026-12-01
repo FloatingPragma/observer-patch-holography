@@ -186,14 +186,16 @@ reader seals when issuance is complete. If one report is suppressed, a seal
 anywhere in its component would imply possession of that missing report,
 which is impossible.
 
-| Reader measurement | Level 1 | Level 2 |
-| --- | ---: | ---: |
-| Locally sealed with all disclosures | 80 of 80 | 320 of 320 |
-| First to last local seal, in comparisons | 297–322 | 4–1,271 |
-| Fresh reports after local seal | 0 | 0 |
-| Broadcasts made after the sender's own reader sealed | 587 | 1,794 |
-| Directed packets carrying the four report types | 67,200 | 1,037,272 |
-| Locally sealed with owner 0's slot-zero report withheld | 0 of 80 | 3 of 320 |
+Each row gives one complete simulated run. The bounds on seal cuts refer to
+the first and last receivers to certify their books. No reader acquired a
+fresh report after its own seal in any of the four runs. [Transport receipt](capacity.json)
+
+| Native sphere | Disclosure arm | Readers sealed | First and last seal cuts | Broadcasts after sender seal | Directed packets |
+| --- | --- | ---: | --- | ---: | ---: |
+| Level 1 | Complete | 80 of 80 | 297–322 | 587 | 67,200 |
+| Level 1 | Slot withheld | 0 of 80 | none | 0 | 66,990 |
+| Level 2 | Complete | 320 of 320 | 4–1,271 | 1,794 | 1,037,272 |
+| Level 2 | Slot withheld | 3 of 320 | 4–12 | 10 | 1,036,454 |
 
 The three level 2 readers in the unaffected component sealed at comparisons
 4, 11 and 12. Positive completion is locally observable. Interpreting a
