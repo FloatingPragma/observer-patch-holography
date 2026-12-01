@@ -916,5 +916,429 @@
   },
   "three_state_level_of_the_registered_load": 1.381966,
   "largest_residual_below": 1e-10
+ },
+ "frames": {
+  "settled_cell": {
+   "turn_of_a_unit_port_load_round_one_unit_of_the_registered_load": "1/12 of a turn, one sixtieth through each of the five faces at its port",
+   "units_of_2_pi_over_60_through_every_face": 3,
+   "turns_round_the_whole_cell_for_a_unit_port_load": 1,
+   "flux_per_face_in_units_of_2_pi_over_20": {
+    "a": {
+     "from_the_registered_loads": 2,
+     "sign_of_an_odd_port_load": 0,
+     "seen": 2,
+     "species_flux": 2
+    },
+    "b": {
+     "from_the_registered_loads": 17,
+     "sign_of_an_odd_port_load": 10,
+     "seen": 7,
+     "species_flux": 7
+    }
+   },
+   "totals_with_single_valued_frames_are_multiples_of": {
+    "a": 6,
+    "b": 4,
+    "both": 12
+   },
+   "cost_minus_the_registered_cell_cost_below": 1e-12
+  },
+  "placements": {
+   "placements_of_twelve_units_with_loads_0_1_2": 73789,
+   "equal_on_opposite_ports": 141,
+   "a": {
+    "placements_with_one_least_cost_level": 1,
+    "of_them_equal_on_opposite_ports": 1,
+    "of_them_at_the_cost_of_the_settled_cell": 1,
+    "least_cost_from": 0.381312,
+    "least_cost_to": 0.690983
+   },
+   "b": {
+    "placements_with_one_least_cost_level": 141,
+    "of_them_equal_on_opposite_ports": 141,
+    "of_them_at_the_cost_of_the_settled_cell": 1,
+    "least_cost_from": 1.132721,
+    "least_cost_to": 1.256854
+   },
+   "spread_of_the_least_cost_levels_by_mismatch": {
+    "0": {
+     "placements": 1,
+     "a": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "2": {
+     "placements": 132,
+     "a": [
+      0.159618,
+      0.202681,
+      0.258538
+     ],
+     "b": [
+      0.038868,
+      0.042801,
+      0.046803
+     ]
+    },
+    "4": {
+     "placements": 2970,
+     "a": [
+      0.125301,
+      0.276609,
+      0.432744
+     ],
+     "b": [
+      0.0,
+      0.058476,
+      0.093259
+     ]
+    },
+    "6": {
+     "placements": 18480,
+     "a": [
+      0.097664,
+      0.337743,
+      0.592054
+     ],
+     "b": [
+      0.031835,
+      0.071839,
+      0.121808
+     ]
+    },
+    "8": {
+     "placements": 34650,
+     "a": [
+      0.128791,
+      0.386937,
+      0.671988
+     ],
+     "b": [
+      0.0,
+      0.082722,
+      0.163412
+     ]
+    },
+    "10": {
+     "placements": 16632,
+     "a": [
+      0.157559,
+      0.430374,
+      0.708099
+     ],
+     "b": [
+      0.014005,
+      0.095407,
+      0.204108
+     ]
+    },
+    "12": {
+     "placements": 924,
+     "a": [
+      0.225474,
+      0.467969,
+      0.768264
+     ],
+     "b": [
+      0.0,
+      0.108828,
+      0.196587
+     ]
+    }
+   }
+  },
+  "unit_of_registered_load": {
+   "effect_of_one_unit_at_a_port_as_a_multiple_of_the_turn_of_that_port": {
+    "a": {
+     "3": 0.260742,
+     "5": 0.184658,
+     "3'": 0.0
+    },
+    "b": {
+     "3": 0.0,
+     "5": 0.0,
+     "3'": 0.044721
+    }
+   },
+   "bands_of_port_deviations": "3 and 5 act on the three levels, 3' on the two levels",
+   "twelve_effects": {
+    "rank": 11,
+    "closure": 11,
+    "centre": 0,
+    "visible_in_records": 11
+   },
+   "trace_form": {
+    "positive_directions": 11,
+    "least_positive": 0.001
+   },
+   "directions_shared_with_the_centred_port_turns": 11,
+   "rotations_carry_the_effect_at_port_p_to_port_r_p_below": 1e-12,
+   "largest_residual_below": 1e-10
+  },
+  "port_service": {
+   "history": "one unit of the registered load is taken from a port to another port, held for an exposure and taken back; the framed load starts in the state of the least-cost level of one port and is read at a port",
+   "weak_against_the_level_spacing": {
+    "a": {
+     "spacing_above_the_least_cost_level": 2.0,
+     "seam_distance_1": {
+      "split": 0.159618,
+      "largest_probability_outside_the_least_cost_level": 0.004212
+     },
+     "seam_distance_2": {
+      "split": 0.234574,
+      "largest_probability_outside_the_least_cost_level": 0.011467
+     },
+     "seam_distance_3": {
+      "split": 0.258538,
+      "largest_probability_outside_the_least_cost_level": 0.012842
+     }
+    },
+    "b": {
+     "spacing_above_the_least_cost_level": 0.726543,
+     "seam_distance_1": {
+      "split": 0.038868,
+      "largest_probability_outside_the_least_cost_level": 0.01286
+     },
+     "seam_distance_2": {
+      "split": 0.046803,
+      "largest_probability_outside_the_least_cost_level": 0.01545
+     },
+     "seam_distance_3": {
+      "split": 0.042456,
+      "largest_probability_outside_the_least_cost_level": 0.009935
+     }
+    }
+   },
+   "largest_change_of_the_port_record": {
+    "a": {
+     "exposure_5": 0.277216,
+     "exposure_10": 0.495156,
+     "exposure_20": 0.646668,
+     "exposure_40": 0.595408
+    },
+    "b": {
+     "exposure_5": 0.113303,
+     "exposure_10": 0.12613,
+     "exposure_20": 0.225508,
+     "exposure_40": 0.387549
+    }
+   },
+   "directions_on_the_least_cost_levels": {
+    "moves": 132,
+    "a": {
+     "rank": 8,
+     "closure": 8,
+     "centre": 0,
+     "visible_in_records": 8
+    },
+    "b": {
+     "rank": 3,
+     "closure": 3,
+     "centre": 0,
+     "visible_in_records": 3
+    },
+    "both": {
+     "rank": 11,
+     "closure": 11,
+     "centre": 0,
+     "visible_in_records": 11
+    }
+   },
+   "order_of_two_moves": {
+    "pairs_of_moves": 400,
+    "exposures": [
+     8,
+     40
+    ],
+    "seed": 20261201,
+    "read_after_waits": 64,
+    "a": {
+     "mean_change_of_the_port_record_when_the_order_is_exchanged": 0.373809,
+     "largest": 0.738946,
+     "the_least_cost_level_alone_gives_each_port_record_to_within": 0.019304,
+     "the_same_move_twice_in_either_order_below": 1e-12
+    },
+    "b": {
+     "mean_change_of_the_port_record_when_the_order_is_exchanged": 0.12517,
+     "largest": 0.420164,
+     "the_least_cost_level_alone_gives_each_port_record_to_within": 0.016822,
+     "the_same_move_twice_in_either_order_below": 1e-12
+    }
+   }
+  },
+  "rechartings": {
+   "check": "a framed load prepared in the state of port s is read, after the history, as a framed load prepared in the state of port r(s); twelve ports, both species, exact evolution on the cell",
+   "histories_found_by": "a numerical search over sixteen moves and their exposures",
+   "by 72 degrees about a port": {
+    "port_map": [
+     0,
+     5,
+     6,
+     3,
+     2,
+     11,
+     8,
+     1,
+     9,
+     4,
+     7,
+     10
+    ],
+    "moves": 13,
+    "total_exposure": 260.46,
+    "a": {
+     "port_records_agree_to_within": 0.02793,
+     "untouched_load_against_the_same_target": 0.361803,
+     "least_probability_of_the_target_state": 0.970711,
+     "largest_probability_outside_the_least_cost_level": 0.028184
+    },
+    "b": {
+     "port_records_agree_to_within": 0.059965,
+     "untouched_load_against_the_same_target": 0.390273,
+     "least_probability_of_the_target_state": 0.909728,
+     "largest_probability_outside_the_least_cost_level": 0.088565
+    }
+   },
+   "by 120 degrees about a face": {
+    "port_map": [
+     1,
+     5,
+     6,
+     2,
+     10,
+     0,
+     3,
+     9,
+     4,
+     11,
+     8,
+     7
+    ],
+    "moves": 15,
+    "total_exposure": 220.52,
+    "a": {
+     "port_records_agree_to_within": 0.028765,
+     "untouched_load_against_the_same_target": 0.58541,
+     "least_probability_of_the_target_state": 0.96734,
+     "largest_probability_outside_the_least_cost_level": 0.031566
+    },
+    "b": {
+     "port_records_agree_to_within": 0.058316,
+     "untouched_load_against_the_same_target": 0.390273,
+     "least_probability_of_the_target_state": 0.897659,
+     "largest_probability_outside_the_least_cost_level": 0.099756
+    }
+   },
+   "by 180 degrees about a seam": {
+    "port_map": [
+     1,
+     0,
+     3,
+     2,
+     6,
+     7,
+     4,
+     5,
+     11,
+     10,
+     9,
+     8
+    ],
+    "moves": 12,
+    "total_exposure": 174.22,
+    "a": {
+     "port_records_agree_to_within": 0.038397,
+     "untouched_load_against_the_same_target": 0.809017,
+     "least_probability_of_the_target_state": 0.974583,
+     "largest_probability_outside_the_least_cost_level": 0.024454
+    },
+    "b": {
+     "port_records_agree_to_within": 0.080124,
+     "untouched_load_against_the_same_target": 0.539345,
+     "least_probability_of_the_target_state": 0.908342,
+     "largest_probability_outside_the_least_cost_level": 0.086134
+    }
+   }
+  },
+  "repair": {
+   "registered_seam_event_outputs": {
+    "2, 0": [
+     [
+      1,
+      1
+     ]
+    ],
+    "0, 2": [
+     [
+      1,
+      1
+     ]
+    ],
+    "2, 1": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "1, 0": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "1, 1": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "start": "two units on six ports and none on the other six; seams drawn at random",
+   "runs": 200,
+   "runs_that_end_with_one_unit_per_port": 200,
+   "seam_attempts": [
+    11,
+    92,
+    493
+   ],
+   "writes_on_a_difference_of_two": [
+    6,
+    6,
+    6
+   ],
+   "port_turns_before_the_last_write_rank_and_closure": [
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "port_turns_on_the_settled_cell_rank_and_closure": [
+    12,
+    12
+   ]
+  }
  }
 }

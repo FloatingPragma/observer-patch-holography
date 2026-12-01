@@ -12,7 +12,11 @@ Two rules of occupation are used.
   the six labels of contrast -1, 0 and 1. A filled seam takes the sign -1 under exchange, and the written
   reversal carries the same sign on the written states of contrast 0 with loads (1, 1).
 
-Every species has its own seam memory, and no term couples two species.
+Every species has its own seam memory. The link phase of a cell is given by its registered loads: one unit of
+the registered load at a port gives a unit port load one twelfth of a turn around that port, shared equally by
+the five faces at the port, and an odd port load hops with the opposite sign. On a cell that holds one unit of
+the registered load at every port this is the table ``UNIT_LINKS`` with eleven units of 2 pi / 20 through every
+face. No other term couples two species, and the registered load is the same with or without a framed load.
 """
 from __future__ import annotations
 
@@ -89,6 +93,60 @@ def faces():
     board = cell()
     vectors = np.asarray(points, float)[isomorphism(board.seams, edges)]
     return tuple((a, b, c) if np.linalg.det(vectors[[a, b, c]]) > 0 else (a, c, b) for a, b, c in board.faces())
+
+
+@lru_cache(maxsize=None)
+def _load_kernel():
+    """Link field of least norm for a deviation of the registered loads, as a 30 x 12 matrix on CELL_SEAMS.
+
+    A deviation ``d`` with zero sum puts ``d_a + d_b + d_c`` units of 2 pi / 60 through the face with ports
+    a, b and c. On the closed cell such a field exists exactly when the deviations sum to zero.
+    """
+    index = {seam: i for i, seam in enumerate(CELL_SEAMS)}
+    curl = np.zeros((len(faces()), len(CELL_SEAMS)))
+    ports = np.zeros((len(faces()), PORTS))
+    for f, face in enumerate(faces()):
+        for a, b in zip(face, face[1:] + face[:1]):
+            if (a, b) in index:
+                curl[f, index[a, b]] = 1
+            else:
+                curl[f, index[b, a]] = -1
+        ports[f, list(face)] = 1
+    return np.linalg.pinv(curl) @ ports
+
+
+def load_links(loads=None):
+    """Link field of one cell for a unit port load moving a -> b, in units of 2 pi / 60, from its registered loads.
+
+    One unit of the registered load at a port turns a unit port load by one twelfth of a turn around that port,
+    one sixtieth through each of its five faces. The total must be a multiple of twelve: for other totals the
+    turn round the whole cell is no whole number and a framed load has no single-valued transport. The level part
+    of the loads is carried by the registered table, three units for every unit of ``UNIT_LINKS``, and the
+    deviation from the level by the field of least norm. With no argument the cell holds one unit at every port.
+    """
+    loads = np.ones(PORTS) if loads is None else np.asarray(loads, float)
+    level = loads.sum() / PORTS
+    if loads.shape != (PORTS,) or abs(level - round(level)) > 1e-12:
+        raise ValueError('a framed load is single-valued on a cell whose registered loads total a multiple of twelve')
+    table = 3.0 * round(level) * UNIT_LINKS
+    for (a, b), units in zip(CELL_SEAMS, _load_kernel() @ (loads - round(level))):
+        table[a, b] += units
+        table[b, a] -= units
+    return table
+
+
+def framed_cell_cost(species, loads=None):
+    """Seam cost of one load of a framed species on one cell with the given registered loads.
+
+    With one unit of the registered load at every port this is ``cell_cost``.
+    """
+    links = load_links(loads)
+    A = np.zeros((PORTS, PORTS), complex)
+    for a, b in CELL_SEAMS:
+        sign = -1.0 if (species.load * int(UNIT_LINKS[a, b])) % 2 else 1.0
+        A[b, a] = sign * np.exp(2j * np.pi * species.load * links[a, b] / 60)
+        A[a, b] = np.conj(A[b, a])
+    return (5 * np.eye(PORTS) - A) / 2
 
 
 def phase(units):

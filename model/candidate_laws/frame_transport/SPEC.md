@@ -1,6 +1,6 @@
 # Frame transport
 
-Frame transport is a repair and transport law on the common spherical echosahedral carrier. One seam law acts on every seam: Interval Echo's echo, with a transport phase on every unit of load that the seam delivers. Three species of load share the ports. The registered load is Interval Echo's load. Two framed loads carry the port loads +2 and −3 and obey exclusion. Every species has its own seam memory and no term couples two species. [Law](law.py) · [Port turn service](turns.py) · [Candidate interface](candidate.py)
+Frame transport is a repair and transport law on the common spherical echosahedral carrier. One seam law acts on every seam: Interval Echo's echo, with a transport phase on every unit of load that the seam delivers. Three species of load share the ports. The registered load is Interval Echo's load. Two framed loads carry the port loads +2 and −3 and obey exclusion. Every species has its own seam memory. The registered loads of a cell give the link phase of its seams, and no other term couples two species. [Law](law.py) · [Port turn service](turns.py) · [Candidate interface](candidate.py)
 
 ## Registers
 
@@ -14,7 +14,9 @@ A port holds one register of each species, 3 × 2 × 2 = 12 states. A seam holds
 
 ## Link field
 
-Every seam carries one link phase, the same for every species. For a unit port load moving from port `a` to port `b` of one cell it is `φ[a, b] = 2π · 11 · u[a, b] / 20`, with `u[b, a] = −u[a, b]` and the integers `u` of this table. The seams are those of `CELL_SEAMS` with `a < b`.
+Every seam of a cell carries one link phase, the same for every species. The registered loads of the cell give it. One unit of the registered load at a port turns a unit port load by one twelfth of a turn around that port, 2π/60 through each of the five faces at the port. A face with ports `a`, `b` and `c` therefore holds `n_a + n_b + n_c` units of 2π/60 for a unit port load. A unit of odd port load takes the further sign −1 on every seam with odd `u` in the table below, which is −1 around every face. A framed load is defined on a cell whose registered loads total a multiple of twelve. For any other total the turn round the whole cell is no whole number. [Link field from the loads](law.py)
+
+On a cell with one unit of the registered load at every port, the link phase for a unit port load moving from port `a` to port `b` is `φ[a, b] = 2π · 11 · u[a, b] / 20`, with `u[b, a] = −u[a, b]` and the integers `u` of this table. One of the eleven units is the turn that the registered loads give, and ten are the sign of an odd port load. The seams are those of `CELL_SEAMS` with `a < b`. For another placement of twelve units the link phase is this table plus the field of least norm whose face sums are the deviations of the loads from one unit at every port.
 
 | Seam | u | Seam | u | Seam | u | Seam | u | Seam | u |
 | --- | ---: | --- | ---: | --- | ---: | --- | ---: | --- | ---: |
@@ -43,7 +45,7 @@ The registered load has port load 0, so its seam is the registered seam of Inter
 
 ## One load on one cell
 
-One load of a species on a cell has the generator `(5 − A)/2 + 6κ` on its twelve ports, where `A[b, a] = exp(i l φ[a, b])` on the thirty seams. Its levels above `6κ` are
+One load of a species on a cell has the generator `(5 − A)/2 + 6κ` on its twelve ports, where `A[b, a] = exp(i l φ[a, b])` on the thirty seams. For a framed species the cell holds one unit of the registered load at every port. Its levels above `6κ` are
 
 | Species | Levels (cost × states) |
 | --- | --- |
@@ -59,7 +61,7 @@ The turn of port `p` is an optional service of one cell on its framed loads. Its
 
 `turn_p = 2 B_a* |p⟩⟨p| B_a − 3 B_b* |p⟩⟨p| B_b`,
 
-with `B_a` and `B_b` the least-cost levels of the two framed loads. The service applies `exp(i x turn_p)` exactly for a real angle `x`. A central word applies the twelve turns in address order in symmetric steps, 512 or 2048 of them. The registered load has port load 0 and does not answer a turn. No native gate sequence is compiled for the service.
+with `B_a` and `B_b` the least-cost levels of the two framed loads. The service applies `exp(i x turn_p)` exactly for a real angle `x`. A central word applies the twelve turns in address order in symmetric steps, 512 or 2048 of them. The registered load has port load 0 and does not answer a turn. Through the link phase it applies turns: one unit of the registered load, taken from its port to another port, held and taken back, acts on the five code levels in eleven of the twelve directions. [Frame witnesses](frames.py)
 
 ## Records
 

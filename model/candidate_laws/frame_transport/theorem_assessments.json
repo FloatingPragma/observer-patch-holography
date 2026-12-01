@@ -1,9 +1,10 @@
 {
   "A1": {
     "status": "partial",
-    "note": "With no framed load the candidate is Interval Echo: its one-load generator differs from Interval Echo's by 0 on one cell and on 20, 80 and 320 cells, so the sphere, the patch records and the current service of Interval Echo apply on the registered load. On the five least-cost levels of the framed loads of one cell, twelve port turns are independent, closed and traceless with a positive trace form. The part of the occupation of one species at one port that stays on the least-cost levels adds no direction visible in records. Bare addressed port phases with the flow of the cell give one load 143 visible directions, so the restriction to the turn service is declared. The registered load does not answer the port turns. Exhaustion of the response directions and refinement of the framed levels have no test.",
+    "note": "With no framed load the candidate is Interval Echo: its one-load generator differs from Interval Echo's by 0 on one cell and on 20, 80 and 320 cells, so the sphere, the patch records and the current service of Interval Echo apply on the registered load. On the five least-cost levels of the framed loads of one cell, twelve port turns are independent, closed and traceless with a positive trace form. The registered loads of the cell give the link phase of the framed loads, one twelfth of a turn of a unit port load around each unit; one unit at a port then acts on the levels as the turn of that port, and moves of one unit give eleven of the twelve directions. The part of the occupation of one species at one port that stays on the least-cost levels adds no direction visible in records. Bare addressed port phases with the flow of the cell give one load 143 visible directions, so the restriction to the turn service is declared. The registered load does not answer the port turns. Exhaustion of the response directions and refinement of the framed levels have no test.",
     "evidence": [
       "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/frames.py",
       "model/candidate_laws/frame_transport/turns.py",
       "model/candidate_laws/frame_transport/SPEC.md",
       "model/candidate_laws/interval_echo/CURRENTS.md"
@@ -11,9 +12,10 @@
   },
   "A2": {
     "status": "partial",
-    "note": "With no framed load the candidate is Interval Echo, and its agreement evidence applies on the registered load. On the framed levels each of the sixty rotations of the cell carries the turn of port p to the turn of port r(p), in all 720 cases. Two half-turns about perpendicular axes commute up to +1 on the registered load and on the +2 load and up to −1 on the −3 load. Products of rotations therefore agree within each species and differ by a sign between species. No overlap transport, refinement or holonomy was measured on a framed load.",
+    "note": "With no framed load the candidate is Interval Echo, and its agreement evidence applies on the registered load. On the framed levels each of the sixty rotations of the cell carries the turn of port p to the turn of port r(p), in all 720 cases. Two half-turns about perpendicular axes commute up to +1 on the registered load and on the +2 load and up to −1 on the −3 load. Products of rotations therefore agree within each species and differ by a sign between species. On one cell, histories of moves of one unit of the registered load perform the rotations by 72, 120 and 180 degrees on the framed levels: a framed load prepared at port s is read as one prepared at port r(s), with port records within 0.038397 (+2) and 0.080124 (−3). The histories come from a numerical search and the unit is held by the observer. No overlap transport, refinement or holonomy between cells was measured on a framed load.",
     "evidence": [
       "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/frames.py",
       "model/candidate_laws/frame_transport/law.py",
       "model/candidate_laws/frame_transport/turns.py"
     ]
@@ -58,7 +60,7 @@
   },
   "FT-LOCAL": {
     "status": "demonstrated",
-    "note": "For every species the adaptive echo-and-read branches on one seam form a complete family, and summing their outcomes keeps the marginal of a maximally entangled disjoint reference. This covers 81 branches on the 99 local states of the registered load and 16 branches on the 28 local states of a framed load, at every link phase of the cell. Every species has its own seam memory and no term couples two species. The controller and the sharp reads are supplied, as in Interval Echo.",
+    "note": "For every species the adaptive echo-and-read branches on one seam form a complete family, and summing their outcomes keeps the marginal of a maximally entangled disjoint reference. This covers 81 branches on the 99 local states of the registered load and 16 branches on the 28 local states of a framed load, at every link phase of the cell. Every species has its own seam memory, and the link phase of a framed load changes no register of the registered load. The controller and the sharp reads are supplied, as in Interval Echo.",
     "evidence": [
       "model/candidate_laws/frame_transport/results.json",
       "model/candidate_laws/frame_transport/witness.py"
@@ -83,7 +85,7 @@
   },
   "FT-CONFLUENCE": {
     "status": "demonstrated",
-    "note": "The repair relation acts on the registered load, where the candidate is Interval Echo with its registered consensus evidence. A framed load has no input and no memory label of contrast two, so the strict service accepts no request on it and it enters no fork. No term couples a framed load to a register of the registered load.",
+    "note": "The repair relation acts on the registered load, where the candidate is Interval Echo with its registered consensus evidence. A framed load has no input and no memory label of contrast two, so the strict service accepts no request on it and it enters no fork. The link phase of a framed load reads the registered loads and changes none of them.",
     "evidence": [
       "model/candidate_laws/frame_transport/results.json",
       "model/candidate_laws/interval_echo/consensus.json",
@@ -110,9 +112,10 @@
   },
   "FT-CURRENT": {
     "status": "partial",
-    "note": "On the registered load the candidate is Interval Echo, whose registered current service gives twelve independent visible closed directions on its one-load and bound-pair sectors. On the five least-cost levels of the framed loads the twelve port turns have rank 12 and closure 12, a trace form between 0.1 and 2.5, 66 brackets inside their span and 720 rotation identities. Opposite turns of one port by 0.41 change the port reading of a load by up to 0.09067 (+2) and 0.083535 (−3) in total variation. The turns are exact exponentials of a declared service with no native gate sequence: a bare port phase at strength 0.05, applied for a turn angle of 1, leaves the least-cost level with probability up to 0.001225 and 0.004277. Interval Echo's current instrument is outside its domain on a framed load, whose antipodal source reaches levels of 3, 5 and 4 or 2, 6 and 4 states. The registered load does not answer the port turns, and no common twelve-direction response of both kinds of load was built.",
+    "note": "On the registered load the candidate is Interval Echo, whose registered current service gives twelve independent visible closed directions on its one-load and bound-pair sectors. On the five least-cost levels of the framed loads the twelve port turns have rank 12 and closure 12, a trace form between 0.1 and 2.5, 66 brackets inside their span and 720 rotation identities. Opposite turns of one port by 0.41 change the port reading of a load by up to 0.09067 (+2) and 0.083535 (−3) in total variation. The exact turns are exponentials of a declared service: a bare port phase at strength 0.05, applied for a turn angle of 1, leaves the least-cost level with probability up to 0.001225 and 0.004277. Interval Echo's current instrument is outside its domain on a framed load, whose antipodal source reaches levels of 3, 5 and 4 or 2, 6 and 4 states. The registered load does not answer the port turns. Through the link phase it applies them: one unit at a port acts on the levels as the turn of that port with the weights 0.260742 and 0.184658 on the three levels and 0.044721 on the two levels, the 132 moves of one unit give eleven independent closed directions, a moved unit leaves a framed load outside its least-cost level with probability at most 0.01545, and exchanging the order of two moves changes the port record by 0.373809 (+2) and 0.12517 (−3) on average. The unit is placed and held by the observer, and the twelfth direction is a number on each framed species.",
     "evidence": [
       "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/frames.py",
       "model/candidate_laws/frame_transport/turns.py",
       "model/candidate_laws/interval_echo/currents.json",
       "model/candidate_laws/interval_echo/CURRENTS.md"

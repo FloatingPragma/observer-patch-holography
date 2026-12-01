@@ -18,9 +18,10 @@ NAME = 'frame_transport'
 TITLE = 'Frame transport'
 ROLE = 'experimental'
 SUMMARY = ("Interval Echo's repair rows hold on the registered load, the five code levels sit on the two framed "
-           "loads, and no single excitation carries both. Interval Echo's seam law acts on every seam with the "
-           'phase exp(i × port load × link phase) on each delivered unit, for the registered load of port load 0 '
-           'and two loads of port loads +2 and −3 under exclusion.')
+           "loads, and the registered loads of a cell turn the frames: one unit at a port gives a unit port load "
+           "one twelfth of a turn around that port. Interval Echo's seam law acts on every seam with the phase "
+           'exp(i × port load × link phase) on each delivered unit, for the registered load of port load 0 and '
+           'two loads of port loads +2 and −3 under exclusion.')
 DOCUMENTS = {'readme': 'README.md', 'specification': 'SPEC.md'}
 LABELLING = echo.LABELLING
 FEDERATION_LEVELS = echo.FEDERATION_LEVELS
@@ -37,7 +38,15 @@ PARAMETERS = {
                            'independent and closed on the least-cost levels of one cell.'},
     'link_flux': {'value': law.LINK_FLUX, 'provenance': 'designed',
                   'quantity': 'link phase around every face of a cell for a unit port load, in units of 2 pi/20',
-                  'note': 'one phase for each seam, the same for every species'},
+                  'note': 'one phase for each seam, the same for every species. One unit is the turn that the '
+                          'registered loads give on a cell with one unit at every port; ten units are the opposite '
+                          'sign of an odd port load.'},
+    'frame_turn': {'value': '1/12', 'provenance': 'designed',
+                   'quantity': 'turn of a unit port load around one unit of the registered load, as a fraction of a '
+                               'full turn, shared equally by the five faces at the port',
+                   'note': 'the least turn that leaves a unit port load single-valued on a cell with one unit of '
+                           'the registered load at every port. A framed load is defined on a cell whose registered '
+                           'loads total a multiple of twelve.'},
     'gateway_link_phase': {'value': 0, 'provenance': 'designed',
                            'quantity': 'link phase of a unit port load on a seam between two cells, in units of '
                                        '2 pi/20 in the registered port labelling',
@@ -51,7 +60,8 @@ PARAMETERS = {
                            'unspecified.'},
     'seam_memories': {'value': {'registered': 11, 'a': 7, 'b': 7}, 'provenance': 'designed',
                       'quantity': 'states of the private seam memory of each species',
-                      'note': 'one memory for each species. No term couples two species.'},
+                      'note': 'one memory for each species. The link phase of a framed load depends on the '
+                              'registered loads of its cell. No other term couples two species.'},
     'framed_agreement_energy': {'value': KAPPA, 'provenance': 'designed',
                                 'quantity': 'agreement energy of the framed species in units of the exchange',
                                 'note': "Interval Echo's value. At zero the multiplicity check of the harness "
@@ -59,7 +69,8 @@ PARAMETERS = {
     'port_turn_service': {'value': {'word_steps': [512, 2048]}, 'provenance': 'designed',
                           'quantity': 'optional turn of one port on the least-cost levels of the framed species',
                           'note': 'exact exponentials of the part of the port load that the flow of the cell '
-                                  'leaves constant. No native gate sequence is compiled.'},
+                                  'leaves constant. One unit of the registered load, taken to another port and '
+                                  'back, applies eleven of the twelve directions through the link phase.'},
 }
 
 
@@ -114,12 +125,14 @@ PREMISES = {
     'PR-01': {'status': 'partial', 'evidence': [RECEIPT, '../interval_echo/CONSENSUS.md'],
               'note': 'The repair relation acts on the registered load, where the candidate is Interval Echo. A '
                       'framed load has no input of contrast two and enters no accepted transaction.'},
-    'PR-96': {'status': 'partial', 'evidence': ['turns.py', RECEIPT],
+    'PR-96': {'status': 'partial', 'evidence': ['turns.py', 'frames.py', RECEIPT],
               'note': 'On the five least-cost levels of one load of port load +2 and one load of port load −3, the '
                       'twelve port turns are independent, closed and traceless. They span the twelve traceless '
-                      'directions that keep the three levels and the two levels apart. The turn service, the two '
-                      'port loads and the link flux are supplied, and a bare port phase leaves the least-cost '
-                      'levels.'},
+                      'directions that keep the three levels and the two levels apart. One unit of the registered '
+                      'load at a port acts on the levels as the turn of that port, with one weight for each band of '
+                      'port deviations, and moves of one unit give eleven directions that close. The exact turn '
+                      'service and the two port loads are supplied, the unit is placed and held by the observer, '
+                      'and a bare port phase leaves the least-cost levels.'},
 }
 
 # Interval Echo's counterexample applies on the registered load. The other joint requirements have no evidence.

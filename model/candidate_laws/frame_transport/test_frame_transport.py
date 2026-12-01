@@ -13,7 +13,7 @@ from model.candidate_laws.interval_echo import candidate as echo
 from model.evaluation import evaluate, repair_band
 from model.executable_model import cell, federation, laws, rotations
 
-from . import candidate, law, turns, witness
+from . import candidate, frames, law, turns, witness
 
 RECEIPT = json.loads(Path(__file__).with_name('results.json').read_text())
 
@@ -23,7 +23,7 @@ def test_with_no_framed_load_the_generator_is_interval_echo(level):
     board = cell() if level == 'cell' else federation(level)
     whole = candidate.generator(board)
     assert abs(whole[:board.n, :board.n] - echo.generator(board)).max() == 0
-    # No term couples two species, and the registers of the registered load are Interval Echo's ports.
+    # No one-load term couples two species, and the registers of the registered load are Interval Echo's ports.
     assert whole[:board.n, board.n:].nnz == 0 and whole[board.n:2 * board.n, 2 * board.n:].nnz == 0
     assert candidate.basis(board)[:board.n] == [(*label, 0) for label in echo.basis(board)]
 
@@ -162,3 +162,56 @@ def test_the_stored_receipt_is_reproduced_and_the_candidate_is_registered():
     fillings = RECEIPT['matter']['fillings']
     assert [fillings[key]['fillings_that_also_obey_the_brackets'] for key in fillings] == [5, 11]
     assert RECEIPT['registers']['seam_register_states'] == 11 * 7 * 7
+
+
+def test_one_unit_of_the_registered_load_per_port_gives_the_registered_link_table():
+    for species in law.FRAMED:
+        np.testing.assert_allclose(law.framed_cell_cost(species), law.cell_cost(species), rtol=0, atol=1e-12)
+    for face in law.faces():
+        around = sum(law.load_links()[a, b] for a, b in zip(face, face[1:] + face[:1]))
+        assert around % 60 == pytest.approx(3, abs=1e-9)
+    report = RECEIPT['frames']['settled_cell']
+    assert report['totals_with_single_valued_frames_are_multiples_of'] == {'a': 6, 'b': 4, 'both': 12}
+    assert [report['flux_per_face_in_units_of_2_pi_over_20'][s.name]['seen'] for s in law.FRAMED] == [2, 7]
+    with pytest.raises(ValueError, match='multiple of twelve'):
+        law.load_links(np.r_[2, np.ones(11)])
+    # A cell with no registered load gives a framed load no flux: its least-cost level has one state.
+    assert np.linalg.eigvalsh(law.framed_cell_cost(law.A, np.zeros(12)))[:2] == pytest.approx([0, (5 - 5 ** 0.5) / 2])
+
+
+def test_the_least_cost_levels_exist_on_the_settled_cell_and_one_unit_at_a_port_acts_as_its_turn():
+    report = RECEIPT['frames']['placements']
+    assert report['placements_of_twelve_units_with_loads_0_1_2'] == 73789
+    assert report['a']['placements_with_one_least_cost_level'] == 1
+    assert report['b']['placements_with_one_least_cost_level'] == report['equal_on_opposite_ports'] == 141
+    unit = frames.unit_of_registered_load()
+    assert unit == RECEIPT['frames']['unit_of_registered_load']
+    assert unit['twelve_effects'] == {'rank': 11, 'closure': 11, 'centre': 0, 'visible_in_records': 11}
+    assert unit['directions_shared_with_the_centred_port_turns'] == 11
+    assert unit['effect_of_one_unit_at_a_port_as_a_multiple_of_the_turn_of_that_port']['b'] == {
+        '3': 0.0, '5': 0.0, "3'": pytest.approx(5 ** 0.5 / 50, abs=1e-6)}
+    # One unit moved to a neighbouring port splits the three levels and the two levels.
+    loads = frames.moved(0, 5)
+    assert np.linalg.eigvalsh(law.framed_cell_cost(law.A, loads))[:3] == pytest.approx([0.617748, 0.691839, 0.777366], abs=1e-6)
+    assert np.linalg.eigvalsh(law.framed_cell_cost(law.B, loads))[:2] == pytest.approx([1.174416, 1.213284], abs=1e-6)
+
+
+def test_moves_of_one_unit_of_the_registered_load_are_a_weak_port_service_and_turn_the_cell():
+    service = RECEIPT['frames']['port_service']
+    assert service['directions_on_the_least_cost_levels']['both'] == {
+        'rank': 11, 'closure': 11, 'centre': 0, 'visible_in_records': 11}
+    for name in 'ab':
+        weak = service['weak_against_the_level_spacing'][name]
+        assert max(weak[f'seam_distance_{d}']['largest_probability_outside_the_least_cost_level'] for d in (1, 2, 3)) < 0.016
+        order = service['order_of_two_moves'][name]
+        assert order['mean_change_of_the_port_record_when_the_order_is_exchanged'] > 0.1
+        assert order['the_least_cost_level_alone_gives_each_port_record_to_within'] < 0.03
+    turned = frames.rechartings()
+    assert turned == RECEIPT['frames']['rechartings']
+    for name in frames.HISTORIES:
+        assert turned[name]['a']['port_records_agree_to_within'] < 0.04 < turned[name]['a']['untouched_load_against_the_same_target']
+        assert turned[name]['b']['port_records_agree_to_within'] < 0.09 < turned[name]['b']['untouched_load_against_the_same_target']
+    repair = RECEIPT['frames']['repair']
+    assert repair['runs_that_end_with_one_unit_per_port'] == repair['runs'] == 200
+    assert repair['port_turns_on_the_settled_cell_rank_and_closure'] == [12, 12]
+    assert all(rank < 12 for rank, _ in repair['port_turns_before_the_last_write_rank_and_closure'])

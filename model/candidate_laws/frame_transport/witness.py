@@ -1,7 +1,7 @@
 """The witnesses of frame transport: every number its scorecard and overview state.
 
-Each section computes its results from the law of ``law.py``, the turn service of ``turns.py`` and the registered
-witnesses of the evaluation. A residual is checked against the bound 1e-10 and the receipt states the bound.
+Each section computes its results from the law of ``law.py``, the turn service of ``turns.py``, the frame
+witnesses of ``frames.py`` and the registered witnesses of the evaluation. A residual is checked against the bound 1e-10 and the receipt states the bound.
 Other numbers are independent of the basis chosen inside a level and are rounded to six decimals.
 
     python -m model run --law frame_transport            # recompute and compare with results.json
@@ -27,7 +27,7 @@ from model.evaluation import evaluate, repair_band
 from model.executable_model import carrier, rotations
 from model.executable_model.carrier import automorphisms
 
-from . import candidate, law, turns
+from . import candidate, frames, law, turns
 
 RECEIPT = Path(__file__).with_name('results.json')
 BOUND = 1e-10
@@ -748,7 +748,7 @@ SECTIONS = {
     'harness_by_species': harness, 'rotation_products': rotation_products, 'band': band, 'records': records,
     'local_operations': local_operations,
     'flow': flow, 'public_events': public_events, 'port_turn_service': port_turn_service,
-    'central_words': central_words, 'matter': matter,
+    'central_words': central_words, 'matter': matter, 'frames': frames.run,
 }
 
 
@@ -773,5 +773,6 @@ def main(argv=None):
     turn = result['port_turn_service']['twelve_turns']
     print(f"Frame transport: generator difference to Interval Echo 0 on four carriers; {turn['rank']} independent "
           f"turns close on {turn['closure']} directions; identity words of order "
-          f"{result['central_words']['order_of_the_group_of_identity_words']}.")
+          f"{result['central_words']['order_of_the_group_of_identity_words']}; one unit of the registered load "
+          f"gives {result['frames']['unit_of_registered_load']['twelve_effects']['rank']} of the turn directions.")
     return 0
