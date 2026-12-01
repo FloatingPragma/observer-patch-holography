@@ -42,6 +42,7 @@ def test_report_only_decoder_on_native_pulses_and_hostile_transcripts():
     source = np.array([0,2,1,1,1,2,1,0,1,1,0,2])
     record = reader.native_transcript(source)
     assert np.array_equal(reader.decode_ports(record), source)
+    assert np.array_equal(reader.decode_ports((np.uint64(record[0]), *record[1:])), source)
     for bad in (record[:-1], (*record, 0), (47, *record[1:]), (True, *record[1:]), (0.25, *record[1:])):
         with pytest.raises(ValueError):
             reader.decode_ports(bad)
@@ -52,6 +53,41 @@ def test_report_only_decoder_on_native_pulses_and_hostile_transcripts():
     empty[len(rows)] = reader.instrument((rows[0],),5)[0]
     with pytest.raises(ValueError, match='legal'):
         reader.decode_ports(empty)
+
+
+def test_swapped_sharp_source_detector_ports_fail_even_when_variation_is_unchanged(monkeypatch):
+    native = probe.port_pulse
+
+    def swapped(species, cost, active, bypass, sixths):
+        pulse = native(species, cost, active, bypass, sixths)
+        if sixths == 9:
+            pulse[[active, bypass]] = pulse[[bypass, active]]
+        return pulse
+
+    monkeypatch.setattr(probe, 'port_pulse', swapped)
+    with pytest.raises(AssertionError, match='incorrect port'):
+        probe.joint_run(law.B)
+
+
+@pytest.mark.parametrize('species', law.FRAMED)
+def test_single_circuit_count_probabilities_with_native_splitter_and_analyser(species):
+    probabilities = reader.count_lookup(species)[1]
+    for face_id, face in enumerate(law.faces()):
+        active, bypass, path = reader.instrument((face_id,), 1)
+        outside = sorted(set(range(law.PORTS)) - set(face))
+        for face_sum, probability in enumerate(probabilities):
+            # Fill the three face ports and the complementary nine to total twelve.
+            source = np.zeros(law.PORTS, dtype=int)
+            for ports, total in ((face, face_sum), (outside, law.PORTS - face_sum)):
+                for i, port in enumerate(ports):
+                    source[port] = min(2, max(0, total - 2*i))
+            cost = law.framed_cell_cost(species, source)
+            state = probe.port_pulse(species, cost, active, bypass, 3)[:, bypass]
+            state = probe.path_operator(species, cost, path) @ state
+            state = probe.port_pulse(species, cost, active, bypass, 9) @ state
+            expected = np.zeros(law.PORTS)
+            expected[[active, bypass]] = [probability, 1 - probability]
+            np.testing.assert_allclose(abs(state)**2, expected, rtol=0, atol=1e-12)
 
 
 def test_all_pair_paths_measure_the_requested_flux_even_in_a_different_port_chart():

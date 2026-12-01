@@ -115,7 +115,8 @@ def _integers(values):
     values = tuple(values)
     if any(not isinstance(n, Integral) or isinstance(n, (bool, np.bool_)) for n in values):
         raise ValueError('expected integer instrument values')
-    return np.asarray(values)
+    # Mixing numpy unsigned port IDs with signed IDs can promote them to floats.
+    return np.asarray([int(n) for n in values])
 
 
 def acquire_ports(read):

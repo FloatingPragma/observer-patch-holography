@@ -128,13 +128,17 @@ def joint_run(species):
         check(source_pulse(6), [[0, 1], [1, 0]], 'sharp registered source setting')
         tags = np.array([g @ probe for g in gate])
         tag_reads = abs(tags @ probe_close.T)**2
+        tau = sixths * np.pi/6
+        expected_reads = np.zeros_like(tag_reads)
+        expected_reads[:, a] = (1 + np.array([-1, 1]) * np.sin(tau))/2
+        expected_reads[:, z] = 1 - expected_reads[:, a]
+        check(tag_reads, expected_reads, 'incorrect port for the sharp-source analyser')
         D = abs(tag_reads[0] - tag_reads[1]).sum()/2
         # Rows = source positions, columns = all twelve probe positions.
         marked = split[:, :1] * tags
         joint = abs(close @ marked)**2
         source_return = joint[0].sum()
         C = 2 * source_return - 1
-        tau = sixths * np.pi/6
         check([C, D, C*C + D*D], [np.cos(tau), np.sin(tau), 1], 'port-record complementarity')
         w = np.sin(tau/2)**2
         expected = np.zeros_like(joint)
@@ -151,6 +155,7 @@ def joint_run(species):
         check(abs((close @ (split[:, :1] * (gate[0] @ probe)[None,:]))[0])**2,
               abs(gate[0] @ probe)**2, 'source-independent field failed to return the registered input')
         probabilities.append({'preparation_in_sixths_of_pi': sixths, 'registered_return': round(float(source_return),10),
+                              'probe_active_given_x_y': tag_reads[:, a].round(10).tolist(),
                               'probe_readout_TV': round(float(D),10)})
         for r in range(2*half_period+1):
             for operators, sign in ((loops, 1), (reverse, -1)):
