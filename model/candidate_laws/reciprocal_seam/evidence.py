@@ -1,4 +1,4 @@
-"""Premises for the coupled Reciprocal Seam release. Scopes refer to its booked interface."""
+"""Premises for Reciprocal Seam v3 and the coupled observation interface it executes."""
 
 SPEC = "SPEC.md"
 FINDINGS = "FINDINGS.md"
@@ -6,9 +6,9 @@ REPLAY = "coupled/coupled_run.cpp"
 
 PREMISES = {
     "PR-01": {
-        "status": "partial",
-        "note": "A sealed generation contains finitely many opportunities. Conflicting supports are ordered by their enrollment ballots. Incomparable services commute and each served or declined request leaves the pending list. The pilot tested legal changes of delivery order. General multi-generation repair and overlapping material forks without these priorities require a different proof.",
-        "evidence": [SPEC, REPLAY, FINDINGS],
+        "status": "fulfilled",
+        "note": "On a fixed native primary preparation, v3 preserves the enrolled graph and sharp source readings. Every accepted local comparison appends an immutable, port-attributed version or a closure seal. A finite count of remaining versions and seals strictly decreases, concurrent appends commute with identical supplier records, and an unfinished component has an enabled update. Consistency is exactly complete, sealed component knowledge. These witnesses discharge the consensus theorem on the full classical journals from a fixed primary cut.",
+        "evidence": [SPEC, "experiments/causal_order/VERSIONED_REPAIR.md", "experiments/causal_order/versioned_peaks_results.json", "v3/engine.py", "v3/runs/manifest.json"],
     },
     "PR-02": {
         "status": "partial",

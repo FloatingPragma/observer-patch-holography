@@ -1,0 +1,750 @@
+{
+  "release": "20261201-versioned-v3",
+  "native_terminal_spectroscopy": {
+    "material_rows_sha256": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+    "preparation_seed": 2026120113,
+    "omega_branch": [
+      1.2,
+      1.55
+    ],
+    "predicted_gap": 1.381966011250105,
+    "columns": [
+      "exposure_in_pi_over_six",
+      "matched_preparations_per_axis",
+      "cosine_clicks",
+      "sine_clicks"
+    ],
+    "arms": [
+      {
+        "arm": "outbound",
+        "owners": 3785140,
+        "fitted_gap_native_units": 1.3819967697718916,
+        "frequency_intervals_simultaneous_99pct_native_branch": [
+          [
+            1.3818237860942377,
+            1.3821744878352507
+          ]
+        ],
+        "max_fraction_of_simultaneous_99pct_hoeffding_allowance": 0.36865656368940947,
+        "bins_outside_allowance": 0,
+        "bins": [
+          [
+            13,
+            3,
+            0,
+            0
+          ],
+          [
+            14,
+            64,
+            3,
+            3
+          ],
+          [
+            23,
+            5,
+            0,
+            1
+          ],
+          [
+            24,
+            1,
+            0,
+            0
+          ],
+          [
+            25,
+            1,
+            0,
+            0
+          ],
+          [
+            26,
+            14,
+            4,
+            3
+          ],
+          [
+            35,
+            1,
+            0,
+            0
+          ],
+          [
+            37,
+            1,
+            0,
+            1
+          ],
+          [
+            38,
+            16,
+            0,
+            5
+          ],
+          [
+            47,
+            1,
+            0,
+            0
+          ],
+          [
+            49,
+            21,
+            2,
+            0
+          ],
+          [
+            50,
+            179,
+            34,
+            4
+          ],
+          [
+            59,
+            12,
+            2,
+            0
+          ],
+          [
+            60,
+            5,
+            2,
+            1
+          ],
+          [
+            61,
+            26,
+            9,
+            7
+          ],
+          [
+            62,
+            283,
+            75,
+            73
+          ],
+          [
+            71,
+            21,
+            4,
+            6
+          ],
+          [
+            72,
+            3,
+            0,
+            2
+          ],
+          [
+            73,
+            11,
+            1,
+            2
+          ],
+          [
+            74,
+            117,
+            3,
+            20
+          ],
+          [
+            83,
+            11,
+            0,
+            3
+          ],
+          [
+            84,
+            2,
+            0,
+            1
+          ],
+          [
+            85,
+            32,
+            8,
+            1
+          ],
+          [
+            86,
+            386,
+            106,
+            35
+          ],
+          [
+            95,
+            27,
+            12,
+            0
+          ],
+          [
+            96,
+            23975,
+            7164,
+            5190
+          ],
+          [
+            97,
+            288568,
+            67709,
+            84697
+          ],
+          [
+            98,
+            3181100,
+            426296,
+            978593
+          ],
+          [
+            107,
+            289448,
+            29786,
+            85909
+          ],
+          [
+            108,
+            9,
+            0,
+            2
+          ],
+          [
+            109,
+            57,
+            1,
+            5
+          ],
+          [
+            110,
+            665,
+            85,
+            26
+          ],
+          [
+            119,
+            75,
+            8,
+            2
+          ]
+        ]
+      },
+      {
+        "arm": "corrected_roundtrip",
+        "owners": 3785140,
+        "fitted_gap_native_units": 1.3819400130334638,
+        "frequency_intervals_simultaneous_99pct_native_branch": [
+          [
+            1.3818370974933083,
+            1.3820272208629532
+          ]
+        ],
+        "max_fraction_of_simultaneous_99pct_hoeffding_allowance": 0.43397594975968423,
+        "bins_outside_allowance": 0,
+        "bins": [
+          [
+            13,
+            3,
+            0,
+            0
+          ],
+          [
+            14,
+            64,
+            3,
+            3
+          ],
+          [
+            23,
+            5,
+            0,
+            0
+          ],
+          [
+            36,
+            1,
+            1,
+            1
+          ],
+          [
+            37,
+            1,
+            0,
+            1
+          ],
+          [
+            38,
+            14,
+            0,
+            3
+          ],
+          [
+            47,
+            1,
+            0,
+            0
+          ],
+          [
+            61,
+            1,
+            1,
+            0
+          ],
+          [
+            62,
+            16,
+            2,
+            2
+          ],
+          [
+            71,
+            1,
+            0,
+            0
+          ],
+          [
+            85,
+            21,
+            4,
+            0
+          ],
+          [
+            86,
+            179,
+            54,
+            20
+          ],
+          [
+            95,
+            12,
+            3,
+            1
+          ],
+          [
+            108,
+            5,
+            0,
+            3
+          ],
+          [
+            109,
+            26,
+            1,
+            4
+          ],
+          [
+            110,
+            283,
+            20,
+            15
+          ],
+          [
+            119,
+            21,
+            3,
+            0
+          ],
+          [
+            132,
+            3,
+            1,
+            1
+          ],
+          [
+            133,
+            11,
+            2,
+            5
+          ],
+          [
+            134,
+            117,
+            5,
+            23
+          ],
+          [
+            143,
+            11,
+            0,
+            0
+          ],
+          [
+            156,
+            2,
+            2,
+            0
+          ],
+          [
+            157,
+            32,
+            7,
+            9
+          ],
+          [
+            158,
+            386,
+            91,
+            114
+          ],
+          [
+            167,
+            27,
+            1,
+            4
+          ],
+          [
+            180,
+            23975,
+            3552,
+            584
+          ],
+          [
+            181,
+            288568,
+            71268,
+            13432
+          ],
+          [
+            182,
+            3181100,
+            975488,
+            414059
+          ],
+          [
+            191,
+            289448,
+            89630,
+            47609
+          ],
+          [
+            204,
+            9,
+            0,
+            2
+          ],
+          [
+            205,
+            57,
+            2,
+            5
+          ],
+          [
+            206,
+            665,
+            96,
+            19
+          ],
+          [
+            215,
+            75,
+            11,
+            2
+          ]
+        ]
+      }
+    ],
+    "productive_version_readouts_with_material_timestamp": 0
+  },
+  "separately_instrumented_readout_comparison": {
+    "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+    "native_owner": 5,
+    "selection": "Lowest address with a granted material terminal assay",
+    "terminal_roundtrip_exposure_pi_over_six": 182,
+    "asynchronous_schedules": [
+      "ascending",
+      "descending"
+    ],
+    "productive_new_remote_origins": [
+      3,
+      5,
+      5,
+      6,
+      6,
+      8,
+      9,
+      12,
+      13,
+      9,
+      3
+    ],
+    "seal_version": 12,
+    "equal_complete_journals": true,
+    "retrospective_diamond_observables": {
+      "graph": "Strictly data-carrying new-reading suppliers and the prior home version in the archived journals. Unused neighbor inputs and detector events are omitted.",
+      "tips": "The selected owner's version 0 and the listed productive version",
+      "reference_tip": 2,
+      "intervals": [
+        {
+          "tip_version": 1,
+          "inclusive_event_count": 2,
+          "fourth_root_ratio_to_reference": 0.7598356856515925
+        },
+        {
+          "tip_version": 2,
+          "inclusive_event_count": 6,
+          "fourth_root_ratio_to_reference": 1.0
+        },
+        {
+          "tip_version": 3,
+          "inclusive_event_count": 10,
+          "fourth_root_ratio_to_reference": 1.1362193664674993
+        },
+        {
+          "tip_version": 4,
+          "inclusive_event_count": 19,
+          "fourth_root_ratio_to_reference": 1.333983898705385
+        },
+        {
+          "tip_version": 6,
+          "inclusive_event_count": 42,
+          "fourth_root_ratio_to_reference": 1.6265765616977856
+        },
+        {
+          "tip_version": 8,
+          "inclusive_event_count": 75,
+          "fourth_root_ratio_to_reference": 1.8803015465431967
+        }
+      ]
+    },
+    "shots_per_quadrature_per_stop": 131072,
+    "sampling_seed": 2026120114,
+    "stops": [
+      0,
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "registered_instrument": "Native port-zero quadratures; new readout arrangements use the same measured origin history and an independently prepared two-mode hand.",
+    "co_readout_controls": {
+      "parked": [
+        {
+          "version": 0,
+          "pulses_after_terminal_booking": 0,
+          "port_zero_probabilities": [
+            0.306428427915457,
+            0.13061138375320863
+          ],
+          "port_zero_clicks": [
+            40119,
+            17102
+          ]
+        },
+        {
+          "version": 1,
+          "pulses_after_terminal_booking": 0,
+          "port_zero_probabilities": [
+            0.306428427915457,
+            0.13061138375320863
+          ],
+          "port_zero_clicks": [
+            40122,
+            16997
+          ]
+        },
+        {
+          "version": 2,
+          "pulses_after_terminal_booking": 0,
+          "port_zero_probabilities": [
+            0.306428427915457,
+            0.13061138375320863
+          ],
+          "port_zero_clicks": [
+            40267,
+            17274
+          ]
+        },
+        {
+          "version": 3,
+          "pulses_after_terminal_booking": 0,
+          "port_zero_probabilities": [
+            0.306428427915457,
+            0.13061138375320863
+          ],
+          "port_zero_clicks": [
+            40080,
+            17142
+          ]
+        },
+        {
+          "version": 11,
+          "pulses_after_terminal_booking": 0,
+          "port_zero_probabilities": [
+            0.306428427915457,
+            0.13061138375320863
+          ],
+          "port_zero_clicks": [
+            40076,
+            17118
+          ]
+        },
+        {
+          "version": 12,
+          "pulses_after_terminal_booking": 0,
+          "port_zero_probabilities": [
+            0.306428427915457,
+            0.13061138375320863
+          ],
+          "port_zero_clicks": [
+            40031,
+            16985
+          ]
+        }
+      ],
+      "one_pulse_per_commit": [
+        {
+          "version": 0,
+          "pulses_after_terminal_booking": 0,
+          "port_zero_probabilities": [
+            0.306428427915457,
+            0.13061138375320863
+          ],
+          "port_zero_clicks": [
+            40265,
+            17180
+          ]
+        },
+        {
+          "version": 1,
+          "pulses_after_terminal_booking": 1,
+          "port_zero_probabilities": [
+            0.2952799262153432,
+            0.23217974018331708
+          ],
+          "port_zero_clicks": [
+            38724,
+            30446
+          ]
+        },
+        {
+          "version": 2,
+          "pulses_after_terminal_booking": 2,
+          "port_zero_probabilities": [
+            0.21967815431797993,
+            0.30091686409790963
+          ],
+          "port_zero_clicks": [
+            28544,
+            39224
+          ]
+        },
+        {
+          "version": 3,
+          "pulses_after_terminal_booking": 3,
+          "port_zero_probabilities": [
+            0.11751019671676202,
+            0.302375821830927
+          ],
+          "port_zero_clicks": [
+            15334,
+            39916
+          ]
+        },
+        {
+          "version": 11,
+          "pulses_after_terminal_booking": 11,
+          "port_zero_probabilities": [
+            0.18779378989047663,
+            0.3094496418339418
+          ],
+          "port_zero_clicks": [
+            24454,
+            40620
+          ]
+        },
+        {
+          "version": 12,
+          "pulses_after_terminal_booking": 12,
+          "port_zero_probabilities": [
+            0.08796568724129002,
+            0.28766042340981224
+          ],
+          "port_zero_clicks": [
+            11655,
+            37463
+          ]
+        }
+      ],
+      "one_pulse_per_new_remote_origin": [
+        {
+          "version": 0,
+          "pulses_after_terminal_booking": 0,
+          "port_zero_probabilities": [
+            0.306428427915457,
+            0.13061138375320863
+          ],
+          "port_zero_clicks": [
+            40255,
+            17077
+          ]
+        },
+        {
+          "version": 1,
+          "pulses_after_terminal_booking": 3,
+          "port_zero_probabilities": [
+            0.11751019671676202,
+            0.302375821830927
+          ],
+          "port_zero_clicks": [
+            15482,
+            39576
+          ]
+        },
+        {
+          "version": 2,
+          "pulses_after_terminal_booking": 8,
+          "port_zero_probabilities": [
+            0.27258217156526326,
+            0.06860934080363654
+          ],
+          "port_zero_clicks": [
+            35692,
+            8860
+          ]
+        },
+        {
+          "version": 3,
+          "pulses_after_terminal_booking": 13,
+          "port_zero_probabilities": [
+            0.027577806459523346,
+            0.20523637368669997
+          ],
+          "port_zero_clicks": [
+            3641,
+            26966
+          ]
+        },
+        {
+          "version": 11,
+          "pulses_after_terminal_booking": 79,
+          "port_zero_probabilities": [
+            0.3016026153165951,
+            0.2179075009228703
+          ],
+          "port_zero_clicks": [
+            39515,
+            28493
+          ]
+        },
+        {
+          "version": 12,
+          "pulses_after_terminal_booking": 79,
+          "port_zero_probabilities": [
+            0.3016026153165951,
+            0.2179075009228703
+          ],
+          "port_zero_clicks": [
+            39458,
+            28724
+          ]
+        }
+      ]
+    },
+    "simultaneous_99pct_click_probability_halfwidth": 0.005820783166072085,
+    "max_observed_minus_predicted_abs": 0.002159090278448017,
+    "minimum_pairwise_Linf_empirical_click_probability_difference_at_first_commit": 0.10260772705078125,
+    "three_controls_separated_by_disjoint_simultaneous_intervals": true,
+    "one_pulse_in_native_time": 0.5235987755982988,
+    "one_pulse_in_hand_revolutions": 0.11516383427084209
+  }
+}

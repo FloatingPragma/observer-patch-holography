@@ -3,23 +3,211 @@
 import json
 from collections import Counter
 from html import escape
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from textwrap import wrap
+from urllib.parse import quote, urlsplit
 
-from .checklists import SHOWY_ORDER, SHOWY_OUTCOMES, SMART_FOLLOWUPS, SMART_OUTCOMES
+from .checklists import SHOWY_ORDER, SHOWY_OUTCOMES, SMART_CLOSURE, SMART_FOLLOWUPS, SMART_OUTCOMES
 from .roadmaps import BRANCHES, SHOWY_DEMONSTRATED, SHOWY_RECORDED, SHOWY_STAGES, SMART_COMPLETED, SMART_JOINS, Task
-from .submission_route import SUBMISSION_ROUTE
+from .structural import STRUCTURAL_GATES, STRUCTURAL_HOLD, STRUCTURAL_SUMMARY
+from .structural_checklist import STRUCTURAL_CHECKS
+from .structural_program import PROGRAM_RULES, PROGRAM_SUMMARY, VARIANTS, WORK_PACKAGES
+from .submission_route import OTHER_PREPARATIONS, SUBMISSION_ROUTE
 
 
 ROUTES = {
-    "smart": ("Smart", "Close the OpenWave rows"),
-    "showy": ("Showy", "Measure the particle spectrum"),
+    "structural": ("Structural", "Structural research route"),
+    "smart": ("Smart", "OpenWave research archive"),
+    "showy": ("Showy", "Particle-spectrum research archive"),
 }
-STATIC_PAGES = {"smart": "index.html", "showy": "showy.html"}
+STATIC_PAGES = {"structural": "structural.html", "smart": "index.html", "showy": "showy.html"}
+SITE_NAME = "Observer Patch Holography"
+SITE_SUBTITLE = "Repair Law Experiments and Simulations"
+OBSERVER_METHOD = (
+    "IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, "
+    "COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS."
+)
 PLAN_BEGIN = "<!-- atlas:plan start -->"
 PLAN_END = "<!-- atlas:plan end -->"
+GITHUB_SOURCE = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/"
 
 STATUSES = ("demonstrated", "partial", "open")
+GATE_STATUSES = {
+    "unresolved": ("open", "Unresolved"),
+    "blocked": ("partial", "Blocked"),
+    "passed": ("demonstrated", "Passed review"),
+}
+PREMISE_STATUSES = {
+    "verified": ("demonstrated", "Established in scope"),
+    "open": ("open", "Open"),
+    "obstruction": ("partial", "Obstruction"),
+}
+
+
+def route_url(route, static):
+    return STATIC_PAGES[route] if static else f"/planning/{route}"
+
+
+def masthead(route, *, static):
+    pages = [(key, route_url(key, static), name) for key, (name, _) in ROUTES.items()]
+    if static:
+        pages.extend((
+            ("sphere", "sphere.html", "Sphere capacity"),
+            ("data", "lss202-data.html", "Simulation data"),
+            ("files", "lss202-files.html", "Archive files"),
+        ))
+    nav = []
+    for key, href, name in pages:
+        current = ' aria-current="page"' if key == route else ""
+        nav.append(f'<a href="{href}"{current}>{name}</a>')
+    return f'''<header class="atlas-masthead">
+  <div class="atlas-brand">
+    <a href="{route_url('structural', static)}">
+      <svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges">
+        <path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/>
+      </svg>
+      {SITE_NAME}
+    </a>
+    <p>{SITE_SUBTITLE}</p>
+  </div>
+  <nav aria-label="Atlas pages">{"".join(nav)}</nav>
+</header>'''
+
+
+def research_hold(*, static, on_structural=False):
+    href = "#gates" if on_structural else route_url("structural", static)
+    return (
+        '<section id="next-experiments" class="plan-hold" aria-labelledby="hold-title">'
+        '<h2 id="hold-title">Smart and Showy are on hold</h2>'
+        f'<p>{escape(STRUCTURAL_HOLD)} <a href="{href}">Review the Structural gates</a>.</p></section>'
+    )
+
+
+def structural_evidence_url(path, *, evidence_base=GITHUB_SOURCE):
+    url = urlsplit(path)
+    if url.scheme or url.netloc:
+        return path if (url.scheme == "https" and url.netloc == "arxiv.org"
+                        and url.path.startswith(("/abs/", "/pdf/"))) else ""
+    file, _, fragment = path.partition("#")
+    parts = PurePosixPath(file)
+    if not file or parts.is_absolute() or ".." in parts.parts or ":" in file or "\\" in file:
+        return ""
+    return evidence_base + quote(file) + ("#" + quote(fragment) if fragment else "")
+
+
+def structural_sources(sources, *, evidence_base=GITHUB_SOURCE):
+    links = " · ".join(
+        f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
+        for label, path in sources
+        if (url := structural_evidence_url(path, evidence_base=evidence_base))
+    )
+    return f'<p class="structural-evidence">{links}</p>' if links else ""
+
+
+def programme_plan(*, evidence_base=GITHUB_SOURCE):
+    deliveries = tuple(dict.fromkeys(delivery for _, delivery, _, _ in VARIANTS))
+    quadrupoles = tuple(dict.fromkeys(quadrupole for _, _, quadrupole, _ in VARIANTS))
+    matrix = {(delivery, quadrupole): (key, status) for key, delivery, quadrupole, status in VARIANTS}
+    columns = "".join(f'<th scope="col">{escape(mode)}</th>' for mode in quadrupoles)
+    variant_rows = []
+    for delivery in deliveries:
+        cells = []
+        for quadrupole in quadrupoles:
+            key, status = matrix[delivery, quadrupole]
+            cells.append(f'<td><strong>{escape(key)}</strong><p>{escape(status)}</p></td>')
+        variant_rows.append(f'<tr><th scope="row">{escape(delivery)}</th>{"".join(cells)}</tr>')
+    rules = "".join(f'<li>{escape(rule)}</li>' for rule in PROGRAM_RULES)
+    parts = [f'''<section id="programme" class="structural-programme" aria-labelledby="programme-title">
+<h2 id="programme-title">Work programme</h2><p>{escape(PROGRAM_SUMMARY)}</p>
+<div class="programme-variants" tabindex="0" role="region" aria-labelledby="variants-title">
+<table><caption id="variants-title">Candidate variants</caption>
+<thead><tr><th scope="col">Delivery</th>{columns}</tr></thead>
+<tbody>{"".join(variant_rows)}</tbody></table></div>
+<ul class="programme-rules">{rules}</ul><ol class="programme-packages">''']
+    gate_titles = {gate.key: gate.title for gate in STRUCTURAL_GATES}
+    package_titles = {package.key: package.title for package in WORK_PACKAGES}
+    for package in WORK_PACKAGES:
+        after = ", ".join(f'<a href="#package-{escape(key, quote=True)}">{escape(package_titles[key])}</a>'
+                          for key in package.after)
+        gates = ", ".join(f'<a href="#{escape(key, quote=True)}">{escape(gate_titles[key])}</a>'
+                          for key in package.gates)
+        dependencies = f'<p class="plan-note">After {after}</p>' if after else ""
+        fields = (
+            ("Smallest test", package.size),
+            ("Method", package.method),
+            ("Pass condition", package.pass_criterion),
+            ("Stop condition", package.stop_criterion),
+            ("Deliverable", package.deliverable),
+        )
+        details = "".join(f'<div><dt>{name}</dt><dd>{escape(value)}</dd></div>' for name, value in fields)
+        expanded = " open" if not package.after else ""
+        parts.append(f'''<li id="package-{escape(package.key, quote=True)}"><details{expanded}>
+<summary>{escape(package.title)}</summary>
+{dependencies}<p class="plan-note">Structural gates · {gates}</p>
+<dl>{details}</dl>{structural_sources(package.sources, evidence_base=evidence_base)}</details></li>''')
+    parts.append("</ol></section>")
+    return "".join(parts)
+
+
+def premise_checks(gate_key, *, evidence_base):
+    checks = []
+    for item in STRUCTURAL_CHECKS.get(gate_key, ()):
+        key = escape(item.key, quote=True)
+        status = item.status if item.status in PREMISE_STATUSES else "open"
+        sources = structural_sources(item.sources, evidence_base=evidence_base)
+        if status == "verified" and not sources:
+            status = "open"
+        checked = " checked" if status == "verified" else ""
+        explanation = {"verified": "Law and readout", "open": "Still needed", "obstruction": "What fails"}[status]
+        checks.append(f'''<li id="premise-{key}" class="structural-check">
+<input type="checkbox" id="premise-check-{key}" aria-describedby="premise-scope-{key} premise-reason-{key}" disabled{checked}>
+<div><label for="premise-check-{key}">{escape(item.title)}</label> {badges([PREMISE_STATUSES[status]])}
+<p id="premise-scope-{key}" class="premise-scope">{escape(item.scope)}</p>
+<p id="premise-reason-{key}" class="premise-reason"><strong>{explanation}</strong> {escape(item.reason)}</p>
+{sources}</div></li>''')
+    return f'<ul class="structural-checks">{"".join(checks)}</ul>' if checks else ""
+
+
+def structural_plan(*, evidence_base=GITHUB_SOURCE):
+    gates = {gate.key: gate for gate in STRUCTURAL_GATES}
+    statuses = {}
+    links = "".join(f'<li><a href="#{escape(gate.key, quote=True)}">{escape(gate.title)}</a></li>'
+                    for gate in STRUCTURAL_GATES)
+    parts = ['<section id="gates" aria-labelledby="gates-title"><h2 id="gates-title">Premise checklist</h2>',
+             '<p class="premise-guide">Checkmarks record established results on the named construction and scope. '
+             'The heading of each group gives its wider gate status.</p>',
+             f'<nav class="structural-index" aria-label="Structural gates"><ol>{links}</ol></nav>',
+             '<ol class="structural-gates">']
+    for gate in STRUCTURAL_GATES:
+        status = gate.status
+        # Review considers all lanes and can release only its named scope.
+        ready = (all(key in statuses for key in gate.after) if gate.key == "review"
+                 else all(statuses.get(key) == "passed" for key in gate.after))
+        if status not in GATE_STATUSES or (status == "passed" and not ready):
+            status = "unresolved"
+        statuses[gate.key] = status
+        dependencies = ", ".join(
+            f'<a href="#{escape(key, quote=True)}">{escape(gates[key].title)}</a>'
+            if key in statuses and key != gate.key else f'{escape(key)} (unresolved)'
+            for key in gate.after
+        )
+        fields = (
+            ("Scope", gate.scope),
+            ("Observer records", gate.records),
+            ("Finite implication", gate.implication),
+            ("Pass condition", gate.pass_criterion),
+            ("Stop condition", gate.stop_criterion),
+        )
+        details = "".join(f'<div><dt>{name}</dt><dd>{escape(value)}</dd></div>' for name, value in fields)
+        dependency_label = "Reviews" if gate.key == "review" else "Requires"
+        after = f'<p class="plan-note">{dependency_label} {dependencies}</p>' if dependencies else ""
+        parts.append(f'''<li id="{escape(gate.key, quote=True)}">
+<h3>{escape(gate.title)} {badges([GATE_STATUSES[status]])}</h3>
+{premise_checks(gate.key, evidence_base=evidence_base)}
+<details class="structural-criteria"><summary>Gate criteria and dependencies</summary>
+{after}<dl>{details}</dl>{structural_sources(gate.sources, evidence_base=evidence_base)}</details></li>''')
+    parts.append("</ol></section>")
+    return "".join(parts)
 
 
 def read_assessments(openwave: Path):
@@ -44,14 +232,14 @@ def task_status(task, grades):
     return grades[f"OW-{task.row:02}"]["status"] if task.row is not None else task.status
 
 
-def roadmap(route, grades):
+def roadmap(route):
     if route == "showy":
-        return SHOWY_STAGES, {}
+        return SHOWY_STAGES
 
     priorities = json.loads(Path(__file__).with_name("priorities.json").read_text())
     first = [
         Task(item.get("key", f'priority-{item["row"]}'), item["graph_title"], "/" + item["evidence"],
-             heading=item["task"], row=item["row"], effort=item["effort"],
+             heading=item["task"], row=item["row"],
              outcome=item["decision"], observed=item.get("observed", ""),
              observed_source=item.get("observed_source", ""))
         for item in priorities
@@ -60,24 +248,11 @@ def roadmap(route, grades):
         Task(f"branch-{index}", branch.title, f"#branch-{index}", branch.after)
         for index, branch in enumerate(BRANCHES)
     )
-    reach = {
-        task.key: {number for number in branch.rows if grades[f"OW-{number:02}"]["status"] != "demonstrated"}
-        for task, branch in zip(milestones, BRANCHES)
-    }
-    for task in (*milestones, *SMART_JOINS):
-        for prerequisite in task.after:
-            reach.setdefault(prerequisite, set()).update(reach[task.key])
-
-    first.sort(key=lambda task: -len(reach[task.key]) / task.effort)
-    first_rank = {task.key: index for index, task in enumerate(first)}
-    joins = sorted(SMART_JOINS, key=lambda task: first_rank[task.after[0]])
-    join_rank = {task.key: index for index, task in enumerate(joins)}
-    milestones = sorted(milestones, key=lambda task: join_rank[task.after[0]])
-    return (first, joins, milestones), reach
+    return first, SMART_JOINS, milestones
 
 
 def diagram(route, grades, *, inline=False):
-    stages, reach = roadmap(route, grades)
+    stages = roadmap(route)
     label, title = ROUTES[route]
     lane_height = 102
     lanes = max(map(len, stages))
@@ -98,16 +273,12 @@ def diagram(route, grades, *, inline=False):
     }
     branches = {f"branch-{index}": branch for index, branch in enumerate(BRANCHES)}
     featured = {goal.key}
-    maximum = max((len(rows) for rows in reach.values()), default=1) or 1
 
     for col, stage in enumerate(stages, 1):
         for row, task in enumerate(stage):
             if route == "smart":
-                count = len(reach[task.key])
-                scale = count / maximum
-                caption = f'{count} outstanding {"row" if count == 1 else "rows"}'
-                if col == 1:
-                    caption = f"{row + 1} · {caption}"
+                scale = 0.6
+                caption = ""
             else:
                 lead = task.key in {"photon-absorption", "electron-release", "photon-dispersion",
                                     "charged-species", "native-four-momentum", "lepton-shells", "lepton-masses"}
@@ -149,34 +320,37 @@ def diagram(route, grades, *, inline=False):
     parents = {parent for parent, _ in edges}
     edges.extend((task.key, goal.key) for stage in stages for task in stage if task.key not in parents)
 
-    parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" class="plan-graph" width="{graph_width}" height="{height}" viewBox="0 0 {graph_width} {height}" role="group" aria-labelledby="dag-title dag-desc">
+    edge_color, lead_color = "#639397", "#4af1f2"
+    parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" class="plan-graph" data-held="true" width="{graph_width}" height="{height}" viewBox="0 0 {graph_width} {height}" role="group" aria-labelledby="dag-title dag-desc">
 <title id="dag-title">{label} dependency graph</title>
-<desc id="dag-desc">{title}. Arrows connect measured premises to the experiments that use them.</desc>
+<desc id="dag-desc">{title}. Pending work is on hold. Arrows connect measured premises to the experiments that use them.</desc>
 <defs>
-  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#668c81"/></marker>
-  <marker id="lead" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#00796b"/></marker>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="{edge_color}"/></marker>
+  <marker id="lead" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0 0 10 5 0 10Z" fill="{lead_color}"/></marker>
 </defs>
 <style>
-  .plan-graph .node rect {{ fill: #fff; stroke: #8caaa1; stroke-width: 1.2; }}
-  .plan-graph .featured rect {{ fill: #e8f4ee; stroke: #006d60; stroke-width: 1.6; }}
-  .plan-graph .goal rect {{ fill: #064f49; stroke: #064f49; }}
-  .plan-graph text {{ fill: #163b35; }}
-  .plan-graph .goal text {{ fill: #fff; }}
+  .plan-graph .node rect {{ fill: #0c191e; stroke: #56787b; stroke-width: 1.2; }}
+  .plan-graph .featured rect {{ fill: #10272b; stroke: #2d9eab; stroke-width: 1.6; }}
+  .plan-graph .goal rect {{ fill: #153338; stroke: #4af1f2; }}
+  .plan-graph text {{ fill: #c9fbfb; }}
+  .plan-graph .goal text {{ fill: #e9ffff; }}
   .plan-graph .label {{ font-size: 14px; font-weight: 650; }}
-  .plan-graph .caption {{ font-size: 12px; opacity: .87; }}
+  .plan-graph .caption {{ fill: #a6c4c7; font-size: 12px; }}
   .plan-graph .status {{ font-size: 11px; font-weight: 650; }}
-  .plan-graph .status-demonstrated {{ fill: #00604d; }}
-  .plan-graph .status-partial {{ fill: #80521b; }}
-  .plan-graph .status-open {{ fill: #4b626b; }}
-  .plan-graph .goal .status tspan {{ fill: #dcf0e9; }}
-  .plan-graph .heading {{ font-size: 12px; font-weight: 650; letter-spacing: 1px; }}
-  .plan-graph .node:hover rect, .plan-graph .node:focus rect {{ stroke: #147688; stroke-width: 3; }}
+  .plan-graph .status-demonstrated {{ fill: #4af1f2; }}
+  .plan-graph .status-partial {{ fill: #ffbf65; }}
+  .plan-graph .status-open {{ fill: #a6c4c7; }}
+  .plan-graph .goal .status tspan {{ fill: #c9fbfb; }}
+  .plan-graph .heading {{ fill: #a6c4c7; font-size: 12px; font-weight: 650; letter-spacing: 1px; }}
+  .plan-graph .hold-label {{ fill: #ffbf65; font-size: 14px; font-weight: 650; }}
+  .plan-graph .node:hover rect, .plan-graph .node:focus rect {{ stroke: #e9ffff; stroke-width: 3; }}
 </style>
-<rect width="{graph_width}" height="{height}" rx="12" fill="#f1f7f5"/>
-<g font-family="system-ui, sans-serif" text-anchor="middle">''']
-    headings = ("Starting point", "Next comparisons", "Join the records", "Milestones", "Finish")
+<rect width="{graph_width}" height="{height}" rx="12" fill="#071115"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle">
+<text x="{graph_width / 2}" y="17" class="hold-label">Pending work is on hold</text>''']
+    headings = ("Starting point", "Proposed tests", "Join the records", "Research areas", "Target")
     if route == "showy":
-        headings = ("Starting point", "First experiments", "Next premises", "Shells and spectra", "Lepton masses", "Finish")
+        headings = ("Starting point", "Proposed tests", "Proposed premises", "Shells and spectra", "Lepton masses", "Target")
     for x, heading in zip(centers, headings, strict=True):
         parts.append(f'<text x="{x}" y="36" class="heading">{heading.upper()}</text>')
 
@@ -186,7 +360,7 @@ def diagram(route, grades, *, inline=False):
         begin, end = x1 + w1 / 2, x2 - w2 / 2 - 4
         bend = (begin + end) / 2
         lead = route == "showy" and child in featured and (parent in featured or parent == start.key)
-        color, arrow, width = ("#00796b", "lead", 2.6) if lead else ("#668c81", "arrow", 1.45)
+        color, arrow, width = (lead_color, "lead", 2.6) if lead else (edge_color, "arrow", 1.45)
         parts.append(f'<path d="M{begin} {y1} C{bend} {y1} {bend} {y2} {end} {y2}" fill="none" stroke="{color}" stroke-width="{width}" marker-end="url(#{arrow})"/>')
 
     for task in (start, *(task for stage in stages for task in stage), goal):
@@ -212,53 +386,70 @@ def diagram(route, grades, *, inline=False):
     return "".join(parts) + "</g></svg>"
 
 
-def next_experiments(route):
-    if route == "showy":
-        text = ('The ranged optical line has a longitudinal component. The metered X switch, the shared marked tag and the controlled scalar return establish separate finite premises. '
-                'The next tests seek <a href="#photon-dispersion">a different transverse receiver mode</a>, '
-                '<a href="#native-four-momentum">independent momentum and a ruler-independent work increment</a>, '
-                '<a href="#neutral-tags">a selective current that carries the tag beyond the separate turn</a> and '
-                '<a href="#boson-tags">native field correction with matched separate work records</a>. '
-                '<a href="#archive-cold-optical-carrier-phase">Read the four latest experiments</a>.')
-    else:
-        text = ('Qualify <a href="#priority-2-nondemolition-probe-coupling">a nondemolition lender probe</a>, '
-                'reconstruct <a href="#priority-22-closed-marked-phase-loop">the marked return phases</a>, '
-                'join <a href="#priority-20-native-reciprocal-current-loop">a native reciprocal current loop</a>, '
-                'and read <a href="#priority-26-nonrotor-native-reservoir">an independent native reservoir</a>. '
-                'The ranking follows the number of outstanding rows each comparison can support per estimated setup effort.')
-    return f'<section id="next-experiments"><h2>Next experiments</h2><p>{text}</p></section>'
-
-
 def submission_readiness(grades, *, static=False):
-    entries = "".join(
-        f'<li><strong>OW-{step.row:02} · {escape(step.title)}.</strong> {escape(step.established)} '
-        f'{escape(step.next_step)} <a href="{escape(evidence_url(step.source, grades, static), quote=True)}">Evidence and filing assessment</a></li>'
-        for step in SUBMISSION_ROUTE
+    def entry(step):
+        href = evidence_url(step.source, grades, static)
+        return (
+            f'<strong>OW-{step.row:02} · {escape(step.title)}.</strong> {escape(step.established)} '
+            f'<a href="{escape(href, quote=True)}">Evidence and filing assessment</a>'
+        )
+
+    active_entries = "".join(f'<li id="publication-ow-{step.row:02}">{entry(step)}</li>' for step in SUBMISSION_ROUTE)
+    other_entries = "".join(f"<li>{entry(step)}</li>" for step in OTHER_PREPARATIONS)
+    return (
+        '<section id="submission-readiness"><h2>Archived row preparations</h2>'
+        f'<ol>{active_entries}</ol>'
+        f'<details><summary>Other row preparations</summary><ul>{other_entries}</ul></details></section>'
     )
-    return f'<section id="submission-readiness"><h2>Submission readiness</h2><ul>{entries}</ul></section>'
 
 
-def page(route, grades, titles, *, static=False):
-    stages, reach = roadmap(route, grades)
+def page(route, grades, titles, *, static=False, evidence_base=GITHUB_SOURCE):
     label, title = ROUTES[route]
+    browser_title = f"{SITE_NAME} · {SITE_SUBTITLE}" if static and route == "smart" else f"{label} · {SITE_NAME}"
+    theme_url = "atlas-theme.css" if static else "/atlas-theme.css"
     if static:
         dist = Path(__file__).with_name("dist")
         stylesheet = f'<style>{(dist / "planning.css").read_text(encoding="utf-8")}</style>'
-        script = f'<script>{(dist / "planning.js").read_text(encoding="utf-8")}</script>'
+        script = f'<script id="atlas-planning-script">{(dist / "planning.js").read_text(encoding="utf-8")}</script>'
     else:
         stylesheet = '<link rel="stylesheet" href="/planning.css">'
         script = '<script src="/planning.js"></script>'
-    nav = []
-    for key, (name, _) in ROUTES.items():
-        href = STATIC_PAGES[key] if static else f"/planning/{key}"
-        current = ' aria-current="page"' if key == route else ""
-        nav.append(f'<a href="{href}"{current}>{name}</a>')
     atlas_link = "" if static else '<a href="/#particles/map">Atlas</a>'
 
+    if route == "structural":
+        summary = ""
+        links = '<a href="#gates">Premise checklist</a><a href="#programme">Work programme</a>'
+        content = (f'<p class="atlas-method">{escape(OBSERVER_METHOD, quote=False)}</p>\n'
+                   + research_hold(static=static, on_structural=True)
+                   + f'<p class="structural-intro">{escape(STRUCTURAL_SUMMARY)}</p>'
+                   + structural_plan(evidence_base=evidence_base)
+                   + programme_plan(evidence_base=evidence_base))
+    else:
+        summary, links, content = archive_plan(route, grades, titles, static=static)
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{browser_title}</title>
+<link rel="stylesheet" href="{theme_url}">
+{stylesheet}</head>
+<body class="atlas-page"><main>
+{masthead(route, static=static)}
+<div class="atlas-page-heading">
+  <h1 id="goal">{title}</h1>
+  <nav aria-label="Page">{links}{atlas_link}</nav>
+</div>
+{summary}
+{PLAN_BEGIN}
+{content}
+{PLAN_END}
+</main>{script}</body></html>'''
+
+
+def archive_plan(route, grades, titles, *, static):
+    stages = roadmap(route)
     if route == "smart":
         counts = Counter(row["status"] for row in grades.values())
         summary = f'<p id="source" class="plan-summary">Local grades {badges(count_parts(counts))}</p>'
-        issues_link = '<a href="#submission-readiness">Submission readiness</a><a href="#completed">Completed</a><a href="#issues">Issues</a>'
+        issues_link = '<a href="#submission-readiness">Archived preparations</a><a href="#completed">Completed</a><a href="#issues">Issues</a>'
         issues = issue_register(stages[-1], grades, titles, static=static)
     else:
         results = " · ".join(
@@ -269,59 +460,25 @@ def page(route, grades, titles, *, static=False):
         issues_link = '<a href="#completed">Completed</a>'
         issues = ""
 
-    graph = diagram(route, grades, inline=True)
+    graph = f'<div class="plan-scroll" tabindex="0" aria-label="Scrollable dependency graph">{diagram(route, grades, inline=True)}</div>'
+    graph = f'<details><summary>Archived experiment dependencies</summary>{graph}</details>'
     tasks = {task.key: task for stage in stages for task in stage}
-    checks = checklist(route, *stages[:2], tasks, grades, reach, static=static)
-    return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{label} · Mamenas–Visser experiments</title>
-{stylesheet}</head>
-<body><main>
-<header>
-  <strong>Mamenas–Visser</strong>
-  <nav aria-label="Routes">{"".join(nav)}</nav>
-</header>
-<div class="plan-title">
-  <h1 id="goal">{title}</h1>
-  <nav aria-label="Page"><a href="#next-experiments">Next experiments</a>{issues_link}<a href="#checklist">Checklist</a>{atlas_link}</nav>
-</div>
-{summary}
-{PLAN_BEGIN}
-{next_experiments(route)}
-{submission_readiness(grades, static=static) if route == "smart" else ""}
-<div class="plan-scroll" tabindex="0" aria-label="Scrollable dependency graph">{graph}</div>
-{checks}
-{issues}
-{PLAN_END}
-</main>{script}</body></html>'''
+    checks = checklist(route, *stages[:2], tasks, grades, static=static)
+    links = f'<a href="#next-experiments">Research hold</a>{issues_link}<a href="#checklist">Archived checklist</a>'
+    publication = submission_readiness(grades, static=static) if route == "smart" else ""
+    return summary, links, "\n".join((research_hold(static=static), publication, graph, checks, issues))
 
 
 def badges(parts):
     return " ".join(f'<span class="plan-grade plan-grade-{status}">{escape(label)}</span>' for status, label in parts)
 
 
-def rank_followups(first, joins, grades, reach):
-    pending = [*joins, *SMART_FOLLOWUPS]
-    ready = {task.key for task in first}
-    scores = {task.key: len(reach[task.key]) / task.effort for task in joins}
-    scores.update({
-        task.key: sum(grades[f"OW-{row:02}"]["status"] != "demonstrated" for row in task.rows) / task.effort
-        for task in SMART_FOLLOWUPS
-    })
-    ordered = []
-    while pending:
-        task = max((task for task in pending if ready.issuperset(task.after)), key=lambda task: scores[task.key])
-        pending.remove(task)
-        ready.add(task.key)
-        ordered.append(task)
-    return ordered
-
-
 def evidence_url(href, grades, static):
     if not static or not href.startswith("/"):
         return href
-    if href.startswith("/planning/showy#"):
-        return STATIC_PAGES["showy"] + "#" + href.split("#", 1)[1]
+    if href.startswith("/planning/"):
+        route, marker, fragment = href.removeprefix("/planning/").partition("#")
+        return route_url(route, static) + marker + fragment if route in STATIC_PAGES else ""
     if not href.startswith("/sources/"):
         return ""
     key = href.removeprefix("/sources/")
@@ -334,42 +491,44 @@ def evidence_url(href, grades, static):
         if key not in SOURCES:
             return ""
         path = SOURCES[key][1].relative_to(RER).as_posix()
-    return "https://github.com/FloatingPragma/observer-patch-holography/blob/main/" + path
+    return GITHUB_SOURCE + path
 
 
-def checklist(route, first, joins, tasks, grades, reach, *, static):
+def checklist(route, first, joins, tasks, grades, *, static):
     if route == "smart":
+        deciding = tuple(task for task in SMART_CLOSURE if not task.completed)
+        recorded = tuple(task for task in SMART_CLOSURE if task.completed)
         groups = (
-            ("Next comparisons · parallel", first),
-            ("Then · take the next unblocked experiment", rank_followups(first, joins, grades, reach)),
-            ("Completed comparisons", SMART_COMPLETED),
+            ("priorities", "Held deciding tests", deciding),
+            ("supporting-experiments", "Held supporting experiments", first),
+            ("", "Held supporting follow-ups", (*joins, *SMART_FOLLOWUPS)),
+            ("completed", "Completed comparisons", (*recorded, *SMART_COMPLETED)),
         )
         outcomes = SMART_OUTCOMES
-        guidance = "Ranked by outstanding rows per estimated setup effort. Completed comparisons have a strikethrough. Row grades track the full criteria."
+        guidance = "Checked items mark recorded comparisons. Each row grade tracks the full criterion on the stated construction."
     else:
         ordered = [tasks[key] for key in SHOWY_ORDER]
         groups = (
-            ("Start here · photon and electron", ordered[:2]),
-            ("After a source-linked arrival", ordered[2:7]),
-            ("Other families · independent comparisons", ordered[7:10]),
-            ("Complete the spectrum", ordered[10:]),
-            ("Completed Showy experiments", SHOWY_RECORDED),
+            ("priorities", "Held photon and electron tests", ordered[:2]),
+            ("", "Held tests after source-linked arrival", ordered[2:7]),
+            ("", "Held comparisons for other families", ordered[7:10]),
+            ("", "Held spectrum tests", ordered[10:]),
+            ("completed", "Completed Showy experiments", SHOWY_RECORDED),
         )
         outcomes = SHOWY_OUTCOMES
-        guidance = "Completed runs have a strikethrough. Keep all three target lepton masses out of fitting."
+        guidance = "Checked items mark recorded experiments. The proposed mass tests hold all three target masses out of fitting."
 
-    ordered_items = [item for _, group in groups for item in group]
+    ordered_items = [item for _, _, group in groups for item in group]
     numbers = {item.key: number for number, item in enumerate(ordered_items, 1)}
-    parts = [f'''<section id="checklist" aria-labelledby="checklist-title" data-route="{route}">
-<div class="plan-section-heading"><h2 id="checklist-title">Experiment checklist</h2><output aria-live="polite" hidden></output></div>
-<p class="plan-note">{guidance} Checks save in this browser.</p>''']
-    for index, (heading, items) in enumerate(groups):
-        anchor = ' id="priorities"' if index == 0 else ""
-        if route == "smart" and items is SMART_COMPLETED:
-            anchor = ' id="completed"'
-        if route == "showy" and items is SHOWY_RECORDED:
-            anchor = ' id="completed"'
-        parts.append(f'<h3{anchor}>{escape(heading)}</h3><ol class="plan-checklist" start="{numbers[items[0].key]}">')
+    parts = [f'''<section id="checklist" aria-labelledby="checklist-title" data-route="{route}" data-held="true">
+<div class="plan-section-heading"><h2 id="checklist-title">Archived experiment checklist</h2><output aria-live="polite" hidden></output></div>
+<p class="plan-note">{guidance} Pending items are on hold.</p>''']
+    for key, heading, items in groups:
+        anchor = f' id="{key}"' if key else ""
+        parts.append(f'<h3{anchor}>{escape(heading)}</h3>')
+        if not items:
+            continue
+        parts.append(f'<ol class="plan-checklist" start="{numbers[items[0].key]}">')
         for item in items:
             scope = ""
             refs = []
@@ -401,7 +560,7 @@ def checklist(route, first, joins, tasks, grades, reach, *, static):
             if href:
                 refs.append(f'<a href="{escape(href, quote=True)}">Evidence</a>')
             references = f'<p class="plan-note">{" · ".join(refs)}</p>' if refs else ""
-            attributes = " checked disabled" if completed else ""
+            attributes = " checked disabled" if completed else " disabled"
             label = f"<s>{escape(title)}</s>" if completed else escape(title)
             parts.append(f'''<li id="{item.key}">
 <div class="plan-check-item">

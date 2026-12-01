@@ -19,9 +19,37 @@ An experiment closes a premise when its records establish the effect assumed by 
 
 ## Maintain the observer atlas research order
 
-When completing a row experiment, changing an assessment or discovering an already resolved premise, review the [atlas routes](observer_atlas/roadmaps.py) and [first experiments](observer_atlas/priorities.json) in the same change. Name the next observable comparison and link its evidence. The Smart route ranks ready comparisons by the distinct Partial and Open rows they support per estimated setup effort. Effort 1 extends a working bench, 2 adds a calibrated comparison, and 3 requires a preparation, geometry or instrument change. The priority file breaks ties between first experiments. When replacing a task, update any prerequisite links that use it. Preserve published branch anchors.
+**Structural is the active route. Smart and Showy are on HOLD.** The
+[structural gates](observer_atlas/structural.py) specify the construction,
+observer records, finite implication, pass condition and stopping point. Work
+on exact proofs, discriminating small tests and evidence audits. Do not launch
+deferred Smart or Showy experiments, larger slice searches or result
+submissions until the applicable structural premises have been discharged and
+the release scope has been explicitly reviewed. Saved checkmarks and row grades
+do not authorize release. Preserve established results on their measured
+domain and credit complete finite implications without requiring a direct
+measurement of their consequences.
 
-The Showy route reaches the three charged-lepton mass readings first, with their identities established independently and all three target masses held out. Start the other particle families where their own preparations and instruments allow. Keep any physical unit and each transfer between instruments explicit.
+Use the [bounded work packages](observer_atlas/structural_program.py) to develop
+solutions. Begin with complete local delivery/current contracts and the
+existing counterexamples. Compare product and retained delivery with zero and
+paper quadrupole separately. Neither a transported mark nor a twelve-direction
+matrix span closes the repair, faithful-response or matter premises. A proposed
+comparison does not adopt a law or authorize a pin move. Preserve source
+formation, preparation and apparatus ancestry in every package.
+
+When a structural test excludes a mechanism, stop that mechanism within its
+proved domain. If the observer records cannot distinguish the proposed
+alternatives, stop the inference and specify the missing instrument or proof.
+Further samples need a stated unresolved comparison that can decide the
+premise. A changed law or instrument has a separate construction and source
+commitment; retain the registered law's counterexamples. A narrower structural
+test needs only its own declared prerequisites, not the complete particle
+inventory.
+
+When completing a row experiment, changing an assessment or discovering a resolved premise, review the [structural gates](observer_atlas/structural.py), [deferred deciding tests](observer_atlas/checklists.py), [supporting experiments](observer_atlas/priorities.json) and [atlas routes](observer_atlas/roadmaps.py) in the same change. The deferred Smart route contains tests of the smallest remaining premise that can decide a row. Link the evidence and state the required source, shared readings, pass condition and control that can falsify it. If the available readout gives the same records for the remaining alternatives, put the missing instrument or proof in the queue. Record completed comparisons, row grades and submission readiness separately. When replacing a task, update any prerequisite links that use it. Preserve published branch anchors.
+
+The deferred Showy route targets the three charged-lepton mass readings, with their identities established independently and all three target masses held out. Each particle family needs its own qualified preparation and instrument. Keep any physical unit and each transfer between instruments explicit.
 
 The atlas reads local OpenWave row grades from [assessments.json](assessments.json). When a measurement changes the progress of a specific route step, update its linked reading and scope in `observer_atlas/roadmaps.py`. Credit a demonstrated premise on its measured construction and retain the unfinished physical identification where it applies.
 

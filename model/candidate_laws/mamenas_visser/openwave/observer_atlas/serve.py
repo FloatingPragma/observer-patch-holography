@@ -257,6 +257,10 @@ SOURCES = {
     "x_pooled_work": ("Phase-pooled X work against an independent store", OPENWAVE / "row_11/large_slice/lepton_search/x_pooled_work/README.md"),
     "collective_partner_tag": ("Joint three-sector tag on a shared marked turn", OPENWAVE / "row_11/large_slice/lean_lepton_evidence/collective_partner_tag/README.md"),
     "scalar_booked_field_control": ("Timed scalar return with booked local face pulses", OPENWAVE / "row_11/large_slice/boson_search/scalar_booked_field_control/README.md"),
+    "x_whole_spatial_turn": ("Whole spatial turn on the dressed X arrival", OPENWAVE / "row_11/large_slice/lepton_search/x_whole_spatial_turn/README.md"),
+    "collective_transverse_receiver": ("Two collective transverse directions on one receiver clock", OPENWAVE / "row_11/large_slice/boson_search/collective_transverse_receiver/README.md"),
+    "cold_current_attachment": ("Gauge attachment of the cold optical transition", OPENWAVE / "row_11/large_slice/boson_search/cold_current_attachment/README.md"),
+    "native_record_reach": ("Native ordinary source response in complete local records", OPENWAVE / "row_11/large_slice/boson_search/native_record_reach/README.md"),
     "archive_particle_premises": ("Lean particle and force premises on the 10-million-cell archive", OPENWAVE / "row_11/large_slice/LEAN_PARTICLE_PREMISES.md"),
     "archive_mass_calibration": ("Held mass and clock calibrations on archived sphere settings", OPENWAVE / "row_11/large_slice/MASS_CALIBRATION.md"),
     "archive_boson_search": ("W, Z, scalar, photon and colour comparisons on nine archive settings", OPENWAVE / "row_11/large_slice/boson_search/README.md"),
@@ -395,6 +399,7 @@ SOURCES["hypotheses_index"] = ("Family tests and conclusions", FAMILY / "family_
 SOURCES["discriminators_index"] = ("Particle identity and reference tests", FAMILY / "family_discriminators/README.md")
 STATIC = {"": ("index.html", "text/html"), "atlas.css": ("atlas.css", "text/css"),
           "atlas.js": ("atlas.js", "text/javascript"), "guide.js": ("guide.js", "text/javascript"),
+          "atlas-theme.css": ("atlas-theme.css", "text/css"),
           "planning.css": ("planning.css", "text/css"),
           "planning.js": ("planning.js", "text/javascript")}
 
@@ -1032,6 +1037,10 @@ def catalogue():
     assignments = particle_assignments({r["id"] for r in particle_rows})
     mass["symmetries"].append(json.loads((FAMILY / "assignments/angular/symmetry.json").read_bytes()))
     return {
+        "researchRoutes": {
+            route: {"status": "active" if route == "structural" else "hold", "url": planning.route_url(route, False)}
+            for route in planning.ROUTES
+        },
         "assignments": assignments, "particleMap": particle_map(set(assignments)),
         "properties": particle_properties(set(assignments)),
         "hypotheses": particle_hypotheses(particle_rows),
@@ -1071,15 +1080,20 @@ class AtlasHandler(BaseHTTPRequestHandler):
         if path == "catalogue.json":
             content, kind = self.server.catalogue, "application/json"
         elif path in {"planning", "planning.svg"} or path.startswith("planning/"):
-            endpoint = {"planning": "smart", "planning.svg": "smart.svg"}.get(path, path.removeprefix("planning/"))
+            endpoint = {"planning": "structural", "planning/": "structural", "planning.svg": "smart.svg"}.get(
+                path, path.removeprefix("planning/")
+            )
             route = endpoint.removesuffix(".svg")
-            if route not in planning.ROUTES:
+            if route not in planning.ROUTES or endpoint == "structural.svg":
                 self.send_error(404)
                 return
-            grades = planning.read_assessments(OPENWAVE)
-            if endpoint.endswith(".svg"):
+            if route == "structural":
+                content, kind = planning.page(route, {}, {}).encode(), "text/html"
+            elif endpoint.endswith(".svg"):
+                grades = planning.read_assessments(OPENWAVE)
                 content, kind = planning.diagram(route, grades).encode(), "image/svg+xml"
             else:
+                grades = planning.read_assessments(OPENWAVE)
                 content, kind = planning.page(route, grades, planning.read_row_titles(OPENWAVE)).encode(), "text/html"
         elif path in STATIC:
             filename, kind = STATIC[path]

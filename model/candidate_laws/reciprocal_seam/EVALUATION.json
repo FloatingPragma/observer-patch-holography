@@ -3,7 +3,7 @@
  "candidate": "reciprocal_seam",
  "title": "Reciprocal Seam",
  "role": "experimental",
- "summary": "Observers book a reciprocal strict or quiet repair, reserve original stocks, and compare geometry-derived currents and signed chart actions in matched terminal cohorts.",
+ "summary": "Reciprocal Seam v3 retains the coupled native measurements and lets each observer complete a versioned history from mutually enrolled neighbors’ prior readings.",
  "parameters": {
   "port_register": {
    "value": [
@@ -41,6 +41,11 @@
    "value": "24 held-code coordinates or two axes on the formed weak stock and its original partner; independent clock and collar cohorts",
    "provenance": "designed",
    "quantity": "registered internal detector settings"
+  },
+  "versioned_observation": {
+   "value": "start with each owner’s first jointly read home load or isolated seal, append unseen readings from the previous local versions on enrolled gateways, select the lowest native slot for a duplicate, and seal after one empty update",
+   "provenance": "designed",
+   "quantity": "v3 classical observer journal rule"
   }
  },
  "checks": {
@@ -87,8 +92,8 @@
  },
  "premise_counts": {
   "law": {
-   "fulfilled": 0,
-   "partial": 1,
+   "fulfilled": 1,
+   "partial": 0,
    "open": 141,
    "fails": 0
   },
@@ -112,13 +117,15 @@
    "statement": "Declared repair moves close every covered local mismatch, overlapping moves complete to a common local diamond on the protected observation quotient, and every accepted nontrivial transaction strictly lowers one declared well-founded measure. Normal endpoints from sources with equal protected observation then agree exactly when the observation identifies consistent states.",
    "type": "structural_rule",
    "role": "law",
-   "status": "partial",
+   "status": "fulfilled",
    "evidence": [
     "SPEC.md",
-    "coupled/coupled_run.cpp",
-    "FINDINGS.md"
+    "experiments/causal_order/VERSIONED_REPAIR.md",
+    "experiments/causal_order/versioned_peaks_results.json",
+    "v3/engine.py",
+    "v3/runs/manifest.json"
    ],
-   "note": "A sealed generation contains finitely many opportunities. Conflicting supports are ordered by their enrollment ballots. Incomparable services commute and each served or declined request leaves the pending list. The pilot tested legal changes of delivery order. General multi-generation repair and overlapping material forks without these priorities require a different proof."
+   "note": "On a fixed native primary preparation, v3 preserves the enrolled graph and sharp source readings. Every accepted local comparison appends an immutable, port-attributed version or a closure seal. A finite count of remaining versions and seals strictly decreases, concurrent appends commute with identical supplier records, and an unfinished component has an enabled update. Consistency is exactly complete, sealed component knowledge. These witnesses discharge the consensus theorem on the full classical journals from a fixed primary cut."
   },
   {
    "id": "PR-02",
@@ -1904,11 +1911,11 @@
   }
  ],
  "measurement": {
-  "label": "Mismatching histories in the cross-end grant, receipt and transfer audit of 1,342,177,280 level-13 observers",
-  "value": 0,
+  "label": "Boundary-certified productive local journal versions at the central observer of the v3 Level 202 slice",
+  "value": 2582,
   "standard_error": null,
-  "source": "model/candidate_laws/reciprocal_seam/level13_audit.json",
-  "pointer": "/mismatching_rows",
+  "source": "model/candidate_laws/reciprocal_seam/v3/runs/level202-central.json",
+  "pointer": "/last_exact_version",
   "error_pointer": null
  },
  "requirements": [
@@ -2026,10 +2033,13 @@
       "PR-02"
      ],
      "status": "partial",
-     "note": "Every reporting owner has three reciprocal sharp-load service slots, ballot and offer data, plus a terminal status. The registered code and clock comparison arms are distinct matched preparations on the primary history.",
+     "note": "Every reporting owner has three reciprocal sharp-load service slots, ballot and offer data, plus a terminal status. Reciprocal Seam v3 also records newly discovered sharp values, origins, supplying ports and versions, and one local closure seal. The registered code and clock comparison arms use distinct matched preparations on the native primary history.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/FINDINGS.md",
-      "model/candidate_laws/reciprocal_seam/SPEC.md"
+      "model/candidate_laws/reciprocal_seam/SPEC.md",
+      "model/candidate_laws/reciprocal_seam/v3/engine.py",
+      "model/candidate_laws/reciprocal_seam/v3/runs/manifest.json",
+      "model/candidate_laws/reciprocal_seam/v3/runs/level202-central.json"
      ]
     },
     {
@@ -2087,12 +2097,20 @@
      "premises": [
       "PR-01"
      ],
-     "status": "partial",
-     "note": "For finite sealed ballots, every conflict has fixed precedence and disjoint supports commute. Alternative linear extensions gave identical complete records in the independent pilot. The proof and tests cover the booked batch and its terminal custody rule.",
+     "status": "demonstrated",
+     "note": "For a fixed completed native primary preparation, every maximal accepted v3 journal schedule reaches the same sealed histories, including each sharp value, selected supplying port and earlier version. The journals preserve their boundary, productive updates and seals strictly descend, enabled appends commute, and the least unfinished version supplies completeness. All 6,964 competing update pairs on the native seven-observer subexperiment joined. Eight distinct full 320-observer dispatches gave identical complete journals in the controlled preparation.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
-      "model/candidate_laws/reciprocal_seam/SPEC.md"
-     ]
+      "model/candidate_laws/reciprocal_seam/experiments/causal_order/VERSIONED_REPAIR.md",
+      "model/candidate_laws/reciprocal_seam/experiments/causal_order/versioned_peaks_results.json",
+      "model/candidate_laws/reciprocal_seam/experiments/causal_order/versioned_repair_results.json",
+      "model/candidate_laws/reciprocal_seam/v3/engine.py",
+      "model/candidate_laws/reciprocal_seam/v3/runs/manifest.json"
+     ],
+     "full_credit": {
+      "kind": "construction",
+      "scope": "Complete classical journals on the finite mutually enrolled observer graph, conditional on one fixed native primary cut",
+      "source": "model/candidate_laws/reciprocal_seam/experiments/causal_order/versioned_peaks_results.json"
+     }
     },
     {
      "id": "FT-STRICT-WEDGE",

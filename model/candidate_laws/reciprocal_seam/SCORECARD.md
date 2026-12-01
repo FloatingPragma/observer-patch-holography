@@ -2,7 +2,7 @@
 
 [Law overview](README.md) · [Shared template](../../evaluation/SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
-Mismatching histories in the cross-end grant, receipt and transfer audit of 1,342,177,280 level-13 observers **0**. [Data](level13_audit.json)
+Boundary-certified productive local journal versions at the central observer of the v3 Level 202 slice **2582**. [Data](v3/runs/level202-central.json)
 
 Select a criterion ID to read its acceptance test and the scope of the evidence. Blank cells await an assessment.
 
@@ -51,7 +51,7 @@ Sources · [executable_observer_construction.tex](../../../paper/executable_obse
 | [FT-LOCAL](../../evaluation/EVIDENCE.md#ft-local) Disjoint finite operations preserve a remote marginal | Open |
 | [FT-FLOW](../../evaluation/EVIDENCE.md#ft-flow) Finite continuous free evolution | Open |
 | [FT-PROJECTION](../../evaluation/EVIDENCE.md#ft-projection) Two-overlapping-patch information projection | Open |
-| [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient | Partial |
+| [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient | Demonstrated · Construction identity |
 | [FT-STRICT-WEDGE](../../evaluation/EVIDENCE.md#ft-strict-wedge) Strict repair with an order-independent endpoint and a retained phase on an intercell wedge | Open |
 | [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity | Partial |
 | [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | Demonstrated · Construction identity |

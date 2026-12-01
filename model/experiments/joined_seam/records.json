@@ -1,0 +1,254 @@
+{
+  "compact_port_control": {
+    "single_invariant_load_values_max_on_five_levels": 2,
+    "two_unit_input_charge_with_singlet_vacancy_and_double": 0,
+    "balanced_two_code_stock_charges": [
+      -6,
+      -1,
+      4
+    ]
+  },
+  "echo_and_transfer": {
+    "ports_levels_each": 15,
+    "collar_levels": 11,
+    "blank_columns_verified": 225,
+    "distinct_written_indices": 450,
+    "pi_dwell_operator": "full endpoint swap",
+    "original_stock_arrival": "1",
+    "shared_entangled_receiver_acceptance": {
+      "original_stock": "1",
+      "independent_replacement": "1/25"
+    }
+  },
+  "charged_double_echo": {
+    "port_levels": 7,
+    "port_load_subspace_dimensions": [
+      1,
+      5,
+      1
+    ],
+    "double_load_charge": -6,
+    "blank_columns_verified": 49,
+    "seam_dimension_including_memory": 539
+  },
+  "common_write_symmetry_comparison": {
+    "common_write_symmetry_tangent_dimension": 13,
+    "fixed_load_scalar_dimension": 1,
+    "reference_visible_common_symmetry_dimension": 12
+  },
+  "prescribed_phase_readout": {
+    "return_and_swap": {
+      "idle": {
+        "ordered_return": "1",
+        "ordered_swap": "0"
+      },
+      "common_turn_pi_over_5": {
+        "ordered_return": "1",
+        "ordered_swap": "0"
+      },
+      "one_end_turn_pi_over_5": {
+        "ordered_return": "0",
+        "ordered_swap": "1"
+      },
+      "one_end_turn_after_shared_load_contrast_copy": {
+        "ordered_return": "0",
+        "ordered_swap": "1"
+      },
+      "one_end_turn_after_endpoint_copy": {
+        "ordered_return": "1/2",
+        "ordered_swap": "1/2"
+      }
+    },
+    "copy_and_terminal_joint": {
+      "colour_at_a": {
+        "ordered_return": "1/4",
+        "ordered_swap": "1/4"
+      },
+      "weak_at_a": {
+        "ordered_return": "1/4",
+        "ordered_swap": "1/4"
+      }
+    },
+    "signed_parity": {
+      "plus_pi_over_10": {
+        "even": "1",
+        "odd": "0"
+      },
+      "minus_pi_over_10": {
+        "even": "0",
+        "odd": "1"
+      },
+      "common_or_idle": {
+        "even": "1/2",
+        "odd": "1/2"
+      },
+      "endpoint_copy": {
+        "even": "1/2",
+        "odd": "1/2"
+      }
+    },
+    "reversible_parking_word_pi_over_5": {
+      "ordered_return": "0",
+      "ordered_swap": "1"
+    }
+  },
+  "free_one_cell_binding": {
+    "occupied_pair_records": 30,
+    "separated_records": 36,
+    "max_moves_within_pair_records": 4,
+    "max_moves_out_of_one_pair_record": 4,
+    "max_moves_into_one_separated_record": 4,
+    "pair_exchange_block_upper_bound": "7",
+    "cross_block_squared_norm_upper_bound": "4",
+    "first_read_quiet_upper_bound": "16/81",
+    "first_read_pair_lower_bound": "65/81"
+  },
+  "spatial_channel_and_one_address_turn": {
+    "fair_write_mean": "-L/2 from 30 addressed outcome maps",
+    "all_open_free_generator_on_carried_code": "(L/2 + 40 I) tensor I_5",
+    "slow_spatial_rank": 3,
+    "slow_laplacian_eigenvalue": "5 - sqrt(5)",
+    "nonzero_slow_projector_entries": 144,
+    "pi_bare_one_address_bright_band_leakage": "3/4",
+    "compensated_turn_routed_addresses": 12,
+    "pi_compensated_every_address_band_leakage": "0"
+  },
+  "strict_wedge_agreement": {
+    "sharp_wedge_words_checked": 27,
+    "orders_and_priorities_per_word": 4,
+    "unguarded_fork_tapes_and_terminal_records": [
+      {
+        "attempts": [
+          [
+            [
+              0,
+              1
+            ],
+            "committed"
+          ],
+          [
+            [
+              0,
+              10
+            ],
+            "quiet"
+          ]
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          0
+        ],
+        "written_collars": [
+          [
+            [
+              0,
+              1
+            ],
+            2
+          ]
+        ]
+      },
+      {
+        "attempts": [
+          [
+            [
+              0,
+              10
+            ],
+            "committed"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "quiet"
+          ]
+        ],
+        "terminal_loads": [
+          1,
+          0,
+          1
+        ],
+        "written_collars": [
+          [
+            [
+              0,
+              10
+            ],
+            2
+          ]
+        ]
+      }
+    ],
+    "unguarded_terminal_record_total_variation": "1",
+    "fixed_priority_fork_tapes_and_terminal_records": [
+      {
+        "attempts": [
+          [
+            [
+              0,
+              1
+            ],
+            "committed"
+          ],
+          [
+            [
+              0,
+              10
+            ],
+            "quiet"
+          ]
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          0
+        ],
+        "written_collars": [
+          [
+            [
+              0,
+              1
+            ],
+            2
+          ]
+        ]
+      },
+      {
+        "attempts": [
+          [
+            [
+              0,
+              10
+            ],
+            "deferred"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "committed"
+          ]
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          0
+        ],
+        "written_collars": [
+          [
+            [
+              0,
+              1
+            ],
+            2
+          ]
+        ]
+      }
+    ],
+    "fixed_priority_terminal_record_total_variation": "0"
+  }
+}

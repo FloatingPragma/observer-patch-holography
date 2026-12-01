@@ -1,4 +1,8 @@
-# Reciprocal Seam observer records on the sphere and slice
+# Reciprocal Seam v2 material records on the sphere and slice
+
+Reciprocal Seam v3 uses these same material and detector rules and adds repeated comparisons of previous agreed records. The v3 runs report arrival versions, earlier supplying records and closure separately. [v3 results](v3/RUNS.md)
+
+The [v3 photon, Higgs and electron searches](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/interpretation/particle-search.html) trace each particle interpretation to a named observer's comparison. They measured a one-seam pulse response, a remotely readable signature of pair preparation and an electron-charge-compatible weak component at third receivers. The public report gives the controls that distinguish each observation from a species identification.
 
 Each row belongs to one native echosahedron. Three checkpoints retain its sealed preparation, completed primary gateway receipts, and enrolled terminal comparisons. Mutually incompatible detector arms have separate matched preparations with common primary records. The following counts and fits come from receiver and source records. [Full data register](../../../docs/research/LSS202_DATA.md#joined-law) · [Analysis files and reproducible code](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/index.json)
 

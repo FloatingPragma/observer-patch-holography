@@ -1,0 +1,129 @@
+{
+  "release": "20261201-coupled-v2",
+  "level": 202,
+  "seed": 2026120202,
+  "reporting_owners": 10003960,
+  "buffered_owners": 10761544,
+  "input_sha256": {
+    "rows.u8": "83965676b8958bf9deec4bf25e10e0f74b59e8c2f5d9e1e3e5420aeda701d5c7",
+    "geometry.json": "5f313d298a9a05f35f3643f383bfd32752de3af42b6ab8f38953bee02e6bdac7",
+    "neighbors.u32": "4f254b7975dac5f74d17328909de099195977008e33aabb408762b985921870c",
+    "reverse.u8": "508600d0eba1e30412afbf44e813d7f894b11c6e0f7adb4e440067b320d2feb8",
+    "core-mask.u8": "c08e3cdb7e9b3c366043bcfe19b991789c3e1c10e2b1151b9aac1d997b12bb05",
+    "keys.u64": "807875cfdfc503b7834d8258b582cc625dd27508cc83ab737cf6022a98977df8",
+    "summary.json": "548ef1849032cd0b545aab39f9eb696e2cf6ec4e2411a6e4e2ab33cab1147b3d",
+    "ports.u8": "ee1c19eea1db4f74fe4c2a88cdb48736413dad6377454cb24ddbe8305bb8632a",
+    "coupled_run.cpp": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "boundary_closure.hpp": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+    "tables.bin": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a"
+  },
+  "component_census_source_sha256": "263743884b39ee80501aaedcf35bfcf27ba1f68eebb42f69be2d81c4c587cc0e",
+  "preparation": "On each tested opposite-load enrolled seam, exchange its two sharp basis draws. All other initialization draws, ballots, consent, bookings and the repair operations are fixed.",
+  "tested_domain": "Components of mutually enrolled initially extreme neighbours (loads 0 or 2) lying entirely inside the reporting core. Only opposite-load source seams undergo the paired intervention. Prepared singles stay single. Refused edges perform no write, so changes to strict decisions or settled home load cannot cross a component boundary.",
+  "distance": "Shortest number of native gateway hops from either source endpoint. A changed shared decision is attributed to both readers. Histogram key -1 means no changed record of the specified type. Distance is spatial; each intervention compares separately completed observer histories.",
+  "census": {
+    "tested_seams": 538034,
+    "verified_original_decisions": 1074919,
+    "interior_components_with_offers": 581855,
+    "excluded_halo_contact_components": 44360,
+    "excluded_opposite_seams_in_those_components": 41143,
+    "largest_interior_extreme_component": 33,
+    "maximum_distance_to_changed_home_histogram": {
+      "-1": 337602,
+      "1": 171575,
+      "2": 25787,
+      "3": 2864,
+      "4": 199,
+      "5": 7
+    },
+    "maximum_distance_to_changed_shared_decision_histogram": {
+      "-1": 337549,
+      "1": 171557,
+      "2": 25813,
+      "3": 2905,
+      "4": 203,
+      "5": 7
+    },
+    "furthest_changed_home_example": {
+      "source_buffer_indices": [
+        234894,
+        234900
+      ],
+      "initial_loads": [
+        0,
+        2
+      ],
+      "receiver_buffer_index": 234857,
+      "gateway_distance": 5,
+      "settled_loads_original_reversed": [
+        0,
+        1
+      ],
+      "changed_seams_in_service_order_with_original_strict_bit": [
+        [
+          234861,
+          234894,
+          0
+        ],
+        [
+          234894,
+          234900,
+          1
+        ],
+        [
+          234861,
+          234869,
+          1
+        ],
+        [
+          234869,
+          234871,
+          0
+        ],
+        [
+          234868,
+          234871,
+          1
+        ],
+        [
+          234857,
+          234868,
+          0
+        ]
+      ],
+      "changed_homes_with_original_and_reversed_settled_load": [
+        [
+          234857,
+          0,
+          1
+        ],
+        [
+          234900,
+          1,
+          0
+        ]
+      ],
+      "source_native_addresses": [
+        "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382459254",
+        "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382459260"
+      ],
+      "receiver_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382459217"
+    }
+  },
+  "independent_full_native_replay_of_maximum": {
+    "buffered_owners_compared": 10761544,
+    "sealed_home_loads_changed": 2,
+    "settled_home_loads_changed": 2,
+    "shared_decisions_changed": 6,
+    "reciprocal_decision_rows_changed": 12,
+    "independent_gateway_distance": 5,
+    "change_in_total_settled_load": 0,
+    "all_sealed_offers_ballots_and_book_depths_equal": true,
+    "complete_changed_home_and_decision_sets_agree": true,
+    "raw_rows_sha256": {
+      "baseline": "83965676b8958bf9deec4bf25e10e0f74b59e8c2f5d9e1e3e5420aeda701d5c7",
+      "reversed": "3ff0341fbe472ec4add623794dedbf0a64f1a195e9225d38ef8b21c2d65d882a"
+    },
+    "reversed_kernel_sha256": "36e7a7354536b2c797a258aa267f0861060e32de2854aeccdc979718f04b34f3"
+  }
+}

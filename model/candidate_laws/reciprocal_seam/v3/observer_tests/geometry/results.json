@@ -1,0 +1,124 @@
+{
+  "release": "20261201-versioned-v3",
+  "seed": 2026120113,
+  "selection": "Fixed native receiver 13, odd external origin IDs. Both distance rules use only the geometry and paired gateway enrollment. No arrival versions fit parameters.",
+  "observable": "First received sharply tagged origin value and its receiver journal version, or absence at seal.",
+  "scope": "Gateway distances and journal versions have no measured conversion to physical distance or proper time in this test.",
+  "results": [
+    {
+      "level": 1,
+      "receiver": 13,
+      "owners": 80,
+      "source_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "counts": {
+        "checked_remote_origins": 39,
+        "all_native_seams_correct": 32,
+        "mutually_enrolled_seams_correct": 39
+      },
+      "excess_versions_over_native_distance": {
+        "0": 32,
+        "1": 7
+      },
+      "largest_observed_delay_example": {
+        "origin": 1,
+        "native_distance": 6,
+        "recorded_version": 7,
+        "enrolled_distance": 7,
+        "extra_versions": 1
+      }
+    },
+    {
+      "level": 2,
+      "receiver": 13,
+      "owners": 320,
+      "source_archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "counts": {
+        "checked_remote_origins": 159,
+        "all_native_seams_correct": 100,
+        "mutually_enrolled_seams_correct": 159,
+        "unreachable": 2
+      },
+      "excess_versions_over_native_distance": {
+        "0": 100,
+        "1": 10,
+        "2": 38,
+        "3": 1,
+        "4": 7,
+        "6": 1
+      },
+      "largest_observed_delay_example": {
+        "origin": 145,
+        "native_distance": 12,
+        "recorded_version": 18,
+        "enrolled_distance": 18,
+        "extra_versions": 6
+      }
+    },
+    {
+      "level": 3,
+      "receiver": 13,
+      "owners": 1280,
+      "source_archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "counts": {
+        "checked_remote_origins": 639,
+        "all_native_seams_correct": 310,
+        "mutually_enrolled_seams_correct": 639,
+        "unreachable": 2
+      },
+      "excess_versions_over_native_distance": {
+        "0": 310,
+        "1": 12,
+        "2": 203,
+        "3": 24,
+        "4": 59,
+        "5": 6,
+        "6": 18,
+        "7": 2,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "largest_observed_delay_example": {
+        "origin": 299,
+        "native_distance": 11,
+        "recorded_version": 21,
+        "enrolled_distance": 21,
+        "extra_versions": 10
+      }
+    },
+    {
+      "level": 4,
+      "receiver": 13,
+      "owners": 5120,
+      "source_archive_sha256": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+      "counts": {
+        "checked_remote_origins": 2559,
+        "all_native_seams_correct": 1288,
+        "mutually_enrolled_seams_correct": 2559,
+        "unreachable": 4
+      },
+      "excess_versions_over_native_distance": {
+        "0": 1288,
+        "1": 42,
+        "2": 548,
+        "3": 135,
+        "4": 369,
+        "5": 26,
+        "6": 101,
+        "7": 15,
+        "8": 19,
+        "9": 4,
+        "10": 4,
+        "12": 3,
+        "13": 1
+      },
+      "largest_observed_delay_example": {
+        "origin": 3919,
+        "native_distance": 55,
+        "recorded_version": 68,
+        "enrolled_distance": 68,
+        "extra_versions": 13
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Next decisions in the three dated Mamenas–Visser OpenWave preparations."""
+"""Publication work and other Mamenas–Visser OpenWave preparations."""
 
 from dataclasses import dataclass
 
@@ -29,6 +29,19 @@ SUBMISSION_ROUTE = (
         "/sources/ow08_fixed_receiver",
     ),
     SubmissionStep(
+        9,
+        "Light neutral decay products",
+        "The pre-existing formation rule enrolls both sectors, and the joined observer records "
+        "establish a light neutral release on the retained guide.",
+        "Bind the new result to the exact source and protocol, confirm the task and timing, "
+        "and independently audit the outgoing row and candidate pin.",
+        "https://github.com/FloatingPragma/observer-patch-holography/blob/main/"
+        "openwave/2026-11-30-row-09-under-preparation/README.md",
+    ),
+)
+
+OTHER_PREPARATIONS = (
+    SubmissionStep(
         4,
         "Particle stability",
         "The two readers found the hidden polarized port on all 60 tested panels. "
@@ -36,15 +49,5 @@ SUBMISSION_ROUTE = (
         "The original repair calibration covers the first five active contacts of a tracial hole. "
         "Establish the independent basis of the recurrent pair service before filing.",
         "/sources/repair_fixed_points",
-    ),
-    SubmissionStep(
-        9,
-        "Light neutral decay products",
-        "On the selected decay source the collected excitation has zero excess charge "
-        "and an upper bound of 0.05251 on transport inertia relative to the reference. "
-        "The finite eight-sign calculation gives three lighter settings. Seeded readouts retain heavy settings and refusals.",
-        "Enroll parent transitions by an independent clock. Keep the donor and measure charge "
-        "and two-lag flight on its daughter across all eligible settings.",
-        ARCHIVE + "2026-11-30-row-09-under-preparation/README.md",
     ),
 )

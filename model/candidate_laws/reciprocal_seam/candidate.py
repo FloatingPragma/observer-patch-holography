@@ -1,4 +1,4 @@
-"""Register the published Reciprocal Seam observer protocol."""
+"""Register the Reciprocal Seam observer protocol and its versioned replays."""
 
 from model.executable_model.carrier import CELL_SEAMS
 
@@ -8,8 +8,8 @@ from .evidence import JOINT, PREMISES
 NAME = 'reciprocal_seam'
 TITLE = 'Reciprocal Seam'
 ROLE = 'experimental'
-SUMMARY = ('Observers book a reciprocal strict or quiet repair, reserve original stocks, and compare '
-           'geometry-derived currents and signed chart actions in matched terminal cohorts.')
+SUMMARY = ('Reciprocal Seam v3 retains the coupled native measurements and lets each observer '
+           'complete a versioned history from mutually enrolled neighbors’ prior readings.')
 LABELLING = CELL_SEAMS
 BOOKED_PROTOCOL = True
 
@@ -44,14 +44,22 @@ PARAMETERS = {
         'provenance': 'designed',
         'quantity': 'registered internal detector settings',
     },
+    'versioned_observation': {
+        'value': 'start with each owner’s first jointly read home load or isolated seal, '
+                 'append unseen readings from the previous local versions on enrolled gateways, '
+                 'select the lowest native slot for a duplicate, and seal after one empty update',
+        'provenance': 'designed',
+        'quantity': 'v3 classical observer journal rule',
+    },
 }
 
 
 def run(argv=None):
     from argparse import ArgumentParser
     from . import coupled, replay
+    from .v3 import runner
 
     p = ArgumentParser(add_help=False)
-    p.add_argument('--version', choices=('v1','v2'), default='v2')
+    p.add_argument('--version', choices=('v1', 'v2', 'v3'), default='v3')
     args, rest = p.parse_known_args(argv)
-    return replay.main(rest) if args.version == 'v1' else coupled.main(rest)
+    return {'v1': replay.main, 'v2': coupled.main, 'v3': runner.main}[args.version](rest)

@@ -1,0 +1,1135 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 2,
+  "owners": 320,
+  "seed": 2026120113,
+  "native_detector_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "unmodified_primary_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "matched_seam_census": {
+    "undirected_seams": 480,
+    "quiet_source_acquired": 120,
+    "quiet_receiver_distinct_from_partner": 61,
+    "same_granted_third_receiver_in_all_arms": 52,
+    "deformed_enclosing_walks_checked_in_both_orientations": 404,
+    "reversed_orientation_same_receiver_shared_detector_bits": 52,
+    "removed_pair_changes_a_receiver_shared_detector_bit": 44
+  },
+  "single_receiver": {
+    "source": 0,
+    "partner": 64,
+    "source_to_partner_slot": 0,
+    "receiver": 3,
+    "source_to_receiver_slot": 1,
+    "receiver_incoming_slot": 2,
+    "witness_selection": "First eligible lower-address source and native incident slot, before inspecting detector clicks.",
+    "arms": {
+      "two_singles": {
+        "signed_contours_from_participating_seam_records": {
+          "signed_face_totals": [
+            0,
+            0
+          ],
+          "outer_sum": 0,
+          "face_edges": [
+            [
+              [
+                0,
+                64,
+                0
+              ],
+              [
+                64,
+                48,
+                0
+              ],
+              [
+                48,
+                32,
+                0
+              ],
+              [
+                32,
+                16,
+                0
+              ],
+              [
+                16,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                64,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0
+              ],
+              [
+                3,
+                1,
+                0
+              ],
+              [
+                1,
+                66,
+                0
+              ],
+              [
+                66,
+                67,
+                0
+              ],
+              [
+                67,
+                64,
+                0
+              ]
+            ]
+          ],
+          "outer_edges": [
+            [
+              64,
+              48,
+              0
+            ],
+            [
+              48,
+              32,
+              0
+            ],
+            [
+              32,
+              16,
+              0
+            ],
+            [
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              3,
+              1,
+              0
+            ],
+            [
+              1,
+              66,
+              0
+            ],
+            [
+              66,
+              67,
+              0
+            ],
+            [
+              67,
+              64,
+              0
+            ]
+          ],
+          "deformed_perimeters": [
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                65,
+                50,
+                51,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                64,
+                48,
+                51,
+                49,
+                34,
+                35,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                35,
+                33,
+                18,
+                19,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                19,
+                17,
+                2,
+                3,
+                1
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                2,
+                14,
+                15,
+                12,
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                12,
+                6,
+                73,
+                78,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                78,
+                79,
+                76,
+                65,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            }
+          ]
+        },
+        "receiver_material_record": {
+          "cut": 2,
+          "prepared_home_load": 1,
+          "sealed_gateway_offers": [
+            true,
+            true,
+            true
+          ],
+          "owner_ballot": "1312411932173087656",
+          "final_home_load": 1,
+          "payload": "prepared_choi_stock",
+          "formed_partner_slot": null,
+          "book_receipts": [
+            {
+              "slot": 0,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 1,
+              "status": "quiet",
+              "book_dependency_depth": 51
+            },
+            {
+              "slot": 1,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 1,
+              "status": "abstained",
+              "book_dependency_depth": 0
+            },
+            {
+              "slot": 2,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 1,
+              "status": "quiet",
+              "book_dependency_depth": 20
+            }
+          ],
+          "terminal": {
+            "status": "lost_exclusive_sibling_reservation",
+            "route_slot": 2,
+            "dependency_certificate": true,
+            "receiver_comparison_copies": [
+              {
+                "slot": 2,
+                "stock": "prepared_choi_stock",
+                "raw_sender_read": 0,
+                "corrected_sender_read": 1
+              }
+            ]
+          }
+        },
+        "receiver_material_row_sha256": "cfc428676096966325e7f0762ef3b178df104ef1612f913ce20d52b95f97bef3",
+        "source_terminal": {
+          "status": "acquired",
+          "route_slot": 1,
+          "dependency_certificate": true,
+          "signed_chart_index": 30,
+          "source_mouth": 1,
+          "receiver_mouth": 2,
+          "launched_address": 1,
+          "received_address": 2,
+          "trial_index": 134,
+          "clock_exposure_pi_over_six": [
+            98,
+            182
+          ],
+          "clock_port_zero_clicks": {
+            "raw_return_cosine": 1,
+            "raw_return_sine": 0,
+            "corrected_return_cosine": 0,
+            "corrected_return_sine": 0
+          },
+          "signed_collar_control": {
+            "initial_phase": "-i",
+            "copy_orientation": false,
+            "positive_reunion": false
+          },
+          "held_code_analyzer": 16,
+          "joint_plus": [
+            0,
+            1
+          ],
+          "receiver_comparison_copies": []
+        },
+        "partner_terminal": {
+          "status": "lost_exclusive_sibling_reservation",
+          "route_slot": 1,
+          "dependency_certificate": true,
+          "receiver_comparison_copies": [
+            {
+              "slot": 1,
+              "stock": "prepared_choi_stock",
+              "raw_sender_read": 0,
+              "corrected_sender_read": 0
+            }
+          ]
+        },
+        "receiver_completed_journal_sha256": "2d0c00f9735b9bc63719b04fd93bb4cc050ac7606c7dd7f6df65a07dfb4dd695",
+        "reach_count": 317,
+        "productive_versions": 25,
+        "seal_version": 26,
+        "whole_sphere_productive_commits": 7540,
+        "source_and_partner_entries": [
+          {
+            "origin": 0,
+            "value": 1,
+            "version": 1,
+            "supplier": 0,
+            "slot": 2
+          },
+          {
+            "origin": 64,
+            "value": 1,
+            "version": 2,
+            "supplier": 0,
+            "slot": 2
+          }
+        ]
+      },
+      "double_then_vacancy": {
+        "signed_contours_from_participating_seam_records": {
+          "signed_face_totals": [
+            1,
+            -1
+          ],
+          "outer_sum": 0,
+          "face_edges": [
+            [
+              [
+                0,
+                64,
+                1
+              ],
+              [
+                64,
+                48,
+                0
+              ],
+              [
+                48,
+                32,
+                0
+              ],
+              [
+                32,
+                16,
+                0
+              ],
+              [
+                16,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                64,
+                0,
+                -1
+              ],
+              [
+                0,
+                3,
+                0
+              ],
+              [
+                3,
+                1,
+                0
+              ],
+              [
+                1,
+                66,
+                0
+              ],
+              [
+                66,
+                67,
+                0
+              ],
+              [
+                67,
+                64,
+                0
+              ]
+            ]
+          ],
+          "outer_edges": [
+            [
+              64,
+              48,
+              0
+            ],
+            [
+              48,
+              32,
+              0
+            ],
+            [
+              32,
+              16,
+              0
+            ],
+            [
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              3,
+              1,
+              0
+            ],
+            [
+              1,
+              66,
+              0
+            ],
+            [
+              66,
+              67,
+              0
+            ],
+            [
+              67,
+              64,
+              0
+            ]
+          ],
+          "deformed_perimeters": [
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                65,
+                50,
+                51,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                64,
+                48,
+                51,
+                49,
+                34,
+                35,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                35,
+                33,
+                18,
+                19,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                19,
+                17,
+                2,
+                3,
+                1
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                2,
+                14,
+                15,
+                12,
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                12,
+                6,
+                73,
+                78,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                78,
+                79,
+                76,
+                65,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            }
+          ]
+        },
+        "receiver_material_record": {
+          "cut": 2,
+          "prepared_home_load": 1,
+          "sealed_gateway_offers": [
+            true,
+            true,
+            true
+          ],
+          "owner_ballot": "1312411932173087656",
+          "final_home_load": 1,
+          "payload": "prepared_choi_stock",
+          "formed_partner_slot": null,
+          "book_receipts": [
+            {
+              "slot": 0,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 1,
+              "status": "quiet",
+              "book_dependency_depth": 51
+            },
+            {
+              "slot": 1,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 1,
+              "status": "abstained",
+              "book_dependency_depth": 0
+            },
+            {
+              "slot": 2,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 2,
+              "status": "quiet",
+              "book_dependency_depth": 20
+            }
+          ],
+          "terminal": {
+            "status": "lost_exclusive_sibling_reservation",
+            "route_slot": 2,
+            "dependency_certificate": true,
+            "receiver_comparison_copies": [
+              {
+                "slot": 2,
+                "stock": "formed_weak_singlet_half",
+                "raw_sender_read": 1,
+                "corrected_sender_read": 1
+              }
+            ]
+          }
+        },
+        "receiver_material_row_sha256": "e8310f38c06e52e8cea5b591d3da240c9ce2a55db78041796cdb024b8143f3df",
+        "source_terminal": {
+          "status": "acquired",
+          "route_slot": 1,
+          "dependency_certificate": true,
+          "signed_chart_index": 30,
+          "source_mouth": 1,
+          "receiver_mouth": 2,
+          "launched_address": 1,
+          "received_address": 2,
+          "trial_index": 134,
+          "clock_exposure_pi_over_six": [
+            98,
+            182
+          ],
+          "clock_port_zero_clicks": {
+            "raw_return_cosine": 1,
+            "raw_return_sine": 0,
+            "corrected_return_cosine": 0,
+            "corrected_return_sine": 0
+          },
+          "signed_collar_control": {
+            "initial_phase": "-i",
+            "copy_orientation": false,
+            "positive_reunion": false
+          },
+          "weak_axes": [
+            0,
+            2
+          ],
+          "weak_joint_bits": [
+            {
+              "active": 1,
+              "original_partner": 0
+            },
+            {
+              "active": 1,
+              "original_partner": 1
+            }
+          ],
+          "receiver_comparison_copies": []
+        },
+        "partner_terminal": {
+          "status": "passive_formed_partner",
+          "route_slot": 1,
+          "dependency_certificate": true,
+          "receiver_comparison_copies": [],
+          "original_partner_read": {
+            "axis": 2,
+            "raw_plus": 0,
+            "corrected_plus": 1
+          }
+        },
+        "receiver_completed_journal_sha256": "21c28a67246191fb012ed7b1d3f1670cb9b0a6238093dabf9d8154f0a9e0a471",
+        "reach_count": 317,
+        "productive_versions": 25,
+        "seal_version": 26,
+        "whole_sphere_productive_commits": 7540,
+        "source_and_partner_entries": [
+          {
+            "origin": 0,
+            "value": 2,
+            "version": 1,
+            "supplier": 0,
+            "slot": 2
+          },
+          {
+            "origin": 64,
+            "value": 0,
+            "version": 2,
+            "supplier": 0,
+            "slot": 2
+          }
+        ]
+      },
+      "vacancy_then_double": {
+        "signed_contours_from_participating_seam_records": {
+          "signed_face_totals": [
+            -1,
+            1
+          ],
+          "outer_sum": 0,
+          "face_edges": [
+            [
+              [
+                0,
+                64,
+                -1
+              ],
+              [
+                64,
+                48,
+                0
+              ],
+              [
+                48,
+                32,
+                0
+              ],
+              [
+                32,
+                16,
+                0
+              ],
+              [
+                16,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                64,
+                0,
+                1
+              ],
+              [
+                0,
+                3,
+                0
+              ],
+              [
+                3,
+                1,
+                0
+              ],
+              [
+                1,
+                66,
+                0
+              ],
+              [
+                66,
+                67,
+                0
+              ],
+              [
+                67,
+                64,
+                0
+              ]
+            ]
+          ],
+          "outer_edges": [
+            [
+              64,
+              48,
+              0
+            ],
+            [
+              48,
+              32,
+              0
+            ],
+            [
+              32,
+              16,
+              0
+            ],
+            [
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              3,
+              1,
+              0
+            ],
+            [
+              1,
+              66,
+              0
+            ],
+            [
+              66,
+              67,
+              0
+            ],
+            [
+              67,
+              64,
+              0
+            ]
+          ],
+          "deformed_perimeters": [
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                65,
+                50,
+                51,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                64,
+                48,
+                51,
+                49,
+                34,
+                35,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                35,
+                33,
+                18,
+                19,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                19,
+                17,
+                2,
+                3,
+                1
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                2,
+                14,
+                15,
+                12,
+                1,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                12,
+                6,
+                73,
+                78,
+                66,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            },
+            {
+              "enclosing_walk": [
+                0,
+                3,
+                1,
+                66,
+                78,
+                79,
+                76,
+                65,
+                67,
+                64,
+                48,
+                32,
+                16,
+                0
+              ],
+              "sum": 0
+            }
+          ]
+        },
+        "receiver_material_record": {
+          "cut": 2,
+          "prepared_home_load": 1,
+          "sealed_gateway_offers": [
+            true,
+            true,
+            true
+          ],
+          "owner_ballot": "1312411932173087656",
+          "final_home_load": 1,
+          "payload": "prepared_choi_stock",
+          "formed_partner_slot": null,
+          "book_receipts": [
+            {
+              "slot": 0,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 1,
+              "status": "quiet",
+              "book_dependency_depth": 51
+            },
+            {
+              "slot": 1,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 1,
+              "status": "abstained",
+              "book_dependency_depth": 0
+            },
+            {
+              "slot": 2,
+              "self_prepared_or_carried_load": 1,
+              "peer_prepared_or_carried_load": 0,
+              "status": "quiet",
+              "book_dependency_depth": 20
+            }
+          ],
+          "terminal": {
+            "status": "lost_exclusive_sibling_reservation",
+            "route_slot": 2,
+            "dependency_certificate": true,
+            "receiver_comparison_copies": [
+              {
+                "slot": 2,
+                "stock": "formed_weak_singlet_half",
+                "raw_sender_read": 1,
+                "corrected_sender_read": 1
+              }
+            ]
+          }
+        },
+        "receiver_material_row_sha256": "61f97bb584b65d3301c96af9368b55ad1f46f968e45cd1d1be1ad96cfb00f197",
+        "source_terminal": {
+          "status": "acquired",
+          "route_slot": 1,
+          "dependency_certificate": true,
+          "signed_chart_index": 30,
+          "source_mouth": 1,
+          "receiver_mouth": 2,
+          "launched_address": 1,
+          "received_address": 2,
+          "trial_index": 134,
+          "clock_exposure_pi_over_six": [
+            98,
+            182
+          ],
+          "clock_port_zero_clicks": {
+            "raw_return_cosine": 1,
+            "raw_return_sine": 0,
+            "corrected_return_cosine": 0,
+            "corrected_return_sine": 0
+          },
+          "signed_collar_control": {
+            "initial_phase": "-i",
+            "copy_orientation": false,
+            "positive_reunion": false
+          },
+          "weak_axes": [
+            0,
+            2
+          ],
+          "weak_joint_bits": [
+            {
+              "active": 1,
+              "original_partner": 0
+            },
+            {
+              "active": 1,
+              "original_partner": 1
+            }
+          ],
+          "receiver_comparison_copies": []
+        },
+        "partner_terminal": {
+          "status": "passive_formed_partner",
+          "route_slot": 1,
+          "dependency_certificate": true,
+          "receiver_comparison_copies": [],
+          "original_partner_read": {
+            "axis": 2,
+            "raw_plus": 0,
+            "corrected_plus": 1
+          }
+        },
+        "receiver_completed_journal_sha256": "d1436ab22b74dd8f36104b01ff750d59659b32c67dcfb7632c07a9d8e25c4cae",
+        "reach_count": 317,
+        "productive_versions": 25,
+        "seal_version": 26,
+        "whole_sphere_productive_commits": 7540,
+        "source_and_partner_entries": [
+          {
+            "origin": 0,
+            "value": 0,
+            "version": 1,
+            "supplier": 0,
+            "slot": 2
+          },
+          {
+            "origin": 64,
+            "value": 2,
+            "version": 2,
+            "supplier": 0,
+            "slot": 2
+          }
+        ]
+      }
+    }
+  }
+}
