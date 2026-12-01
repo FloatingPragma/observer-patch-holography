@@ -157,7 +157,10 @@ def joint_run(species):
                 branches = np.array([np.linalg.matrix_power(g, r) @ probe for g in operators])
                 actual = abs(close @ (split[:, :1] * branches))**2
                 relative = (phases[1]*phases[0].conjugate())**(sign*r)
-                check(actual[0].sum(), 1-w*(1-relative.real)/2, 'wrong winding-dependent return')
-                check(actual.sum(), 1, 'incomplete winding outcomes')
+                expected = np.zeros_like(actual)
+                expected[0,z] = 1-w
+                expected[0,a] = w*(1+relative.real)/2
+                expected[1,a] = w*(1-relative.real)/2
+                check(actual, expected, 'wrong winding-dependent joint port records')
     return {'source_seam': list(law.CELL_SEAMS[0]), 'active_path': list(path), 'bypass': z,
             'controlled_sign_circuits': half_period, 'readings': probabilities}
