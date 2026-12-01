@@ -237,3 +237,14 @@ def test_the_gateway_service_keeps_totals_and_gives_the_same_records_in_every_or
     bands = report['level_2']['port_records_one_event_apart']['covariance_per_direction_of_each_band_of_port_deviations']
     assert bands['a']['3'] > 4 * bands['a']['5'] > 40 * abs(bands['a']["3'"])
     assert bands['b']["3'"] > 20 * max(abs(bands['b']['3']), abs(bands['b']['5']))
+
+
+def test_one_prepared_content_persists_and_is_found_by_other_observers():
+    report = RECEIPT['gateways']['one_content_in_an_empty_federation']
+    assert report == gateways.contents_in_an_empty_federation()
+    for level in gateways.LEVELS:
+        kept, control = (report[f'level_{level}'][name] for name in ('one load of each species', 'control: two +2 loads'))
+        assert kept['rounds_in_which_one_observer_holds_the_whole_block'] == [report['rounds']] * 3
+        assert kept['first_round_in_which_the_block_is_gone'] == [None] * 3
+        assert min(kept['observers_that_held_the_whole_block']) > 1
+        assert control['first_round_in_which_the_block_is_gone'] == [1, 1, 1]

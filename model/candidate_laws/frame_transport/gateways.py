@@ -327,6 +327,72 @@ def band_weights(history, lag=1):
     return out
 
 
+def distances_from(sphere, start):
+    """Number of gateways between an observer and every other observer."""
+    far = {start: 0}
+    todo = deque([start])
+    while todo:
+        u = todo.popleft()
+        for g in sphere.at[u]:
+            v = int(sphere.gv[g]) if int(sphere.gu[g]) == u else int(sphere.gu[g])
+            if v not in far:
+                far[v] = far[u] + 1
+                todo.append(v)
+    return far
+
+
+def one_content(sphere, seed, content, rounds):
+    """One content prepared at observer 0 of an empty federation: where observers find a load, round by round.
+
+    Returns for every round the observers that hold a load and their blocks, and the first round in which each
+    observer holds the whole prepared block.
+    """
+    na, nb = [0] * sphere.cells, [0] * sphere.cells
+    na[0], nb[0] = content
+    found, first = [], {0: 0}
+    for event in range(rounds):
+        for gates in sphere.by_colour:
+            for g in gates:
+                serve_counts(sphere, na, nb, int(g), event, seed)
+        holders = {c: (na[c], nb[c]) for c in range(sphere.cells) if na[c] or nb[c]}
+        found.append(holders)
+        for c, block in holders.items():
+            if block == tuple(content):
+                first.setdefault(c, event + 1)
+    return found, first
+
+
+def contents_in_an_empty_federation(rounds=60):
+    """A prepared content persists and is found by other observers; a control content is taken apart by the write."""
+    out = {'preparation': 'one content at observer 0, every other observer empty', 'rounds': rounds,
+           'transport': 'serviced: the declared service of the gateways'}
+    for level in LEVELS:
+        sphere = Sphere(level)
+        far = distances_from(sphere, 0)
+        entry = {}
+        for name, content in (('one load of each species', (1, 1)), ('control: two +2 loads', (2, 0))):
+            intact, reached, arrival, quiet, gone = [], [], {}, [], []
+            for seed in SEEDS:
+                found, first = one_content(sphere, seed, content, rounds)
+                whole = [sum(block == tuple(content) for block in holders.values()) == 1 and len(holders) == 1
+                         for holders in found]
+                intact.append(sum(whole))
+                gone.append(next((i + 1 for i, ok in enumerate(whole) if not ok), None))
+                reached.append(len(first))
+                quiet.append(sphere.cells - len(first))
+                for c, event in first.items():
+                    if c:
+                        arrival.setdefault(far[c], []).append(event)
+            entry[name] = {
+                'rounds_in_which_one_observer_holds_the_whole_block': intact,
+                'first_round_in_which_the_block_is_gone': gone,
+                'observers_that_held_the_whole_block': reached,
+                'observers_that_never_held_it': quiet,
+                'largest_number_of_gateways_from_the_start_reached': max(arrival, default=0)}
+        out[f'level_{level}'] = entry
+    return out
+
+
 # ------------------------------------------------------------------------------------------------ witnesses
 def run():
     out = {'service': 'write on a contrast of two or more, reading, fair bit for the exchange of whole contents',
@@ -370,4 +436,5 @@ def run():
                 'seed': SEEDS[0], 'events_of_one_observer': len(history[0]),
                 'covariance_per_direction_of_each_band_of_port_deviations': band_weights(history)}
         out[f'level_{level}'] = entry
+    out['one_content_in_an_empty_federation'] = contents_in_an_empty_federation()
     return out
