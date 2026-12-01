@@ -43,6 +43,15 @@ def audit(keys, ports, peer_ports, rows, start, stop):
     """Include every lower-end repeat booking in this original reporting interval."""
     if not 0 <= start < stop <= len(rows):
         raise ValueError("Invalid source interval")
+    if (rows.shape != (len(rows), 18) or rows.dtype != np.uint8
+            or keys.shape != (len(rows), 4) or not np.issubdtype(keys.dtype, np.integer)
+            or ports.shape != (len(rows), 3) or peer_ports.shape != ports.shape
+            or ports.dtype != np.uint8 or peer_ports.dtype != np.uint8):
+        raise ValueError("Invalid observer record or chart layout")
+    if (np.any(keys[:, 0, None] == keys[:, 1:]) or np.any(np.diff(np.sort(keys[:, 1:], axis=1), axis=1) == 0)
+            or np.any(ports >= 12) or np.any(peer_ports >= 12)
+            or np.any(np.diff(np.sort(ports, axis=1), axis=1) == 0)):
+        raise ValueError("Invalid physical gateway ports or neighbours")
     colors = np.stack([(rows[:, 17] >> (2*s)) & 3 for s in range(3)], axis=1)
     if (not np.all(np.sort(colors, axis=1) == [0, 1, 2]) or np.any(rows[:, 17] >= 64)
             or not np.all(keys[1:, 0] > keys[:-1, 0])):
@@ -51,15 +60,6 @@ def audit(keys, ports, peer_ports, rows, start, stop):
     lookup = {int(key): i for i, key in enumerate(keys[:, 0])}
     within = keys[start:stop]
     lower = within[:, 0, None] < within[:, 1:]
-    repeats = rows[start:stop, 6:9]
-    status = (repeats >> 2) & 3
-    if np.any(status[lower] > 2):
-        raise ValueError("Invalid completion on a reported lower end")
-    dispositions = np.bincount(status[lower], minlength=3)
-    births = np.argwhere(lower & (status == 1))
-    complete_sources = 0
-    separated = 0
-    groups = defaultdict(list)
 
     def follow(owner, colour):
         slot = slots[owner, colour]
@@ -71,33 +71,101 @@ def audit(keys, ports, peer_ports, rows, start, stop):
                 raise ValueError("Nonreciprocal booked flight or contact")
         return peer
 
-    for local, slot in births:
+    def receipt(owner, slot, colour, is_lower):
+        primary = int(rows[owner, 3 + slot])
+        repeat = int(rows[owner, 6 + slot])
+        prior, status = (x >> 2 & 3 for x in (primary, repeat))
+        if (primary >> 5 > 3 or prior not in (0, 1)
+                or int(rows[owner, 2]) >> (2 * (primary >> 5)) & 3 != slot
+                or repeat >> 5 != colour or status > 2 or (status == 2) != (prior == 1)):
+            raise ValueError("Invalid booked primary or repeat service")
+        for entry, result in ((primary, prior), (repeat, status)):
+            load = entry & 3
+            if (load > 2 or (result == 1 and load == 1)
+                    or bool(entry & 16) != (is_lower == (result != 0))):
+                raise ValueError("Inconsistent local input or completion witness")
+        return primary, repeat
+
+    # Validate all available two-end bookings before deciding which formed a
+    # pair. Editing one strict tag into a quiet tag must not remove a trial.
+    dispositions = [0, 0, 0]
+    missing_formation = 0
+    births = []
+    for local, slot in np.argwhere(lower):
         left = start + local
-        colour = colors[left, slot]
-        left_receipt = int(repeats[local, slot])
+        colour = int(colors[left, slot])
+        lp, lr = receipt(left, slot, colour, True)
+        status = lr >> 2 & 3
+        dispositions[status] += 1
         right = follow(left, colour)
         if right is None:
+            missing_formation += int(status == 1)
             continue
         back = slots[right, colour]
-        right_receipt = int(rows[right, 6 + back])
-        if (right_receipt >> 2 & 3 != 1 or left_receipt >> 5 != colour or right_receipt >> 5 != colour
-                or {left_receipt & 3, right_receipt & 3} != {0, 2}
-                or not left_receipt & 16 or right_receipt & 16
-                or rows[left, 3 + slot] >> 2 & 3 or rows[right, 3 + back] >> 2 & 3):
-            raise ValueError("Strict repeat needs two complementary receipts after a quiet contact")
-        complete_sources += 1
+        rp, rr = receipt(right, back, colour, False)
+        mark = int({lp & 3, rp & 3} == {0, 2})
+        expected = 2 if mark else int({lr & 3, rr & 3} == {0, 2})
+        if (lp >> 5 != rp >> 5 or any(p >> 2 & 3 != mark for p in (lp, rp))
+                or status != expected or rr >> 2 & 3 != expected):
+            raise ValueError("The live guard and the two service records disagree")
+        if status == 1:
+            births.append((left, right, colour, lr & 3))
+
+    # Bind each claimed input to the preceding local measurement, even when
+    # two ends agree on an altered receipt. A strict service leaves unit load.
+    if np.any(rows[:, 0] > 6) or np.any(rows[:, 11] > 2):
+        raise ValueError("Invalid prepared material or cut-seven arrival")
+    material = (rows[:, 0] != 0).astype(np.uint8) + (rows[:, 0] == 6)
+    for stage in range(4):
+        vote = rows[:, 2] >> (2 * stage) & 3
+        for slot in range(3):
+            event = rows[:, 3 + slot]
+            served = event >> 5 == stage
+            if np.any(served & ((vote != slot) | (event & 3 != material))):
+                raise ValueError("Discontinuous primary service or load")
+            material[served & ((event >> 2 & 3) == 1)] = 1
+    material = rows[:, 11].copy()
+    owners = np.arange(len(rows))
+    for colour in range(3):
+        event = rows[owners, 6 + slots[:, colour]]
+        if np.any(event & 3 != material):
+            raise ValueError("Discontinuous repeat-service load")
+        material[(event >> 2 & 3) == 1] = 1
+
+    outcomes = Counter()
+    separated = 0
+    groups = defaultdict(list)
+    used = set()
+    for left, right, colour, load in births:
         ends = [left, right]
+        flight_ok = True
         for step in range(3):
             ends = [None if who is None else follow(who, step) for who in ends]
-            if any(who is not None and rows[who, 12 + step] != 1 for who in ends):
-                raise ValueError("A traced flight did not carry a measured single stock")
+            for who in ends:
+                if who is not None:
+                    arrival = rows[who, 12 + step]
+                    if arrival > 2:
+                        raise ValueError("Invalid covered arrival")
+                    flight_ok &= arrival == 1
         if None in ends:
+            outcomes["outside flight coverage"] += 1
             continue
         a, b = ends
-        if a == b or any(rows[who, 16] != 2 or rows[who, 15] > 7 for who in ends):
-            raise ValueError("An enrolled pair lacks two distinct weak terminal records")
+        if a == b or used.intersection(ends):
+            raise ValueError("A terminal stock cannot supply two enrolled trials")
+        used.update(ends)
         separated += int(not ({a, b} & {left, right}) and keys[a, 0] not in keys[b, 1:])
-        groups[int(colour), left_receipt & 3].append((int(rows[a, 15]), int(rows[b, 15])))
+        for who in ends:
+            sector, word = rows[who, 16], rows[who, 15]
+            if sector > 3 or (word > 7 if sector == 2 else word != 255):
+                raise ValueError("Malformed weak terminal or nonweak terminal record")
+        if not flight_ok:
+            outcomes["failed flight"] += 1
+        elif any(rows[who, 16] != 2 for who in ends):
+            outcomes["other terminal sector"] += 1
+        else:
+            outcomes["weak pair"] += 1
+            groups[colour, load].append((int(rows[a, 15]), int(rows[b, 15])))
 
     matched, shuffled = Counter(), Counter()
     eligible_control = 0
@@ -110,12 +178,13 @@ def audit(keys, ports, peer_ports, rows, start, stop):
                 other = group[(i - size//2) % size][1]
                 shuffled.update(axis for b, axis in enumerate("XYZ") if (x ^ other) & (1 << b))
                 eligible_control += 1
-    traced = sum(len(group) for group in groups.values())
+    traced = len(births) - outcomes["outside flight coverage"]
     return {"source_ordinals_half_open": [start, stop],
-            "lower_end_quiet_strict_refused": dispositions.tolist(),
-            "missing_formation_partner": len(births) - complete_sources,
-            "missing_flight_or_terminal": complete_sources - traced,
+            "lower_end_quiet_strict_refused": dispositions,
+            "missing_formation_partner": missing_formation,
+            "missing_flight_or_terminal": outcomes["outside flight coverage"],
             "traced": traced, "outside_formation_and_nonadjacent": separated,
+            "traced_outcomes": {name: outcomes[name] for name in ("failed flight", "other terminal sector", "weak pair")},
             "matched_opposite_X_Y_Z": [matched[a] for a in "XYZ"],
             "shuffled_eligible": eligible_control, "shuffled_opposite_X_Y_Z": [shuffled[a] for a in "XYZ"]}
 

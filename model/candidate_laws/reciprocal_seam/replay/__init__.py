@@ -56,6 +56,12 @@ def topology(level, root):
 
 def audit_records(library_path, rows, adjacent, back):
     """Read both ends of every archived event with the release's independent audit."""
+    owners = len(adjacent)
+    if (owners == 0 or rows.shape != (owners, ROW_BYTES) or rows.dtype != np.uint8
+            or adjacent.shape != (owners, 3) or adjacent.dtype != np.dtype("<u4")
+            or back.shape != adjacent.shape or back.dtype != np.uint8
+            or not all(a.flags.c_contiguous for a in (rows, adjacent, back))):
+        raise ValueError("Wrong typed row or gateway arrays for the native readback")
     library = ctypes.CDLL(str(library_path))
     check = library.audit
     count = ctypes.c_uint64
@@ -63,7 +69,6 @@ def audit_records(library_path, rows, adjacent, back):
     check.argtypes = [pointer] * 5 + [count, count, pointer]
     check.restype = None
     totals = (count * 32)()
-    owners = len(adjacent)
     check(rows.ctypes.data, adjacent.ctypes.data, back.ctypes.data, None, None,
           owners, owners, ctypes.addressof(totals))
     if totals[26] or totals[27] or totals[29] != owners:
@@ -93,6 +98,8 @@ def generate(level, seed, fixture):
         raise ValueError("The released kernel requires little-endian geometry and row offsets")
     arrays = topology(level, fixture["native_root"])
     owners = len(arrays[0])
+    if set(fixture["source_sha256"]) != {"joined_run.cpp", "verify_rows.cpp", "joined_decode.py"}:
+        raise ValueError("The kernel, decoder and cross-end verifier require source bindings")
     for name, expected in fixture["source_sha256"].items():
         if sha256((HERE / name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Release source differs from its recorded hash: {name}")

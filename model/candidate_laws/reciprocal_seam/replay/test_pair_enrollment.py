@@ -5,7 +5,7 @@ from hashlib import sha256
 import numpy as np
 import pytest
 
-from . import HERE, observer_record, topology
+from . import HERE, audit_records, generate, observer_record, topology
 from .pair_enrollment import enroll, measurements
 from . import pair_enrollment, shard_pairs
 
@@ -69,17 +69,30 @@ def test_pilot_roster_can_be_formed_with_every_terminal_record_destroyed(monkeyp
     unreadable = rows.copy()
     unreadable[:, 12:17] = 255  # cuts 11–14: three flight steps, analyzer and sector
     monkeypatch.setattr(pair_enrollment, "generate", lambda *args: (unreadable, arrays, {}))
-    monkeypatch.setattr(pair_enrollment, "replay", lambda *args: pytest.fail("Opened the terminal audit"))
     assert pair_enrollment.pilot_roster() == expected
 
 
-@pytest.mark.parametrize("damage", ["partner", "strict_receipt", "refusal", "matching_order", "future"])
+def test_pilot_runner_retains_a_wrong_sign_before_reporting_deposit_mismatch(monkeypatch, pilot_rows):
+    rows, arrays = pilot_rows
+    wrong = rows.copy()
+    wrong[7, 15] ^= 1
+    monkeypatch.setattr(pair_enrollment, "generate", lambda *args: (wrong, arrays, {}))
+    _, pairs, result = pair_enrollment.pilot()
+    assert len(pairs) == result["enrolled_pairs"] == 1
+    assert list(result["opposite"].values()) == [0, 1, 1]
+    assert not result["deposited_run_reproduced"]
+
+
+@pytest.mark.parametrize("damage", ["partner", "strict_receipt", "refusal", "matching_order", "future",
+                                    "primary_witness", "early_analyzer"])
 def test_corrupt_enrollment_fails(bank, damage):
     def read(owner, cut):
         record = bank(owner, cut)
         if owner == 8 and damage == "partner":
             record["gateways"][0]["peer_port"] += 1
         for item in record["timeline"]:
+            if owner == 8 and damage == "primary_witness" and item["event"] == "primary completion":
+                item["receipt_acknowledged"] = False
             if item["event"] != "repeat completion":
                 continue
             if damage == "refusal" and item["outcome"] == "entry refused":
@@ -91,6 +104,8 @@ def test_corrupt_enrollment_fails(bank, damage):
                     item["cut"] = 9 if item["cut"] != 9 else 8
         if owner == 0 and damage == "future":
             record["timeline"].append({"event": "terminal sector read", "cut": 14})
+        if owner == 0 and damage == "early_analyzer":
+            record["timeline"].append({"event": "terminal sector read", "cut": 10})
         return record
 
     with pytest.raises(ValueError):
@@ -161,8 +176,61 @@ def test_shard_coverage_uses_topology_before_reading_terminal_axes(pilot_rows):
     wrong[11, 16] = 0
     with pytest.raises(ValueError, match="weak terminal"):
         shard_pairs.audit(*data[:3], wrong, 0, len(rows))
+    wrong[11, 15] = 255
+    changed = shard_pairs.audit(*data[:3], wrong, 0, len(rows))
+    assert changed["traced_outcomes"]["other terminal sector"] == changed["traced"] == 1
+    assert changed["matched_opposite_X_Y_Z"] == [0, 0, 0]
+    wrong = rows.copy()
+    wrong[3, 12] = 0
+    changed = shard_pairs.audit(*data[:3], wrong, 0, len(rows))
+    assert changed["traced_outcomes"]["failed flight"] == changed["traced"] == 1
+
+
+def test_demoting_a_strict_lower_booking_to_quiet_cannot_remove_a_pair(pilot_rows):
+    rows, (adjacent, back, ports, _) = pilot_rows
+    keys = np.column_stack((np.arange(len(rows)), adjacent))
+    slot = next(i for i, peer in enumerate(adjacent[8]) if peer == 17)
+    remote = back[8, slot]
+    wrong = rows.copy()
+    # Give the lower owner a consistent quiet receipt but leave its partner's
+    # record undisturbed. Then demote both while keeping their 0/2 preloads.
+    wrong[8, 6 + slot] &= 0b11100011
+    for both in (False, True):
+        if both:
+            wrong[17, 6 + remote] &= 0b11100011
+            wrong[17, 6 + remote] |= 16
+        with pytest.raises(ValueError, match="live guard"):
+            shard_pairs.audit(keys, ports, ports[adjacent, back], wrong, 0, len(rows))
+    # Change both inputs to one as well: the forged quiet records now agree
+    # with each other, but contradict the material seen before this service.
+    for owner, local_slot in ((8, slot), (17, remote)):
+        wrong[owner, 6 + local_slot] = int(wrong[owner, 6 + local_slot]) & ~3 | 1
+    with pytest.raises(ValueError, match="Discontinuous repeat-service load"):
+        shard_pairs.audit(keys, ports, ports[adjacent, back], wrong, 0, len(rows))
 
 
 def test_first_shard_must_match_the_release():
     with pytest.raises(ValueError, match="Wrong first shard"):
         shard_pairs.decode(HERE / "pilot.json", "level13")
+
+
+def test_source_and_chart_identity_precede_readback_or_enrollment(pilot_rows):
+    rows, (adjacent, back, ports, _) = pilot_rows
+    with pytest.raises(ValueError, match="typed row"):
+        audit_records("unused", rows[:, :16], adjacent, back)
+    with pytest.raises(ValueError, match="typed row"):
+        audit_records("unused", rows, adjacent[:, ::-1], back)
+    fixture = json.loads((HERE / "pilot.json").read_text())
+    del fixture["source_sha256"]["joined_run.cpp"]
+    with pytest.raises(ValueError, match="source bindings"):
+        generate(0, 0, fixture)
+    keys = np.column_stack((np.arange(len(rows)), adjacent))
+    keys[8, 1 + np.where(adjacent[8] == 17)[0][0]] = 8
+    with pytest.raises(ValueError, match="physical gateway"):
+        shard_pairs.audit(keys, ports, ports[adjacent, back], rows, 0, len(rows))
+
+
+def test_repeated_roster_entry_is_rejected(bank):
+    _, pairs = enroll(bank, 20)
+    with pytest.raises(ValueError, match="two enrolled trials"):
+        measurements(bank, pairs + pairs)

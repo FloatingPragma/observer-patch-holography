@@ -2,9 +2,10 @@
 
 from collections import Counter
 from dataclasses import dataclass
+from hashlib import sha256
 import json
 
-from . import HERE, generate, observer_record, replay
+from . import HERE, generate, observer_record
 
 
 @dataclass(frozen=True)
@@ -29,7 +30,8 @@ def indexed(record, event, key):
 def read_cut(read, owner, cut):
     record = read(owner, cut)
     if (record["owner"] != str(owner) or record["round_cut"] != cut
-            or any(item["cut"] > cut for item in record["timeline"])):
+            or any(item["cut"] > cut or (item["event"] == "terminal sector read" and item["cut"] != 14)
+                   for item in record["timeline"])):
         raise ValueError("Wrong observer or unavailable record at the booked cut")
     return record
 
@@ -47,6 +49,9 @@ def enroll(read, owners):
         if (len(history["gateways"]) != 3 or set(chart) != {0, 1, 2}
                 or set(prior) != {0, 1, 2} or set(observed) != {0, 1, 2}
                 or {g["slot"] for g in chart.values()} != {0, 1, 2}
+                or len({g["local_port"] for g in chart.values()}) != 3
+                or any(type(g[k]) is not int or g[k] not in range(12)
+                       for g in chart.values() for k in ("local_port", "peer_port"))
                 or len({g["owner"] for g in chart.values()}) != 3):
             raise ValueError("Incomplete gateway or completion records")
         gateways.append(chart)
@@ -76,10 +81,16 @@ def enroll(read, owners):
             endpoints = [(left, gateway["slot"]), (right, back["slot"])]
             primaries = [previous[owner][slot] for owner, slot in endpoints]
             appointments = [repeat[owner][slot] for owner, slot in endpoints]
-            mark = primaries[0]["outcome"]
-            if (mark not in ("quiet", "strict") or primaries[1]["outcome"] != mark
-                    or primaries[0]["cut"] != primaries[1]["cut"]):
-                raise ValueError("Disagreeing primary receipts for this seam")
+            primary_loads = [e["local_material_load_before_service"] for e in primaries]
+            if any(type(x) is not int or x not in (0, 1, 2) for x in primary_loads):
+                raise ValueError("Invalid primary input load")
+            mark = "strict" if sorted(primary_loads) == [0, 2] else "quiet"
+            for side, event in enumerate(primaries):
+                if (event["outcome"] != mark or event["cut"] not in range(1, 5)
+                        or event["cut"] != primaries[0]["cut"]
+                        or event["receipt_acknowledged"] is not True
+                        or event["own_receipt_load_after_echo"] != 2 * ((side == 0) == (mark == "strict"))):
+                    raise ValueError("Disagreeing primary receipts for this seam")
             loads = [e["local_material_load_before_service"] for e in appointments]
             if any(type(x) is not int or x not in (0, 1, 2) for x in loads):
                 raise ValueError("Invalid input load")
@@ -108,6 +119,9 @@ def measurements(read, pairs):
     outcomes = Counter()
     opposite = Counter()
     events = []
+    destinations = [end for pair in pairs for end in pair.destinations]
+    if len(set(destinations)) != len(destinations):
+        raise ValueError("A terminal stock cannot supply two enrolled trials")
     for pair in pairs:
         if (pair.cut not in (8, 9, 10) or sorted(pair.loads) != [0, 2]
                 or len(pair.routes) != 2 or any(len(r) != 4 for r in pair.routes)
@@ -173,15 +187,20 @@ def pilot_roster():
 
 def pilot():
     fixture = json.loads((HERE / "pilot.json").read_text())
-    _, rows, arrays = replay(fixture["level"], fixture["seed"], fixture)
+    rows, arrays, summary = generate(fixture["level"], fixture["seed"], fixture)
 
     def read(owner, cut):
         return observer_record(owner, cut, rows, arrays)
 
     counts, pairs = enroll_rows(rows, arrays)
-    return counts, pairs, measurements(read, pairs)
+    measured = measurements(read, pairs)
+    measured["deposited_run_reproduced"] = (sha256(rows.tobytes()).hexdigest() == fixture["observed_rows_sha256"]
+                                            and summary == fixture["summary"])
+    return counts, pairs, measured
 
 
 if __name__ == "__main__":
     counts, pairs, measured = pilot()
     print(json.dumps({"repeat_bookings": counts, "terminal": measured}, indent=2))
+    if not measured["deposited_run_reproduced"]:
+        raise SystemExit("These results differ from the deposited pilot")
