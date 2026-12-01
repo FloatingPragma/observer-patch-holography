@@ -22,6 +22,11 @@ READOUTS = {
                                        "changed_law/biased_pair_fixed_area_entropy_slope_nats", None),
     "n4_register": ("Held detector click fraction at the supplied contrast on seam (0,1)",
                     "model/experiments/mamenas_visser/results.json", "commutator_click/held_full/frequency", None),
+    "frame_transport": ("Calculated total variation of the port readings of a load of port load −3 shared by two cells "
+                        "of the 20-cell federation after a weak full turn by the declared turn service in one cell, "
+                        "largest of four waits",
+                        "model/candidate_laws/frame_transport/results.json",
+                        "central_words/records_on_a_load_shared_by_two_cells/total_variation/b/weak_full_turn", None),
     "private_record_walk": ("Home-pair probability with eight sharp comparison signs at exposure 37",
                             "model/candidate_laws/private_record_walk/results.json",
                             "appointments/37/sharp_home", None),

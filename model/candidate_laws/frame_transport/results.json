@@ -1,0 +1,920 @@
+{
+ "candidate": "frame_transport",
+ "registers": {
+  "species": [
+   {
+    "name": "registered",
+    "port_load": 0,
+    "flux_per_face": 0,
+    "occupation": "stack",
+    "port_states": 3,
+    "memory_states": 11,
+    "agreement_energy": 8.0
+   },
+   {
+    "name": "a",
+    "port_load": 2,
+    "flux_per_face": 2,
+    "occupation": "exclusion",
+    "port_states": 2,
+    "memory_states": 7,
+    "agreement_energy": 8.0
+   },
+   {
+    "name": "b",
+    "port_load": -3,
+    "flux_per_face": 7,
+    "occupation": "exclusion",
+    "port_states": 2,
+    "memory_states": 7,
+    "agreement_energy": 8.0
+   }
+  ],
+  "flux_unit": "2 pi / 20",
+  "unit_port_load_flux_per_face": 11,
+  "faces": 20,
+  "cell_seams_with_a_link_phase": 19,
+  "port_register_states": 12,
+  "seam_register_states": 539,
+  "one_excitation_registers_on_the_cell": 36
+ },
+ "interval_echo_identity": {
+  "one_load_generator_minus_interval_echo": {
+   "one cell": 0.0,
+   "20 cells": 0.0,
+   "80 cells": 0.0,
+   "320 cells": 0.0
+  },
+  "registers": "the ports of Interval Echo with species index 0",
+  "rotations_minus_interval_echo": 0.0,
+  "couplings_between_species": 0,
+  "framed_seam_term_on_empty_ports_with_blank_memory": 0.0,
+  "largest_residual_below": 1e-10
+ },
+ "seam_law": {
+  "registered": {
+   "local_states": 99,
+   "directed_seams": 60,
+   "link_phases": [
+    0
+   ],
+   "largest_output_imbalance": 1,
+   "strict_inputs": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "local_states": 28,
+   "directed_seams": 60,
+   "link_phases": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+   ],
+   "largest_output_imbalance": 1,
+   "strict_inputs": [],
+   "largest_residual_below": 1e-10,
+   "reversal_without_the_exchange_sign_misses_by": 1.414214
+  },
+  "b": {
+   "local_states": 28,
+   "directed_seams": 60,
+   "link_phases": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19
+   ],
+   "largest_output_imbalance": 1,
+   "strict_inputs": [],
+   "largest_residual_below": 1e-10,
+   "reversal_without_the_exchange_sign_misses_by": 1.414214
+  }
+ },
+ "harness_by_species": {
+  "registered": {
+   "hermitian": "pass",
+   "locality": "pass",
+   "rotations": "pass",
+   "federation": "pass",
+   "rank_three_response": "pass",
+   "levels": "levels above the lowest: 1.381966 x3, 3.000000 x5, 3.618034 x3"
+  },
+  "a": {
+   "hermitian": "pass",
+   "locality": "pass",
+   "rotations": "pass",
+   "federation": "pass",
+   "rank_three_response": "fail",
+   "levels": "levels above the lowest: 2.000000 x5, 2.927051 x4"
+  },
+  "b": {
+   "hermitian": "pass",
+   "locality": "pass",
+   "rotations": "pass",
+   "federation": "pass",
+   "rank_three_response": "fail",
+   "levels": "levels above the lowest: 0.726543 x6, 2.853170 x4"
+  },
+  "whole_sector_without_agreement_energy_on_the_framed_loads": {
+   "rank_three_response": "fail",
+   "levels": "levels above the lowest: 0.494689 x2, 1.221232 x6, 2.000000 x5, 2.927051 x4"
+  }
+ },
+ "rotation_products": {
+  "port_permutations_that_commute_with_the_generator_without_port_phases": {
+   "registered": 60,
+   "a": 1,
+   "b": 1
+  },
+  "pairs_of_half_turns_about_perpendicular_axes": 15,
+  "sign_between_the_two_orders_of_such_a_pair": {
+   "registered": [
+    1
+   ],
+   "a": [
+    1
+   ],
+   "b": [
+    -1
+   ]
+  },
+  "product_phase_defect_across_all_registers": 2.0,
+  "largest_residual_below": 1e-10
+ },
+ "band": {
+  "registered_witness": {
+   "port_to_candidate_map": "ports of species 0",
+   "one_load_scalar_offset": 48.0,
+   "lifted_rank": 3
+  },
+  "slow_level": 1.381966,
+  "registered": {
+   "registered_witness_on_this_species": "returns",
+   "mean_generator_of_fair_address_writes": "-L/2",
+   "intertwiners_with_half_the_laplacian": 44,
+   "intertwiners_that_carry_the_slow_band": 9,
+   "nearest_level_to_the_slow_level": 0.0,
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "registered_witness_on_this_species": "stops: levels above the lowest: 2.000000 x5, 2.927051 x4",
+   "mean_generator_of_fair_address_writes": "-L/2",
+   "intertwiners_with_half_the_laplacian": 12,
+   "intertwiners_that_carry_the_slow_band": 0,
+   "nearest_level_to_the_slow_level": 0.690983,
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "registered_witness_on_this_species": "stops: levels above the lowest: 0.726543 x6, 2.853170 x4",
+   "mean_generator_of_fair_address_writes": "-L/2",
+   "intertwiners_with_half_the_laplacian": 0,
+   "intertwiners_that_carry_the_slow_band": 0,
+   "nearest_level_to_the_slow_level": 0.196294,
+   "largest_residual_below": 1e-10
+  }
+ },
+ "records": {
+  "registered": {
+   "contrasts_read": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+   ],
+   "inputs_of_contrast_two": 2,
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "contrasts_read": [
+    -1,
+    0,
+    1
+   ],
+   "inputs_of_contrast_two": 0,
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "contrasts_read": [
+    -1,
+    0,
+    1
+   ],
+   "inputs_of_contrast_two": 0,
+   "largest_residual_below": 1e-10
+  }
+ },
+ "local_operations": {
+  "registered": {
+   "local_states": 99,
+   "adaptive_branches": 81,
+   "seam_phases": 1,
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "local_states": 28,
+   "adaptive_branches": 16,
+   "seam_phases": 10,
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "local_states": 28,
+   "adaptive_branches": 16,
+   "seam_phases": 15,
+   "largest_residual_below": 1e-10
+  }
+ },
+ "flow": {
+  "sectors": [
+   {
+    "sector": "one registered load, one cell",
+    "states": 12,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one registered load, 20 cells",
+    "states": 240,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one a load, one cell",
+    "states": 12,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one a load, 20 cells",
+    "states": 240,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one b load, one cell",
+    "states": 12,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one b load, 20 cells",
+    "states": 240,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "2 a loads, one cell",
+    "states": 66,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "3 a loads, one cell",
+    "states": 220,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "2 b loads, one cell",
+    "states": 66,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "3 b loads, one cell",
+    "states": 220,
+    "asymmetry": 0.0
+   }
+  ],
+  "largest_residual_below": 1e-10
+ },
+ "public_events": {
+  "registered": {
+   "histories": 9,
+   "histories_of_the_refinement": 17,
+   "probe_coordinates": 9801,
+   "seam_phases": 1,
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "histories": 4,
+   "histories_of_the_refinement": 7,
+   "probe_coordinates": 784,
+   "seam_phases": 10,
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "histories": 4,
+   "histories_of_the_refinement": 7,
+   "probe_coordinates": 784,
+   "seam_phases": 15,
+   "largest_residual_below": 1e-10
+  }
+ },
+ "port_turn_service": {
+  "least_cost_levels": {
+   "a": {
+    "cost": 0.690983,
+    "states": 3
+   },
+   "b": {
+    "cost": 1.185672,
+    "states": 2
+   }
+  },
+  "levels_of_one_load": {
+   "registered": [
+    [
+     0.0,
+     1
+    ],
+    [
+     1.381966,
+     3
+    ],
+    [
+     3.0,
+     5
+    ],
+    [
+     3.618034,
+     3
+    ]
+   ],
+   "a": [
+    [
+     0.690983,
+     3
+    ],
+    [
+     2.690983,
+     5
+    ],
+    [
+     3.618034,
+     4
+    ]
+   ],
+   "b": [
+    [
+     1.185672,
+     2
+    ],
+    [
+     1.912215,
+     6
+    ],
+    [
+     4.038842,
+     4
+    ]
+   ]
+  },
+  "twelve_turns": {
+   "rank": 12,
+   "closure": 12,
+   "centre": 1,
+   "visible_in_records": 12,
+   "trace_form": [
+    0.1,
+    2.5
+   ],
+   "brackets_checked": 66,
+   "rotation_identities_checked": 720,
+   "sum_of_the_twelve": [
+    2,
+    2,
+    2,
+    -3,
+    -3
+   ],
+   "levels_of_one_turn": [
+    -0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.5
+   ]
+  },
+  "one_species_alone": {
+   "a": {
+    "rank": 9,
+    "closure": 9,
+    "centre": 1,
+    "visible_in_records": 8
+   },
+   "b": {
+    "rank": 4,
+    "closure": 4,
+    "centre": 1,
+    "visible_in_records": 3
+   }
+  },
+  "with_the_occupation_of_one_species_at_port_0": {
+   "rank": 13,
+   "closure": 13,
+   "centre": 2,
+   "visible_in_records": 12
+  },
+  "bare_port_occupations_with_the_flow": {
+   "registered": {
+    "rank": 13,
+    "closure": 144,
+    "centre": 1,
+    "visible_in_records": 143
+   },
+   "a": {
+    "rank": 13,
+    "closure": 144,
+    "centre": 1,
+    "visible_in_records": 143
+   },
+   "b": {
+    "rank": 13,
+    "closure": 144,
+    "centre": 1,
+    "visible_in_records": 143
+   }
+  },
+  "bare_port_phase_as_a_turn": {
+   "strength": 0.05,
+   "turn_angle": 1.0,
+   "a": {
+    "leak_out_of_the_least_cost_level": 0.001225,
+    "operator_error_against_the_turn": 0.015578
+   },
+   "b": {
+    "leak_out_of_the_least_cost_level": 0.004277,
+    "operator_error_against_the_turn": 0.062309
+   }
+  },
+  "interval_echo_source_reaches_levels_of_states": {
+   "registered": [
+    3,
+    3
+   ],
+   "a": [
+    3,
+    5,
+    4
+   ],
+   "b": [
+    2,
+    6,
+    4
+   ]
+  },
+  "port_reading_after_opposite_turns": {
+   "a": {
+    "turn_angle": 0.41,
+    "largest_total_variation": 0.09067,
+    "ports_whose_turn_changes_the_reading": 10
+   },
+   "b": {
+    "turn_angle": 0.41,
+    "largest_total_variation": 0.083535,
+    "ports_whose_turn_changes_the_reading": 10
+   }
+  },
+  "largest_residual_below": 1e-10
+ },
+ "central_words": {
+  "ranks_on_three_levels_two_levels_and_jointly": [
+   9,
+   4,
+   12
+  ],
+  "word_labels": [
+   "centre turns of the three levels",
+   "weak full turns of the two levels",
+   "sixth turns of the common circle"
+  ],
+  "identity_words_are_the_multiples_of": [
+   2,
+   1,
+   1
+  ],
+  "order_of_the_group_of_identity_words": 6,
+  "schedules": {
+   "512": {
+    "largest_word_error_below": 1e-05,
+    "identity_words": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      1,
+      0,
+      2
+     ],
+     [
+      1,
+      1,
+      5
+     ],
+     [
+      2,
+      0,
+      4
+     ],
+     [
+      2,
+      1,
+      1
+     ]
+    ],
+    "weak_half_turn_distance_from_identity": 1.414213,
+    "weak_full_turn_distance_from_identity": 2.0
+   },
+   "2048": {
+    "largest_word_error_below": 1e-06,
+    "identity_words": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      1,
+      0,
+      2
+     ],
+     [
+      1,
+      1,
+      5
+     ],
+     [
+      2,
+      0,
+      4
+     ],
+     [
+      2,
+      1,
+      1
+     ]
+    ],
+    "weak_half_turn_distance_from_identity": 1.414214,
+    "weak_full_turn_distance_from_identity": 2.0
+   }
+  },
+  "weak_casimir_on_the_two_levels": [
+   0.75,
+   0.75
+  ],
+  "common_circle_on_the_three_and_the_two_levels": [
+   2,
+   -3
+  ],
+  "half_turn_squared": {
+   "a": [
+    [
+     -0.5,
+     -0.866025
+    ],
+    [
+     -0.5,
+     0.866025
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "b": [
+    [
+     -1.0,
+     0.0
+    ]
+   ]
+  },
+  "records_on_a_load_shared_by_two_cells": {
+   "cells": 20,
+   "seam_between_the_two_cells": [
+    1,
+    82
+   ],
+   "waits": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+   ],
+   "words_that_change_a_port_reading": 30,
+   "words": 36,
+   "smallest_change": 0.247065,
+   "total_variation": {
+    "a": {
+     "weak_full_turn": 0.0,
+     "centre_turn_of_the_three_levels": 0.247065,
+     "sixth_turn_of_the_common_circle": 0.247065,
+     "generator_of_the_identity_words": 0.0
+    },
+    "b": {
+     "weak_full_turn": 0.278011,
+     "centre_turn_of_the_three_levels": 0.0,
+     "sixth_turn_of_the_common_circle": 0.278011,
+     "generator_of_the_identity_words": 0.0
+    }
+   }
+  },
+  "loop_phases": {
+   "flux_per_face": {
+    "a": 2,
+    "b": 7
+   },
+   "central_elements": 20,
+   "faces_whose_loop_is_the_weak_full_turn": 10,
+   "orders_of_the_loop_elements": [
+    1,
+    2,
+    4,
+    5,
+    10,
+    20
+   ],
+   "loops_with_determinant_one_on_each_block": [
+    0,
+    10
+   ],
+   "loops_that_are_a_centre_turn_of_the_three_levels_alone": []
+  },
+  "largest_residual_below": 1e-10
+ },
+ "matter": {
+  "one_load": {
+   "a": {
+    "states": 3,
+    "directions_of_the_traceless_turns": 8,
+    "common_circle": 2
+   },
+   "b": {
+    "states": 2,
+    "directions_of_the_traceless_turns": 3,
+    "common_circle": -3
+   }
+  },
+  "fillings": {
+   "agreement_energy_8": {
+    "loads": {
+     "1 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 3,
+      "gap_above": 2.0,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true
+     },
+     "2 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 3,
+      "gap_above": 0.607694,
+      "weight_in_the_exterior_power": 0.387583,
+      "obeys_the_brackets_of_the_twelve_turns": false,
+      "read_on_one_seam": 0.987523
+     },
+     "3 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 1,
+      "gap_above": 0.006752,
+      "weight_in_the_exterior_power": 0.0,
+      "obeys_the_brackets_of_the_twelve_turns": false,
+      "read_on_one_face": 0.989771
+     },
+     "1 b": {
+      "states_of_the_lowest_level": 2,
+      "states_of_the_exterior_power": 2,
+      "gap_above": 0.726543,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true
+     },
+     "2 b": {
+      "states_of_the_lowest_level": 1,
+      "states_of_the_exterior_power": 1,
+      "gap_above": 0.386734,
+      "weight_in_the_exterior_power": 0.652867,
+      "obeys_the_brackets_of_the_twelve_turns": true,
+      "read_on_one_seam": 0.996075
+     }
+    },
+    "fillings": 11,
+    "fillings_with_the_states_of_the_exterior_algebra": 8,
+    "fillings_that_also_obey_the_brackets": 5,
+    "those_fillings": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "agreement_energy_0": {
+    "loads": {
+     "1 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 3,
+      "gap_above": 2.0,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true
+     },
+     "2 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 3,
+      "gap_above": 2.0,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true,
+      "read_on_one_seam": 0.297746
+     },
+     "3 a": {
+      "states_of_the_lowest_level": 1,
+      "states_of_the_exterior_power": 1,
+      "gap_above": 2.0,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true,
+      "read_on_one_face": 0.013197
+     },
+     "1 b": {
+      "states_of_the_lowest_level": 2,
+      "states_of_the_exterior_power": 2,
+      "gap_above": 0.726543,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true
+     },
+     "2 b": {
+      "states_of_the_lowest_level": 1,
+      "states_of_the_exterior_power": 1,
+      "gap_above": 0.726543,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true,
+      "read_on_one_seam": 0.603006
+     }
+    },
+    "fillings": 11,
+    "fillings_with_the_states_of_the_exterior_algebra": 11,
+    "fillings_that_also_obey_the_brackets": 11,
+    "those_fillings": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  "three_a_loads_have_one_lowest_state_up_to_agreement_energy": 1.2309,
+  "turn_through_360_degrees": {
+   "a": {
+    "one_load": 1.0,
+    "two_loads": 1.0,
+    "exchange_sign_of_a_filled_seam": -1
+   },
+   "b": {
+    "one_load": -1.0,
+    "two_loads": 1.0,
+    "exchange_sign_of_a_filled_seam": -1
+   }
+  },
+  "handedness": {
+   "a": {
+    "reflections": 60,
+    "reflections_that_preserve_the_generator": 0,
+    "with_complex_conjugation": 60
+   },
+   "b": {
+    "reflections": 60,
+    "reflections_that_preserve_the_generator": 0,
+    "with_complex_conjugation": 60
+   }
+  },
+  "transport_between_two_cells_of_the_20_cell_federation": {
+   "a": {
+    "directions_of_the_level": 3,
+    "directions_the_seam_passes": 1,
+    "amplitude": 0.125,
+    "coupling_to_higher_levels": 0.490268,
+    "weight_of_the_lowest_levels_of_the_federation_in_the_least_cost_levels": 0.98914,
+    "read_outside_the_least_cost_levels_after_waits": {
+     "1": [
+      0.022825,
+      0.051084
+     ],
+     "5": [
+      0.014938,
+      0.046258
+     ],
+     "20": [
+      0.010452,
+      0.038514
+     ]
+    }
+   },
+   "b": {
+    "directions_of_the_level": 2,
+    "directions_the_seam_passes": 1,
+    "amplitude": 0.083333,
+    "coupling_to_higher_levels": 0.492692,
+    "weight_of_the_lowest_levels_of_the_federation_in_the_least_cost_levels": 0.958271,
+    "read_outside_the_least_cost_levels_after_waits": {
+     "1": [
+      0.013726,
+      0.087072
+     ],
+     "5": [
+      0.008014,
+      0.186873
+     ],
+     "20": [
+      0.017966,
+      0.145962
+     ]
+    }
+   }
+  },
+  "three_state_level_of_the_registered_load": 1.381966,
+  "largest_residual_below": 1e-10
+ }
+}
