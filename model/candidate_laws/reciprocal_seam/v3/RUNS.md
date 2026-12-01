@@ -6,6 +6,8 @@ The local measurements now include calibrated material-clock frequencies, authen
 
 ## Complete observer histories
 
+The four complete spheres require 13, 28, 56 and 106 addressed entries per directed gateway per comparison, even if each origin can take any equally early route. With one entry per gateway, a local FIFO reproduces eventual loads but changes first-arrival and closure records. A separate bounded service lets a receiver certify completion by acquiring each reachable owner's three gateway disclosures. [Proof, measured costs and withholding controls](transport/README.md)
+
 The [observed-excitation catalogue](OBSERVED_EXCITATIONS.md) records which detector changed at which observer. The [clock calibration note](clocks/UNITS.md) gives the measured frequencies, the remaining freedom in seconds per update and a two-range experiment for measuring a speed relative to light.
 
 All four spheres used the native seed 2026120113. The scheduled simulator copied measured values from the required previous versions until every observer sealed. All four preparations reproduced their previously recorded v2 material digests. An independent computation checked every v3 arrival version, measured value and selected supplying port. At levels 1 and 2, two additional asynchronous dispatch orders also reproduced the complete journals. Each table entry for depth counts productive updates in one observer's history. Each observer then makes one closure entry. [Manifest, timings and digests](runs/manifest.json) · [Archive layout, replay and data reader](runs/README.md)
