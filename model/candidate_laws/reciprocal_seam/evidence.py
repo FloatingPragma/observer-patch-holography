@@ -1,42 +1,30 @@
-"""Premise declarations for the archived reciprocal-grant preparation."""
+"""Premises for the coupled Reciprocal Seam release. Scopes refer to its booked interface."""
 
 SPEC = "SPEC.md"
-REPLAY = "replay/joined_run.cpp"
-ARCHIVE = "../../../docs/research/LSS202_DATA.md#joined-law"
-AUDIT = "level13_audit.json"
+FINDINGS = "FINDINGS.md"
+REPLAY = "coupled/coupled_run.cpp"
 
 PREMISES = {
     "PR-01": {
         "status": "partial",
-        "note": (
-            "Both observers must vote for the same gateway before service. Grants in a fixed "
-            "round have disjoint owners, so permuting those deliveries preserves the public "
-            "records. Each strict repair lowers the sum of squared loads by two. "
-            "Joinability of competing repairs across rounds or interleaved transfers remains open."
-        ),
-        "evidence": [SPEC, REPLAY, ARCHIVE, AUDIT],
+        "note": "A sealed generation contains finitely many opportunities. Conflicting supports are ordered by their enrollment ballots. Incomparable services commute and each served or declined request leaves the pending list. The pilot tested legal changes of delivery order. General multi-generation repair and overlapping material forks without these priorities require a different proof.",
+        "evidence": [SPEC, REPLAY, FINDINGS],
     },
     "PR-02": {
         "status": "partial",
-        "note": (
-            "The two sharp endpoint loads distinguish receipt orientations. Observers recover "
-            "the typed outcome by comparing that reading with their earlier completion record "
-            "on the same gateway. "
-            "The archive checks these local records through the declared cuts. A complete shared "
-            "algebra for wider histories and refinements remains open."
-        ),
-        "evidence": [SPEC, ARCHIVE, AUDIT],
+        "note": "Typed reciprocal receipts, native port addresses and terminal binary effects have operational readbacks. Incompatible destructive detector settings use distinct preparations. A complete local public algebra with natural restrictions on every refined history is a wider premise.",
+        "evidence": [SPEC, "coupled/row_schema.json", FINDINGS],
+    },
+    "PR-11": {
+        "status": "fulfilled",
+        "note": "The cell classification imports the compact reductive splitting, compact connected exponential map and compact-simple dimension list specified by the gauge paper. On the declared block action there is also a direct identification by trace and dimension.",
+        "evidence": ["../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex", "coupled/gauge/atomic-rechart.json", FINDINGS],
     },
     "PR-44": {
         "status": "partial",
-        "note": (
-            "Each grant uses two observers and their declared port and seam registers. "
-            "Whole-stock swaps carry the enrolled stock and its correlations across the physical "
-            "gateway. The cut-by-cut dependence bound uses the supplied bookings and readout menu."
-        ),
-        "evidence": [SPEC, REPLAY, ARCHIVE],
+        "note": "The paired code or formed stock, its matched reference, and each authorized comparison have explicit finite supports. Cross-end readbacks and protected partner custody were audited. Wider local-operation and refinement menus require further attachment.",
+        "evidence": [SPEC, REPLAY, FINDINGS],
     },
 }
 
-# The joint tests need a common process with additional clock, matter and current evidence.
 JOINT = {}
