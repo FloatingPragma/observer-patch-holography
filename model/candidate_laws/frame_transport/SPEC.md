@@ -91,6 +91,8 @@ Test separately the write before the port reading on **every** fixed ordered pai
 
 For the intact fillings, compare a family of instruments that retain a port label on every call. Independently for each occupied species replace the native port effect by its mixture with a uniform draw, giving the native effect weight `s`. Use the positive square roots as the operations in the known local chart. Test the complete port effects, endpoint probabilities and optimal reference recovery at strengths 0, 1/4, 1/2, 3/4 and 1 and derive the bound for the full interval. Compare instruments with the same effects, including strong port measurement with classical noise added to the label. The strength is an apparatus choice. No physical comparison value selects it.
 
+On a write that splits two −3 loads beside vacuum, compare both observers' port readings in the common gateway chart. Include all equal-port and unequal-port outcomes, determine the smallest coincidence probability compatible with separable two-load preparations under that reader, and repeat the two readings on the conditional output. This distinguishes correlations created by a write from correlations that survive its port record.
+
 ## Records
 
 Observers read the load of each species at a port and the written label of each seam memory. A written label reads the contrast of the two loads the seam held. On the registered load the readers, clocks and services are Interval Echo's. No reading compares a load a with a load b: the two counts are conserved separately, and a relative phase between them enters no record without a reference that carries both.
