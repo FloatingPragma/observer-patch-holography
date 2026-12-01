@@ -39,6 +39,10 @@ The fillings are those of loads that do not act on each other. The registered ca
 
 A gateway writes when the counts of a framed species at its two observers differ by two or more: one load moves to the observer with fewer. Of the 78 pairs of blocks, 37 admit a write. Each of them keeps the class sum modulo six, in 21 channels by class. A write with two +2 loads beside none turns the conjugate of u_R into two d_R. A write with two −3 loads beside none turns the conjugate of e_R into two blocks with the labels of the conjugate of L. The exchange of whole contents changes no block.
 
+## The class as a record
+
+The class of a content is a function of its two counts, which its observer reads. It is also recorded on the gateways. The class that a service carries across a gateway is a function of its shared record, and the class of an observer's content equals its class at the start plus the signed sum of the registers of its three gateways, at every service of the nine runs below. A write changes the classes of its two observers by a conjugate pair: +2 and −2 for a +2 load, 3 and 3 for a −3 load. Ten writes of these runs make a conjugate pair from two contents of class zero, with the classes 1 and 5, 2 and 4, or 3 and 3. No write ends in two contents of class zero. [Class register](../gateways.py) · [Receipt, section gateways](../results.json)
+
 ## The registered load of a cell
 
 | Band of deviations from one unit per port | Modes | Acts on | Weight against the port turn | Rate of the registered repair |

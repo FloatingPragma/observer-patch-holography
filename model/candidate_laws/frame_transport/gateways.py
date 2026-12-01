@@ -25,12 +25,17 @@ Charts. An observer is charted from one of its gateway ports: that port goes to 
 gateway ports to the least position. The chart of a gateway is the map from the chart of one end to the chart of
 the other. It uses the incidence of the cell and the three gateway ports of each end.
 
+The class register. The class of a content is 3 × (loads of port load −3) − 2 × (loads of port load +2) modulo 6.
+The class that one service carries from the first end of a gateway to the second is a function of its shared
+record, and the register of a gateway is the sum of these classes over its services. The class of an observer's
+content is then its class at the start plus the signed sum of the registers of its three gateways.
+
 The service is declared. Through the one seam of a gateway the exchange of whole contents is a word of twelve
 visits, which is not compiled here.
 """
 from __future__ import annotations
 
-from collections import deque
+from collections import Counter, deque
 from functools import lru_cache
 from itertools import combinations
 
@@ -143,6 +148,59 @@ class Sphere:
                     stack.append(y)
         carried = all(maps[c][pu] == pv for c, pu, pv in zip(self.chart, self.pu, self.pv))
         return len(found), carried
+
+
+def order_of(rotation):
+    """The order of a rotation of the cell, from the cycles of its port map."""
+    maps, _, _, _ = group()
+    order, seen = 1, set()
+    for p in range(PORTS):
+        length, q = 0, p
+        while q not in seen:
+            seen.add(q)
+            q, length = maps[rotation][q], length + 1
+        if length:
+            order = order * length // np.gcd(order, length)
+    return int(order)
+
+
+def loops_of_observers(sphere):
+    """The loops of five or six observers around the corners of the federation, with the rotation around each.
+
+    A loop is the shortest closed path through two gateways of one observer. A content carried once around it
+    arrives with every port p of its loads at port r(p), for the rotation r of the loop.
+    """
+    _, product, inverse, identity = group()
+    step, across = {}, [[] for _ in range(sphere.cells)]
+    for g in range(sphere.gates):
+        u, v = int(sphere.gu[g]), int(sphere.gv[g])
+        step[u, v], step[v, u] = int(sphere.chart[g]), int(inverse[sphere.chart[g]])
+        across[u].append(v)
+        across[v].append(u)
+    found = {}
+    for c in range(sphere.cells):
+        for a, b in combinations(across[c], 2):
+            back = {a: None}
+            todo = deque([a])
+            while b not in back:
+                x = todo.popleft()
+                for y in across[x]:
+                    if y != c and y not in back:
+                        back[y] = x
+                        todo.append(y)
+            path = [b]
+            while back[path[-1]] is not None:
+                path.append(back[path[-1]])
+            found.setdefault(frozenset([c, *path]), [c, *reversed(path)])
+    if len(found) != sphere.gates - sphere.cells + 2:
+        raise ArithmeticError('the loops of observers are not the faces of a sphere')
+    out = []
+    for loop in found.values():
+        around = identity
+        for x, y in zip(loop, loop[1:] + loop[:1]):
+            around = int(product[step[x, y], around])
+        out.append((len(loop), order_of(around)))
+    return out
 
 
 def coin(seed, gate, event):
@@ -393,6 +451,89 @@ def contents_in_an_empty_federation(rounds=60):
     return out
 
 
+# ------------------------------------------------------------------------------------------- the class register
+def klass(plus_2, minus_3):
+    """The class of a content: six times its hypercharge, modulo 6."""
+    return (3 * minus_3 - 2 * plus_2) % 6
+
+
+def twist(record):
+    """The class that one service carries from the first end of a gateway to the second, from its shared record."""
+    da, db, bit = record
+    wa = ((da > 0) - (da < 0)) * (abs(da) >= 2)
+    wb = ((db > 0) - (db < 0)) * (abs(db) >= 2)
+    return (3 * wb - 2 * wa + bit * (3 * (db - 2 * wb) - 2 * (da - 2 * wa))) % 6
+
+
+def ball(sphere, centre, radius):
+    """The observers within ``radius`` gateways of one observer."""
+    far = distances_from(sphere, centre)
+    return {c for c, d in far.items() if d <= radius}
+
+
+def class_register():
+    """The class of every content against the registers of its gateways, at every service and on every ball."""
+    out = {'class_of_a_content': '3 × (loads of port load −3) − 2 × (loads of port load +2), modulo 6',
+           'register_of_a_gateway': 'the sum over its services of the class carried from its first end to its '
+                                    'second, a function of the shared record of each service',
+           'regions': 'the ball of observers within 1 to 4 gateways of every observer, once repair is complete'}
+    channels = Counter()
+    for level in LEVELS:
+        sphere = Sphere(level)
+        entry = {}
+        for seed in SEEDS:
+            first, last, records = run_counts(sphere, seed)
+            origin = [klass(a, b) for a, b in zip(*first)]
+            na, nb = list(first[0]), list(first[1])
+            register = [0] * sphere.gates
+            ends = wrong = unequal = 0
+            for event, row in enumerate(records):
+                for gates in sphere.by_colour:
+                    for g in gates:
+                        g = int(g)
+                        u, v = int(sphere.gu[g]), int(sphere.gv[g])
+                        before = (klass(na[u], nb[u]), klass(na[v], nb[v]))
+                        da, db = na[u] - na[v], nb[u] - nb[v]
+                        if abs(da) >= 2 or abs(db) >= 2:
+                            wa = ((da > 0) - (da < 0)) * (abs(da) >= 2)
+                            wb = ((db > 0) - (db < 0)) * (abs(db) >= 2)
+                            after = (klass(na[u] - wa, nb[u] - wb), klass(na[v] + wa, nb[v] + wb))
+                            channels[tuple(sorted(before)), tuple(sorted(after))] += 1
+                        if serve_counts(sphere, na, nb, g, event, seed) != row[g]:
+                            raise ArithmeticError('the replay of the count law differs from its records')
+                        carried = twist(row[g])
+                        unequal += (klass(na[v], nb[v]) - before[1] - carried) % 6 != 0
+                        unequal += (before[0] - klass(na[u], nb[u]) - carried) % 6 != 0
+                        register[g] = (register[g] + carried) % 6
+                        for c in (u, v):
+                            flux = sum(register[h] if int(sphere.gv[h]) == c else -register[h] for h in sphere.at[c])
+                            wrong += (klass(na[c], nb[c]) - origin[c] - flux) % 6 != 0
+                            ends += 1
+            change = [(klass(a, b) - k) % 6 for a, b, k in zip(*last, origin)]
+            regions = differ = 0
+            for centre in range(sphere.cells):
+                for radius in range(1, 5):
+                    inside = ball(sphere, centre, radius)
+                    flux = sum((register[g] if int(sphere.gv[g]) in inside else -register[g])
+                               for g in range(sphere.gates) if (int(sphere.gu[g]) in inside) != (int(sphere.gv[g]) in inside))
+                    differ += (flux - sum(change[c] for c in inside)) % 6 != 0
+                    regions += 1
+            entry[str(seed)] = {
+                'ends_of_services_checked': ends,
+                'class_differs_from_start_plus_signed_registers_at': wrong,
+                'carried_class_differs_from_the_change_at_an_end_at': unequal,
+                'regions_checked': regions, 'class_inside_differs_from_the_registers_on_the_boundary_in': differ,
+                'sum_of_all_classes_modulo_six_at_start_and_end': [sum(origin) % 6, sum(klass(a, b) for a, b in zip(*last)) % 6]}
+        out[f'level_{level}'] = entry
+    out['writes_by_classes_before_and_after'] = {
+        f'{b[0]} + {b[1]} -> {a[0]} + {a[1]}': n for (b, a), n in sorted(channels.items())}
+    out['every_write_keeps_the_class_sum'] = all((sum(b) - sum(a)) % 6 == 0 for b, a in channels)
+    out['writes_that_make_a_conjugate_pair_from_two_contents_of_class_zero'] = sum(
+        n for (b, a), n in channels.items() if b == (0, 0))
+    out['writes_that_end_in_two_contents_of_class_zero'] = sum(n for (b, a), n in channels.items() if a == (0, 0))
+    return out
+
+
 # ------------------------------------------------------------------------------------------------ witnesses
 def run():
     out = {'service': 'write on a contrast of two or more, reading, fair bit for the exchange of whole contents',
@@ -401,9 +542,16 @@ def run():
         sphere = Sphere(level)
         realized, carried = sphere.rotations_of_closed_paths()
         _, product, inverse, identity = group()
+        loops = loops_of_observers(sphere)
         entry = {'observers': sphere.cells, 'gateways': sphere.gates, 'colours_of_gateways': sphere.colours,
                  'charts_carry_the_gateway_port_to_its_partner': bool(carried),
-                 'rotations_realized_by_closed_paths_of_gateway_crossings': realized, 'counts': {}}
+                 'rotations_realized_by_closed_paths_of_gateway_crossings': realized,
+                 'loops_of_observers': {
+                     'of_five_observers': sum(size == 5 for size, _ in loops),
+                     'of_six_observers': sum(size == 6 for size, _ in loops),
+                     'by_order_of_the_rotation_around_the_loop': {
+                         str(order): sum(o == order for _, o in loops) for order in (1, 2, 3, 5)}},
+                 'counts': {}}
         for seed in SEEDS:
             first, last, records = run_counts(sphere, seed)
             drop = sum(2 * (abs(d) - 1) for row in records for record in row for d in record[:2] if abs(d) >= 2)
@@ -437,4 +585,5 @@ def run():
                 'covariance_per_direction_of_each_band_of_port_deviations': band_weights(history)}
         out[f'level_{level}'] = entry
     out['one_content_in_an_empty_federation'] = contents_in_an_empty_federation()
+    out['class_register'] = class_register()
     return out

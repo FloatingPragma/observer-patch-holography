@@ -77,6 +77,8 @@ Every gateway has a colour, and the three gateways of an observer have three dif
 
 The chart of an observer from one of its gateway ports is the rotation that takes that port to label 0 and its three gateway ports to the least position. The chart of a gateway is the map from the chart of one end to the chart of the other. It carries the gateway port of one end to that of the other.
 
+The class of a content with `n_a` loads of species a and `n_b` loads of species b is `k = 3 n_b − 2 n_a` modulo 6. A service with the shared record `(d_a, d_b, bit)` carries the class `τ = 3 w_b − 2 w_a + bit · (3 (d_b − 2 w_b) − 2 (d_a − 2 w_a))` modulo 6 from the first end of its gateway to the second, where `w = sign(d)` for a contrast of two or more and `w = 0` otherwise. The register of a gateway is the sum of `τ` over its services. The class of an observer's content is its class at the start plus the registers of the gateways of which it is the second end, minus the registers of those of which it is the first end. The register adds no state to the service and acts on no content.
+
 Through the one seam of a gateway the exchange of whole contents is a word of twelve visits. That word is not compiled, and the service is no event of the seam law above.
 
 ## Records
