@@ -54,7 +54,24 @@ Conditioned on the pre-choice history, each local instruction can win at most th
 
 The native positive control reproduces the deposited 320-owner pilot. Of 20 strict formations, six reached readout, thirteen lost their reservation, and one endpoint declined. On identical inputs and draws, independent fair spins change four of twelve reported partner outcomes. Dephasing the held spin in Z changes two and preserves every held-Z reading. The six pairs include three third-owner transfers. The active signs, clocks, reservations and unrelated bytes agree across all three laws. A fresh numerical table build differed from the deposit by at most 1.0 × 10⁻¹⁵ in any spin entry and produced the identical original and control observer buffers. The verifier also exercises ambiguous frame rejection with optimized Python. [Native replay](native.py) · [Controls](test_native.py)
 
-The results separate local preassigned answers from the released sampler under fresh independent settings. A single fixed seed determines all settings and outcomes in the deposited run. One source has access to both axes and samples agreement directly. The shared records consequently leave the one-bit rival viable. A discriminating further experiment needs independently generated late choices, retained choice and detection times on both arms, and a demonstrated interval that prevents a message from reaching the other reader before it commits its result. The present observations impose no such timing cut and identify no particle species.
+## A zero-message rival for the fixed schedule
+
+A separate deterministic control tests a different assumption. Give both readers the published seed, source address, booked chart, trial and arm in advance. The active reader returns its keyed fair bit. The held reader uses its own axis, predicts the scheduled active axis from stream 52, and computes the partner bit from the published parity word. It receives no message or actual active choice. Both bits agree on all 270,186 deposited paired outcomes. Thus even a very large score from this archive is compatible with a setting-predicting classical device. This construction uses the public scheduling key as shared information.
+
+Change only the active axis after scheduling, cyclically by one or two of the three positions. Keep the held input, uniforms and original pair fixed. The native law now uses the changed axis; the predictor still uses the scheduled one. The following entries count disagreements in the held bit. These calculations interrogate the released response on the same recorded inputs; the archive contains one actual choice per event.
+
+| Region and arm | Enrolled | Active +1 | Active +2 | Both held signs occur across three choices |
+| --- | ---: | ---: | ---: | ---: |
+| Slice, outward | 122,262 | 43,271 | 43,310 | 64,977 |
+| Slice, corrected | 122,262 | 43,399 | 43,337 | 65,046 |
+| Sphere shard, outward | 12,831 | 4,517 | 4,562 | 6,839 |
+| Sphere shard, corrected | 12,831 | 4,612 | 4,638 | 6,985 |
+
+This gives a sharp bound for the three same-randomness histories together. A reader with the same held input and same shared random state must return one bit for all three active choices. When both signs occur it must miss at least one history. Returning the majority bit for that booking and arm attains one miss; on constant triples it attains zero. Summing the last column, every such fixed assignment misses at least 143,847 of 810,558 held-bit comparisons. This is a bound on reproducing the specified coupling of replay histories. The probability law alone does not specify how outcomes in different experiments share random words.
+
+The 320-owner pilot executes these interventions in C++. A temporary variant shifts the active choice immediately before logging and applying it. All 20 formations, all six acquisitions and all fourteen failed bookings recur. At +1 and +2 the scheduled predictor misses three and four of six outward partner bits and one of six corrected bits at either offset. Its own guess is only one possible fixed answer. Even the best fixed held answer per pair misses at least five of the eighteen outward comparisons and two of the eighteen corrected comparisons. Byte comparison covers the original, receiving and held owners. [Native intervention](native.py)
+
+Every native held marginal is fair under fresh independent draws because its keyed parity decision is combined with an independent fair active sign. A difference at fixed random words therefore supplies no signal that one observer can read locally. A discriminating physical experiment needs independently generated late choices, retained choice and detection times on both arms, and a demonstrated interval that prevents a message from reaching the other reader before it commits its result. The present observations impose no such timing cut and identify no particle species.
 
 ## Reproduce
 
@@ -68,4 +85,5 @@ python -OB -m "$p" --source source.tar.gz --lotteries
 python -OB -m "$p.archive" archive-dir --fetch
 python -OB -m "$p" --source source.tar.gz --archive archive-dir
 python -OB -m "$p.native" --deposited-source source.tar.gz
+python -OB -m "$p.native" --deposited-source source.tar.gz --intervene-active
 ```

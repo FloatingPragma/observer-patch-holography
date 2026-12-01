@@ -109,6 +109,28 @@ def test_unsigned_mouth_map_cannot_verify_the_signed_chart():
         archive.count_panel(keys, rows, mouths=mouths)
 
 
+def test_scheduled_held_sign_ignores_an_independent_active_axis_override():
+    # One booking on the released chart. Hold the source, parity variate and
+    # held Z setting fixed while the active observer changes X to Y.
+    seed = 2026120113
+    source = np.array([0], dtype=np.uint64)
+    trial, held = np.array([134]), np.array([2])
+    assert archive.choices(seed, source, 32, 157).tolist() == [134]
+    assert archive.choices(seed, source, 52, 3).tolist() == [0]
+    assert archive.choices(seed, source, 53, 3).tolist() == [2]
+    chart = archive.measured_chart()[0]
+    variate = (int(archive.random_words(seed, source, 55)[0]) >> 11) / 2**53
+    px, py = (1 + chart[134, 0, :2, 2]) / 2
+    assert px < variate < py
+    active = int(archive.scheduled_active(seed, source, 0)[0])
+    rival = int(archive.scheduled_held(seed, source, chart, trial, 0, held)[0])
+    assert (active, rival) == (1, 0)
+    # Under Y the native equality draw succeeds, so the local active and
+    # remote held bit are both one. The rival's held inputs are unchanged.
+    assert archive.native_equal(chart, trial, 0, np.array([1]), held, variate).item()
+    assert active != rival
+
+
 def test_wrong_partner_control_orders_by_id_and_preserves_chart_and_axis():
     r = np.zeros((5, 48), dtype=np.uint8)
     r[:, 24] = [30, 30, 30, 31, 30]
@@ -154,3 +176,7 @@ def test_offline_tables_and_all_dispositions(region, total):
     assert ledger["held_copy_verified"] + ledger["held_copy_outside"] == total
     assert ledger["receiver_copy_verified"] + ledger["receiver_copy_outside"] == total
     assert counts[30].sum() == counts.sum() == 2 * total
+    for arm in ledger["known_schedule_control"].values():
+        changes = list(arm["held_sign_changes_under_active_axis_shift"].values())
+        assert arm["scheduled_joint_bytes_exact"] == total
+        assert max(changes) <= arm["events_with_mixed_native_held_signs"] <= min(total, sum(changes))

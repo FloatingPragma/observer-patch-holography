@@ -125,14 +125,20 @@ def changed_table(original, mode):
     return original[:offset] + spin.tobytes()
 
 
-def check_same_apparatus(original, alternative, report):
-    """Only agreement-dependent bits and their remote copies may change."""
+def check_same_apparatus(original, alternative, report, active_offset=0):
+    """Keep every active draw fixed and allow only the registered axis intervention."""
+    if active_offset not in (0, 1, 2) or original.shape != alternative.shape:
+        raise ValueError("Invalid active offset or record shape")
     allowed = np.zeros_like(original)
     for event in report["events"]:
         a, b, _ = event["owners"]
+        own, held = event["axes"]
+        if alternative[a, 34] != (own + active_offset) % 3 + 4*held:
+            raise ValueError("Logged weak axes disagree with the active intervention")
+        allowed[a, 34] = 3
         allowed[a, 35:37] = 2
         allowed[b, 46] = 3
-    if original.shape != alternative.shape or np.any((original ^ alternative) & ~allowed):
+    if np.any((original ^ alternative) & ~allowed):
         raise ValueError("A changed weak source altered the common apparatus or active draw")
 
 
@@ -162,7 +168,45 @@ def deposited_table(bundle, regenerated):
                    "maximum_weak_correlation_difference": float(errors[PROBABILITIES:].max())}
 
 
-def replay(bundle=None):
+def compile_sampler(path, offset):
+    """Compile the released kernel or insert one temporary active-axis intervention."""
+    if offset not in (0, 1, 2):
+        raise ValueError("Unknown active setting intervention")
+    source = HERE / "coupled_run.cpp"
+    if offset:
+        released = source.read_bytes().replace(b"\r\n", b"\n")
+        digest = "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1"
+        marker = b"            r[34]=own+4*held;"
+        if sha256(released).hexdigest() != digest or released.count(marker) != 1:
+            raise ValueError("The intervention requires the deposited coupled sampler")
+        # Change the active choice after both nominal assignments, before the
+        # axis receipt and the actual correlation lookup. The held choice is untouched.
+        source = path / f"active_offset_{offset}.cpp"
+        line = f"            own=(own+{offset})%3;\n".encode("ascii")
+        source.write_bytes(released.replace(marker, line + marker))
+    executable = path / f"run{offset}"
+    subprocess.run(["c++", "-std=c++17", "-O2", "-I", HERE, source, "-o", executable], check=True)
+    return executable
+
+
+def intervention_counts(outputs):
+    """Compare actual held bits against a predictor unaware of the active offset."""
+    base = outputs["original"]["events"]
+    result = {}
+    for arm in ("raw", "corrected"):
+        nominal = [event[arm] >> 1 for event in base]
+        alternatives = [[event[arm] >> 1 for event in outputs[f"offset_{i}"]["events"]] for i in (1, 2)]
+        changed = [[a != b for a, b in zip(nominal, bits, strict=True)] for bits in alternatives]
+        # For three balanced offsets, every nonconstant binary triple costs
+        # even the best single preassigned held answer one miss out of three.
+        result[arm] = {"baseline_predictor_misses": [sum(column) for column in changed],
+                       "best_fixed_held_bit_misses_over_three_offsets":
+                           sum(one or two for one, two in zip(*changed, strict=True)),
+                       "three_offset_readings": 3 * len(base)}
+    return result
+
+
+def replay(bundle=None, *, intervene=False):
     if sys.byteorder != "little":
         raise ValueError("The coupled-v2 kernel uses little-endian numeric tables")
     fixture = json.loads((HERE.parent / "replay" / "pilot.json").read_text())
@@ -176,18 +220,23 @@ def replay(bundle=None):
             array.tofile(path / name)
         subprocess.run([sys.executable, "-B", HERE / "make_tables.py", "--rer", RER,
                         "--repair", HERE, "--out", path], check=True, stdout=sys.stderr)
-        subprocess.run(["c++", "-std=c++17", "-O2", HERE / "coupled_run.cpp", "-o", path / "run"], check=True)
+        executable = compile_sampler(path, 0)
         table = path / "tables.bin"
         original_table = table.read_bytes()
         outputs = {}
         if bundle is not None:
             original_table, outputs["table_comparison"] = deposited_table(bundle, original_table)
             table.write_bytes(original_table)
-        for mode in ("original", "independent", "z_dephased"):
-            if mode != "original":
+        alternatives = ("offset_1", "offset_2") if intervene else ("independent", "z_dephased")
+        for mode in ("original", *alternatives):
+            offset = 0
+            if intervene and mode != "original":
+                offset = 1 if mode == "offset_1" else 2
+                executable = compile_sampler(path, offset)
+            elif mode != "original":
                 table.write_bytes(changed_table(original_table, mode))
             output = path / (mode + ".u8")
-            subprocess.run([path / "run", "--geometry", path, "--owners", str(n), "--seed", str(PILOT_SEED),
+            subprocess.run([executable, "--geometry", path, "--owners", str(n), "--seed", str(PILOT_SEED),
                             "--core", "all", "--keys", "implicit", "--tables", table,
                             "--rows", output, "--summary", path / (mode + ".json")], check=True)
             raw = output.read_bytes()
@@ -198,14 +247,18 @@ def replay(bundle=None):
                 baseline = rows
                 pairs = formations(rows[:, :22], adjacent, back)
             else:
-                check_same_apparatus(baseline, rows, outputs["original"])
+                check_same_apparatus(baseline, rows, outputs["original"], offset)
             outputs[mode] = compare_records(rows, pairs, adjacent, back)
             outputs[mode]["row_sha256"] = sha256(raw).hexdigest()
             outputs[mode]["table_sha256"] = sha256(table.read_bytes()).hexdigest()
+        if intervene:
+            outputs["fixed_seed_active_intervention"] = intervention_counts(outputs)
     return outputs
 
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--deposited-source", type=Path, help="published coupled-v2 source.tar.gz")
-    print(json.dumps(replay(parser.parse_args().deposited_source), indent=2))
+    parser.add_argument("--intervene-active", action="store_true", help="repeat with fixed active-axis offsets 0,1,2")
+    args = parser.parse_args()
+    print(json.dumps(replay(args.deposited_source, intervene=args.intervene_active), indent=2))

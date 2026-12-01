@@ -26,7 +26,7 @@ SNAPSHOTS = {
     "level13": (7255, "4fa1010f6827aa76d028967cf29a28d4edff7a744c20685bbd1296ea1981d9f3"),
     "level202": (12333, "acf12e412c5653d5ea6d48170567026cc2ff6ec4404739b26370a89871d0bdf4"),
 }
-LEDGER_SHA256 = "235a1ba3ccfeeb8e41b75c5d183958a1da1dc3dc14a6e8238469fc7b7f0207d8"
+LEDGER_SHA256 = "01340d924496e76c02ada068e710bcde4e5b63a1017d17023e7cc75d4dfb5ea4"
 CHART30 = "f77434c078e4e4aa11d5e82106a3207a23b0224926883de3394b6fb55aebb248"
 
 
@@ -148,15 +148,56 @@ def choices(seed, ids, stream, bound):
     return out
 
 
+def native_equal(chart, trial, arm, active_axis, held_axis, uniform):
+    p = (1 + chart[trial, arm, active_axis, held_axis]) / 2
+    return uniform < np.clip(p, 0, 1)
+
+
+def scheduled_active(seed, source, arm):
+    """Local sign at the active reader for any actual setting."""
+    return choices(seed, source, 54 + 2 * arm, 2)
+
+
+def scheduled_held(seed, source, chart, trial, arm, held_axis):
+    """Held reader with access to the scheduled active axis solely through the shared seed."""
+    scheduled_axis = choices(seed, source, 52, 3)
+    active_coin = scheduled_active(seed, source, arm)
+    uniform = (random_words(seed, source, 55 + 2 * arm) >> 11).astype(float) * 2.0**-53
+    equal = native_equal(chart, trial, arm, scheduled_axis, held_axis, uniform)
+    return np.where(equal, active_coin, 1 - active_coin)
+
+
 def check_parity(source, r, seed, chart):
     require(np.all(r[:, 24] == 30), "Compact parity replay requires the deposited chart 30")
+    trials = r[:, 29]
+    actual_axis, held_axis = r[:, 34] & 3, r[:, 34] >> 2
+    controls = {}
     for arm in (0, 1):
-        coeff = chart[r[:, 29], arm, r[:, 34] & 3, r[:, 34] >> 2]
         uniform = (random_words(seed, source, 55 + 2 * arm) >> 11).astype(float) * 2.0**-53
-        equal = uniform < np.clip((1 + coeff) / 2, 0, 1)
+        equal = native_equal(chart, trials, arm, actual_axis, held_axis, uniform)
         recorded = r[:, 35 + arm]
         require(np.array_equal(equal, (recorded & 1) == (recorded >> 1)),
                 "Original partner parity disagrees with the source probability and stream")
+        # Study the declared deterministic schedule. The held reader receives
+        # its own setting and shared booking information in every intervention.
+        predicted_active = scheduled_active(seed, source, arm)
+        predicted_held = scheduled_held(seed, source, chart, trials, arm, held_axis)
+        predicted = predicted_active + 2 * predicted_held
+        require(np.array_equal(predicted, recorded), "Scheduled local instructions differ from deposited signs")
+        reference = predicted_active == predicted_held
+        assigned = {}
+        mixed = np.zeros(len(source), dtype=bool)
+        for shift in (1, 2):
+            intervened = native_equal(chart, trials, arm, (actual_axis + shift) % 3, held_axis, uniform)
+            different = intervened != reference
+            assigned[str(shift)] = int(np.count_nonzero(different))
+            mixed |= different
+        controls[("outward", "corrected")[arm]] = {
+            "scheduled_joint_bytes_exact": len(recorded),
+            "held_sign_changes_under_active_axis_shift": assigned,
+            "events_with_mixed_native_held_signs": int(np.count_nonzero(mixed)),
+        }
+    return controls
 
 
 def check_charts(receipts, source_keys, target_keys, src_mouths, dst_mouths, available):
@@ -231,9 +272,10 @@ def count_panel(keys, rows, seed=None, mouths=None, chart=None):
                                       (54, 2, r[:, 35] & 1), (56, 2, r[:, 36] & 1)):
             require(np.array_equal(choices(seed, source, stream, bound), actual),
                     "Detector trial, setting or active coin disagrees with the source stream")
+    schedule_control = None
     if chart is not None:
         require(seed is not None, "A parity replay requires the native acquisition seed")
-        check_parity(source, r, seed, chart)
+        schedule_control = check_parity(source, r, seed, chart)
 
     def mirror(target):
         pos = np.searchsorted(own, target)
@@ -272,6 +314,7 @@ def count_panel(keys, rows, seed=None, mouths=None, chart=None):
         "receiver_copy_verified": int(dp.sum()), "receiver_copy_outside": int((~dp).sum()),
         "two_endpoint_charts_reconstructed": int(dp.sum()) if mouths is not None else 0,
         "native_parity_coins_verified": 2 * len(ids) if chart is not None else 0,
+        "known_schedule_control": schedule_control,
         "reassigned_idle": wrong_partner_idle(r, source),
     }
 
@@ -299,7 +342,7 @@ def archive_members(root, region, fetch=False):
     return manifest, [(e, member(e["path"], e["bytes"], e["sha256"])) for e in entries]
 
 
-def read_region(root, region, *, fetch=False):
+def decode_region(root, region, *, fetch=False):
     """Use <root>/<run>/manifest.json and records/*.jlh downloaded from BASE."""
     manifest, members = archive_members(root, region, fetch)
     entries = [e for e, _ in members]
@@ -318,6 +361,11 @@ def read_region(root, region, *, fetch=False):
     ledger.update(manifest_sha256=MANIFESTS[region], verified_shards=len(entries),
                   compressed_bytes=sum(e["bytes"] for e in entries),
                   counts_le_i64_sha256=counts_hash(counts))
+    return counts, ledger
+
+
+def read_region(root, region, *, fetch=False):
+    counts, ledger = decode_region(root, region, fetch=fetch)
     require(ledger == published_ledger(region), "Decoded native archive differs from the deposited counts or ledger")
     return counts, ledger
 

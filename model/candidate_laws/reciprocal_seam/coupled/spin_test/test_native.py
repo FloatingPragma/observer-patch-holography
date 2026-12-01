@@ -84,6 +84,19 @@ def test_a_changed_source_preserves_every_active_draw(records):
         native.check_same_apparatus(rows, changed, report)
 
 
+def test_intervention_requires_changed_active_record_and_an_unchanged_held_setting(records):
+    rows, peers, back = records
+    report = native.compare_records(rows, ((0, 1),), peers, back)
+    with pytest.raises(ValueError, match="Logged weak axes"):
+        native.check_same_apparatus(rows, rows.copy(), report, active_offset=1)
+    changed = rows.copy()
+    changed[0, 34] = 2 + 4*2  # Y->Z; the held setting was and remains Z.
+    native.check_same_apparatus(rows, changed, report, active_offset=1)
+    changed[0, 34] -= 4
+    with pytest.raises(ValueError, match="Logged weak axes"):
+        native.check_same_apparatus(rows, changed, report, active_offset=1)
+
+
 def test_only_the_held_transverse_columns_lose_correlation():
     layout_and_probabilities = b"RSCPv2\0\0" + bytes(native.NUMERIC_OFFSET + 8*native.PROBABILITIES - 8)
     spin = np.full(native.SPIN_SHAPE, 0.25, "<f8")
@@ -129,3 +142,23 @@ def test_native_simulator_reproduces_formation_and_two_changed_sources():
         assert [sum(a[arm] != b[arm] for a, b in paired) for arm in ("raw", "corrected")] == counts
         if mode == "z_dephased":
             assert all(a == b for a, b in paired if a["axes"][1] == 2)
+
+
+@pytest.mark.skipif(os.name != "posix", reason="The native simulator uses POSIX mmap")
+def test_actual_shifted_choices_and_uninformed_held_predictor():
+    report = native.replay(intervene=True)
+    original = report["original"]
+    panels = report["fixed_seed_active_intervention"]
+    assert panels["raw"] == {"baseline_predictor_misses": [3, 4],
+                             "best_fixed_held_bit_misses_over_three_offsets": 5, "three_offset_readings": 18}
+    assert panels["corrected"] == {"baseline_predictor_misses": [1, 1],
+                                   "best_fixed_held_bit_misses_over_three_offsets": 2, "three_offset_readings": 18}
+    for offset in (1, 2):
+        intervention = report[f"offset_{offset}"]
+        assert intervention["acquisition"] == original["acquisition"]
+        assert intervention["table_sha256"] == original["table_sha256"]
+        for before, after in zip(original["events"], intervention["events"], strict=True):
+            assert before["owners"] == after["owners"]
+            x, y = before["axes"]
+            assert after["axes"] == [(x + offset) % 3, y]
+            assert all((before[arm] ^ after[arm]) & 1 == 0 for arm in ("raw", "corrected"))
