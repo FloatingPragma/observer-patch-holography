@@ -27,3 +27,12 @@ def test_unsharp_instrument_is_more_than_noise_in_the_classical_record():
         native_fidelity = np.sum(abs(np.trace(noisy, axis1=-2, axis2=-1)) ** 2) / d**2
         assert native_fidelity == pytest.approx(1 / d)
         assert native_fidelity < actual
+
+
+def test_split_pair_threshold_and_sharp_endpoint():
+    rows = instruments.split_pair_survival()
+    assert rows['boundary-0.001']['sharp_coincidence'] < 1 / 18 < rows['boundary+0.001']['sharp_coincidence']
+    assert rows['boundary']['sharp_coincidence'] == pytest.approx(1 / 18)
+    assert rows['boundary']['minimum_partial_transpose_eigenvalue'] == 0
+    assert rows['1']['positive_first_pairs'] == 132
+    assert rows['1']['sharp_coincidence'] == pytest.approx(2 / 27)

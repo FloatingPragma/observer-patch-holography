@@ -115,5 +115,47 @@
    },
    "joint_endpoint_tv_from_noisy_label_control": 0.0
   }
+ },
+ "split_after_weak_pointers": {
+  "0": {
+   "positive_first_pairs": 144,
+   "sharp_coincidence": 0.0,
+   "minimum_partial_transpose_eigenvalue": -0.5
+  },
+  "1/4": {
+   "positive_first_pairs": 144,
+   "sharp_coincidence": 0.003490895,
+   "minimum_partial_transpose_eigenvalue": -0.468581946
+  },
+  "1/2": {
+   "positive_first_pairs": 144,
+   "sharp_coincidence": 0.014221281,
+   "minimum_partial_transpose_eigenvalue": -0.372008468
+  },
+  "3/4": {
+   "positive_first_pairs": 144,
+   "sharp_coincidence": 0.033372673,
+   "minimum_partial_transpose_eigenvalue": -0.199645943
+  },
+  "boundary-0.001": {
+   "positive_first_pairs": 144,
+   "sharp_coincidence": 0.055392869,
+   "minimum_partial_transpose_eigenvalue": -0.001464181
+  },
+  "boundary": {
+   "positive_first_pairs": 144,
+   "sharp_coincidence": 0.055555556,
+   "minimum_partial_transpose_eigenvalue": 0.0
+  },
+  "boundary+0.001": {
+   "positive_first_pairs": 144,
+   "sharp_coincidence": 0.055719072,
+   "minimum_partial_transpose_eigenvalue": 0.001471646
+  },
+  "1": {
+   "positive_first_pairs": 132,
+   "sharp_coincidence": 0.074074074,
+   "minimum_partial_transpose_eigenvalue": 0.166666667
+  }
  }
 }

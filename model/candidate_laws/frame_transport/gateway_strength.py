@@ -9,7 +9,7 @@ from numbers import Real
 
 import numpy as np
 
-from . import gateways, law, turns
+from . import gateway_write, gateways, law, turns
 
 
 def port_operations(species, strength):
@@ -84,4 +84,48 @@ def strength_audit():
             'best_reference_fidelity': {**fixed, 'a+b': round(float(pair), 9)},
             'joint_endpoint_tv_from_noisy_label_control': round(float(tv[0]), 9),
         }
+    return rows
+
+
+def split_pair_survival():
+    """Two weak port instruments followed by two sharp reads in the common chart."""
+    basis = turns.code(law.B)
+    split = gateway_write.write_block(np.eye(2), 2, 0).reshape(2, 2)
+    rays = np.array([gateways.own(law.B, p) for p in range(law.PORTS)])
+    antipodes = np.argmin(abs(rays.conj() @ rays.T), axis=1)
+    products = np.array([np.kron(ket, rays[q]) for ket, q in zip(rays, antipodes, strict=True)])
+    separable_boundary = products.T @ products.conj() / len(products)
+    boundary = np.sqrt(np.sqrt(3) / 2)
+    rows = {}
+    for label, s in (('0', 0), ('1/4', 0.25), ('1/2', 0.5), ('3/4', 0.75),
+                     ('boundary-0.001', boundary - 0.001), ('boundary', boundary),
+                     ('boundary+0.001', boundary + 0.001), ('1', 1)):
+        ops = port_operations(law.B, s)
+        branches = np.einsum('pai,ij,qbj->pqab', ops, split, ops)
+        sharp = np.einsum('ra,sb,pqab->pqrs', basis, basis, branches)
+        records = abs(sharp) ** 2
+        _check(records.sum(), 1)
+        weights = records.sum(axis=(2, 3))
+        # A local 2x2 filter on each side multiplies the coefficient determinant
+        # by both local determinants. For s<1 every branch has Schmidt rank 2.
+        _check(abs(np.linalg.det(branches)), (1 - s**2) / 288)
+        if s == 1:
+            _check(records, gateway_write.split_pair_records(tuple(range(law.PORTS))))
+        vectors = branches.reshape(-1, 4)
+        mixed = (vectors.T @ vectors.conj()).reshape(2, 2, 2, 2)
+        min_pt = np.linalg.eigvalsh(mixed.transpose(0, 3, 2, 1).reshape(4, 4))[0]
+        visibility = ((1 + 2 * np.sqrt(1 - s**2)) / 3) ** 2
+        singlet = split.reshape(4)
+        _check(mixed.reshape(4, 4), visibility * np.outer(singlet, singlet.conj())
+               + (1 - visibility) * np.eye(4) / 4)
+        _check(min_pt, (1 - 3 * visibility) / 4)
+        if label == 'boundary':
+            _check(mixed.reshape(4, 4), separable_boundary)
+        equal = np.trace(records.sum(axis=(0, 1)))
+        _check(equal, (1 - visibility) / 12)
+        supported = np.count_nonzero(weights > 1e-14)
+        if supported != (132 if s == 1 else 144):
+            raise ArithmeticError('unexpected first-port support for the split pair')
+        rows[label] = {'positive_first_pairs': int(supported), 'sharp_coincidence': round(float(equal), 9),
+                       'minimum_partial_transpose_eigenvalue': round(float(min_pt), 9) + 0.0}
     return rows

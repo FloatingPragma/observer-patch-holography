@@ -16,6 +16,7 @@ def run():
         'repair': gateway_write.write_audit(),
         'split_pair': gateway_write.coincidence_audit(),
         'pointer_strength': gateway_strength.strength_audit(),
+        'split_after_weak_pointers': gateway_strength.split_pair_survival(),
     }
 
 
