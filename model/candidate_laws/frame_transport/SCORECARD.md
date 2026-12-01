@@ -82,7 +82,7 @@ Sources · [README.md](https://github.com/FloatingPragma/observer-patch-holograp
 | Requirement | Assessment |
 | --- | --- |
 | [OBS-01](../../evaluation/EVIDENCE.md#obs-01) Time dilation of a moving clock | Open |
-| [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers | Open |
+| [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers | Partial |
 | [OBS-03](../../evaluation/EVIDENCE.md#obs-03) Earliest decodable message in observer time | Open |
 | [OBS-04](../../evaluation/EVIDENCE.md#obs-04) Formation of an enduring pair in an ordinary encounter | Open |
 | [OBS-05](../../evaluation/EVIDENCE.md#obs-05) Direction, coverage and return of a formed pair | Open |
