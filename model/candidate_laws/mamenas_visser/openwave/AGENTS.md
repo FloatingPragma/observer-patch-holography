@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+Apply [premise closure on observer records](../../../../AGENTS.md#closing-a-physical-premise) to every row. For an archived run, identify the records the two observers could compare, the instrument that produced them and the precise theorem premise those records establish.
+
 Keep local drafts and audits with the law. The [local review index](review_packets/INDEX.md) points to retained packets.
 Use the [submission archive](../../../../openwave/README.md) for exact packages finalized for filing.
 

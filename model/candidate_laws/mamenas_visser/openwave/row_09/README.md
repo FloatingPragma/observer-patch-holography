@@ -4,6 +4,8 @@
 
 The [earlier weak-source experiment](weak_inertia/README.md) established an inertia ratio below 1/19 on a different outlet schedule. The [filing audit](../review_packets/particle_hostile_audit/REVIEW.md) retains its source-selection finding for that earlier version. The archived enrollment supplies independent selection for the new finite comparison. A revised outgoing version requires its own OpenWave audit.
 
+The complete eight-sign comparison keeps the zero booking, all heavy settings and all refusals. The guide gives lower finite transport inertia at one, two and three negatives. Two seeded banks test the observer readouts. A separate 30,000-booking census uses the published central records. The single-turn guide has a sharp resolution limit as the comparison bank grows. [Source calculation, archive census and proof](booking_census/README.md)
+
 On the separate balanced-impulse instrument, the same emitted neutral material reaches the active guide’s nearest neighbors and stays at launch on the parked control. Its selected positive branch exhibits independently measured recoil inertia. The original-start emission, temporal signs and pacing data calibrate that recoil measurement. Its own physical rest-mass interpretation remains conditional. [Balanced impulse](closed_impulse/README.md) · [Signed arrival and source clocks](frequency_cone/README.md)
 
 The upper native donor f released against axial e matches the original guide reference. Its actual emitted specimen has a positive signed phase, and the source/receiver generator excess balances without an occupied-sector offset. The earlier lower donor remains a separately measured negative centered branch. [Source-matched positive branch](positive_branch/README.md)

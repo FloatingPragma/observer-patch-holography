@@ -3112,7 +3112,7 @@
       "clock": "0, 1, 11, 37 and 150 free service bookings, including idle offers.",
       "outcomes": "Each simulated lab recovered the hidden launch port across all 60 orientations at every stop. Quarter exchange and erasure each gave zero recovered launch ports at 150 bookings."
      },
-     "note": "A retained negative comparison protects one material unit against every common coherent cell-symmetric two-register repair preserving endpoint exchange. Recording the occupied address before a competing gate restores measurable doubling. Reversible coupling to clear auxiliary qutrits can also double it, with the changed auxiliary symmetry directly recorded. The registered finite persistence result holds. Independent provenance of the mixed-endpoint rule remains open. The hostile audit confirms the bounded finite result and full-credit HOLD under A6/C7/D6: the independent origin of the paired mixed-endpoint rule is unestablished, and historical D3/G1 timing is absent. Matched-history localization, mobile survival and later retained-sign number protection retain separate source/instrument scopes.",
+     "note": "A retained negative comparison protects one material unit against every common coherent cell-symmetric two-register repair preserving endpoint exchange. Recording the occupied address before a competing gate restores measurable doubling. Reversible coupling to clear auxiliary qutrits can also double it, with the changed auxiliary symmetry directly recorded. The registered finite persistence result holds. Independent provenance of the mixed-endpoint rule remains open. The hostile audit confirms the bounded finite result and full-credit HOLD under A6/C7/D6: the independent origin of the paired mixed-endpoint rule is unestablished, and historical D3/G1 timing is absent. Matched-history localization, mobile survival and later retained-sign number protection retain separate source/instrument scopes. The tracial repair benchmark establishes localized survival through five fresh contacts for every covariant stationary completion reproducing its original calibration. A joint-purity fixed-point test on the specified service extends this to all finite sweeps.",
      "evidence": [
       "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
@@ -3160,7 +3160,9 @@
       "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/environment_counts.json.gz",
       "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/purity_counts.json.gz",
       "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/results.json",
-      "model/candidate_laws/mamenas_visser/openwave/review_packets/row_04_hostile_audit/REVIEW.md"
+      "model/candidate_laws/mamenas_visser/openwave/review_packets/row_04_hostile_audit/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/repair_fixed_points.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/repair_fixed_points.json"
      ],
      "full_credit": {
       "kind": "record",
@@ -3362,13 +3364,13 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L110"
      ],
-     "status": "demonstrated",
+     "status": "partial",
      "demonstrated_measurement": {
-      "label": "Same-pair charge cancellation and conserved neutral observer-time energy export",
-      "source": "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md",
+      "label": "Charge-selective neutral transfer of preloaded orbital energy",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_08/fixed_receiver/README.md",
       "kind": "mixed"
      },
-     "note": "The native retained AB comparison removes measured opposite unit finite Coulomb-source defects. On the same completed source histories, neutral positive generator-energy reaches the same port in an identical exterior cell, with probability 0.003086384432 on all original starts. Registered native fractional service, independent material hands and full-M3 process records discharge the finite Stone generator premise; the unknown-register wire intertwines that exact flow and restores source/helper stocks. The independently fixed sharp SWAP/Lueders primitive and prior OW-30 wire provide the recorded construction ancestry. This closes the literal finite primary annihilation-to-neutral-energy-export chain; identified photons and positronium multiplicities are follow-on. Local scientific closure does not constitute upstream award, source-pin eligibility or full-row G6 filing clearance.",
+     "note": "Opposite Coulomb-source defects disappear and a matched exterior port records positive neutral generator energy. A collector booked before the source gives neutral positive returns with probability 2^(-d)/648 per original start on six paths of length d. Initially uncharged hot controls give the same sector-ground-referenced spectrum, carried in a charged return. All 126 source branches preserve the incoming pair of orbital levels. The model demonstrates the charge-selective transfer of preloaded energy. Full-credit filing requires distinguishing energy released by the pair from this transported excitation.",
      "evidence": [
       "model/candidate_laws/mamenas_visser/openwave/row_24/README.md#ow-08",
       "model/candidate_laws/mamenas_visser/openwave/row_24/results.json",
@@ -3403,7 +3405,10 @@
       "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.md",
       "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json",
       "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/REVIEW.md",
-      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/REVIEW.json"
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/REVIEW.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/fixed_receiver/measure.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/fixed_receiver/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/fixed_receiver/README.md"
      ]
     },
     {
@@ -3503,6 +3508,10 @@
       "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/results.json",
       "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/WeakInertia.lean",
       "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/records.json.gz",
+      "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/verify.py",
       "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/REVIEW.json",
       "model/candidate_laws/mamenas_visser/openwave/review_packets/particle_hostile_audit/REVIEW.md"
      ],
@@ -4295,7 +4304,7 @@
       "source": "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/README.md",
       "kind": "mixed"
      },
-     "note": "The cooled, conserving apparatus registers a lowest-role daughter plus a positive neutral-reservoir mode in 212,738 and 212,360 of 1,048,576 starts in the two laboratories at 192 services. The shorter stops exclude irreversible single-rate decay at fixed efficiency and branching fraction. Native muon/electron identification and a physical neutral coproduct with the same transition remain open. On the level-13 socket two consecutive probes recapture the emitted gap on 7.34225% of all launches, with zero double captures. The same records do not determine individual neutral masses or multiplicities. The actual neutral emission joins a conserved one-mark transfer in the supplied retained circuit, and a held phase analyzer distinguishes it from the opposite circular standard on the arriving charge. One delayed Fourier pointer outcome recovers the coherent arrival and orbital law at one-third weight. Pooling the pointer results recovers the recorded-route law. Registered product delivery gives zero transfers. The formed X donor loses 0.07683 axial units with zero receiver gain and zero crossings. A retained axial control gives one half for each of the three readings. The retained test transfers both stocks on one quarter of starts and splits them on one half. The signed tag survives the split in the cross-boundary read. Ordinary service gives zero transfers at all 81 booking settings. Both matched source charts give about 5.507% joint arrivals at 192 exposures, with equal signed loss, gain and flux on the dressed link. All 33,670 two-mode sums miss the emitted line in each original dictionary. In the retained arm the actual circular carrier arrives with a heat deposit on about 3.671% of starts at exposure 192. The selector stays home and signed charge stays zero. Distinct neutral completions give the same joined law. The two retained contacts deliver both original registers with neutral heat on about 1.836% of starts at exposure 192. A signed phase survives the arrival and vanishes after address copying. Both link charges remain zero. The original passive outlet gives zero double captures. A single-input thermal splitter and a two-product control have identical heat and timing laws. The input counters and signed charge readings distinguish the supplied completions. The middle tag and two socket readings conserve one calibrated gap. The prepared upper tag gives two independently guided lines on about 2.535% of starts at exposure 192. The original selector and circular stock give zero signed crossings. Both stations separate the marked drop from every two-clear sum in 7,200 indexed comparisons. The archived retained face gives a lower relocated mark and two excited clear pickups only with nonzero work. Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. The closest centre case gives joined charge and clear readings with positive work. Stretching the clear timing changes the independent clock records. Enroll an independently read matter clock or round-trip time transfer on the same release, keep individually resolved outputs and signed daughter, and test whether their joint work and physical time close the balance.",
+     "note": "The cooled, conserving apparatus registers a lowest-role daughter plus a positive neutral-reservoir mode in 212,738 and 212,360 of 1,048,576 starts in the two laboratories at 192 services. The shorter stops exclude irreversible single-rate decay at fixed efficiency and branching fraction. Native muon/electron identification and a physical neutral coproduct with the same transition remain open. On the level-13 socket two consecutive probes recapture the emitted gap on 7.34225% of all launches, with zero double captures. The same records do not determine individual neutral masses or multiplicities. The actual neutral emission joins a conserved one-mark transfer in the supplied retained circuit, and a held phase analyzer distinguishes it from the opposite circular standard on the arriving charge. One delayed Fourier pointer outcome recovers the coherent arrival and orbital law at one-third weight. Pooling the pointer results recovers the recorded-route law. Registered product delivery gives zero transfers. The formed X donor loses 0.07683 axial units with zero receiver gain and zero crossings. A retained axial control gives one half for each of the three readings. The retained test transfers both stocks on one quarter of starts and splits them on one half. The signed tag survives the split in the cross-boundary read. Ordinary service gives zero transfers at all 81 booking settings. Both matched source charts give about 5.507% joint arrivals at 192 exposures, with equal signed loss, gain and flux on the dressed link. All 33,670 two-mode sums miss the emitted line in each original dictionary. In the retained arm the actual circular carrier arrives with a heat deposit on about 3.671% of starts at exposure 192. The selector stays home and signed charge stays zero. Distinct neutral completions give the same joined law. The two retained contacts deliver both original registers with neutral heat on about 1.836% of starts at exposure 192. A signed phase survives the arrival and vanishes after address copying. Both link charges remain zero. The original passive outlet gives zero double captures. A single-input thermal splitter and a two-product control have identical heat and timing laws. The input counters and signed charge readings distinguish the supplied completions. The middle tag and two socket readings conserve one calibrated gap. The prepared upper tag gives two independently guided lines on about 2.535% of starts at exposure 192. The original selector and circular stock give zero signed crossings. Both stations separate the marked drop from every two-clear sum in 7,200 indexed comparisons. The archived retained face gives a lower relocated mark and two excited clear pickups only with nonzero work. Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. At sweep 179 the duration stretch balances the incoming spectra. Pricing the joined readings at the two outgoing clear ports gives positive work on both time standards. On the level-202 centre, at most 10 of 999 two-sweep windows admit passive balance of the incoming clocks with shared rate intervals and any fixed positive pair of conversions. The independent local click clocks exclude balance on all 544 windows jointly readable at both stations. Test an independently triggered release with a proper-time reference and signed daughter and product readings on the same event. Measure how the trigger selects its calendar dates and meter any supplied work.",
      "evidence": [
       "model/candidate_laws/mamenas_visser/openwave/observer_atlas/smart_batch/ow-24.json.gz",
       "model/candidate_laws/mamenas_visser/openwave/row_24/current_coincidence/held_release.json.gz",
@@ -4354,7 +4363,14 @@
       "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/__main__.py",
       "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/DESIGN.md",
-      "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/verify.py"
+      "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/verify.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/DESIGN.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/records.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/coverage.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/global_bound.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/test_transfer.py"
      ]
     },
     {

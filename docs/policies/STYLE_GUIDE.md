@@ -4,6 +4,8 @@ Binding rules for all OPH prose: papers, READMEs, docs, book, and blog source
 material. Code comments follow the same two constraints: state the exact
 research status and avoid machine-generated prose mannerisms.
 
+For a physical claim, name the observers, their instruments, the records they can compare and the finite implication those records establish. Describe space, time, fields and particles through those measurements. [Research instructions and examples](../../AGENTS.md#closing-a-physical-premise)
+
 ## State-only language
 
 Material states the exact current state with no reference to past or future

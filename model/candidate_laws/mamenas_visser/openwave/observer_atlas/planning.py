@@ -386,11 +386,12 @@ def diagram(route, grades, *, inline=False):
     return "".join(parts) + "</g></svg>"
 
 
-def submission_readiness():
+def submission_readiness(grades, *, static=False):
     def entry(step):
+        href = evidence_url(step.source, grades, static)
         return (
             f'<strong>OW-{step.row:02} · {escape(step.title)}.</strong> {escape(step.established)} '
-            f'<a href="{escape(step.source, quote=True)}">Preparation</a>'
+            f'<a href="{escape(href, quote=True)}">Evidence and filing assessment</a>'
         )
 
     active_entries = "".join(f'<li id="publication-ow-{step.row:02}">{entry(step)}</li>' for step in SUBMISSION_ROUTE)
@@ -464,7 +465,7 @@ def archive_plan(route, grades, titles, *, static):
     tasks = {task.key: task for stage in stages for task in stage}
     checks = checklist(route, *stages[:2], tasks, grades, static=static)
     links = f'<a href="#next-experiments">Research hold</a>{issues_link}<a href="#checklist">Archived checklist</a>'
-    publication = submission_readiness() if route == "smart" else ""
+    publication = submission_readiness(grades, static=static) if route == "smart" else ""
     return summary, links, "\n".join((research_hold(static=static), publication, graph, checks, issues))
 
 

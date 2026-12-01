@@ -6648,7 +6648,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Neutrinos are light, electrically neutral particles released in weak decays.",
-   "why": "The Mamenas–Visser source joins neutral native current records to the actual ejectum and weighs its finite transport inertia below a fixed reference; universal weak/SM identification and the main-law observable have separate scope.",
+   "why": "The prepared Mamenas–Visser guide gives lower finite inertia at three settings recorded on the sphere, while identifying an independent physical parent requires a decay measurement.",
    "premises": [],
    "lean": [
     "Lean/Screen/ReleasedWingEnergy.lean",
@@ -6853,6 +6853,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/results.json",
     "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/REVIEW.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/records.json.gz",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/verify.py",
     "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/README.md",
     "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/parent_preparation/README.md",
     "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/parent_preparation/read.py",
@@ -7781,7 +7784,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The muon decays into an electron and two neutrinos with a mean lifetime of about 2.2 microseconds.",
-   "why": "The matched-time collective clock records require nonzero work in the resolved domain, while a different physical time transfer or product source requires an independent calibration.",
+   "why": "Fixed conversions admit balance on at most 10 of 999 incoming clock windows, while the joined release at sweep 179 has positive work on the measured outgoing clear ports under both tested time standards.",
    "premises": [],
    "lean": [
     "Lean/SourceLaw/NeutralEjecta.lean",
@@ -7860,7 +7863,14 @@
     "model/candidate_laws/mamenas_visser/openwave/row_24/independent_native_gap_pairs/verify.py",
     "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/records.json.gz",
     "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/__main__.py",
-    "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/verify.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/verify.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/README.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/DESIGN.md",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/records.json",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/coverage.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/global_bound.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/__main__.py",
+    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/test_transfer.py"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",

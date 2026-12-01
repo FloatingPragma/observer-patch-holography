@@ -5,7 +5,7 @@
 <p align="center">
   <img src="assets/oph-schematic.png" alt="Schéma de la holographie des parcelles d’observateur. Des observateurs primitifs sur un support icosaédrique lisent, enregistrent et agissent. Des parcelles d’observateur qui se recouvrent sur un écran holographique s’accordent sur des registres partagés, qui deviennent des faits partagés. De l’intérieur, une parcelle encode toute une histoire : un espace-temps émergent à trois dimensions d’espace et une de temps, où la gravitation apparaît comme géométrie." width="100%">
 </p>
-<p align="center"><b><a href="https://status.floatingpragma.ai/">État de la recherche (en anglais)</a> · <a href="https://philpapers.org/rec/MUEFOC">Article de synthèse</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Ensemble des articles</a> · <a href="https://oph-book.floatingpragma.ai/">Livre</a> · <a href="https://floatingpragma.ai/faq/">FAQ sur la réalité (en anglais)</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Carnet</a> · <a href="https://floatingpragma.ai/oph/simulation">Simulation</a> · <a href="Lean/">Bibliothèque Lean</a> · <a href="REPRODUCE.md">Reproduire</a></b></p>
+<p align="center"><b><a href="https://philpapers.org/rec/MUEFOC">Article de synthèse</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Ensemble des articles</a> · <a href="https://oph-book.floatingpragma.ai/">Livre</a> · <a href="https://floatingpragma.ai/faq/">FAQ sur la réalité (en anglais)</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Carnet</a> · <a href="https://floatingpragma.ai/oph/simulation">Simulation</a> · <a href="Lean/">Bibliothèque Lean</a> · <a href="REPRODUCE.md">Reproduire</a></b></p>
 
 <p align="center">
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/ci.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -65,13 +65,13 @@ l’épreuve. Chacune prépare quelque chose sur la sphère, laisse la loi
 tourner, puis regarde ce que les observateurs simulés lisent sur leurs propres
 détecteurs et s’ils sont d’accord.
 
-Deux lois s’affrontent sur le même support. [Interval Echo](model/candidate_laws/interval_echo/README.md)
-est le candidat principal, et la [loi de Mamenas-Visser](model/candidate_laws/mamenas_visser/README.md),
-trouvée par Piotr Mamenas et Maarten Visser, est sa concurrente proche. Chaque
-loi a son [tableau d’évaluation](model/candidate_laws/CANDIDATE.md) face aux
-[critères communs](model/evaluation/SCORECARD.md), la
-[page d’état de la recherche](https://status.floatingpragma.ai/) liste chaque
-observable que l’OPH doit reproduire, et les lois s’affrontent aussi sur
+Notre priorité est de trouver la bonne loi de réparation, celle sous laquelle
+l’espace-temps simulé se comporte exactement comme le nôtre. Deux lois sont
+testées sur le même support : [Interval Echo](model/candidate_laws/interval_echo/README.md),
+le candidat principal, et la [loi de Mamenas-Visser](model/candidate_laws/mamenas_visser/README.md),
+trouvée par Piotr Mamenas et Maarten Visser. Les expériences publiques et les
+données de simulation sont sur [floatingpragma.ai/experiments](https://floatingpragma.ai/experiments/).
+L’objectif est de passer la vérification des 31 critères sur
 [OpenWave](https://github.com/openwave-labs/openwave), une plateforme ouverte
 qui fait tourner des modèles candidats côte à côte.
 

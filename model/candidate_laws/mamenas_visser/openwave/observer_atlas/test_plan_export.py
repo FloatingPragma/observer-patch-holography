@@ -13,7 +13,7 @@ from model.candidate_laws.mamenas_visser.openwave.observer_atlas import planning
 from model.candidate_laws.mamenas_visser.openwave.observer_atlas.checklists import SMART_CLOSURE
 from model.candidate_laws.mamenas_visser.openwave.observer_atlas.export_site import apply_route_hold, update_plan
 from model.candidate_laws.mamenas_visser.openwave.observer_atlas.planning import (
-    PLAN_BEGIN, PLAN_END, page, read_assessments, read_row_titles,
+    PLAN_BEGIN, PLAN_END, page, read_assessments, read_row_titles, submission_readiness,
 )
 from model.candidate_laws.mamenas_visser.openwave.observer_atlas.roadmaps import SMART_COMPLETED
 from model.candidate_laws.mamenas_visser.openwave.observer_atlas.serve import AtlasHandler
@@ -244,3 +244,20 @@ def test_loopback_route_dispatch(path, expected_status, marker):
     AtlasHandler.serve(request, True)
     assert statuses == [expected_status]
     assert marker in request.wfile.getvalue().decode()
+
+
+def test_submission_evidence_links_resolve_for_local_and_static_routes():
+    from model.candidate_laws.mamenas_visser.openwave.observer_atlas.serve import RER, SOURCES
+
+    openwave = Path(__file__).resolve().parent.parent
+    grades = read_assessments(openwave)
+    local = submission_readiness(grades)
+    exported = submission_readiness(grades, static=True)
+    for key in ("ow08_fixed_receiver", "repair_fixed_points"):
+        path = SOURCES[key][1]
+        assert path.is_file()
+        assert f'href="/sources/{key}"' in local
+        expected = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/" + path.relative_to(RER).as_posix()
+        assert f'href="{expected}"' in exported
+    assert 'href="/sources/' not in exported
+    assert SOURCES["ow08_status"][1] == openwave / "submission_readiness/REVIEW.md"

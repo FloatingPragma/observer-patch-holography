@@ -114,7 +114,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
 
-**Mamenas-Visser law** · 4 demonstrated, 16 partial, 11 open of 31.
+**Mamenas-Visser law** · 3 demonstrated, 17 partial, 11 open of 31.
 
 ### PARTICLE - ELECTRON
 
@@ -132,7 +132,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) | **Demonstrated**. Records on supplied settings · [Same-pair charge cancellation and conserved neutral observer-time energy export](openwave/row_08/matched_clock_wire/README.md) |
+| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) | **Partial**. Records on supplied settings · [Charge-selective neutral transfer of preloaded orbital energy](openwave/row_08/fixed_receiver/README.md) |
 | [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) | **Demonstrated**. Records on supplied settings · [Light neutral decay product on every positive archived formation booking](openwave/row_09/formation_enrollment/README.md). OpenWave · [🚧 M10 Interval Echo](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10). Hostile audit: OW-09 full-credit HOLD (A6) · [HOLD](openwave/review_packets/particle_hostile_audit/REVIEW.md) |
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) | **Partial**. Records on supplied settings · [Three-flavour flight and independent charged-endpoint angle reconstruction](openwave/row_24/README.md#ow-10) |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) | **Partial**. Records on supplied settings · [Exact number of charged-band minima, recoil ratios and an all-starts frequency test](openwave/row_11/README.md) |

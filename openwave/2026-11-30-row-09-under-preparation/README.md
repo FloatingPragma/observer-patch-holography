@@ -18,7 +18,7 @@ Four independently enrolled 10M collectors support nine arms for a separately pr
 
 ## Smallest remaining test
 
-Fix the source-task enrollment independently of the lightness target, including admissible heavy alternatives. Apply the same emission, charge and inertia comparisons to every admitted setting and preserve refusals. The prior 2/N ancestry and repeats of the known weak counts alone leave A6 open.
+Fix the source-task enrollment independently of the lightness target, including admissible heavy alternatives. Apply the same emission, charge and inertia comparisons to every admitted setting and preserve refusals. A [complete eight-sign comparison](../../model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/README.md) tests every internal booking strength on the prepared guide. For an independently enrolled parent, the open comparison is to identify the transition with its own clock, retain the donor, and weigh that same released daughter.
 
 ## Reproduction and custody
 

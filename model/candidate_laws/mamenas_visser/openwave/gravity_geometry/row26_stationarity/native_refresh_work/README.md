@@ -14,6 +14,8 @@ On the strongest held setting, copying each final battery rung to a persistent r
 
 OW-26 remains Open. These records establish material and commissioned actuator work on the archived turns. The original selector's reservoir and refresh work are not in the saved comparison tape. The archived owner and seam labels stay fixed, so these measurements do not provide an independently calibrated proper-volume strain. Both premises are needed on one source to infer native pressure.
 
+Replay compares every booking, detector count, work interval and archive digest exactly. The total variation calculated from the orbital eigenbasis has an absolute roundoff allowance of $10^{-12}$. A one-count transfer between detector bins fails the comparison even when it preserves the total.
+
 From the repository root:
 
 ```sh

@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+Apply [premise closure on observer records](../../../../AGENTS.md#closing-a-physical-premise) to every row. For an archived run, identify the records the two observers could compare, the instrument that produced them and the precise theorem premise those records establish.
+
 This directory owns Interval Echo evidence. Mamenas-Visser is a competing law
 whose OpenWave results belong in `../../mamenas_visser/openwave/`. Keep source
 commits, preparations, schedules, observer instruments and receipts attached to

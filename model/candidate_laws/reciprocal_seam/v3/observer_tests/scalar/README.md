@@ -4,7 +4,7 @@ Observer 17 can distinguish two relative rotations of its original weak pair at 
 
 We used the 320-observer sphere. Each preparation placed a double at 17, a vacancy at 28 and one sharp load at every other station. The seed varied the normal native enrollment, service and detector draws. We admitted a comparison only when 17 actually formed a pair with 28 and booked a crossing to 19 using signed chart 112. The three named addresses come from an earlier archived native run. Witness selection used the input geometry and fixed appointment criteria. Of 65,536 seeds, 14,962 qualified. Each of these seeds supplied four matched preparations. All 59,848 recorded source outcomes were checked against the active bit at the actual receiver and the passive bit at the original partner. The source's booked record contains the joint pair reading. [Native source and named-station replay](run.py) · [V3 archive](../../runs/level2-seed2026120113.npz)
 
-| Pulse setting | Return exposure in units of π/6 | Measured singlet return | Predicted singlet return | Measured pair strength |
+| Pulse setting | Return exposure in units of π/6 | Observed singlet return | Predicted singlet return | Observed pair strength |
 |---|---:|---:|---:|---:|
 | Idle | 180 | 1.00000 | 1.00000 | 0.99999 |
 | Two opposite weak axes | 182 | 1.00000 | 1.00000 | 0.99999 |

@@ -153,4 +153,4 @@ The middle tag and two socket readings conserve one calibrated gap. The prepared
 
 Both stations separate the marked drop from every two-clear sum in 7,200 indexed comparisons. The archived retained face gives a lower relocated mark and two excited clear pickups only with nonzero work. [Observer records and finite implication](../row_24/independent_native_gap_pairs/README.md)
 
-Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. The closest centre case gives joined charge and clear readings with positive work. Stretching the clear timing changes the independent clock records. [Observer records and finite implication](../row_24/collective_block_clocks/README.md)
+Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. At sweep 179 the duration stretch balances the incoming spectra. Pricing the joined readings at the two outgoing clear ports gives positive work on both time standards. [Observer records and finite implication](../row_24/collective_block_clocks/README.md)

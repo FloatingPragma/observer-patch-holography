@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+Apply [premise closure on observer records](../../../AGENTS.md#closing-a-physical-premise) to every row. For an archived run, identify the records the two observers could compare, the instrument that produced them and the precise theorem premise those records establish.
+
 An experiment can close a premise of a finite OPH theorem. Specify the observer’s preparation, clock, intervention and shared readout. Match the measured quantity, construction and domain to the theorem and carry the calibration, counting and refinement errors through its implication. Once every premise is established, credit the resulting observable even when a laboratory cannot resolve it directly.
 
 **Structural first; Smart and Showy are on HOLD.** Use the
