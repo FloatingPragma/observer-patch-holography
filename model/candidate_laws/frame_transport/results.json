@@ -2003,5 +2003,126 @@
    ],
    "largest_residual_below": 1e-10
   }
+ },
+ "neighbour_directions": {
+  "instrument": "model/experiments/interval_echo_space/instrument.py with its sender sites, relabellings, exposures 2 and 4, gates and 4,194,304 trials per setting; the free evolution uses the one-load generator of the species on 20, 80 and 320 cells",
+  "registered": {
+   "sender_sites": 9,
+   "sites_with_three_local_components": 9,
+   "inferred_edges": [
+    30
+   ],
+   "exposure_2": {
+    "smallest_over_largest_singular_value": [
+     0.247591,
+     0.498547
+    ],
+    "two_component_relative_error": [
+     0.177346,
+     0.403179
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 0,
+    "single_neighbours": 27
+   },
+   "exposure_4": {
+    "smallest_over_largest_singular_value": [
+     0.205453,
+     0.2858
+    ],
+    "two_component_relative_error": [
+     0.163304,
+     0.246763
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 1,
+    "single_neighbours": 27
+   },
+   "equal_to_the_registered_result": true
+  },
+  "a": {
+   "sender_sites": 9,
+   "sites_with_three_local_components": 9,
+   "inferred_edges": [
+    30
+   ],
+   "exposure_2": {
+    "smallest_over_largest_singular_value": [
+     0.250252,
+     0.491434
+    ],
+    "two_component_relative_error": [
+     0.17894,
+     0.397514
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 0,
+    "single_neighbours": 27
+   },
+   "exposure_4": {
+    "smallest_over_largest_singular_value": [
+     0.294064,
+     0.488162
+    ],
+    "two_component_relative_error": [
+     0.205015,
+     0.381502
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 1,
+    "single_neighbours": 27
+   }
+  },
+  "b": {
+   "sender_sites": 9,
+   "sites_with_three_local_components": 9,
+   "inferred_edges": [
+    30
+   ],
+   "exposure_2": {
+    "smallest_over_largest_singular_value": [
+     0.263249,
+     0.534569
+    ],
+    "two_component_relative_error": [
+     0.184069,
+     0.420665
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 0,
+    "single_neighbours": 27
+   },
+   "exposure_4": {
+    "smallest_over_largest_singular_value": [
+     0.229564,
+     0.468144
+    ],
+    "two_component_relative_error": [
+     0.165346,
+     0.383131
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 0,
+    "single_neighbours": 27
+   }
+  }
  }
 }

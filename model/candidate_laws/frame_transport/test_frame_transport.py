@@ -311,3 +311,21 @@ def test_the_registered_reader_finds_three_directions_in_the_port_records_of_eve
     with pytest.raises(ValueError):
         witness.infer_with_flux(table, fluxes=(0, 1, 3, 4, 5))
     assert witness.infer_with_flux(table)[0] == 2
+
+
+def test_three_components_reach_the_neighbouring_observers_for_every_species():
+    report = witness.neighbour_directions()
+    assert report == RECEIPT['neighbour_directions']
+    assert report['registered']['equal_to_the_registered_result']
+    for species in law.SPECIES:
+        entry = report[species.name]
+        assert entry['sender_sites'] == entry['sites_with_three_local_components'] == 9
+        assert entry['inferred_edges'] == [30]
+        for dwell in ('exposure_2', 'exposure_4'):
+            panel = entry[dwell]
+            assert panel['exact_gates_passed'] == panel['finite_count_gates_passed'] == 9
+            assert panel['held_words_decoded_from_finite_counts'] == panel['held_words'] == 72
+            # The gates of the frozen protocol: all three singular values resolved, two components insufficient.
+            assert panel['smallest_over_largest_singular_value'][0] >= 0.05
+            assert panel['two_component_relative_error'][0] > 0.05
+        assert entry['exposure_2']['single_neighbours_that_resolve_three_components'] == 0
