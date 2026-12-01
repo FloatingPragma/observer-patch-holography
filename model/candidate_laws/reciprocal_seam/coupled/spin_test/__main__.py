@@ -56,6 +56,9 @@ def census(matrices):
     # margins, C = (equal_ticks - 2**52)/2**52. Keep CHSH comparisons exact.
     denominator = NATIVE_TICKS // 2
     products = native_equal_ticks(matrices) - denominator
+    permutation = (np.isin(products, (-denominator, 0, denominator)).all(axis=(-1, -2))
+                   & (np.count_nonzero(products, axis=-1) == 1).all(axis=-1)
+                   & (np.count_nonzero(products, axis=-2) == 1).all(axis=-1))
     numerators = np.einsum("...ij,kij->...k", products, CHSH_SIGNS).max(axis=-1)
     local = numerators <= 2 * denominator
     if not np.array_equal(aligned, local):
@@ -68,7 +71,8 @@ def census(matrices):
         raise ArithmeticError("Aligned trials disagree with the port cancellation rule")
     return {
         "tables": int(local.size), "max_gram_entry_error": residual,
-        "arms": {name: {"local": int(local[:, :, k].sum()), "violating": int((~local[:, :, k]).sum())}
+        "arms": {name: {"local": int(local[:, :, k].sum()), "violating": int((~local[:, :, k]).sum()),
+                        "exact_native_signed_permutations": int(permutation[:, :, k].sum())}
                  for k, name in enumerate(ARMS)},
         "chsh_denominator": denominator, "largest_chsh_numerator": int(numerators.max()),
         "local_on_chsh_bound": int((numerators == 2 * denominator).sum()),
