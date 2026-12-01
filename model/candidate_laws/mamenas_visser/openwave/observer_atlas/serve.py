@@ -401,7 +401,7 @@ STATIC = {"": ("index.html", "text/html"), "atlas.css": ("atlas.css", "text/css"
 
 
 def read(name):
-    return json.loads(SOURCES[name][1].read_text())
+    return json.loads(SOURCES[name][1].read_text(encoding="utf-8"))
 
 
 def measurements(records):

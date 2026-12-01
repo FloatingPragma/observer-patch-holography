@@ -23,12 +23,12 @@ STATUSES = ("demonstrated", "partial", "open")
 
 
 def read_assessments(openwave: Path):
-    return json.loads((openwave / "assessments.json").read_text())
+    return json.loads((openwave / "assessments.json").read_text(encoding="utf-8"))
 
 
 def read_row_titles(openwave: Path):
     criteria = openwave.parents[2] / "evaluation" / "openwave_criteria.json"
-    group = next(group for group in json.loads(criteria.read_text())["groups"] if group["id"] == "openwave")
+    group = next(group for group in json.loads(criteria.read_text(encoding="utf-8"))["groups"] if group["id"] == "openwave")
     return {row["id"]: row["title"] for row in group["criteria"]}
 
 
@@ -48,7 +48,7 @@ def roadmap(route, grades):
     if route == "showy":
         return SHOWY_STAGES, {}
 
-    priorities = json.loads(Path(__file__).with_name("priorities.json").read_text())
+    priorities = json.loads(Path(__file__).with_name("priorities.json").read_text(encoding="utf-8"))
     first = [
         Task(item.get("key", f'priority-{item["row"]}'), item["graph_title"], "/" + item["evidence"],
              heading=item["task"], row=item["row"], effort=item["effort"],
