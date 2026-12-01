@@ -1,0 +1,119 @@
+{
+ "endpoint_ports": {
+  "a": {
+   "start_labels": 12,
+   "endpoint_labels": 12,
+   "total_variation_from_deferred_read_by_service_reads": {
+    "0": 0.0,
+    "1": 0.202254,
+    "2": 0.303381,
+    "4": 0.379227,
+    "8": 0.402928
+   }
+  },
+  "b": {
+   "start_labels": 12,
+   "endpoint_labels": 12,
+   "total_variation_from_deferred_read_by_service_reads": {
+    "0": 0.0,
+    "1": 0.179782,
+    "2": 0.239709,
+    "4": 0.266343,
+    "8": 0.269631
+   }
+  },
+  "ab": {
+   "start_labels": 144,
+   "endpoint_labels": 144,
+   "total_variation_from_deferred_read_by_service_reads": {
+    "0": 0.0,
+    "1": 0.286321,
+    "2": 0.389646,
+    "4": 0.451598,
+    "8": 0.468023
+   }
+  }
+ },
+ "intact_reference": {
+  "a": {
+   "code_dimension": 3,
+   "port_outcomes": 12,
+   "best_reference_fidelity": 0.333333333333,
+   "least_half_diamond_distance": 0.666666666667
+  },
+  "b": {
+   "code_dimension": 2,
+   "port_outcomes": 12,
+   "best_reference_fidelity": 0.5,
+   "least_half_diamond_distance": 0.5
+  },
+  "a+b": {
+   "code_dimension": 6,
+   "port_outcomes": 144,
+   "best_reference_fidelity": 0.166666666667,
+   "least_half_diamond_distance": 0.833333333333
+  }
+ },
+ "repair": {
+  "a": {
+   "count_blocks": 960,
+   "signed_write_comparisons": 360,
+   "output_port_probabilities_compared": 635040
+  },
+  "b": {
+   "count_blocks": 540,
+   "signed_write_comparisons": 120,
+   "output_port_probabilities_compared": 17280
+  }
+ },
+ "split_pair": {
+  "charts_directions_and_bits": 240,
+  "joint_four_port_entries": 4976640,
+  "coincidence_on_write": "0",
+  "separable_minimum": "1/18",
+  "separable_maximum": "1/9",
+  "coincidence_on_reread": "2/27"
+ },
+ "pointer_strength": {
+  "0": {
+   "best_reference_fidelity": {
+    "a": 1.0,
+    "b": 1.0,
+    "a+b": 1.0
+   },
+   "joint_endpoint_tv_from_noisy_label_control": 0.286320726
+  },
+  "0.25": {
+   "best_reference_fidelity": {
+    "a": 0.971404521,
+    "b": 0.984122918,
+    "a+b": 0.955981452
+   },
+   "joint_endpoint_tv_from_noisy_label_control": 0.27451072
+  },
+  "0.5": {
+   "best_reference_fidelity": {
+    "a": 0.888888889,
+    "b": 0.933012702,
+    "a+b": 0.829344624
+   },
+   "joint_endpoint_tv_from_noisy_label_control": 0.239446196
+  },
+  "0.75": {
+   "best_reference_fidelity": {
+    "a": 0.740253073,
+    "b": 0.830718914,
+    "a+b": 0.614942229
+   },
+   "joint_endpoint_tv_from_noisy_label_control": 0.175312115
+  },
+  "1": {
+   "best_reference_fidelity": {
+    "a": 0.333333333,
+    "b": 0.5,
+    "a+b": 0.166666667
+   },
+   "joint_endpoint_tv_from_noisy_label_control": 0.0
+  }
+ }
+}
