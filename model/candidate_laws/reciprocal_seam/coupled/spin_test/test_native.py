@@ -19,33 +19,33 @@ def records():
     peers = np.array([[j for j in range(4) if j != i] for i in range(4)])
     back = np.array([[list(peers[j]).index(i) for j in peers[i]] for i in range(4)])
     rows = np.full((4, 48), 255, np.uint8)
-    rows[:, 0] = [2, 0, 1, 1]
+    rows[:, 0] = [2, 1, 1, 0]
     rows[:, 1] = 1
-    rows[:, 2] = [2, 2, 1, 1]
-    rows[:2, 3] = 0
-    rows[:, 7] = [1, 1, 0, 0]
-    for i in range(4):
-        rows[i, 14:22] = list(i.to_bytes(8, "little"))
+    rows[:, 2] = [2, 1, 1, 2]
+    rows[[0, 3], 3] = [2, 0]
+    rows[:, 7] = [4, 0, 0, 1]
+    for i, ballot in enumerate([0, 3, 2, 1]):
+        rows[i, 14:22] = list(ballot.to_bytes(8, "little"))
         for s, j in enumerate(peers[i]):
-            rows[i, 4+s] = rows[i, 0] + 4*rows[j, 0] + (16 if {i, j} == {0, 1} else 48)
+            rows[i, 4+s] = rows[i, 0] + 4*rows[j, 0] + (16 if {i, j} == {0, 3} else 48)
     rows[:, 47] = 1
-    rows[0, 22:25] = [1, 0, 0]
+    rows[0, 22:25] = [1, 2, 0]
     rows[0, 29] = 0
     rows[0, 34:37] = [9, 1, 2]  # Y and Z, raw 10, corrected 01 (active bit first).
-    rows[1, 22] = 3
-    rows[1, 37] = 18
-    rows[1, 45:47] = [2, 2]
+    rows[3, 22] = 3
+    rows[3, 37] = 18
+    rows[3, 45:47] = [2, 2]
     return rows, peers, back
 
 
 def test_formation_is_enrolled_on_cut_one_even_when_terminals_are_destroyed(records):
     rows, peers, back = records
     rows[:, 22:] = 255
-    assert native.formations(rows[:, :22], peers, back) == ((0, 1),)
+    assert native.formations(rows[:, :22], peers, back) == ((0, 3),)
     # The claimed outcome and both endpoints' payload can be forged together;
     # the guard is still fixed by the prepared loads and mutual offers.
-    rows[:2, 4] -= 16
-    rows[:2, 2:4] = [0, 255]
+    rows[[0, 3], [6, 4]] -= 16
+    rows[[0, 3], 2:4] = [0, 255]
     with pytest.raises(ValueError, match="guard"):
         native.formations(rows[:, :22], peers, back)
 
@@ -56,28 +56,45 @@ def test_observer_comparisons(records, damage):
     pairs = native.formations(rows[:, :22], peers, back)
     report = native.compare_records(rows, pairs, peers, back)
     assert report["events"][0]["axes"] == [1, 2]
-    assert report["events"][0]["owners"] == [0, 1, 1]
+    assert report["events"][0]["owners"] == [0, 3, 3]
     if damage == "failed booking":
         rows[0, 22] = 7
     elif damage == "phantom":
-        rows[3, 46] = 0
+        rows[1, 46] = 0
     else:
-        rows[1, {"held bit": 46, "held axis": 45, "receiver": 37}[damage]] ^= 1
+        rows[3, {"held bit": 46, "held axis": 45, "receiver": 37}[damage]] ^= 1
     with pytest.raises(ValueError):
         native.compare_records(rows, pairs, peers, back)
     if damage == "failed booking":
-        rows[0, 34:37] = rows[1, 45:47] = 255
-        rows[1, 37] = 255
+        rows[0, 34:37] = rows[3, 45:47] = 255
+        rows[3, 37] = 255
         retained = native.compare_records(rows, pairs, peers, back)
         assert retained == {"formed": 1, "acquisition": {"lost_exclusive_sibling_reservation": 1}, "events": []}
 
 
+@pytest.mark.parametrize("column", [34, 35, 36, 37, 38, 39])
+def test_unattributed_spin_at_active_or_receiving_owner_is_rejected(records, column):
+    rows, peers, back = records
+    rows[2, column] = 1 if column < 37 else 18
+    with pytest.raises(ValueError, match="unattributed"):
+        native.compare_records(rows, ((0, 3),), peers, back)
+
+
+def test_redirected_receiver_copy_is_rejected_even_when_its_bits_agree(records):
+    rows, peers, back = records
+    rows[0, 23] = 1
+    rows[2, 37] = rows[3, 37]
+    rows[3, 37] = 255
+    with pytest.raises(ValueError, match="booked native sibling"):
+        native.compare_records(rows, ((0, 3),), peers, back)
+
+
 def test_a_changed_source_preserves_every_active_draw(records):
     rows, peers, back = records
-    report = native.compare_records(rows, ((0, 1),), peers, back)
+    report = native.compare_records(rows, ((0, 3),), peers, back)
     changed = rows.copy()
     changed[0, 35] ^= 2
-    changed[1, 46] ^= 1
+    changed[3, 46] ^= 1
     native.check_same_apparatus(rows, changed, report)
     changed[0, 35] ^= 1
     with pytest.raises(ValueError, match="common apparatus"):
@@ -86,7 +103,7 @@ def test_a_changed_source_preserves_every_active_draw(records):
 
 def test_intervention_requires_changed_active_record_and_an_unchanged_held_setting(records):
     rows, peers, back = records
-    report = native.compare_records(rows, ((0, 1),), peers, back)
+    report = native.compare_records(rows, ((0, 3),), peers, back)
     with pytest.raises(ValueError, match="Logged weak axes"):
         native.check_same_apparatus(rows, rows.copy(), report, active_offset=1)
     changed = rows.copy()
@@ -137,6 +154,7 @@ def test_native_simulator_reproduces_formation_and_two_changed_sources():
     assert original["formed"] == sum(original["acquisition"].values()) == 20
     assert original["acquisition"] == {"acquired": 6, "endpoint_declined": 1,
                                        "lost_exclusive_sibling_reservation": 13}
+    assert sum(held != receiver for _, held, receiver in (e["owners"] for e in original["events"])) == 3
     for mode, counts in [("independent", [2, 2]), ("z_dephased", [1, 1])]:
         paired = list(zip(original["events"], report[mode]["events"], strict=True))
         assert [sum(a[arm] != b[arm] for a, b in paired) for arm in ("raw", "corrected")] == counts

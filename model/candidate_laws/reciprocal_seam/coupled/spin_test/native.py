@@ -65,13 +65,15 @@ def formations(prefix, adjacent, back):
 
 
 def compare_records(rows, pairs, adjacent, back):
-    """Compare the active, receiving and original owners' readings on every booked pair."""
+    """Compare every weak-spin record on the complete, implicitly addressed pilot."""
     if rows.shape != (len(adjacent), 48) or rows.dtype != np.uint8:
         raise ValueError("Expected complete native terminal rows")
     if len({end for pair in pairs for end in pair}) != 2 * len(pairs):
         raise ValueError("Duplicate original stock in formation roster")
     gates = Counter()
     events = []
+    active_sources = np.zeros(len(rows), dtype=bool)
+    weak_arrivals = np.zeros((len(rows), 3), dtype=bool)
     for a, b in pairs:
         r, held = rows[a], rows[b]
         status = int(r[22])
@@ -86,6 +88,9 @@ def compare_records(rows, pairs, adjacent, back):
         if slot >= 3:
             raise ValueError("Invalid sibling route")
         receiver, arrival = int(adjacent[a, slot]), int(back[a, slot])
+        sibling = 4 * (a // 4) + (0 if a % 4 == 3 else 3)
+        if receiver != sibling:
+            raise ValueError("The spin route does not lead to the booked native sibling")
         if status != 1:
             if (np.any(r[34:37] != 255) or np.any(held[45:47] != 255) or
                     rows[receiver, 37 + arrival] != 255):
@@ -100,6 +105,13 @@ def compare_records(rows, pairs, adjacent, back):
             raise ValueError("Original partner or receiver disagrees with acquired spin record")
         events.append({"owners": [a, b, receiver], "chart": int(r[24]), "trial": int(r[29]),
                        "axes": [own, other], "raw": raw, "corrected": corrected})
+        active_sources[a] = True
+        weak_arrivals[receiver, arrival] = True
+    if np.any((rows[:, 34:37] != 255) != active_sources[:, None]):
+        raise ValueError("An unattributed active spin reading was published")
+    other_arrivals = rows[:, 37:40][~weak_arrivals]
+    if np.any((other_arrivals != 255) & ((other_arrivals < 8) | (other_arrivals > 11))):
+        raise ValueError("An unattributed receiver spin reading was published")
     held_owners = {event["owners"][1] for event in events}
     for column in (45, 46):
         if set(np.flatnonzero(rows[:, column] != 255)) != held_owners:
