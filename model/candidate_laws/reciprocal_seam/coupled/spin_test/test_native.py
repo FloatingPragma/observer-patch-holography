@@ -7,7 +7,7 @@ import sys
 import numpy as np
 import pytest
 
-from model.candidate_laws.reciprocal_seam.coupled import HERE
+from model.candidate_laws.reciprocal_seam.coupled.native import HERE
 from model.candidate_laws.reciprocal_seam.coupled.gauge.pointed_chart import choose_frame
 from model.candidate_laws.reciprocal_seam.coupled.spin_test import native
 

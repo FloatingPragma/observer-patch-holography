@@ -13,8 +13,10 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from .. import GEOMETRY_FILES, HERE, PILOT_SEED, RER, topology
+from ...experiments.neutral_current.native_preparation import build_table
+from ...replay import GEOMETRY_FILES, topology
 from ..coupled_decode import STATUS
+from ..native import HERE, PILOT_SEED
 
 
 SOURCE_ARCHIVE_SHA256 = "7d5f89266e16466d131b652d455f7eb85523452d45806fa304ff69e78903f93d"
@@ -230,10 +232,8 @@ def replay(bundle=None, *, intervene=False):
         path = Path(work)
         for name, array in zip(GEOMETRY_FILES, arrays, strict=True):
             array.tofile(path / name)
-        subprocess.run([sys.executable, "-B", HERE / "make_tables.py", "--rer", RER,
-                        "--repair", HERE, "--out", path], check=True, stdout=sys.stderr)
+        table = build_table(path)
         executable = compile_sampler(path, 0)
-        table = path / "tables.bin"
         original_table = table.read_bytes()
         outputs = {}
         if bundle is not None:
