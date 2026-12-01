@@ -79,6 +79,16 @@ The chart of an observer from one of its gateway ports is the rotation that take
 
 Through the one seam of a gateway the exchange of whole contents is a word of twelve visits. That word is not compiled, and the service is no event of the seam law above.
 
+### Test of a gateway carrying its input state
+
+The source is the declared gateway on the settled cell, with the code bases, port reading, chart and exchange bit of [the service](gateways.py). Test one +2 load, one −3 load and one of each beside an empty cell. The contrast is at most one for each species. Follow the content whichever observer holds it after the exchange. A local service call is the unit of comparison. The count-balancing driver's stopping time supplies no physical clock.
+
+Prepare each possible owned port ray, or each ordered pair of rays for the two species. Compare an endpoint port reading after one compulsory service reading with the same endpoint after a chart exchange that defers the reading. Retain all intermediate outcomes in the service arm, all endpoint ports, and both values of the bit. Undo only the known port permutation when comparing tables. Compose the one-step kernels to test repeated readings. Any difference between the two endpoint distributions on this common instrument excludes their equality as transport laws.
+
+For arbitrary states within each of those three fixed fillings, keep a reference of the same dimension and every classical branch of the instrument. Compare recovery of a maximally entangled input with coherent chart transport. An entangled output would refute a measure-and-prepare description. The reference comparison tests the channel mathematically. Only the endpoint port comparison uses the candidate's existing reader.
+
+Test separately the write before the port reading on **every** fixed ordered pair of counts that triggers a write, for each species and either direction. A coherent comparison service may retain the two contrasts and the exchange bit and defer individual port readings. Its write must have a state-independent norm on the whole input sector and reproduce the declared joint port law when measured immediately. A failure at any filling excludes that construction on the stated domain. The comparison supplies its own controls and memory. Its existence as a finite instrument does not compile a word of seam operations.
+
 ## Records
 
 Observers read the load of each species at a port and the written label of each seam memory. A written label reads the contrast of the two loads the seam held. On the registered load the readers, clocks and services are Interval Echo's. No reading compares a load a with a load b: the two counts are conserved separately, and a relative phase between them enters no record without a reference that carries both.
