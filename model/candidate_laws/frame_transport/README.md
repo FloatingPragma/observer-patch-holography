@@ -1,10 +1,10 @@
 # Frame transport
 
-Frame transport is an experimental candidate. It applies Interval Echo's seam law to three species of load on the same ports: the registered load of Interval Echo and two framed loads of port loads +2 and −3, which take a transport phase on the seams of every cell. The registered loads of the cell give that phase: one unit at a port turns a unit port load by one twelfth of a turn around the port. Interval Echo's repair rows hold on the registered load, the five code levels sit on the two framed loads, and no single excitation carries both. Every number on this page is in the receipt. [Specification](SPEC.md) · [Receipt](results.json) · [Scorecard](SCORECARD.md)
+Frame transport is an experimental candidate. It applies Interval Echo's seam law to three species of load on the same ports: the registered load of Interval Echo and two framed loads of port loads +2 and −3, which take a transport phase on the seams of every cell. The registered loads of the cell give that phase: one unit at a port turns a unit port load by one twelfth of a turn around the port. Interval Echo's repair rows hold on the registered load, the five code levels sit on the two framed loads, and no single excitation carries both. The candidate receipt and the source–probe receipt give the numerical results. [Specification](SPEC.md) · [Receipt](results.json) · [Scorecard](SCORECARD.md)
 
 ## What holds
 
-**The registered load is Interval Echo.** The registered loads set the link phase of the framed loads, and no other term couples two species. The registered load is the same with or without a framed load. On one cell and on 20, 80 and 320 cells the one-load generator of the registered load equals Interval Echo's with difference 0, its seam is the registered seam, and a framed seam with empty ports and a blank memory contributes no term. Interval Echo's rows on the seam write, the Gram band, the records, the projection, the consensus service, the strict wedge and the public events therefore hold on the registered load.
+**The registered load is Interval Echo.** The registered loads set the link phase of the framed loads, and no other term couples two species. A charged operation preserves the registered occupations. A coherent source can detect that operation when its two paths are recombined. On one cell and on 20, 80 and 320 cells the one-load generator of the registered load equals Interval Echo's with difference 0, its seam is the registered seam, and a framed seam with empty ports and a blank memory contributes no term. Interval Echo's rows on the seam write, the Gram band, the records, the projection, the consensus service, the strict wedge and the public events therefore hold on the registered-only sector. On one total-twelve cell, ten circuits of a −3 probe switch a later registered port report with certainty. The same charge can read all twelve source occupations in at most 24 binary port reports. [Source–probe experiment](SPEC.md#registered-interference-and-charged-port-readout) · [Records](probe_records.json)
 
 **The framed loads carry five levels.** One load of port load +2 has three states of least seam cost, at 0.690983. One load of port load −3 has two, at 1.185672. On these five levels twelve port turns are independent and closed: rank 12, closure 12, traceless, a trace form between 0.1 and 2.5 and all 66 brackets inside their span. Each of the sixty rotations of the cell carries the turn of port p to the turn of port r(p). The central words that act as the identity form one cyclic group of order six, and the weak full turn is at distance 2 from the identity.
 
@@ -75,6 +75,7 @@ python -m model run --law frame_transport
 python -m model evaluate --law frame_transport
 python -m pytest -q model/candidate_laws/frame_transport
 python -m model.candidate_laws.frame_transport.particle_search.study --check
+python -B -O -W error -m model.candidate_laws.frame_transport.probe_replay
 ```
 
 The first command recomputes the receipt and compares it with the stored file. [OpenWave status](openwave/README.md)

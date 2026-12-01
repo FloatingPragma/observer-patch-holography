@@ -98,6 +98,7 @@ jobs:
       - name: Experiments
         if: matrix.suite == 'replays'
         run: |
+          python -B -O -W error -m model.candidate_laws.frame_transport.probe_replay
           python -B -O -W error -m model.experiments.interval_echo_encounter.gateway
           python -B -O -W error -m model.experiments.interval_echo_encounter.gateway_complement
           python -B -O -W error -m model.experiments.interval_echo_encounter.gateway_message

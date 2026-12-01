@@ -49,7 +49,7 @@ def test_the_registered_load_has_the_registered_seam_and_an_idle_framed_seam_sta
 def test_the_link_field_puts_eleven_units_through_every_face_for_a_unit_port_load():
     assert np.array_equal(law.UNIT_LINKS, -law.UNIT_LINKS.T)
     # The table of the specification is the table of the law.
-    printed = re.findall(r'\((\d+), (\d+)\) \| (−?\d+)', Path(__file__).with_name('SPEC.md').read_text())
+    printed = re.findall(r'\((\d+), (\d+)\) \| (−?\d+)', Path(__file__).with_name('SPEC.md').read_text(encoding='utf-8'))
     assert [(int(a), int(b)) for a, b, _ in sorted(printed, key=lambda row: (int(row[0]), int(row[1])))] == sorted(
         cell().seams)
     assert all(law.UNIT_LINKS[int(a), int(b)] == int(units.replace('−', '-')) for a, b, units in printed)

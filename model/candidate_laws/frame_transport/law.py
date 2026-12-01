@@ -16,7 +16,8 @@ Every species has its own seam memory. The link phase of a cell is given by its 
 the registered load at a port gives a unit port load one twelfth of a turn around that port, shared equally by
 the five faces at the port, and an odd port load hops with the opposite sign. On a cell that holds one unit of
 the registered load at every port this is the table ``UNIT_LINKS`` with eleven units of 2 pi / 20 through every
-face. No other term couples two species, and the registered load is the same with or without a framed load.
+face. No other term couples two species. Sharp registered occupations are conserved by a framed pulse. The
+source-controlled pulse can change interference between distinct registered placements.
 """
 from __future__ import annotations
 
