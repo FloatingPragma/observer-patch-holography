@@ -33,8 +33,8 @@ Sources · [axiom_registry.yaml](../../../claims/axiom_registry.yaml) · [AXIOM_
 
 | Requirement | Assessment |
 | --- | --- |
-| [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support | Open |
-| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement | Open |
+| [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support | Partial |
+| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement | Partial |
 | [A3](../../evaluation/EVIDENCE.md#a3) Conditional maximum randomness | Open |
 
 ## Finite theorem premises and executable witnesses
@@ -46,16 +46,16 @@ Sources · [executable_observer_construction.tex](../../../paper/executable_obse
 | Requirement | Assessment |
 | --- | --- |
 | [FT-SEAM](../../evaluation/EVIDENCE.md#ft-seam) Exact directed seam write | Partial |
-| [FT-BAND](../../evaluation/EVIDENCE.md#ft-band) Native repair selects and the candidate carries the rank-three Gram band | Open |
-| [FT-RECORD](../../evaluation/EVIDENCE.md#ft-record) Orthogonal local pointer records | **Partial**. Observer records · [Zero mismatching rows in the audit of 1,342,177,280 level-13 observers](level13_audit.json) |
+| [FT-BAND](../../evaluation/EVIDENCE.md#ft-band) Native repair selects and the candidate carries the rank-three Gram band | Partial |
+| [FT-RECORD](../../evaluation/EVIDENCE.md#ft-record) Orthogonal local pointer records | Partial |
 | [FT-LOCAL](../../evaluation/EVIDENCE.md#ft-local) Disjoint finite operations preserve a remote marginal | Open |
 | [FT-FLOW](../../evaluation/EVIDENCE.md#ft-flow) Finite continuous free evolution | Open |
 | [FT-PROJECTION](../../evaluation/EVIDENCE.md#ft-projection) Two-overlapping-patch information projection | Open |
 | [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient | Partial |
 | [FT-STRICT-WEDGE](../../evaluation/EVIDENCE.md#ft-strict-wedge) Strict repair with an order-independent endpoint and a retained phase on an intercell wedge | Open |
-| [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity | Open |
-| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | Open |
-| [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment | Open |
+| [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity | Partial |
+| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | Demonstrated · Construction identity |
+| [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment | Partial |
 | [FT-MATTER](../../evaluation/EVIDENCE.md#ft-matter) Matter-sector and fermion premises | Partial |
 
 ## Einstein realization on one physical source
@@ -102,7 +102,7 @@ Sources · [SPEC.md](../interval_echo/SPEC.md) · [recovering_observer_spacetime
 | [PATCH-01](../../evaluation/EVIDENCE.md#patch-01) A fixed observer reads a material timing record | Open |
 | [PATCH-02](../../evaluation/EVIDENCE.md#patch-02) Own-history clock transport and fixed-home reunion | Open |
 | [PATCH-03](../../evaluation/EVIDENCE.md#patch-03) A prepared excitation persists and is locally detectable | Open |
-| [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation | **Partial**. Observer records · [Held-out two-detector comparison on 2,844 traceable repeat pairs](../../../docs/research/LSS202_DATA.md#joined-law) |
+| [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation | Partial |
 | [PATCH-05](../../evaluation/EVIDENCE.md#patch-05) Smooth 3+1D description of a finite observer menu | Open |
 | [PATCH-06](../../evaluation/EVIDENCE.md#patch-06) Three independent spatial response components in local patch records | Open |
 | [PATCH-07](../../evaluation/EVIDENCE.md#patch-07) Three spatial response components reach neighbouring patches | Open |

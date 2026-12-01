@@ -8,8 +8,8 @@ from .evidence import JOINT, PREMISES
 NAME = 'reciprocal_seam'
 TITLE = 'Reciprocal Seam'
 ROLE = 'experimental'
-SUMMARY = ('Two observers grant the same seam request and compare their own completion readings. '
-           'Signed repair, repeat refusal and whole-stock transport share an executable gateway protocol.')
+SUMMARY = ('Observers book a reciprocal strict or quiet repair, reserve original stocks, and compare '
+           'geometry-derived currents and signed chart actions in matched terminal cohorts.')
 LABELLING = CELL_SEAMS
 BOOKED_PROTOCOL = True
 
@@ -25,34 +25,33 @@ PARAMETERS = {
         'quantity': 'dimensionless seam coupling and exposure giving a whole-stock swap',
     },
     'initial_stock': {
-        'value': 'uniform over the seven basis levels, independently prepared at the enrolled home',
+        'value': 'sharp load 0 or 2 with probability 1/7 each; a five-level single stock with its held reference with probability 5/7',
         'provenance': 'designed',
-        'quantity': 'initial material preparation',
+        'quantity': 'registered material preparation',
     },
-    'request_vote': {
-        'value': 'one fair native strict-write coin per cell, then lowest pending matching colour',
+    'appointment': {
+        'value': 'sealed distinct ballot words, 15/16 endpoint enrollment, support-ordered service and one exclusive sibling reservation',
         'provenance': 'designed',
-        'quantity': 'first-round voting preparation and subsequent local choice rule',
+        'quantity': 'finite primary and terminal scheduling rule',
     },
-    'service_tape': {
-        'value': 'cuts 1–4 grant and serve, 5–7 swap, 8–10 repeat service, 11–13 swap, 14 read',
+    'coupled_current': {
+        'value': 'one common setting H_p = P_p - Q_p on the transported five-level stock',
         'provenance': 'designed',
-        'quantity': 'booked sequence on the three shared gateway matchings',
-    },
-    'receipt_supplies': {
-        'value': 'double at the lower address, vacancy at the higher address',
-        'provenance': 'designed',
-        'quantity': 'orientation of each locally prepared completion witness',
+        'quantity': 'geometric port-to-stock coupling, with calibrated signed exposure and proper chart pulses',
     },
     'terminal_analyzers': {
-        'value': ['X', 'Y', 'Z'],
+        'value': '24 held-code coordinates or two axes on the formed weak stock and its original partner; independent clock and collar cohorts',
         'provenance': 'designed',
-        'quantity': 'matching axes measured on separate preparations in a supplied common weak frame',
+        'quantity': 'registered internal detector settings',
     },
 }
 
 
 def run(argv=None):
-    from .replay import main
+    from argparse import ArgumentParser
+    from . import coupled, replay
 
-    return main(argv)
+    p = ArgumentParser(add_help=False)
+    p.add_argument('--version', choices=('v1','v2'), default='v2')
+    args, rest = p.parse_known_args(argv)
+    return replay.main(rest) if args.version == 'v1' else coupled.main(rest)

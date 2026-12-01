@@ -30,6 +30,10 @@ The readout compares a bare return with an inverse-chart return on fresh matched
 
 The gauge test uses 157 calibrated pulse settings, including both signs of twelve port generators and both orders of 66 pairs. Observers read 24 code analyzers. Matrix rank inferred from the records applies to this prepared response. Exhaustion of every possible observer comparison, physical electric charge, physical spin, the global gauge quotient and particle identity require additional measurements.
 
+<!-- reciprocal-seam-v2-analysis:start -->
+The research findings compare the measurements on the two carriers. The defect catalogue records the support and controls for the collar, weak-stock and closed-chart comparisons. [Research findings](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/FINDINGS.md) · [Defect and excitation catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/DEFECT_CATALOGUE.md) · [Analysis inventory](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/index.json) · [Reproduce the analysis](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/replay.zip) · [Regenerate the acquisition table](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/worker-source-addendum.zip).
+<!-- reciprocal-seam-v2-analysis:end -->
+
 | Carrier | Reporting observers | Acquired terminal comparisons | Formed stocks with original partner | Data shards | Compressed shard bytes |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Level 13 · Complete sphere | 1,342,177,280 | 242,209,227 (18.05%) | 16,390,532 | 1,280 | 39,925,742,396 |
