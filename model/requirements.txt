@@ -1,6 +1,6 @@
 # Reproduction environment for the finite model and its independent checks.
 # The native observer and P-response runtime use the Python standard library.
-numpy==2.3.5
+numpy==2.5.5
 scipy==1.18.1
 # Imported by the retained native-geometry source package.
 networkx==3.7
