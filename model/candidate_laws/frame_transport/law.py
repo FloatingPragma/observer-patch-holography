@@ -140,7 +140,11 @@ def framed_cell_cost(species, loads=None):
 
     With one unit of the registered load at every port this is ``cell_cost``.
     """
-    links = load_links(loads)
+    return framed_cell_cost_from_links(species, load_links(loads))
+
+
+def framed_cell_cost_from_links(species, links):
+    """Framed hopping on the same twelve ports with link units of 2 pi / 60."""
     A = np.zeros((PORTS, PORTS), complex)
     for a, b in CELL_SEAMS:
         sign = -1.0 if (species.load * int(UNIT_LINKS[a, b])) % 2 else 1.0
