@@ -89,6 +89,81 @@ def test_rotation_products_allow_common_phases_and_reject_relative_ones(phase_on
         assert 'relative register phases' in result['detail']
 
 
+def two_species(first, second, phased=()):
+    """Port registers of two species on the cell. One half-turn carries the phase i on the listed positions."""
+    from scipy.linalg import block_diag
+    from model.executable_model import rotations
+
+    labels = [('port', p, species) for species in (0, 1) for p in range(12)]
+    positions = {label: i for i, label in enumerate(labels)}
+    involution = next(g for g in rotations() if g != tuple(range(12)) and all(g[g[p]] == p for p in range(12)))
+    candidate = toy(block_diag(first, second))
+    candidate.basis = lambda car=None: labels
+
+    def represent(rotation, car=None):
+        targets = [positions[ev.register_at(label, rotation.__getitem__)] for label in labels]
+        matrix = np.eye(len(labels), dtype=complex)[:, targets]
+        if tuple(rotation) == involution:
+            matrix[:, list(phased)] *= 1j
+        return matrix
+
+    candidate.represent = represent
+    return candidate
+
+
+def test_a_species_index_distinguishes_registers_at_one_port():
+    half = laplacian() / 2
+    candidate = two_species(half, half + 10 * np.eye(12))
+    assert {k: c['status'] for k, c in ev.carrier_checks(candidate).items()} == {
+        'native_cell': 'pass', 'hermitian': 'pass', 'locality': 'pass', 'rotations': 'pass',
+        'rank_three_response': 'pass', 'federation': 'partial'}
+    assert ev.register_at(('port', 3, 1), {3: 7}.__getitem__) == ('port', 7, 1)
+    assert ev.register_at(('seam', (4, 2), 1), int) == ('seam', (2, 4), 1)
+    assert ev.register_at(('port', 3), int) == ('port', 3)
+    for labels in ([('port', p) for _ in (0, 1) for p in range(12)],
+                   [('port', p, species, 0) for species in (0, 1) for p in range(12)],
+                   [('port', p, species) for species in ('a', 'b') for p in range(12)]):
+        candidate.basis = lambda car=None, labels=labels: labels
+        assert ev.carrier_checks(candidate)['locality'] == {
+            'status': 'fail', 'detail': 'the basis contains missing, duplicate or nonnative registers'}
+
+
+@pytest.mark.parametrize(('phased', 'status'), [(range(12, 24), 'pass'), (range(18, 24), 'fail')])
+def test_rotation_products_are_compared_within_each_species(phased, status):
+    # One phase on a whole species enters no record. A phase on half of its registers does.
+    candidate = two_species(laplacian(), 24 * np.eye(12), phased)
+    result = ev.carrier_checks(candidate)['rotations']
+    assert result['status'] == status
+    if status == 'fail':
+        assert 'relative register phases' in result['detail']
+
+
+def test_nonzero_roundoff_is_reported_as_a_bound():
+    # Exact zeros keep their digits. The last digits of roundoff differ between platforms.
+    assert [ev.roundoff(x) for x in (0.0, 9.1e-16, 1e-12, 3.2e-7, float('inf'))] == [
+        '0.0e+00', 'below 1.0e-12', '1.0e-12', '3.2e-07', 'inf']
+    assert ev.carrier_checks(toy(laplacian()))['rotations']['detail'].endswith('(largest defect 0.0e+00)')
+    phase = np.exp(0.3j * np.arange(12))
+    moved = phase[:, None] * laplacian() * phase.conj()
+    turned = toy((moved + moved.conj().T) / 2)
+    plain = turned.represent
+    turned.represent = lambda rotation, car=None: plain(rotation) * phase[list(rotation)] * phase.conj()
+    checks = ev.carrier_checks(turned)
+    assert checks['hermitian'] == {'status': 'pass', 'detail': 'largest asymmetry 0.0e+00'}
+    assert checks['rotations'] == {
+        'status': 'pass', 'detail': 'commutes with the sixty rotations of the cell (largest defect below 1.0e-12)'}
+
+
+def test_a_coupling_between_two_species_breaks_locality():
+    half = laplacian() / 2
+    candidate = two_species(half, half + 10 * np.eye(12))
+    H = candidate.generator().copy()
+    H[0, 12] = H[12, 0] = 0.25
+    candidate.generator = lambda car=None: H
+    assert ev.carrier_checks(candidate)['locality'] == {
+        'status': 'fail', 'detail': '2 couplings between registers that share no seam'}
+
+
 def test_complex_generators_use_the_adjoint_and_retain_imaginary_couplings():
     H = laplacian().astype(complex)
     a, b = next((a, b) for a in range(12) for b in range(a + 1, 12) if H[a, b] == 0)
