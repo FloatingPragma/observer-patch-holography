@@ -24,5 +24,16 @@
       "model/evaluation/patch_spatial_readout.py",
       "model/evaluation/patch_spatial_readout.json"
     ]
+  },
+  "PATCH-07": {
+    "status": "demonstrated",
+    "note": "The registered neighbour readout runs unchanged on one sharp load of each species under the seam law: its sender sites on 20, 80 and 320 cells, its relabellings, its exposures 2 and 4, its gates and its 4,194,304 trials per setting. On the registered load it reproduces the registered result. On each framed load three components are inferred from the home table at all nine sender sites, all nine exact gates pass at both exposures, and all 72 held words are decoded from finite counts at both exposures. The smallest singular value of the neighbours' joint response is 0.250252 to 0.491434 of the largest for the +2 load and 0.263249 to 0.534569 for the −3 load at exposure 2, and a two-component description is off by at least 17.894% and 18.4069%. At exposure 2 no single neighbour resolves all three components. The exposures and addresses are supplied, the signal is an occupation-probability contrast of one load, and the declared service of a gateway takes no part. An independent spatial dimension remains open.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/witness.py",
+      "model/experiments/interval_echo_space/instrument.py",
+      "model/experiments/interval_echo_space/PROTOCOL.md",
+      "model/experiments/interval_echo_space/result.json"
+    ]
   }
 }

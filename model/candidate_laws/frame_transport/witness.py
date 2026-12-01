@@ -21,12 +21,14 @@ from pathlib import Path
 import numpy as np
 from scipy.linalg import block_diag, expm, null_space
 from scipy.optimize import brentq
+from scipy.sparse.linalg import expm_multiply
 
 from model.candidate_laws.contrast_memory_spherical_v1 import law as registered
 from model.candidate_laws.contrast_memory_spherical_v1.common import clean
 from model.candidate_laws.interval_echo import candidate as echo
 from model.evaluation import evaluate, patch_spatial_readout, repair_band
 from model.executable_model import carrier, rotations
+from model.experiments.interval_echo_space import instrument as neighbour_instrument
 from model.executable_model.carrier import automorphisms
 
 from . import candidate, frames, gateways, law, turns
@@ -854,13 +856,74 @@ def local_directions():
     return out
 
 
+def neighbour_panels(species, dwells=(2, 4)):
+    """The loop of the registered neighbour readout with the one-load generator of one species."""
+    names_rng = np.random.default_rng(73109)                        # the registered seeds
+    count_rng = np.random.default_rng(92017)
+    sites = []
+    for level in range(3):
+        board = carrier.federation(level)
+        generator = candidate.sector(species).generator(board)
+        for sender in (0, board.cells // 3, 2 * board.cells // 3):
+            neighbours = sorted({b // PORTS for a in range(PORTS * sender, PORTS * (sender + 1))
+                                 for b in board.neighbours[a] if b // PORTS != sender})
+            if len(neighbours) != 3:
+                raise ValueError('Three distinct neighbouring patches required')
+            cells = np.array([PORTS * c + names_rng.permutation(PORTS) for c in [sender, *neighbours]])
+            launch = np.zeros((board.n, PORTS), dtype=complex)
+            launch[cells[0], np.arange(PORTS)] = 1
+            home = neighbour_instrument.local_tables(expm_multiply(-1j * generator / 8, launch), cells[:1])[0]
+            frame, edges = neighbour_instrument.slow_frame(home[:PORTS])
+            site = {'local_rank': frame.shape[1], 'inferred_edges': edges, 'dwells': {}}
+            if frame.shape[1] == 3:
+                for dwell in dwells:
+                    table = neighbour_instrument.local_tables(expm_multiply(-1j * dwell * generator, launch), cells[1:])
+                    site['dwells'][str(dwell)] = neighbour_instrument.panel(table, frame, count_rng)[0]
+            sites.append(site)
+    return sites
+
+
+def neighbour_directions():
+    """The registered neighbour readout on one sharp load of each species, under the seam law of the candidate."""
+    stored = json.loads((Path(neighbour_instrument.__file__).with_name('result.json')).read_text(encoding='utf-8'))['sites']
+    keys = ('smallest_to_largest', 'rank_two_relative_rms', 'held_decoded_of_eight', 'sham_decoded_of_eight')
+    out = {'instrument': 'model/experiments/interval_echo_space/instrument.py with its sender sites, relabellings, '
+                         'exposures 2 and 4, gates and 4,194,304 trials per setting; the free evolution uses the '
+                         'one-load generator of the species on 20, 80 and 320 cells'}
+    for s in law.SPECIES:
+        sites = neighbour_panels(s)
+        entry = {'sender_sites': len(sites),
+                 'sites_with_three_local_components': sum(site['local_rank'] == 3 for site in sites),
+                 'inferred_edges': sorted({site['inferred_edges'] for site in sites})}
+        for dwell in ('2', '4'):
+            panels = [site['dwells'][dwell] for site in sites if dwell in site['dwells']]
+            ratio = [panel['smallest_to_largest'] for panel in panels]
+            two = [panel['rank_two_relative_rms'] for panel in panels]
+            entry[f'exposure_{dwell}'] = {
+                'smallest_over_largest_singular_value': [r6(min(ratio)), r6(max(ratio))],
+                'two_component_relative_error': [r6(min(two)), r6(max(two))],
+                'exact_gates_passed': sum(bool(panel['passes_exact']) for panel in panels),
+                'held_words_decoded_from_finite_counts': sum(panel['held_decoded_of_eight'] for panel in panels),
+                'held_words': 8 * len(panels),
+                'finite_count_gates_passed': sum(bool(panel['passes_sampled']) for panel in panels),
+                'single_neighbours_that_resolve_three_components': sum(
+                    value >= 0.05 for panel in panels for value in panel['each_recipient_smallest_to_largest']),
+                'single_neighbours': sum(len(panel['each_recipient_smallest_to_largest']) for panel in panels)}
+        if s is law.REGISTERED:
+            entry['equal_to_the_registered_result'] = all(
+                round(mine['dwells'][d][k], 9) == round(theirs['dwells'][d][k], 9)
+                for mine, theirs in zip(sites, stored) for d in ('2', '4') for k in keys)
+        out[s.name] = entry
+    return out
+
+
 SECTIONS = {
     'registers': registers, 'interval_echo_identity': interval_echo_identity, 'seam_law': seam_law,
     'harness_by_species': harness, 'rotation_products': rotation_products, 'band': band, 'records': records,
     'local_operations': local_operations,
     'flow': flow, 'public_events': public_events, 'port_turn_service': port_turn_service,
     'central_words': central_words, 'matter': matter, 'frames': frames.run,
-    'gateways': gateways.run, 'local_directions': local_directions,
+    'gateways': gateways.run, 'local_directions': local_directions, 'neighbour_directions': neighbour_directions,
 }
 
 
