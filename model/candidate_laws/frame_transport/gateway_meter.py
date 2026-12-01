@@ -39,11 +39,20 @@ class Meter:
 
     def ports(self, species, walk, bypass, added):
         """Return the two labelled probabilities, checking every other output on the entire carrier."""
+        walk = tuple(walk)
+        if (not isinstance(bypass, (int, np.integer)) or isinstance(bypass, bool)
+                or not 0 <= bypass < self.size
+                or any(not isinstance(p, (int, np.integer)) or isinstance(p, bool) for p in walk)):
+            raise ValueError('expected integer detector port IDs')
+        walk = tuple(map(int, walk))
+        bypass = int(bypass)
         if not walk or walk[-1] != walk[0] or bypass in walk or species not in law.FRAMED:
             raise ValueError('expected a closed charged walk with an unused bypass')
         active = walk[0]
         for edge, shift in added.items():
-            if (edge not in self.links or edge[0] >= edge[1] or isinstance(shift, bool)
+            if (edge not in self.links or edge[0] >= edge[1]
+                    or any(not isinstance(p, (int, np.integer)) or isinstance(p, bool) for p in edge)
+                    or isinstance(shift, bool)
                     or not isinstance(shift, (int, np.integer))):
                 raise ValueError('expected integer shifts on increasing native seam pairs')
         state = np.zeros(self.size, dtype=complex)
@@ -53,7 +62,7 @@ class Meter:
             if (u, v) not in self.links:
                 raise ValueError('pulse addresses a nonseam')
             base, edge, sign = self.links[u, v]
-            units = species.load * (base + sign * added.get(edge, 0)) % law.MOD
+            units = species.load * (base + sign * int(added.get(edge, 0))) % law.MOD
             block = _pulse(species, units, quarters)
             x, y = state[u], state[v]
             state[u] = block[0, 0]*x + block[0, 1]*y
