@@ -21,7 +21,7 @@ Criterion · [axiom_registry.yaml](../../claims/axiom_registry.yaml) · [AXIOM_R
 - **Mamenas-Visser law · Open.** Awaiting candidate-specific assessment.
 - **Bare hopping · Open.** Awaiting candidate-specific assessment.
 - **Private record walk · Open.** Awaiting candidate-specific assessment.
-- **Reciprocal Seam · Open.** Awaiting candidate-specific assessment.
+- **Reciprocal Seam · Partial.** The native carrier, typed seams and declared common five-level response have the finite record checks in this release. Source-bound triple overlaps, a degree-one identification with the sphere and naturality on the full admissible refinement family exceed the two archived runs. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md)
 - **Scalar channel · Partial.** Finite local instruments and the shared board are specified. The twelve raw owner currents annihilate the encoded scalar singlets. A faithful complete response on that code remains open. [OBLIGATIONS.json](../candidate_laws/scalar_channel/OBLIGATIONS.json) · [gauge_capacity.py](../candidate_laws/scalar_channel/gauge_capacity.py)
 
 ### A2
@@ -37,7 +37,7 @@ Criterion · [axiom_registry.yaml](../../claims/axiom_registry.yaml) · [AXIOM_R
 - **Mamenas-Visser law · Partial.** The matched launch and detector preserve their probability over all 60 proper rotations when the ordered seam is carried with them. Two readers reread the same sector label on one register. Intercell refinement and a common overlap implementer require further evidence. [results.json](../experiments/mamenas_visser/results.json) · [README.md](../experiments/mamenas_visser/README.md)
 - **Bare hopping · Open.** Awaiting candidate-specific assessment.
 - **Private record walk · Open.** Awaiting candidate-specific assessment.
-- **Reciprocal Seam · Open.** Awaiting candidate-specific assessment.
+- **Reciprocal Seam · Partial.** Within a sealed generation reciprocal readers agree. The exact common code admits sixty proper maps; six of twelve separately enrolled five-gateway sphere circuits completed and decoded at distinct basepoints. Composition of all sixty closed overlap actions at the same native observer and naturality under unspecified refinements remain open. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md)
 - **Scalar channel · Open.** Available ancilla and pointer experiments lack a common interpatch record/holonomy and inner-implementer audit. [OBLIGATIONS.json](../candidate_laws/scalar_channel/OBLIGATIONS.json)
 
 ### A3
@@ -75,7 +75,7 @@ Criterion · [executable_observer_construction.tex](../../paper/executable_obser
 - **Mamenas-Visser law · Open.** Awaiting candidate-specific assessment.
 - **Bare hopping · Open.** Awaiting candidate-specific assessment.
 - **Private record walk · Open.** Awaiting candidate-specific assessment.
-- **Reciprocal Seam · Partial.** On the declared sharp preparations the guarded strict write takes an ordered double and vacancy to two load-one stocks and records the contrast. It preserves total load and lowers the sum of squared loads by two. The experiment supplies the initial stocks, routes and bookings. [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md) · [joined_run.cpp](../candidate_laws/reciprocal_seam/replay/joined_run.cpp) · [LSS202_DATA.md](../../docs/research/LSS202_DATA.md#joined-law)
+- **Reciprocal Seam · Partial.** A mutually enrolled double and vacancy give two weak stocks with reciprocal strict receipts. Total load is preserved; on sharp inputs each strict write decreases the squared-load sum by two. The matched collar probe retains the coherent signed-component control. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md)
 - **Scalar channel · Open.** Scalar exchanges, star isometries and source-on instruments do not certify the directed integer-load minimizer. [compiler.py](../candidate_laws/scalar_channel/compiler.py) · [OBLIGATIONS.json](../candidate_laws/scalar_channel/OBLIGATIONS.json)
 
 ### FT-BAND
@@ -92,7 +92,7 @@ Criterion · [screen_microphysics_and_observer_synchronization.tex](../../paper/
 - **Mamenas-Visser law · Open.** Awaiting candidate-specific assessment.
 - **Bare hopping · Partial.** On blank seams the one-load generator is L/2 in the port basis. The identity map carries all three directions of the slow Gram projector. This control specifies free Hamiltonian evolution; independent unit-rate repair attempts would supply a separate process. [README.md](../candidate_laws/null_hopping/README.md) · [test_control.py](../candidate_laws/null_hopping/test_control.py)
 - **Private record walk · Partial.** With all private signs odd, the one-load comparison count adds 40 I on the cell. The centered operator carries the three Gram modes exactly. Independent balanced load-repair attempts would be a separate dynamics from the graph Hamiltonian. [candidate.py](../candidate_laws/private_record_walk/candidate.py) · [repair_band.py](repair_band.py) · [repair_band.json](repair_band.json)
-- **Reciprocal Seam · Open.** Awaiting candidate-specific assessment.
+- **Reciprocal Seam · Partial.** The oriented cell has the two exact spectral triplets. The lower spatial projector has rank three and is preserved by decoded proper charts. The production clock resolves the corresponding two-mode gap. General dynamical band selection across refinements was not measured. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md)
 - **Scalar channel · Partial.** The unsigned endpoint-sum map embeds all three Gram directions on seams and intertwines the full port operator with BBᵀ to error below 5×10⁻¹⁵. The scalar frequency-squared response is verified. Its own scalar repair does not instantiate the balanced binary write/attempt process. [repair_band.py](repair_band.py) · [repair_band.json](repair_band.json) · [candidate.py](../candidate_laws/scalar_channel/candidate.py)
 
 ### FT-RECORD
@@ -186,7 +186,7 @@ Criterion · [reality_as_consensus_protocol.tex](../../paper/reality_as_consensu
 - **Mamenas-Visser law · Counterexample.** On the public quotient retaining each port's sector label, opposite labels form an inconsistent fixed point for every contrast and service order. All 4,096 sector words on the cell are fixed, including the 94 nonuniform rotation classes. A scan of all 30 seams for eight sweeps preserves the initial disagreement. [results.json](../experiments/mamenas_visser/results.json) · [README.md](../experiments/mamenas_visser/README.md) · [catalogue.json](../experiments/mamenas_visser_defect_catalogue/catalogue.json)
 - **Bare hopping · Open.** Awaiting candidate-specific assessment.
 - **Private record walk · Open.** Awaiting candidate-specific assessment.
-- **Reciprocal Seam · Partial.** With the ballots fixed before a round begins, reciprocal grants have disjoint owners and commute on the public records. Each strict commit lowers squared-load sum by two. Both spherical runs verify the recorded grants and receipts, including repeat refusals. The wider overlapping-fork, fairness and completion premises remain open. [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md) · [level13_audit.json](../candidate_laws/reciprocal_seam/level13_audit.json) · [LSS202_DATA.md](../../docs/research/LSS202_DATA.md#joined-law)
+- **Reciprocal Seam · Partial.** For finite sealed ballots, every conflict has fixed precedence and disjoint supports commute. Alternative linear extensions gave identical complete records in the independent pilot. The proof and tests cover the booked batch and its terminal custody rule. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md)
 - **Scalar channel · Open.** The routed circuit has retained outcomes and branches. A well-founded accepted-repair relation with all diamonds and consistent normal forms is unspecified. [OBLIGATIONS.json](../candidate_laws/scalar_channel/OBLIGATIONS.json)
 
 ### FT-STRICT-WEDGE
@@ -222,7 +222,7 @@ Criterion · [observers_are_all_you_need.tex](../../paper/observers_are_all_you_
 - **Mamenas-Visser law · Open.** Awaiting candidate-specific assessment.
 - **Bare hopping · Open.** Awaiting candidate-specific assessment.
 - **Private record walk · Open.** Awaiting candidate-specific assessment.
-- **Reciprocal Seam · Open.** Awaiting candidate-specific assessment.
+- **Reciprocal Seam · Partial.** The empirical weights of completed record labels are nonnegative, normalized and additive under disjoint unions. They give a unique positive diagonal state on that public event algebra. Matched booked stock measurements use the specified density matrices and Born effects. Universal noncontextual additivity on coexisting noncommutative effects is a wider premise. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md)
 - **Scalar channel · Partial.** Finite source-on instruments give normalized branch and failure outcomes conditional on the prescribed state and quantum channels. Extension to the whole operational effect theory remains open. [instruments.py](../candidate_laws/scalar_channel/instruments.py) · [OBLIGATIONS.json](../candidate_laws/scalar_channel/OBLIGATIONS.json)
 
 ### FT-CURRENT
@@ -240,7 +240,7 @@ Criterion · [deriving_standard_model_gauge_structure_from_observer_overlap_cons
 - **Mamenas-Visser law** · **Counterexample**. Observer records · [Two readers resolve six native current directions](../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md). On the registered Qₚ = 0 seam instrument the two material readers certify six current directions and the real triplet algebra bounds the rank above by six. The gauge paper’s separate Qₚ gives eleven ordinary responses; its central direction requires a coherent bypass. [README.md](../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md) · [tangent.json](../experiments/mamenas_visser_family_measurements/gauge_symmetry/tangent.json) · [reference.json](../experiments/mamenas_visser_family_measurements/gauge_symmetry/reference.json) · [BranchPhase.lean](../candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean)
 - **Bare hopping · Open.** Awaiting candidate-specific assessment.
 - **Private record walk · Open.** Awaiting candidate-specific assessment.
-- **Reciprocal Seam · Open.** Awaiting candidate-specific assessment.
+- **Reciprocal Seam · Demonstrated.** On the declared common five-level service the twelve Hermitian generators have positive trace Gram form and span the twelve-dimensional traceless 3+2 block algebra. All 66 brackets close. Native pulse words act on the same code and realize all sixty proper port rotations by conjugation. On the level-13 sphere, 34,524,431 signed detector exposures resolve all twelve directions at the simultaneous 95% threshold. The cell conclusion is the finite Standard Model Lie type. Actual accepted closed paths across the federation have a separate A2 assessment. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md) · [atomic-rechart.json](../candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json)
 - **Scalar channel · Counterexample.** For the registered twelve raw owner currents on the scalar singlet code all twelve responses vanish. This rules out faithful transfer on this code and menu. [OBLIGATIONS.json](../candidate_laws/scalar_channel/OBLIGATIONS.json) · [gauge_capacity.py](../candidate_laws/scalar_channel/gauge_capacity.py)
 
 ### FT-GLOBAL
@@ -258,7 +258,7 @@ Criterion · [deriving_standard_model_gauge_structure_from_observer_overlap_cons
 - **Mamenas-Visser law · Open.** Awaiting candidate-specific assessment.
 - **Bare hopping · Open.** Awaiting candidate-specific assessment.
 - **Private record walk · Open.** Awaiting candidate-specific assessment.
-- **Reciprocal Seam · Open.** Awaiting candidate-specific assessment.
+- **Reciprocal Seam · Partial.** The continuous five-level matrix representation has the diagonal order-six kernel. Signed material collars also give variable measured face circulations. Their coupling to a one-sixth-turn seam-link phase, Wilson response and physical line spectrum selecting the gauge quotient require a same-source test. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md)
 - **Scalar channel · Open.** The native scalar singlets lack a faithful charged response and a global loop-kernel calculation. [OBLIGATIONS.json](../candidate_laws/scalar_channel/OBLIGATIONS.json)
 
 ### FT-MATTER
@@ -276,7 +276,7 @@ Criterion · [deriving_standard_model_gauge_structure_from_observer_overlap_cons
 - **Mamenas-Visser law · Open.** Awaiting candidate-specific assessment.
 - **Bare hopping · Open.** Awaiting candidate-specific assessment.
 - **Private record walk · Open.** Awaiting candidate-specific assessment.
-- **Reciprocal Seam · Partial.** The declared material register has a three-plus-two load-one sector. A granted strict write supplies the weak determinant and the booked swaps preserve pair correlations observed in separate matched analyzer cohorts. Physical spin, chirality, fermion statistics and a joint gauge attachment remain open. [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md) · [LSS202_DATA.md](../../docs/research/LSS202_DATA.md#joined-law)
+- **Reciprocal Seam · Partial.** A strict seam service forms a weak determinant pair, which observers recognize by same-axis comparisons following booked transport. Chirality, physical spin, electromagnetic charge and species identification require additional calibrations on that excitation. [FINDINGS.md](../candidate_laws/reciprocal_seam/FINDINGS.md) · [SPEC.md](../candidate_laws/reciprocal_seam/SPEC.md)
 - **Scalar channel · Open.** The implemented finite scalar sector has no common interacting chiral sector. An abstract mode count does not establish these attachments. [OBLIGATIONS.json](../candidate_laws/scalar_channel/OBLIGATIONS.json)
 
 ## Einstein realization on one physical source
@@ -1813,7 +1813,7 @@ The register records each theorem assumption and its formal consumers. The role 
 | PR-08 refinement-uniform low-temperature control | law | Demonstrated | Open | Open | Open | Open | Open | Open | Open | Open |
 | PR-09 equal-face-weight and barycentric one-third port-dual rules | designer | Demonstrated | Open | Open | Open | Open | Open | Open | Open | Open |
 | PR-10 port-weight metric and nearest compact-family verdict | designer | Demonstrated | Open | Open | Open | Open | Open | Open | Open | Open |
-| PR-11 compact-Lie classification inputs | import | Open | Open | Open | Open | Open | Open | Open | Open | Open |
+| PR-11 compact-Lie classification inputs | import | Open | Open | Open | Open | Open | Open | Open | Demonstrated | Open |
 | PR-12 matter candidate grammar | law | Demonstrated | Open | Open | Open | Open | Open | Open | Open | Open |
 | PR-14 hadronic transport packet | import | Open | Open | Open | Open | Open | Open | Open | Open | Open |
 | PR-15 clock and energy calibration anchors | import | Open | Open | Open | Open | Open | Open | Open | Open | Open |
