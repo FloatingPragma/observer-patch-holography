@@ -6,8 +6,8 @@ prepared experiments carry their own source and readout.
 
 | Repair law | Sphere and coverage | Observers | Available records | Access |
 | --- | --- | ---: | --- | --- |
-| Reciprocal Seam | Level 13, Complete sphere | 1,342,177,280 | Fourteen booked cuts covering grants, receipts, transfers and terminal measurements | [Public API and downloads](#joined-law) |
-| Reciprocal Seam | Level 202, Large Slice Simulator | 10,003,960 | Fourteen booked cuts covering grants, receipts, transfers and terminal measurements | [Public API and downloads](#joined-law) |
+| Reciprocal Seam v2 | Level 13, Complete sphere | 1,342,177,280 | Sealed enrollment, settled gateway receipts and calibrated terminal comparisons at cuts 0–2 | [Public API and downloads](#joined-law) |
+| Reciprocal Seam v2 | Level 202, Large Slice Simulator | 10,003,960 | Sealed enrollment, settled gateway receipts and calibrated terminal comparisons at cuts 0–2 | [Public API and downloads](#joined-law) |
 | Interval Echo, strict sharp repair | Level 13, whole sphere | 1,342,177,280 | Complete histories through settlement at round 96 | [Public query and download](#interval-echo-strict-repair-on-level-13) |
 | Interval Echo, strict sharp repair | Level 202, LSS slice | 10,003,960 | Per-observer histories through round 1,000. Last repair at round 81. | [Private S3](#interval-echo-strict-repair-on-level-202) |
 | Interval Echo, streamed run | Level 11, whole sphere | 83,886,080 | Aggregate census over 12,287 services | [Private S3](#interval-echo-level-11-streamed-census) |
@@ -22,38 +22,28 @@ AWS credentials.
 
 ## joined law
 
-The two [Reciprocal Seam](../../model/candidate_laws/reciprocal_seam/README.md) archives retain their original dataset name `joined law`.
+### Reciprocal Seam v2 · Current coupled observer records
 
-Each echosahedron enrolls one material stock and three gateway requests. Its native repair coin selects its first vote. A service starts when both ends grant the same request; each end then reads its own completion receipt. A strict repair of a double and a vacancy produces two weak stocks in a singlet. A quiet completion preserves the material. A repeat encounter with a marked work collar records an entry refusal.
+One echosahedron owns each record. At cut 0 it seals its load preparation, local enrollment and priority word. At cut 1 the mutually enrolled gateways settle their strict or quiet outcomes, and each strict double–vacancy encounter writes a weak singlet across two observers. At cut 2 one exclusive appointment per eligible sibling family can carry an original stock across a native gateway and back.
 
-Cut 0 records preparation. Cuts 1–4 record the first grant rounds, 5–7 the first three full-stock transfers, 8–10 the repeat services, 11–13 three more transfers, and 14 the terminal sector and analyzer readings. The cut counts booked operations. The X, Y and Z outcomes come from separate preparations with a common formation history and measurement axis within each cohort. The simulator samples the joined law’s singlet probabilities on a supplied common weak frame and carries the outcomes with each stock until readout. The partner test checks whether the records preserve that correlation along the measured path.
+The readout compares a bare return with an inverse-chart return on fresh matched preparations. A prepared five-level stock is compared with its original held reference. Each newly formed weak pair is compared on its actual two endpoints. The clock measurements use separate port-zero observations in two launch phases of the native spatial hand. The three cuts order receipts. Elapsed local exposure and clock clicks appear in the terminal record.
 
-The simulation evolves the joined law on the fixed OPH spherical wiring for this prepared, finite sequence of bookings. The three gateway matching classes specify the transfer order. This archive supports comparisons of formation, partner transport and terminal readouts. Measurements of unforced propagation, proper-time dispersion and particle families remain open.
+The gauge test uses 157 calibrated pulse settings, including both signs of twelve port generators and both orders of 66 pairs. Observers read 24 code analyzers. Matrix rank inferred from the records applies to this prepared response. Exhaustion of every possible observer comparison, physical electric charge, physical spin, the global gauge quotient and particle identity require additional measurements.
 
-| Carrier | Reporting observers | Data shards | Compressed shard bytes | First / repeat strict repairs | Public access |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Level 13, Complete sphere | 1,342,177,280 | 1,280 | 22,024,695,855 | 63,057,747 / 29,414,881 | [Manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level13/manifest.json) · [Observer API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level13) · [Readback audit](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level13/audit.json) |
-| Level 202, Large Slice Simulator | 10,003,960 | 10 | 163,940,179 | 470,751 / 219,367 | [Manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level202/manifest.json) · [Observer API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level202) · [Readback audit](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level202/audit.json) |
+| Carrier | Reporting observers | Acquired terminal comparisons | Formed stocks with original partner | Data shards | Compressed shard bytes |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Level 13 · Complete sphere | 1,342,177,280 | 242,209,227 (18.05%) | 16,390,532 | 1,280 | 39,925,742,396 |
+| Level 202 · Large Slice Simulator | 10,003,960 | 1,806,422 (18.06%) | 122,262 | 10 | 297,419,399 |
 
-The runs used seeds `2026120113` (level 13) and `2026120202` (level 202). Each reporting row represents one native echosahedron. Fresh local replays reproduced all 15 recorded cuts for 55 selected sphere observers and 1,585 central slice observers. [Complete sphere replay](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/analysis/level13-boundary.json) · [Slice replay](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level202/independent-cut.json).
+**Level 13 · Complete sphere.** 1,342,177,280 reporting observers across the complete sphere. 34,524,431 signed reference exposures resolved at least 12 of the twelve candidate directions under the simultaneous 95% sampling bound. [Observer API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level13) · [Example at cut 2](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level13/rows/0?round=2) · [Manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json) · [Full receipt audit](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/audit.json) · [Measured response](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/measured-current.json) · [All files](https://floatingpragma.ai/experiments/lss202-files.html#joined-law-level13).
 
-The level-202 core has radius 2,582. The run includes 124,344 additional cells in a 16-ring buffer. The audit counts each event touching the reporting region once and checks every published observer’s local receipts against its peers. The recorded transfer order also lets readers follow an emitted pair to its two terminal detectors.
+**Level 202 · Large Slice Simulator.** 10,003,960 reporting observers in the radius-2,582 core. 757,584 additional observers in 96 surrounding rings protect its local comparisons. 256,496 signed reference exposures resolved at least 1 of the twelve candidate directions under the simultaneous 95% sampling bound. [Observer API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level202) · [Example at cut 2](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level202/rows/0?round=2) · [Manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/manifest.json) · [Full receipt audit](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/audit.json) · [Measured response](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/measured-current.json) · [All files](https://floatingpragma.ai/experiments/lss202-files.html#joined-law-level202).
 
-Among held-out strict events in the second batch, all 1,424 traceable pairs on level 13 and all 1,420 on level 202 had opposite terminal readings in each X, Y and Z cohort after three transfers. Reassigning the partners within matched formation groups gave rates close to one half. The first batch also distinguishes scheduled return: traceable primary pairs in this interval returned to their original owners after six transfers. [Level-13 pair results](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/analysis/level13-pairs.json) · [Level-202 pair results](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/analysis/level202-pairs.json) · [Analysis code](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/analysis/paired_records.py).
+Use the v2 API path `/{run}/rows/{ordinal}?round={cut}` for a zero-based reporting row or `/{run}/observers/{native_decimal_address}?round={cut}` for an echosahedron. Omit the cut for the final comparison. Both runs expose cuts 0, 1 and 2. The manifests carry the SHA-256 of each indexed shard. [Source archive](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/source.tar.gz) · [Verified downloader](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/mirror.py).
 
-Use `GET https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/{run}/observers/{native_decimal_id}?round={cut}` or replace `observers` with `rows` to query a zero-based reporting row. Supported run names are `level13` and `level202`. Use decimal text for the level-202 addresses. Cuts run from 0 through 14. [Example sphere record](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level13/rows/0?round=14) · [Example slice record](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level202/rows/0?round=14).
+### Retired Reciprocal Seam v1
 
-To download a single shard for analysis or mirror an entire dataset with SHA-256 verification, use Python 3.11 or later.
-
-```sh
-curl -fL https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/mirror.py -o mirror.py
-python3 mirror.py level202 ./joined-slice --shard 0
-python3 mirror.py level13 ./joined-sphere
-```
-
-The S3 origin is `s3://oph-model-sim-universe-20261123/local-replays/joined-law/20261201-v1/`. All published scientific records, source and geometry inputs are available by anonymous HTTPS. [Full inventory](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/catalog.json) · [Geometry input hashes](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/inputs/manifest.json) · [OpenAPI specification](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/openapi.json).
-
-[Public file inventory](https://floatingpragma.ai/experiments/lss202-files.html#joined-law-level13) · [Simulation source](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/source.tar.gz) · [Interactive observer lookup](https://floatingpragma.ai/experiments/lss202-data.html#joined-law).
+The older sharp-stock release followed six prescribed transfers through cut 14. The v2 manifests above replace its sphere and slice downloads.
 
 ## Interval Echo
 
