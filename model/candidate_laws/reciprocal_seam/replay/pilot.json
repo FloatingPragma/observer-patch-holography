@@ -1,0 +1,124 @@
+{
+  "level": 2,
+  "seed": 20261201,
+  "native_root": [
+    {"neighbors": [4, 6, 1], "reciprocal_slots": [2, 0, 0], "colors": [0, 1, 2]},
+    {"neighbors": [0, 5, 2], "reciprocal_slots": [2, 0, 0], "colors": [2, 0, 1]},
+    {"neighbors": [1, 9, 3], "reciprocal_slots": [2, 0, 0], "colors": [1, 0, 2]},
+    {"neighbors": [2, 8, 4], "reciprocal_slots": [2, 0, 0], "colors": [2, 0, 1]},
+    {"neighbors": [3, 7, 0], "reciprocal_slots": [2, 0, 0], "colors": [1, 2, 0]},
+    {"neighbors": [1, 15, 19], "reciprocal_slots": [1, 1, 2], "colors": [0, 1, 2]},
+    {"neighbors": [0, 16, 15], "reciprocal_slots": [1, 1, 2], "colors": [1, 0, 2]},
+    {"neighbors": [4, 17, 16], "reciprocal_slots": [1, 1, 2], "colors": [2, 0, 1]},
+    {"neighbors": [3, 18, 17], "reciprocal_slots": [1, 1, 2], "colors": [0, 1, 2]},
+    {"neighbors": [2, 19, 18], "reciprocal_slots": [1, 1, 2], "colors": [0, 1, 2]},
+    {"neighbors": [14, 15, 11], "reciprocal_slots": [2, 0, 0], "colors": [2, 0, 1]},
+    {"neighbors": [10, 16, 12], "reciprocal_slots": [2, 0, 0], "colors": [1, 2, 0]},
+    {"neighbors": [11, 17, 13], "reciprocal_slots": [2, 0, 0], "colors": [0, 1, 2]},
+    {"neighbors": [12, 18, 14], "reciprocal_slots": [2, 0, 0], "colors": [2, 0, 1]},
+    {"neighbors": [13, 19, 10], "reciprocal_slots": [2, 0, 0], "colors": [1, 0, 2]},
+    {"neighbors": [10, 5, 6], "reciprocal_slots": [1, 1, 2], "colors": [0, 1, 2]},
+    {"neighbors": [11, 6, 7], "reciprocal_slots": [1, 1, 2], "colors": [2, 0, 1]},
+    {"neighbors": [12, 7, 8], "reciprocal_slots": [1, 1, 2], "colors": [1, 0, 2]},
+    {"neighbors": [13, 8, 9], "reciprocal_slots": [1, 1, 2], "colors": [0, 1, 2]},
+    {"neighbors": [14, 9, 5], "reciprocal_slots": [1, 1, 2], "colors": [0, 1, 2]}
+  ],
+  "source_bundle_sha256": "005be08729e875c40407f05d904747e53b078c9d701bb0593bab29293667a073",
+  "source_sha256": {
+    "joined_run.cpp": "bf98dde75da56e30d7e5a4f32db5d66d02d0c91df7d736dfc2f0b19b3e20fe56",
+    "verify_rows.cpp": "27981fc76a355b1b9829304f96a27e1f3da476ce79b4ba3da18f2c1b40c5d316",
+    "joined_decode.py": "2b18c33603c4478dc5abd2356aad140a29a96425226c1939ae4c77dcfbb70c14"
+  },
+  "input_sha256": {
+    "neighbors.u32": "26f473c938ff4482be650982c1ab576f79e2aa729691a9df73f52d441c32627a",
+    "reverse.u8": "0e318079ddcc03b7ab86ed8984f6ed713c98a806fdf9d8253e4a66e4b835dc18",
+    "ports.u8": "8f60f7d36680c3967f08375f059c3ec3d23dcff85e40f9416b93d75b6f9154d1",
+    "colors.u8": "3d4bd196a84f960e3d9221a92879b9d9e4e6988bec996113b888234773292d1d"
+  },
+  "observed_rows_sha256": "e7389deaaec29cdc492964d77aaedafe11d8af51a4e42d3eb5bf36ceaa12a9cc",
+  "summary": {
+    "owners_including_halo": 320,
+    "reported_owners": 320,
+    "row_bytes": 18,
+    "seed": 20261201,
+    "terminal_cut": 14,
+    "primary_endpoint_counts_quiet_strict_refused": [
+      944,
+      16,
+      0
+    ],
+    "repeat_endpoint_counts_quiet_strict_refused": [
+      934,
+      10,
+      16
+    ],
+    "primary_endpoint_completions_by_round": [
+      162,
+      256,
+      244,
+      298
+    ],
+    "terminal_counts_vacant_colour_weak_double": [
+      28,
+      137,
+      129,
+      26
+    ]
+  },
+  "audit": {
+    "law": "joined law",
+    "rows_verified": 320,
+    "mismatching_rows": 0,
+    "mismatching_comparisons": 0,
+    "directed_core_halo_links": 0,
+    "distinct_incident_primary_quiet_strict_refused": [
+      472,
+      8,
+      0
+    ],
+    "distinct_incident_repeat_quiet_strict_refused": [
+      467,
+      5,
+      8
+    ],
+    "terminal_counts_vacant_colour_weak_double": [
+      28,
+      137,
+      129,
+      26
+    ],
+    "endpoint_primary_completions_by_round": [
+      162,
+      256,
+      244,
+      298
+    ],
+    "pair_tracking_rule": "First 65536 published owner ordinals, lower-address end recorded a strict write, all followed sites in public core. Three independent terminal analyzer cohorts.",
+    "native_pairs": {
+      "primary": {
+        "traced_pairs": 8,
+        "opposite_bits_X_Y_Z": [
+          8,
+          8,
+          8
+        ],
+        "ends_away_from_formation_owner": [
+          2,
+          1
+        ]
+      },
+      "repeat": {
+        "traced_pairs": 5,
+        "opposite_bits_X_Y_Z": [
+          5,
+          5,
+          5
+        ],
+        "ends_away_from_formation_owner": [
+          5,
+          5
+        ]
+      }
+    }
+  }
+}

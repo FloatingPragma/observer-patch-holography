@@ -22,6 +22,8 @@ AWS credentials.
 
 ## joined law
 
+These archives preserve the original dataset name for the candidate now registered as [Reciprocal Seam](../../model/candidate_laws/reciprocal_seam/README.md).
+
 Each echosahedron enrolls one material stock and three gateway requests. Its native repair coin selects its first vote. A service starts when both ends grant the same request; each end then reads its own completion receipt. A strict repair of a double and a vacancy produces two weak stocks in a singlet. A quiet completion preserves the material. A repeat encounter with a marked work collar records an entry refusal.
 
 Cut 0 records preparation. Cuts 1–4 record the first grant rounds, 5–7 the first three full-stock transfers, 8–10 the repeat services, 11–13 three more transfers, and 14 the terminal sector and analyzer readings. The cut counts booked operations. The X, Y and Z outcomes come from separate preparations with a common formation history and measurement axis within each cohort. The simulator samples the joined law’s singlet probabilities on a supplied common weak frame and carries the outcomes with each stock until readout. The partner test checks whether the records preserve that correlation along the measured path.
