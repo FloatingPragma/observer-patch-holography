@@ -24,8 +24,8 @@ def check_close(actual, expected):
 
 def strict_output(weights):
     """Conditional output after a signed double/vacancy write and a Pauli channel."""
-    p = np.asarray(weights, dtype=float)
-    if p.shape != (4,) or not np.isfinite(p).all() or np.any(p < 0):
+    p = np.asarray(weights)
+    if p.shape != (4,) or p.dtype.kind not in "iuf" or not np.isfinite(p).all() or np.any(p < 0):
         raise ValueError("Four nonnegative finite Pauli probabilities are required")
     check_close(p.sum(), 1)
     states = [np.kron(I, turn) @ SINGLET for turn in PAULIS]
@@ -35,7 +35,10 @@ def strict_output(weights):
 def booked_readouts(pair, rho):
     """Whole-stock exchanges carry each polarization factor along its observed route."""
     routes = pair.routes
-    if pair.loads not in ((0, 2), (2, 0)) or len(routes) != 2 or any(len(path) != 4 for path in routes):
+    if (type(pair.cut) is not int or pair.cut not in (8, 9, 10)
+            or pair.loads not in ((0, 2), (2, 0)) or len(routes) != 2
+            or any(len(path) != 4 or any(type(owner) is not int or owner < 0 for owner in path)
+                   or any(a == b for a, b in zip(path, path[1:])) for path in routes)):
         raise ValueError("A signed strict write and three booked transfers are required")
     owners = tuple(path[0] for path in routes)
     if owners[0] >= owners[1]:
