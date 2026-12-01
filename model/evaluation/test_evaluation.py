@@ -138,6 +138,22 @@ def test_rotation_products_are_compared_within_each_species(phased, status):
         assert 'relative register phases' in result['detail']
 
 
+def test_nonzero_roundoff_is_reported_as_a_bound():
+    # Exact zeros keep their digits. The last digits of roundoff differ between platforms.
+    assert [ev.roundoff(x) for x in (0.0, 9.1e-16, 1e-12, 3.2e-7, float('inf'))] == [
+        '0.0e+00', 'below 1.0e-12', '1.0e-12', '3.2e-07', 'inf']
+    assert ev.carrier_checks(toy(laplacian()))['rotations']['detail'].endswith('(largest defect 0.0e+00)')
+    phase = np.exp(0.3j * np.arange(12))
+    moved = phase[:, None] * laplacian() * phase.conj()
+    turned = toy((moved + moved.conj().T) / 2)
+    plain = turned.represent
+    turned.represent = lambda rotation, car=None: plain(rotation) * phase[list(rotation)] * phase.conj()
+    checks = ev.carrier_checks(turned)
+    assert checks['hermitian'] == {'status': 'pass', 'detail': 'largest asymmetry 0.0e+00'}
+    assert checks['rotations'] == {
+        'status': 'pass', 'detail': 'commutes with the sixty rotations of the cell (largest defect below 1.0e-12)'}
+
+
 def test_a_coupling_between_two_species_breaks_locality():
     half = laplacian() / 2
     candidate = two_species(half, half + 10 * np.eye(12))

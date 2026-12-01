@@ -52,6 +52,11 @@ def dense(H):
     return H.toarray() if hasattr(H, 'toarray') else np.asarray(H)
 
 
+def roundoff(value, floor=1e-12):
+    """Format a defect for a receipt. The digits of nonzero roundoff depend on the platform, so it is a bound."""
+    return f'below {floor:.1e}' if 0 < value < floor else f'{value:.1e}'
+
+
 def register_at(label, port):
     """Map the ports of a register. A wedge has an unoriented support and a fixed middle port.
 
@@ -194,7 +199,7 @@ def carrier_checks(cand):
         return out
     asym, far = generator_defects(H, labels, seams)
     out['hermitian'] = {'status': 'pass' if asym < 1e-12 else 'fail',
-                        'detail': f'largest asymmetry {asym:.1e}'}
+                        'detail': f'largest asymmetry {roundoff(asym)}'}
     if far is None:
         return out
     out['locality'] = {'status': 'pass' if far == 0 else 'fail',
@@ -223,7 +228,7 @@ def carrier_checks(cand):
                             'detail': f'rotation products disagree on relative register phases (largest defect {composition:.1e})'}
     else:
         out['rotations'] = {'status': 'pass' if worst < 1e-10 else 'fail',
-                            'detail': f'commutes with the sixty rotations of the cell (largest defect {worst:.1e})'}
+                            'detail': f'commutes with the sixty rotations of the cell (largest defect {roundoff(worst)})'}
     out['rank_three_response'] = rank_check(cand.response(cell), H, labels)
     out['federation'] = federation_check(cand, cell_keys, iso, fixed)
     return out
