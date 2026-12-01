@@ -47,6 +47,10 @@ def proper_actions(carrier):
     return proper
 
 
+class AmbiguousFrame(ValueError):
+    """Multiple rotations minimize the same pointed mouth chart."""
+
+
 def choose_frame(group, mouths, pointer):
     by_key = {}
     for g in group:
@@ -55,7 +59,8 @@ def choose_frame(group, mouths, pointer):
         key = tuple(sorted(g[p] for p in mouths))
         by_key.setdefault(key, []).append(g)
     lowest = min(by_key)
-    assert len(by_key[lowest]) == 1
+    if len(by_key[lowest]) != 1:
+        raise AmbiguousFrame("The pointed mouth chart has a nontrivial stabilizer")
     return by_key[lowest][0]
 
 
