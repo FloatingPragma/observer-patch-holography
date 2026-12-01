@@ -2190,10 +2190,11 @@
       "PR-44"
      ],
      "status": "demonstrated",
-     "note": "For every species the adaptive echo-and-read branches on one seam form a complete family, and summing their outcomes keeps the marginal of a maximally entangled disjoint reference. This covers 81 branches on the 99 local states of the registered load and 16 branches on the 28 local states of a framed load, at every link phase of the cell. Every species has its own seam memory, and the link phase of a framed load changes no register of the registered load. The controller and the sharp reads are supplied, as in Interval Echo.",
+     "note": "For every species the adaptive echo-and-read branches on one seam form a complete family, and summing their outcomes keeps the marginal of a maximally entangled disjoint reference. This covers 81 branches on the 99 local states of the registered load and 16 branches on the 28 local states of a framed load, at every link phase of the cell. A framed pulse preserves sharp registered occupations. When the source coherently controls the field on a total-twelve cell, a charged-probe circuit changes the source's later Ramsey port report. A disjoint quantum reference retains its marginal. The controller and the sharp reads are supplied, as in Interval Echo.",
      "evidence": [
       "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/frame_transport/witness.py"
+      "model/candidate_laws/frame_transport/witness.py",
+      "model/candidate_laws/frame_transport/probe_records.json"
      ]
     },
     {
