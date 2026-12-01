@@ -8,7 +8,7 @@ import math
 import numpy as np
 from scipy.linalg import expm
 
-from .clocks import close, read_clocks, seam
+from .clocks import close, read_clocks, seam, verify_shelf_pulse
 
 
 # A word records (source placement, first receiver, second receiver).
@@ -71,6 +71,8 @@ def changed_readings(name, energy):
     close(interaction * (energy[:, None] - energy[None, :]), 0)
     u = expm(-.5j * math.pi * interaction)
     close(u.conj().T @ u, np.eye(len(WORDS)))
+    for high, low in [((1, 0, 4), (0, 1, 3)), ((1, 4, 0), (0, 3, 1))]:
+        verify_shelf_pulse(u, [INDEX[high], INDEX[low]])
     banks = abs(u)**2
     close(banks.sum(axis=0), 1)
     # A common phase reference prepares and reads the two commissioned
@@ -113,8 +115,34 @@ def compare_channels(flat, ladder, fixed_sectors):
     dimensions = [sector["dimension"] for sector in sectors]
     if dimensions != [2, 4, 60, 4, 2]:
         raise ArithmeticError("Unexpected relative phase multiplicities")
+
+    # Each terminal word measures one row of the pulse matrix. Pull its
+    # projector back through each pulse to compare the actual readouts.
+    effects = np.einsum("oi,oj->oij", flat.conj(), flat) - np.einsum("oi,oj->oij", ladder.conj(), ladder)
+    predicted = np.zeros_like(effects)
+    changed = 0
+    for initial, final in fixed_sectors:
+        p, q = INDEX[initial], INDEX[final]
+        i, j = inventory(initial)
+        weight = math.sqrt((i + 1) * j)
+        if weight == 1:
+            continue
+        c, s = math.cos(math.pi * weight / 2), math.sin(math.pi * weight / 2)
+        for outcome, direction in ((p, 1), (q, -1)):
+            predicted[outcome][np.ix_([p, q], [p, q])] = direction * np.array(
+                [[-c*c, 1j*c*s], [-1j*c*s, c*c]])
+        changed += 1
+    close(effects, predicted)
+    rows = effects.reshape(len(WORDS), -1)
+    gram = rows @ rows.conj().T
+    close(gram.imag, 0)
+    rank = int(np.linalg.matrix_rank(gram.real, tol=3e-12))
+    if rank != changed:
+        raise ArithmeticError("The disjoint exchange pairs do not span the terminal probability differences")
     return {"relative_phase_sectors": sectors,
-            "indistinguishable_hermitian_dimension": sum(n**2 for n in dimensions)}
+            "indistinguishable_hermitian_dimension": sum(n**2 for n in dimensions),
+            "rung_readout_difference_rank": rank,
+            "rung_readout_equal_hermitian_dimension": len(WORDS)**2 - rank}
 
 
 def run(full=False):
