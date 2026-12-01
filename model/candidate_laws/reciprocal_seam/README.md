@@ -6,6 +6,8 @@ The public datasets use the original label **joined law**. The complete level-13
 
 Fixed ballots make simultaneously granted services disjoint on observers. Each service touches only its two ends, so permutations within that round preserve the compared records. The supplied matching chart orders transfers and repeat services. The terminal comparison tests preservation of the declared singlet correlations using a supplied common analyzer frame. Autonomous propagation, agreement across independently timed commit and flight, and a complete accessible twelve-current response on the same process remain open. Earlier joined-seam component experiments retain their own preparations and readouts. [Grant and flight specification](SPEC.md#grant-rounds-and-later-flight) · [Related premise experiments](https://floatingpragma.ai/experiments/structural.html#gates)
 
+The matched terminal signs also admit a classical source with complementary local instructions. One additional analyzer direction yields an observer comparison that separates every such local source from the ideal transported singlet. The deposited sessions tested matched axes. [Complete formation roster, competing sources and discriminating measurement](terminal_records/README.md)
+
 ## Replay
 
 From the RER root, run the 320-observer federation pilot with Python, NumPy and a C++17 compiler. The replay checks every local history against the retained pilot receipt and runs the independent cross-end audit.
