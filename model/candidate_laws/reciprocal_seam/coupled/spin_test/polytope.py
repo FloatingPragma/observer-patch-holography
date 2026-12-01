@@ -90,6 +90,6 @@ def stratified_log_e_value(wins, losses, scores):
     scores = np.asarray(scores)
     if scores.shape != np.shape(wins) or scores.dtype.kind not in "ifu":
         raise ValueError("one real source score is required for each stratum")
-    if not np.all(np.isfinite(scores)) or np.any(np.abs(scores) > 4 + TIE_TOLERANCE):
+    if not np.all(np.isfinite(scores)) or np.any(scores < -4-TIE_TOLERANCE) or np.any(scores > 4+TIE_TOLERANCE):
         raise ValueError("a binary CHSH sum has magnitude at most four")
     return log_e_value(wins, losses, np.clip(0.5 + scores.astype(float) / 8, 0.75, 1))

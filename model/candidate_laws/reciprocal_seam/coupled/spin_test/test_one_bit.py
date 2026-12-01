@@ -1,7 +1,10 @@
 import itertools
 import unittest
+from fractions import Fraction
 
 import numpy as np
+
+from model.candidate_laws.reciprocal_seam.coupled.spin_test import NATIVE_TICKS, native_equal_ticks
 
 from model.candidate_laws.reciprocal_seam.coupled.spin_test.one_bit import (
     LOTTERY, compile_lottery, emit, instructions, vector_choice, vector_read,
@@ -89,6 +92,21 @@ class FiniteInstructionProtocolTests(unittest.TestCase):
         self.assertEqual(report["tables_checked"], 3)
         self.assertEqual(report["distinct_lotteries"], 2)
         self.assertLess(report["worst_joint_tv"], 1e-10)
+
+    def test_native_four_outcome_distance_counts_exact_ticks(self):
+        coeff = np.nextafter(-1., 0.)  # Equality occupies only draw zero.
+        target = np.full((3, 3), coeff)
+        bank = compile_lottery(target)
+        ids, counts = bank
+        expected = np.ceil(Fraction.from_float((1 + coeff) / 2) * NATIVE_TICKS)
+        self.assertEqual(expected, 1)
+        active_equal = np.sum((vertices()[ids] == 1) * counts[:, None, None], axis=0)
+        distance = int(np.max(np.abs(2 * active_equal - expected)))
+        report = verify_menu(target)
+        self.assertEqual(report["maximum_equal_event_tick_gap"], distance)
+        self.assertEqual(report["worst_joint_tv"], distance / NATIVE_TICKS)
+        np.testing.assert_array_equal(native_equal_ticks([-1.0000000000000002, coeff, 1.0000000000000002]),
+                                      [0, 1, NATIVE_TICKS])
 
     def test_malformed_lotteries_and_axes(self):
         for bank in (([-1], [LOTTERY]), ([0], [LOTTERY-1]), ([320], [LOTTERY]),

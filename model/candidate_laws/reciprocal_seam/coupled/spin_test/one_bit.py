@@ -6,6 +6,8 @@ from itertools import product
 import numpy as np
 from scipy.optimize import linprog
 
+from . import NATIVE_TICKS, native_equal_ticks
+
 
 LOTTERY = 1 << 52
 
@@ -116,10 +118,10 @@ def verify_menu(tables):
     if (source.shape[-2:] != (3, 3) or not source.size or source.dtype.kind not in "ifu"
             or not np.isfinite(source).all() or np.any(source < -1-1e-12) or np.any(source > 1+1e-12)):
         raise ValueError("Expected a nonempty menu of real binary correlation tables")
-    source = source.reshape(-1, 3, 3)
+    source = source.astype(float, copy=False).reshape(-1, 3, 3)
     keys, first, indices = np.unique(np.round(source, 12).reshape(-1, 9), axis=0,
                                      return_index=True, return_inverse=True)
-    realized = np.empty((len(keys), 3, 3))
+    equal_tickets = np.empty((len(keys), 3, 3), dtype=np.int64)
     largest = 0
     for n, representative in enumerate(first):
         ids, counts = compile_lottery(source[representative])
@@ -127,12 +129,16 @@ def verify_menu(tables):
         for i in ids:
             active, message, held = instructions(vertices()[i])
             curves.append(active[:, None] * held[message])
-        realized[n] = np.einsum("k,kij->ij", counts / LOTTERY, curves)
+        equal_tickets[n] = np.einsum("k,kij->ij", counts, np.asarray(curves) == 1)
         largest = max(largest, len(ids))
-    error = float(np.max(abs(realized[indices] - source)))
+    complete = equal_tickets[indices]
+    error = float(np.max(abs((2 * complete - LOTTERY) / LOTTERY - source)))
     if error > 2e-9:
         raise ArithmeticError("An input table fails the one-bit reconstruction")
-    # For fair local margins TV on the full four-outcome law is |delta C|/2.
+    # Both laws have fair margins. Their four-outcome TV equals the difference
+    # in probability of equal signs. Count both on the same integer lattice.
+    tick_gap = int(np.max(abs(complete * (NATIVE_TICKS // LOTTERY) - native_equal_ticks(source))))
     return {"tables_checked": len(source), "distinct_lotteries": len(keys),
             "instruction_vertices": len(vertices()), "maximum_support": largest,
-            "ticket_bits": 52, "shared_sign_bits": 1, "worst_joint_tv": error / 2}
+            "ticket_bits": 52, "shared_sign_bits": 1, "largest_compiler_correlation_error": error,
+            "maximum_equal_event_tick_gap": tick_gap, "worst_joint_tv": tick_gap / NATIVE_TICKS}

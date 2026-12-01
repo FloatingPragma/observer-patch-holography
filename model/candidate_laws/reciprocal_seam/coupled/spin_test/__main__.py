@@ -11,10 +11,10 @@ import tarfile
 
 import numpy as np
 
-from . import archive
+from . import NATIVE_TICKS, archive, native_equal_ticks
 from .archive import CHART30, measured_chart
 from .one_bit import verify_menu
-from .polytope import CHSH_SIGNS, local_visibility, select_witness, stratified_log_e_value
+from .polytope import CHSH_SIGNS, select_witness, stratified_log_e_value
 
 
 SOURCE = "7d5f89266e16466d131b652d455f7eb85523452d45806fa304ff69e78903f93d"
@@ -42,15 +42,22 @@ def published_tables(path):
     return matrices
 
 
-def census(matrices, scores):
-    if matrices.shape != SHAPE or scores.shape != SHAPE[:3]:
+def census(matrices):
+    if matrices.shape != SHAPE:
         raise ValueError("Incomplete v2 menu")
+    if not np.all(np.isfinite(matrices)):
+        raise ValueError("Nonfinite spin correlation")
     gram = matrices @ matrices.swapaxes(-1, -2)
     residual = float(np.max(np.abs(gram - np.eye(3))))
     if residual > 1e-12 or np.max(np.abs(np.linalg.det(matrices) + 1)) > 1e-12:
         raise ValueError("Weak product table is not a negative rotation")
     aligned = np.max(np.abs(np.abs(matrices) - np.rint(np.abs(matrices))), axis=(-1, -2)) < 1e-12
-    local = scores <= 2 + 1e-12
+    # Equalities occupy an integer number of native RNG words. For the fair
+    # margins, C = (equal_ticks - 2**52)/2**52. Keep CHSH comparisons exact.
+    denominator = NATIVE_TICKS // 2
+    products = native_equal_ticks(matrices) - denominator
+    numerators = np.einsum("...ij,kij->...k", products, CHSH_SIGNS).max(axis=-1)
+    local = numerators <= 2 * denominator
     if not np.array_equal(aligned, local):
         raise ArithmeticError("CHSH census disagrees with signed-permutation classification")
     # Trial order is defined in make_tables.py. Opposite weak projectors sum to I.
@@ -63,18 +70,28 @@ def census(matrices, scores):
         "tables": int(local.size), "max_gram_entry_error": residual,
         "arms": {name: {"local": int(local[:, :, k].sum()), "violating": int((~local[:, :, k]).sum())}
                  for k, name in enumerate(ARMS)},
-        "weakest_violation": float(scores[~local].min()), "largest_chsh": float(scores.max()),
-        "common_local_visibility": float(local_visibility(matrices).min()),
+        "chsh_denominator": denominator, "largest_chsh_numerator": int(numerators.max()),
+        "local_on_chsh_bound": int((numerators == 2 * denominator).sum()),
+        "weakest_violation": int(numerators[~local].min()) / denominator,
+        "largest_chsh": int(numerators.max()) / denominator,
+        "common_local_visibility": 2 * denominator / int(numerators.max()),
         "aligned_outward_charts": int(local[:, 0, 0].sum()), "cancelling_trials": int(cancel.sum()),
     }
 
 
-def score_panel(counts, matrices, witness_ids, scores):
-    """Evaluate one arm. Tensors end in own axis, held axis, then the native bit pair."""
+def score_panel(counts, matrices):
+    """Derive each game from the source alone, then score the four-outcome counts."""
     if (counts.dtype.kind not in "iu" or np.any(counts < 0) or
-            counts.shape != (*matrices.shape, 4) or matrices.shape[-2:] != (3, 3) or
-            witness_ids.shape != matrices.shape[:-2] or scores.shape != witness_ids.shape):
+            counts.shape != (*matrices.shape, 4) or matrices.shape[-2:] != (3, 3)):
         raise ValueError("Invalid pair counts or detector menu")
+    # All reductions are nonnegative. Widen compact counters before adding them.
+    # Only near the int64 limit is an exact Python-integer sum needed.
+    limit = np.iinfo(np.int64).max
+    if int(counts.max(initial=0)) * counts.size > limit and sum(map(int, counts.flat)) > limit:
+        raise ValueError("Panel total exceeds the supported int64 count")
+    counts = counts.astype(np.int64, copy=False)
+    witness_ids, scores = select_witness(matrices)
+    matrices = np.asarray(matrices, dtype=float)
     signs = CHSH_SIGNS[witness_ids]
     same = counts[..., 0] + counts[..., 3]
     different = counts[..., 1] + counts[..., 2]
@@ -87,8 +104,7 @@ def score_panel(counts, matrices, witness_ids, scores):
     log_e = stratified_log_e_value(wins, ni - wins, scores)
     # Native outcome() compares a uniform 53-bit lattice point with p using strict <.
     def expected(correlations):
-        p = np.clip((1 + correlations) / 2, 0, 1)
-        p = np.ceil(p * 2**53) / 2**53
+        p = native_equal_ticks(correlations) / NATIVE_TICKS
         return float(np.sum(played * np.where(signs == 1, p, 1 - p)))
     born = expected(matrices)
     dephased = matrices.copy()
@@ -98,7 +114,7 @@ def score_panel(counts, matrices, witness_ids, scores):
         "pairs": int(totals.sum()), "axis_counts": totals.reshape(-1, 3, 3).sum(0).tolist(),
         "bit_counts": counts.reshape(-1, 4).sum(0).tolist(), "off_rectangle": int(totals.sum()) - n,
         "wins": w, "losses": n - w, "log10_e": log_e / math.log(10),
-        "reject_zero_message": bool(log_e >= math.log(PANELS / ALPHA)),
+        "reject_zero_message_given_independent_settings": bool(log_e >= math.log(PANELS / ALPHA)),
         "expected_native_wins": born, "native_residual": w - born, "simultaneous_half_width": radius,
         "inside_native_band": abs(w - born) <= radius,
         "expected_independent_wins": expected(np.zeros_like(matrices)), "expected_dephased_wins": expected(dephased),
@@ -107,10 +123,9 @@ def score_panel(counts, matrices, witness_ids, scores):
 
 def experiment(source=None, archive_root=None, lotteries=False):
     matrices = published_tables(source) if source else measured_chart()
-    ids, scores = select_witness(matrices)
     result = {"table_sha256": TABLE, "chart30_sha256": CHART30, "regions": {}}
     if source:
-        result["census"] = census(matrices, scores)
+        result["census"] = census(matrices)
     for region in REGIONS:
         counts, ledger = archive.read_region(archive_root, region) if archive_root else archive.load_counts(region)
         if not source:
@@ -119,7 +134,7 @@ def experiment(source=None, archive_root=None, lotteries=False):
             counts = counts[30:31]
         panels = {}
         for k, arm in enumerate(ARMS):
-            panel = score_panel(counts[..., k, :], matrices[:, :, k], ids[:, :, k], scores[:, :, k])
+            panel = score_panel(counts[..., k, :], matrices[:, :, k])
             if panel["pairs"] != ledger["acquired_pairs"]:
                 raise ValueError("Spin histogram lost an enrolled original pair")
             panels[arm] = panel

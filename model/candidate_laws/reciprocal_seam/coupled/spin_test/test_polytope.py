@@ -116,3 +116,5 @@ class CartesianLocalityTests(unittest.TestCase):
         for wins, losses in ((0, -1), (False, 1), ([0, 1], 2), (1.1, 1)):
             with self.assertRaises(ValueError):
                 log_e_value(wins, losses)
+        with self.assertRaises(ValueError):
+            stratified_log_e_value(1, 0, np.iinfo(np.int64).min)
