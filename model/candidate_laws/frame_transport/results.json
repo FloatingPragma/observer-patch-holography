@@ -1355,6 +1355,16 @@
    "colours_of_gateways": 4,
    "charts_carry_the_gateway_port_to_its_partner": true,
    "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "loops_of_observers": {
+    "of_five_observers": 12,
+    "of_six_observers": 0,
+    "by_order_of_the_rotation_around_the_loop": {
+     "1": 2,
+     "2": 3,
+     "3": 5,
+     "5": 2
+    }
+   },
    "counts": {
     "11": {
      "rounds_until_repair_is_complete": 4,
@@ -1438,6 +1448,16 @@
    "colours_of_gateways": 4,
    "charts_carry_the_gateway_port_to_its_partner": true,
    "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "loops_of_observers": {
+    "of_five_observers": 12,
+    "of_six_observers": 30,
+    "by_order_of_the_rotation_around_the_loop": {
+     "1": 12,
+     "2": 18,
+     "3": 12,
+     "5": 0
+    }
+   },
    "counts": {
     "11": {
      "rounds_until_repair_is_complete": 8,
@@ -1521,6 +1541,16 @@
    "colours_of_gateways": 5,
    "charts_carry_the_gateway_port_to_its_partner": true,
    "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "loops_of_observers": {
+    "of_five_observers": 12,
+    "of_six_observers": 150,
+    "by_order_of_the_rotation_around_the_loop": {
+     "1": 84,
+     "2": 16,
+     "3": 18,
+     "5": 44
+    }
+   },
    "counts": {
     "11": {
      "rounds_until_repair_is_complete": 53,
@@ -1756,6 +1786,222 @@
      "largest_number_of_gateways_from_the_start_reached": 0
     }
    }
+  },
+  "class_register": {
+   "class_of_a_content": "3 \u00d7 (loads of port load \u22123) \u2212 2 \u00d7 (loads of port load +2), modulo 6",
+   "register_of_a_gateway": "the sum over its services of the class carried from its first end to its second, a function of the shared record of each service",
+   "regions": "the ball of observers within 1 to 4 gateways of every observer, once repair is complete",
+   "level_0": {
+    "11": {
+     "ends_of_services_checked": 240,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 80,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      1,
+      1
+     ]
+    },
+    "12": {
+     "ends_of_services_checked": 180,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 80,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      2,
+      2
+     ]
+    },
+    "13": {
+     "ends_of_services_checked": 120,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 80,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      3,
+      3
+     ]
+    }
+   },
+   "level_1": {
+    "11": {
+     "ends_of_services_checked": 1920,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 320,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      4,
+      4
+     ]
+    },
+    "12": {
+     "ends_of_services_checked": 9600,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 320,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      5,
+      5
+     ]
+    },
+    "13": {
+     "ends_of_services_checked": 4800,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 320,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      5,
+      5
+     ]
+    }
+   },
+   "level_2": {
+    "11": {
+     "ends_of_services_checked": 50880,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 1280,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      3,
+      3
+     ]
+    },
+    "12": {
+     "ends_of_services_checked": 126720,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 1280,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      1,
+      1
+     ]
+    },
+    "13": {
+     "ends_of_services_checked": 116160,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 1280,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      2,
+      2
+     ]
+    }
+   },
+   "writes_by_classes_before_and_after": {
+    "0 + 0 -> 1 + 5": 4,
+    "0 + 0 -> 2 + 4": 5,
+    "0 + 0 -> 3 + 3": 1,
+    "0 + 1 -> 2 + 5": 33,
+    "0 + 2 -> 1 + 1": 11,
+    "0 + 2 -> 3 + 5": 11,
+    "0 + 2 -> 4 + 4": 16,
+    "0 + 3 -> 1 + 2": 3,
+    "0 + 3 -> 4 + 5": 7,
+    "0 + 4 -> 1 + 3": 18,
+    "0 + 4 -> 2 + 2": 8,
+    "0 + 4 -> 5 + 5": 15,
+    "0 + 5 -> 1 + 4": 34,
+    "1 + 3 -> 5 + 5": 35,
+    "2 + 2 -> 5 + 5": 47,
+    "2 + 3 -> 1 + 4": 32,
+    "2 + 4 -> 1 + 5": 139,
+    "3 + 3 -> 1 + 5": 6,
+    "3 + 4 -> 2 + 5": 29,
+    "3 + 5 -> 1 + 1": 54,
+    "4 + 4 -> 1 + 1": 71
+   },
+   "every_write_keeps_the_class_sum": true,
+   "writes_that_make_a_conjugate_pair_from_two_contents_of_class_zero": 10,
+   "writes_that_end_in_two_contents_of_class_zero": 0
+  }
+ },
+ "local_directions": {
+  "instrument": "one sharp load at each port on separate trials, read at its final port; the reader sees relabelled arrival probabilities at the registered exposure 1/8 and at twice and three times it",
+  "reader": "model/evaluation/patch_spatial_readout.py",
+  "registered": {
+   "multiplicity_of_the_slowest_nonconstant_response": 3,
+   "best_two_component_relative_gram_error": 0.57735,
+   "registered_equal_hop_inverse": {
+    "returns": true,
+    "fitted_edges": 30,
+    "fitted_hop_angle": 0.0625
+   },
+   "inverse_with_one_flux_through_every_triangle": {
+    "fitted_flux_in_twentieths_of_a_turn": 0,
+    "fitted_edges": 30,
+    "fitted_hop_angle": 0.0625,
+    "held_probabilities_predicted": 288
+   },
+   "held": [
+    {
+     "relative_exposure": 2,
+     "independently_read_multiplicity": 3
+    },
+    {
+     "relative_exposure": 3,
+     "independently_read_multiplicity": 3
+    }
+   ],
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "multiplicity_of_the_slowest_nonconstant_response": 3,
+   "best_two_component_relative_gram_error": 0.57735,
+   "registered_equal_hop_inverse": {
+    "returns": false,
+    "largest_difference_to_the_table_of_the_registered_load": 1.73e-05
+   },
+   "inverse_with_one_flux_through_every_triangle": {
+    "fitted_flux_in_twentieths_of_a_turn": 2,
+    "fitted_edges": 30,
+    "fitted_hop_angle": 0.0625,
+    "held_probabilities_predicted": 288
+   },
+   "held": [
+    {
+     "relative_exposure": 2,
+     "independently_read_multiplicity": 3
+    },
+    {
+     "relative_exposure": 3,
+     "independently_read_multiplicity": 3
+    }
+   ],
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "multiplicity_of_the_slowest_nonconstant_response": 3,
+   "best_two_component_relative_gram_error": 0.57735,
+   "registered_equal_hop_inverse": {
+    "returns": false,
+    "largest_difference_to_the_table_of_the_registered_load": 3.29e-05
+   },
+   "inverse_with_one_flux_through_every_triangle": {
+    "fitted_flux_in_twentieths_of_a_turn": 3,
+    "fitted_edges": 30,
+    "fitted_hop_angle": 0.0625,
+    "held_probabilities_predicted": 288
+   },
+   "held": [
+    {
+     "relative_exposure": 2,
+     "independently_read_multiplicity": 3
+    },
+    {
+     "relative_exposure": 3,
+     "independently_read_multiplicity": 3
+    }
+   ],
+   "largest_residual_below": 1e-10
   }
  }
 }
