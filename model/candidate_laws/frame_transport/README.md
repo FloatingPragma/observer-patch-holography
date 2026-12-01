@@ -72,6 +72,10 @@ The link phase on a seam between two cells is a free setting, set to zero. The r
 
 On a gateway that splits two −3 loads, two observers obtain zero equal-port readings in their common chart. Two local readers applied to a fixed separable preparation give at least 1/18. A classical service that passes the first port label to the second observer before their reading reproduces the full four-port distribution. When the observers read the two resulting port states again, the coincidence probability is 2/27. On a transported content with one load of each kind, recording both ports limits the best possible reference fidelity to 1/6. Keeping the counts intact and carrying an unknown quantum state are distinguishable with the endpoint port reader. A comparison law computes the maximum fidelity at each reduced strength of the port reading. [Derivations and assumptions](SPEC.md#what-the-two-port-records-determine) · [Gateway results](gateway_channel.json)
 
+## Registered transfers between cells
+
+The registered seam can move one unit between two legally framed cells and leave neither with a consistent link field. Only three of 5,445,111,681 legal two-cell placements survive every selectable registered write. A boundary counter and an equal redistribution both extend the field, and predict different sharp port readings on the same recorded transfer. In the counter law a closed circuit also leaves an observable phase after the raw loads return. These tests concern the constituent seam and use the registered law's coefficients. [Construction and proof](SPEC.md#registered-transfers-between-framed-cells) · [Crossing and readouts](flux_audit.json)
+
 ## Replay
 
 ```sh
@@ -80,6 +84,7 @@ python -m model evaluate --law frame_transport
 python -m pytest -q model/candidate_laws/frame_transport
 python -m model.candidate_laws.frame_transport.particle_search.study --check
 python -B -O -W error -m model.candidate_laws.frame_transport.gateway_channel
+python -B -O -W error -m model.candidate_laws.frame_transport.flux_audit
 ```
 
 The first command recomputes the receipt and compares it with the stored file. [OpenWave status](openwave/README.md)
