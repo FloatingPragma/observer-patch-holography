@@ -87,13 +87,12 @@ def audit_records(library_path, rows, adjacent, back):
     }
 
 
-def replay(level, seed, fixture):
-    """Compile the released kernel and read back a small native sphere."""
+def generate(level, seed, fixture):
+    """Execute the bound kernel and geometry, before applying any outcome test."""
     if sys.byteorder != "little":
         raise ValueError("The released kernel requires little-endian geometry and row offsets")
     arrays = topology(level, fixture["native_root"])
-    adjacent, back, _, _ = arrays
-    owners = len(adjacent)
+    owners = len(arrays[0])
     for name, expected in fixture["source_sha256"].items():
         if sha256((HERE / name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Release source differs from its recorded hash: {name}")
@@ -106,14 +105,11 @@ def replay(level, seed, fixture):
         work = Path(folder)
         for name, array in zip(GEOMETRY_FILES, arrays):
             array.tofile(work / name)
-        kernel, verifier = work / "joined_run", work / "verify_rows.so"
+        kernel = work / "joined_run"
         # The finite pilot needs no OpenMP runtime. The serial build uses the same
         # kernel and the release receipt checks its complete output.
-        compile_command = ["c++", "-O2", "-std=c++17"]
-        subprocess.run([*compile_command, HERE / "joined_run.cpp", "-o", kernel],
+        subprocess.run(["c++", "-O2", "-std=c++17", HERE / "joined_run.cpp", "-o", kernel],
                        check=True)
-        subprocess.run([*compile_command, "-shared", "-fPIC", HERE / "verify_rows.cpp",
-                        "-o", verifier], check=True)
         rows_path, summary_path = work / "rows.u8", work / "summary.json"
         subprocess.run([
             kernel, "--owners", str(owners), "--seed", str(seed), "--keys", "implicit",
@@ -124,9 +120,19 @@ def replay(level, seed, fixture):
         row_bytes = rows_path.read_bytes()
         rows = np.frombuffer(row_bytes, dtype=np.uint8).reshape(owners, ROW_BYTES)
         summary = json.loads(summary_path.read_text())
-        audit = audit_records(verifier, rows, adjacent, back)
+    return rows, arrays, summary
 
-    rows_hash = sha256(row_bytes).hexdigest()
+
+def replay(level, seed, fixture):
+    """Compile the released kernel and verify the complete deposited observer history."""
+    rows, arrays, summary = generate(level, seed, fixture)
+    with TemporaryDirectory(prefix="reciprocal-seam-verify-") as folder:
+        verifier = Path(folder) / "verify_rows.so"
+        subprocess.run(["c++", "-O2", "-std=c++17", "-shared", "-fPIC", HERE / "verify_rows.cpp",
+                        "-o", verifier], check=True)
+        audit = audit_records(verifier, rows, arrays[0], arrays[1])
+
+    rows_hash = sha256(rows.tobytes()).hexdigest()
     recorded_pilot = (level, seed) == (fixture["level"], fixture["seed"])
     if recorded_pilot:
         expected_audit = {key: fixture["audit"][key] for key in audit}
