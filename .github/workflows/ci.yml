@@ -120,6 +120,7 @@ jobs:
           python -B -O -W error -m model.experiments.interval_echo_space.shells
           python -B -O -W error -m model.experiments.interval_echo_space.shell_spectroscopy
           python -B -O -W error -m model.experiments.interval_echo_space.shell_beats
+          python -B -O -W error -m model.candidate_laws.frame_transport.gateway_interference
       - name: Tests of the model
         if: matrix.suite == 'tests'
         run: python -B -m pytest -q -W error model
