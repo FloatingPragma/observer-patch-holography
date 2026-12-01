@@ -80,6 +80,37 @@ def test_legal_path_with_wrong_winding_is_rejected(monkeypatch):
     reader.instrument.cache_clear()
 
 
+def test_every_possible_binary_history_against_the_forward_face_signs():
+    incidence, rows, _, _, _ = reader.geometry()
+    grid = reader._legal_grid()
+    residues = (grid @ incidence[list(rows)].T + 30) % 4
+    places = 1 << np.arange(len(rows))
+    prefixes = (residues % 2) @ places
+    histories = accepted = 0
+    for prefix in range(1 << len(rows)):
+        parity = (prefix // places) % 2
+        queries = list(reader._second_queries(parity))
+        tails = np.arange(1 << len(queries))
+        records = np.empty((len(tails), len(rows) + len(queries)), dtype=int)
+        for i, face in enumerate(rows):
+            active, bypass, _ = reader.instrument((face,), 10)
+            records[:, i] = active if parity[i] else bypass
+        group = np.flatnonzero(prefixes == prefix)
+        expected = np.zeros(len(group), dtype=int)
+        for i, (_, word) in enumerate(queries):
+            active, bypass, _ = reader.instrument(word, 5)
+            records[:, len(rows) + i] = np.where((tails >> i) & 1, active, bypass)
+            # The queried residues always sum to an even number of quarter turns.
+            face_sum = residues[np.ix_(group, [rows.index(face) for face in word])].sum(axis=1)
+            expected += ((face_sum // 2) % 2) << i
+        decoded, valid = reader._classify_common_prefix(records)
+        np.testing.assert_array_equal(np.flatnonzero(valid), np.sort(expected))
+        np.testing.assert_array_equal(decoded[expected], grid[group])
+        histories += len(tails)
+        accepted += int(valid.sum())
+    assert (histories, accepted) == (8_390_656, 73_791)
+
+
 @pytest.mark.parametrize('species', law.FRAMED)
 def test_count_decisions_and_actual_binomial_tails(species):
     incidence = reader.geometry()[0]

@@ -73,8 +73,8 @@ def _second_queries(parity):
             yield j, (rows[pivot], rows[j]) if bit else (rows[j],)
 
 
-def _decode_common_prefix(records):
-    """Decode a batch with the same first twelve ports. Column order is the acquisition order."""
+def _classify_common_prefix(records):
+    """Return a candidate and an acceptance bit per transcript with the same first twelve ports."""
     _, rows, inverse, _, _ = geometry()
     if records.ndim != 2 or not len(records) or records.shape[1] < len(rows):
         raise ValueError('incomplete charged port transcript')
@@ -95,9 +95,15 @@ def _decode_common_prefix(records):
     def legal(x):
         return (x.max(axis=1) <= 2) & (x.sum(axis=1) % law.PORTS == 0)
     keep, flip = legal(loads), legal(other)
-    if not np.all(keep | flip) or np.any(keep & flip & (loads != other).any(axis=1)):
+    unique = (keep | flip) & ~(keep & flip & (loads != other).any(axis=1))
+    return np.where(keep[:, None], loads, other), unique
+
+
+def _decode_common_prefix(records):
+    loads, valid = _classify_common_prefix(records)
+    if not valid.all():
         raise ValueError('port transcript has no unique legal registered source')
-    return np.where(keep[:, None], loads, other)
+    return loads
 
 
 def decode_ports(records):

@@ -75,6 +75,8 @@ The −3 probe also gives an exact adaptive readout. Use twelve face rows of the
 
 The replay checks the complex face amplitudes from the native generators on all 73,791 legal placements. It feeds physical port IDs alone to the decoder and counts every addressed transport, splitter and analyser pulse. With an odd report in the first round, 72,865 placements take 23 probes and 571 to 754 pulses. The other 926 take 24 probes and 588 pulses. Each preparation uses one fresh charged load and one binary report. Blank collars can be reused. Preparation, recording, and the schedule controller are supplied. Under ideal execution the complete transcript identifies one placement with certainty, so discarding it dephases the source in the occupation basis. With conditional error probability at most $\epsilon$ per binary report along the intended history, the probability of a wrong or rejected reconstruction is at most $24\epsilon$. These are internal source measurements in the finite cell. They give no particle identification or physical time calibration.
 
+The [decoder test](test_face_probe.py) enumerates all 8,390,656 binary histories permitted by the adaptive schedule. Exactly 73,791 have a legal preimage, one per source. It checks every accepted reconstruction against the forward face signs and rejects the other 8,316,865 histories.
+
 ## Port turn service
 
 The turn of port `p` is an optional service of one cell on its framed loads. Its generator is the part of the port load of port `p` that the flow of the cell leaves constant on the five code levels,
