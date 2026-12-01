@@ -94,6 +94,7 @@ jobs:
           python -B -W error -m model run --law interval_echo_published_records --check
           python -B -O -m model run --law scalar_channel
           python -B -O -m model run --law scalar_channel --extended
+          python -B -O -W error -m model.candidate_laws.frame_transport.gateway_channel
           python -B -O -m model evaluate --check
       - name: Experiments
         if: matrix.suite == 'replays'
