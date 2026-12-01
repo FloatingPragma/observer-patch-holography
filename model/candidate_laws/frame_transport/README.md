@@ -66,7 +66,7 @@ The one-excitation sector has 36 registers, twelve ports for each species, and e
 - one phase reference at each port: a rotation of the cell acts with compensating port phases
 - no reading that compares a +2 load with a −3 load
 
-The link phase on a seam between two cells is a free setting, set to zero. The readings on the 20-cell federation were computed at that value only, and no witness isolates the phase around a loop of cells.
+The published law sets gateway phases to zero. On 20, 80 and 320 cells a −3 probe resolves respectively 11, 41 and 161 independent gateway phases from round-trip port readings. A half-turn on a single gateway leaves the entire +2 one-load generator unchanged. Under free release at exposure 20 it changes the −3 port distribution by at least 0.177848, 0.061051 and 0.081989 in total variation. These comparisons use a static settled source and the same preparation for both laws. [Gateway readings and free-release test](SPEC.md#measuring-the-phases-between-cells) · [Receipt](gateway_phase_records.json)
 
 ## Replay
 

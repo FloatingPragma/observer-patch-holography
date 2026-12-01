@@ -1,0 +1,497 @@
+[
+  {
+    "cells": 20,
+    "gateways": 30,
+    "independent_phases": 11,
+    "published_loop_residues": [
+      5,
+      3,
+      12,
+      19,
+      19,
+      6,
+      3,
+      16,
+      19,
+      15,
+      6,
+      5
+    ],
+    "sphere_residue_by_route": {
+      "first": 8,
+      "last": 8,
+      "tree": 0
+    },
+    "sharp_half_turn_test": {
+      "active": 10,
+      "bypass": 0,
+      "twisted_gateway": [
+        10,
+        20
+      ],
+      "internal_calibration_circuits": 5,
+      "addressed_pulses": 32
+    },
+    "passive_half_turn_test": {
+      "first_arrival": {
+        "port": 42,
+        "seam_distance": 8,
+        "shortest_paths": 12,
+        "power_of_exposure": 16,
+        "coefficient_in_z": [
+          -30,
+          0,
+          0,
+          0,
+          40,
+          0,
+          -40,
+          0
+        ],
+        "denominator": 106542032486400
+      },
+      "exposures": [
+        1,
+        5,
+        20
+      ],
+      "certified_free_readings": [
+        {
+          "state_norm_error_ppb": 6766,
+          "TV_lower_ppm": 0,
+          "selected_port_difference_lower_ppm": 0
+        },
+        {
+          "state_norm_error_ppb": 33826,
+          "TV_lower_ppm": 2392,
+          "selected_port_difference_lower_ppm": 94
+        },
+        {
+          "state_norm_error_ppb": 135303,
+          "TV_lower_ppm": 177848,
+          "selected_port_difference_lower_ppm": 2208,
+          "binary_test": {
+            "shots": 317,
+            "event_size": 118,
+            "minimum_hits_for_published": 183
+          }
+        }
+      ],
+      "selected_port_original_and_twisted": [
+        [
+          1.07076e-14,
+          6.12077e-14
+        ],
+        [
+          1.05933e-05,
+          0.000106216
+        ],
+        [
+          0.00348255,
+          0.00572773
+        ]
+      ],
+      "minus_three_all_port_TV": [
+        3.8971e-10,
+        0.0025273,
+        0.17839
+      ]
+    },
+    "finite_count": {
+      "fresh_probes": 196608,
+      "trials_per_setting": 8192,
+      "addressed_pulses": 3506176,
+      "whole_federation_error_ppb": 700
+    }
+  },
+  {
+    "cells": 80,
+    "gateways": 120,
+    "independent_phases": 41,
+    "published_loop_residues": [
+      4,
+      17,
+      15,
+      13,
+      17,
+      13,
+      12,
+      4,
+      1,
+      1,
+      17,
+      1,
+      4,
+      0,
+      19,
+      4,
+      4,
+      5,
+      17,
+      12,
+      8,
+      9,
+      4,
+      4,
+      1,
+      18,
+      12,
+      5,
+      1,
+      4,
+      19,
+      4,
+      17,
+      15,
+      16,
+      12,
+      4,
+      1,
+      17,
+      4,
+      17,
+      4
+    ],
+    "sphere_residue_by_route": {
+      "first": 16,
+      "last": 12,
+      "tree": 0
+    },
+    "sharp_half_turn_test": {
+      "active": 1,
+      "bypass": 0,
+      "twisted_gateway": [
+        1,
+        38
+      ],
+      "internal_calibration_circuits": 16,
+      "addressed_pulses": 68
+    },
+    "passive_half_turn_test": {
+      "first_arrival": {
+        "port": 218,
+        "seam_distance": 9,
+        "shortest_paths": 16,
+        "power_of_exposure": 18,
+        "coefficient_in_z": [
+          -10,
+          0,
+          0,
+          0,
+          30,
+          0,
+          -30,
+          0
+        ],
+        "denominator": 34519618525593600
+      },
+      "exposures": [
+        1,
+        5,
+        20
+      ],
+      "certified_free_readings": [
+        {
+          "state_norm_error_ppb": 13024,
+          "TV_lower_ppm": 0,
+          "selected_port_difference_lower_ppm": 0
+        },
+        {
+          "state_norm_error_ppb": 65119,
+          "TV_lower_ppm": 8,
+          "selected_port_difference_lower_ppm": 8
+        },
+        {
+          "state_norm_error_ppb": 260473,
+          "TV_lower_ppm": 61051,
+          "selected_port_difference_lower_ppm": 359,
+          "binary_test": {
+            "shots": 2683,
+            "event_size": 520,
+            "minimum_hits_for_published": 1439
+          }
+        }
+      ],
+      "selected_port_original_and_twisted": [
+        [
+          2.32593e-16,
+          2.45556e-17
+        ],
+        [
+          9.61032e-06,
+          9.72587e-07
+        ],
+        [
+          0.00117402,
+          0.000782199
+        ]
+      ],
+      "minus_three_all_port_TV": [
+        "<1e-12",
+        3.2651e-05,
+        0.062093
+      ]
+    },
+    "finite_count": {
+      "fresh_probes": 688128,
+      "trials_per_setting": 8192,
+      "addressed_pulses": 14204928,
+      "whole_federation_error_ppb": 2448
+    }
+  },
+  {
+    "cells": 320,
+    "gateways": 480,
+    "independent_phases": 161,
+    "published_loop_residues": [
+      4,
+      4,
+      15,
+      4,
+      4,
+      12,
+      4,
+      4,
+      17,
+      4,
+      4,
+      19,
+      10,
+      18,
+      12,
+      12,
+      17,
+      12,
+      15,
+      9,
+      12,
+      12,
+      1,
+      4,
+      4,
+      4,
+      0,
+      13,
+      4,
+      7,
+      2,
+      12,
+      1,
+      19,
+      15,
+      4,
+      4,
+      4,
+      11,
+      13,
+      4,
+      4,
+      19,
+      17,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      12,
+      4,
+      4,
+      17,
+      17,
+      4,
+      12,
+      3,
+      12,
+      17,
+      2,
+      4,
+      12,
+      6,
+      0,
+      7,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      4,
+      4,
+      1,
+      14,
+      4,
+      12,
+      4,
+      12,
+      0,
+      5,
+      12,
+      0,
+      18,
+      2,
+      4,
+      4,
+      4,
+      4,
+      1,
+      19,
+      4,
+      4,
+      4,
+      4,
+      15,
+      4,
+      4,
+      12,
+      4,
+      4,
+      4,
+      4,
+      19,
+      16,
+      12,
+      12,
+      17,
+      12,
+      15,
+      9,
+      12,
+      12,
+      4,
+      4,
+      4,
+      0,
+      13,
+      4,
+      7,
+      2,
+      12,
+      19,
+      15,
+      4,
+      4,
+      4,
+      16,
+      13,
+      4,
+      4,
+      17,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      9,
+      7,
+      5,
+      4,
+      12,
+      4,
+      2,
+      4,
+      4,
+      19,
+      2,
+      6,
+      4,
+      4,
+      4
+    ],
+    "sphere_residue_by_route": {
+      "first": 16,
+      "last": 12,
+      "tree": 0
+    },
+    "sharp_half_turn_test": {
+      "active": 1,
+      "bypass": 0,
+      "twisted_gateway": [
+        1,
+        38
+      ],
+      "internal_calibration_circuits": 16,
+      "addressed_pulses": 68
+    },
+    "passive_half_turn_test": {
+      "first_arrival": {
+        "port": 206,
+        "seam_distance": 9,
+        "shortest_paths": 16,
+        "power_of_exposure": 18,
+        "coefficient_in_z": [
+          -10,
+          0,
+          0,
+          0,
+          30,
+          0,
+          -30,
+          0
+        ],
+        "denominator": 34519618525593600
+      },
+      "exposures": [
+        1,
+        5,
+        20
+      ],
+      "certified_free_readings": [
+        {
+          "state_norm_error_ppb": 25958,
+          "TV_lower_ppm": 0,
+          "selected_port_difference_lower_ppm": 0
+        },
+        {
+          "state_norm_error_ppb": 129790,
+          "TV_lower_ppm": 7,
+          "selected_port_difference_lower_ppm": 7
+        },
+        {
+          "state_norm_error_ppb": 519157,
+          "TV_lower_ppm": 81989,
+          "selected_port_difference_lower_ppm": 1065,
+          "binary_test": {
+            "shots": 1488,
+            "event_size": 861,
+            "minimum_hits_for_published": 895
+          }
+        }
+      ],
+      "selected_port_original_and_twisted": [
+        [
+          2.32594e-16,
+          2.45466e-17
+        ],
+        [
+          9.56452e-06,
+          8.855e-07
+        ],
+        [
+          0.00180968,
+          0.000672626
+        ]
+      ],
+      "minus_three_all_port_TV": [
+        "<1e-12",
+        6.4478e-05,
+        0.084067
+      ]
+    },
+    "finite_count": {
+      "fresh_probes": 2654208,
+      "trials_per_setting": 8192,
+      "addressed_pulses": 56475648,
+      "whole_federation_error_ppb": 9440
+    }
+  }
+]
