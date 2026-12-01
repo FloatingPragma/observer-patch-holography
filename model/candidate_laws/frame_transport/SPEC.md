@@ -37,6 +37,8 @@ Split a single framed load onto an active port and an adjacent bypass in the sta
 
 Determine which gateway assignments have identical records. Test whether any assignment can make every lifted face phase zero. Either exhibit it or give the obstruction and construct an assignment that concentrates the unavoidable residual on one face. Compare branch choices under alternative internal routes. For finite counts use 8,192 trials per setting and seek a one-percent error bound for recovering all the −3 face residues on an entire federation. Treat an invalid joint reconstruction as failure. These tests concern the addressed single-load instrument.
 
+With the same starting port and the same half-turn change on the first gateway of the first face, release a sharp load under the summed one-load generator. Supply only the preparation, exposure and final port read. Compare the exact leading probabilities of arrival along shortest native paths. Take the nearest port with a different coefficient, breaking ties by port ID. Test the +2 blind control on the complete generator. Retain all port probabilities at exposures 1, 5 and 20, and compare the two laws by total variation and by the selected port's reports. A leading-order equality is inconclusive about higher orders. No detector or exposure is selected using measured data.
+
 ## The seam of one species
 
 A seam joins a first port `a` and a second port `b`. The load states are the pairs `(n_a, n_b)` and the memory labels are `(c, d)` with coin `c` and contrast `d`. The native event of the registered seam balances the two loads: with `s = n_a + n_b` and `p = s mod 2`, coin `c` gives the outputs `y_c = (⌊s/2⌋ + c p, ⌊s/2⌋ + (1 − c) p)`.
