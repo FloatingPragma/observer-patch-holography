@@ -104,11 +104,19 @@ def recover_source(species, cubic, coefficient_error=0):
     centered = 4 * (integrate @ cubic)
     alpha = _scale(species)
     min_sine, max_sine = np.sin(alpha * np.array(FACE_BRANCH))
-    low, high = min_sine - min(centered), max_sine - max(centered)
+    center_error = 4 * np.linalg.norm(integrate, np.inf) * coefficient_error
+    low = min_sine - min(centered) - 2 * center_error
+    high = max_sine - max(centered) + 2 * center_error
+
+    def face_values(offset):
+        return np.arcsin(np.clip(centered + offset, min_sine, max_sine)) / alpha
 
     def excess(offset):
-        return np.arcsin(np.clip(centered + offset, -1, 1)).sum() / alpha - 60
+        return face_values(offset).sum() - 60
 
+    # For a compatible truth its offset plus/minus center_error brackets
+    # the winding root even on the two closed endpoints. Clipping to the
+    # declared branch is monotone and cannot increase the per-face error.
     if low - high > 1e-12 or excess(low) > 1e-10 or excess(high) < -1e-10:
         raise ValueError('the records are incompatible with this inverse branch')
     if low >= high:
@@ -118,11 +126,11 @@ def recover_source(species, cubic, coefficient_error=0):
     elif excess(high) <= 0:
         offset = high
     else:
-        offset = brentq(excess, low, high)
-    values = np.arcsin(centered + offset) / alpha
+        offset = brentq(excess, low, high, xtol=1e-15)
+    values = face_values(offset)
     source = invert @ values
     residual = np.eye(faces.shape[0]) - faces @ invert
-    sine_error = 8 * np.linalg.norm(integrate, np.inf) * coefficient_error
+    sine_error = 2 * center_error
     face_error = sine_error / (alpha * np.cos(alpha * FACE_BRANCH[1]))
     if max(abs(values - faces @ source)) > np.linalg.norm(residual, np.inf) * face_error + 1e-10:
         raise ValueError('the faces cannot be supplied by a port source on this branch')

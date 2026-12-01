@@ -49,6 +49,13 @@ def test_closed_branch_includes_both_extrema(species):
     assert (min(faces @ source), max(faces @ source)) == read.FACE_BRANCH
     cubic = curl.T @ np.sin(2 * np.pi * abs(species.load) * (faces @ source) / 60) / 4
     np.testing.assert_allclose(read.recover_source(species, cubic), source, atol=1e-12)
+    tables = read.port_tables(law.framed_cell_cost(species, source))
+    np.testing.assert_allclose(read.source_from_tables(species, tables), source,
+                               atol=read.source_error_bound(species), rtol=0)
+    outside = source.copy()
+    outside[[0, 3]] += [0.05, -0.05]
+    with pytest.raises(ValueError, match='incompatible with this inverse branch'):
+        read.source_from_tables(species, read.port_tables(law.framed_cell_cost(species, outside)))
 
 
 @pytest.mark.parametrize('species', law.FRAMED)
