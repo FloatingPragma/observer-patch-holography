@@ -1607,6 +1607,155 @@
      }
     }
    }
+  },
+  "one_content_in_an_empty_federation": {
+   "preparation": "one content at observer 0, every other observer empty",
+   "rounds": 60,
+   "transport": "serviced: the declared service of the gateways",
+   "level_0": {
+    "one load of each species": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      60,
+      60,
+      60
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      null,
+      null,
+      null
+     ],
+     "observers_that_held_the_whole_block": [
+      19,
+      19,
+      19
+     ],
+     "observers_that_never_held_it": [
+      1,
+      1,
+      1
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 5
+    },
+    "control: two +2 loads": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      0,
+      0,
+      0
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_held_the_whole_block": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_never_held_it": [
+      19,
+      19,
+      19
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 0
+    }
+   },
+   "level_1": {
+    "one load of each species": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      60,
+      60,
+      60
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      null,
+      null,
+      null
+     ],
+     "observers_that_held_the_whole_block": [
+      38,
+      42,
+      36
+     ],
+     "observers_that_never_held_it": [
+      42,
+      38,
+      44
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 11
+    },
+    "control: two +2 loads": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      0,
+      0,
+      0
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_held_the_whole_block": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_never_held_it": [
+      79,
+      79,
+      79
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 0
+    }
+   },
+   "level_2": {
+    "one load of each species": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      60,
+      60,
+      60
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      null,
+      null,
+      null
+     ],
+     "observers_that_held_the_whole_block": [
+      41,
+      42,
+      43
+     ],
+     "observers_that_never_held_it": [
+      279,
+      278,
+      277
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 23
+    },
+    "control: two +2 loads": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      0,
+      0,
+      0
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_held_the_whole_block": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_never_held_it": [
+      319,
+      319,
+      319
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 0
+    }
+   }
   }
  }
 }
