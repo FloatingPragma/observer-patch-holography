@@ -145,6 +145,31 @@ def single_rotation():
             "independent_efficiency_threshold": 4 / (2 + best)}
 
 
+def local_analyzer():
+    """Best Cartesian simulation of one tilted click and an explicit local gate control."""
+    # A randomized read of the X or Z sign on one incident stock.
+    target = (I + (Z - X)/np.sqrt(2)) / 2
+    randomized = ((I + Z) / 2 + (I - X) / 2) / 2
+    distance = float(np.linalg.norm(target-randomized, ord=2))
+    # The target Bloch vector n is a unit witness. For every allowed Cartesian
+    # effect its projection on n is at most 1/sqrt(2), even allowing both
+    # constant outcomes. The balanced effect above attains the dual bound.
+    bases = [np.zeros((2, 2)), I] + [(I+s*a)/2 for a in (X, Y, Z) for s in (-1, 1)]
+    projection = max(float(np.trace((2*target-I) @ e).real) for e in bases)
+    check_close(distance, (1-projection)/2)
+    # Orient the measured Z and X frames and supply the principal square
+    # root of their quarter-turn as a changed instrument on the weak stock.
+    quarter = (I - 1j*Y)/np.sqrt(2)
+    half = (I + quarter)/np.sqrt(2+np.sqrt(2))
+    check_close(half.conj().T @ half, I)
+    check_close(half @ half, quarter)
+    check_close(quarter @ Z @ quarter.conj().T, X)
+    compiled = (-half @ Z @ half.conj().T, -half.conj().T @ Z @ half)
+    check_close(compiled, RIGHT)
+    _, score = tilted(strict_output([1, 0, 0, 0]), 1., compiled)
+    return {"minimum_worst_input_click_error": distance, "spin_rotation_then_Z_score": score}
+
+
 def on_pilot():
     """Attach the changed readers to the endpoints fixed by the public booking trace."""
     from ..replay.pair_enrollment import pilot_roster
@@ -172,5 +197,6 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--pilot", action="store_true", help="replay the deposited pilot and attach the analyzers")
     args = cli.parse_args()
-    result = on_pilot() if args.pilot else {"sources": search(), "one_added_direction": single_rotation()}
+    result = on_pilot() if args.pilot else {"sources": search(), "one_added_direction": single_rotation(),
+                                             "local_analyzer": local_analyzer()}
     print(json.dumps(result, indent=2, allow_nan=False))

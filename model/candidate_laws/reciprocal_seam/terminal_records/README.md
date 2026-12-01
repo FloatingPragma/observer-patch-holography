@@ -29,6 +29,14 @@ Choose Z or X at the left detector and the negative normalized sum or difference
 
 Independent symmetric detector loss at efficiency $\eta$ gives $S_{\rm all}=\eta^2 S+2(1-\eta)^2$ for these unbiased pairs when each missing outcome is scored plus. The formula includes both single misses and double misses. The two-bisector test requires $\eta>2/(1+\sqrt2)$, about 82.84%. With just one added direction it requires $\eta>4/(3+\sqrt2)$, about 90.62%. These are predictions for ideal independent erasures on pre-enrolled trials. The 38 archive coverage failures are a different selection mechanism. [Density matrices, detector bins and analyzer search](detectors.py)
 
+### Can the registered receiver build that direction?
+
+Follow one unknown weak stock through the published operations. The contrast guard cannot consume a load-one stock, a transfer permutes whole stocks, and the terminal analyzer reads one Cartesian sign on that preparation. Independent helpers and classical choices can randomize this read. Every binary click effect lies in the convex hull of $0,I,(I\pm X)/2,(I\pm Y)/2,(I\pm Z)/2$. The eight vertices respectively discard, accept, or read one sign. Averaging over a classical decision tree gives mixtures of these effects. Arbitrary external classical randomization realizes the full hull. This is a statement about one incident stock with no coherent interaction between it and a prepared helper.
+
+For the bisector $n=(Z-X)/\sqrt2$ the sharp click effect is $(I+n)/2$. Every vertex $E$ satisfies $\operatorname{tr}(nE)\leq 1/\sqrt2$. The difference of click probabilities on the two eigenstates of $n$ therefore falls short of the desired unit contrast by at least $1-1/\sqrt2$. One of these inputs has error at least $(1-1/\sqrt2)/2$. One fair bit selects the positive Z or negative X click with equal probability. Its error is at most that bound on every input, with equality on the two bisector eigenstates. The smallest possible worst-input error is **14.64 percentage points**.
+
+A concrete modification uses the same Z detector. In the common spin frame let $Q=(I-iY)/\sqrt2$ carry the Z axis to X, and supply $U=(I+Q)/\sqrt{2+\sqrt2}$ on the addressed weak stock. The local executable verifies $U^2=Q$. Applying $U$ or its inverse before the Z read produces both bisectors, with a sign relabeling. The registered flight and formation need no modification for this comparison. The additional coherent operation is an apparatus choice. An independent build must demonstrate that rotation on separately prepared probe stocks before using a tilted return to identify the source.
+
 ## Laboratory comparison
 
 Hensen and colleagues tested electron spins at stations 1.3 km apart using an event-ready herald, independent setting choices and a fixed outcome rule. Applying the authors' original timing and validity cuts to all 4,746 two-photon candidates gives 245 enrolled trials, 196 game wins and $S=2.42250$. Their input-bias allowance gives a local-null upper tail of 0.03917, allowing memory between trials. This is evidence against interpreting a local instruction source as a model of *that* experiment under its locality and setting assumptions. The Reciprocal Seam archive has neither those independent rotated choices nor a spacelike timing calibration. [Experiment](https://doi.org/10.1038/nature15759) · [Authors' data](https://doi.org/10.4121/uuid:6e19e9b2-4a2d-40b5-8dd3-a660bf3c0a31)
@@ -42,6 +50,7 @@ Run these commands from the repository root. The pilot and native contact probe 
 ```sh
 python -OB -m model.candidate_laws.reciprocal_seam.replay.pair_enrollment
 python -OB -m model.candidate_laws.reciprocal_seam.terminal_records.local_extension
+python -OB -m model.candidate_laws.reciprocal_seam.terminal_records.local_extension --native
 python -OB -m model.candidate_laws.reciprocal_seam.terminal_records.detectors --pilot
 python -OB -m model.candidate_laws.reciprocal_seam.terminal_records.detectors
 python -OB -m model.candidate_laws.reciprocal_seam.terminal_records.delft /path/to/data.zip

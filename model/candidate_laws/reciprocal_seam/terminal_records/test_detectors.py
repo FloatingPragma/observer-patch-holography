@@ -74,3 +74,16 @@ def test_delft_herald_bounds_and_original_outcome_table():
     assert result["ideal_independent_singlet_lower_tail"] == pytest.approx(.013752988)
     with pytest.raises(ValueError):
         delft.statistics(bins * 0)
+
+
+def test_cartesian_postprocessing_has_a_sharp_single_input_error():
+    result = d.local_analyzer()
+    assert result["minimum_worst_input_click_error"] == pytest.approx((1-1/np.sqrt(2))/2)
+    assert result["spin_rotation_then_Z_score"] == pytest.approx(2*np.sqrt(2))
+    # A biased threshold or random constant cannot improve the worst input.
+    rng = np.random.default_rng(815)
+    vertices = [np.zeros((2, 2)), d.I] + [(d.I+s*a)/2 for a in (d.X, d.Y, d.Z) for s in (-1, 1)]
+    target = (d.I + (d.Z-d.X)/np.sqrt(2))/2
+    for weights in rng.dirichlet(np.ones(8), 128):
+        effect = sum(w*p for w, p in zip(weights, vertices, strict=True))
+        assert np.linalg.norm(target-effect, ord=2) >= result["minimum_worst_input_click_error"]-1e-14
