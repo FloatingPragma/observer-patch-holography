@@ -43,7 +43,13 @@ causality result. Delays and changed ingresses distinguish the two laws.
 
 The public release reports tests of reachability and first-arrival distance.
 The batch comparison uses those published data as a retrospective audit.
-It measures packet resources under the specified encoding. Independent
+The [v3 consensus theorem](../../experiments/causal_order/VERSIONED_REPAIR.md)
+protects first arrivals, supplier versions, ingress and closure.
+Its proof uses access to all neighbors' previous versions at a local
+comparison. The bounded alternatives below protect the eventual home
+readings under their own rules. A logical version can be shared across
+independently dispatched comparisons. It assigns no duration in seconds.
+The capacity bound measures packet resources under the specified encoding. Independent
 source entropy, a conversion to an observer's material clock, and a physical
 propagation speed each require a separate measurement.
 
@@ -214,18 +220,17 @@ constrained routing, FIFO transport, quiet comparisons and the receipt check.
 Install `model/requirements.txt` and run from the repository root.
 
 ```sh
-python -OB -m model.candidate_laws.reciprocal_seam.versioned.replay --check
-python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/versioned
+python -OB -m model.candidate_laws.reciprocal_seam.v3.transport.replay --check
+python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/v3/transport
 ```
 
-For the [complete receipt](capacity.json), download the twelve pinned
-objects to a cache outside the checkout and replay them. The small-sphere
-publisher identifies the v3 journal producer by SHA-256
+For the [complete receipt](capacity.json), the full offline replay reads
+the twelve pinned objects from the [native run directory](../runs/README.md).
+The small-sphere [journal producer](../runs/scheduled.cpp) has SHA-256
 `86e4d91159eb0f332b6c3e400acb85fbc04234b05128fa7ff766193c8aeb0835`.
 The receipt checks every archived first arrival against an independent
 implementation of the previous-version rule. [Publisher's producer and archive manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/manifest.json)
 
 ```sh
-python -B -m model.candidate_laws.reciprocal_seam.versioned.archives --cache /tmp/oph-v3 --download
-python -OB -m model.candidate_laws.reciprocal_seam.versioned.replay --cache /tmp/oph-v3 --check
+python -OB -m model.candidate_laws.reciprocal_seam.v3.transport.replay --full --check
 ```

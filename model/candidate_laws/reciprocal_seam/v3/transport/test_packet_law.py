@@ -3,7 +3,7 @@
 import numpy as np
 import pytest
 
-from model.candidate_laws.reciprocal_seam.versioned.packet_law import packet_comparison, packet_journal
+from .packet_law import packet_comparison, packet_journal
 
 
 def test_fifo_delay_and_quiet_comparison_before_a_later_arrival():

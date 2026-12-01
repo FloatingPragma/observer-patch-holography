@@ -5,12 +5,12 @@ from itertools import combinations_with_replacement, product
 import numpy as np
 import pytest
 
-from model.candidate_laws.reciprocal_seam.versioned.capacity import (
+from .capacity import (
     minimum_capacity,
     selected_capacity,
     sphere_capacity,
 )
-from model.candidate_laws.reciprocal_seam.versioned.schedule import execute_schedule
+from .schedule import execute_schedule
 
 
 def assignment_oracle(masks):

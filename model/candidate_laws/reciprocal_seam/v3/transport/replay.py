@@ -13,11 +13,11 @@ from .seal_comparison import compare_seals
 
 HERE = Path(__file__).resolve().parent
 RECEIPT = HERE / "capacity.json"
+RUNS = HERE.parent / "runs"
 
 
-def sphere_result(level, cache=None):
-    arrays = (archives.decode_sphere(HERE / Path(archives.SPHERE_FILES[1]).name, 1)
-              if cache is None and level == 1 else archives.load_sphere(cache, level))
+def sphere_result(level):
+    arrays = archives.load_sphere(RUNS, level)
     result = sphere_capacity(*arrays)
     if level <= 2:
         for field in ("recorded_ingress", "any_predecessor"):
@@ -36,13 +36,13 @@ def sphere_result(level, cache=None):
     return result
 
 
-def records(cache=None):
-    keys = (1,) if cache is None else archives.SPHERE_FILES
-    result = {f"level{k}": sphere_result(k, cache) for k in keys}
-    if cache is not None:
+def records(full=False):
+    levels = archives.SPHERE_FILES if full else (1,)
+    result = {f"level{k}": sphere_result(k) for k in levels}
+    if full:
         for key in archives.SELECTED_STEMS:
-            offsets, versions, slots, loads = archives.load_selected(cache, key)
-            info = archives.selected_metadata(cache, key)
+            offsets, versions, slots, loads = archives.load_selected(RUNS, key)
+            info = archives.selected_metadata(RUNS, key)
             section = selected_capacity(key, offsets, versions, slots)
             section.update(receiver=info["observer_native_address"], seed=info["base_seed"],
                            seal=info.get("seal_version"), first_halo=info["first_halo_version"])
@@ -61,12 +61,12 @@ def check(result, expected, *, complete):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cache", type=Path, help="replay all levels from the verified release cache")
+    parser.add_argument("--full", action="store_true", help="replay all eight journals from the deposited native runs")
     parser.add_argument("--check", action="store_true", help="compare regenerated results with the receipt")
     args = parser.parse_args()
-    result = records(args.cache)
+    result = records(args.full)
     if args.check:
-        check(result, json.loads(RECEIPT.read_text(encoding="utf-8")), complete=args.cache is not None)
+        check(result, json.loads(RECEIPT.read_text(encoding="utf-8")), complete=args.full)
         print("Verified " + ", ".join(result))
     else:
         print("{\n" + ",\n".join(f"  {json.dumps(key)}: {json.dumps(section)}"

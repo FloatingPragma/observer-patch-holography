@@ -1,18 +1,19 @@
 """Tampered inputs and inconsistent copies must not enter the capacity census."""
 
+import io
 from pathlib import Path
 
 import numpy as np
 import pytest
 
-from .archives import PINS, SPHERE_FILES, _decode_selected, _material, decode_sphere
+from .archives import PINS, SPHERE_FILES, _decode_selected, _material, load_sphere
 
 
-def test_standalone_file_is_bound_to_the_level_pin(monkeypatch):
+def test_sphere_is_bound_to_the_level_pin(monkeypatch):
     size, _ = PINS[SPHERE_FILES[1]]
     monkeypatch.setattr(Path, "read_bytes", lambda self: bytes(size))
     with pytest.raises(ValueError, match="SHA-256"):
-        decode_sphere(Path("sphere.npz"), 1)
+        load_sphere(Path("runs"), 1)
 
 
 def tetrahedron():
@@ -34,15 +35,27 @@ def test_reciprocal_pair_and_distinct_depths():
     np.testing.assert_array_equal(peers, neighbors)
     np.testing.assert_array_equal(loads, [1] * 4)
     rows[0, 4] ^= 4
-    with pytest.raises(ValueError, match="paired"):
+    with pytest.raises(ValueError, match="sharp readings"):
         _material(neighbors, reverse, rows)
     rows[0, 4] ^= 4
     rows[0, 7] ^= 1
-    with pytest.raises(ValueError, match="enrollment"):
+    with pytest.raises(ValueError, match="Enrollment"):
         _material(neighbors, reverse, rows)
     rows[0, 7] ^= 1
     reverse[0, 0] = 2
     with pytest.raises(ValueError, match="reciprocal"):
+        _material(neighbors, reverse, rows)
+
+
+def test_closed_gateway_report_must_agree_at_both_ends():
+    neighbors, reverse, rows = tetrahedron()
+    rows[:2, 4] = 3 * 16 + 5
+    rows[0, 7] = 6
+    rows[:2, 8:10] = 0
+    peers, _ = _material(neighbors, reverse, rows)
+    assert peers[0, 0] == peers[1, 0] == -1
+    rows[1, 4] ^= 4
+    with pytest.raises(ValueError, match="closed-gateway"):
         _material(neighbors, reverse, rows)
 
 
@@ -68,9 +81,16 @@ def selected_inputs():
     return archive, info
 
 
+def packed(archive):
+    buffer = io.BytesIO()
+    np.savez(buffer, **archive)
+    buffer.seek(0)
+    return buffer
+
+
 def test_decode_selected_prefix():
     archive, info = selected_inputs()
-    offsets, versions, slots, loads = _decode_selected(archive, info)
+    offsets, versions, slots, loads = _decode_selected(packed(archive), info)
     assert offsets.tolist() == [10, 15, 17, 20]
     assert versions.tolist() == [1, 2, 0, 1]
     assert slots.tolist() == [0, 0, 3, 1]
@@ -88,11 +108,11 @@ def test_selected_prefix_rejects_wrong_metadata(field, value, error):
     archive, info = selected_inputs()
     info[field] = value
     with pytest.raises(ValueError, match=error):
-        _decode_selected(archive, info)
+        _decode_selected(packed(archive), info)
 
 
 def test_selected_journal_rejects_repeated_origin():
     archive, info = selected_inputs()
     archive["offset_delta"][1] = 0
     with pytest.raises(ValueError, match="unique"):
-        _decode_selected(archive, info)
+        _decode_selected(packed(archive), info)

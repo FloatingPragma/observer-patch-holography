@@ -2,7 +2,7 @@
 
 import pytest
 
-from model.candidate_laws.reciprocal_seam.versioned.local_seal import (
+from .local_seal import (
     LocalSealReader,
     local_seal_run,
 )

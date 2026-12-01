@@ -1,28 +1,26 @@
 """Read the pinned Reciprocal Seam v3 records used in the capacity comparison."""
 
-import argparse
 import hashlib
 import io
 import json
-import os
-import tempfile
-import urllib.request
 from pathlib import Path
 
 import numpy as np
 
+from .. import RELEASE
+from ..cloud.expanded_slice import columns
+from ..engine import native_inputs
+from ..runs.replay import DEFAULT_SEED
 
-RELEASE = "20261201-versioned-v3"
-BASE_URL = f"https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/{RELEASE}/observations/"
-SPHERE_SEED = 2026120113
+
 SPHERE_FILES = {
-    level: f"supplementary/small-spheres/level{level}-seed{SPHERE_SEED}.npz"
+    level: f"level{level}-seed{DEFAULT_SEED}.npz"
     for level in (1, 2, 3, 4)
 }
 SELECTED_STEMS = {
-    "level8": "supplementary/level8/level8-observer0",
-    "level10": "level10/level10-observer0",
-    "level202-r2582": "supplementary/level202-r2582/level202-central",
+    "level8": "level8-observer0",
+    "level10": "level10-observer0",
+    "level202-r2582": "level202-central",
     "level202-r3000": "level202-r3000/level202-central",
 }
 
@@ -43,15 +41,12 @@ PINS = {
 }
 
 
-def _verified(content, relative):
+def _read(runs_dir, relative):
+    content = (Path(runs_dir) / relative).read_bytes()
     size, digest = PINS[relative]
     if len(content) != size or hashlib.sha256(content).hexdigest() != digest:
         raise ValueError(f"release size or SHA-256 mismatch for {relative}")
     return content
-
-
-def _read(cache, relative):
-    return _verified((Path(cache) / relative).read_bytes(), relative)
 
 
 def _array(archive, name, shape, dtype):
@@ -62,55 +57,31 @@ def _array(archive, name, shape, dtype):
 
 
 def _material(neighbors, reverse, rows):
-    """Reconcile the two endpoint records and recover the sharp origin readings."""
-    owners = np.arange(len(rows))
-    owner_column = owners[:, None]
-    slots = np.arange(3)
-    if (neighbors >= len(rows)).any() or (reverse >= 3).any():
-        raise ValueError("invalid native neighbor or reverse slot")
-    if ((np.diff(np.sort(neighbors, axis=1), axis=1) == 0).any()
-            or (neighbors == owner_column).any()
-            or not (neighbors[neighbors, reverse] == owner_column).all()
-            or not (reverse[neighbors, reverse] == slots).all()):
-        raise ValueError("invalid reciprocal native adjacency")
-
-    offered = (rows[:, 7, None] >> slots) & 1
-    mutual = (offered & offered[neighbors, reverse]).astype(bool)
+    """Include the closed slots of a complete sphere in its endpoint check."""
+    ports, loads = native_inputs(neighbors, reverse, rows)
+    # The native reader checks shared sharp readings on enrolled gateways.
+    # Closed marks in the disclosure comparison also consume the abstentions.
     gate = rows[:, 4:7]
-    status = gate >> 4
+    closed = (gate >> 4) == 3
     own = gate & 3
-    other = (gate >> 2) & 3
+    other_copy = (gate[neighbors, reverse] >> 2) & 3
     depth = rows[:, 8:14].copy().view("<u2")
-    ordered_depth = np.sort(depth, axis=1)
-    if ((~np.isin(status, [0, 1, 3])).any() or (mutual != (status != 3)).any()
-            or (status != status[neighbors, reverse]).any()
-            or (own > 2).any() or (own != other[neighbors, reverse]).any()
-            or (depth != depth[neighbors, reverse]).any()
-            or ((ordered_depth[:, 1:] > 0) & (np.diff(ordered_depth, axis=1) == 0)).any()
-            or (mutual != (depth != 0)).any() or (depth == 65535).any()):
-        raise ValueError("gateway receipts disagree with their paired enrollment or readings")
-
-    # An isolated owner retains its own preparation. An active owner takes the
-    # local sharp reading at its first enrolled gateway, ordered by Book depth.
-    earliest = np.where(mutual, depth, 65535).argmin(axis=1)
-    loads = np.where(mutual.any(axis=1), own[owners, earliest], rows[:, 0])
-    if (loads > 2).any() or (loads != rows[:, 0]).any():
-        raise ValueError("first local material reading and preparation disagree")
-    return np.where(mutual, neighbors.astype(np.int32), -1), loads
+    if (depth == 65535).any() or (own[closed] > 2).any() or (own[closed] != other_copy[closed]).any():
+        raise ValueError("exterior depth or inconsistent closed-gateway receipt on a complete sphere")
+    peers = np.full((len(ports), 3), -1, dtype=np.int32)
+    for owner, enrolled in enumerate(ports):
+        for slot, peer in enrolled:
+            peers[owner, slot] = peer
+    return peers, np.asarray(loads, dtype=np.uint8)
 
 
-def load_sphere(cache: Path, level: int):
+def load_sphere(runs_dir: Path, level: int):
     """Return enrolled peers (-1 for absent), home loads and [receiver,origin] receipts."""
-    return decode_sphere(Path(cache) / SPHERE_FILES[level], level)
-
-
-def decode_sphere(path: Path, level: int):
-    """Verify a standalone complete-sphere NPZ against its level-specific release pin."""
     size = 20 * 4**level
-    content = _verified(Path(path).read_bytes(), SPHERE_FILES[level])
+    content = _read(runs_dir, SPHERE_FILES[level])
     with np.load(io.BytesIO(content), allow_pickle=False) as archive:
         if (_array(archive, "level", (), "<i2") != level
-                or _array(archive, "seed", (), "<u8") != SPHERE_SEED):
+                or _array(archive, "seed", (), "<u8") != DEFAULT_SEED):
             raise ValueError("unexpected sphere preparation")
         peers, loads = _material(
             _array(archive, "neighbors", (size, 3), "<u4"),
@@ -123,24 +94,25 @@ def decode_sphere(path: Path, level: int):
     return peers, loads, receipts
 
 
-def selected_metadata(cache: Path, key: str):
-    return json.loads(_read(cache, SELECTED_STEMS[key] + ".json"))
+def selected_metadata(runs_dir: Path, key: str):
+    return json.loads(_read(runs_dir, SELECTED_STEMS[key] + ".json"))
 
 
-def _decode_selected(archive, info):
+def _decode_selected(archive_stream, info):
+    offsets, versions, kinds = columns(archive_stream)
     shape = (info["origin_count"],)
+    if (offsets.shape != shape or versions.shape != shape or kinds.shape != shape or kinds.dtype != np.uint8):
+        raise ValueError("selected journal columns disagree with the recorded domain")
     # Sorted origin offsets can exceed 32 bits. The level-202 native base
     # itself is wider than uint64 and must be added as a Python integer.
-    offsets = _array(archive, "offset_delta", shape, "<u8").cumsum(dtype=np.uint64)
     if (offsets[1:] <= offsets[:-1]).any():
         raise ValueError("origins must be unique and in increasing address order")
-    versions = _array(archive, "version_delta", shape, "<i4").cumsum(dtype=np.int64)
     last = info["last_exact_version"]
-    if versions.min() < 0 or versions.max() != last or last > np.iinfo(np.int32).max:
+    if versions.min() < 0 or versions.max() != last:
         raise ValueError("arrival version outside the recorded domain")
     if (np.bincount(versions) == 0).any():
         raise ValueError("empty update before the last recorded arrival")
-    slots, loads = np.divmod(_array(archive, "port_and_load", shape, "u1"), 4)
+    slots, loads = np.divmod(kinds, 4)
     home = int(info["observer_native_address"]) - int(info["key_offset_base"])
     if ((slots > 3).any() or (loads > 2).any()
             or not np.array_equal(offsets[versions == 0], [home])
@@ -158,51 +130,14 @@ def _decode_selected(archive, info):
             raise ValueError("invalid selected sphere seal")
     elif info["first_halo_version"] != last + 1 or info.get("seal_version") is not None:
         raise ValueError("invalid selected prefix boundary")
-    return offsets, versions.astype(np.int32), slots, loads
+    return offsets, versions, slots, loads
 
 
-def load_selected(cache: Path, key: str):
+def load_selected(runs_dir: Path, key: str):
     """Return sorted native origin offsets, arrival versions, ingress slots and sharp loads."""
     relative = SELECTED_STEMS[key] + "-journal.npz"
-    info = selected_metadata(cache, key)
+    info = selected_metadata(runs_dir, key)
     if (info["release"] != RELEASE or info["journal"] != Path(relative).name
             or (info["journal_file_bytes"], info["journal_file_sha256"]) != PINS[relative]):
         raise ValueError("selected metadata identifies a different archive")
-    with np.load(io.BytesIO(_read(cache, relative)), allow_pickle=False) as archive:
-        return _decode_selected(archive, info)
-
-
-def download(cache: Path):
-    """Populate missing inputs and verify every cached object against its release pin."""
-    for relative, (size, _) in PINS.items():
-        path = cache / relative
-        if path.exists():
-            _read(cache, relative)
-            continue
-        with urllib.request.urlopen(BASE_URL + relative, timeout=60) as response:
-            content = _verified(response.read(size + 1), relative)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        temporary = tempfile.NamedTemporaryFile(dir=path.parent, delete=False)
-        try:
-            with temporary:
-                temporary.write(content)
-            os.replace(temporary.name, path)
-        finally:
-            Path(temporary.name).unlink(missing_ok=True)
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cache", type=Path, required=True)
-    parser.add_argument("--download", action="store_true", help="retrieve missing inputs over HTTPS")
-    args = parser.parse_args()
-    if args.download:
-        download(args.cache)
-    else:
-        for relative in PINS:
-            _read(args.cache, relative)
-    print(f"Verified {len(PINS)} inputs from {RELEASE}.")
-
-
-if __name__ == "__main__":
-    main()
+    return _decode_selected(io.BytesIO(_read(runs_dir, relative)), info)
