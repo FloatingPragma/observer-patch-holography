@@ -1,6 +1,6 @@
 # Frame transport
 
-Frame transport is an experimental candidate. It applies Interval Echo's seam law to three species of load on the same ports: the registered load of Interval Echo and two framed loads of port loads +2 and −3, which take a transport phase on the seams of every cell. The registered loads of the cell give that phase: one unit at a port turns a unit port load by one twelfth of a turn around the port. Interval Echo's repair rows hold on the registered load, the five code levels sit on the two framed loads, and no single excitation carries both. Every number on this page is in the receipt. [Specification](SPEC.md) · [Receipt](results.json) · [Scorecard](SCORECARD.md)
+Frame transport is an experimental candidate. It applies Interval Echo's seam law to three species of load on the same ports: the registered load of Interval Echo and two framed loads of port loads +2 and −3, which take a transport phase on the seams of every cell. The registered loads of the cell give that phase: one unit at a port turns a unit port load by one twelfth of a turn around the port. Interval Echo's repair rows hold on the registered load, the five code levels sit on the two framed loads, and no single excitation carries both. [Specification](SPEC.md) · [Law receipt](results.json) · [Gateway comparison](gateway_channel.json) · [Scorecard](SCORECARD.md)
 
 ## What holds
 
@@ -58,6 +58,10 @@ The one-excitation sector has 36 registers, twelve ports for each species, and e
 
 The link phase on a seam between two cells is a free setting, set to zero. The readings on the 20-cell federation were computed at that value only, and no witness isolates the phase around a loop of cells.
 
+## What survives a gateway reading
+
+On a gateway that splits two −3 loads, two observers obtain zero equal-port readings in their common chart. Every separable input gives at least 1/18 with those readers. When the observers read the two resulting port states again, the coincidence probability is 2/27. On a transported content with one load of each kind, recording both ports limits the best possible reference fidelity to 1/6. Keeping the counts intact and carrying an unknown quantum state are distinguishable with the endpoint port reader. A comparison law computes the maximum fidelity at each reduced strength of the port reading. [Derivations and assumptions](SPEC.md#what-the-two-port-records-determine) · [Gateway results](gateway_channel.json)
+
 ## Replay
 
 ```sh
@@ -65,6 +69,7 @@ python -m model run --law frame_transport
 python -m model evaluate --law frame_transport
 python -m pytest -q model/candidate_laws/frame_transport
 python -m model.candidate_laws.frame_transport.particle_search.study --check
+python -B -O -W error -m model.candidate_laws.frame_transport.gateway_channel
 ```
 
 The first command recomputes the receipt and compares it with the stored file. [OpenWave status](openwave/README.md)
