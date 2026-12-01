@@ -36,7 +36,7 @@ from itertools import combinations
 
 import numpy as np
 
-from model.executable_model import federation, rotations
+from model.executable_model import CELL_SEAMS, federation, rotations
 
 from . import law, turns
 
@@ -301,6 +301,32 @@ def run_contents(sphere, seed, fill=0.5):
     return records, history, norms
 
 
+def band_weights(history, lag=1):
+    """Covariance of an observer's port records ``lag`` events apart, per direction of each band of port deviations."""
+    adjacency = np.zeros((PORTS, PORTS))
+    for a, b in CELL_SEAMS:
+        adjacency[a, b] = adjacency[b, a] = 1
+    values, vectors = np.linalg.eigh(adjacency)
+    bands = {name: vectors[:, np.abs(values - value) < 1e-9] for name, value in (("3", 5 ** 0.5), ("5", -1.0), ("3'", -(5 ** 0.5)))}
+    out = {}
+    for k, species in enumerate(law.FRAMED):
+        first, second = [], []
+        for events in history:
+            marks = np.zeros((len(events), PORTS))
+            for i, event in enumerate(events):
+                marks[i, list(event[2 + k])] = 1
+            keep = (marks[:-lag].sum(axis=1) > 0) & (marks[lag:].sum(axis=1) > 0)
+            first.append(marks[:-lag][keep])
+            second.append(marks[lag:][keep])
+        first, second = np.vstack(first), np.vstack(second)
+        first = first - first.mean(axis=1, keepdims=True)
+        second = second - second.mean(axis=1, keepdims=True)
+        covariance = first.T @ second / len(first)
+        out[species.name] = {'pairs_of_records': int(len(first)),
+                             **{name: r6(np.trace(v.T @ covariance @ v) / v.shape[1]) for name, v in bands.items()}}
+    return out
+
+
 # ------------------------------------------------------------------------------------------------ witnesses
 def run():
     out = {'service': 'write on a contrast of two or more, reading, fair bit for the exchange of whole contents',
@@ -338,5 +364,10 @@ def run():
                 'reading_probabilities_sum_to_one_within': 1e-12 if max(abs(x - 1) for x in norms) < 1e-12 else r6(
                     max(abs(x - 1) for x in norms)),
                 'a_second_run_gives_every_observer_the_same_records': again == history}
+        if level == 2:
+            _, history, _ = run_contents(sphere, SEEDS[0])
+            entry['port_records_one_event_apart'] = {
+                'seed': SEEDS[0], 'events_of_one_observer': len(history[0]),
+                'covariance_per_direction_of_each_band_of_port_deviations': band_weights(history)}
         out[f'level_{level}'] = entry
     return out
