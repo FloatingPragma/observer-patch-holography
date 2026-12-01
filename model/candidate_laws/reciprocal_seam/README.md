@@ -9,3 +9,5 @@ The full sphere resolves twelve independent current directions in 34,524,431 sig
 The longest chain of primary comparisons consuming earlier material has at most two writer-to-reader links at every sphere level. The Level 202 slice attains this bound. An additional receipt-authorized transport experiment on the same geometry produced 3,072 successive transfers across 1,537 observers. [Causal depth across levels and the continuation experiment](experiments/causal_order/DEPTH_BY_LEVEL.md)
 
 The default executable runs v3. Select `--version v2` for the coupled three-cut preparation or `--version v1` for the earlier fourteen-cut experiment. Interval Echo retains the OpenWave pin. [OpenWave workspace](openwave/README.md)
+
+The v1 experiment booked three transfers and matched Cartesian readings at cut 14. Its terminal signs admit a classical source carrying complementary local instructions. An independently implemented tilted analyzer would distinguish this source class from the ideal transported singlet. [V1 formation records and detector comparison](terminal_records/README.md)
