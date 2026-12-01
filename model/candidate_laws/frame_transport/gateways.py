@@ -164,13 +164,9 @@ def order_of(rotation):
     return int(order)
 
 
-def loops_of_observers(sphere):
-    """The loops of five or six observers around the corners of the federation, with the rotation around each.
-
-    A loop is the shortest closed path through two gateways of one observer. A content carried once around it
-    arrives with every port p of its loads at port r(p), for the rotation r of the loop.
-    """
-    _, product, inverse, identity = group()
+def observer_loop_charts(sphere):
+    """Successive gateway charts on each five- or six-observer loop around a corner."""
+    _, _, inverse, _ = group()
     step, across = {}, [[] for _ in range(sphere.cells)]
     for g in range(sphere.gates):
         u, v = int(sphere.gu[g]), int(sphere.gv[g])
@@ -194,12 +190,18 @@ def loops_of_observers(sphere):
             found.setdefault(frozenset([c, *path]), [c, *reversed(path)])
     if len(found) != sphere.gates - sphere.cells + 2:
         raise ArithmeticError('the loops of observers are not the faces of a sphere')
+    return [tuple(step[x, y] for x, y in zip(loop, loop[1:] + loop[:1])) for loop in found.values()]
+
+
+def loops_of_observers(sphere):
+    """Lengths and orders of the chart rotations. Each gateway also samples a fresh port."""
+    _, product, _, identity = group()
     out = []
-    for loop in found.values():
+    for charts in observer_loop_charts(sphere):
         around = identity
-        for x, y in zip(loop, loop[1:] + loop[:1]):
-            around = int(product[step[x, y], around])
-        out.append((len(loop), order_of(around)))
+        for chart in charts:
+            around = int(product[chart, around])
+        out.append((len(charts), order_of(around)))
     return out
 
 

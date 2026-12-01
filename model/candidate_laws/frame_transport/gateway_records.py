@@ -115,6 +115,33 @@ def _tv_rows(first, second):
     return np.abs(first - second).sum(axis=1) / 2
 
 
+def _loop_readings(kernels):
+    """Conditional on crossing each named seam once, with one read per crossing."""
+    maps, compose, _, identity = gateways.group()
+    sizes, returns = {}, {}
+    for level in gateways.LEVELS:
+        sphere = gateways.Sphere(level)
+        paths = gateways.observer_loop_charts(sphere)
+        sizes[str(sphere.cells)] = len(paths)
+        for charts in paths:
+            n = len(charts)
+            around = identity
+            for chart in charts:
+                around = compose[chart, around]
+            for name, kernel in kernels.items():
+                arrived = np.eye(law.PORTS)
+                for chart in charts:
+                    # The service reads in the sender's chart, then exchanges.
+                    arrived = (arrived @ kernel)[:, np.argsort(maps[chart])]
+                aligned = arrived[:, maps[around]]
+                _require_same(aligned, np.linalg.matrix_power(kernel, n))
+                # Diagonals of the exact band projectors equal rank / 12.
+                terms = 3 * 0.5**n + 5 * 0.1**n if name == 'a' else 3 * (1 / 3)**n
+                _require_same(np.diag(aligned), (1 + terms) / law.PORTS)
+                returns.setdefault(str(n), {})[name] = gateways.r6(aligned[0, 0])
+    return {'loops_by_carrier_cells': sizes, 'chart_image_probability_by_crossings': returns}
+
+
 def run():
     """Complete endpoint comparisons. Symmetry permits one value for all preparations."""
     distance = frames.distances()
@@ -141,4 +168,5 @@ def run():
             by_count[str(reads)] = gateways.r6(tv[0])
         out[name] = {'start_labels': len(kernel), 'endpoint_labels': len(kernel),
                      'total_variation_from_deferred_read_by_service_reads': by_count}
+    out['conditional_loop_readings'] = _loop_readings(single)
     return out
