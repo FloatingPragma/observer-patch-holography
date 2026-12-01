@@ -44,7 +44,7 @@ Frame transport is an experimental candidate. It applies Interval Echo's seam la
 - The register of a gateway records the classes that crossed it and acts on no content. A content carried around a loop takes the rotation of the loop and no phase from a register. The rotations around the loops are fixed by the incidence of the gateway ports. No write ends in two contents of class zero, two contents never fuse, and the sum of all classes is that of the start, which is not zero for a random filling.
 - Interval Echo's rest-energy and inertia counterexample applies on the registered load.
 
-The scorecard grades the axiom and finite-theorem rows, lists that counterexample under the joint requirements, and grades the observer rows on persistence, propagation, the three local directions and their arrival at neighbouring observers. The other rows carry no assessment for this candidate. On the registered load Interval Echo's assessments of those rows, with their counterexamples, apply through the identity above.
+The scorecard grades the axiom and finite-theorem rows, lists that counterexample under the joint requirements, and grades the observer rows on persistence, propagation, the three local directions, their arrival at neighbouring observers and, in part, the three directions of a field measured by observers. The other rows carry no assessment for this candidate. On the registered load Interval Echo's assessments of those rows, with their counterexamples, apply through the identity above.
 
 ## The common checks
 
