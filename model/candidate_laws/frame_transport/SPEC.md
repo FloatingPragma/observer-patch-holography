@@ -63,6 +63,22 @@ The turn of port `p` is an optional service of one cell on its framed loads. Its
 
 with `B_a` and `B_b` the least-cost levels of the two framed loads. The service applies `exp(i x turn_p)` exactly for a real angle `x`. A central word applies the twelve turns in address order in symmetric steps, 512 or 2048 of them. The registered load has port load 0 and does not answer a turn. Through the link phase it applies turns: one unit of the registered load, taken from its port to another port, held and taken back, acts on the five code levels in eleven of the twelve directions. [Frame witnesses](frames.py)
 
+## The service of a gateway
+
+One cell is one observer. On a cell with one unit of the registered load at every port, the content of an observer is a filling of the five code levels: up to three loads of species a and up to two of species b. A gateway is the seam between a port of one cell and a port of another. Its service is declared for the framed contents of its two observers. [Service and witnesses](gateways.py)
+
+1. Write. For each framed species whose two counts differ by two or more, one load leaves the fuller observer for the other, carried through the chart of the gateway.
+2. Reading. Both observers read at which ports their framed loads are found. A load continues in the state of the code level that belongs to that port, `sqrt(12/d) B* |p⟩` for a level with basis `B` of `d` states.
+3. Exchange. One fair bit of the gateway and its own event number decides whether the two observers exchange their whole contents, each port carried by the chart.
+
+The shared record of a service is the two signed contrasts and the bit. Each observer holds the ports of its loads. Repair is complete when the counts of each species differ by at most one over the carrier.
+
+Every gateway has a colour, and the three gateways of an observer have three different colours. An observer serves its gateways in the order of their colours, and a gateway acts when it is next for both of its observers. Every draw belongs to a gateway and its event number.
+
+The chart of an observer from one of its gateway ports is the rotation that takes that port to label 0 and its three gateway ports to the least position. The chart of a gateway is the map from the chart of one end to the chart of the other. It carries the gateway port of one end to that of the other.
+
+Through the one seam of a gateway the exchange of whole contents is a word of twelve visits. That word is not compiled, and the service is no event of the seam law above.
+
 ## Records
 
 Observers read the load of each species at a port and the written label of each seam memory. A written label reads the contrast of the two loads the seam held. On the registered load the readers, clocks and services are Interval Echo's. No reading compares a load a with a load b: the two counts are conserved separately, and a relative phase between them enters no record without a reference that carries both.

@@ -13,7 +13,7 @@ from model.candidate_laws.interval_echo import candidate as echo
 from model.evaluation import evaluate, repair_band
 from model.executable_model import cell, federation, laws, rotations
 
-from . import candidate, frames, law, turns, witness
+from . import candidate, frames, gateways, law, turns, witness
 
 RECEIPT = json.loads(Path(__file__).with_name('results.json').read_text())
 
@@ -215,3 +215,22 @@ def test_moves_of_one_unit_of_the_registered_load_are_a_weak_port_service_and_tu
     assert repair['runs_that_end_with_one_unit_per_port'] == repair['runs'] == 200
     assert repair['port_turns_on_the_settled_cell_rank_and_closure'] == [12, 12]
     assert all(rank < 12 for rank, _ in repair['port_turns_before_the_last_write_rank_and_closure'])
+
+
+def test_the_gateway_service_keeps_totals_and_gives_the_same_records_in_every_order():
+    report = RECEIPT['gateways']
+    for level in gateways.LEVELS:
+        entry = report[f'level_{level}']
+        assert entry['rotations_realized_by_closed_paths_of_gateway_crossings'] == 60
+        assert entry['charts_carry_the_gateway_port_to_its_partner']
+        for run in entry['counts'].values():
+            assert run['totals_kept'] and run['equal_to_the_sum_over_the_writes']
+            assert run['three_random_orders_of_service_give_the_same_records']
+    sphere = gateways.Sphere(0)
+    assert (sphere.cells, sphere.gates) == (20, 30)
+    first, last, records = gateways.run_counts(sphere, 11)
+    assert gateways.complete(*last) and sum(first[0]) == sum(last[0]) and sum(first[1]) == sum(last[1])
+    shared, history, norms = gateways.run_contents(sphere, 11)
+    assert shared == records and max(abs(x - 1) for x in norms) < 1e-12
+    assert all(len(events) == 3 * len(records) for events in history)
+    assert report['level_0']['port_readings']['shared_records_equal_to_the_count_law']

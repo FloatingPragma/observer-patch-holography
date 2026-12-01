@@ -1089,26 +1089,26 @@
      "spacing_above_the_least_cost_level": 2.0,
      "seam_distance_1": {
       "split": 0.159618,
-      "largest_probability_outside_the_least_cost_level": 0.004212
+      "largest_probability_outside_the_least_cost_level": 0.004766
      },
      "seam_distance_2": {
       "split": 0.234574,
-      "largest_probability_outside_the_least_cost_level": 0.011467
+      "largest_probability_outside_the_least_cost_level": 0.011855
      },
      "seam_distance_3": {
       "split": 0.258538,
-      "largest_probability_outside_the_least_cost_level": 0.012842
+      "largest_probability_outside_the_least_cost_level": 0.014875
      }
     },
     "b": {
      "spacing_above_the_least_cost_level": 0.726543,
      "seam_distance_1": {
       "split": 0.038868,
-      "largest_probability_outside_the_least_cost_level": 0.01286
+      "largest_probability_outside_the_least_cost_level": 0.014269
      },
      "seam_distance_2": {
       "split": 0.046803,
-      "largest_probability_outside_the_least_cost_level": 0.01545
+      "largest_probability_outside_the_least_cost_level": 0.015692
      },
      "seam_distance_3": {
       "split": 0.042456,
@@ -1339,6 +1339,256 @@
     12,
     12
    ]
+  }
+ },
+ "gateways": {
+  "service": "write on a contrast of two or more, reading, fair bit for the exchange of whole contents",
+  "start": "every one of the five levels of every observer filled with probability 1/2",
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "level_0": {
+   "observers": 20,
+   "gateways": 30,
+   "colours_of_gateways": 4,
+   "charts_carry_the_gateway_port_to_its_partner": true,
+   "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "counts": {
+    "11": {
+     "rounds_until_repair_is_complete": 4,
+     "writes": [
+      2,
+      5
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 14,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      12,
+      8,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      1,
+      19,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "12": {
+     "rounds_until_repair_is_complete": 3,
+     "writes": [
+      3,
+      4
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 16,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      14,
+      6,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      20,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "13": {
+     "rounds_until_repair_is_complete": 2,
+     "writes": [
+      3,
+      3
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 12,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      7,
+      13,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      15,
+      5
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    }
+   },
+   "port_readings": {
+    "seed": 11,
+    "shared_records_equal_to_the_count_law": true,
+    "events_of_one_observer": 12,
+    "readings": 466,
+    "reading_probabilities_sum_to_one_within": 1e-12,
+    "a_second_run_gives_every_observer_the_same_records": true
+   }
+  },
+  "level_1": {
+   "observers": 80,
+   "gateways": 120,
+   "colours_of_gateways": 4,
+   "charts_carry_the_gateway_port_to_its_partner": true,
+   "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "counts": {
+    "11": {
+     "rounds_until_repair_is_complete": 8,
+     "writes": [
+      19,
+      17
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 74,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      39,
+      41,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      12,
+      68,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "12": {
+     "rounds_until_repair_is_complete": 40,
+     "writes": [
+      19,
+      18
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 74,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      41,
+      39,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      79,
+      1
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "13": {
+     "rounds_until_repair_is_complete": 20,
+     "writes": [
+      18,
+      18
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 72,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      56,
+      24,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      79,
+      1
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    }
+   },
+   "port_readings": {
+    "seed": 11,
+    "shared_records_equal_to_the_count_law": true,
+    "events_of_one_observer": 24,
+    "readings": 3768,
+    "reading_probabilities_sum_to_one_within": 1e-12,
+    "a_second_run_gives_every_observer_the_same_records": true
+   }
+  },
+  "level_2": {
+   "observers": 320,
+   "gateways": 480,
+   "colours_of_gateways": 5,
+   "charts_carry_the_gateway_port_to_its_partner": true,
+   "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "counts": {
+    "11": {
+     "rounds_until_repair_is_complete": 53,
+     "writes": [
+      76,
+      78
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 314,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      184,
+      136,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      9,
+      311,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "12": {
+     "rounds_until_repair_is_complete": 132,
+     "writes": [
+      80,
+      89
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 362,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      171,
+      149,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      7,
+      313,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "13": {
+     "rounds_until_repair_is_complete": 121,
+     "writes": [
+      72,
+      85
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 330,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      158,
+      162,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      312,
+      8
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    }
+   }
   }
  }
 }

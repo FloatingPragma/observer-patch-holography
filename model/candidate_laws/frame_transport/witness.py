@@ -27,7 +27,7 @@ from model.evaluation import evaluate, repair_band
 from model.executable_model import carrier, rotations
 from model.executable_model.carrier import automorphisms
 
-from . import candidate, frames, law, turns
+from . import candidate, frames, gateways, law, turns
 
 RECEIPT = Path(__file__).with_name('results.json')
 BOUND = 1e-10
@@ -749,6 +749,7 @@ SECTIONS = {
     'local_operations': local_operations,
     'flow': flow, 'public_events': public_events, 'port_turn_service': port_turn_service,
     'central_words': central_words, 'matter': matter, 'frames': frames.run,
+    'gateways': gateways.run,
 }
 
 

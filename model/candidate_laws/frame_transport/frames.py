@@ -263,7 +263,6 @@ def port_service():
     weak, seen, generators = {}, {}, {}
     for species in law.FRAMED:
         basis = turns.code(species)
-        inside = basis @ basis.conj().T
         spacing = turns.levels(species)[1][0] - turns.levels(species)[0][0]
         weak[species.name] = {'spacing_above_the_least_cost_level': r6(spacing)}
         for d in (1, 2, 3):
@@ -272,8 +271,9 @@ def port_service():
             start = vectors.conj().T @ basis
             leak = 0.0
             for time in grid:
-                final = vectors @ (np.exp(-1j * values * time)[:, None] * start)
-                leak = max(leak, float((1 - np.linalg.norm(inside @ final, axis=0) ** 2).max()))
+                # the least probability of staying, over every state of the level: the least singular value squared
+                kept = np.linalg.svd(start.conj().T @ (np.exp(-1j * values * time)[:, None] * start), compute_uv=False)
+                leak = max(leak, 1 - float(kept.min()) ** 2)
             weak[species.name][f'seam_distance_{d}'] = {
                 'split': r6(values[basis.shape[1] - 1] - values[0]),
                 'largest_probability_outside_the_least_cost_level': r6(leak)}

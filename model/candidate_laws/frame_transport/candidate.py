@@ -66,6 +66,15 @@ PARAMETERS = {
                                 'quantity': 'agreement energy of the framed species in units of the exchange',
                                 'note': "Interval Echo's value. At zero the multiplicity check of the harness "
                                         'fails on the one-excitation sector.'},
+    'gateway_service': {'value': {'write': 'one framed load on a contrast of two or more in the counts of two '
+                                           'observers',
+                                  'exchange': 'whole contents of the two observers on one fair bit',
+                                  'order': 'the colours of the gateways',
+                                  'charts': 'from the incidence of the cell and the three gateway ports of each end'},
+                        'provenance': 'designed',
+                        'quantity': 'declared service of a gateway on the framed contents of its two observers',
+                        'note': 'through the one seam of a gateway the exchange of whole contents is a word of twelve '
+                                'visits, which is not compiled'},
     'port_turn_service': {'value': {'word_steps': [512, 2048]}, 'provenance': 'designed',
                           'quantity': 'optional turn of one port on the least-cost levels of the framed species',
                           'note': 'exact exponentials of the part of the port load that the flow of the cell '
@@ -145,6 +154,44 @@ JOINT = {
                 'would make them equal. No rest energy or inertia of a framed load was measured.',
         'counterexample': 'experiments/material_inertia, binding challenge and flight records, on the registered '
                           'load'},
+}
+
+# Every identification is open. The search over the objects of the law is in particle_search.
+PARTICLE_IDENTIFICATIONS = {
+    'u': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with one +2 load and two −3 loads is a colour triplet and weak singlet of hypercharge 2/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering.'},
+    'c': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with one +2 load and two −3 loads is a colour triplet and weak singlet of hypercharge 2/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering. A second copy is absent.'},
+    't': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with one +2 load and two −3 loads is a colour triplet and weak singlet of hypercharge 2/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering. A third copy is absent.'},
+    'd': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with one +2 load is a colour triplet and weak singlet of hypercharge −1/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering.'},
+    's': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with one +2 load is a colour triplet and weak singlet of hypercharge −1/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering. A second copy is absent.'},
+    'b': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with one +2 load is a colour triplet and weak singlet of hypercharge −1/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering. A third copy is absent.'},
+    'e': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with three +2 loads is a singlet of hypercharge −1, and the block with three +2 loads and one −3 load has the labels of the lepton doublet. A full turn of the cell gives −1 on the doublet and +1 on the singlet. The law has one copy and no weak direction that separates the charged from the neutral component.'},
+    'mu': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with three +2 loads is a singlet of hypercharge −1, and the block with three +2 loads and one −3 load has the labels of the lepton doublet. A full turn of the cell gives −1 on the doublet and +1 on the singlet. The law has one copy and no weak direction that separates the charged from the neutral component. A second copy is absent.'},
+    'tau': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with three +2 loads is a singlet of hypercharge −1, and the block with three +2 loads and one −3 load has the labels of the lepton doublet. A full turn of the cell gives −1 on the doublet and +1 on the singlet. The law has one copy and no weak direction that separates the charged from the neutral component. A third copy is absent.'},
+    'nu-e': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The neutral component is one of the two states of the block with the labels of the lepton doublet. No weak direction separates it from the charged component, and no production or detection beside an identified charged lepton was recorded.'},
+    'nu-mu': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The neutral component is one of the two states of the block with the labels of the lepton doublet. No weak direction separates it from the charged component, and no production or detection beside an identified charged lepton was recorded. A second copy is absent.'},
+    'nu-tau': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The neutral component is one of the two states of the block with the labels of the lepton doublet. No weak direction separates it from the charged component, and no production or detection beside an identified charged lepton was recorded. A third copy is absent.'},
+    'photon': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The neutral direction of the port turns is a number on each framed species. No deviation of the registered load carries it and no neutral mode travels between observers.'},
+    'gluon': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The eight deviations of the registered load in the bands 3 and 5 act on the three levels as the eight colour directions. They are placed by the observer, removed by the registered write, and stay in their cell.'},
+    'W': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': "The three deviations of the registered load in the band 3' act on the two levels as the three weak directions, and the write of a gateway moves one −3 load between two observers. No charged or neutral spin-one mode travels."},
+    'Z': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'No object apart from those listed for the W boson. A neutral direction that mixes with a weak direction needs a weak direction selected by the settled state, which the law does not have.'},
+    'H': {'status': 'open', 'evidence': ['model/candidate_laws/frame_transport/particle_search/README.md', 'model/candidate_laws/frame_transport/particle_search/results.json'],
+          'note': 'The block of contents with one −3 load has the labels of the Higgs doublet. It is a framed load under exclusion and takes −1 under a full turn of the cell. No scalar resonance and no selected weak direction was found.'},
 }
 
 

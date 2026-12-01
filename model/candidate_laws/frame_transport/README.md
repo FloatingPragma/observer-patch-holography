@@ -10,7 +10,11 @@ Frame transport is an experimental candidate. It applies Interval Echo's seam la
 
 **The registered loads turn the frames.** A cell with one unit of the registered load at every port gives a unit port load one whole turn round the cell, which is the registered link table and the fluxes 2 and 7 of the two framed loads. The frames are single-valued only for totals that are multiples of twelve. Of the 73,789 placements of twelve units with loads 0, 1 and 2, the three levels of the +2 load exist on the settled placement alone, and the two levels of the −3 load on the 141 placements that are equal on opposite ports. One unit at a port acts on the levels as the turn of that port, with the weights 0.260742 and 0.184658 on the three levels and 0.044721 on the two levels. The registered seam event returns every one of 200 uneven starts to one unit per port; before its last write the port turns have at most 7 directions, and on the settled cell they have 12 that close.
 
-**A moved unit is a weak port service.** One unit of the registered load is taken to another port, held and taken back. The framed load is then outside its least-cost level with probability at most 0.012842 (+2) and 0.01545 (−3), and its port record changes by up to 0.646668 and 0.387549. The 132 moves give eight directions on the three levels and three on the two levels, eleven that close. Exchanging the order of two moves changes the port record by 0.373809 and 0.12517 on average, and the same move twice in either order changes nothing. Histories of twelve to fifteen moves perform the rotations of the cell by 72, 120 and 180 degrees: a framed load prepared at port s is read as one prepared at port r(s), with port records within 0.038397 (+2) and 0.080124 (−3) for all twelve ports.
+**A moved unit is a weak port service.** One unit of the registered load is taken to another port, held and taken back. The framed load is then outside its least-cost level with probability at most 0.014875 (+2) and 0.015692 (−3), and its port record changes by up to 0.646668 and 0.387549. The 132 moves give eight directions on the three levels and three on the two levels, eleven that close. Exchanging the order of two moves changes the port record by 0.373809 and 0.12517 on average, and the same move twice in either order changes nothing. Histories of twelve to fifteen moves perform the rotations of the cell by 72, 120 and 180 degrees: a framed load prepared at port s is read as one prepared at port r(s), with port records within 0.038397 (+2) and 0.080124 (−3) for all twelve ports.
+
+**A gateway serves whole contents.** The declared service of a gateway writes one framed load when the counts of its two observers differ by two or more, and exchanges their whole contents on one fair bit. On 20, 80 and 320 cells the totals of each species are kept, the squared counts fall by exactly the sum over the writes, and repair ends with counts that differ by at most one. Three random orders of service give the same shared records as the rounds. With port readings the shared records equal those of the counts and the reading probabilities sum to one, so the loads stay in the code levels. Closed paths of gateway crossings realize all sixty rotations of the cell, with charts taken from the incidence of the gateway ports. [Service](gateways.py)
+
+**The contents carry the labels of one generation.** The twelve blocks of fillings of the five levels are multiplets of the colour and weak parts of the turns, with the hypercharges of the quark and lepton fields of one generation and their conjugates. Every write of a gateway keeps the class sum modulo six. All 17 particle identifications are open. [Particle search](particle_search/README.md)
 
 **Observers record the central words.** On a load shared by two cells of the 20-cell federation, 30 of the 36 central words change later port readings and the six identity words change none. A weak full turn in one of the two cells changes the readings of a −3 load by 0.278011 in total variation and leaves a +2 load unchanged.
 
@@ -26,6 +30,7 @@ Frame transport is an experimental candidate. It applies Interval Echo's seam la
 - The port turns are a declared service that applies exact exponentials. A bare port phase at strength 0.05, applied for a turn angle of 1, leaves the least-cost level with probability up to 0.001225 (+2) and 0.004277 (−3). Bare addressed port phases with the flow of the cell give one load 143 visible directions.
 - At agreement energy 8, 8 of the 11 fillings of one cell have the number of states of the exterior algebra of the five levels, and 5 also obey the brackets of the twelve turns. The lowest levels of two and three loads are read on one seam or one face with probability above 0.98. Three +2 loads have one lowest state only up to an agreement energy of 1.2309.
 - The seam between two cells passes one direction of three (+2) and one of two (−3). A load settled in one cell is read outside the least-cost levels of every cell with probability up to 0.051 (+2) and 0.187 (−3) after 1, 5 and 20 time units.
+- The service of a gateway is declared for the framed contents. The exchange of whole contents through the one seam of a gateway is a word of twelve visits that is not compiled, so the service is no event of the seam law, and the reading of ports follows a supplied rule. Two contents that meet change places and do not combine.
 - No loop of the cell acts as an element of order three. No reflection of the cell preserves the generator of a framed load, which is a handedness of the cell levels. Spacetime spin, chirality, a family band on the framed loads, overlap transport and refinement have no evidence here.
 - Interval Echo's rest-energy and inertia counterexample applies on the registered load.
 
@@ -47,6 +52,7 @@ The one-excitation sector has 36 registers, twelve ports for each species, and e
 - one seam memory for each species
 - the agreement energy 8 on the framed loads
 - the port turn service and its word schedules of 512 and 2048 steps
+- the service of a gateway: its write, its fair bit, the order of service by colours, the reading rule and the least position of the gateway ports
 - one phase reference at each port: a rotation of the cell acts with compensating port phases
 - no reading that compares a +2 load with a −3 load
 
@@ -58,6 +64,7 @@ The link phase on a seam between two cells is a free setting, set to zero. The r
 python -m model run --law frame_transport
 python -m model evaluate --law frame_transport
 python -m pytest -q model/candidate_laws/frame_transport
+python -m model.candidate_laws.frame_transport.particle_search.study --check
 ```
 
 The first command recomputes the receipt and compares it with the stored file. [OpenWave status](openwave/README.md)

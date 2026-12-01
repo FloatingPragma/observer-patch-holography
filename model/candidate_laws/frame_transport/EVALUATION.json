@@ -125,6 +125,17 @@
    "quantity": "agreement energy of the framed species in units of the exchange",
    "note": "Interval Echo's value. At zero the multiplicity check of the harness fails on the one-excitation sector."
   },
+  "gateway_service": {
+   "value": {
+    "write": "one framed load on a contrast of two or more in the counts of two observers",
+    "exchange": "whole contents of the two observers on one fair bit",
+    "order": "the colours of the gateways",
+    "charts": "from the incidence of the cell and the three gateway ports of each end"
+   },
+   "provenance": "designed",
+   "quantity": "declared service of a gateway on the framed contents of its two observers",
+   "note": "through the one seam of a gateway the exchange of whole contents is a word of twelve visits, which is not compiled"
+  },
   "port_turn_service": {
    "value": {
     "word_steps": [
@@ -2072,9 +2083,10 @@
      ],
      "premises": [],
      "status": "partial",
-     "note": "With no framed load the candidate is Interval Echo, and its agreement evidence applies on the registered load. On the framed levels each of the sixty rotations of the cell carries the turn of port p to the turn of port r(p), in all 720 cases. Two half-turns about perpendicular axes commute up to +1 on the registered load and on the +2 load and up to −1 on the −3 load. Products of rotations therefore agree within each species and differ by a sign between species. On one cell, histories of moves of one unit of the registered load perform the rotations by 72, 120 and 180 degrees on the framed levels: a framed load prepared at port s is read as one prepared at port r(s), with port records within 0.038397 (+2) and 0.080124 (−3). The histories come from a numerical search and the unit is held by the observer. No overlap transport, refinement or holonomy between cells was measured on a framed load.",
+     "note": "With no framed load the candidate is Interval Echo, and its agreement evidence applies on the registered load. On the framed levels each of the sixty rotations of the cell carries the turn of port p to the turn of port r(p), in all 720 cases. Two half-turns about perpendicular axes commute up to +1 on the registered load and on the +2 load and up to −1 on the −3 load. Products of rotations therefore agree within each species and differ by a sign between species. On one cell, histories of moves of one unit of the registered load perform the rotations by 72, 120 and 180 degrees on the framed levels: a framed load prepared at port s is read as one prepared at port r(s), with port records within 0.038397 (+2) and 0.080124 (−3). The histories come from a numerical search and the unit is held by the observer. Under the declared service of a gateway, closed paths of gateway crossings realize all sixty rotations of the cell on 20, 80 and 320 cells, with charts taken from the incidence of the gateway ports, and three random orders of service give the same shared records. The service is declared and its word through the gateway seam is not compiled. No refinement was measured on a framed load.",
      "evidence": [
       "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/gateways.py",
       "model/candidate_laws/frame_transport/frames.py",
       "model/candidate_laws/frame_transport/law.py",
       "model/candidate_laws/frame_transport/turns.py"
@@ -2292,7 +2304,7 @@
       "PR-11"
      ],
      "status": "partial",
-     "note": "On the registered load the candidate is Interval Echo, whose registered current service gives twelve independent visible closed directions on its one-load and bound-pair sectors. On the five least-cost levels of the framed loads the twelve port turns have rank 12 and closure 12, a trace form between 0.1 and 2.5, 66 brackets inside their span and 720 rotation identities. Opposite turns of one port by 0.41 change the port reading of a load by up to 0.09067 (+2) and 0.083535 (−3) in total variation. The exact turns are exponentials of a declared service: a bare port phase at strength 0.05, applied for a turn angle of 1, leaves the least-cost level with probability up to 0.001225 and 0.004277. Interval Echo's current instrument is outside its domain on a framed load, whose antipodal source reaches levels of 3, 5 and 4 or 2, 6 and 4 states. The registered load does not answer the port turns. Through the link phase it applies them: one unit at a port acts on the levels as the turn of that port with the weights 0.260742 and 0.184658 on the three levels and 0.044721 on the two levels, the 132 moves of one unit give eleven independent closed directions, a moved unit leaves a framed load outside its least-cost level with probability at most 0.01545, and exchanging the order of two moves changes the port record by 0.373809 (+2) and 0.12517 (−3) on average. The unit is placed and held by the observer, and the twelfth direction is a number on each framed species.",
+     "note": "On the registered load the candidate is Interval Echo, whose registered current service gives twelve independent visible closed directions on its one-load and bound-pair sectors. On the five least-cost levels of the framed loads the twelve port turns have rank 12 and closure 12, a trace form between 0.1 and 2.5, 66 brackets inside their span and 720 rotation identities. Opposite turns of one port by 0.41 change the port reading of a load by up to 0.09067 (+2) and 0.083535 (−3) in total variation. The exact turns are exponentials of a declared service: a bare port phase at strength 0.05, applied for a turn angle of 1, leaves the least-cost level with probability up to 0.001225 and 0.004277. Interval Echo's current instrument is outside its domain on a framed load, whose antipodal source reaches levels of 3, 5 and 4 or 2, 6 and 4 states. The registered load does not answer the port turns. Through the link phase it applies them: one unit at a port acts on the levels as the turn of that port with the weights 0.260742 and 0.184658 on the three levels and 0.044721 on the two levels, the 132 moves of one unit give eleven independent closed directions, a moved unit leaves a framed load outside its least-cost level with probability at most 0.015692, and exchanging the order of two moves changes the port record by 0.373809 (+2) and 0.12517 (−3) on average. The unit is placed and held by the observer, and the twelfth direction is a number on each framed species.",
      "evidence": [
       "model/candidate_laws/frame_transport/results.json",
       "model/candidate_laws/frame_transport/frames.py",
@@ -2345,10 +2357,11 @@
       "PR-59"
      ],
      "status": "open",
-     "note": "One load of port load +2 has three least-cost states that answer eight traceless turn directions and the common circle at +2. One load of port load −3 has two states that answer three directions and the circle at −3, and a turn through 360 degrees gives it the sign −1. At agreement energy 8, 8 of the 11 fillings of one cell have the number of states of the exterior algebra of the five levels and 5 also obey the brackets of the twelve turns. The lowest levels of two and three loads are read on one seam or one face with probability above 0.98. With no agreement energy on the framed loads all 11 fillings obey them, and the multiplicity check of the harness then fails. The exchange sign −1 of a filled seam is specified. No reflection of the cell preserves the generator of a framed load. The seam between two cells passes one direction of three and one of two, and a load settled in one cell is read outside the least-cost levels of every cell with probability up to 0.051 and 0.187. Spacetime spin, chirality, transport of the five levels and a family band on the framed loads have no evidence. The three-state band of the Gram projector belongs to the registered load and the five levels to the framed loads, so no single excitation carries both.",
+     "note": "One load of port load +2 has three least-cost states that answer eight traceless turn directions and the common circle at +2. One load of port load −3 has two states that answer three directions and the circle at −3, and a turn through 360 degrees gives it the sign −1. At agreement energy 8, 8 of the 11 fillings of one cell have the number of states of the exterior algebra of the five levels and 5 also obey the brackets of the twelve turns. The lowest levels of two and three loads are read on one seam or one face with probability above 0.98. With no agreement energy on the framed loads all 11 fillings obey them, and the multiplicity check of the harness then fails. The exchange sign −1 of a filled seam is specified. No reflection of the cell preserves the generator of a framed load. The seam between two cells passes one direction of three and one of two, and a load settled in one cell is read outside the least-cost levels of every cell with probability up to 0.051 and 0.187. Spacetime spin, chirality, transport of the five levels and a family band on the framed loads have no evidence. The three-state band of the Gram projector belongs to the registered load and the five levels to the framed loads, so no single excitation carries both. With no agreement energy the twelve blocks of fillings are multiplets of the colour and weak parts of the turns with the hypercharges of one generation of quark and lepton fields and their conjugates, and every write of a gateway keeps the class sum modulo six. All 17 particle identifications are open.",
      "evidence": [
       "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/frame_transport/witness.py"
+      "model/candidate_laws/frame_transport/witness.py",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
      ]
     }
    ]
@@ -3247,8 +3260,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with one +2 load and two −3 loads is a colour triplet and weak singlet of hypercharge 2/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering."
     },
     {
      "id": "SM-d",
@@ -3264,8 +3280,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with one +2 load is a colour triplet and weak singlet of hypercharge −1/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering."
     },
     {
      "id": "SM-s",
@@ -3281,8 +3300,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with one +2 load is a colour triplet and weak singlet of hypercharge −1/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering. A second copy is absent."
     },
     {
      "id": "SM-c",
@@ -3298,8 +3320,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with one +2 load and two −3 loads is a colour triplet and weak singlet of hypercharge 2/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering. A second copy is absent."
     },
     {
      "id": "SM-b",
@@ -3315,8 +3340,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with one +2 load is a colour triplet and weak singlet of hypercharge −1/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering. A third copy is absent."
     },
     {
      "id": "SM-t",
@@ -3332,8 +3360,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with one +2 load and two −3 loads is a colour triplet and weak singlet of hypercharge 2/3, and the block with one load of each species has the labels of the quark doublet. The law has one copy, no weak direction that separates the two components of the doublet, and no colour-singlet scattering. A third copy is absent."
     },
     {
      "id": "SM-e",
@@ -3349,8 +3380,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with three +2 loads is a singlet of hypercharge −1, and the block with three +2 loads and one −3 load has the labels of the lepton doublet. A full turn of the cell gives −1 on the doublet and +1 on the singlet. The law has one copy and no weak direction that separates the charged from the neutral component."
     },
     {
      "id": "SM-mu",
@@ -3366,8 +3400,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with three +2 loads is a singlet of hypercharge −1, and the block with three +2 loads and one −3 load has the labels of the lepton doublet. A full turn of the cell gives −1 on the doublet and +1 on the singlet. The law has one copy and no weak direction that separates the charged from the neutral component. A second copy is absent."
     },
     {
      "id": "SM-tau",
@@ -3383,8 +3420,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with three +2 loads is a singlet of hypercharge −1, and the block with three +2 loads and one −3 load has the labels of the lepton doublet. A full turn of the cell gives −1 on the doublet and +1 on the singlet. The law has one copy and no weak direction that separates the charged from the neutral component. A third copy is absent."
     },
     {
      "id": "SM-nu-e",
@@ -3400,8 +3440,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The neutral component is one of the two states of the block with the labels of the lepton doublet. No weak direction separates it from the charged component, and no production or detection beside an identified charged lepton was recorded."
     },
     {
      "id": "SM-nu-mu",
@@ -3417,8 +3460,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The neutral component is one of the two states of the block with the labels of the lepton doublet. No weak direction separates it from the charged component, and no production or detection beside an identified charged lepton was recorded. A second copy is absent."
     },
     {
      "id": "SM-nu-tau",
@@ -3434,8 +3480,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The neutral component is one of the two states of the block with the labels of the lepton doublet. No weak direction separates it from the charged component, and no production or detection beside an identified charged lepton was recorded. A third copy is absent."
     },
     {
      "id": "SM-photon",
@@ -3451,8 +3500,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The neutral direction of the port turns is a number on each framed species. No deviation of the registered load carries it and no neutral mode travels between observers."
     },
     {
      "id": "SM-gluon",
@@ -3468,8 +3520,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The eight deviations of the registered load in the bands 3 and 5 act on the three levels as the eight colour directions. They are placed by the observer, removed by the registered write, and stay in their cell."
     },
     {
      "id": "SM-W",
@@ -3485,8 +3540,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The three deviations of the registered load in the band 3' act on the two levels as the three weak directions, and the write of a gateway moves one −3 load between two observers. No charged or neutral spin-one mode travels."
     },
     {
      "id": "SM-Z",
@@ -3502,8 +3560,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "No object apart from those listed for the W boson. A neutral direction that mixes with a weak direction needs a weak direction selected by the settled state, which the law does not have."
     },
     {
      "id": "SM-H",
@@ -3519,8 +3580,11 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "evidence": [
+      "model/candidate_laws/frame_transport/particle_search/README.md",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+     ],
+     "note": "The block of contents with one −3 load has the labels of the Higgs doublet. It is a framed load under exclusion and takes −1 under a full turn of the cell. No scalar resonance and no selected weak direction was found."
     }
    ]
   }
