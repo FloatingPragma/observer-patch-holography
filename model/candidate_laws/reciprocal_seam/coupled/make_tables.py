@@ -12,7 +12,7 @@ def main():
     sys.path[:0] = [str(args.rer.resolve()), str((args.repair/'gauge').resolve())]
     from model.executable_model import carrier
     from model.experiments.joined_seam.current_epoch import oriented_cell_frames, probe_blades
-    from pointed_chart import choose_frame
+    from pointed_chart import AmbiguousFrame, choose_frame
     real, other = (np.array(x.evalf(), dtype=float).T for x in oriented_cell_frames())
     real /= np.linalg.norm(real,axis=1)[:,None]
     other /= np.linalg.norm(other,axis=1)[:,None]
@@ -29,7 +29,8 @@ def main():
         P,Q=projectors[p]
         return np.eye(5) + np.expm1(1j*t)*P + np.expm1(-1j*t)*Q
     H=np.array([p-q for p,q in projectors])
-    assert np.linalg.matrix_rank(H.reshape(12,25))==12
+    if np.linalg.matrix_rank(H.reshape(12,25))!=12:
+        raise ValueError("Native generators lost rank")
     opposite=[int(np.argmin(np.linalg.norm(real+v,axis=1))) for v in real]
     rot=np.array([pulse(opposite[p],-2*np.pi/5)@pulse(p,2*np.pi/5) for p in range(12)])
     exact=json.loads((args.repair/'gauge/atomic-rechart.json').read_text())
@@ -43,7 +44,7 @@ def main():
         for p in mouths:
             try:
                 frames[*mouths,p]=proper.index(choose_frame(proper,mouths,p))
-            except AssertionError:
+            except AmbiguousFrame:
                 pass  # A rotationally ambiguous pointed mouth is not an admitted route.
     matrices=[]; sizes=[]; perms=[]
     for row in rows:
@@ -52,7 +53,8 @@ def main():
         for p in word:
             u=rot[p]@u
         permutation=tuple(row['map'])
-        assert np.max(abs(u@H@u.conj().T-H[list(permutation)]))<1e-10
+        if not np.max(abs(u@H@u.conj().T-H[list(permutation)]))<1e-10:
+            raise ValueError("Native pulse word does not implement its chart")
         matrices.extend((u,u.conj().T)); sizes.extend((len(word),len(word)))
         perms.extend((permutation,inverse(permutation)))
     # Every arm uses the same held reference, finite +/- response and both physical orders.
@@ -83,14 +85,18 @@ def main():
         tables.append(np.stack((paired_probability(outward),paired_probability(returned)),axis=-1))
         spins.append(np.stack((spin_correlation(outward),spin_correlation(returned)),axis=-1))
     prob=np.array(tables); spin=np.array(spins)
-    assert len(trials)==157 and prob.shape==(120,157,24,2)
-    assert prob.min()>=-1e-12 and prob.max()<=1+1e-12 and abs(spin).max()<1+1e-12
+    if len(trials)!=157 or prob.shape!=(120,157,24,2) or spin.shape!=(120,157,3,3,2):
+        raise ValueError("Incomplete native detector menu")
+    if not (prob.min()>=-1e-12 and prob.max()<=1+1e-12 and abs(spin).max()<1+1e-12):
+        raise ValueError("Invalid native detector probabilities or spin correlations")
     # Independent reversal test, normalized probability laws, nontrivial signed slopes.
     ident=proper.index(tuple(range(12)))*2
     signed=prob[ident,1:25:2,:,1]-prob[ident,2:25:2,:,1]
-    assert np.linalg.matrix_rank(signed)==12 and np.allclose(prob[:,0,:,1],0.5)
+    if np.linalg.matrix_rank(signed)!=12 or not np.allclose(prob[:,0,:,1],0.5):
+        raise ValueError("Held-code response lost rank or the idle return changed")
     comm_delta=[prob[ident,trials.index([(a,1),(b,1)]),:,1]-prob[ident,trials.index([(b,1),(a,1)]),:,1] for a,b in itertools.combinations(range(12),2)]
-    assert max(np.linalg.norm(x) for x in comm_delta)>0.01
+    if not max(np.linalg.norm(x) for x in comm_delta)>0.01:
+        raise ValueError("Missing predicted ordering response")
     args.out.mkdir(parents=True,exist_ok=True)
     with (args.out/'tables.bin').open('wb') as f:
         f.write(b'RSCPv2\0\0'); f.write(frames.tobytes()); f.write(mul.tobytes()); f.write(inv.tobytes())
