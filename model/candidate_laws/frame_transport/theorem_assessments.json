@@ -69,10 +69,11 @@
   },
   "FT-FLOW": {
     "status": "demonstrated",
-    "note": "Every generator is Hermitian with zero asymmetry: one load of each species on one cell and on 20 cells, and two and three loads of a framed species on one cell. Their exponentials satisfy the group law. The generator of several species is the sum of these terms on separate factors.",
+    "note": "The generators tested with a fixed registered background are Hermitian on the one-load sectors on one and 20 cells and the two- and three-load framed sectors on one cell. Their exponentials satisfy the group law. With mobile registered loads a boundary exchange can take two legal cells to totals 10 and 14. The prescribed charged face phases then violate closed-surface cancellation. The fixed-background flow does not extend by summing the separate generators on that mixed sector.",
     "evidence": [
       "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/frame_transport/law.py"
+      "model/candidate_laws/frame_transport/law.py",
+      "model/candidate_laws/frame_transport/flux_audit.json"
     ]
   },
   "FT-PROJECTION": {

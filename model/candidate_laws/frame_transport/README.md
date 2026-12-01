@@ -68,6 +68,10 @@ The one-excitation sector has 36 registers, twelve ports for each species, and e
 
 The link phase on a seam between two cells is a free setting, set to zero. The readings on the 20-cell federation were computed at that value only, and no witness isolates the phase around a loop of cells.
 
+## Registered transfers between cells
+
+The registered seam can move one unit between two legally framed cells and leave neither with a consistent link field. Only three of 5,445,111,681 legal two-cell placements survive every selectable registered write. A boundary counter and an equal redistribution both extend the field, and predict different sharp port readings on the same recorded transfer. In the counter law a closed circuit also leaves an observable phase after the raw loads return. These tests concern the constituent seam and use the registered law's coefficients. [Construction and proof](SPEC.md#registered-transfers-between-framed-cells) · [Crossing and readouts](flux_audit.json)
+
 ## Replay
 
 ```sh
@@ -75,6 +79,7 @@ python -m model run --law frame_transport
 python -m model evaluate --law frame_transport
 python -m pytest -q model/candidate_laws/frame_transport
 python -m model.candidate_laws.frame_transport.particle_search.study --check
+python -B -O -W error -m model.candidate_laws.frame_transport.flux_audit
 ```
 
 The first command recomputes the receipt and compares it with the stored file. [OpenWave status](openwave/README.md)
