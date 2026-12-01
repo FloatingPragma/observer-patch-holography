@@ -74,6 +74,19 @@ def test_individual_charge_aliases_and_complete_two_setting_readout():
                 assert np.allclose(tables[u], tables[v], rtol=0, atol=1e-12) == ((u - v) % period == 0)
 
 
+def test_fundamental_circuits_reject_nonseam_shortcuts_on_the_larger_board(monkeypatch):
+    route = flux_history._route_in_cell
+
+    def shortcut(a, b, hole):
+        if min(a, b) >= 240 and a != b:
+            return [a, b]
+        return route(a, b, hole)
+
+    monkeypatch.setattr(flux_history, '_route_in_cell', shortcut)
+    with pytest.raises(ArithmeticError, match='no carrier seam'):
+        flux_history._graph_audit(1)
+
+
 def test_face_instrument_from_three_full_seam_pulses_and_a_stationary_reference():
     loads, exports, face = _circuit_fixture()
     for species in law.FRAMED:

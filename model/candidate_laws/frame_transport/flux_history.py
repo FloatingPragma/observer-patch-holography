@@ -47,12 +47,17 @@ def _port_walk(cell_walk, ends, start, hole=None):
     return walk
 
 
-def _execute(walk, hole, size):
+def _execute(walk, hole, size, native_seams):
     """Apply the certified (2,1) pulse to each sharp input; record net exports per mouth."""
+    if (len(walk) < 2 or walk[0] != walk[-1] or hole in walk or not 0 <= hole < size
+            or hole // law.PORTS != walk[0] // law.PORTS):
+        raise ValueError('expected a closed circuit and a separate compensating hole on its starting cell')
     initial = np.ones(size, dtype=int)
     initial[hole], initial[walk[0]] = 0, 2
     loads, exports = initial.copy(), np.zeros_like(initial)
     for giver, receiver in zip(walk, walk[1:]):
+        if (min(giver, receiver), max(giver, receiver)) not in native_seams:
+            raise ArithmeticError('the scheduled pulse has no carrier seam')
         if (loads[giver], loads[receiver]) != (2, 1):
             raise ArithmeticError('the route left the certified seam sector')
         loads[giver], loads[receiver] = 1, 2
@@ -75,14 +80,14 @@ def _read_face(cost, face):
     return np.array([abs(1 + ref * amplitude) ** 2 / 4 for ref in (1, -1, -1j, 1j)])
 
 
-def _sixty_readings(car, graph, ends, start):
+def _sixty_readings(car, graph, ends, start, native_seams):
     u, v = next(iter(ends))
     opened = graph.copy()
     opened.remove_edge(u, v)
     cell_walk = [u] + min(nx.all_shortest_paths(opened, v, u))
     walk = _port_walk(cell_walk, ends, start)
     hole = next(q for q in range(u * 12, (u + 1) * 12) if q not in walk)
-    initial, exports = _execute(walk, hole, car.n)
+    initial, exports = _execute(walk, hole, car.n, native_seams)
     here = slice(12 * u, 12 * (u + 1))
     face = next(f for f in law.faces() if start % 12 in f and sum(exports[here][list(f)]) == 1)
     signed = []
@@ -145,6 +150,7 @@ def recover_edges(tree, root, divergences, chord_values):
 
 def _graph_audit(level):
     car = carrier.federation(level)
+    native_seams = {tuple(sorted(edge)) for edge in car.seams}
     external = sorted((int(p), int(q)) for p, q in car.external)
     edges = [(p // 12, q // 12) for p, q in external]
     graph = nx.Graph()
@@ -168,7 +174,7 @@ def _graph_audit(level):
     # then unique by leaf elimination, even over the non-field Z/60.
     for i, (u, v) in enumerate(chords):
         walk = _port_walk(paths[u] + paths[v][::-1], ends, start, hole)
-        _, exports = _execute(walk, hole, car.n)
+        _, exports = _execute(walk, hole, car.n, native_seams)
         expected = np.zeros(len(chords), dtype=int)
         expected[i] = 1
         if not np.array_equal(exports[chord_ports], expected) or np.any(exports.reshape(-1, 12).sum(axis=1)):
@@ -178,7 +184,7 @@ def _graph_audit(level):
             raise ArithmeticError('the stored chords do not reconstruct this circuit')
     return ({'cells': len(graph), 'external_seams': len(edges), 'independent_chords': len(chords),
              'minimum_joint_bits_for_face_history': (60 ** len(chords) - 1).bit_length()},
-            _sixty_readings(car, graph, ends, start) if level == 0 else None)
+            _sixty_readings(car, graph, ends, start, native_seams) if level == 0 else None)
 
 
 def run():
