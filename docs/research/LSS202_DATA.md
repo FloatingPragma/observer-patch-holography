@@ -6,8 +6,8 @@ prepared experiments carry their own source and readout.
 
 | Repair law | Sphere and coverage | Observers | Available records | Access |
 | --- | --- | ---: | --- | --- |
-| joined law | Level 13, Complete sphere | 1,342,177,280 | Fourteen booked cuts covering grants, receipts, transfers and terminal measurements | [Public API and downloads](#joined-law) |
-| joined law | Level 202, Large Slice Simulator | 10,003,960 | Fourteen booked cuts covering grants, receipts, transfers and terminal measurements | [Public API and downloads](#joined-law) |
+| Reciprocal Seam | Level 13, Complete sphere | 1,342,177,280 | Fourteen booked cuts covering grants, receipts, transfers and terminal measurements | [Public API and downloads](#joined-law) |
+| Reciprocal Seam | Level 202, Large Slice Simulator | 10,003,960 | Fourteen booked cuts covering grants, receipts, transfers and terminal measurements | [Public API and downloads](#joined-law) |
 | Interval Echo, strict sharp repair | Level 13, whole sphere | 1,342,177,280 | Complete histories through settlement at round 96 | [Public query and download](#interval-echo-strict-repair-on-level-13) |
 | Interval Echo, strict sharp repair | Level 202, LSS slice | 10,003,960 | Per-observer histories through round 1,000. Last repair at round 81. | [Private S3](#interval-echo-strict-repair-on-level-202) |
 | Interval Echo, streamed run | Level 11, whole sphere | 83,886,080 | Aggregate census over 12,287 services | [Private S3](#interval-echo-level-11-streamed-census) |
@@ -22,7 +22,7 @@ AWS credentials.
 
 ## joined law
 
-These archives preserve the original dataset name for the candidate now registered as [Reciprocal Seam](../../model/candidate_laws/reciprocal_seam/README.md).
+The two [Reciprocal Seam](../../model/candidate_laws/reciprocal_seam/README.md) archives retain their original dataset name `joined law`.
 
 Each echosahedron enrolls one material stock and three gateway requests. Its native repair coin selects its first vote. A service starts when both ends grant the same request; each end then reads its own completion receipt. A strict repair of a double and a vacancy produces two weak stocks in a singlet. A quiet completion preserves the material. A repeat encounter with a marked work collar records an entry refusal.
 
