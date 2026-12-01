@@ -10,7 +10,8 @@ from pathlib import Path
 import numpy as np
 
 from ..coupled_decode import STATUS
-from ..gauge.pointed_chart import choose_frame, inv, mul
+from ..gauge.pointed_chart import AmbiguousFrame, choose_frame, inv, mul
+from .ballot import seed_from_ballot
 
 
 BASE = "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2"
@@ -139,8 +140,9 @@ def choices(seed, ids, stream, bound):
     """Reconstruct a bounded draw, including the native rejection and retry."""
     out = np.empty(len(ids), dtype=np.uint64)
     remaining = np.arange(len(ids))
+    seeds = np.asarray(seed, dtype=np.uint64)
     while len(remaining):
-        words = random_words(seed, ids[remaining], stream)
+        words = random_words(seeds[remaining] if seeds.ndim else seeds, ids[remaining], stream)
         keep = words >= (2**64 % bound)
         out[remaining[keep]] = words[keep] % bound
         remaining = remaining[~keep]
@@ -158,8 +160,9 @@ def scheduled_active(seed, source, arm):
     return choices(seed, source, 54 + 2 * arm, 2)
 
 
-def scheduled_held(seed, source, chart, trial, arm, held_axis):
-    """Held reader with access to the scheduled active axis solely through the shared seed."""
+def scheduled_held(seed, source, chart, arm, held_axis):
+    """Recover the scheduled trial and active axis from the local ballot seed and the partner address."""
+    trial = choices(seed, source, 32, 157)
     scheduled_axis = choices(seed, source, 52, 3)
     active_coin = scheduled_active(seed, source, arm)
     uniform = (random_words(seed, source, 55 + 2 * arm) >> 11).astype(float) * 2.0**-53
@@ -167,7 +170,7 @@ def scheduled_held(seed, source, chart, trial, arm, held_axis):
     return np.where(equal, active_coin, 1 - active_coin)
 
 
-def check_parity(source, r, seed, chart):
+def check_parity(source, r, seed, held_seed, chart):
     require(np.all(r[:, 24] == 30), "Compact parity replay requires the deposited chart 30")
     trials = r[:, 29]
     actual_axis, held_axis = r[:, 34] & 3, r[:, 34] >> 2
@@ -181,7 +184,7 @@ def check_parity(source, r, seed, chart):
         # Study the declared deterministic schedule. The held reader receives
         # its own setting and shared booking information in every intervention.
         predicted_active = scheduled_active(seed, source, arm)
-        predicted_held = scheduled_held(seed, source, chart, trials, arm, held_axis)
+        predicted_held = scheduled_held(held_seed, source, chart, arm, held_axis)
         predicted = predicted_active + 2 * predicted_held
         require(np.array_equal(predicted, recorded), "Scheduled local instructions differ from deposited signs")
         reference = predicted_active == predicted_held
@@ -200,10 +203,155 @@ def check_parity(source, r, seed, chart):
     return controls
 
 
+def reported_indices(owners, target):
+    pos = np.searchsorted(owners, target)
+    present = (pos < len(owners)) & (owners[np.minimum(pos, len(owners) - 1)] == target)
+    return present, pos[present]
+
+
+def sibling(keys):
+    return (keys & ~np.uint32(3)) + np.where((keys & 3) == 3, 0, 3).astype(np.uint32)
+
+
+def recorded_ballots(rows, indices):
+    return np.ascontiguousarray(rows[indices, 14:22]).view("<u8").reshape(-1)
+
+
+def check_grants(keys, rows, mouths):
+    """Replay selection of formed stock from the strict repair, offers and visible sibling ballots."""
+    owners = keys[:, 0]
+    formed = rows[:, 2] == 2
+    slot = rows[:, 3]
+    for s in range(3):
+        strict = (rows[:, 4 + s] == 18) | (rows[:, 4 + s] == 24)
+        require(np.array_equal(strict, formed & (slot == s)), "Strict primary record disagrees with formed stock")
+    fi = np.flatnonzero(formed)
+    require(np.all(slot[fi] < 3) and np.all(rows[fi, 1] == 1) and np.all(rows[fi, 47] == 1) and
+            np.all((rows[fi, 7] >> slot[fi]) & 1) and
+            np.array_equal(rows[fi, 0], rows[fi, 4 + slot[fi]] & 3),
+            "Invalid strict primary preparation or certificate")
+    partner = keys[fi, 1 + slot[fi]]
+    passive = owners[fi] > partner
+    require(np.all(owners[fi] != partner) and np.array_equal(rows[fi, 22] == 3, passive),
+            "Native original pair orientation disagrees with its disposition")
+    ids = fi[~passive]
+    own = owners[ids]
+    route = rows[ids, 23]
+    require(np.all(route < 3) and np.array_equal(keys[ids, 1 + route], sibling(own)),
+            "Formed stock lacks its native sibling route")
+    dp, di = reported_indices(owners, sibling(own))
+    reverse = keys[di, 1:] == own[dp, None]
+    require(np.all(reverse.sum(axis=1) == 1), "Formed source and sibling lack a reciprocal native route")
+    back = reverse.argmax(axis=1)
+    offered = ((rows[ids, 7] >> route) & 1).astype(bool)
+    offered[dp] &= ((rows[di, 7] >> back) & 1).astype(bool)
+    status = rows[ids, 22]
+    require(np.all(status[~offered] == 4) and np.all(status[dp & offered] != 4),
+            "Formed stock endpoint disposition disagrees with its sealed offers")
+
+    family = own & ~np.uint32(3)
+    source_ballot = recorded_ballots(rows, ids)
+    complete = np.ones(len(ids), dtype=bool)
+    beaten = np.zeros(len(ids), dtype=bool)
+    for child in range(4):
+        bidder = family + child
+        peer = sibling(bidder)
+        bp, _ = reported_indices(owners, bidder)
+        pp, _ = reported_indices(owners, peer)
+        known = bp & pp
+        complete &= known
+        bi, pi = np.searchsorted(owners, bidder[known]), np.searchsorted(owners, peer[known])
+        forward = keys[bi, 1:] == peer[known, None]
+        back_offer = keys[pi, 1:] == bidder[known, None]
+        require(np.all(forward.sum(axis=1) == 1) and np.all(back_offer.sum(axis=1) == 1),
+                "Visible sibling bidders lack a reciprocal native route")
+        bidding = ((rows[bi, 7] >> forward.argmax(axis=1)) & (rows[pi, 7] >> back_offer.argmax(axis=1)) & 1) != 0
+        beaten[known] |= bidding & (bidder[known] != own[known]) & (recorded_ballots(rows, bi) > source_ballot[known])
+    require(np.all(status[dp & offered & beaten] == 7) and np.all(status[complete & offered & ~beaten] != 7),
+            "Formed stock disposition disagrees with the exclusive sibling ballot")
+
+    # A granted route is blocked only by a protected stock or ambiguous endpoint frame.
+    granted = (complete & offered & ~beaten)[dp]
+    protects = (rows[di, 2] == 2) & (owners[di] != partner[~passive][dp])
+    require(np.all(status[dp][granted & protects] == 8) and
+            np.all(np.isin(status[dp][granted & ~protects], [1, 5])),
+            "Winning formed stock disagrees with the receiving owner's protection")
+    ambiguous = granted & ~protects & (status[dp] == 5)
+    if mouths is not None and ambiguous.any():
+        group = [tuple(row["map"]) for row in chart_catalog()]
+        ii, jj = ids[dp][ambiguous], di[ambiguous]
+        fa = pointed_frames(group, mouths[ii], mouths[ii, route[dp][ambiguous]])
+        fb = pointed_frames(group, mouths[jj], mouths[jj, back[ambiguous]])
+        require(np.all((fa < 0) | (fb < 0)), "Admitted endpoint frames were labeled ambiguous")
+
+
+def check_copy_origins(keys, rows):
+    """Use remote records to detect omitted sources wherever the sender also reports."""
+    owners = keys[:, 0]
+    hi = np.flatnonzero((rows[:, 45] != 255) | (rows[:, 46] != 255))
+    hs = rows[hi, 3]
+    require(np.all(hs < 3) and np.all(rows[hi, 2] == 2) and np.all(rows[hi, 22] == 3) and
+            np.all(rows[hi, 45] < 3) and np.all(rows[hi, 46] < 4), "Invalid original partner copy")
+    source = keys[hi, 1 + hs]
+    present, si = reported_indices(owners, source)
+    require(np.all(source < owners[hi]) and np.all(rows[si, 22] == 1) and np.all(rows[si, 2] == 2) and
+            np.all(keys[si, 1 + rows[si, 3]] == owners[hi[present]]), "Original partner copy lacks its source")
+    for slot in range(3):
+        value = rows[:, 37 + slot]
+        incoming = np.flatnonzero(value != 255)
+        kind = value[incoming] >> 2
+        require(np.all((kind == 2) | (kind == 4)), "Invalid receiving stock copy")
+        origin = keys[incoming, 1 + slot]
+        present, si = reported_indices(owners, origin)
+        require(np.all(sibling(origin) == owners[incoming]) and np.all(rows[si, 22] == 1) and
+                np.all(rows[si, 2] == kind[present] // 2) and
+                np.all(keys[si, 1 + rows[si, 23]] == owners[incoming[present]]),
+                "Receiving stock copy lacks its acquired sibling source")
+
+
+def chart_catalog():
+    with (HERE.parent / "gauge/atomic-rechart.json").open(encoding="utf-8") as file:
+        return json.load(file)["port_maps_and_native_word_witnesses"]
+
+
+def pointed_frames(group, mouths, selected):
+    codes = np.column_stack((np.sort(mouths[:, :3], axis=1), selected))
+    unique, lookup = np.unique(codes, axis=0, return_inverse=True)
+    out = []
+    for *triple, pointed in unique.tolist():
+        require(len(set(triple)) == 3 and pointed in triple, "Invalid pointed gateway frame")
+        try:
+            frame = group.index(choose_frame(group, triple, pointed))
+        except AmbiguousFrame:
+            frame = -1
+        out.append(frame)
+    return np.asarray(out)[lookup]
+
+
+def check_spin_clocks(source, r, seed):
+    """Replay the matched clock exposure and four port-zero clicks at the acquired trial."""
+    lengths = [min(map(len, entry["vertex_generator_words"])) for entry in chart_catalog()]
+    travel = 12 * np.asarray(lengths)[r[:, 24] // 2]
+    trial = r[:, 29]
+    ticks = np.where(trial == 0, 0, np.where(trial > 24, 2, np.where(trial % 2, 1, 11)))
+    outward = travel + ticks + 12
+    corrected = outward + travel
+    exposure = np.ascontiguousarray(r[:, 40:44]).view("<u2")
+    require(np.array_equal(exposure, np.column_stack((outward, corrected))),
+            "Spin clock exposures disagree with the native chart and trial")
+    hand = np.zeros(len(source), dtype=np.uint8)
+    for arm, duration in enumerate((outward, corrected)):
+        angle = (5 - np.sqrt(5.0)) / 2 * duration * np.pi / 6
+        for axis, wave in enumerate((np.cos(angle), np.sin(angle))):
+            uniform = (random_words(seed, source, 34 + 2 * arm + axis) >> 11).astype(float) * 2.0**-53
+            probability = 1.0 / 6 + wave / (4 * np.sqrt(3.0))
+            hand |= (uniform < probability).astype(np.uint8) << (2 * arm + axis)
+    require(np.array_equal(hand, r[:, 33]), "Spin clock clicks disagree with the native streams")
+
+
 def check_charts(receipts, source_keys, target_keys, src_mouths, dst_mouths, available):
     """Reconstruct the signed catalog element on each route with two available endpoint frames."""
-    catalog = json.loads((HERE.parent / "gauge/atomic-rechart.json").read_text(encoding="utf-8"))
-    group = [tuple(row["map"]) for row in catalog["port_maps_and_native_word_witnesses"]]
+    group = [tuple(row["map"]) for row in chart_catalog()]
     signs = np.array([p for g in group for p in (g, inv(g))])
     index = np.arange(len(receipts))
     slot = receipts[:, 23]
@@ -215,16 +363,9 @@ def check_charts(receipts, source_keys, target_keys, src_mouths, dst_mouths, ava
     if not available.any():
         return
     require(np.all(dst_mouths < 12), "Invalid destination mouth triple")
-    def frames(mouths, selected):
-        codes = np.column_stack((np.sort(mouths[:, :3], axis=1), selected))
-        unique, lookup = np.unique(codes, axis=0, return_inverse=True)
-        out = []
-        for *triple, pointed in unique.tolist():
-            require(len(set(triple)) == 3 and pointed in triple, "Invalid pointed gateway frame")
-            out.append(group.index(choose_frame(group, triple, pointed)))
-        return np.asarray(out)[lookup]
-    a = frames(src_mouths[available], outgoing[available])
-    b = frames(dst_mouths, incoming[available])
+    a = pointed_frames(group, src_mouths[available], outgoing[available])
+    b = pointed_frames(group, dst_mouths, incoming[available])
+    require(np.all(a >= 0) and np.all(b >= 0), "Acquired stock has an ambiguous pointed gateway frame")
     ascending = source_keys[available] < target_keys[available]
     words = np.column_stack((a, b, ascending))
     strata, selected = np.unique(words, axis=0, return_inverse=True)
@@ -264,6 +405,15 @@ def count_panel(keys, rows, seed=None, mouths=None, chart=None):
     dest = keys[ids, 1 + dest_slot]
     require(np.all(source < held) and len(np.unique(held)) == len(held) and np.all(source != dest),
             "Repeated held stock, reversed original pair, or self delivery")
+    bookings = np.flatnonzero(acquired)
+    route = rows[bookings, 23]
+    require(np.all(route < 3) and np.all(keys[bookings, 1 + route] == sibling(own[bookings])),
+            "Acquisition does not use the native sibling route")
+    require(len(np.unique(own[bookings] >> 2)) == len(bookings),
+            "Multiple acquisitions claimed the same exclusive sibling reservation")
+    third = sibling(own[bookings[~formed[bookings]]])
+    protected = np.concatenate((dest[dest != held], third))
+    require(not np.isin(held, protected).any(), "A different booking used an original held stock")
     own_axis, held_axis = r[:, 34] & 3, r[:, 34] >> 2
     require(np.all(own_axis < 3) and np.all(held_axis < 3) and np.all(r[:, 24] < 120) and
             np.all(r[:, 29] < 157) and np.all(r[:, 35:37] < 4), "Invalid detector setting or paired outcomes")
@@ -272,20 +422,25 @@ def count_panel(keys, rows, seed=None, mouths=None, chart=None):
                                       (54, 2, r[:, 35] & 1), (56, 2, r[:, 36] & 1)):
             require(np.array_equal(choices(seed, source, stream, bound), actual),
                     "Detector trial, setting or active coin disagrees with the source stream")
+        check_spin_clocks(source, r, seed)
     schedule_control = None
-    if chart is not None:
-        require(seed is not None, "A parity replay requires the native acquisition seed")
-        schedule_control = check_parity(source, r, seed, chart)
+    require(chart is None or seed is not None, "A parity replay requires the native acquisition seed")
 
     def mirror(target):
-        pos = np.searchsorted(own, target)
-        present = (pos < len(own)) & (own[np.minimum(pos, len(own)-1)] == target)
-        pos = pos[present]
+        present, pos = reported_indices(own, target)
         reverse = keys[pos, 1:] == source[present, None]
         require(np.all(reverse.sum(axis=1) == 1), "Source and remote gateway do not reciprocate")
         return present, pos, reverse.argmax(axis=1)
 
     hp, hi, hs = mirror(held)
+    if seed is not None:
+        source_seed = seed_from_ballot(source, recorded_ballots(rows, ids))
+        held_seed = source_seed.copy()
+        held_seed[hp] = seed_from_ballot(held[hp], recorded_ballots(rows, hi))
+        require(np.all(source_seed == seed) and np.all(held_seed == seed),
+                "A cut-zero source or held ballot disagrees with the scheduling seed")
+        if chart is not None:
+            schedule_control = check_parity(source, r, source_seed, held_seed, chart)
     expected_held = (r[hp, 35] >> 1) | ((r[hp, 36] >> 1) << 1)
     require(np.all(rows[hi, 2] == 2) and np.all(rows[hi, 22] == 3) and np.all(rows[hi, 3] == hs) and
             np.all(rows[hi, 4 + hs] == np.where(strict[hp] == 18, 24, 18)) and
@@ -301,6 +456,8 @@ def count_panel(keys, rows, seed=None, mouths=None, chart=None):
     expected_dest = 16 | ((r[dp, 35] & 1) << 1) | (r[dp, 36] & 1)
     require(np.all(rows[di, 37 + ds] == expected_dest) and np.all((rows[di, 7] >> ds) & 1) and
             np.all((rows[di, 2] != 2) | (dest[dp] == held[dp])), "Receiving stock or copy disagrees")
+    check_copy_origins(keys, rows)
+    check_grants(keys, rows, mouths)
     counts = np.zeros(SHAPE, dtype=np.int64)
     for arm in (0, 1):
         np.add.at(counts, (r[:, 24], r[:, 29], own_axis, held_axis, arm, r[:, 35 + arm]), 1)
