@@ -6,6 +6,10 @@ from scipy.optimize import linear_sum_assignment
 from .capacity import ABSENT
 
 
+class CapacityExceeded(ValueError):
+    """Some requested origin has no free position on an eligible ingress."""
+
+
 def execute_schedule(peers, loads, receipts, capacity, *, preserve_ingress):
     """Use the archive as a timetable. Read packet values only from sender memory."""
     n = len(loads)
@@ -30,7 +34,7 @@ def execute_schedule(peers, loads, receipts, capacity, *, preserve_ingress):
             allowed = np.repeat(eligible.T, capacity, axis=1)
             packets, assigned = linear_sum_assignment(~allowed)
             if len(packets) != len(requests) or not np.all(allowed[packets, assigned]):
-                raise ValueError(f"packet capacity {capacity} exhausted at {owner}, version {version}")
+                raise CapacityExceeded(f"packet capacity {capacity} exhausted at {owner}, version {version}")
             chosen = positions[assigned]
             origins = requests[packets]
             payload = received[peers[owner, chosen], origins] & 12

@@ -7,7 +7,8 @@ from pathlib import Path
 from . import archives
 from .capacity import selected_capacity, sphere_capacity
 from .packet_law import packet_comparison
-from .schedule import execute_schedule
+from .schedule import CapacityExceeded, execute_schedule
+from .seal_comparison import compare_seals
 
 
 HERE = Path(__file__).resolve().parent
@@ -26,12 +27,12 @@ def sphere_result(level, cache=None):
             if peak:
                 try:
                     execute_schedule(*arrays, peak - 1, preserve_ingress=fixed)
-                except ValueError as exc:
-                    if "exhausted" not in str(exc):
-                        raise
+                except CapacityExceeded:
+                    pass
                 else:
                     raise ValueError(f"{field} schedule succeeded below claimed optimum")
         result["packet_fifo"] = packet_comparison(*arrays)
+        result["local_seal"] = compare_seals(*arrays)
     return result
 
 

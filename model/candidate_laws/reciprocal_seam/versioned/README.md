@@ -162,10 +162,48 @@ loads and agree with every neighbor report. After sealing it must never
 discover another entry. A missing disclosure must prevent closure if the
 reader has an outstanding obligation. Run a control withholding one declared
 slot report globally from the lexicographically least owner with an enrolled
-gateway on each sphere. Retain the nonsealing receipts; the measurement cut
+gateway on each sphere. Suppress the slot-zero report at issuance, including
+in the issuer's book. Its gateway continues to forward ordinary traffic.
+Retain the nonsealing receipts. The measurement cut
 for this control is drained queues. Report local seal cuts, emission counts
 and traffic on directed gateways, including the cost and width of address
 disclosures. This transport changes the packet contents and queue order.
+
+At seal the obligated set contains the receiver. Every member has disclosed
+all three gateway endpoints or closed marks, and every endpoint is also a
+member. A proper subset of a connected component containing the receiver
+would have an edge leading out. The obligated set therefore contains its
+entire component. Every received origin lies in that component by local
+forwarding. All four faithful reports of each member have arrived. Conversely,
+finite FIFO delivery brings every issued report to every member, so each
+reader seals when issuance is complete. If one report is suppressed, a seal
+anywhere in its component would imply possession of that missing report,
+which is impossible.
+
+| Reader measurement | Level 1 | Level 2 |
+| --- | ---: | ---: |
+| Locally sealed with all disclosures | 80 of 80 | 320 of 320 |
+| First to last local seal, in comparisons | 297–322 | 4–1,271 |
+| Fresh reports after local seal | 0 | 0 |
+| Broadcasts made after the sender's own reader sealed | 587 | 1,794 |
+| Directed packets carrying the four report types | 67,200 | 1,037,272 |
+| Locally sealed with owner 0's slot-zero report withheld | 0 of 80 | 3 of 320 |
+
+The three level 2 readers in the unaffected component sealed at comparisons
+4, 11 and 12. Positive completion is locally observable. Interpreting a
+nonseal as a missing report uses the external queue-drain check. A timeout
+at a receiver cannot distinguish loss from delay.
+
+For a component of $m>1$ owners with $e$ undirected links and $p$ distinct
+issued reports, the transport makes $mp$ broadcasts and $2ep$ directed
+transmissions. Here $p=4m$, or $4m-1$ with one report withheld. An isolate
+transmits nothing. Each packet identifies an origin, a two-bit report kind
+and a fixed-width value large enough for an address or closed mark and for
+the three possible loads. On the two spheres this encoding uses 16 and 20
+bits per directed packet, totaling 1,075,200 and 20,745,440 bits in the full
+arms. This counts the payload and header under this encoding. Local storage,
+link framing and energy require their own units. Each reader holds at most
+four reports per reachable owner.
 
 ## Replay
 
@@ -181,7 +219,11 @@ python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/versioned
 ```
 
 For the [complete receipt](capacity.json), download the twelve pinned
-objects to a cache outside the checkout and replay them.
+objects to a cache outside the checkout and replay them. The small-sphere
+publisher identifies the v3 journal producer by SHA-256
+`86e4d91159eb0f332b6c3e400acb85fbc04234b05128fa7ff766193c8aeb0835`.
+The receipt checks every archived first arrival against an independent
+implementation of the previous-version rule. [Publisher's producer and archive manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/manifest.json)
 
 ```sh
 python -B -m model.candidate_laws.reciprocal_seam.versioned.archives --cache /tmp/oph-v3 --download

@@ -5,6 +5,8 @@ from dataclasses import dataclass
 
 import numpy as np
 
+from .enrollment import enrolled_preparation
+
 
 @dataclass
 class PacketJournal:
@@ -25,27 +27,8 @@ def packet_journal(peers, loads):
     Each round first freezes the outgoing packets, then records all offers.
     Same-round insertions enter each FIFO in ascending origin-ID order.
     """
-    peers = np.asarray(peers)
-    loads = np.asarray(loads)
-    owners = len(peers)
-    if peers.shape != (owners, 3) or peers.dtype.kind not in "iu":
-        raise ValueError("expected three integer slots per owner")
-    if np.any(peers < -1) or np.any(peers >= owners):
-        raise ValueError("invalid peer address")
-    if loads.shape != (owners,) or loads.dtype.kind not in "iu" or np.any((loads < 0) | (loads > 2)):
-        raise ValueError("expected a sharp load 0, 1 or 2 per owner")
-
-    edges = [
-        [(slot, int(peer)) for slot, peer in enumerate(row) if peer >= 0]
-        for row in peers
-    ]
-    for owner, row in enumerate(edges):
-        neighbors = {peer for _, peer in row}
-        if owner in neighbors or len(neighbors) != len(row):
-            raise ValueError("a native gateway must identify a distinct peer")
-        if any(owner not in peers[peer] for peer in neighbors):
-            raise ValueError("enrolled gateways must be reciprocal")
-
+    _, loads, edges = enrolled_preparation(peers, loads)
+    owners = len(edges)
     version = np.full((owners, owners), -1, dtype=np.int32)
     ingress = np.full((owners, owners), -1, dtype=np.int8)
     load = np.full((owners, owners), -1, dtype=np.int8)

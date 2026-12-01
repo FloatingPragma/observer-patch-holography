@@ -101,6 +101,8 @@ def sphere_capacity(peers, loads, receipts):
             fixed_witness = _fixed_witness(receiver, t, slot, origins, fixed, width)
         if flexible_witness is None or flexible > flexible_witness["capacity"]:
             version, subset = divmod(int(bounds.argmax()), 7)
+            if minimum_capacity(eligible_counts[version]) != flexible:
+                raise ValueError("reported witness does not attain the capacity bound")
             s = SUBSETS[subset]
             confined_here = origins[(t == version) & ((eligible & s) == eligible)]
             flexible_witness = {
