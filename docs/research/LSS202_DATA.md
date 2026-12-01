@@ -6,6 +6,14 @@ prepared experiments carry their own source and readout.
 
 | Repair law | Sphere and coverage | Observers | Available records | Access |
 | --- | --- | ---: | --- | --- |
+| Reciprocal Seam v3 | Levels 1–4, complete spheres | 80, 320, 1,280 and 5,120 | Every observer’s versioned journal through its local seal | [Repository data and readers](../../model/candidate_laws/reciprocal_seam/v3/RUNS.md) |
+| Reciprocal Seam v3 | Level 8, complete sphere preparation | 1 selected receiver on a 1,310,720-observer sphere | Observer 0’s complete history through seal 1,536 | [Closure receipt](../../model/candidate_laws/reciprocal_seam/v3/runs/level8-observer0.json) · [Journal](../../model/candidate_laws/reciprocal_seam/v3/runs/level8-observer0-journal.npz) |
+| Reciprocal Seam v3 | Level 10, complete local sphere | 20,971,520 observers through the first two comparisons, one selected through closure | Observer 0 learned 20,916,302 remote readings and sealed at version 6,144 | [Whole-sphere prefix](../../model/candidate_laws/reciprocal_seam/v3/runs/level10-all-observers-prefix.json) · [Closure receipt](../../model/candidate_laws/reciprocal_seam/v3/runs/level10-observer0.json) · [Journal](../../model/candidate_laws/reciprocal_seam/v3/runs/level10-observer0-journal.npz) |
+| Reciprocal Seam v3 | Level 202, certified central prefix | 1 receiving observer, 9,710,871 originating readings | All first arrivals through version 2,582 and one complete 2,582-link supplier chain | [Prefix and boundary receipt](../../model/candidate_laws/reciprocal_seam/v3/runs/level202-central.json) · [Journal](../../model/candidate_laws/reciprocal_seam/v3/runs/level202-central-journal.npz) |
+| Reciprocal Seam v3 | Level 202, enlarged radius-3,000 slice with 96 buffer rings | 13,504,501 reporting observers, one complete central prefix | 13,113,716 distinct readings through version 3,000, with every earlier arrival reproduced | [Verified slice receipt](../../model/candidate_laws/reciprocal_seam/v3/runs/level202-r3000/level202-central.json) · [Public measurements index](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/local-results.json) |
+| Reciprocal Seam v3 | Level 15, bounded native patch | 8,326 embedded, 901 reporting | Central prefix through version 24 with independent halo and Level 10 ancestor controls | [Calibration and scope](../../model/candidate_laws/reciprocal_seam/v3/refined_patch/README.md) · [Public patch manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level15-patch/manifest.json) |
+| Reciprocal Seam v2 | Level 13, Complete sphere | 1,342,177,280 | Sealed enrollment, settled gateway receipts and calibrated terminal comparisons at cuts 0–2 | [Public API and downloads](#joined-law) |
+| Reciprocal Seam v2 | Level 202, Large Slice Simulator | 10,003,960 | Sealed enrollment, settled gateway receipts and calibrated terminal comparisons at cuts 0–2 | [Public API and downloads](#joined-law) |
 | Interval Echo, strict sharp repair | Level 13, whole sphere | 1,342,177,280 | Complete histories through settlement at round 96 | [Public query and download](#interval-echo-strict-repair-on-level-13) |
 | Interval Echo, strict sharp repair | Level 202, LSS slice | 10,003,960 | Per-observer histories through round 1,000. Last repair at round 81. | [Private S3](#interval-echo-strict-repair-on-level-202) |
 | Interval Echo, streamed run | Level 11, whole sphere | 83,886,080 | Aggregate census over 12,287 services | [Private S3](#interval-echo-level-11-streamed-census) |
@@ -17,6 +25,51 @@ The Large Slice Simulator (LSS) archives report a core cut of the level-202
 sphere. Observer counts in the table refer to the recorded core for a slice
 and the entire sphere for a whole-sphere run. Private S3 requires authorized
 AWS credentials.
+
+<!-- reciprocal-seam-v3-recordings:start -->
+## Reciprocal Seam v3 · individual observer recordings
+
+Each v3 journal identifies the originating observer, its first measured sharp reading, the supplying native gateway and the first local version at which the receiving observer acquired that reading. The terminal material detector and its booked clock exposure are separate records. Slice histories end before the first reachable reporting halo. [Anonymous downloads and SHA-256 catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/catalogue.json) · [Atlas files](https://floatingpragma.ai/experiments/lss202-files.html#reciprocal-seam-v3) · [Four named-observer experiments and next tests](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/manifest.json)
+
+The read-only API returns the registered coverage per run. For a receiving observer at Level 2 it returns that observer’s journal entries at a specified local version. The Level 10 and Level 202 examples query published large-sphere or slice records. [API catalogue](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) · [Observer 13 at local version 3](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level2/observers/13/journal/3) · [Level 10 final productive arrival](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level10/journal/6143) · [One central reading at Level 202 version 3,000](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/journal/3000?limit=1)
+
+| Dataset | Recording coverage | Download |
+|---|---|---|
+| Levels 1–4 | Native material and all individual journals to seal on spheres of 80, 320, 1,280 and 5,120 observers | [Complete-sphere archive manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/manifest.json) |
+| Level 8 | One complete journal on 1,310,720 observers. Observer 0 sealed at version 1,536 | [Journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level8/level8-observer0-journal.npz) |
+| Level 10 | All 20,971,520 material rows and first two journal comparisons across active observers. Observer 0 sealed at version 6,144 | [First two comparisons](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level10/level10-all-observers-prefix.json) · [Selected journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level10/level10-observer0-journal.npz) |
+| Level 15 native patch | 901 reporting observers in a buffered 8,326-observer patch. Selected prefix through version 24, checked with a second buffer | [Native material, journal and route](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level15-patch/manifest.json) |
+| Level 202 slices | At core radius 2,582 the central observer recorded 9,710,871 origins. Enlarging the core to radius 3,000 reproduced them exactly and extended the same history to 13,113,716 origins | [Original journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r2582/level202-central-journal.npz) · [Enlarged journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level202-r3000/level202-central-journal.npz) · [Independent cloud replay](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/independent-cloud-replay.json) |
+<!-- reciprocal-seam-v3-recordings:end -->
+
+## joined law
+
+### Reciprocal Seam v2 · Public coupled observer records
+
+One echosahedron owns each record. At cut 0 it seals its load preparation, local enrollment and priority word. At cut 1 the mutually enrolled gateways settle their strict or quiet outcomes, and each strict double–vacancy encounter writes a weak singlet across two observers. At cut 2 one exclusive appointment per eligible sibling family can carry an original stock across a native gateway and back.
+
+The readout compares a bare return with an inverse-chart return on fresh matched preparations. A prepared five-level stock is compared with its original held reference. Each newly formed weak pair is compared on its actual two endpoints. The clock measurements use separate port-zero observations in two launch phases of the native spatial hand. The three cuts order receipts. Elapsed local exposure and clock clicks appear in the terminal record.
+
+The gauge test uses 157 calibrated pulse settings, including both signs of twelve port generators and both orders of 66 pairs. Observers read 24 code analyzers. Matrix rank inferred from the records applies to this prepared response. Exhaustion of every possible observer comparison, physical electric charge, physical spin, the global gauge quotient and particle identity require additional measurements.
+
+<!-- reciprocal-seam-v2-analysis:start -->
+The research findings compare the measurements on the two carriers. The defect catalogue records the support and controls for the collar, weak-stock and closed-chart comparisons. [Research findings](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/FINDINGS.md) · [Defect and excitation catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/DEFECT_CATALOGUE.md) · [Analysis inventory](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/index.json) · [Reproduce the analysis](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/replay.zip) · [Regenerate the acquisition table](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/worker-source-addendum.zip).
+<!-- reciprocal-seam-v2-analysis:end -->
+
+| Carrier | Reporting observers | Acquired terminal comparisons | Formed stocks with original partner | Data shards | Compressed shard bytes |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Level 13 · Complete sphere | 1,342,177,280 | 242,209,227 (18.05%) | 16,390,532 | 1,280 | 39,925,742,396 |
+| Level 202 · Large Slice Simulator | 10,003,960 | 1,806,422 (18.06%) | 122,262 | 10 | 297,419,399 |
+
+**Level 13 · Complete sphere.** 1,342,177,280 reporting observers across the complete sphere. 34,524,431 signed reference exposures resolved at least 12 of the twelve candidate directions under the simultaneous 95% sampling bound. [Observer API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level13) · [Example at cut 2](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level13/rows/0?round=2) · [Manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json) · [Full receipt audit](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/audit.json) · [Measured response](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/measured-current.json) · [All files](https://floatingpragma.ai/experiments/lss202-files.html#joined-law-level13).
+
+**Level 202 · Large Slice Simulator.** 10,003,960 reporting observers in the radius-2,582 core. 757,584 additional observers in 96 surrounding rings protect its local comparisons. 256,496 signed reference exposures resolved at least 1 of the twelve candidate directions under the simultaneous 95% sampling bound. [Observer API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level202) · [Example at cut 2](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level202/rows/0?round=2) · [Manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/manifest.json) · [Full receipt audit](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/audit.json) · [Measured response](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/measured-current.json) · [All files](https://floatingpragma.ai/experiments/lss202-files.html#joined-law-level202).
+
+Use the v2 API path `/{run}/rows/{ordinal}?round={cut}` for a zero-based reporting row or `/{run}/observers/{native_decimal_address}?round={cut}` for an echosahedron. Omit the cut for the final comparison. Both runs expose cuts 0, 1 and 2. The manifests carry the SHA-256 of each indexed shard. [Source archive](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/source.tar.gz) · [Verified downloader](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/mirror.py).
+
+### Retired Reciprocal Seam v1
+
+The older sharp-stock release followed six prescribed transfers through cut 14. The v2 manifests above replace its sphere and slice downloads.
 
 ## Interval Echo
 

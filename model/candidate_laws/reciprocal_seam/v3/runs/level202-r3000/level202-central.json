@@ -1,0 +1,94 @@
+{
+  "origin_count": 13113716,
+  "last_exact_version": 3000,
+  "first_halo_version": 3001,
+  "deepest_origin_key_offset": 1430349341,
+  "deepest_origin_load": 0,
+  "direct_signal_replay": {
+    "dispatch_orders": 2,
+    "matched_handoffs_in_each_order": 3000,
+    "received_sharp_load": 0,
+    "visited_core_owners_in_each_order": 5391255
+  },
+  "supplier_offsets_by_native_slot": [
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "release": "20261201-versioned-v3",
+  "base_release": "20261201-coupled-v2",
+  "base_seed": 2026120202,
+  "level": 202,
+  "observer_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "key_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "buffered_owners": 14382469,
+  "reporting_owners": 13504501,
+  "inputs_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "geometry.json": "5f512b4d197127669271746f5c74f458588433e4cfdba8af4623b736096a376f",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "summary.json": "a5df07b548dd697dbea92515ab6fb1f1181b36b6bb52e309d2109e5667d5eda6"
+  },
+  "method": "Exact single-observer evaluation of v3 previous-version repair using enrolled distances. Each origin's earliest shared material reading is checked at both endpoints. For each incoming origin, the lowest native slot reaching it at the previous version is selected. The exported route applies this tie rule independently at every receiving observer.",
+  "closure_certified": false,
+  "scope": "Native core readings only, up to but excluding the first reachable halo owner. Every path of this length stays within certified core records. Further unobserved arrivals can enlarge the component. A prefix ending at the core boundary has no closure seal.",
+  "journal": "level202-central-journal.npz",
+  "route": "level202-central-route.txt.gz",
+  "journal_file_bytes": 7966604,
+  "raw_origin_rows_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+  "journal_file_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "route_file_sha256": "af8111376a20644e0f4e99400a247dd9e32fa1cb0cf88f8316f2266a9e4dbdf2",
+  "journal_codec": "NPZ arrays in ascending native key order. Cumulative offset_delta plus key_offset_base gives each native origin. Cumulative version_delta gives its first arrival version. port_and_load divmod 4 gives ingress slot and measured load. Slot 3 is the local origin. Supplier version is arrival version minus one for each nonlocal origin.",
+  "route_columns": [
+    "receiving_key_offset",
+    "receiving_version",
+    "receiving_native_slot",
+    "supplying_key_offset"
+  ],
+  "load_counts": [
+    1873696,
+    9368010,
+    1872010
+  ],
+  "ingress_counts_slots_0_1_2_self": [
+    8672660,
+    2945927,
+    1495128,
+    1
+  ],
+  "asynchronous_control": {
+    "last_checked_version": 12,
+    "origins_compared": 194,
+    "orders": [
+      "ascending",
+      "descending"
+    ],
+    "dispatch_sha256": [
+      "206d2a267c320ca10baace75c17d2f759bbc2f6408685214aa63dcb6b16876ec",
+      "5c98cb35aafe2e8e956a906af9ce49e64191939e6d33c596aa474cf8eb224f2d"
+    ]
+  },
+  "central_kernel_elapsed_seconds": 5.916,
+  "nested_control": {
+    "previous_prefix_sha256": "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350",
+    "unchanged_through_version": 2582,
+    "matched_origin_value_version_and_slot": 9710871
+  },
+  "core_radius": 3000,
+  "halo_rings": 96,
+  "material_boundary": {
+    "geometry_owners": 14382469,
+    "core_owners": 13504501,
+    "seed": 2026120202,
+    "inside_gateways": 21566736,
+    "outside_stubs": 13935,
+    "potentially_exterior_dependent_after_booking": 210031,
+    "potentially_dependent_core_after_booking": 0,
+    "terminal_read_owner_radius": 3,
+    "potentially_dependent_core_after_terminal_reads": 0,
+    "core_certified": true
+  }
+}

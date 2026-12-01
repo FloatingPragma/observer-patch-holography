@@ -138,6 +138,13 @@ a fitted parameter or a conditional tensor implication cannot replace the
 other hypotheses. A source-specific proof on another construction keeps its
 own domain until an explicit map connects it.
 
+The candidate selection programme begins with two one-cell tests on each
+registered law and on each fully specified combination. Determine the complete
+current visible in observers’ records and test whether the same operations
+prepare, act on and preserve the five-level matter code. Carry a passing source
+through a gateway and use its own records to test the remaining theorem
+premises. [Candidate selection programme](../model/candidate_laws/CANDIDATE.md#select-one-law-for-the-oph-theorem-chain)
+
 ## Gravity through the matched-regional theorem
 
 The [matched-regional theorem](../code/matched_einstein_limit/README.md)

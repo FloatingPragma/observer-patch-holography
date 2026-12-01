@@ -1,0 +1,241 @@
+{
+  "schema": "oph.reciprocal-seam.coupled.row.v2",
+  "row_bytes": 48,
+  "endian": "little",
+  "maximum_cut": 2,
+  "cuts": [
+    "sealed preparation",
+    "settled primary gateway batch",
+    "exclusive terminal comparison cohorts"
+  ],
+  "scope": "One closed native offer at each gateway, followed by one exclusive intra-parent sibling reservation wave. Held-code, actual formed-stock, clock and signed-collar terminal readings are declared matched comparison cohorts sharing the same sealed preparation and primary receipts. This finite calibrated experiment measures current response and signed out-and-back chart covariance on realized routes. The global quotient, all refined charts and endogenous continuum/particle identities are outside the recorded experiment.",
+  "fields": [
+    {
+      "name": "home_initial",
+      "offset": 0,
+      "type": "u8",
+      "count": 1,
+      "description": "Home load in the registered preparation. Values 0, 1 and 2 mean vacant, a single held-reference code stock, and double."
+    },
+    {
+      "name": "home_settled",
+      "offset": 1,
+      "type": "u8",
+      "count": 1,
+      "description": "Home load after the sealed comparison batch."
+    },
+    {
+      "name": "payload",
+      "offset": 2,
+      "type": "u8",
+      "count": 1,
+      "description": {
+        "0": "vacant_or_double",
+        "1": "prepared_choi_stock",
+        "2": "formed_weak_singlet_half"
+      }
+    },
+    {
+      "name": "formed_partner_slot",
+      "offset": 3,
+      "type": "u8",
+      "count": 1,
+      "description": "Native slot of the actual strict-write partner. 255 means absent."
+    },
+    {
+      "name": "gateway_receipts",
+      "offset": 4,
+      "type": "u8",
+      "count": 3,
+      "description": "Three local slots. Bits 0–1 and 2–3 report self and peer loads reconstructed from the sharp preparation and earlier receipts. High nibble encodes quiet 0, strict 1, abstained 3. 255 indicates exterior. Coarse W publishes only strict/quiet. This reconstruction is not a sign-copy measurement on a coherent input."
+    },
+    {
+      "name": "sealed_offer_mask",
+      "offset": 7,
+      "type": "u8",
+      "count": 1,
+      "description": "Bit s marks owner enrollment at gateway s; both endpoints must enroll."
+    },
+    {
+      "name": "gateway_depth",
+      "offset": 8,
+      "type": "u16le",
+      "count": 3,
+      "description": "Three agreed Book dependency depths. Zero means abstained and 65535 means exterior. Depth grades the conflict graph and has no global clock interpretation."
+    },
+    {
+      "name": "owner_ballot",
+      "offset": 14,
+      "type": "u64le",
+      "count": 1,
+      "description": "Distinct sealed 64-bit computational preparation. API emits a decimal string."
+    },
+    {
+      "name": "terminal_status",
+      "offset": 22,
+      "type": "u8",
+      "count": 1,
+      "description": {
+        "1": "acquired",
+        "2": "no_single_stock",
+        "3": "passive_formed_partner",
+        "4": "endpoint_declined",
+        "5": "ambiguous_pointed_frame",
+        "6": "outside_dependency_certificate",
+        "7": "lost_exclusive_sibling_reservation",
+        "8": "receiver_protects_formed_stock"
+      }
+    },
+    {
+      "name": "sibling_route_slot",
+      "offset": 23,
+      "type": "u8",
+      "count": 1,
+      "description": "Chosen sibling gate, or 255 if missing. One central owner grants at most one mutually enrolled proposal per family."
+    },
+    {
+      "name": "signed_chart_index",
+      "offset": 24,
+      "type": "u8",
+      "count": 1,
+      "description": "2g for the shortest ascending registered word, 2g+1 for its adjoint descending. g indexes the registered atomic chart table. Value 255 means unmeasured."
+    },
+    {
+      "name": "source_mouth",
+      "offset": 25,
+      "type": "u8",
+      "count": 1,
+      "description": "Physical gateway in the active owner native frame."
+    },
+    {
+      "name": "receiver_mouth",
+      "offset": 26,
+      "type": "u8",
+      "count": 1,
+      "description": "Physical gateway in the receiving owner native frame."
+    },
+    {
+      "name": "launched_address",
+      "offset": 27,
+      "type": "u8",
+      "count": 1,
+      "description": "Sharp native mouth pointer launched alongside the transported stock."
+    },
+    {
+      "name": "received_address",
+      "offset": 28,
+      "type": "u8",
+      "count": 1,
+      "description": "Address pointer after the signed proper chart, observed by the receiving owner before return."
+    },
+    {
+      "name": "trial_index",
+      "offset": 29,
+      "type": "u8",
+      "count": 1,
+      "description": "157 common pulse settings; table-contract.json specifies ordered port signs. Trial 0 is the booked idle control."
+    },
+    {
+      "name": "code_analyzer_index",
+      "offset": 30,
+      "type": "u8",
+      "count": 1,
+      "description": "Registered 24-blade assignment. The 24 effects include off-block controls. Used only on prepared code stocks."
+    },
+    {
+      "name": "held_choi_raw_plus",
+      "offset": 31,
+      "type": "u8",
+      "count": 1,
+      "description": "Terminal plus bit for the physically returned data with the reference held by its original owner and no compensating chart."
+    },
+    {
+      "name": "held_choi_corrected_plus",
+      "offset": 32,
+      "type": "u8",
+      "count": 1,
+      "description": "Plus bit of a separately prepared matched cohort with inverse-chart compensation."
+    },
+    {
+      "name": "clock_quadratures",
+      "offset": 33,
+      "type": "u8",
+      "count": 1,
+      "description": "Low four bits are native port-zero click observations in cosine and sine launch phases for raw and corrected arms in that order. The gap is (5 − √5)/2 and the per-click probability is 1/6 + quadrature/(4√3). Destructive alternatives use fresh matched cohorts."
+    },
+    {
+      "name": "weak_axes",
+      "offset": 34,
+      "type": "u8",
+      "count": 1,
+      "description": "Packed active + 4 times untouched original strict-partner axis. X=0, Y=1, Z=2."
+    },
+    {
+      "name": "weak_joint_raw",
+      "offset": 35,
+      "type": "u8",
+      "count": 1,
+      "description": "Bit 0 active and bit 1 actual partner. Their joint law is the rotated weak singlet Born distribution."
+    },
+    {
+      "name": "weak_joint_corrected",
+      "offset": 36,
+      "type": "u8",
+      "count": 1,
+      "description": "Bit 0 active and bit 1 actual partner in the separately chart-corrected matched cohort."
+    },
+    {
+      "name": "receiver_comparison_copies",
+      "offset": 37,
+      "type": "u8",
+      "count": 3,
+      "description": "One per native incoming slot. 255 absent. Class is 8 for Choi and 16 for formed stock. Bit 1 copies the active terminal raw read and bit 0 the corrected read."
+    },
+    {
+      "name": "raw_exposure",
+      "offset": 40,
+      "type": "u16le",
+      "count": 1,
+      "description": "Positive native exposure in units of pi/6 for the raw return. 65535 when unacquired."
+    },
+    {
+      "name": "corrected_exposure",
+      "offset": 42,
+      "type": "u16le",
+      "count": 1,
+      "description": "Positive exposure in units of pi/6 with inverse chart compensated. 65535 when unacquired."
+    },
+    {
+      "name": "signed_collar_control",
+      "offset": 44,
+      "type": "u8",
+      "count": 1,
+      "description": "Independent local matched two-orientation calibration. Bit 0 selects -i or +i (1 or 0), bit 1 selects deliberate sign copy, bit 2 records positive inverse-echo reunion."
+    },
+    {
+      "name": "held_partner_axis",
+      "offset": 45,
+      "type": "u8",
+      "count": 1,
+      "description": "Pauli analyzer on this observer if it was the actual passive half of an acquired strict pair."
+    },
+    {
+      "name": "held_partner_bits",
+      "offset": 46,
+      "type": "u8",
+      "count": 1,
+      "description": "Bit 0 and bit 1 mirror this observer’s own raw and corrected joint read respectively."
+    },
+    {
+      "name": "dependency_closed",
+      "offset": 47,
+      "type": "u8",
+      "count": 1,
+      "description": "Boolean. The frozen snapshot, guarded opportunity and each terminal support on every reporting observer are protected from omitted exterior inputs."
+    }
+  ],
+  "missing_u8": 255,
+  "missing_u16": 65535,
+  "table_contract": "tables.json",
+  "detector_source": "tables.bin SHA-256 recorded with tables.json"
+}

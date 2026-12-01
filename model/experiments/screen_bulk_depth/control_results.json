@@ -1,0 +1,136 @@
+{
+  "measurement": "Exact synthetic Bernoulli click probabilities at each supplied clock reading, not finite-shot counts",
+  "per_run_clock_readings": 193,
+  "per_line_level_0_training_count": 85,
+  "held_readings_per_menu_and_level": 108,
+  "same_acquisition": "Two supplied angular profiles and two supplied radial probe masks. Fixed mixed detector coefficients. Positive and negative impulses plus a silent arm",
+  "refinements": "The clock unit, radial squared-frequency offset and gains are fixed from level 0. At each refined level only the first radial line on the second angular mode is calibrated using its training readings",
+  "positive_source": "scaled native gateway Laplacian on both supplied Dirichlet radial branches, whose squared frequencies at zero angular wavenumber are 1 and 4",
+  "negative_source": "same probes and radial operator, with angular coefficient 1.4 on the second radial branch only",
+  "results": {
+    "separable": {
+      "level_0_three_training_frequencies": [
+        1.0000000000000104,
+        1.999999999999994,
+        1.3281310261040575
+      ],
+      "level_0_fixed_gains": [
+        0.46000000000000724,
+        0.3699999999999983
+      ],
+      "level_0_radial_interval_from_first_line": 3.1415926535897603,
+      "level_0_fixed_squared_frequency_offset": 2.999999999999955,
+      "fourth_line_acceptance_squared_frequency_error": 1e-08,
+      "held_amplitude_acceptance_max_absolute_signed_error": 1e-08,
+      "boards": [
+        {
+          "level": 0,
+          "native_observers": 20,
+          "calibrated_lower_branch_frequency": 1.3281310261040575,
+          "predicted_held_fourth_frequency": 2.182643356689354,
+          "observed_held_fourth_frequency": 2.18264335668936,
+          "prediction_minus_observation_squared_frequency": -2.5757174171303632e-14,
+          "max_held_pure_signed_response_error": 6.072919944699606e-14,
+          "max_held_mixed_signed_response_error": 1.722233466949774e-14,
+          "max_held_mixed_plus_click_probability_error": 8.61116733474887e-15,
+          "single_line_sample_model_residuals": [
+            4.053615082488804e-15,
+            7.8236028766554e-15
+          ]
+        },
+        {
+          "level": 1,
+          "native_observers": 80,
+          "calibrated_lower_branch_frequency": 1.3143592684140257,
+          "predicted_held_fourth_frequency": 2.17429075481312,
+          "observed_held_fourth_frequency": 2.1742907548131223,
+          "prediction_minus_observation_squared_frequency": -8.881784197001252e-15,
+          "max_held_pure_signed_response_error": 6.072919944699606e-14,
+          "max_held_mixed_signed_response_error": 1.5237811012980274e-14,
+          "max_held_mixed_plus_click_probability_error": 7.618905506490137e-15,
+          "single_line_sample_model_residuals": [
+            2.5292268279741847e-15,
+            2.2766510898719616e-14
+          ]
+        },
+        {
+          "level": 2,
+          "native_observers": 320,
+          "calibrated_lower_branch_frequency": 1.313252667413516,
+          "predicted_held_fourth_frequency": 2.1736219930035374,
+          "observed_held_fourth_frequency": 2.1736219930035245,
+          "prediction_minus_observation_squared_frequency": 5.595524044110789e-14,
+          "max_held_pure_signed_response_error": 1.5931526931023399e-13,
+          "max_held_mixed_signed_response_error": 4.193867475521529e-14,
+          "max_held_mixed_plus_click_probability_error": 2.0969337377607644e-14,
+          "single_line_sample_model_residuals": [
+            5.3436421953989566e-14,
+            1.0120376758848693e-14
+          ]
+        }
+      ]
+    },
+    "branch_dependent_angular": {
+      "level_0_three_training_frequencies": [
+        1.0000000000000104,
+        1.999999999999994,
+        1.3281310261040575
+      ],
+      "level_0_fixed_gains": [
+        0.46000000000000724,
+        0.3699999999999983
+      ],
+      "level_0_radial_interval_from_first_line": 3.1415926535897603,
+      "level_0_fixed_squared_frequency_offset": 2.999999999999955,
+      "fourth_line_acceptance_squared_frequency_error": 1e-08,
+      "held_amplitude_acceptance_max_absolute_signed_error": 1e-08,
+      "boards": [
+        {
+          "level": 0,
+          "native_observers": 20,
+          "calibrated_lower_branch_frequency": 1.3281310261040575,
+          "predicted_held_fourth_frequency": 2.182643356689354,
+          "observed_held_fourth_frequency": 2.251556091129052,
+          "prediction_minus_observation_squared_frequency": -0.30557280900016526,
+          "max_held_pure_signed_response_error": 0.15658974902976558,
+          "max_held_mixed_signed_response_error": 0.0360782781764591,
+          "max_held_mixed_plus_click_probability_error": 0.01803913908822955,
+          "single_line_sample_model_residuals": [
+            4.053615082488804e-15,
+            2.1586898935055387e-14
+          ]
+        },
+        {
+          "level": 1,
+          "native_observers": 80,
+          "calibrated_lower_branch_frequency": 1.3143592684140257,
+          "predicted_held_fourth_frequency": 2.17429075481312,
+          "observed_held_fourth_frequency": 2.2402134722057365,
+          "prediction_minus_observation_squared_frequency": -0.29101611458627463,
+          "max_held_pure_signed_response_error": 0.1515046826598913,
+          "max_held_mixed_signed_response_error": 0.034906678884842876,
+          "max_held_mixed_plus_click_probability_error": 0.017453339442421438,
+          "single_line_sample_model_residuals": [
+            2.5292268279741847e-15,
+            6.097704806362625e-14
+          ]
+        },
+        {
+          "level": 2,
+          "native_observers": 320,
+          "calibrated_lower_branch_frequency": 1.313252667413516,
+          "predicted_held_fourth_frequency": 2.1736219930035374,
+          "observed_held_fourth_frequency": 2.239304712596315,
+          "prediction_minus_observation_squared_frequency": -0.2898530273873954,
+          "max_held_pure_signed_response_error": 0.15115179301681164,
+          "max_held_mixed_signed_response_error": 0.03482537311103964,
+          "max_held_mixed_plus_click_probability_error": 0.01741268655551982,
+          "single_line_sample_model_residuals": [
+            5.3436421953989566e-14,
+            1.0617375034716048e-14
+          ]
+        }
+      ]
+    }
+  }
+}

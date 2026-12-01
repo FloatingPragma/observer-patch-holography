@@ -1,0 +1,233 @@
+{
+  "release": "20261201-coupled-v2",
+  "board_seed": 2026120113,
+  "pilot_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "tables_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "observer": 13,
+  "peer": 10,
+  "observer_mouth_port": 0,
+  "sources": {
+    "double_vacancy": {
+      "load_8": 2,
+      "load_20": 0,
+      "settled_load_13": 1,
+      "partner_13": 10,
+      "native_terminal_status_13": 3
+    },
+    "vacancy_double": {
+      "load_8": 0,
+      "load_20": 2,
+      "settled_load_13": 0,
+      "partner_13": null,
+      "native_terminal_status_13": 2
+    },
+    "single_single_control": {
+      "load_8": 1,
+      "load_20": 1,
+      "settled_load_13": 0,
+      "partner_13": null,
+      "native_terminal_status_13": 2
+    }
+  },
+  "instrument": "After primary settlement, interrogate the untouched material at observer 13 on the local mouth of the 13-10 seam. A fresh coherent pointer applies the native signed port turn on path 1, idle on path 0. Either path acts identically on vacuum. Read pointer X or Y on separate preparations. The control settings are identical for all three remote load preparations. The partner is unmeasured.",
+  "meter_calibration": "The three-dimensional receiver space here consists of vacuum and the weak doublet, the entire support of these preparations. The registered pulse convention is exp(+i theta H_p). Its weak block is exp(-i theta Q_p) for a rank-one weak projector Q_p. Aligned and orthogonal weak preparations calibrate the meter. Dephasing the path reference gives both quadratures probability one half.",
+  "observer_scope": "This newly specified two-path meter measures the response of the settled stock. It has its own reference and fresh Born draws; it is outside the v2 archive. These are matched repeats of the same sealed preparation, with no post-settlement field propagation and no change to the repair dynamics. A single native port is not the reconstructed electric generator.",
+  "shots_per_probability": 65536,
+  "independent_meter_seed": 13081020,
+  "simultaneous_95_frequency_radius": 0.00744875805254441,
+  "panels": {
+    "double_vacancy": {
+      "idle": {
+        "X": {
+          "probability": 0.9999999999999998,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.4999999999999999,
+          "plus": 32722
+        }
+      },
+      "positive": {
+        "X": {
+          "probability": 0.9665063509461094,
+          "plus": 63388
+        },
+        "Y": {
+          "probability": 0.3749999999999999,
+          "plus": 24700
+        }
+      },
+      "negative": {
+        "X": {
+          "probability": 0.9665063509461094,
+          "plus": 63418
+        },
+        "Y": {
+          "probability": 0.6249999999999998,
+          "plus": 41040
+        }
+      }
+    },
+    "vacancy_double": {
+      "idle": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32545
+        }
+      },
+      "positive": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32708
+        }
+      },
+      "negative": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 33018
+        }
+      }
+    },
+    "single_single_control": {
+      "idle": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32854
+        }
+      },
+      "positive": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32660
+        }
+      },
+      "negative": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32591
+        }
+      }
+    },
+    "port_eigenstate_control": {
+      "idle": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32727
+        }
+      },
+      "positive": {
+        "X": {
+          "probability": 0.9330127018922192,
+          "plus": 61133
+        },
+        "Y": {
+          "probability": 0.25000000000000006,
+          "plus": 16420
+        }
+      },
+      "negative": {
+        "X": {
+          "probability": 0.9330127018922192,
+          "plus": 61159
+        },
+        "Y": {
+          "probability": 0.7499999999999998,
+          "plus": 49031
+        }
+      }
+    },
+    "weak_dark_control": {
+      "idle": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32781
+        }
+      },
+      "positive": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32809
+        }
+      },
+      "negative": {
+        "X": {
+          "probability": 1.0,
+          "plus": 65536
+        },
+        "Y": {
+          "probability": 0.5,
+          "plus": 32860
+        }
+      }
+    },
+    "pointer_dephased_control": {
+      "idle": {
+        "X": {
+          "probability": 0.4999999999999999,
+          "plus": 32746
+        },
+        "Y": {
+          "probability": 0.4999999999999999,
+          "plus": 32803
+        }
+      },
+      "positive": {
+        "X": {
+          "probability": 0.49999999999999983,
+          "plus": 32626
+        },
+        "Y": {
+          "probability": 0.49999999999999983,
+          "plus": 32869
+        }
+      },
+      "negative": {
+        "X": {
+          "probability": 0.49999999999999983,
+          "plus": 32906
+        },
+        "Y": {
+          "probability": 0.49999999999999983,
+          "plus": 32748
+        }
+      }
+    }
+  }
+}

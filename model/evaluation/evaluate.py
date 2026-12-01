@@ -160,6 +160,8 @@ def carrier_checks(cand):
         out['seam_cptp'] = seam_channel_check(cand)
         if not hasattr(cand, 'generator'):
             return out
+    if getattr(cand, 'BOOKED_PROTOCOL', False) and not hasattr(cand, 'generator'):
+        return out
     cell = fixed.cell()
     H = dense(cand.generator(cell))
     labels = cand.basis(cell)

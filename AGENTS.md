@@ -8,6 +8,36 @@ Write the finite implication in the language of observers. Identify the hypothes
 
 For gravity, two observers might establish a signed overlap correlation by comparing local readings. To close a gravity claim, the theorem must take that very correlation, with its reference and normalization, and imply the extra attraction macroscopic observers infer from their clocks and trajectories. An unproved identification with stress is itself a premise. Apply the same rule to every OPH field, force and particle. Carry finite-count uncertainty through the theorem. Distinguish a proof on the executable model from a measurement in a physical laboratory by identifying where the records were obtained.
 
+**Candidate minimality.** Find the simplest executable construction that satisfies the full OPH premise chain on one observer interface. Reuse operations, settings and records where the required comparisons permit it. Test a proposed removal against the complete instruments and all affected implications. Count independent controls and assumptions alongside registers and operations. A claim of minimality requires a specified class of alternatives and a lower bound within it. [Candidate selection](model/candidate_laws/CANDIDATE.md#minimality)
+
+**Atlas research order: Structural first. Smart and Showy are on HOLD.** The
+[Structural route](model/candidate_laws/mamenas_visser/openwave/observer_atlas/structural.py)
+defines the observer records, finite implications and stopping points. Work on
+the smallest unresolved structural premise before commissioning either route's
+experiments, larger slice searches or result submissions. Exact proofs,
+discriminating small tests and evidence audits remain active. Stop an excluded
+mechanism within the theorem's domain; record a changed law or instrument as a
+separate construction. A reviewed premise chain and explicit release scope are
+required to reopen deferred work. A row grade or browser checkmark cannot
+release the hold. This research order preserves all scoped evidence and does
+not add a requirement to detect a theorem's consequence directly.
+
+Use the [Structural work programme](model/candidate_laws/mamenas_visser/openwave/observer_atlas/structural_program.py)
+for bounded source contracts and deciding tests. Delivery/quadrupole variants
+are comparison proposals, not adopted candidates. Preserve the separate repair,
+transport, phase-response, matter-code and spin/statistics obligations. A
+larger run needs a named size-dependent observer reading and a scoped release.
+
+Select one law by the observer records it can supply to the whole OPH theorem
+chain. Start with the complete accessible current and preservation of the
+five-level matter code on one cell for each registered law. Treat a combination
+as a declared construction with its own outcome laws and premise map. Keep
+Interval Echo as the OpenWave pin pending review of the joined evidence.
+On that source, verify the rank-three spatial channel, the complete faithful
+twelve-direction port response and endogenous overlap rechartings for the Lie
+theorem, and the hypotheses of the consensus theorems on the declared records.
+[Candidate selection programme](model/candidate_laws/CANDIDATE.md#select-one-law-for-the-oph-theorem-chain)
+
 Research results belong in the papers, the Lean library and the code. The
 [writing style guide](docs/policies/STYLE_GUIDE.md) binds all prose. When a calculation is corrected, replace its claims in the active papers, summaries and evaluation. Present the strongest supported result, its uncertainty and the controls that distinguish competing explanations.
 

@@ -1,0 +1,386 @@
+{
+  "experiment": "Exploratory asynchronous union of enrolled v2 primary receipts",
+  "release_input_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "owners": 320,
+  "enrolled_seams": 411,
+  "source_fact_sha256": "23e10399bf25c5d36cea2a8ed8396e159dded7e5ab6d32c4d1f198e500af9183",
+  "operation": "Each enrolled endpoint initially holds its jointly measured primary receipts. Compare the two sets on an enrolled seam; if unequal, both retain their union. A changed membership is copied from its peer's last actual writer. A copy receipt is never inserted as a fresh propagated fact.",
+  "proof": "In a component every step strictly increases the total number of owners' fact memberships, bounded by the number of owners times the number of origin facts. At a fixed point neighboring owners have equal sets and hence every owner holds the component union. Any run that serves enabled differences to quiescence reaches that unique settled content.",
+  "projection": "Individual source facts circulate independently. Whole-commit paths connect shared transfer receipts. The join consumes two different facts; deleting one removes that fact at the join, and leaves the other intact. No fresh measured material or quantum interaction follows from this operation.",
+  "history_counterexample": {
+    "owner": 0,
+    "first_signed_overlay_receipt": {
+      "forward": {
+        "seam": [
+          0,
+          64
+        ],
+        "owner_before_facts": [
+          0,
+          1,
+          2
+        ],
+        "peer_before_facts": [
+          0,
+          71,
+          94
+        ],
+        "agreed_facts": [
+          0,
+          1,
+          2,
+          71,
+          94
+        ]
+      },
+      "reverse": {
+        "seam": [
+          0,
+          16
+        ],
+        "owner_before_facts": [
+          0,
+          1,
+          2
+        ],
+        "peer_before_facts": [
+          0,
+          2,
+          5,
+          14,
+          26,
+          29,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          55,
+          61,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          78,
+          79,
+          80,
+          82,
+          83,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          100,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ],
+        "agreed_facts": [
+          0,
+          1,
+          2,
+          5,
+          14,
+          26,
+          29,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          55,
+          61,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          78,
+          79,
+          80,
+          82,
+          83,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          100,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      }
+    }
+  },
+  "runs": {
+    "forward": {
+      "strict_commits": 3884,
+      "new_individual_fact_copies": 128837,
+      "largest_material_free_fact_copy_receipt_height": 85,
+      "local_strict_growth_min_median_max": [
+        0,
+        20,
+        33
+      ],
+      "component_sizes": [
+        317,
+        3
+      ],
+      "settled_fact_digest": "85718507d2850d22cb56a3f6c75a60ca56820435187c8205995a3f14b047bd64",
+      "ordered_local_receipt_digest": "e768b674eeccd298297a540fd78234bbd28abac828f5e3cf3ac53acb495de528",
+      "fork_join": {
+        "common_relay": 447,
+        "branch_event_paths": [
+          [
+            447,
+            465,
+            467
+          ],
+          [
+            447,
+            448,
+            450,
+            451
+          ]
+        ],
+        "branch_seams": [
+          [
+            [
+              24,
+              36
+            ],
+            [
+              36,
+              39
+            ],
+            [
+              37,
+              39
+            ]
+          ],
+          [
+            [
+              24,
+              36
+            ],
+            [
+              24,
+              27
+            ],
+            [
+              25,
+              27
+            ],
+            [
+              25,
+              38
+            ]
+          ]
+        ],
+        "link_columns": [
+          "supplier_event",
+          "consumer_event",
+          "copied_primary_fact",
+          "sender",
+          "new_recipient"
+        ],
+        "writer_link_certificates": [
+          [
+            [
+              447,
+              465,
+              37,
+              36,
+              39
+            ],
+            [
+              465,
+              467,
+              36,
+              39,
+              37
+            ],
+            [
+              467,
+              469,
+              55,
+              39,
+              38
+            ]
+          ],
+          [
+            [
+              447,
+              448,
+              53,
+              24,
+              27
+            ],
+            [
+              448,
+              450,
+              36,
+              27,
+              25
+            ],
+            [
+              450,
+              451,
+              36,
+              25,
+              38
+            ],
+            [
+              451,
+              469,
+              38,
+              38,
+              39
+            ]
+          ]
+        ],
+        "join_event": 469,
+        "join_seam": [
+          38,
+          39
+        ],
+        "distinct_new_facts": [
+          55,
+          38
+        ],
+        "original_fact_seams": [
+          [
+            37,
+            45
+          ],
+          [
+            25,
+            30
+          ]
+        ],
+        "join_control": "Deleting either previously private incoming fact removes exactly that fact from the two-sided union at this comparison."
+      }
+    },
+    "reverse": {
+      "strict_commits": 3865,
+      "new_individual_fact_copies": 128837,
+      "largest_material_free_fact_copy_receipt_height": 83,
+      "local_strict_growth_min_median_max": [
+        0,
+        20,
+        35
+      ],
+      "component_sizes": [
+        317,
+        3
+      ],
+      "settled_fact_digest": "85718507d2850d22cb56a3f6c75a60ca56820435187c8205995a3f14b047bd64",
+      "ordered_local_receipt_digest": "c34d93db589d09cc510c08223fbf88df14c53c6cae55e1143865befdeb1f9159",
+      "fork_join": null
+    },
+    "shuffle_0": {
+      "strict_commits": 4105,
+      "new_individual_fact_copies": 128837,
+      "largest_material_free_fact_copy_receipt_height": 77,
+      "local_strict_growth_min_median_max": [
+        0,
+        22,
+        34
+      ],
+      "component_sizes": [
+        317,
+        3
+      ],
+      "settled_fact_digest": "85718507d2850d22cb56a3f6c75a60ca56820435187c8205995a3f14b047bd64",
+      "ordered_local_receipt_digest": "f03422e141569296051bcfa1eb18f81770fb30d8c370f60af78e7495fcb82f98",
+      "fork_join": null
+    },
+    "shuffle_1": {
+      "strict_commits": 4182,
+      "new_individual_fact_copies": 128837,
+      "largest_material_free_fact_copy_receipt_height": 76,
+      "local_strict_growth_min_median_max": [
+        0,
+        22,
+        34
+      ],
+      "component_sizes": [
+        317,
+        3
+      ],
+      "settled_fact_digest": "85718507d2850d22cb56a3f6c75a60ca56820435187c8205995a3f14b047bd64",
+      "ordered_local_receipt_digest": "c2803198cb3c56556799ff4838ff634c5dae09b75bed9332da9e4bec344ae62e",
+      "fork_join": null
+    },
+    "shuffle_2": {
+      "strict_commits": 4209,
+      "new_individual_fact_copies": 128837,
+      "largest_material_free_fact_copy_receipt_height": 58,
+      "local_strict_growth_min_median_max": [
+        0,
+        23,
+        34
+      ],
+      "component_sizes": [
+        317,
+        3
+      ],
+      "settled_fact_digest": "85718507d2850d22cb56a3f6c75a60ca56820435187c8205995a3f14b047bd64",
+      "ordered_local_receipt_digest": "7b862bca82e2f080bfdf8d2b28a5fd83c057c60325e57bec7ec64f21f876e835",
+      "fork_join": null
+    }
+  }
+}

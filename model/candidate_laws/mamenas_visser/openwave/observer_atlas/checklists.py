@@ -2,6 +2,8 @@
 
 from dataclasses import dataclass
 
+from .roadmaps import MV_EVIDENCE, Task
+
 
 @dataclass(frozen=True)
 class Followup:
@@ -11,7 +13,47 @@ class Followup:
     after: tuple[str, ...]
     evidence: str
     rows: tuple[int, ...]
-    effort: int = 2
+
+
+SMART_CLOSURE = (
+    Task(
+        "ow09-independent-enrollment",
+        "Enroll OW-09 sources by the recorded formation bookings",
+        f"{MV_EVIDENCE}/row_09/formation_enrollment/README.md#enroll-every-archived-booking",
+        row=9,
+        outcome=(
+            "The census uses the pre-existing eight-sign setting on all 1,000 level-202 center dates. "
+            "Both sectors and all three boards are included. The 154 zero settings and every other "
+            "original sign word remain in the records."
+        ),
+        completed=True,
+    ),
+    Task(
+        "ow09-all-product-records",
+        "Join charge and flight on the enrolled OW-09 releases",
+        f"{MV_EVIDENCE}/row_09/formation_enrollment/README.md#join-charge-and-flight",
+        ("ow09-independent-enrollment",),
+        row=9,
+        outcome=(
+            "Booked cooling, collection and zero excess current join the flight reading on the same retained "
+            "product. Sector 1 gives inertia ratios from 0.1197292 to 0.2923065 over all 192 comparisons. "
+            "All 192 sector 0 comparisons give lower bounds of at least 0.3272046. The result uses the stated guide."
+        ),
+        completed=True,
+    ),
+    Task(
+        "ow02-complete-rest-work",
+        "Measure the complete OW-02 work across empty, single and paired loads",
+        "/sources/local_rest_work",
+        row=2,
+        outcome=(
+            "First qualify a complete work ledger or prove that its terms have separate support. Enroll "
+            "freely formed localized sources before weighing them and fix the 511 keV single-source anchor. "
+            "Test both removal orders and an injected pair cost. If the work meter resolves that control, "
+            "test the held 1,022 keV pair reading with apparatus work included."
+        ),
+    ),
+)
 
 
 SMART_OUTCOMES = {
@@ -26,22 +68,22 @@ SMART_OUTCOMES = {
 SMART_FOLLOWUPS = (
     Followup("priority-2-native-even-work", "Measure a phase-even response and independent work on a fixed native flight word",
              "Screen a new native flight word for preserved winding and a stable moving-minus-standing clock increment at one and two periods. If both checks pass, read opposite signs at two held magnitudes and meter the energy, preparation and switching work on the same releases. The tested five- and seven-port returns change winding and clock rate.",
-             (), "/sources/held_native_recoil", (2,), effort=3),
+             (), "/sources/held_native_recoil", (2,)),
     Followup("confinement-work", "Close the colour-force comparison · OW-12, OW-22",
              "Vary pin separation for the identified colour pair. Compare held static work and screening, with independently measured distance and energy units, against the binary-parity control.",
              ("colour-records",), "#assessment-ow-22", (12, 22)),
     Followup("electron-observables", "Test electron charge, clock, spin and magnetic response · OW-01–07",
              "On identified charged donors, compare charge splits, recoil and clock lines, the signed rotation and exchange witnesses, and magnetic work for held field orientations. Reuse the scoped persistence theorem and verify its preparation on the enrolled donors.",
-             ("charged-records",), "/sources/electron_openwave", (1, 2, 3, 4, 5, 6, 7), effort=3),
+             ("charged-records",), "/sources/electron_openwave", (1, 2, 3, 4, 5, 6, 7)),
     Followup("hadron-bindings", "Bind and weigh identified hadrons and nuclei · OW-13–18",
              "Measure breakup and formation work on identified singlets. Compare held proton and neutron masses and charge profiles, deuteron binding and quadrupole, isotope levels and halo signatures, and pion/kaon thresholds and decay records.",
-             ("colour-records",), "#branch-2", (13, 14, 15, 16, 17, 18), effort=3),
+             ("colour-records",), "#branch-2", (13, 14, 15, 16, 17, 18)),
     Followup("field-benchmarks", "Test electric and transverse field predictions · OW-20, OW-21, OW-23, OW-29",
              "Compare held Coulomb work and inertial-frame records on the ranged apparatus. For an energy-linked optical emission, measure frequency against independently read momentum near zero, with two transverse polarizations and fixed aperture. Test the gap and slopes across held momenta.",
-             ("field-records",), "#branch-3", (20, 21, 23, 29), effort=3),
+             ("field-records",), "#branch-3", (20, 21, 23, 29)),
     Followup("wave-and-orbitals", "Test matter dispersion and native bound levels · OW-30, OW-31",
              "Compare held matter arrivals and phases at multiple momenta. On the law-generated radial interaction, compare transition frequencies and their selection rules with the scoped hydrogen-like result.",
-             ("field-records", "charged-records"), "#assessment-ow-30", (30, 31), effort=3),
+             ("field-records", "charged-records"), "#assessment-ow-30", (30, 31)),
     Followup("muon-decay", "Identify muon decay on retained events · OW-08, OW-09, OW-24",
              "Match the identified charged daughter and neutral products to the same muon-tagged event. Record charge, energy and waiting-time distributions. Apply the annihilation and lightness implications where their measured preparations coincide.",
              ("decay-records",), "#branch-1", (8, 9, 24)),
@@ -50,7 +92,7 @@ SMART_FOLLOWUPS = (
              ("decay-records", "hadron-bindings"), "#assessment-ow-25", (25,)),
     Followup("lepton-spectrum", "Weigh three independently identified charged leptons · OW-11",
              "Weigh the three independently identified charged carriers with the same recoil and rest-line readers. Keep all three target masses out of fitting and propagate joint calibration uncertainty into both ratios. The fixed X/Y/Z orbital ranking fails the required identity check.",
-             ("charged-records",), "/planning/showy#lepton-shells", (11,), effort=3),
+             ("charged-records",), "/planning/showy#lepton-shells", (11,)),
     Followup("neutrino-mixing", "Resolve neutral flavour at held baselines · OW-09, OW-10",
              "Identify production and detection flavour tags on the measured light neutral family. Compare the held distance and energy dependence of the transition counts with the blank and changed-current controls.",
              ("decay-records",), "#assessment-ow-10", (9, 10)),
@@ -62,14 +104,14 @@ SMART_FOLLOWUPS = (
              ("gravity-records",), "#assessment-ow-19", (19,)),
     Followup("expansion-history", "Identify the center observer's causal horizon · OW-28",
              "Track three tagged generators of an ingoing null front from the level-202 screen. Independently range the same angular pencil at two cuts, bound their proper time separation and test the reader with a nonzero-drift control. Propagate the measured area error into the vacuum rate.",
-             ("gravity-records",), "/sources/horizon_radial_readout", (28,), effort=3),
+             ("gravity-records",), "/sources/horizon_radial_readout", (28,)),
 )
 
 
 SHOWY_OUTCOMES = {
-    "photon-absorption": "On an ordinary delivery schedule compare the source debit and cold receiver credit on the same arrival. Enroll different source directions and receiver modes with independent transverse readers. Keep both phase quadratures and every sign.",
-    "electron-release": "On a native free X arrival compare physical displacement, full field work and the complete store history. Keep all phase settings pooled and compare the two calibrated orbital rulers against the parked control.",
-    "photon-dispersion": "Compare a free spatial phase at held distances and model-clock gaps. Use the independent advancing clock to check sensitivity. Test two distinct responses at the same received gap for transversality to measured momentum, then measure their small-momentum dispersion.",
+    "photon-absorption": "Enroll a collective mode with a measured electric-current coupling and a colour-singlet response. Join source debit and receiver credit with the signed arrival phase on the same read. Keep the native word-only and supplied coherent collector controls.",
+    "electron-release": "On one charged arrival, use a complete carrier with a registered spatial action. Compare the full turn and perpendicular commutator against independent spinor and scalar-phase controls. If the spinor signs agree, compare displacement and the complete work record on that same carrier.",
+    "photon-dispersion": "Join both transverse responses on the same common clock with independently calibrated spatial momentum. Check the native field generator of that mode and its frequency against the finite carrier symbol. Use the supplied three-copy receiver to verify sensitivity.",
     "charged-species": "Freeze a charged-family discriminator from signed currents or downhill decays on the enrolled free sources. For each decay, join the charged daughter, both neutral product energies and apparatus work on a common clock. Test the six assignments with lepton masses held out. Report which names the readings distinguish.",
     "native-four-momentum": "Calibrate physical momentum independently of the phase analyzer and orbital work ruler. Join native motion work on the same free arrival with the full field energy and store debit. Compare the remaining increment across independently calibrated rulers and test the finite mass shell.",
     "lepton-shells": "Weigh all three tagged sources with the common meter. Compare independently measured recoils at held momenta with the resting lines and record whether each source meets the finite mass-shell hypotheses.",

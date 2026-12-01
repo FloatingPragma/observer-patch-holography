@@ -1,0 +1,111 @@
+{
+  "triangle": [
+    0,
+    1,
+    5
+  ],
+  "clock_edge": [
+    2,
+    3
+  ],
+  "exposure": "pi/32",
+  "write_base_columns": 49,
+  "written_two_stock_domain": 25,
+  "restored_stock_columns": 5,
+  "bright_turn": [
+    "1",
+    "1",
+    "1",
+    "I",
+    "I"
+  ],
+  "dark_turn": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "clock_and_phase_probabilities": {
+    "cosine": {
+      "bright": {
+        "left": {
+          "plus": "cos(pi/32)/2 + 1/2",
+          "minus": "0",
+          "other": "0"
+        },
+        "right": {
+          "plus": "1/2 - cos(pi/32)/2",
+          "minus": "0",
+          "other": "0"
+        }
+      },
+      "dark": {
+        "left": {
+          "plus": "cos(pi/32)/4 + 1/4",
+          "minus": "cos(pi/32)/4 + 1/4",
+          "other": "0"
+        },
+        "right": {
+          "plus": "1/4 - cos(pi/32)/4",
+          "minus": "1/4 - cos(pi/32)/4",
+          "other": "0"
+        }
+      }
+    },
+    "sine": {
+      "bright": {
+        "left": {
+          "plus": "sin(pi/32)/2 + 1/2",
+          "minus": "0",
+          "other": "0"
+        },
+        "right": {
+          "plus": "1/2 - sin(pi/32)/2",
+          "minus": "0",
+          "other": "0"
+        }
+      },
+      "dark": {
+        "left": {
+          "plus": "sin(pi/32)/4 + 1/4",
+          "minus": "sin(pi/32)/4 + 1/4",
+          "other": "0"
+        },
+        "right": {
+          "plus": "1/4 - sin(pi/32)/4",
+          "minus": "1/4 - sin(pi/32)/4",
+          "other": "0"
+        }
+      }
+    }
+  },
+  "polarized_control_exposure": "pi/64",
+  "polarized_control_all_outcomes": {
+    "1": {
+      "plus": "0",
+      "minus": "0",
+      "other": "0"
+    },
+    "2": {
+      "plus": "0",
+      "minus": "0",
+      "other": "0"
+    },
+    "3": {
+      "plus": "0",
+      "minus": "0",
+      "other": "0"
+    },
+    "4": {
+      "plus": "5/8",
+      "minus": "1/8",
+      "other": "0"
+    },
+    "5": {
+      "plus": "0",
+      "minus": "0",
+      "other": "1/4"
+    }
+  }
+}

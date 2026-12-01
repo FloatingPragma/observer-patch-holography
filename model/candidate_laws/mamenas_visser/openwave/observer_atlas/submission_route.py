@@ -1,4 +1,4 @@
-"""Next decisions in the three dated Mamenas–Visser OpenWave preparations."""
+"""Publication work and other Mamenas–Visser OpenWave preparations."""
 
 from dataclasses import dataclass
 
@@ -29,6 +29,19 @@ SUBMISSION_ROUTE = (
         ARCHIVE + "README.md#reproducing-the-first-result-from-the-public-evidence-checkout",
     ),
     SubmissionStep(
+        9,
+        "Light neutral decay products",
+        "The pre-existing formation rule enrolls both sectors, and the joined observer records "
+        "establish a light neutral release on the retained guide.",
+        "Bind the new result to the exact source and protocol, confirm the task and timing, "
+        "and independently audit the outgoing row and candidate pin.",
+        "https://github.com/FloatingPragma/observer-patch-holography/blob/main/"
+        "openwave/2026-11-30-row-09-under-preparation/README.md",
+    ),
+)
+
+OTHER_PREPARATIONS = (
+    SubmissionStep(
         4,
         "Particle stability",
         "The two readers found the hidden polarized port on all 60 tested panels. "
@@ -36,14 +49,5 @@ SUBMISSION_ROUTE = (
         "Select the mixed-input endpoint rule independently, or prove survival for every "
         "admissible rule. Freeze fresh releases and have blinded readers locate the excitation.",
         ARCHIVE + "2026-11-30-row-04-under-preparation/README.md",
-    ),
-    SubmissionStep(
-        9,
-        "Light neutral decay products",
-        "On the selected decay source the collected excitation has zero excess charge "
-        "and an upper bound of 0.05251 on transport inertia relative to the reference.",
-        "Choose eligible sources independently of the lightness target, including heavy "
-        "alternatives. Measure emission, charge and inertia on all eligible settings and retain refusals.",
-        ARCHIVE + "2026-11-30-row-09-under-preparation/README.md",
     ),
 )

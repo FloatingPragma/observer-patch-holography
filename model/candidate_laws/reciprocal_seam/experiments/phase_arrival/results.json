@@ -1,0 +1,213 @@
+{
+  "release": "20261201-coupled-v2",
+  "pilot": {
+    "owners": 320,
+    "seed": 2026120113,
+    "source_cpp_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "response_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "untreated_raw_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c"
+  },
+  "intervention": {
+    "paired_sources": 55,
+    "preparation": "At one acquired owner compare the two admitted local collar phases +i and -i. Keep all other draws, stock and port settings, ballot priorities, enrollments and geometry fixed.",
+    "readout": "Compare all 48 bytes for each of the 320 observers. Read the local reunion detector separately from the preparation sign. Use the native three-gateway adjacency to count distance.",
+    "uncopied_sources": 24,
+    "uncopied_reunion_changes": 24,
+    "deliberately_copied_sources": 31,
+    "deliberately_copied_reunion_changes": 0,
+    "remote_owner_records_compared": 17545,
+    "remote_owner_records_changed": 0,
+    "comparisons_by_gateway_distance": [
+      {
+        "gateway_distance": 0,
+        "source_observer_pairs": 55,
+        "different_observer_rows": 55
+      },
+      {
+        "gateway_distance": 1,
+        "source_observer_pairs": 165,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 2,
+        "source_observer_pairs": 330,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 3,
+        "source_observer_pairs": 487,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 4,
+        "source_observer_pairs": 638,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 5,
+        "source_observer_pairs": 776,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 6,
+        "source_observer_pairs": 903,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 7,
+        "source_observer_pairs": 1016,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 8,
+        "source_observer_pairs": 1103,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 9,
+        "source_observer_pairs": 1181,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 10,
+        "source_observer_pairs": 1225,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 11,
+        "source_observer_pairs": 1249,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 12,
+        "source_observer_pairs": 1249,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 13,
+        "source_observer_pairs": 1225,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 14,
+        "source_observer_pairs": 1181,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 15,
+        "source_observer_pairs": 1103,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 16,
+        "source_observer_pairs": 1010,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 17,
+        "source_observer_pairs": 885,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 18,
+        "source_observer_pairs": 739,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 19,
+        "source_observer_pairs": 563,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 20,
+        "source_observer_pairs": 329,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 21,
+        "source_observer_pairs": 142,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 22,
+        "source_observer_pairs": 38,
+        "different_observer_rows": 0
+      },
+      {
+        "gateway_distance": 23,
+        "source_observer_pairs": 8,
+        "different_observer_rows": 0
+      }
+    ],
+    "examples": [
+      {
+        "source": 5,
+        "booked_neighbor": 7,
+        "two_hop_observer": 4,
+        "source_reunion_for_positive_phase": 1,
+        "source_reunion_for_negative_phase": 0,
+        "booked_neighbor_all_48_bytes_match": true
+      },
+      {
+        "source": 17,
+        "booked_neighbor": 19,
+        "two_hop_observer": 3,
+        "source_reunion_for_positive_phase": 1,
+        "source_reunion_for_negative_phase": 0,
+        "booked_neighbor_all_48_bytes_match": true
+      }
+    ]
+  },
+  "control_on_booked_stock": {
+    "preparation": "At the same held stock apply the native registered port-zero positive or negative pulse, trials 1 and 2, with the 22-33 analyzer. Each sign uses its native exposure. All random draws stay fixed.",
+    "held_sources": 49,
+    "changed_receiver_stock_receipt": 6,
+    "changed_receiver_corrected_bit": 6,
+    "changed_other_observer_records": 0,
+    "examples": [
+      {
+        "source": 34,
+        "booked_neighbor": 35,
+        "positive_and_negative_neighbor_receipt_bytes": [
+          9,
+          8
+        ]
+      },
+      {
+        "source": 74,
+        "booked_neighbor": 75,
+        "positive_and_negative_neighbor_receipt_bytes": [
+          9,
+          8
+        ]
+      },
+      {
+        "source": 90,
+        "booked_neighbor": 91,
+        "positive_and_negative_neighbor_receipt_bytes": [
+          9,
+          8
+        ]
+      },
+      {
+        "source": 284,
+        "booked_neighbor": 287,
+        "positive_and_negative_neighbor_receipt_bytes": [
+          9,
+          8
+        ]
+      },
+      {
+        "source": 291,
+        "booked_neighbor": 288,
+        "positive_and_negative_neighbor_receipt_bytes": [
+          9,
+          8
+        ]
+      }
+    ],
+    "receiver_read": "The receiving owner retains the source detector's raw and corrected results as an enrolled comparison copy. This tests the one-gateway record path. It supplies no independent detector click or arrival time for freely moving radiation."
+  },
+  "finite_source_bound": "The collar-sign variable enters the local reunion probability and source byte 44. The receiver copy reads other stock detector bytes. No later grant, detector or emitted signal consumes byte 44. For fixed draws, every other observer's row is identical, at every distance. The same independence holds in distribution when averaging over the draws.",
+  "physical_scope": "The native experiment supplies neither a freely evolving field carrying the collar phase nor clocked arrivals at a second distance. Propagation speed of such a field remains unmeasured. The finite zero response applies only to this registered phase and these observer readouts."
+}

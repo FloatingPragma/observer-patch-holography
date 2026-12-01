@@ -1,0 +1,215 @@
+[
+  {
+    "level": 0,
+    "native_observers": 20,
+    "physical_ports": 240,
+    "first_angular_incidence_eigenvalue": 0.7639320225002078,
+    "first_angular_incidence_multiplicity": 3,
+    "estimated_lines_u0interior_u0gateway_u1interior_u1gateway": [
+      0.5990744273790184,
+      10.706112677992131,
+      0.48872907084261535,
+      10.706316924271594
+    ],
+    "held_gateway_dipole_line_predicted": 10.700505343627983,
+    "held_gateway_dipole_line_absolute_error": 0.005811580643610981,
+    "half_record_line_estimates": [
+      0.5988877765465732,
+      10.706111893161095,
+      0.48907085391683697,
+      10.706303157213366
+    ],
+    "line_visibility": [
+      0.4852116051056978,
+      0.5487090541892579,
+      0.32214862880486717,
+      0.29776236942065654
+    ],
+    "held_maximum_outcome_probability_error": 0.37351111602538123,
+    "held_mean_total_variation_over_times_axis_banks": 0.1204639150447282,
+    "clock_maximum_unwrapping_error": 5.6843418860808015e-12,
+    "mixed_record_curvature_control": {
+      "sending_observer": 0,
+      "receiving_observer": 6,
+      "near_depth_to_far_depth": true,
+      "phase_clock_wait": 0.00048828125,
+      "ramsey_plus_minus_quiet": [
+        [
+          [
+            0.24999999999999994,
+            0.24999998852916613
+          ],
+          [
+            0.25000000000000006,
+            0.25000001147083406
+          ],
+          [
+            0.5,
+            0.4999999999999997
+          ]
+        ],
+        [
+          [
+            0.25,
+            0.25000000004200773
+          ],
+          [
+            0.25,
+            0.24999999995799246
+          ],
+          [
+            0.5,
+            0.4999999999999997
+          ]
+        ]
+      ],
+      "estimated_held_squared_frequency_moment_cross_record": 0.19244865817017853,
+      "absolute_remainder_bound": 0.0007632773445638021,
+      "exact_blank_generator_cross_moment_check": 0.19245008972987526,
+      "separable_product_cross_moment_prediction": 0.0
+    },
+    "records": "level0_observer_records.npz"
+  },
+  {
+    "level": 1,
+    "native_observers": 80,
+    "physical_ports": 960,
+    "first_angular_incidence_eigenvalue": 0.18188507161646292,
+    "first_angular_incidence_multiplicity": 3,
+    "estimated_lines_u0interior_u0gateway_u1interior_u1gateway": [
+      0.5969905606153614,
+      10.720455540675541,
+      0.5973034160871625,
+      10.720393601194688
+    ],
+    "held_gateway_dipole_line_predicted": 10.720472967225207,
+    "held_gateway_dipole_line_absolute_error": 7.936603051916791e-05,
+    "half_record_line_estimates": [
+      0.5973010325390817,
+      10.720440694623779,
+      0.597493961924386,
+      10.720153285884427
+    ],
+    "line_visibility": [
+      0.48645709983748164,
+      0.41931205998891974,
+      0.4362863489774271,
+      0.32902527040135304
+    ],
+    "held_maximum_outcome_probability_error": 0.4789653497169015,
+    "held_mean_total_variation_over_times_axis_banks": 0.142286166535494,
+    "clock_maximum_unwrapping_error": 5.6843418860808015e-12,
+    "mixed_record_curvature_control": {
+      "sending_observer": 0,
+      "receiving_observer": 3,
+      "near_depth_to_far_depth": true,
+      "phase_clock_wait": 0.00048828125,
+      "ramsey_plus_minus_quiet": [
+        [
+          [
+            0.2500000000000001,
+            0.24999998566146195
+          ],
+          [
+            0.2499999999999999,
+            0.25000001433853847
+          ],
+          [
+            0.5,
+            0.4999999999999996
+          ]
+        ],
+        [
+          [
+            0.25,
+            0.25000000005344325
+          ],
+          [
+            0.25,
+            0.24999999994655717
+          ],
+          [
+            0.5,
+            0.4999999999999996
+          ]
+        ]
+      ],
+      "estimated_held_squared_frequency_moment_cross_record": 0.2405607553664595,
+      "absolute_remainder_bound": 0.0007632773445638021,
+      "exact_blank_generator_cross_moment_check": 0.24056261216234406,
+      "separable_product_cross_moment_prediction": 0.0
+    },
+    "records": "level1_observer_records.npz"
+  },
+  {
+    "level": 2,
+    "native_observers": 320,
+    "physical_ports": 3840,
+    "first_angular_incidence_eigenvalue": 0.045289535529288785,
+    "first_angular_incidence_multiplicity": 3,
+    "estimated_lines_u0interior_u0gateway_u1interior_u1gateway": [
+      0.5965331040984987,
+      10.729896089364104,
+      0.5966302252006472,
+      10.730307782883648
+    ],
+    "held_gateway_dipole_line_predicted": 10.729901489290974,
+    "held_gateway_dipole_line_absolute_error": 0.0004062935926736344,
+    "half_record_line_estimates": [
+      0.5966175442288851,
+      10.7301431219414,
+      0.5967509183994651,
+      10.730614552194911
+    ],
+    "line_visibility": [
+      0.47415869486175577,
+      0.40957048010999547,
+      0.47780953166892176,
+      0.2510642195415973
+    ],
+    "held_maximum_outcome_probability_error": 0.4901264353289062,
+    "held_mean_total_variation_over_times_axis_banks": 0.16564784330106264,
+    "clock_maximum_unwrapping_error": 5.6843418860808015e-12,
+    "mixed_record_curvature_control": {
+      "sending_observer": 0,
+      "receiving_observer": 3,
+      "near_depth_to_far_depth": true,
+      "phase_clock_wait": 0.00048828125,
+      "ramsey_plus_minus_quiet": [
+        [
+          [
+            0.25000000000000006,
+            0.24999998566146192
+          ],
+          [
+            0.24999999999999992,
+            0.2500000143385385
+          ],
+          [
+            0.5,
+            0.4999999999999996
+          ]
+        ],
+        [
+          [
+            0.25,
+            0.25000000005344325
+          ],
+          [
+            0.25,
+            0.24999999994655717
+          ],
+          [
+            0.5,
+            0.4999999999999996
+          ]
+        ]
+      ],
+      "estimated_held_squared_frequency_moment_cross_record": 0.2405607553664595,
+      "absolute_remainder_bound": 0.0007632773445638021,
+      "exact_blank_generator_cross_moment_check": 0.24056261216234406,
+      "separable_product_cross_moment_prediction": 0.0
+    },
+    "records": "level2_observer_records.npz"
+  }
+]

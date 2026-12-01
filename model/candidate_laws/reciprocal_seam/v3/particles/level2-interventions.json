@@ -1,0 +1,97 @@
+{
+  "level": 2,
+  "seed": 2026120113,
+  "owners": 320,
+  "native_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "baseline_journal_sha256": "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b",
+  "completed_entries_per_arm": 100498,
+  "local_productive_updates_baseline": 7540,
+  "sign_flip_on_all_uncopied_collars": {
+    "owners_with_changed_journals": 0,
+    "changed_receiver_origin_entries": 0,
+    "changed_origin_columns": [],
+    "changed_seam_or_initial_receipt_bytes_0_to_13": 0,
+    "productive_updates": [
+      7540,
+      7540
+    ],
+    "journal_digests": [
+      "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b",
+      "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b"
+    ],
+    "booked_uncopied_sources": 24,
+    "source_reunions_flipped": 24
+  },
+  "idle_vs_positive_port_zero_at_all_booked_sources": {
+    "owners_with_changed_journals": 0,
+    "changed_receiver_origin_entries": 0,
+    "changed_origin_columns": [],
+    "changed_seam_or_initial_receipt_bytes_0_to_13": 0,
+    "productive_updates": [
+      7540,
+      7540
+    ],
+    "journal_digests": [
+      "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b",
+      "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b"
+    ],
+    "booked_sources": 55,
+    "held_or_formed_source_bits_changed": 2,
+    "owners_with_changed_receiver_copies": 0
+  },
+  "swap_double_and_vacancy_at_owners_8_and_20": {
+    "owners_with_changed_journals": 317,
+    "changed_receiver_origin_entries": 634,
+    "changed_origin_columns": [
+      8,
+      20
+    ],
+    "changed_seam_or_initial_receipt_bytes_0_to_13": 27,
+    "productive_updates": [
+      7540,
+      7540
+    ],
+    "journal_digests": [
+      "6c44c48877c59f81d6fa7d93cd885be808a87fd5696683a22f13935fac9114e9",
+      "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b"
+    ],
+    "owner_13_settled_load": [
+      1,
+      0
+    ],
+    "owner_13_weak_pair_partner": [
+      10,
+      null
+    ],
+    "owner_13_home_journal_values": [
+      0,
+      0
+    ],
+    "receiver_13_record_of_sources": {
+      "8": [
+        {
+          "version": 3,
+          "load": 2,
+          "slot": 0
+        },
+        {
+          "version": 3,
+          "load": 0,
+          "slot": 0
+        }
+      ],
+      "20": [
+        {
+          "version": 4,
+          "load": 0,
+          "slot": 0
+        },
+        {
+          "version": 4,
+          "load": 2,
+          "slot": 0
+        }
+      ]
+    }
+  }
+}

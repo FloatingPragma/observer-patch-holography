@@ -1,0 +1,97 @@
+{
+  "release": "20261201-coupled-v2",
+  "tables_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "preparation": "Scan every undirected seam once. All homes begin singly occupied except the lower endpoint (double) and upper endpoint (vacant). Compare with two singles at fixed total load, ballots, port settings and detector draws. Pair both with the same positive collar control. A third preparation flips the lower endpoint's independent collar phase after a successful primary formation.",
+  "readout": "Both primary receipts must register the same strict write. All stations outside the two endpoints enter the admission and receipt census for successful formations. Own clock and held-code comparisons require admission and identical local instruments in both arms. Distances are native gateway distances from the nearest endpoint. Counts reuse observers across distinct preparations.",
+  "scope": "The source changes the number of formed singlets by one at fixed total load. The all-single reference is a selected preparation. The formation count has no established identification with a scalar vacuum magnitude. The producer records the two terminal clock arms on matched preparations, with no subsequent free observation interval.",
+  "boards": [
+    {
+      "owners": 80,
+      "seed": 2026120113,
+      "untreated_rows_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952",
+      "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+      "enrolled_and_formed": 105,
+      "launch_refused": 15,
+      "formed_sources_with_terminal_read": 34,
+      "uncopied_local_collar_reads": 18,
+      "flipped_uncopied_local_reunions": 18,
+      "other_observer_rows_changed_by_phase_flip": 0,
+      "formation_vs_quiet_outside_source": {
+        "one_gateway": {
+          "observer_rows": 420,
+          "changed_primary_gateway_receipts": 212,
+          "changed_terminal_status": 30,
+          "changed_incoming_comparison_copies": 38,
+          "matched_held_observer_comparisons": 69,
+          "changed_own_held_outcomes": 0,
+          "changed_own_clock_clicks": 0,
+          "changed_own_clock_exposures": 0
+        },
+        "two_gateways": {
+          "observer_rows": 785,
+          "changed_primary_gateway_receipts": 0,
+          "changed_terminal_status": 0,
+          "changed_incoming_comparison_copies": 0,
+          "matched_held_observer_comparisons": 192,
+          "changed_own_held_outcomes": 0,
+          "changed_own_clock_clicks": 0,
+          "changed_own_clock_exposures": 0
+        },
+        "three_or_more_gateways": {
+          "observer_rows": 6985,
+          "changed_primary_gateway_receipts": 0,
+          "changed_terminal_status": 0,
+          "changed_incoming_comparison_copies": 0,
+          "matched_held_observer_comparisons": 1751,
+          "changed_own_held_outcomes": 0,
+          "changed_own_clock_clicks": 0,
+          "changed_own_clock_exposures": 0
+        }
+      }
+    },
+    {
+      "owners": 320,
+      "seed": 2026120113,
+      "untreated_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+      "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+      "enrolled_and_formed": 411,
+      "launch_refused": 69,
+      "formed_sources_with_terminal_read": 111,
+      "uncopied_local_collar_reads": 53,
+      "flipped_uncopied_local_reunions": 53,
+      "other_observer_rows_changed_by_phase_flip": 0,
+      "formation_vs_quiet_outside_source": {
+        "one_gateway": {
+          "observer_rows": 1644,
+          "changed_primary_gateway_receipts": 820,
+          "changed_terminal_status": 126,
+          "changed_incoming_comparison_copies": 140,
+          "matched_held_observer_comparisons": 269,
+          "changed_own_held_outcomes": 0,
+          "changed_own_clock_clicks": 0,
+          "changed_own_clock_exposures": 0
+        },
+        "two_gateways": {
+          "observer_rows": 3236,
+          "changed_primary_gateway_receipts": 0,
+          "changed_terminal_status": 0,
+          "changed_incoming_comparison_copies": 0,
+          "matched_held_observer_comparisons": 811,
+          "changed_own_held_outcomes": 0,
+          "changed_own_clock_clicks": 0,
+          "changed_own_clock_exposures": 0
+        },
+        "three_or_more_gateways": {
+          "observer_rows": 125818,
+          "changed_primary_gateway_receipts": 0,
+          "changed_terminal_status": 0,
+          "changed_incoming_comparison_copies": 0,
+          "matched_held_observer_comparisons": 31454,
+          "changed_own_held_outcomes": 0,
+          "changed_own_clock_clicks": 0,
+          "changed_own_clock_exposures": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "release": "20261201-coupled-v2",
+  "chart": 30,
+  "observable": "For each booked word and arm, C_ij is the mean product of the observed signs on axes i and j, equal signs giving +1. Measure M=sum(C_ij^2)/3, averaging the per-word estimates equally in each panel.",
+  "controls": "The idle word applies no local turn. Opposite weak ports have complementary rank-one projectors, so two positive pi/6 pulses there multiply the weak block by exp(-i*pi/6). Other two-pulse words rotate it at the same booked hand exposure.",
+  "invariant": "A formed singlet has C=-I. Local weak unitaries act by real orthogonal rotations on the two detector frames, preserving M=1. If all correlations attenuate by v, M scales by v^2. The table check covers both arms of every registered booking.",
+  "uncertainty": "Unbiased distinct-draw products within each fixed chart, word and axis pair. Two-sided McDiarmid bounds with Bonferroni over 20 panels, conditional on the admissions, settings and independent detector draws within each arm. The two arms may share primary histories. Raw estimates and bounds are retained without clipping.",
+  "scope": "This tests the strength of the two-stock correlation. Chart 30 has all nine calibrated axis comparisons for each word on both carriers. The records sample booked endpoints on matched preparations. They do not sample free post-release waits or supply an independently variable weak-field magnitude. A resonance frequency cannot be estimated here.",
+  "table": {
+    "sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "signed_charts": 120,
+    "trials": 157,
+    "arms": 2,
+    "tested_matrices": 37680,
+    "maximum_entry_error_from_orthogonality": 5.88418203051333e-15,
+    "strength_range": [
+      0.9999999999999942,
+      1.0000000000000002
+    ]
+  },
+  "boards": {
+    "level13": {
+      "manifest_sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0",
+      "counts_sha256": "990c087eb90a0706ed7cf50ff00f4d5ea93e9b8578eb0a4399d8f3c8f1e41c0b",
+      "formed_comparisons": 16390532,
+      "analyzed_comparisons_per_arm": 16388547,
+      "panels": {
+        "raw": {
+          "idle": {
+            "settings": 1,
+            "joint_comparisons": 104001,
+            "strength": 0.9865147124436201,
+            "simultaneous_95_interval": [
+              0.9184844806223902,
+              1.05454494426485
+            ]
+          },
+          "single_port_rotation": {
+            "settings": 24,
+            "joint_comparisons": 2505443,
+            "strength": 0.9992925050870619,
+            "simultaneous_95_interval": [
+              0.9854319298869173,
+              1.0131530802872066
+            ]
+          },
+          "weak_block_phase_only": {
+            "settings": 12,
+            "joint_comparisons": 1252929,
+            "strength": 0.9961584132569118,
+            "simultaneous_95_interval": [
+              0.9765581517770778,
+              1.0157586747367457
+            ]
+          },
+          "rotation_obtuse_axes": {
+            "settings": 60,
+            "joint_comparisons": 6263801,
+            "strength": 0.999664125111176,
+            "simultaneous_95_interval": [
+              0.9908980511371104,
+              1.0084301990852416
+            ]
+          },
+          "rotation_acute_axes": {
+            "settings": 60,
+            "joint_comparisons": 6262373,
+            "strength": 0.9993677297150911,
+            "simultaneous_95_interval": [
+              0.9906006481589736,
+              1.0081348112712085
+            ]
+          }
+        },
+        "corrected": {
+          "idle": {
+            "settings": 1,
+            "joint_comparisons": 104001,
+            "strength": 0.9999217505877217,
+            "simultaneous_95_interval": [
+              0.9318915187664918,
+              1.0679519824089516
+            ]
+          },
+          "single_port_rotation": {
+            "settings": 24,
+            "joint_comparisons": 2505443,
+            "strength": 1.0001685920374432,
+            "simultaneous_95_interval": [
+              0.9863080168372986,
+              1.0140291672375878
+            ]
+          },
+          "weak_block_phase_only": {
+            "settings": 12,
+            "joint_comparisons": 1252929,
+            "strength": 1.0000151933325137,
+            "simultaneous_95_interval": [
+              0.9804149318526797,
+              1.0196154548123475
+            ]
+          },
+          "rotation_obtuse_axes": {
+            "settings": 60,
+            "joint_comparisons": 6263801,
+            "strength": 0.9997336820428779,
+            "simultaneous_95_interval": [
+              0.9909676080688123,
+              1.0084997560169435
+            ]
+          },
+          "rotation_acute_axes": {
+            "settings": 60,
+            "joint_comparisons": 6262373,
+            "strength": 0.9998392654193266,
+            "simultaneous_95_interval": [
+              0.991072183863209,
+              1.008606346975444
+            ]
+          }
+        }
+      }
+    },
+    "level202": {
+      "manifest_sha256": "90b5418f0ba3b1da046d8363733dd4ebf91371cbf9040b54a0f233976bcd60e4",
+      "counts_sha256": "cadffe071171e450e028341240564033e154e2b3243e682990cc9b9ac3f0582e",
+      "formed_comparisons": 122262,
+      "analyzed_comparisons_per_arm": 122262,
+      "panels": {
+        "raw": {
+          "idle": {
+            "settings": 1,
+            "joint_comparisons": 735,
+            "strength": 0.9640574853074373,
+            "simultaneous_95_interval": [
+              0.14974604318968954,
+              1.778368927425185
+            ]
+          },
+          "single_port_rotation": {
+            "settings": 24,
+            "joint_comparisons": 18816,
+            "strength": 1.0188969110335124,
+            "simultaneous_95_interval": [
+              0.85798870391833,
+              1.1798051181486948
+            ]
+          },
+          "weak_block_phase_only": {
+            "settings": 12,
+            "joint_comparisons": 9209,
+            "strength": 1.0215080848934592,
+            "simultaneous_95_interval": [
+              0.7912985683943149,
+              1.2517176013926035
+            ]
+          },
+          "rotation_obtuse_axes": {
+            "settings": 60,
+            "joint_comparisons": 46493,
+            "strength": 0.9960776709576509,
+            "simultaneous_95_interval": [
+              0.8937467947512143,
+              1.0984085471640874
+            ]
+          },
+          "rotation_acute_axes": {
+            "settings": 60,
+            "joint_comparisons": 47009,
+            "strength": 1.0085682122396316,
+            "simultaneous_95_interval": [
+              0.9068076783290084,
+              1.1103287461502547
+            ]
+          }
+        },
+        "corrected": {
+          "idle": {
+            "settings": 1,
+            "joint_comparisons": 735,
+            "strength": 1.001060075288161,
+            "simultaneous_95_interval": [
+              0.18674863317041335,
+              1.8153715174059089
+            ]
+          },
+          "single_port_rotation": {
+            "settings": 24,
+            "joint_comparisons": 18816,
+            "strength": 1.03925105005437,
+            "simultaneous_95_interval": [
+              0.8783428429391875,
+              1.2001592571695523
+            ]
+          },
+          "weak_block_phase_only": {
+            "settings": 12,
+            "joint_comparisons": 9209,
+            "strength": 1.0029517371492265,
+            "simultaneous_95_interval": [
+              0.7727422206500821,
+              1.2331612536483707
+            ]
+          },
+          "rotation_obtuse_axes": {
+            "settings": 60,
+            "joint_comparisons": 46493,
+            "strength": 1.0132094048341955,
+            "simultaneous_95_interval": [
+              0.910878528627759,
+              1.115540281040632
+            ]
+          },
+          "rotation_acute_axes": {
+            "settings": 60,
+            "joint_comparisons": 47009,
+            "strength": 1.0146628917832237,
+            "simultaneous_95_interval": [
+              0.9129023578726005,
+              1.1164234256938468
+            ]
+          }
+        }
+      }
+    }
+  }
+}

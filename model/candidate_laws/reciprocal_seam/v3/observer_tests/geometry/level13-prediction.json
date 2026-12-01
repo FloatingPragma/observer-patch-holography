@@ -1,0 +1,27 @@
+{
+  "release": "20261201-versioned-v3",
+  "observer": "0",
+  "seed": 2026120113,
+  "registered_utc": "2026-12-01T14:59:32.537677+00:00",
+  "training": [
+    {
+      "level": 8,
+      "last_productive": 1535,
+      "seal": 1536,
+      "receipt_sha256": "ac2f92694725b6984fb5dd0d2501dd69b7c7fa34884ce043fe75f093d92628f9",
+      "source_seed": 2026120113
+    },
+    {
+      "level": 10,
+      "last_productive": 6143,
+      "seal": 6144,
+      "receipt_sha256": "3cd51f38bf94f75f4e1ec7199b187a91ba78e8b859fd606342e4b2baa05b3c6c",
+      "source_seed": 2026120113
+    }
+  ],
+  "held_out_level": 13,
+  "prediction_last_productive": 49151,
+  "prediction_seal": 49152,
+  "rule": "At fixed receiver and preparation seed, predict that the seal version doubles per refinement, calibrated on levels 8 and 10. Logical journal version is the observable.",
+  "criterion": "Compare the entire Level 13 selected journal and certified empty comparison with both predicted integers. One held-out seed and address do not establish a universal scaling or a material elapsed time."
+}
