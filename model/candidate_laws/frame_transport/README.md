@@ -62,7 +62,7 @@ The link phase on a seam between two cells is a free setting, set to zero. The r
 
 ## What survives a gateway reading
 
-On a gateway that splits two −3 loads, two observers obtain zero equal-port readings in their common chart. Every separable input gives at least 1/18 with those readers. When the observers read the two resulting port states again, the coincidence probability is 2/27. On a transported content with one load of each kind, recording both ports limits the best possible reference fidelity to 1/6. Keeping the counts intact and carrying an unknown quantum state are distinguishable with the endpoint port reader. A comparison law computes the maximum fidelity at each reduced strength of the port reading. [Derivations and assumptions](SPEC.md#what-the-two-port-records-determine) · [Gateway results](gateway_channel.json)
+On a gateway that splits two −3 loads, two observers obtain zero equal-port readings in their common chart. Two local readers applied to a fixed separable preparation give at least 1/18. A classical service that passes the first port label to the second observer before their reading reproduces the full four-port distribution. When the observers read the two resulting port states again, the coincidence probability is 2/27. On a transported content with one load of each kind, recording both ports limits the best possible reference fidelity to 1/6. Keeping the counts intact and carrying an unknown quantum state are distinguishable with the endpoint port reader. A comparison law computes the maximum fidelity at each reduced strength of the port reading. [Derivations and assumptions](SPEC.md#what-the-two-port-records-determine) · [Gateway results](gateway_channel.json)
 
 ## Replay
 

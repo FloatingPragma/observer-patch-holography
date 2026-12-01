@@ -28,7 +28,14 @@ import numpy as np
 from . import gateways, law, turns
 
 
+def _count(value, dimension):
+    if isinstance(value, bool) or not isinstance(value, (int, np.integer)) or not 0 <= value <= dimension:
+        raise ValueError('a local count must be an integer in the framed code')
+    return int(value)
+
+
 def output_counts(left, right):
+    left, right = (_count(n, max(gateways.LIMIT.values())) for n in (left, right))
     move = int(left - right >= 2) - int(right - left >= 2)
     return left - move, right + move
 
@@ -42,8 +49,7 @@ def write_block(chart, left, right):
     if d not in (2, 3) or chart.shape != (d, d) or not np.allclose(
             chart.conj().T @ chart, np.eye(d), atol=1e-10, rtol=0):
         raise ValueError('the frame gateway requires a unitary chart of dimension two or three')
-    if any(type(n) is bool or not isinstance(n, (int, np.integer)) or not 0 <= n <= d for n in (left, right)):
-        raise ValueError('a local count must be an integer in the framed code')
+    left, right = (_count(n, d) for n in (left, right))
     if abs(left - right) <= 1:
         return np.eye(comb(d, left) * comb(d, right))
 
@@ -69,12 +75,13 @@ def write_block(chart, left, right):
     return matrix.reshape(a * b, x * y) / np.sqrt(n - m)
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=None, typed=True)
 def _port_frame(species, count):
     """Embedding of the exterior code into all sorted port subsets by matrix minors."""
+    if species not in law.FRAMED:
+        raise ValueError('the gateway requires a framed species')
     basis = turns.code(species)
-    if isinstance(count, bool) or not isinstance(count, (int, np.integer)) or not 0 <= count <= basis.shape[1]:
-        raise ValueError('port count is outside its framed code')
+    count = _count(count, basis.shape[1])
     if count == 0:
         return np.ones((1, 1))
     modes = list(combinations(range(basis.shape[1]), count))
@@ -184,6 +191,36 @@ def split_pair_records(rotation, *, from_right=False, exchange=False):
     return first[:, :, None, None] * again[:, None, :, None] * right_again[None, :, None, :]
 
 
+def feedforward_records(rotation, *, from_right=False, exchange=False, reply='opposite'):
+    """Four port readings with a classical message sent before the receiver prepares its ray.
+
+    The giver prepares a uniform mixture of the twelve owned rays and measures its port.
+    Its label selects an owned ray in the receiver's chart. Both then continue from their
+    own measured rays. All four indices are in the left observer's chart.
+    """
+    rotation = tuple(rotation)
+    if rotation not in gateways.group()[0]:
+        raise ValueError('the two endpoints require a proper frame gateway chart')
+    again = _read_again()
+    initial = again.mean(axis=0)
+    # The antipode is the unique owned ray that never returns the given label.
+    target_labels = np.argsort(rotation) if from_right else np.asarray(rotation)
+    if reply == 'opposite':
+        response = again[np.argmin(again, axis=1)[target_labels]]
+    elif reply == 'parallel':
+        response = again[target_labels]
+    elif reply == 'unreported':
+        response = np.broadcast_to(initial, again.shape)
+    else:
+        raise ValueError('unknown first-port response')
+    joint = initial[:, None] * response  # native giver and receiver labels
+    first = joint[list(rotation)].T if from_right else joint[:, list(rotation)]
+    if exchange:
+        first = first.T
+    right_again = again[np.ix_(rotation, rotation)]
+    return np.einsum('pq,pr,qs->pqrs', first, again, right_again)
+
+
 def coincidence_audit():
     """Read the premeasurement singlet and the reread product outputs on every gateway chart."""
     basis = turns.code(law.B)
@@ -206,6 +243,7 @@ def coincidence_audit():
     for rotation in gateways.group()[0]:
         for from_right, exchange in product((False, True), repeat=2):
             records = split_pair_records(rotation, from_right=from_right, exchange=exchange)
+            _require_close(records, feedforward_records(rotation, from_right=from_right, exchange=exchange))
             first = records.sum(axis=(2, 3))
             second = records.sum(axis=(0, 1))
             _require_close(records.sum(), 1)
@@ -213,6 +251,12 @@ def coincidence_audit():
             _require_close(first.trace(), 0)
             _require_close(second.trace(), 2 / 27)
             arms += 1
+    for reply, coincidence in (('parallel', 1 / 6), ('unreported', 1 / 12)):
+        control = feedforward_records(tuple(range(law.PORTS)), reply=reply)
+        _require_close(control.sum(), 1)
+        _require_close(control.sum(axis=(2, 3)).trace(), coincidence)
     return {'charts_directions_and_bits': arms, 'joint_four_port_entries': arms * law.PORTS ** 4,
+            'classical_feedforward': {'matching_four_port_laws': arms, 'parallel_reply_coincidence': '1/6',
+                                      'unreported_first_port_coincidence': '1/12'},
             'coincidence_on_write': '0', 'separable_minimum': '1/18', 'separable_maximum': '1/9',
             'coincidence_on_reread': '2/27'}

@@ -74,10 +74,42 @@ def test_deferred_read_rejects_absent_probability_and_wrong_counts():
         write.port_probabilities(law.B, 3, 0, np.ones(1))
 
 
+def test_counts_keep_their_type_checks_after_cached_valid_reads():
+    state = np.array([1., 0.])
+    write.port_probabilities(law.B, 1, 0, state)
+    for left, right in [(True, 0), (1, 0.0), (np.bool_(True), 0), (1, np.float32(0))]:
+        with pytest.raises(ValueError):
+            write.port_probabilities(law.B, left, right, state)
+    with pytest.raises(ValueError):
+        write.port_probabilities(law.REGISTERED, 1, 0, np.ones(1))
+    for left, right in product(range(3), repeat=2):
+        unsigned = np.uint8(left), np.uint8(right)
+        assert write.output_counts(*unsigned) == write.output_counts(left, right)
+        np.testing.assert_array_equal(write.write_block(np.eye(2), *unsigned),
+                                      write.write_block(np.eye(2), left, right))
+
+
 def test_native_split_and_reread_on_all_port_records():
     assert write.coincidence_audit() == {
         'charts_directions_and_bits': 240, 'joint_four_port_entries': 4976640, 'coincidence_on_write': '0',
+        'classical_feedforward': {'matching_four_port_laws': 240, 'parallel_reply_coincidence': '1/6',
+                                  'unreported_first_port_coincidence': '1/12'},
         'separable_minimum': '1/18', 'separable_maximum': '1/9', 'coincidence_on_reread': '2/27'}
+
+
+def test_receiver_needs_the_first_port_to_reproduce_the_split_table():
+    chart = write.gateways.group()[0][17]
+    reference = write.split_pair_records(chart, from_right=True, exchange=True)
+    for reply, first_coincidence in (('opposite', 0), ('parallel', 1 / 6), ('unreported', 1 / 12)):
+        control = write.feedforward_records(chart, from_right=True, exchange=True, reply=reply)
+        first = control.sum(axis=(2, 3))
+        np.testing.assert_allclose(first.sum(axis=0), np.ones(12) / 12)
+        np.testing.assert_allclose(first.sum(axis=1), np.ones(12) / 12)
+        assert np.trace(first) == pytest.approx(first_coincidence)
+        if reply == 'opposite':
+            np.testing.assert_allclose(control, reference, rtol=0, atol=1e-14)
+        else:
+            assert abs(control - reference).sum() / 2 >= 0.08
 
 
 def test_comparison_requires_a_matched_chart_and_retains_each_conditional_pair():
