@@ -47,6 +47,7 @@ def _arm(peers, loads, receipts, withheld):
     return {
         "withheld_owner_slot": list(withheld) if withheld is not None else None,
         "sealed_readers": len(sealed), "unsealed_readers": n - len(sealed),
+        "seal_cut_by_owner": list(run.seal_versions),
         "earliest_seal": min(sealed, default=None), "last_seal": max(sealed, default=None),
         "receiver_zero_seal": int(run.seal_versions[0]),
         "owner_broadcasts": sum(run.broadcasts), "directed_packets_by_kind": packets_by_kind,

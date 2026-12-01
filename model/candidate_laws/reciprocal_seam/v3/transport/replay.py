@@ -4,6 +4,8 @@ import argparse
 import json
 from pathlib import Path
 
+from tools import strict_json
+
 from . import archives
 from .capacity import selected_capacity, sphere_capacity
 from .packet_law import packet_comparison
@@ -52,11 +54,17 @@ def records(full=False):
 
 
 def check(result, expected, *, complete):
-    if complete and result.keys() != expected.keys():
+    required = ({f"level{k}" for k in archives.SPHERE_FILES} | set(archives.SELECTED_STEMS)
+                if complete else {"level1"})
+    if result.keys() != required or (complete and expected.keys() != required):
         raise ValueError("receipt coverage mismatch")
     for key, observed in result.items():
         if key not in expected or json.dumps(observed, sort_keys=True) != json.dumps(expected[key], sort_keys=True):
             raise ValueError(f"source replay differs from receipt at {key}")
+        if key in ("level1", "level2"):
+            fifo = observed["packet_fifo"]
+            if any(fifo[field] for field in ("missing_from_packet", "spurious_in_packet", "changed_loads", "earlier")):
+                raise ValueError(f"FIFO transport violates eventual agreement or causality at {key}")
 
 
 def main():
@@ -66,7 +74,7 @@ def main():
     args = parser.parse_args()
     result = records(args.full)
     if args.check:
-        check(result, json.loads(RECEIPT.read_text(encoding="utf-8")), complete=args.full)
+        check(result, strict_json.load(RECEIPT), complete=args.full)
         print("Verified " + ", ".join(result))
     else:
         print("{\n" + ",\n".join(f"  {json.dumps(key)}: {json.dumps(section)}"

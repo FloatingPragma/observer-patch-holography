@@ -162,7 +162,8 @@ queue inspection. The local neighbor reports are faithful, fixed for the
 run, and internally attributed to their origin. Authentication against
 a dishonest neighbor requires another protocol.
 
-The gate covers every observer on both spheres, including isolates. At its
+The gate covers every observer on both spheres. Separate fixtures exercise
+isolated observers and the omission of a closed mark. At its
 own seal the reader must have exactly the reachable origins and their original
 loads and agree with every neighbor report. After sealing it must never
 discover another entry. A missing disclosure must prevent closure if the
@@ -182,13 +183,15 @@ would have an edge leading out. The obligated set therefore contains its
 entire component. Every received origin lies in that component by local
 forwarding. All four faithful reports of each member have arrived. Conversely,
 finite FIFO delivery brings every issued report to every member, so each
-reader seals when issuance is complete. If one report is suppressed, a seal
+reader eventually seals when all reports are issued. If one report is suppressed, a seal
 anywhere in its component would imply possession of that missing report,
 which is impossible.
 
 Each row gives one complete simulated run. The bounds on seal cuts refer to
 the first and last receivers to certify their books. No reader acquired a
-fresh report after its own seal in any of the four runs. [Transport receipt](capacity.json)
+fresh report after its own seal in any of the four runs. The receipt gives
+every owner's seal cut in native address order, with −1 for an owner that
+had not sealed at queue drain. [Transport receipt](capacity.json)
 
 | Native sphere | Disclosure arm | Readers sealed | First and last seal cuts | Broadcasts after sender seal | Directed packets |
 | --- | --- | ---: | --- | ---: | ---: |
@@ -197,10 +200,15 @@ fresh report after its own seal in any of the four runs. [Transport receipt](cap
 | Level 2 | Complete | 320 of 320 | 4–1,271 | 1,794 | 1,037,272 |
 | Level 2 | Slot withheld | 3 of 320 | 4–12 | 10 | 1,036,454 |
 
-The three level 2 readers in the unaffected component sealed at comparisons
-4, 11 and 12. Positive completion is locally observable. Interpreting a
-nonseal as a missing report uses the external queue-drain check. A timeout
-at a receiver cannot distinguish loss from delay.
+In the unaffected level 2 component, readers 115, 113 and 112 sealed at
+comparisons 4, 11 and 12 respectively. Positive completion is locally observable. Interpreting a
+nonseal as a missing report here uses the external queue-drain check.
+With a known upper bound $N$ on the component size, the same synchronous
+service also gives a conservative deadline. At most $4N^2$ broadcasts
+can occur in the component, and every comparison before drain includes
+at least one broadcast. Thus an obligation pending after $4N^2$ comparisons
+cannot be waiting on an issued report under reliable, work-conserving delivery.
+The implemented local reader uses only the disclosures.
 
 For a component of $m>1$ owners with $e$ undirected links and $p$ distinct
 issued reports, the transport makes $mp$ broadcasts and $2ep$ directed
@@ -230,8 +238,10 @@ For the [complete receipt](capacity.json), the full offline replay reads
 the twelve pinned objects from the [native run directory](../runs/README.md).
 The small-sphere [journal producer](../runs/scheduled.cpp) has SHA-256
 `86e4d91159eb0f332b6c3e400acb85fbc04234b05128fa7ff766193c8aeb0835`.
-The receipt checks every archived first arrival against an independent
-implementation of the previous-version rule. [Publisher's producer and archive manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/manifest.json)
+On the four complete spheres, the replay checks every first arrival against
+the previous-version rule. On the four selected journals it verifies the
+pinned files, decodes the recorded ingresses and versions and checks their
+censuses and seal or prefix boundary. [Publisher's producer and archive manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/manifest.json)
 
 ```sh
 python -OB -m model.candidate_laws.reciprocal_seam.v3.transport.replay --full --check
