@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4226,
+  "surface_count": 4231,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -1017,6 +1017,31 @@
     },
     {
       "path": "model/candidate_laws/contrast_memory_spherical_v1/SPEC.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/frame_transport/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/frame_transport/SCORECARD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/frame_transport/SPEC.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/frame_transport/openwave/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/frame_transport/particle_search/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
