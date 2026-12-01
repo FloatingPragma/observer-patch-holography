@@ -13,17 +13,19 @@ import argparse
 import json
 from dataclasses import replace
 from fractions import Fraction
+from collections import deque
 from itertools import combinations, product
 from math import comb, gcd, lcm
 from pathlib import Path
 
 import numpy as np
 from scipy.linalg import block_diag, expm, null_space
+from scipy.optimize import brentq
 
 from model.candidate_laws.contrast_memory_spherical_v1 import law as registered
 from model.candidate_laws.contrast_memory_spherical_v1.common import clean
 from model.candidate_laws.interval_echo import candidate as echo
-from model.evaluation import evaluate, repair_band
+from model.evaluation import evaluate, patch_spatial_readout, repair_band
 from model.executable_model import carrier, rotations
 from model.executable_model.carrier import automorphisms
 
@@ -743,13 +745,122 @@ def matter():
     return out
 
 
+def oriented_faces(neighbours):
+    """The triangles of an inferred neighbour graph, oriented alike across every shared edge."""
+    triangles = [t for t in combinations(range(len(neighbours)), 3) if all(neighbours[a, b] for a, b in combinations(t, 2))]
+    oriented, todo = {0: triangles[0]}, deque([0])
+    while todo:
+        a, b, c = oriented[todo.popleft()]
+        for x, y in ((a, b), (b, c), (c, a)):
+            for j, t in enumerate(triangles):
+                if j not in oriented and x in t and y in t:
+                    oriented[j] = (y, x, next(v for v in t if v not in (x, y)))
+                    todo.append(j)
+    if len(oriented) != len(triangles):
+        raise ValueError('The inferred triangles do not form one surface')
+    return [oriented[j] for j in range(len(triangles))]
+
+
+def infer_with_flux(calibration, fluxes=range(11)):
+    """The registered inverse with one more model parameter: an equal flux through every inferred triangle.
+
+    The reader sees an anonymous table of arrival probabilities. It infers the neighbours as the registered
+    inverse does, orients the triangles of that graph, and fits the hop angle for each whole number of twentieths
+    of a turn through every triangle. It returns the least such flux whose table reproduces the calibration.
+    The fluxes q, −q and 10 ± q give the same sharp tables.
+    """
+    n = len(calibration)
+    off_diagonal = np.sort(calibration[np.triu_indices(n, k=1)])
+    gap = np.argmax(np.diff(off_diagonal))
+    neighbours = calibration > np.mean(off_diagonal[gap:gap + 2])
+    np.fill_diagonal(neighbours, False)
+    edges = [(a, b) for a in range(n) for b in range(a + 1, n) if neighbours[a, b]]
+    faces = oriented_faces(neighbours)
+    curl = np.zeros((len(faces), len(edges)))
+    for f, (a, b, c) in enumerate(faces):
+        for x, y in ((a, b), (b, c), (c, a)):
+            curl[f, edges.index((min(x, y), max(x, y)))] = 1 if x < y else -1
+    for flux in fluxes:
+        through = np.full(len(faces), 2 * np.pi * flux / 20)
+        through[0] -= through.sum()                              # the same flux modulo a whole turn
+        link = np.linalg.lstsq(curl, through, rcond=None)[0]
+        hops = np.zeros((n, n), complex)
+        for (a, b), value in zip(edges, link):
+            hops[b, a], hops[a, b] = np.exp(1j * value), np.exp(-1j * value)
+        generator = np.diag(neighbours.sum(axis=1)) - hops
+
+        def residual(angle):
+            return np.mean(patch_spatial_readout.transitions(generator, angle)[neighbours] - calibration[neighbours])
+
+        if residual(0) * residual(.2) > 0:
+            continue
+        angle = brentq(residual, 0, .2, xtol=1e-14)
+        if np.allclose(patch_spatial_readout.transitions(generator, angle), calibration, rtol=0, atol=1e-10):
+            return flux, angle, generator, len(edges)
+    raise ValueError('No equal-hop generator with one flux through every triangle reproduces the calibration table')
+
+
+def local_directions():
+    """The registered spatial readout on one sharp load of each species, from anonymous arrival tables."""
+    labels = np.random.default_rng(38611).permutation(PORTS)        # the registered relabelling of the ports
+    exposure = 1 / 8                                                # the registered exposure
+    values, vectors = np.linalg.eigh(carrier.cell().laplacian().toarray())
+    slow = vectors[:, np.isclose(values, 5 - np.sqrt(5))]
+    gram = 4 * (slow @ slow.T)[np.ix_(labels, labels)]              # Gram matrix of the port directions
+    out = {'instrument': 'one sharp load at each port on separate trials, read at its final port; the reader sees '
+                         'relabelled arrival probabilities at the registered exposure 1/8 and at twice and three times it',
+           'reader': 'model/evaluation/patch_spatial_readout.py'}
+    for s in law.SPECIES:
+        generator = law.cell_cost(s)
+
+        def record(t):
+            table = patch_spatial_readout.transitions(generator, t)
+            if not np.allclose(table.sum(axis=0), 1, rtol=0, atol=1e-12):
+                raise ArithmeticError('the detector omits an outcome')
+            return table[np.ix_(labels, labels)]
+
+        calibration = record(exposure)
+        projector, multiplicity = patch_spatial_readout.slow_projector(calibration)
+        scale = np.sqrt(projector.diagonal())
+        normalized = projector / np.outer(scale, scale)
+        residuals = [dev(4 * projector - gram)]
+        try:
+            angle, laplacian, _, _, _ = patch_spatial_readout.infer(calibration)
+            registered_inverse = {'returns': True, 'fitted_edges': int(-np.triu(laplacian, k=1).sum()),
+                                  'fitted_hop_angle': r6(angle)}
+        except ValueError:
+            registered_inverse = {'returns': False,
+                                  'largest_difference_to_the_table_of_the_registered_load': float(
+                                      f'{np.abs(calibration - patch_spatial_readout.transitions(law.cell_cost(law.REGISTERED), exposure)[np.ix_(labels, labels)]).max():.3g}')}
+        flux, angle, model, edges = infer_with_flux(calibration)
+        held = []
+        for multiplier in (2, 3):
+            observed = record(multiplier * exposure)
+            independent, held_multiplicity = patch_spatial_readout.slow_projector(observed)
+            residuals += [dev(independent - projector),
+                          dev(patch_spatial_readout.transitions(model, multiplier * angle) - observed)]
+            held.append({'relative_exposure': multiplier, 'independently_read_multiplicity': held_multiplicity})
+        out[s.name] = {
+            'multiplicity_of_the_slowest_nonconstant_response': multiplicity,
+            'best_two_component_relative_gram_error': r6(
+                np.linalg.norm(np.linalg.svd(normalized, compute_uv=False)[2:]) / np.linalg.norm(normalized)),
+            'registered_equal_hop_inverse': registered_inverse,
+            'inverse_with_one_flux_through_every_triangle': {
+                'fitted_flux_in_twentieths_of_a_turn': int(flux), 'fitted_edges': edges, 'fitted_hop_angle': r6(angle),
+                'held_probabilities_predicted': 2 * PORTS * PORTS},
+            'held': held,
+            'largest_residual_below': bounded(residuals),
+        }
+    return out
+
+
 SECTIONS = {
     'registers': registers, 'interval_echo_identity': interval_echo_identity, 'seam_law': seam_law,
     'harness_by_species': harness, 'rotation_products': rotation_products, 'band': band, 'records': records,
     'local_operations': local_operations,
     'flow': flow, 'public_events': public_events, 'port_turn_service': port_turn_service,
     'central_words': central_words, 'matter': matter, 'frames': frames.run,
-    'gateways': gateways.run,
+    'gateways': gateways.run, 'local_directions': local_directions,
 }
 
 

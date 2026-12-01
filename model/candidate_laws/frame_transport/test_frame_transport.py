@@ -248,3 +248,66 @@ def test_one_prepared_content_persists_and_is_found_by_other_observers():
         assert kept['first_round_in_which_the_block_is_gone'] == [None] * 3
         assert min(kept['observers_that_held_the_whole_block']) > 1
         assert control['first_round_in_which_the_block_is_gone'] == [1, 1, 1]
+
+
+def test_the_class_of_a_content_is_the_signed_sum_of_the_registers_of_its_gateways():
+    # The carried class is a function of the shared record, for every pair of contents and both values of the bit.
+    blocks = [(a, b) for a in range(4) for b in range(3)]
+    for (a1, b1), (a2, b2), bit in product(blocks, blocks, (0, 1)):
+        record = (a1 - a2, b1 - b2, bit)
+        wa = int(np.sign(record[0])) * (abs(record[0]) >= 2)
+        wb = int(np.sign(record[1])) * (abs(record[1]) >= 2)
+        first, second = (a1 - wa, b1 - wb), (a2 + wa, b2 + wb)
+        if bit:
+            first, second = second, first
+        carried = gateways.twist(record)
+        assert (gateways.klass(*second) - gateways.klass(a2, b2)) % 6 == carried
+        assert (gateways.klass(a1, b1) - gateways.klass(*first)) % 6 == carried
+    report = gateways.class_register()
+    assert report == RECEIPT['gateways']['class_register']
+    for level in gateways.LEVELS:
+        for run in report[f'level_{level}'].values():
+            assert run['ends_of_services_checked'] > 0 and run['regions_checked'] == 4 * 20 * 4 ** level
+            assert run['class_differs_from_start_plus_signed_registers_at'] == 0
+            assert run['carried_class_differs_from_the_change_at_an_end_at'] == 0
+            assert run['class_inside_differs_from_the_registers_on_the_boundary_in'] == 0
+            assert len(set(run['sum_of_all_classes_modulo_six_at_start_and_end'])) == 1
+    assert report['every_write_keeps_the_class_sum'] and len(report['writes_by_classes_before_and_after']) == 21
+    assert report['writes_that_make_a_conjugate_pair_from_two_contents_of_class_zero'] == 10
+    assert report['writes_that_end_in_two_contents_of_class_zero'] == 0
+
+
+def test_loops_of_observers_carry_rotations_of_every_order():
+    expected = {0: {'1': 2, '2': 3, '3': 5, '5': 2}, 1: {'1': 12, '2': 18, '3': 12, '5': 0},
+                2: {'1': 84, '2': 16, '3': 18, '5': 44}}
+    for level in gateways.LEVELS:
+        stored = RECEIPT['gateways'][f'level_{level}']['loops_of_observers']
+        loops = gateways.loops_of_observers(gateways.Sphere(level))
+        assert stored['of_five_observers'] == sum(size == 5 for size, _ in loops) == 12
+        assert stored['of_six_observers'] == sum(size == 6 for size, _ in loops) == 10 * 4 ** level - 10
+        assert stored['by_order_of_the_rotation_around_the_loop'] == expected[level]
+        assert {str(o): sum(order == o for _, order in loops) for o in (1, 2, 3, 5)} == expected[level]
+
+
+def test_the_registered_reader_finds_three_directions_in_the_port_records_of_every_species():
+    report = witness.local_directions()
+    assert report == RECEIPT['local_directions']
+    for species in law.SPECIES:
+        entry = report[species.name]
+        assert entry['multiplicity_of_the_slowest_nonconstant_response'] == 3
+        assert [h['independently_read_multiplicity'] for h in entry['held']] == [3, 3]
+        assert entry['best_two_component_relative_gram_error'] == 0.57735
+        assert entry['largest_residual_below'] == witness.BOUND
+        assert entry['inverse_with_one_flux_through_every_triangle']['fitted_edges'] == 30
+        assert entry['inverse_with_one_flux_through_every_triangle']['fitted_hop_angle'] == 0.0625
+    assert report['registered']['registered_equal_hop_inverse'] == {
+        'returns': True, 'fitted_edges': 30, 'fitted_hop_angle': 0.0625}
+    assert not report['a']['registered_equal_hop_inverse']['returns']
+    assert not report['b']['registered_equal_hop_inverse']['returns']
+    assert [report[s.name]['inverse_with_one_flux_through_every_triangle']['fitted_flux_in_twentieths_of_a_turn']
+            for s in law.SPECIES] == [0, 2, 3]
+    # Control: a model class without the flux of the +2 load does not reproduce its table.
+    table = np.abs(expm(-1j * law.cell_cost(law.A) / 8)) ** 2
+    with pytest.raises(ValueError):
+        witness.infer_with_flux(table, fluxes=(0, 1, 3, 4, 5))
+    assert witness.infer_with_flux(table)[0] == 2

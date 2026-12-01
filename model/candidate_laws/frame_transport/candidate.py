@@ -70,7 +70,9 @@ PARAMETERS = {
                                            'observers',
                                   'exchange': 'whole contents of the two observers on one fair bit',
                                   'order': 'the colours of the gateways',
-                                  'charts': 'from the incidence of the cell and the three gateway ports of each end'},
+                                  'charts': 'from the incidence of the cell and the three gateway ports of each end',
+                                  'class_register': 'the sum over the services of a gateway of the class carried '
+                                                    'across it, a function of the shared records'},
                         'provenance': 'designed',
                         'quantity': 'declared service of a gateway on the framed contents of its two observers',
                         'note': 'through the one seam of a gateway the exchange of whole contents is a word of twelve '
