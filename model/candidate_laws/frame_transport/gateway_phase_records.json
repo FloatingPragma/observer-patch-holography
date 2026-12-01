@@ -70,10 +70,14 @@
           "state_norm_error_ppb": 135303,
           "TV_lower_ppm": 177848,
           "selected_port_difference_lower_ppm": 2208,
+          "launch_return_published_minus_twisted_lower_ppm": 566,
           "binary_test": {
             "shots": 317,
             "event_size": 118,
-            "minimum_hits_for_published": 183
+            "minimum_hits_for_published": 183,
+            "event_mask_lsb0_hex": "6e0496c3a83b2f981e438604debbe780cac84edf34685566df2b59ee8701",
+            "published_hit_probability_lower_ppb": 663646401,
+            "twisted_hit_probability_upper_ppb": 485797640
           }
         }
       ],
@@ -205,10 +209,14 @@
           "state_norm_error_ppb": 260473,
           "TV_lower_ppm": 61051,
           "selected_port_difference_lower_ppm": 359,
+          "launch_return_published_minus_twisted_lower_ppm": 2815,
           "binary_test": {
             "shots": 2683,
             "event_size": 520,
-            "minimum_hits_for_published": 1439
+            "minimum_hits_for_published": 1439,
+            "event_mask_lsb0_hex": "9f6b0a3623f97faae000508d292311a486c4100828fffb7742f7bfed783a16b8a700e00f5efd0ffdff5e02d07f004005ff0f83feffff7f9d76210e00000400621f42f75fffffff7e002828fd8f002071eee3efbf21e0ff01c0007d3b81dbfeff58cbb7690b20f74f00ffdfdf003094efeffffcf0ffffefdf",
+            "published_hit_probability_lower_ppb": 566521798,
+            "twisted_hit_probability_upper_ppb": 505470508
           }
         }
       ],
@@ -460,10 +468,14 @@
           "state_norm_error_ppb": 519157,
           "TV_lower_ppm": 81989,
           "selected_port_difference_lower_ppm": 1065,
+          "launch_return_published_minus_twisted_lower_ppm": 5289,
           "binary_test": {
             "shots": 1488,
             "event_size": 861,
-            "minimum_hits_for_published": 895
+            "minimum_hits_for_published": 895,
+            "event_mask_lsb0_hex": "8e6f2a3223bfc008ccd3d5dd5db3ef54d3ffdffdffdf6d7fe94ffeac2f3aaa040020000000f0ff0090af000000ac07000034c00843c01208c0030400fcf0fffaffff00c0c4daafca104008fffb77dfffffdfffffdfff79ffffff58f3ffffffff42ffbffd783aff4f00ffdfdf0000065000009d0700004005010600ff0fe000000000000000f07f0088004000000c0e00f70d0047080002002000000100200c846221002026530f00000000000004fd0d00004000000000000000500004000000ffffffe1f97ff60c00f7af4b000000000000ff0f0000c0d800d0520000000058ac7974b70000000000008e080000a0180000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000004c229222200800c0410e0c0000000000000000b0e2000000003ff05efdff0020f4797f4f000000000000000000000000ff3f4a0cf0df0000000000000000000000000000000000008904000000000000000000000000000200000000000000000030fa481e0000b000ff2700",
+            "published_hit_probability_lower_ppb": 642469973,
+            "twisted_hit_probability_upper_ppb": 560480112
           }
         }
       ],

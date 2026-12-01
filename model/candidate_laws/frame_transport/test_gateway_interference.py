@@ -1,4 +1,6 @@
 from collections import Counter
+from fractions import Fraction
+import json
 
 import networkx as nx
 import numpy as np
@@ -7,7 +9,7 @@ import sympy as sp
 from scipy.linalg import eigh
 from scipy.stats import binom
 
-from . import gateway_release as release, law
+from . import gateway_interference as replay, gateway_release as release, gateway_release_bound as bounds, law
 from .gateway_flux import Loops, apparatus
 from .gateway_meter import Meter, TRIALS, decode, decode_counts, templates
 from .gateway_release_bound import certificate
@@ -75,10 +77,72 @@ def test_an_oriented_reference_is_needed_and_unphysical_controls_are_rejected():
     for bad in ({tuple(path[:2]): 0.25}, {(-1,500): 1}, {tuple(path[1::-1]): True}):
         with pytest.raises(ValueError):
             meter.ports(law.B, path, bypass, bad)
+    gate = tuple(sorted(path[:2]))
+    for residue in (np.uint64(10), np.iinfo(np.int64).min, np.uint64(2**64 - 1)):
+        for route in (path, path[::-1]):
+            actual = meter.ports(law.B, route, bypass, {gate: residue})
+            expected = meter.ports(law.B, route, bypass, {gate: int(residue) % law.MOD})
+            np.testing.assert_array_equal(actual, expected)
     with pytest.raises(ValueError, match='unused bypass'):
         meter.ports(law.B, path, path[1], {})
     with pytest.raises(ValueError, match='nonseam'):
         meter.ports(law.B, (path[0], loops.car.n+1, path[0]), bypass, {})
+
+
+def test_permuted_passive_detectors_fail_even_when_aggregate_bounds_survive(monkeypatch):
+    loops = Loops(1)
+    native = bounds._history
+    detector = release.first_arrival(loops.car, loops.walks[0][0], tuple(sorted(loops.walks[0][:2])))['port']
+    labels = np.arange(loops.car.n)
+    other = labels[labels != detector]
+    labels[other] = other[::-1]
+
+    def relabelled(*args):
+        for counts in native(*args):
+            yield counts[labels]
+
+    monkeypatch.setattr(bounds, '_history', relabelled)
+    with pytest.raises(ArithmeticError, match='labelled native port'):
+        release.summary(loops)
+
+
+@pytest.mark.parametrize('level', [0, 1, 2])
+def test_exported_decision_on_the_labelled_native_distributions(level, monkeypatch, capsys):
+    loops = Loops(level)
+    monkeypatch.setattr('sys.argv', ['gateway_interference', '--passive-test', str(level)])
+    replay.main()
+    rule = json.loads(capsys.readouterr().out)
+    start, end = loops.walks[0][:2]
+    assert (rule['cells'], rule['charge'], rule['initial_port'], rule['twisted_gateway'],
+            rule['twist_in_twentieths'], rule['exposure']) == (loops.car.cells, -3, start, [start, end], 10, 20)
+    mask = int.from_bytes(bytes.fromhex(rule['event_mask_lsb0_hex']), 'little')
+    ports = [i for i in range(loops.car.n) if mask & (1 << i)]
+    assert rule['event_ports'] == ports
+    assert mask.bit_count() == len(ports) == rule['event_size']
+    _, records = release.releases(loops)
+    p, q = records['b'][:, -1, :][:, ports].sum(axis=1)
+    lo = Fraction(rule['published_hit_probability_lower_ppb'], 10**9)
+    hi = Fraction(rule['twisted_hit_probability_upper_ppb'], 10**9)
+    assert p >= float(lo) > float(hi) >= q
+    n, k = rule['shots'], rule['minimum_hits_for_published']
+    margin = min(lo - Fraction(k-1, n), Fraction(k, n) - hi)
+    assert margin > 0 and 2*n*margin**2 >= 5
+    assert max(binom.cdf(k-1, n, p), binom.sf(k-1, n, q)) < np.exp(-5)
+
+
+def test_passive_command_rejects_receipt_with_exchanged_detector_ids(tmp_path, monkeypatch):
+    stored = json.loads(replay.RECEIPT.read_text(encoding='utf-8'))
+    rule = stored[0]['passive_half_turn_test']['certified_free_readings'][-1]['binary_test']
+    mask = bytearray.fromhex(rule['event_mask_lsb0_hex'])
+    assert (mask[0] & 3) in (1, 2)
+    mask[0] ^= 3
+    rule['event_mask_lsb0_hex'] = mask.hex()
+    altered = tmp_path / 'receipt.json'
+    altered.write_text(json.dumps(stored), encoding='utf-8')
+    monkeypatch.setattr(replay, 'RECEIPT', altered)
+    monkeypatch.setattr('sys.argv', ['gateway_interference', '--passive-test', '0'])
+    with pytest.raises(SystemExit, match='stored detector event'):
+        replay.main()
 
 
 def test_exact_arrival_polynomial_against_individually_enumerated_shortest_paths():

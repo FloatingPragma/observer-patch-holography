@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 
 from . import gateway_release, law
-from .gateway_release_bound import certificate
+from .gateway_release_bound import event_ports
 from .gateway_flux import Loops, apparatus
 from .gateway_meter import Meter, TRIALS, check, decode, decode_counts, templates
 
@@ -121,9 +121,14 @@ def main():
     args = parser.parse_args()
     if args.passive_test is not None:
         loops = Loops(args.passive_test)
+        result = gateway_release.summary(loops)['certified_free_readings'][-1]['binary_test']
+        archived = json.loads(RECEIPT.read_text(encoding='utf-8'))[args.passive_test]
+        if result != archived['passive_half_turn_test']['certified_free_readings'][-1]['binary_test']:
+            raise SystemExit('passive decision rule differs from the stored detector event')
         start, end = loops.walks[0][:2]
-        witness = gateway_release.first_arrival(loops.car, start, tuple(sorted((start,end))))
-        print(json.dumps(certificate(loops, witness['port'], include_event=True)[-1]['binary_test']))
+        print(json.dumps({'cells': loops.car.cells, 'charge': law.B.load, 'initial_port': start,
+                          'twisted_gateway': [start, end], 'twist_in_twentieths': 10, 'exposure': 20,
+                          **result, 'event_ports': event_ports(result)}))
         return
     if args.free_ports is not None:
         _, records = gateway_release.releases(Loops(args.free_ports))

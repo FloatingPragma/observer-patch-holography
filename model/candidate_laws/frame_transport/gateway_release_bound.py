@@ -1,7 +1,7 @@
 """Integer Taylor propagation with a rational error budget for a passive port comparison."""
 from fractions import Fraction
 from functools import lru_cache
-from math import ceil, factorial, isqrt
+from math import ceil, factorial, floor, isqrt
 
 from mpmath import iv
 import numpy as np
@@ -67,7 +67,19 @@ def _history(car, start, gate, twist):
             yield x*x + y*y
 
 
-def certificate(loops, port, include_event=False):
+def event_ports(rule):
+    """Unpack the receipt's ascending port IDs, with bit zero assigned to the least ID in each byte."""
+    packed = np.frombuffer(bytes.fromhex(rule['event_mask_lsb0_hex']), dtype=np.uint8)
+    return np.flatnonzero(np.unpackbits(packed, bitorder='little')).tolist()
+
+
+def _port_difference(left, right, port, error):
+    a, b = int(left[port]), int(right[port])
+    budget = 2*error*Fraction(isqrt(a)+isqrt(b)+2, Q) + 2*error**2
+    return Fraction(a-b, Q**2), budget
+
+
+def certificate(loops, port, include_event=False, native_records=None):
     start, end = loops.walks[0][:2]
     gate = tuple(sorted((start,end)))
     histories = [_history(loops.car, start, gate, twist) for twist in (0,10)]
@@ -80,13 +92,20 @@ def certificate(loops, port, include_event=False):
     output = []
     for steps, left, right in zip((4,20,80), *histories, strict=True):
         error = steps*step_error
+        if native_records is not None:
+            for counts, probabilities in zip((left, right), native_records[:, len(output)], strict=True):
+                # Taking componentwise absolute values contracts vector distance.
+                discrepancy = np.linalg.norm(np.sqrt(counts)/Q - np.sqrt(probabilities))
+                if not discrepancy <= float(error):
+                    raise ArithmeticError('integer history disagrees with labelled native port probabilities')
         # A binary event chosen by the predicted sign remains an available test on the full port record.
         event = np.flatnonzero(left > right)
         masses = [sum(int(p[j]) for j in event) for p in (left,right)]
-        lower = Fraction(masses[0]-masses[1],Q**2) - 2*error*(2+error)
-        a, b = int(left[port]), int(right[port])
-        amplitude_bound = Fraction(isqrt(a)+isqrt(b)+2,Q)
-        single = Fraction(abs(a-b),Q**2) - 2*error*amplitude_bound - 2*error**2
+        published_min = Fraction(masses[0],Q**2) - error*(2+error)
+        twisted_max = Fraction(masses[1],Q**2) + error*(2+error)
+        lower = published_min - twisted_max
+        delta, budget = _port_difference(left, right, port, error)
+        single = abs(delta) - budget
         row = {'state_norm_error_ppb': ceil(error*10**9),
                'TV_lower_ppm': max(0, int(max(lower,single)*10**6)),
                'selected_port_difference_lower_ppm': max(0, int(single*10**6))}
@@ -94,9 +113,20 @@ def certificate(loops, port, include_event=False):
             if lower <= 0:
                 raise ArithmeticError('the precomputed passive event cannot distinguish the two laws')
             shots = ceil(10/lower**2)
-            row['binary_test'] = {'shots': shots, 'event_size': len(event),
-                                  'minimum_hits_for_published': ceil(shots * Fraction(sum(masses), 2*Q**2))}
+            cutoff = ceil(shots * Fraction(sum(masses), 2*Q**2))
+            p_min = floor(published_min*10**9)
+            p_max = ceil(twisted_max*10**9)
+            margin = min(Fraction(p_min,10**9) - Fraction(cutoff-1, shots),
+                         Fraction(cutoff, shots) - Fraction(p_max,10**9))
+            if margin <= 0 or 2*shots*margin**2 < 5:
+                raise ArithmeticError('the reported event bounds do not certify the integer hit threshold')
+            launch, budget = _port_difference(left, right, start, error)
+            row['launch_return_published_minus_twisted_lower_ppm'] = floor((launch-budget)*10**6)
+            row['binary_test'] = {'shots': shots, 'event_size': len(event), 'minimum_hits_for_published': cutoff,
+                                  'event_mask_lsb0_hex': np.packbits(left > right, bitorder='little').tobytes().hex(),
+                                  'published_hit_probability_lower_ppb': p_min,
+                                  'twisted_hit_probability_upper_ppb': p_max}
             if include_event:
-                row['binary_test']['event_ports'] = event.tolist()
+                row['binary_test']['event_ports'] = event_ports(row['binary_test'])
         output.append(row)
     return output

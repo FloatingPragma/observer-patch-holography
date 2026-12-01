@@ -108,7 +108,7 @@ def summary(loops):
     original, twisted = readings['b']
     port_probabilities = np.column_stack((original[:, witness['port']], twisted[:, witness['port']]))
     variation = abs(original - twisted).sum(axis=1)/2
-    bounds = certificate(loops, witness['port'])
+    bounds = certificate(loops, witness['port'], native_records=readings['b'])
     if not bounds[-1]['selected_port_difference_lower_ppm']:
         raise ArithmeticError('the selected detector fails to resolve the twist at exposure 20')
     for i, bound in enumerate(bounds):
