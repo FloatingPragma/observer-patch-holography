@@ -32,6 +32,55 @@ def _close(value, expected, what):
         raise ArithmeticError(what)
 
 
+def check_port_branches(kraus, species, chart, exchange):
+    """Identify both marginals of each labelled rank-one branch in port order.
+
+    The independent instrument embeds the code and projects onto each addressed
+    port coordinate. For a pair its row order is (first-species port, second-
+    species port), with the second label varying fastest.
+    """
+    source, destination = np.ones((1, 1)), np.ones((1, 1))
+    for kind in species:
+        rows = turns.code(kind)
+        source = np.kron(source, rows)
+        destination = np.kron(destination, rows[list(chart)] if exchange else rows)
+    if kraus.shape != (len(source), source.shape[1], source.shape[1]):
+        raise ArithmeticError("wrong number or dimension of labelled port branches")
+    adjoint = kraus.conj().transpose(0, 2, 1)
+    _close(adjoint @ kraus, source.conj()[:, :, None] * source[:, None, :],
+           "wrong input effect for a named port")
+    # Each destination ray has the same norm as the corresponding source
+    # row. These two outer products determine this rank-one operation up to
+    # its unobservable outcome phase.
+    _close(kraus @ adjoint, destination.conj()[:, :, None] * destination[:, None, :],
+           "wrong conditional output for a named port")
+
+
+class _ChoosePort:
+    def __init__(self, port, probabilities):
+        self.port = port
+        self.probabilities = probabilities
+
+    def choice(self, size, *, p):
+        if size != law.PORTS or p[self.port] <= 0:
+            raise ArithmeticError("unsupported native port draw")
+        _close(p, self.probabilities, "wrong native categorical port law")
+        return self.port
+
+
+def check_emitted_ports(species):
+    """Check the emitted label at every supported native draw on every owned input."""
+    basis = turns.code(species)
+    embedding = basis @ basis.conj().T
+    for source in range(law.PORTS):
+        probabilities = abs(embedding[:, source]) ** 2 / embedding[source, source].real
+        for port in np.flatnonzero(probabilities > 1e-12):
+            reported, norm = gateways.read(species, (source,), _ChoosePort(port, probabilities))
+            if reported != (port,):
+                raise ArithmeticError("native reader emitted a different port label")
+            _close(norm, 1, "native port reader lost probability")
+
+
 def reference_test(kraus, route):
     """Check all labelled Choi blocks and the mixture after the labels are forgotten."""
     dim = route.shape[0]
@@ -71,11 +120,14 @@ def run():
     """All proper charts, including the reverse of every crossing, and both bit values."""
     maps = gateways.group()[0]
     data = {}
+    for kind in law.FRAMED:
+        check_emitted_ports(kind)
     for species in ((law.A,), (law.B,), law.FRAMED):
         for exchange in (False, True):
             # A zero bit retains both cells' contents for every chart.
             for chart in (maps if exchange else [tuple(range(law.PORTS))]):
                 kraus, route = _instrument(species, chart, exchange)
+                check_port_branches(kraus, species, chart, exchange)
                 fidelity, distance = reference_test(kraus, route)
         data["+".join(s.name for s in species)] = {
             "code_dimension": route.shape[0],
