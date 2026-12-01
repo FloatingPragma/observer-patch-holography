@@ -20,6 +20,22 @@ sphere. Observer counts in the table refer to the recorded core for a slice
 and the entire sphere for a whole-sphere run. Private S3 requires authorized
 AWS credentials.
 
+<!-- reciprocal-seam-v3-recordings:start -->
+## Reciprocal Seam v3 · individual observer recordings
+
+Each v3 journal identifies the originating observer, its first measured sharp reading, the supplying native gateway and the first local version at which the receiving observer acquired that reading. The terminal material detector and its booked clock exposure are separate records. Slice histories end before the first reachable reporting halo. [Anonymous downloads and SHA-256 catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/catalogue.json) · [Atlas files](https://floatingpragma.ai/experiments/lss202-files.html#reciprocal-seam-v3) · [Four named-observer experiments and next tests](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/manifest.json)
+
+The read-only API returns the registered coverage per run. For a receiving observer at Level 2 it returns that observer’s journal entries at a specified local version. The Level 10 and Level 202 examples query published large-sphere or slice records. [API catalogue](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) · [Observer 13 at local version 3](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level2/observers/13/journal/3) · [Level 10 final productive arrival](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level10/journal/6143) · [One central reading at Level 202 version 3,000](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/journal/3000?limit=1)
+
+| Dataset | Recording coverage | Download |
+|---|---|---|
+| Levels 1–4 | Native material and all individual journals to seal on spheres of 80, 320, 1,280 and 5,120 observers | [Complete-sphere archive manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/manifest.json) |
+| Level 8 | One complete journal on 1,310,720 observers. Observer 0 sealed at version 1,536 | [Journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level8/level8-observer0-journal.npz) |
+| Level 10 | All 20,971,520 material rows and first two journal comparisons across active observers. Observer 0 sealed at version 6,144 | [First two comparisons](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level10/level10-all-observers-prefix.json) · [Selected journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level10/level10-observer0-journal.npz) |
+| Level 15 native patch | 901 reporting observers in a buffered 8,326-observer patch. Selected prefix through version 24, checked with a second buffer | [Native material, journal and route](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level15-patch/manifest.json) |
+| Level 202 slices | At core radius 2,582 the central observer recorded 9,710,871 origins. Enlarging the core to radius 3,000 reproduced them exactly and extended the same history to 13,113,716 origins | [Original journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r2582/level202-central-journal.npz) · [Enlarged journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level202-r3000/level202-central-journal.npz) · [Independent cloud replay](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/independent-cloud-replay.json) |
+<!-- reciprocal-seam-v3-recordings:end -->
+
 ## joined law
 
 ### Reciprocal Seam v2 · Current coupled observer records
