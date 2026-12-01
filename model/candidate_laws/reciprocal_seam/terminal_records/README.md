@@ -2,7 +2,7 @@
 
 The [Reciprocal Seam v1 specification](../replay/V1_SPEC.md) writes a signed record when a double and a vacancy meet on a blank work seam. It gives the two single stocks an antisymmetric weak state. Three booked exchanges then carry both stocks to their detectors. At cut 14 the apparatus measures both ends along the same Cartesian axis on three separate preparations. The formation counts, classical instruction model and detector bound below apply to this menu. [V1 inputs and rejection rules](PROTOCOL.md)
 
-Coupled v2 has a three-cut acquisition. Its chart and signed port exposures can rotate a weak stock before a Cartesian spin read. Its 24 additional analyzers read the five-level code against a held reference. Applying a Bell test there requires identifying independently selectable endpoint settings and their joint outcomes on the v2 bookings. [Coupled specification](../SPEC.md) · [Coupled detector tables](../coupled/make_tables.py)
+Coupled v2 has a three-cut acquisition. Its chart and signed port exposures can rotate a weak stock. The endpoint readers sample Cartesian spin settings on separate random streams and retain both outcome bits. Its 24 additional analyzers read the five-level code against a held reference. A Bell comparison on v2 would need the effective spin directions and corresponding joint returns for a common enrollment under its own operations. [Coupled specification](../SPEC.md) · [Coupled bookings](../coupled/coupled_run.cpp) · [Detector tables](../coupled/make_tables.py)
 
 ## What survives in the records
 
