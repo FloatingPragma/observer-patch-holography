@@ -234,3 +234,6 @@ def test_the_gateway_service_keeps_totals_and_gives_the_same_records_in_every_or
     assert shared == records and max(abs(x - 1) for x in norms) < 1e-12
     assert all(len(events) == 3 * len(records) for events in history)
     assert report['level_0']['port_readings']['shared_records_equal_to_the_count_law']
+    bands = report['level_2']['port_records_one_event_apart']['covariance_per_direction_of_each_band_of_port_deviations']
+    assert bands['a']['3'] > 4 * bands['a']['5'] > 40 * abs(bands['a']["3'"])
+    assert bands['b']["3'"] > 20 * max(abs(bands['b']['3']), abs(bands['b']['5']))

@@ -1588,6 +1588,24 @@
      ],
      "three_random_orders_of_service_give_the_same_records": true
     }
+   },
+   "port_records_one_event_apart": {
+    "seed": 11,
+    "events_of_one_observer": 159,
+    "covariance_per_direction_of_each_band_of_port_deviations": {
+     "a": {
+      "pairs_of_records": 50497,
+      "3": 0.020809,
+      "5": 0.004362,
+      "3'": 0.000229
+     },
+     "b": {
+      "pairs_of_records": 47067,
+      "3": 0.000428,
+      "5": 1.8e-05,
+      "3'": 0.013825
+     }
+    }
    }
   }
  }

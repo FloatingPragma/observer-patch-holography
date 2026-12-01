@@ -33,6 +33,8 @@ The five least-cost levels of one cell are three levels of the +2 load and two l
 
 The twelve blocks hold 32 patterns. Every block is one multiplet. The patterns by class 0 to 5 number 4, 6, 6, 4, 6 and 6, as in the [class theorem of the particle paper](../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex). An observer reads the two counts of its content, which name the block, and the ports of its loads. The full turn of the cell gives −1 on the blocks with one −3 load and +1 on the others.
 
+The fillings are those of loads that do not act on each other. The registered candidate keeps Interval Echo's agreement energy of 8 on the framed loads; with it 8 of the 11 fillings of one cell have the number of states of the exterior algebra and 5 also obey the brackets of the twelve turns, and with none all 11 do. [Receipt, section matter](../results.json)
+
 ## The writes that change a content
 
 A gateway writes when the counts of a framed species at its two observers differ by two or more: one load moves to the observer with fewer. Of the 78 pairs of blocks, 37 admit a write. Each of them keeps the class sum modulo six, in 21 channels by class. A write with two +2 loads beside none turns the conjugate of u_R into two d_R. A write with two −3 loads beside none turns the conjugate of e_R into two blocks with the labels of the conjugate of L. The exchange of whole contents changes no block.
