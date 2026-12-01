@@ -6,6 +6,8 @@ The frozen component reviews establish two narrower readings. Suppressing the ge
 
 The earlier nearby-receiver particle–hole protocol retains the complete highest-pair departure channel, with probability 1/20,736 on all original starts. Its scoped clock-energy receipt precedes the source-time and matched-port attachments above. The separate frozen supplement preserves those exact records and its original review disposition. [Charged-defect removal, complete records and finite proof](particle_hole/README.md)
 
+On the independently measured one-end hold, a drop from the higher cold placement to the lower one can pay an additive orbital receiver only by raising its total clear rung number by one and lowering its marked rung number by one. An initially cold receiver therefore excludes that payment for every closed energy-conserving coupling on these spectra. Two interactions that agree on the commissioned first-rung pulse give opposite terminal results on a clear middle and marked upper preparation. [Selection rule, clock uncertainty and distinguishing experiment](orbital_exchange/README.md)
+
 The [bound parallel research supplement](../review_packets/particle_parallel_research/README.md) includes the complete evidence and scoped reviews, with a standard-library reader that reconstructs the departure counts. It provides no full-row filing clearance.
 
 The [selected RER theorem chain](../PARTICLE_THEOREM_CHAIN.md#ow-08-pair-annihilation-to-radiation) identifies the coupled-action and radiation-mode premises for this pair source. A finite implication with measured antecedents can establish outgoing radiation without a directly sensitive radiation detector.

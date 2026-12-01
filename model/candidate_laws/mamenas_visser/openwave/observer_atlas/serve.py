@@ -278,6 +278,7 @@ SOURCES = {
     "held_transfer": ("OW-26 held strain comparison", OPENWAVE / "gravity_geometry/row26_stationarity/proper_ball/HELD_TRANSFER.md"),
     "ow08_status": ("OW-08 scientific filing assessment", OPENWAVE / "submission_readiness/REVIEW.md"),
     "ow08_fixed_receiver": ("OW-08 fixed receiver and energy provenance", OPENWAVE / "row_08/fixed_receiver/README.md"),
+    "ow08_orbital_exchange": ("Which orbital receivers can absorb the one-end placement gap?", OPENWAVE / "row_08/orbital_exchange/README.md"),
     "repair_fixed_points": ("Tracial repair calibration and fixed points", OPENWAVE / "row_04/number_closure/README.md"),
     "ow09_status": ("OW-09 local decision", REVIEW_PACKETS / "row_09_submission/STATUS.json"),
     "ow08_full_packet": ("Frozen OW-08 source/time/wire packet", REVIEW_PACKETS / "row_08_submission/README.md"),
@@ -405,7 +406,7 @@ STATIC = {"": ("index.html", "text/html"), "atlas.css": ("atlas.css", "text/css"
 
 
 def read(name):
-    return json.loads(SOURCES[name][1].read_text())
+    return json.loads(SOURCES[name][1].read_text(encoding="utf-8"))
 
 
 def measurements(records):
@@ -678,7 +679,7 @@ def observer_metrology(targets):
             evidence.append(source_key)
         study = {**card, "key": key, "sources": evidence}
         if key == "antimatter":
-            evidence.extend(("ow08_status", "ow08_fixed_receiver", "ow08_full_packet"))
+            evidence.extend(("ow08_status", "ow08_fixed_receiver", "ow08_orbital_exchange", "ow08_full_packet"))
             sample = json.loads((folder / "results.json").read_bytes())
             study["pairRecords"] = {k: sample[k] for k in ("summary", "labs", "stops", "shots")}
             study["related"] = ["decay_products", "conserved_charge", "electron_identity"]
