@@ -2654,10 +2654,13 @@
       "model/experiments/cage/PROOF.md"
      ],
      "status": "partial",
-     "note": "The prepared content is found whole by other observers: 19 of 20 observers within 60 rounds, and 36 to 43 observers on 80 and 320 cells, with its two counts intact at every observer. Transport is serviced by the declared exchange of whole contents on a fair bit. Observers that never hold it are counted, and the control content with two +2 loads disappears in the first round. No passive transport through the seam law and no phase or code state of the content was compared between observers.",
+     "note": "The prepared content is found whole by other observers: 19 of 20 observers within 60 rounds, and 36 to 43 observers on 80 and 320 cells, with its two counts intact at every observer. Transport is serviced by the declared exchange of whole contents on a fair bit. Observers that never hold it are counted, and the control content with two +2 loads disappears in the first round. On the full port-reading service for the same counts, an intervening read changes the joint endpoint distribution by 0.286321 in total variation against deferred reading. The six-dimensional code has recoverable reference fidelity at most 1/6 after this service. Passive transport through the microscopic seam requires a separate implementation.",
      "evidence": [
       "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/frame_transport/gateways.py"
+      "model/candidate_laws/frame_transport/gateways.py",
+      "model/candidate_laws/frame_transport/gateway_channel.json",
+      "model/candidate_laws/frame_transport/gateway_records.py",
+      "model/candidate_laws/frame_transport/gateway_reference.py"
      ]
     },
     {
