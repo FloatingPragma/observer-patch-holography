@@ -17,6 +17,7 @@ def _completions(fixed, value):
 
 def test_closed_support_from_independent_cell_ball_counts():
     result = closure.run()
+    assert result['universally_safe_registered_span_dimension_by_federation'] == {'20': 3, '80': 3, '320': 3}
     # A radius-0/1/2/3 ball of the icosahedron has 1/6/11/12 ports.
     # Both backgrounds have the same value throughout both balls if and
     # only if the closest differing site lies outside that radius.

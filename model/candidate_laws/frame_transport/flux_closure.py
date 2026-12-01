@@ -11,6 +11,7 @@ failure may depend on the placement.
 """
 from collections import Counter, deque
 
+import networkx as nx
 import numpy as np
 
 from model.executable_model import carrier
@@ -143,6 +144,27 @@ def _safe_support(grid, incoming_port, table):
     return profile
 
 
+def _federation_support(grid, table, reference_profile):
+    """Intersect the necessary and sufficient two-cell conditions on the connected boards."""
+    for port in range(law.PORTS):
+        _check(_safe_support(grid, port, table) == reference_profile,
+               'the patch classification depends on the gateway mouth')
+    counts = {}
+    for level in (0, 1, 2):
+        board = carrier.federation(level)
+        cells = board.n // law.PORTS
+        graph = nx.Graph()
+        graph.add_nodes_from(range(cells))
+        graph.add_edges_from((p // law.PORTS, q // law.PORTS) for p, q in board.external)
+        _check(cells > 1 and nx.is_connected(graph) and not nx.number_of_selfloops(graph),
+               'the carrier must connect distinct cells')
+        # A nonuniform pair anywhere has its local witness with the other
+        # gateways held. All local pairs safe forces one common ternary value.
+        counts[str(cells)] = len({v for v in range(3) if (table[v, v] == v).all()})
+        _check(counts[str(cells)] == 3, 'a uniform load can escape')
+    return counts
+
+
 def run():
     (a, b), backgrounds = crossing_fixture()
     common = _face_closure()
@@ -229,6 +251,7 @@ def run():
     next_input = int(post[0][p]), int(post[0][neighbour])
     next_table = _registered_branches(a, a - p + neighbour)
     return {'allowed_totals_by_charge': common, 'allowed_common_totals': allowed,
+            'universally_safe_registered_span_dimension_by_federation': _federation_support(grid, table, profiles[0]),
             'two_cell_registered_placements': int(len(grid)) ** 2,
             'placements_by_number_of_escaping_coins': dict(sorted((str(k), v) for k, v in escaping_coins.items())),
             'placements_by_witness_writes_zero_if_safe': dict(sorted((str(k), v) for k, v in escape_depth.items())),
