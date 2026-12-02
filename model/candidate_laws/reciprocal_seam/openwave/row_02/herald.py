@@ -14,6 +14,8 @@ import numpy as np
 import sympy as sp
 
 from model.experiments.joined_seam.replay import DOUBLE, LOADS, VACANT, charged_write
+from tools.strict_json import load
+from ..receipts import matches
 from .common_port import strict_components
 
 
@@ -29,7 +31,7 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def quiet_return():
+def quiet_operator():
     """Evaluate the unwrite following the quiet contrast guard on all 49 columns."""
     inputs = list(product(range(len(LOADS)), repeat=2))
     columns = [charged_write(left, right) for left, right in inputs]
@@ -42,10 +44,15 @@ def quiet_return():
     retained = write.extract(quiet, list(range(len(inputs))))
     perfect_return = sp.diag(*(int(abs(LOADS[l] - LOADS[r]) < 2) for l, r in inputs))
     require(write.H * write == sp.eye(len(inputs)), "Blank write fails isometry")
-    require(retained.H * retained == perfect_return, "Quiet return acts on the code")
+    restoration = retained.H * retained
+    require(restoration == perfect_return, "Quiet return acts on the code")
     # A linear identity on the entire quiet subspace tensored with any
     # spectator identity leaves each matrix unit (and its coherences) intact.
-    return int(perfect_return.trace())
+    return restoration
+
+
+def quiet_return():
+    return int(quiet_operator().trace())
 
 
 def single_pair_laws(order):
@@ -124,7 +131,7 @@ def probabilities_and_draws(first, second, arm):
 def run():
     quiet_columns = quiet_return()
     core_path = HERE / "core-bookings.json"
-    core = json.loads(core_path.read_text())
+    core = load(core_path)
     require((core["level"], core["source_radius_all_gateways"], core["four_quiet_contact_formations"])
             == (202, 64, 21), "Unexpected source population")
     pairs = core["selected_pairs"]
@@ -159,13 +166,17 @@ def run():
     }
 
 
-if __name__ == "__main__":
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     result = run()
     if args.verify:
-        require(result == json.loads((HERE / "herald.json").read_text()), "Herald receipt differs")
+        require(matches(HERE / "herald.json", result), "Herald receipt differs")
         print("Herald receipt verified")
     else:
         print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

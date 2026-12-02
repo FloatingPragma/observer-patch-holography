@@ -254,3 +254,13 @@ row=model.candidate_laws.reciprocal_seam.openwave.row_02
 python -B -O -m "$row.reservoir_phase" --verify
 python -B -O -m "$row.reservoir_phase_audit"
 ```
+
+## Can an isolated weight supply a charged-stock transition?
+
+On two Level 202 births, six driven port pulses reverse the stock's weak
+Z sign. If the two signs have a nonzero energy gap and an isolated
+nine-rung weight pays it, even the best energy-conserving gate has
+reference fidelity at most 0.904509. The matching gate, complete
+two-station readings and final rung give a test of that energy account.
+The stock's rest energy relative to a vacancy requires a separate
+measurement. [Finite work reference](finite_work_reference/README.md)

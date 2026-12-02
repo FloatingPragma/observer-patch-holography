@@ -1,0 +1,276 @@
+{
+  "source": {
+    "core_bookings_sha256": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+    "level": 202,
+    "endpoint_offsets": [
+      [
+        1597149965,
+        1597149967
+      ],
+      [
+        1597173462,
+        1597173463
+      ]
+    ],
+    "verified_quiet_basis_columns": 47
+  },
+  "positive_port": 1,
+  "pulse_count": 6,
+  "rungs": 9,
+  "ceiling_and_attaining_gates": [
+    {
+      "gap_rungs": 0,
+      "optimal_fidelity": 1.0,
+      "dephased_fidelity": 1.0,
+      "sharp_fidelity_by_initial_rung": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "gap_rungs": 1,
+      "optimal_fidelity": 0.904508497187,
+      "dephased_fidelity": 0.490450849719,
+      "sharp_fidelity_by_initial_rung": [
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25
+      ]
+    },
+    {
+      "gap_rungs": 2,
+      "optimal_fidelity": 0.75,
+      "dephased_fidelity": 0.458333333333,
+      "sharp_fidelity_by_initial_rung": [
+        0.25,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "gap_rungs": 3,
+      "optimal_fidelity": 0.5,
+      "dephased_fidelity": 0.375,
+      "sharp_fidelity_by_initial_rung": [
+        0.25,
+        0.25,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "gap_rungs": 4,
+      "optimal_fidelity": 0.5,
+      "dephased_fidelity": 0.375,
+      "sharp_fidelity_by_initial_rung": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.5,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "gap_rungs": 5,
+      "optimal_fidelity": 0.25,
+      "dephased_fidelity": 0.25,
+      "sharp_fidelity_by_initial_rung": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "gap_rungs": 6,
+      "optimal_fidelity": 0.25,
+      "dephased_fidelity": 0.25,
+      "sharp_fidelity_by_initial_rung": [
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "gap_rungs": 7,
+      "optimal_fidelity": 0.25,
+      "dephased_fidelity": 0.25,
+      "sharp_fidelity_by_initial_rung": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "gap_rungs": 8,
+      "optimal_fidelity": 0.25,
+      "dephased_fidelity": 0.25,
+      "sharp_fidelity_by_initial_rung": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ]
+    },
+    {
+      "gap_rungs": 9,
+      "optimal_fidelity": 0.0,
+      "dephased_fidelity": 0.0,
+      "sharp_fidelity_by_initial_rung": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "gap_rungs": 0.5,
+      "optimal_fidelity": 0.0,
+      "dephased_fidelity": 0.0,
+      "sharp_fidelity_by_initial_rung": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sharp_initial_rung": 2,
+  "sharp_ZZ_readings": {
+    "gap_plus_one": [
+      {
+        "candidate_sign": -1,
+        "partner_sign": -1,
+        "final_weight": 1,
+        "probability": 0.5
+      },
+      {
+        "candidate_sign": 1,
+        "partner_sign": 1,
+        "final_weight": 3,
+        "probability": 0.5
+      }
+    ],
+    "gap_minus_one": [
+      {
+        "candidate_sign": -1,
+        "partner_sign": -1,
+        "final_weight": 3,
+        "probability": 0.5
+      },
+      {
+        "candidate_sign": 1,
+        "partner_sign": 1,
+        "final_weight": 1,
+        "probability": 0.5
+      }
+    ]
+  },
+  "one_percent_one_sided_error": {
+    "rotation_absolute_coefficient_sum": 3.683281573,
+    "ideal_vs_every_nonzero_gap_fidelity_threshold": 0.952254248594,
+    "independent_preparations": 3426
+  },
+  "sampler": {
+    "generator": "PCG64",
+    "seed": 202612020206,
+    "by_birth": [
+      {
+        "powered_turn": {
+          "draws": 3426,
+          "estimated_fidelity": 0.984828650072,
+          "positive_scores": 346,
+          "negative_scores": 3080,
+          "zero_scores": 0,
+          "all_729_counts_u32_le_sha256": "3e539fbd28405be2bb73f6443676d2e5bfd685562e67c790f35c322f7f926231"
+        },
+        "isolated_one_rung": {
+          "draws": 3426,
+          "estimated_fidelity": 0.90527148825,
+          "positive_scores": 494,
+          "negative_scores": 2932,
+          "zero_scores": 0,
+          "all_729_counts_u32_le_sha256": "45a73f73d7f8b3f06c8924a193c31d754c1ae4c85bea7e03395c89ff86d8cb87"
+        }
+      },
+      {
+        "powered_turn": {
+          "draws": 3426,
+          "estimated_fidelity": 1.003105295355,
+          "positive_scores": 312,
+          "negative_scores": 3114,
+          "zero_scores": 0,
+          "all_729_counts_u32_le_sha256": "f12086382f0c4b32a89017913d499c8edb6e48e79e44eff8fe5b4aa4399c3bab"
+        },
+        "isolated_one_rung": {
+          "draws": 3426,
+          "estimated_fidelity": 0.910646972157,
+          "positive_scores": 484,
+          "negative_scores": 2942,
+          "zero_scores": 0,
+          "all_729_counts_u32_le_sha256": "09e11c33dd77e4d83e68e99e6c31e6e547b22accc526e510ed78350db884e77a"
+        }
+      }
+    ]
+  }
+}
