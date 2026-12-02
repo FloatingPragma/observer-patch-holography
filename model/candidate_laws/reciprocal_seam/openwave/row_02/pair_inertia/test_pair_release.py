@@ -71,6 +71,29 @@ class PairRelease(unittest.TestCase):
                     work = result["two_measurement_pair_work"][f"{n}/{s}"]["lowest_band_work"]
                     self.assertLess(work, intervals["plane"][0])
 
+    def test_stronger_kick_populates_two_distinct_lower_energies(self):
+        n, pulse = 18, 2
+        words, index, h, _, _ = r.bench(n, 2)
+        plane = np.zeros(len(words), dtype=complex)
+        for j in range(n):
+            sites = tuple(sorted((j, (j+1) % n)))
+            local_kick = np.exp(1j*math.tau*pulse*sum(sites)/n)
+            plane[index[sites]] = (-1)**j * local_kick / math.sqrt(n)
+
+        # Use the complete occupation-word Hamiltonian. Its degenerate
+        # eigenvectors may mix opposite translation phases on a real basis.
+        energies, vectors = np.linalg.eigh(h.toarray())
+        weights = abs(vectors.T @ plane)**2
+        law = r.work_law(n, pulse)
+        lower = energies < 1-1e-10
+        lowest = np.isclose(energies, 1 + law["lowest_band_work"], atol=1e-8, rtol=0)
+        other = lower & ~lowest
+        supported = energies[lower & (weights > 1e-10)]
+        self.assertEqual(len(np.unique(np.round(supported, 10))), 2)
+        self.assertAlmostEqual(weights[lower].sum(), law["lower_energy_probability"])
+        self.assertAlmostEqual(weights[other].sum(), 0.085438, places=6)
+        self.assertAlmostEqual(weights[lower] @ (energies[lower]-1), law["lower_weighted_work"])
+
     def test_normalized_dephased_packet_does_not_pass_for_a_coherent_release(self):
         data = json.loads(gzip.decompress((r.HERE/"release-counts.json.gz").read_bytes()))
         row = copy.deepcopy(next(a for a in data["trials"] if a["q"]==2 and a["pulse"]==1))

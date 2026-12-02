@@ -1,6 +1,10 @@
+import base64
 import copy
 import json
+from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 
@@ -30,6 +34,32 @@ class PairCapture(unittest.TestCase):
         row[10], row[11] = row[11], row[10]
         with self.assertRaisesRegex(ValueError, "joint"):
             capture.census(rows)
+
+    def test_outgoing_projectors_and_inactive_weight_have_independent_checks(self):
+        trial = "l202-4293383343-capture-d2-pi-4-hold"
+        for column, value, receiver, message in ((4, 0, "current-full", "Outgoing stock"),
+                                                 (5, 8192, "current-full", "Outgoing stock"),
+                                                 (7, 1, "idle", "Inactive receiver")):
+            with self.subTest(column=column):
+                rows = capture.read(self.data)
+                rows[f"{trial}-{receiver}-0"][1][column] = value
+                with self.assertRaisesRegex(ValueError, message):
+                    capture.census(rows)
+
+    def test_booked_trial_lookup_authenticates_the_count_deposit(self):
+        altered = self.data.copy()
+        key = "counts_u16le_base64"
+        counts = bytearray(base64.b64decode(altered[key]))
+        counts[0] ^= 1
+        altered[key] = base64.b64encode(counts).decode()
+        trial = next(iter(capture.read(altered)))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            (path/"capture-observations.json").write_text(json.dumps(altered), encoding="utf-8")
+            (path/"capture.json").write_bytes((capture.HERE/"capture.json").read_bytes())
+            with patch.object(capture, "HERE", path), patch("sys.argv", ["capture", "--trial", trial]):
+                with self.assertRaisesRegex(ValueError, "registered digest"):
+                    capture.main()
 
     def test_slot_binding_rejects_a_rewired_external_seam(self):
         data = copy.deepcopy(self.data)

@@ -12,6 +12,7 @@ from pathlib import Path
 import numpy as np
 
 from model.executable_model.carrier import CELL_SEAMS
+from tools import strict_json
 from ...receipts import matches
 
 
@@ -80,13 +81,13 @@ def joint_law(bound, reactive, coupling, stored):
 
 
 def census(rows):
-    # Eight pointer proportions and the independently summed energy balance
+    # Ten pointer proportions and the independently summed energy balance
     # per trial. A union bound over the complete menu does not require the
     # four cells of the joint detector to be independent of each other.
-    radius = sqrt(log(2*9*len(rows)/.01)/(2*N))
+    radius = sqrt(log(2*11*len(rows)/.01)/(2*N))
     by_receiver = defaultdict(lambda: [0]*5)
     pure = defaultdict(lambda: [0]*7)
-    max_joint_error = max_weight_error = max_balance_error = 0.
+    max_joint_error = max_weight_error = max_projector_error = max_balance_error = 0.
     for (board, fixture, source, time, kick, receiver, stored), row in rows.values():
         b, d = row[2:4]/N
         joint = row[8:12]
@@ -99,6 +100,16 @@ def census(rows):
         err = max(abs(row[6:8]/N - high))
         require(err <= (1 + coupling)*radius, "Different downstream work rate")
         max_weight_error = max(max_weight_error, err)
+        # A transfer exchanges D with B. The donor retains (1-u) of its
+        # initial population; the other projector gains u times the donor.
+        donor, recipient = (b, d) if stored else (d, b)
+        bound_read, reactive_read = row[4:6]/N
+        donor_read, recipient_read = (bound_read, reactive_read) if stored else (reactive_read, bound_read)
+        donor_error = abs(donor_read - (1-coupling)*donor)
+        recipient_error = abs(recipient_read - (recipient+coupling*donor))
+        require(donor_error <= (2-coupling)*radius and recipient_error <= (2+coupling)*radius,
+                "Outgoing stock projectors disagree with the capture or release")
+        max_projector_error = max(max_projector_error, donor_error, recipient_error)
         gap = 1.5 if receiver == "detuned" else 1.
         residual = (row[12]-row[13])/N - gap*(row[6]/N - stored)
         require(abs(residual) <= radius*sqrt(36+gap**2), "Independent seam and weight energies disagree")
@@ -106,6 +117,8 @@ def census(rows):
         changed = sum(joint[:2] if stored else joint[2:])
         forbidden = joint[1] if stored else joint[2]
         require(forbidden == 0, "Changed weight paired with a forbidden terminal bound reading")
+        if coupling == 0:
+            require(changed == 0 and np.all(row[6:8] == N*stored), "Inactive receiver changed the work register")
         group = by_receiver[(receiver, stored)]
         for i, v in enumerate((1, N, changed, row[6], row[7])):
             group[i] += int(v)
@@ -117,6 +130,7 @@ def census(rows):
             "simultaneous_bernoulli_radius": round(radius, 9),
             "max_joint_cell_discrepancy": round(max_joint_error, 9),
             "max_independent_weight_discrepancy": round(max_weight_error, 9),
+            "max_independent_projector_discrepancy": round(max_projector_error, 9),
             "max_independent_energy_residual": round(max_balance_error, 9),
             "forbidden_joint_events": 0,
             "receiver_columns": ["receiver", "initial_weight", "settings", "joint_exposures",
@@ -204,14 +218,18 @@ def main():
     group.add_argument("--trial", metavar="COLLIDER_ID", help="Read the projected integer counts for a booked trial")
     args = parser.parse_args()
     raw = (HERE / "capture-observations.json").read_text(encoding="utf-8")
-    data = json.loads(raw)
+    digest = sha256(raw.encode()).hexdigest()
+    if args.trial is not None:
+        require(strict_json.load(HERE / "capture.json")["observations_sha256"] == digest,
+                "Capture deposit differs from its registered digest")
+    data = strict_json.loads(raw)
     rows = read(data)
-    if args.trial:
+    if args.trial is not None:
         if args.trial not in rows:
             parser.error("Unknown collider trial")
         print(json.dumps(dict(zip(COLUMNS, map(int, rows[args.trial][1]), strict=True)), indent=2))
         return
-    result = {"observations_sha256": sha256(raw.encode()).hexdigest(), "capture": census(rows),
+    result = {"observations_sha256": digest, "capture": census(rows),
               "coherent_challenge": interference(data)}
     if args.verify:
         require(matches(HERE / "capture.json", result), "Different capture receipt")

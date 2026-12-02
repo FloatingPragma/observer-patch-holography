@@ -7,6 +7,15 @@ from model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia import pr
 
 
 class PrimaryPairTests(unittest.TestCase):
+    def test_native_facing_slots_at_the_level_202_formation(self):
+        source = p.centroid(16, 1431127786)
+        partner = p.centroid(16, 1431127797)
+        # Direction bytes at these two stations in the native tile.
+        self.assertEqual(p.native_neighbor(*source, 18, 0), partner)
+        self.assertEqual(p.native_neighbor(*partner, 36, 2), source)
+        self.assertNotEqual(p.native_neighbor(*source, 18, 1), partner)
+        self.assertIsNone(p.native_neighbor(*source, 19, 0))
+
     def test_equal_load_channel_and_exact_alternating_control(self):
         np.testing.assert_array_equal(p.ordinary(), p.I4)
         _, state = p.lowest_pair_state(18, 9)

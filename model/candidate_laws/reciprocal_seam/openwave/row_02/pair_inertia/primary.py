@@ -51,6 +51,16 @@ def centroid(depth, station):
     return a, b
 
 
+def native_neighbor(x, y, directions, slot):
+    """Decode the native tile's directed gateway at this triangular cell."""
+    direction = (directions >> (2*slot)) & 3
+    if direction == 3:
+        return None  # The release lacks a corroborating in-chart neighbor.
+    sign = 1 if x % 3 == 1 else -1
+    dx, dy = ((1, 1), (-2, 1), (1, -2))[direction]
+    return x + sign*dx, y + sign*dy
+
+
 def acquire(checkout):
     directory = checkout / "docs/LSS/data"
     files = {}
@@ -74,19 +84,22 @@ def acquire(checkout):
                 and len(raw) == cells*9, "Native tile differs")
         return raw
 
-    def mouth(board, s):
+    def mouth(board, s, peer):
         owner, slot = s["station"], s["slot"]
         spec = chart["boards"][board]
         frame = spec["root_frame"]
         for k in reversed(range(spec["chart_depth"])):
             frame = chart["child_frames"][frame][(owner >> (2*k)) & 3]
         require(chart["material_ports_by_slot"][frame][slot] == s["port"], "Wrong material mouth")
-        x, y = centroid(manifest["boards"][board]["depth"], owner)
+        depth = manifest["boards"][board]["depth"]
+        x, y = centroid(depth, owner)
         tx, lx = divmod(x, width)
         ty, ly = divmod(y, width)
         index = 2*((ly//3)*side+lx//3) + lx%3-1
         raw = tile(board, tx, ty)
         require(lx%3 in (1, 2) and lx%3 == ly%3 and raw[index] & 128, "Missing native cell")
+        require(native_neighbor(x, y, raw[2*cells+index], slot) == centroid(depth, peer["station"]),
+                "Native gateway points away from the registered peer")
         return [owner, slot, s["port"], int(bool(raw[index] & (1 << slot))),
                 raw[(3+slot)*cells+index], raw[(6+slot)*cells+index]]
 
@@ -106,7 +119,7 @@ def acquire(checkout):
                     and [left["slot"], right["slot"]] == guide["facing_slots"][i]
                     and (canon in fixture["ports"] or canon[2:]+canon[:2] in fixture["ports"]),
                     "Uncorroborated gateway")
-            contacts.append([mouth(board, left), mouth(board, right)])
+            contacts.append([mouth(board, left, right), mouth(board, right, left)])
         birth = fixture["formation"]
         require([v[0] for v in contacts[0]] == [birth["source_offset"], birth["partner_offset"]]
                 and contacts[0][0][4] == birth["formation_rank"]
