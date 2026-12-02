@@ -14,7 +14,7 @@ Each station receives a fresh copy of v3’s two-mode spatial hand. The added de
 
 Each beacon marked source comparisons **9, 18, 27, 35, 44, 53, 61**. The central station read the same seven marks at **10, 19, 28, 36, 45, 54, 62**. Its first-to-last measured hand advance spans the same six selected periods as the source. The digitized individual intervals of 8 or 9 comparisons occur at both ends. Issuing an identified central challenge on each central hand turn and reading its immediate service acknowledgment gave 21 of 21 returns after two comparisons. This establishes repeated access to the same stations and constant service delay over the tested launches. The stations’ physical velocities and the free-flight portion of that delay require separate observations.
 
-| Central gateway | Source offset | First-to-last measured period ratio | Simultaneous 99% interval | Same marks, two pulses at each central comparison |
+| Central gateway | Source offset | First-to-last period ratio | Simultaneous 99% interval | Same marks, central clock pulsed twice per step |
 |---|---:|---:|---:|---:|
 | 0, preselected | 1597151106 | 0.999975 | [0.999103, 1.000848] | 0.499981 [0.499653, 0.500308] |
 | 1 | 1597151119 | 1.000062 | [0.999190, 1.000935] | 0.500024 [0.499697, 0.500351] |
