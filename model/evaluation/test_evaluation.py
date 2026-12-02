@@ -387,6 +387,21 @@ def test_readout_matches_the_original_measurement_and_scope_is_preserved():
     assert ev.criterion(result, 'unregistered') is None
 
 
+def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
+    result = ev.evaluate('reciprocal_seam')
+    directory = ev.INDEX.parent / 'reciprocal_seam'
+    rendered = ev.report.scorecard([result], directory)
+    for key in ('OW-02', 'OW-26', 'OW-27', 'OW-28'):
+        case = ev.criterion(result, key)
+        line = next(s for s in rendered.splitlines() if s.startswith(f'| [{key}]'))
+        assert case['status'] == 'open' and case['note'] in line
+        assert all(ev.report.local_link(s, directory) in line for s in case['evidence'])
+    assert 'HOLD for submission' in ev.criterion(result, 'OW-28')['note']
+    for switch in ('yes', True):
+        with pytest.raises(ValueError, match='showing the assessment'):
+            ev.assessment.validate_support('OW-02', {'evidence': [], 'show_evidence_on_scorecard': switch}, {}, {})
+
+
 def test_every_scorecard_requirement_links_to_its_own_evidence_heading():
 
     ledger = ev.HERE / 'EVIDENCE.md'
