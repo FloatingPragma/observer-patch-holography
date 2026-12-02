@@ -24,7 +24,7 @@ On the complete 320-cell sphere, observer 0 booked a held stock to observer 3. W
 
 On each larger carrier we selected the first held-code booking in native source order passing every local deformation with nonzero circulation, and the first zero-circulation control passing the same deformations with the same signed chart. Selection ignored all charge outcomes. At each named booking we used the original calibrated returned-stock detector, repeating the 96 signed settings on fresh identical stocks, 65,536 independent draws per setting. These are newly simulated measurements conditional on the named archived preparation and route. They did not occur in that receiver’s archived history. The observable compares the measured colour-to-upper weak contrast with the upper-to-lower weak contrast. It requires repeated copies of the stock. A single binary click has no fractional charge label.
 
-| Repeated detector at one fixed booking | Measured charge in weak-gap units, simultaneous 95% interval | Launch and receiving rim |
+| Repeated detector at one fixed booking | Charge reading in weak-gap units, simultaneous 95% interval | Launch and receiving rim |
 |---|---|---|
 | Level 10 marked | +0.343 [0.307, 0.379] | −1 on both |
 | Level 10 quiet | +0.344 [0.309, 0.379] | 0 on both |

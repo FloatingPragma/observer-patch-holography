@@ -2,7 +2,7 @@
 
 Observers on both preparations record local relaxation. The Level 13 whole sphere runs out of directly repairable pairs and its nominated observer finishes receiving initial reports. The Level 202 interior still delivers reports at its certified cutoff. These results establish three distinct facts about observers' histories. Identifying an early plasma or a terminal thermal state requires an additional measurement that distinguishes those interpretations from the measured repair and delivery processes.
 
-| Observer comparison | Level 13 full sphere | Level 202 safe zone |
+| Observer record | Level 13 full sphere | Level 202 safe zone |
 |---|---|---|
 | Receipts at a named observer | Observer 0 received 1,338,637,098 distinct origins. One last report arrived at version 49,151. It sealed at 49,152. | The centre received 13,113,716 origins through version 3,000, including 8,754 at that last version. Version 3,001 is the first that could depend on the halo. |
 | Same observers' own loads, first → second → third accepted contact | Vacant or double in 28.28% → 24.81% → 21.66% of 67,034 three-contact histories in one radius-256 neighbourhood. | 28.62% → 25.11% → 21.86% of 67,149 histories in a radius-256 neighbourhood entirely within the safe zone. |

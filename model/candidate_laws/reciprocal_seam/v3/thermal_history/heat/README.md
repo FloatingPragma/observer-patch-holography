@@ -6,7 +6,7 @@ Observer 0 received 1,338,637,098 distinct preparation readings, including its o
 
 Each received origin carries a sharp preparation load $q=0,1,2$. Each origin enters once, on its first arrival. Equal intervals in the named observer's journal yield the following census. [Measured cohorts, ingress controls and 96-bin series](history.json)
 
-| Productive comparison versions, including preparation at zero | Newly recorded origins | Vacant or double | Shannon bits per sharp reading |
+| Productive journal versions, including preparation at zero | Newly recorded origins | Vacant or double | Shannon bits per sharp reading |
 | --- | ---: | ---: | ---: |
 | 0–12,287 | 183,618,697 | 28.56749% | 1.14874 |
 | 12,288–24,575 | 484,488,119 | 28.57350% | 1.14888 |

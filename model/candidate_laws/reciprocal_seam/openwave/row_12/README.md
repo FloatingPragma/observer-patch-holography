@@ -8,7 +8,7 @@ Use the previously registered electric probe, twelve signed port commands, four 
 
 Number the three colour code levels 0, 1, 2 and the upper and lower weak levels 3, 4. Each detector setting compares adjacent levels. Write the four measured contrasts as D₀₁, D₁₂, D₂₃, D₃₄. With the upper weak level as zero, the directly measured fractional ratio is D₂₃/D₃₄. The others are (D₁₂ + D₂₃)/D₃₄ and (D₀₁ + D₁₂ + D₂₃)/D₃₄. The common meter gain cancels. The unit and zero correspond to the previously tested lower and upper code branches. [Independent weak charge calibration](../row_01/README.md)
 
-| Measured charge relative to the weak calibration | Complete Level 13 | Level 202 certified endpoints | Level 202, locally quiet contours at both endpoints |
+| Code charge relative to the weak calibration | Complete Level 13 | Level 202 certified endpoints | Level 202, locally quiet contours at both endpoints |
 |---|---|---|---|
 | Colour level 0 | +0.363 [0.309, 0.419] | +0.379 [−0.088, 0.905] | +0.435 [−0.197, 1.200] |
 | Colour level 1 | +0.353 [0.308, 0.398] | +0.488 [0.107, 0.947] | +0.535 [0.022, 1.211] |
