@@ -1,0 +1,83 @@
+% Figure: the reciprocal seam law on one cell, one strict write and one journal entry crossing two
+% gateways. Used only by paper/executable_observer_construction.tex, which sets the caption.
+% (a) Geometry: icosahedron vertices (0,+-1,+-phi) and cyclic permutations, orthographic view; the
+% three marked ports stand for the three gateways of a cell (their positions are illustrative).
+% (b) and (c) follow the level-1 run of the experiment atlas: cells 1 and 3 hold 2 and 0 before the
+% repair and 1 and 1 after it; the reading "cell 1 read 2" reaches cell 3 at version 1 and cell 0 at
+% version 2; cell 0 seals at version 12 holding all 80 origins.
+\begin{tikzpicture}[x=0.80cm,y=0.80cm,
+  rs back/.style={black!32, line width=0.4pt, dash pattern=on 1.4pt off 1.4pt},
+  rs front/.style={black!62, line width=0.55pt, line join=round},
+  rs port/.style={circle, draw=black!60, fill=white, line width=0.5pt, inner sep=0pt,
+    minimum size=2.2mm},
+  rs far/.style={circle, draw=black!35, fill=white, line width=0.35pt, inner sep=0pt,
+    minimum size=1.7mm},
+  rs gate/.style={circle, draw=ophdeclared, fill=ophdeclared, inner sep=0pt, minimum size=2.6mm},
+  rs obs/.style={circle, draw=black!70, fill=white, line width=0.6pt, inner sep=0pt,
+    minimum size=6.6mm, font=\small\bfseries},
+  rs one/.style={circle, draw=ophnative, fill=ophnative!12, line width=0.7pt, inner sep=0pt,
+    minimum size=6.6mm, font=\small\bfseries}]
+% (a) one observer
+\begin{scope}
+\begin{scope}[scale=0.85]
+\coordinate (p0) at (-0.549,0.479);
+\coordinate (p1) at (1.173,1.483);
+\coordinate (p2) at (1.308,-0.683);
+\coordinate (p3) at (0.704,1.609);
+\coordinate (p4) at (0.923,-1.895);
+\coordinate (p5) at (-2.083,-0.016);
+\coordinate (p6) at (-0.704,-1.609);
+\coordinate (p7) at (-0.923,1.895);
+\coordinate (p8) at (2.083,0.016);
+\coordinate (p9) at (0.549,-0.479);
+\coordinate (p10) at (-1.173,-1.483);
+\coordinate (p11) at (-1.308,0.683);
+\foreach \u/\v in {3/8,3/9,3/11,4/9,4/10,5/11,7/11,8/9,9/10,9/11,10/11}
+  {\draw[rs back] (p\u)--(p\v);}
+\foreach \u/\v in {0/1,0/2,0/5,0/6,0/7,1/2,1/3,1/7,1/8,2/4,2/6,2/8,3/7,4/6,4/8,5/6,5/7,5/10,6/10}
+  {\draw[rs front] (p\u)--(p\v);}
+\foreach \u in {3,4,8,9,10,11} {\node[rs far] at (p\u) {};}
+\foreach \u in {0,2,7} {\node[rs port] at (p\u) {};}
+\foreach \u/\dx/\dy in {1/0.55/0.45,5/-0.75/0.0,6/-0.15/-0.75}
+  {\draw[oph arrow=ophdeclared] (p\u) -- ++(\dx,\dy);
+   \node[rs gate] at (p\u) {};}
+\end{scope}
+\node[oph label, text=black!75, anchor=north] at (0,-2.55)
+  {(a) one observer: twelve ports,\\three of them gateways};
+\end{scope}
+% (b) one strict write across an enrolled gateway
+\begin{scope}[xshift=3.85cm]
+\node[rs obs] (a1) at (0,1.35) {2};
+\node[rs obs] (b1) at (3.6,1.35) {0};
+\draw[black!60, line width=1.0pt] (a1)--(b1);
+\node[oph label, anchor=south] at (0,1.85) {cell 1};
+\node[oph label, anchor=south] at (3.6,1.85) {cell 3};
+\draw[oph arrow] (1.8,0.95)--(1.8,0.45);
+\node[oph label, anchor=west] at (1.9,0.72) {strict write};
+\node[rs one] (a2) at (0,-0.25) {1};
+\node[rs one] (b2) at (3.6,-0.25) {1};
+\draw[ophdeclared, line width=1.1pt, -{Stealth[length=2.2mm]}] (a2)--(b2);
+\draw[ophnative, line width=0.7pt, dash pattern=on 2pt off 1.4pt] (a2) to[bend right=34] (b2);
+\node[oph label, anchor=south] at (1.8,-0.2) {oriented collar};
+\node[oph label, anchor=north] at (1.8,-1.05) {weak singlet pair};
+\node[oph label, text=black!75, anchor=north] at (1.8,-2.55)
+  {(b) a double and a vacancy become\\two single loads};
+\end{scope}
+% (c) one reading crosses two gateways
+\begin{scope}[xshift=8.85cm]
+\node[rs obs] (c1) at (0,1.35) {2};
+\node[rs obs] (c3) at (2.6,1.35) {0};
+\node[rs obs] (c0) at (5.2,1.35) {0};
+\draw[black!60, line width=1.0pt] (c1)--(c3);
+\draw[black!60, line width=1.0pt] (c3)--(c0);
+\node[oph label, anchor=south] at (0,1.85) {cell 1};
+\node[oph label, anchor=south] at (2.6,1.85) {cell 3};
+\node[oph label, anchor=south] at (5.2,1.85) {cell 0};
+\node[oph label, align=center, anchor=north] at (0,0.75) {version 0\\own reading 2};
+\node[oph label, align=center, anchor=north] at (2.6,0.75) {version 1\\``1 read 2''\\from cell 1};
+\node[oph label, align=center, anchor=north] at (5.2,0.75) {version 2\\``1 read 2''\\from cell 3};
+\node[oph label, align=center, anchor=north] at (2.6,-0.95) {cell 0 seals at version 12\\with all 80 origins};
+\node[oph label, text=black!75, anchor=north] at (2.6,-2.55)
+  {(c) a journal entry crosses\\two gateways};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,187 @@
+{
+  "law": "Reciprocal Seam v3",
+  "core_receipt_sha256": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+  "preparation": "Added partner-upper herald, balanced split in the charge-minus-one sector, right-site lower-selective phase, four native later quiet services. The phases, split, reference analyzers and driven transfer control are added apparatus on matched replicas.",
+  "phase_unit": "pi/6",
+  "training_steps": [
+    0,
+    1,
+    -1
+  ],
+  "held_out_steps": [
+    2,
+    -2
+  ],
+  "exact_left_probabilities": {
+    "0": {
+      "free_left": "1/2",
+      "cosine_left": "1",
+      "sine_left": "1/2"
+    },
+    "1": {
+      "free_left": "1/2",
+      "cosine_left": "sqrt(3)/4 + 1/2",
+      "sine_left": "3/4"
+    },
+    "-1": {
+      "free_left": "1/2",
+      "cosine_left": "sqrt(3)/4 + 1/2",
+      "sine_left": "1/4"
+    },
+    "2": {
+      "free_left": "1/2",
+      "cosine_left": "3/4",
+      "sine_left": "sqrt(3)/4 + 1/2"
+    },
+    "-2": {
+      "free_left": "1/2",
+      "cosine_left": "3/4",
+      "sine_left": "1/2 - sqrt(3)/4"
+    }
+  },
+  "native_restoration_quiet_columns": 47,
+  "free_location": "On the two-position sector each intervening coarse service is the identity with its spectator. At every sampled service boundary U\u2020 P_L U \u2212 P_L=0 and P_R U P_L=P_L U P_R=0. This also holds for a coherent input. A position measurement produces no off-diagonal two-time transitions.",
+  "controls": {
+    "two_driven_splits_from_localized_left_right_probability": 1,
+    "undriven_quiet_services_from_localized_left_right_probability": 0,
+    "same_occupancy_site_energy_change": 0,
+    "same_occupancy_bond_energy_change": 0
+  },
+  "pointer_scope": "Both sites stay singly occupied during all code operations. All onsite and incident bond terms in the existing sharp-load energy assignments are unchanged by the phase. These changes concern those assignments and the fixed environment across the kick. Preparation, drive and analyzer work are uncalibrated.",
+  "mechanical_impulse": null,
+  "kinetic_energy_change": null,
+  "mass_shell_check": {
+    "conditional_identifications": "Suppose distinct positions separated by d > 0 are assigned p = hbar * theta / d, and the observed zero sharp-load energy change is identified with complete K. These are hypotheses.",
+    "residual": "K^2 + 2 E0 K - (pc)^2, in units of (hbar c pi / (6 d))^2",
+    "residual_by_phase_step": {
+      "0": 0,
+      "1": -1,
+      "-1": -1,
+      "2": -4,
+      "-2": -4
+    },
+    "independently_measured_nonzero_impulse_and_K_pairs": 0
+  },
+  "independent_conditional_copies_per_panel": 65536,
+  "seed": 20261202026,
+  "panels": [
+    {
+      "endpoints": [
+        1597149965,
+        1597149967
+      ],
+      "formation_rank": 1,
+      "native_services_proved_identity": 4,
+      "left_counts_by_phase_step": {
+        "0": {
+          "free_left": 32814,
+          "cosine_left": 65536,
+          "sine_left": 32734
+        },
+        "1": {
+          "free_left": 32927,
+          "cosine_left": 61171,
+          "sine_left": 48951
+        },
+        "-1": {
+          "free_left": 32756,
+          "cosine_left": 61075,
+          "sine_left": 16314
+        },
+        "2": {
+          "free_left": 32730,
+          "cosine_left": 49231,
+          "sine_left": 61105
+        },
+        "-2": {
+          "free_left": 32696,
+          "cosine_left": 49067,
+          "sine_left": 4319
+        }
+      },
+      "held_out_from_first_magnitude": {
+        "2": {
+          "predicted_cosine_then_sine_left": [
+            0.753711324185133,
+            0.92807846236974
+          ],
+          "observed_left": [
+            0.7512054443359375,
+            0.9323883056640625
+          ]
+        },
+        "-2": {
+          "predicted_cosine_then_sine_left": [
+            0.7470575892366469,
+            0.06622405163943768
+          ],
+          "observed_left": [
+            0.7487030029296875,
+            0.0659027099609375
+          ]
+        }
+      },
+      "predicted_probability_halfwidth": 0.023308409853175782,
+      "observed_probability_halfwidth": 0.008146903107593926
+    },
+    {
+      "endpoints": [
+        1597173462,
+        1597173463
+      ],
+      "formation_rank": 10,
+      "native_services_proved_identity": 4,
+      "left_counts_by_phase_step": {
+        "0": {
+          "free_left": 32574,
+          "cosine_left": 65536,
+          "sine_left": 32845
+        },
+        "1": {
+          "free_left": 32774,
+          "cosine_left": 61101,
+          "sine_left": 49141
+        },
+        "-1": {
+          "free_left": 32741,
+          "cosine_left": 61193,
+          "sine_left": 16270
+        },
+        "2": {
+          "free_left": 32657,
+          "cosine_left": 49239,
+          "sine_left": 61114
+        },
+        "-2": {
+          "free_left": 32987,
+          "cosine_left": 49158,
+          "sine_left": 4427
+        }
+      },
+      "held_out_from_first_magnitude": {
+        "2": {
+          "predicted_cosine_then_sine_left": [
+            0.7489815279841423,
+            0.9320370117202401
+          ],
+          "observed_left": [
+            0.7513275146484375,
+            0.932525634765625
+          ]
+        },
+        "-2": {
+          "predicted_cosine_then_sine_left": [
+            0.7494997442699969,
+            0.06325101666152477
+          ],
+          "observed_left": [
+            0.750091552734375,
+            0.0675506591796875
+          ]
+        }
+      },
+      "predicted_probability_halfwidth": 0.023308409853175782,
+      "observed_probability_halfwidth": 0.008146903107593926
+    }
+  ]
+}

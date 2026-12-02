@@ -1,0 +1,39 @@
+{
+  "release": "20261201-versioned-v3",
+  "private_cloud_run": "s3://oph-lss202-484819296236-us-east-1/runs/20261201-versioned-v3/level202-r3000/",
+  "native_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "center_origins": 13113716,
+  "journal_product_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "raw_origin_rows_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+  "last_exact_version": 3000,
+  "first_halo_version": 3001,
+  "same_receipt_fields": [
+    "release",
+    "base_release",
+    "base_seed",
+    "level",
+    "observer_native_address",
+    "inputs_sha256",
+    "journal_file_sha256",
+    "raw_origin_rows_sha256",
+    "direct_signal_replay",
+    "nested_control",
+    "origin_count",
+    "last_exact_version",
+    "first_halo_version",
+    "material_boundary",
+    "load_counts",
+    "asynchronous_control"
+  ],
+  "unchanged_prefix_origins": 9710871,
+  "route": {
+    "matching_decoded_handoffs": 3000,
+    "decoded_bytes": 85893,
+    "decoded_sha256": "cdc64b996b24c739e3200464a9fc4f4b16b7194b30d46c611a815fd5d2e750e1",
+    "local_gzip_sha256": "af8111376a20644e0f4e99400a247dd9e32fa1cb0cf88f8316f2266a9e4dbdf2",
+    "cloud_gzip_sha256": "4f1bb24992927cfe59a5a31b95a2d6171c6f2216debc1c3747419975f72281fd",
+    "only_differing_byte_offset": 9,
+    "local_gzip_os_byte": 255,
+    "cloud_gzip_os_byte": 3
+  }
+}

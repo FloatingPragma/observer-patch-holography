@@ -1,0 +1,82 @@
+{
+  "release": "20261201-versioned-v3",
+  "input_sha256": "9afd63da559717c11ff665c328df355411e406973d1e073024ebefff00899999",
+  "reference": {
+    "carrier": "level10",
+    "stock": "held_reference",
+    "arm": "outbound",
+    "acquisitions": 3528248,
+    "estimated_radians_per_exposure_unit": 1.3819875665245396,
+    "allowed_rate_intervals_0_to_12": [
+      [
+        1.3818123313933435,
+        1.3821698058620653
+      ]
+    ],
+    "cycles_per_booked_pi_over_6_pulse": 0.11516563054371162,
+    "cycles_per_booked_pulse_count_enclosure": [
+      0.11515102761611196,
+      0.1151808171551721
+    ]
+  },
+  "target": {
+    "carrier": "level202_r3000",
+    "stocks": [
+      "formed_weak_pair",
+      "held_reference"
+    ],
+    "arms": [
+      "corrected_return",
+      "outbound"
+    ],
+    "acquisitions_per_arm": 2438364,
+    "tested_quadratures": 32,
+    "predictions": [
+      {
+        "target_to_reference_rate": 1.0,
+        "quadratures_outside_predictive_bound": 0,
+        "largest_fraction_of_predictive_bound": 0.4368263964000896
+      },
+      {
+        "target_to_reference_rate": 0.999,
+        "quadratures_outside_predictive_bound": 13,
+        "largest_fraction_of_predictive_bound": 4.265468628971974
+      },
+      {
+        "target_to_reference_rate": 1.001,
+        "quadratures_outside_predictive_bound": 9,
+        "largest_fraction_of_predictive_bound": 4.664467444342592
+      }
+    ],
+    "common_target_rate_intervals_0_to_12": [
+      [
+        1.3818277828283398,
+        1.382068830698764
+      ]
+    ],
+    "common_target_to_reference_frequency_ratio_intervals": [
+      [
+        0.9997525462991054,
+        1.0001856252832553
+      ]
+    ]
+  },
+  "conditional_simultaneous_coverage": 0.99,
+  "reference_and_target_quadratures": 96,
+  "absolute_calibration": {
+    "independent_physical_frequency_on_these_records": null,
+    "seconds_per_booked_pulse_given_identified_hand_frequency_Hz": "cycles_per_booked_pi_over_6_pulse / identified_hand_frequency_Hz",
+    "seconds_per_booked_pulse_enclosure_given_joint_positive_frequency_and_count_bounds": "[lower_cycles_per_pulse / upper_hand_frequency_Hz, upper_cycles_per_pulse / lower_hand_frequency_Hz]",
+    "one_planck_time_per_booked_pulse_hypothesis": {
+      "pulse_seconds": 5.391247e-44,
+      "pulse_seconds_standard_uncertainty": 6e-49,
+      "hand_frequency_hz": 2.1361594181033e+42,
+      "hand_frequency_hz_count_enclosure_at_nominal_planck_time": [
+        2.1358885544682325e+42,
+        2.1364411082477227e+42
+      ]
+    },
+    "alias_condition": "Frequencies separated by 12 radians per native exposure unit give identical booked-pulse readings. Absolute frequency conversion uses the registered two-mode branch.",
+    "clock_scope": "The clock readings were booked at the material source. The receipts do not timestamp each receiver repair or each freely propagating signal."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "input_uncompressed_sha256": "f175d66a396ac4e3e3fc8ed3c093dd7cdae30de16c042833ed13754fbf98707d",
+  "test": "On the common primary menu, require ancestry iff gateway distance is at most v times the positive authenticated height difference. Distinct events at equal height have distinct graph positions. Search all positive v in hops per unit height using exact rational inequalities.",
+  "scope": "This tests a proposed graph metric and ordering coordinate for exact agreement with this menu's actual authenticated reads. The native clock does not calibrate height; these records do not exhaust all possible signals between observers. The test does not address alternate placements or a continuum limit.",
+  "arms": {
+    "source_0_2": {
+      "events": 800,
+      "increasing_height_pairs": 169584,
+      "maximum_height": 2,
+      "inclusive_minimum_speed_for_ancestors": "1",
+      "ancestor_witness": {
+        "earlier_height_event": "s/1/66",
+        "later_height_event": "s/1/3",
+        "half_hops": 2,
+        "height_difference": 1
+      },
+      "exclusive_maximum_speed_for_nonancestors": "3/4",
+      "nonancestor_witness": {
+        "earlier_height_event": "p/0",
+        "later_height_event": "s/1/3",
+        "half_hops": 3,
+        "height_difference": 2
+      },
+      "positive_speed_satisfies_both": false,
+      "one_hop_per_height_missed_ancestors": 0,
+      "one_hop_per_height_extra_ordered_pairs": 182
+    },
+    "source_2_0": {
+      "events": 800,
+      "increasing_height_pairs": 170396,
+      "maximum_height": 2,
+      "inclusive_minimum_speed_for_ancestors": "1",
+      "ancestor_witness": {
+        "earlier_height_event": "s/1/66",
+        "later_height_event": "s/1/3",
+        "half_hops": 2,
+        "height_difference": 1
+      },
+      "exclusive_maximum_speed_for_nonancestors": "3/4",
+      "nonancestor_witness": {
+        "earlier_height_event": "p/0",
+        "later_height_event": "s/1/3",
+        "half_hops": 3,
+        "height_difference": 2
+      },
+      "positive_speed_satisfies_both": false,
+      "one_hop_per_height_missed_ancestors": 0,
+      "one_hop_per_height_extra_ordered_pairs": 194
+    }
+  }
+}

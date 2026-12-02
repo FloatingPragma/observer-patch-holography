@@ -1,0 +1,329 @@
+{
+  "release": "20261201-versioned-v3",
+  "native_base": "20261201-coupled-v2",
+  "method": "Execute versioned local comparisons over the frozen mutually enrolled seams. Within each available version this scheduler visits unsealed owners in ascending address order. It copies each acquired sharp load from the selected peer snapshot and seals at the first empty update. Receiver and supplier versions are observer records. Simulator dispatch and wall time are implementation metadata.",
+  "verification": "Every first-receipt value, logical version, native ingress and reachable origin is matched against the canonical distance calculation for every observer. At levels 1 and 2 two additional asynchronous schedules independently check those same journals.",
+  "scheduled_source_sha256": "86e4d91159eb0f332b6c3e400acb85fbc04234b05128fa7ff766193c8aeb0835",
+  "runs": [
+    {
+      "level": 1,
+      "seed": 2026120113,
+      "scope": "complete native sphere",
+      "primary_rows_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952",
+      "prior_v2_campaign_rows_match": true,
+      "native_provenance": {
+        "release": "20261201-coupled-v2",
+        "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+        "boundary_header_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+        "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+        "geometry_sha256": {
+          "neighbors.u32": "b7a1ad4779a0b600253d398703626c3da3654f3cbd24b0d8df2d2f70d7b7b808",
+          "reverse.u8": "466ee738c4cc132183db6445ac4e5ca4850022f0e4cdee7f230731dfa7334674",
+          "ports.u8": "909cd04756b9375c84bf5b4da208536f936273e5f9c0f530820185dcb6c35df6"
+        },
+        "rows_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952"
+      },
+      "observers": 80,
+      "enrolled_seams": 105,
+      "component_sizes": [
+        80
+      ],
+      "productive_updates": 898,
+      "terminal_seals": 80,
+      "origin_memberships": 6400,
+      "local_updates_min_median_max": [
+        11,
+        11.0,
+        13
+      ],
+      "joint_readings": {
+        "updates_acquiring_facts_from_multiple_ports": 780,
+        "updates_with_exclusive_facts_at_multiple_ports": 737,
+        "first_example": {
+          "owner": 0,
+          "version": 1,
+          "exclusive_readings": [
+            {
+              "origin": 16,
+              "value": 1,
+              "supplier": 16,
+              "native_slot": 0,
+              "supplier_version": 0
+            },
+            {
+              "origin": 3,
+              "value": 0,
+              "supplier": 3,
+              "native_slot": 1,
+              "supplier_version": 0
+            },
+            {
+              "origin": 4,
+              "value": 1,
+              "supplier": 4,
+              "native_slot": 2,
+              "supplier_version": 0
+            }
+          ]
+        }
+      },
+      "journal_sha256": "2c49ff1f22d1abb925fd3cb4db321ba4888d15e61bf02d286f6350aff5207db0",
+      "archive": "level1-seed2026120113.npz",
+      "archive_bytes": 9295,
+      "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "primary_generation_seconds": 2.8009,
+      "scheduled_repair_seconds": 0.4508,
+      "complete_independent_receipt_verification_seconds": 0.0109,
+      "asynchronous_controls": [
+        {
+          "policy": "ascending",
+          "journal_sha256": "2c49ff1f22d1abb925fd3cb4db321ba4888d15e61bf02d286f6350aff5207db0",
+          "dispatch_sha256": "205576febd567003e0997d6baef8a69b3d7da64e727348df70f36438a014ba85",
+          "elapsed_seconds": 0.0338
+        },
+        {
+          "policy": "descending",
+          "journal_sha256": "2c49ff1f22d1abb925fd3cb4db321ba4888d15e61bf02d286f6350aff5207db0",
+          "dispatch_sha256": "9f8746bc2c1b4dd57b9445a62e4c9197b8c99aeabf0f77e72ddc4e34c3cb8fa5",
+          "elapsed_seconds": 0.0206
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "seed": 2026120113,
+      "scope": "complete native sphere",
+      "primary_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+      "prior_v2_campaign_rows_match": true,
+      "native_provenance": {
+        "release": "20261201-coupled-v2",
+        "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+        "boundary_header_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+        "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+        "geometry_sha256": {
+          "neighbors.u32": "26f473c938ff4482be650982c1ab576f79e2aa729691a9df73f52d441c32627a",
+          "reverse.u8": "0e318079ddcc03b7ab86ed8984f6ed713c98a806fdf9d8253e4a66e4b835dc18",
+          "ports.u8": "8f60f7d36680c3967f08375f059c3ec3d23dcff85e40f9416b93d75b6f9154d1"
+        },
+        "rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c"
+      },
+      "observers": 320,
+      "enrolled_seams": 411,
+      "component_sizes": [
+        3,
+        317
+      ],
+      "productive_updates": 7540,
+      "terminal_seals": 320,
+      "origin_memberships": 100498,
+      "local_updates_min_median_max": [
+        1,
+        23.0,
+        28
+      ],
+      "joint_readings": {
+        "updates_acquiring_facts_from_multiple_ports": 6529,
+        "updates_with_exclusive_facts_at_multiple_ports": 6287,
+        "first_example": {
+          "owner": 0,
+          "version": 1,
+          "exclusive_readings": [
+            {
+              "origin": 64,
+              "value": 1,
+              "supplier": 64,
+              "native_slot": 0,
+              "supplier_version": 0
+            },
+            {
+              "origin": 3,
+              "value": 0,
+              "supplier": 3,
+              "native_slot": 1,
+              "supplier_version": 0
+            },
+            {
+              "origin": 16,
+              "value": 1,
+              "supplier": 16,
+              "native_slot": 2,
+              "supplier_version": 0
+            }
+          ]
+        }
+      },
+      "journal_sha256": "08a0d255ac02db8f85dc1b65f530ad37664e6ceb73270993108d2f6d217728ff",
+      "archive": "level2-seed2026120113.npz",
+      "archive_bytes": 98791,
+      "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "primary_generation_seconds": 2.7207,
+      "scheduled_repair_seconds": 0.0172,
+      "complete_independent_receipt_verification_seconds": 1.0185,
+      "asynchronous_controls": [
+        {
+          "policy": "ascending",
+          "journal_sha256": "08a0d255ac02db8f85dc1b65f530ad37664e6ceb73270993108d2f6d217728ff",
+          "dispatch_sha256": "c387f31996866eec4ad41df95bccfac20e0a4662e9a3aa02e680326cfa9ef00a",
+          "elapsed_seconds": 1.8018
+        },
+        {
+          "policy": "descending",
+          "journal_sha256": "08a0d255ac02db8f85dc1b65f530ad37664e6ceb73270993108d2f6d217728ff",
+          "dispatch_sha256": "399d4e86aca68ba323580e2b2eae2d9f1e15367a7be95c871f4d473a09506efe",
+          "elapsed_seconds": 0.3325
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "seed": 2026120113,
+      "scope": "complete native sphere",
+      "primary_rows_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74",
+      "prior_v2_campaign_rows_match": true,
+      "native_provenance": {
+        "release": "20261201-coupled-v2",
+        "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+        "boundary_header_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+        "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+        "geometry_sha256": {
+          "neighbors.u32": "f5dc4e3286f8537b4b0b2b5dfb6c5b8cdb7659e88c8e12ad1ecb85daf98feeb7",
+          "reverse.u8": "9ffc0ec6bcde24ac6a88f9bc56522c39e5272c38782182ef1ae0f59313110f44",
+          "ports.u8": "480e6dd5fca0b21e397332b09ffad30b71f9f5116c59ec38eae259cfdf051e43"
+        },
+        "rows_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74"
+      },
+      "observers": 1280,
+      "enrolled_seams": 1671,
+      "component_sizes": [
+        1,
+        1,
+        1278
+      ],
+      "productive_updates": 58518,
+      "terminal_seals": 1280,
+      "origin_memberships": 1633286,
+      "local_updates_min_median_max": [
+        0,
+        46.0,
+        50
+      ],
+      "joint_readings": {
+        "updates_acquiring_facts_from_multiple_ports": 52970,
+        "updates_with_exclusive_facts_at_multiple_ports": 50835,
+        "first_example": {
+          "owner": 0,
+          "version": 1,
+          "exclusive_readings": [
+            {
+              "origin": 256,
+              "value": 2,
+              "supplier": 256,
+              "native_slot": 0,
+              "supplier_version": 0
+            },
+            {
+              "origin": 3,
+              "value": 0,
+              "supplier": 3,
+              "native_slot": 1,
+              "supplier_version": 0
+            },
+            {
+              "origin": 64,
+              "value": 1,
+              "supplier": 64,
+              "native_slot": 2,
+              "supplier_version": 0
+            }
+          ]
+        }
+      },
+      "journal_sha256": "d7e7d81d4f5147024c682469b51de671b4d57409154d1b528c50de2aab343696",
+      "archive": "level3-seed2026120113.npz",
+      "archive_bytes": 1417077,
+      "archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "primary_generation_seconds": 3.5922,
+      "scheduled_repair_seconds": 0.0523,
+      "complete_independent_receipt_verification_seconds": 1.4345,
+      "asynchronous_controls": []
+    },
+    {
+      "level": 4,
+      "seed": 2026120113,
+      "scope": "complete native sphere",
+      "primary_rows_sha256": "0880edda9ca60fc220f60056b1cdf614082302c74c6e440333b5ce4daf46470f",
+      "prior_v2_campaign_rows_match": true,
+      "native_provenance": {
+        "release": "20261201-coupled-v2",
+        "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+        "boundary_header_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+        "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+        "geometry_sha256": {
+          "neighbors.u32": "428d90cf411196275e3779abcb897f48e7e324dac6b000f9d0b390faee46233d",
+          "reverse.u8": "d02b168ab57ca536c18347082b3afa9e0e1f5ac411436c54ff612b355576c531",
+          "ports.u8": "d024444afd7f21e183e914da0f32b1597474ae7a08c82ef4820ab8c4ae5778fd"
+        },
+        "rows_sha256": "0880edda9ca60fc220f60056b1cdf614082302c74c6e440333b5ce4daf46470f"
+      },
+      "observers": 5120,
+      "enrolled_seams": 6789,
+      "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5113
+      ],
+      "productive_updates": 458034,
+      "terminal_seals": 5120,
+      "origin_memberships": 26142776,
+      "local_updates_min_median_max": [
+        0,
+        89.0,
+        99
+      ],
+      "joint_readings": {
+        "updates_acquiring_facts_from_multiple_ports": 424205,
+        "updates_with_exclusive_facts_at_multiple_ports": 410472,
+        "first_example": {
+          "owner": 0,
+          "version": 1,
+          "exclusive_readings": [
+            {
+              "origin": 1024,
+              "value": 1,
+              "supplier": 1024,
+              "native_slot": 0,
+              "supplier_version": 0
+            },
+            {
+              "origin": 3,
+              "value": 0,
+              "supplier": 3,
+              "native_slot": 1,
+              "supplier_version": 0
+            },
+            {
+              "origin": 256,
+              "value": 2,
+              "supplier": 256,
+              "native_slot": 2,
+              "supplier_version": 0
+            }
+          ]
+        }
+      },
+      "journal_sha256": "c350c142859984aee760ad45bd05dfc00b5081804085d0b85eb99ae1c90b4afa",
+      "archive": "level4-seed2026120113.npz",
+      "archive_bytes": 24439140,
+      "archive_sha256": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+      "primary_generation_seconds": 4.1535,
+      "scheduled_repair_seconds": 3.0535,
+      "complete_independent_receipt_verification_seconds": 21.5656,
+      "asynchronous_controls": []
+    }
+  ]
+}

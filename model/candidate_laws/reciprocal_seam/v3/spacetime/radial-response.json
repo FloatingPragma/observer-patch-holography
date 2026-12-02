@@ -1,0 +1,86 @@
+{
+  "schema": "reciprocal-seam-v3.radial-tag-betweenness.v1",
+  "observer_offset": 1597151118,
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "causal_order_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "central_tip": 16,
+  "recorded_origins": 344,
+  "responders_by_tip": 84,
+  "pair_trials": {
+    "eligible_unequal_ranges_same_ingress_and_load": 635,
+    "forward_censored": 303,
+    "forward_positive_detour": 101,
+    "forward_zero_detour": 231,
+    "withheld_reverse_matches": 231
+  },
+  "three_landmark_chains_selected_by_adjacent_pairs": 356,
+  "chains_predicting_both_held_outer_pair_tours": 356,
+  "chains_predicting_both_held_three_landmark_tours": 356,
+  "equal_near_return_pairs_with_common_far_landmark": 18,
+  "held_near_pair_separations_resolved_on_joint_clock_bands": 18,
+  "branching_example": {
+    "near1_near2_far_offsets": [
+      1597150787,
+      1597151104,
+      1597172096
+    ],
+    "first_arrival_version_ingress_load": [
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        5,
+        0,
+        1
+      ]
+    ],
+    "direct_return_versions": [
+      6,
+      6,
+      10
+    ],
+    "near1_far_and_reverse_versions": [
+      10,
+      10
+    ],
+    "near2_far_and_reverse_versions": [
+      10,
+      10
+    ],
+    "near1_near2_and_reverse_versions": [
+      8,
+      8
+    ],
+    "direct_near_and_near_pair_99pct_clock_intervals": [
+      [
+        5.859334,
+        5.963512,
+        6.064626
+      ],
+      [
+        7.854922,
+        7.976614,
+        8.093075
+      ],
+      [
+        7.854922,
+        7.976614,
+        8.093075
+      ]
+    ]
+  },
+  "prompt_unit_speed_optical_control": {
+    "direct_far": 6.0,
+    "near_then_far": 6.0,
+    "far_then_near": 6.0,
+    "off_ray_then_far": 7.1622777
+  },
+  "scope": "Native origin, ingress and load matched from the central journal. The named tours are added conditional transponder readings forwarded along productive dependencies. The central clock is the added per-commit hand. Equalities predict return versions in that instrument. Related trials can share paths and timestamps. In a static prompt ruler with a unique minimizing ray to the far source, a zero detour places the near source along that ray. Two such near stations at equal range would coincide and their tour would have the same duration as either direct near return. The witnessed longer tour rejects a unique-ray reading of all these records under those assumptions. Physical source bearings, propagation delays and proper distances remain uncalibrated."
+}

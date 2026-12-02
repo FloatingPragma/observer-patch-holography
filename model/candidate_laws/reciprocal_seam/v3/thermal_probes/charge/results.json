@@ -1,0 +1,1583 @@
+{
+  "law": "Reciprocal Seam v3",
+  "preparation": "Local replacement of active weak half by a Z eigenstate. Held half remains maximally mixed.",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "boundary_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "complete_spheres": [
+    {
+      "level": 1,
+      "seed": 2026120113,
+      "native_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "owners": 80,
+      "bookings": [
+        {
+          "source": 25,
+          "forming_partner": 66,
+          "booked_receiver": 27,
+          "background": "archived_preparation",
+          "pre_terminal_formed_pairs": 3,
+          "source_receiver_codes_neutral_then_charged": [
+            0,
+            -1
+          ],
+          "receiver_words": [
+            17,
+            18
+          ],
+          "source_active_corrected_bits": [
+            1,
+            0
+          ],
+          "source_active_raw_bits": [
+            0,
+            1
+          ],
+          "source_chart": 20,
+          "held_partner_bits_in_both_arms": 3,
+          "changed_material_owners": [
+            25,
+            27
+          ],
+          "changed_sham_material_owners": 0,
+          "changed_complete_journals": 0,
+          "sealed_receivers": 80,
+          "reachable_source_receivers": 80,
+          "receivers_reading_changed_sharp_load_control": 80,
+          "unreachable_material_changes": 0,
+          "distance_shells": {
+            "0": {
+              "receivers": 1,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "1": {
+              "receivers": 3,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "2": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "3": {
+              "receivers": 6,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "4": {
+              "receivers": 9,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "5": {
+              "receivers": 10,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "6": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "7": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "8": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "9": {
+              "receivers": 7,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "10": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "11": {
+              "receivers": 1,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            }
+          }
+        },
+        {
+          "source": 25,
+          "forming_partner": 66,
+          "booked_receiver": 27,
+          "background": "one_formed_pair",
+          "pre_terminal_formed_pairs": 1,
+          "source_receiver_codes_neutral_then_charged": [
+            0,
+            -1
+          ],
+          "receiver_words": [
+            17,
+            18
+          ],
+          "source_active_corrected_bits": [
+            1,
+            0
+          ],
+          "source_active_raw_bits": [
+            0,
+            1
+          ],
+          "source_chart": 20,
+          "held_partner_bits_in_both_arms": 3,
+          "changed_material_owners": [
+            25,
+            27
+          ],
+          "changed_sham_material_owners": 0,
+          "changed_complete_journals": 0,
+          "sealed_receivers": 80,
+          "reachable_source_receivers": 80,
+          "receivers_reading_changed_sharp_load_control": 80,
+          "unreachable_material_changes": 0,
+          "distance_shells": {
+            "0": {
+              "receivers": 1,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "1": {
+              "receivers": 3,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "2": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "3": {
+              "receivers": 6,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "4": {
+              "receivers": 9,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "5": {
+              "receivers": 10,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "6": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "7": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "8": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "9": {
+              "receivers": 7,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "10": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "11": {
+              "receivers": 1,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "seed": 2026120113,
+      "native_archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "owners": 1280,
+      "bookings": [
+        {
+          "source": 340,
+          "forming_partner": 1000,
+          "booked_receiver": 343,
+          "background": "archived_preparation",
+          "pre_terminal_formed_pairs": 61,
+          "source_receiver_codes_neutral_then_charged": [
+            0,
+            -1
+          ],
+          "receiver_words": [
+            17,
+            16
+          ],
+          "source_active_corrected_bits": [
+            1,
+            0
+          ],
+          "source_active_raw_bits": [
+            0,
+            0
+          ],
+          "source_chart": 30,
+          "held_partner_bits_in_both_arms": 3,
+          "changed_material_owners": [
+            340,
+            343
+          ],
+          "changed_sham_material_owners": 0,
+          "changed_complete_journals": 0,
+          "sealed_receivers": 1280,
+          "reachable_source_receivers": 1278,
+          "receivers_reading_changed_sharp_load_control": 1278,
+          "unreachable_material_changes": 0,
+          "distance_shells": {
+            "0": {
+              "receivers": 1,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "1": {
+              "receivers": 3,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "2": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "3": {
+              "receivers": 7,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "4": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "5": {
+              "receivers": 13,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "6": {
+              "receivers": 15,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "7": {
+              "receivers": 19,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "8": {
+              "receivers": 23,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "9": {
+              "receivers": 25,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "10": {
+              "receivers": 27,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "11": {
+              "receivers": 27,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "12": {
+              "receivers": 28,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "13": {
+              "receivers": 30,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "14": {
+              "receivers": 35,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "15": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "16": {
+              "receivers": 42,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "17": {
+              "receivers": 42,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "18": {
+              "receivers": 38,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "19": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "20": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "21": {
+              "receivers": 41,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "22": {
+              "receivers": 44,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "23": {
+              "receivers": 45,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "24": {
+              "receivers": 45,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "25": {
+              "receivers": 50,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "26": {
+              "receivers": 50,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "27": {
+              "receivers": 45,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "28": {
+              "receivers": 44,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "29": {
+              "receivers": 41,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "30": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "31": {
+              "receivers": 34,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "32": {
+              "receivers": 32,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "33": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "34": {
+              "receivers": 28,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "35": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "36": {
+              "receivers": 30,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "37": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "38": {
+              "receivers": 25,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "39": {
+              "receivers": 19,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "40": {
+              "receivers": 20,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "41": {
+              "receivers": 18,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "42": {
+              "receivers": 10,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "43": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "44": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "45": {
+              "receivers": 2,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "46": {
+              "receivers": 1,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            }
+          }
+        },
+        {
+          "source": 340,
+          "forming_partner": 1000,
+          "booked_receiver": 343,
+          "background": "one_formed_pair",
+          "pre_terminal_formed_pairs": 1,
+          "source_receiver_codes_neutral_then_charged": [
+            0,
+            -1
+          ],
+          "receiver_words": [
+            17,
+            16
+          ],
+          "source_active_corrected_bits": [
+            1,
+            0
+          ],
+          "source_active_raw_bits": [
+            0,
+            0
+          ],
+          "source_chart": 30,
+          "held_partner_bits_in_both_arms": 3,
+          "changed_material_owners": [
+            340,
+            343
+          ],
+          "changed_sham_material_owners": 0,
+          "changed_complete_journals": 0,
+          "sealed_receivers": 1280,
+          "reachable_source_receivers": 1278,
+          "receivers_reading_changed_sharp_load_control": 1278,
+          "unreachable_material_changes": 0,
+          "distance_shells": {
+            "0": {
+              "receivers": 1,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "1": {
+              "receivers": 3,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "2": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "3": {
+              "receivers": 7,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "4": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "5": {
+              "receivers": 13,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "6": {
+              "receivers": 15,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "7": {
+              "receivers": 19,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "8": {
+              "receivers": 23,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "9": {
+              "receivers": 25,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "10": {
+              "receivers": 27,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "11": {
+              "receivers": 27,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "12": {
+              "receivers": 28,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "13": {
+              "receivers": 30,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "14": {
+              "receivers": 35,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "15": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 12,
+              "changed_clock_hands": 0
+            },
+            "16": {
+              "receivers": 42,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "17": {
+              "receivers": 42,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "18": {
+              "receivers": 38,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "19": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "20": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "21": {
+              "receivers": 41,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 11,
+              "changed_clock_hands": 0
+            },
+            "22": {
+              "receivers": 44,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 11,
+              "changed_clock_hands": 0
+            },
+            "23": {
+              "receivers": 45,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 11,
+              "changed_clock_hands": 0
+            },
+            "24": {
+              "receivers": 45,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 14,
+              "changed_clock_hands": 0
+            },
+            "25": {
+              "receivers": 50,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 13,
+              "changed_clock_hands": 0
+            },
+            "26": {
+              "receivers": 50,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "27": {
+              "receivers": 45,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "28": {
+              "receivers": 44,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 12,
+              "changed_clock_hands": 0
+            },
+            "29": {
+              "receivers": 41,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 12,
+              "changed_clock_hands": 0
+            },
+            "30": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 14,
+              "changed_clock_hands": 0
+            },
+            "31": {
+              "receivers": 34,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "32": {
+              "receivers": 32,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "33": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "34": {
+              "receivers": 28,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "35": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "36": {
+              "receivers": 30,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "37": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "38": {
+              "receivers": 25,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "39": {
+              "receivers": 19,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "40": {
+              "receivers": 20,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "41": {
+              "receivers": 18,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "42": {
+              "receivers": 10,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "43": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "44": {
+              "receivers": 5,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "45": {
+              "receivers": 2,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "46": {
+              "receivers": 1,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            }
+          }
+        },
+        {
+          "source": 353,
+          "forming_partner": 1218,
+          "booked_receiver": 355,
+          "background": "archived_preparation",
+          "pre_terminal_formed_pairs": 61,
+          "source_receiver_codes_neutral_then_charged": [
+            0,
+            -1
+          ],
+          "receiver_words": [
+            19,
+            18
+          ],
+          "source_active_corrected_bits": [
+            1,
+            0
+          ],
+          "source_active_raw_bits": [
+            1,
+            1
+          ],
+          "source_chart": 30,
+          "held_partner_bits_in_both_arms": 3,
+          "changed_material_owners": [
+            353,
+            355
+          ],
+          "changed_sham_material_owners": 0,
+          "changed_complete_journals": 0,
+          "sealed_receivers": 1280,
+          "reachable_source_receivers": 1278,
+          "receivers_reading_changed_sharp_load_control": 1278,
+          "unreachable_material_changes": 0,
+          "distance_shells": {
+            "0": {
+              "receivers": 1,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "1": {
+              "receivers": 3,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "2": {
+              "receivers": 6,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "3": {
+              "receivers": 8,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "4": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "5": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "6": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "7": {
+              "receivers": 15,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "8": {
+              "receivers": 17,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "9": {
+              "receivers": 22,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "10": {
+              "receivers": 24,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "11": {
+              "receivers": 26,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "12": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "13": {
+              "receivers": 35,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "14": {
+              "receivers": 35,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "15": {
+              "receivers": 36,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "16": {
+              "receivers": 36,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "17": {
+              "receivers": 34,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "18": {
+              "receivers": 39,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 13,
+              "changed_clock_hands": 0
+            },
+            "19": {
+              "receivers": 41,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "20": {
+              "receivers": 46,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "21": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 12,
+              "changed_clock_hands": 0
+            },
+            "22": {
+              "receivers": 41,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "23": {
+              "receivers": 45,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "24": {
+              "receivers": 44,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 13,
+              "changed_clock_hands": 0
+            },
+            "25": {
+              "receivers": 47,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "26": {
+              "receivers": 43,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "27": {
+              "receivers": 38,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "28": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "29": {
+              "receivers": 43,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 11,
+              "changed_clock_hands": 0
+            },
+            "30": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "31": {
+              "receivers": 33,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "32": {
+              "receivers": 34,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "33": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "34": {
+              "receivers": 38,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "35": {
+              "receivers": 35,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "36": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "37": {
+              "receivers": 29,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "38": {
+              "receivers": 24,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "39": {
+              "receivers": 20,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "40": {
+              "receivers": 18,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "41": {
+              "receivers": 18,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "42": {
+              "receivers": 17,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "43": {
+              "receivers": 13,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "44": {
+              "receivers": 10,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "45": {
+              "receivers": 7,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "46": {
+              "receivers": 2,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            }
+          }
+        },
+        {
+          "source": 353,
+          "forming_partner": 1218,
+          "booked_receiver": 355,
+          "background": "one_formed_pair",
+          "pre_terminal_formed_pairs": 1,
+          "source_receiver_codes_neutral_then_charged": [
+            0,
+            -1
+          ],
+          "receiver_words": [
+            19,
+            18
+          ],
+          "source_active_corrected_bits": [
+            1,
+            0
+          ],
+          "source_active_raw_bits": [
+            1,
+            1
+          ],
+          "source_chart": 30,
+          "held_partner_bits_in_both_arms": 3,
+          "changed_material_owners": [
+            353,
+            355
+          ],
+          "changed_sham_material_owners": 0,
+          "changed_complete_journals": 0,
+          "sealed_receivers": 1280,
+          "reachable_source_receivers": 1278,
+          "receivers_reading_changed_sharp_load_control": 1278,
+          "unreachable_material_changes": 0,
+          "distance_shells": {
+            "0": {
+              "receivers": 1,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "1": {
+              "receivers": 3,
+              "changed_material_rows": 1,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "2": {
+              "receivers": 6,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "3": {
+              "receivers": 8,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "4": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "5": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "6": {
+              "receivers": 11,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 0,
+              "changed_clock_hands": 0
+            },
+            "7": {
+              "receivers": 15,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "8": {
+              "receivers": 17,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            },
+            "9": {
+              "receivers": 22,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "10": {
+              "receivers": 24,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "11": {
+              "receivers": 26,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "12": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "13": {
+              "receivers": 35,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "14": {
+              "receivers": 35,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "15": {
+              "receivers": 36,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "16": {
+              "receivers": 36,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "17": {
+              "receivers": 34,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "18": {
+              "receivers": 39,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 13,
+              "changed_clock_hands": 0
+            },
+            "19": {
+              "receivers": 41,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "20": {
+              "receivers": 46,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "21": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 13,
+              "changed_clock_hands": 0
+            },
+            "22": {
+              "receivers": 41,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 12,
+              "changed_clock_hands": 0
+            },
+            "23": {
+              "receivers": 45,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "24": {
+              "receivers": 44,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 19,
+              "changed_clock_hands": 0
+            },
+            "25": {
+              "receivers": 47,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "26": {
+              "receivers": 43,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "27": {
+              "receivers": 38,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "28": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "29": {
+              "receivers": 43,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 13,
+              "changed_clock_hands": 0
+            },
+            "30": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 12,
+              "changed_clock_hands": 0
+            },
+            "31": {
+              "receivers": 33,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 6,
+              "changed_clock_hands": 0
+            },
+            "32": {
+              "receivers": 34,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 10,
+              "changed_clock_hands": 0
+            },
+            "33": {
+              "receivers": 40,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 12,
+              "changed_clock_hands": 0
+            },
+            "34": {
+              "receivers": 38,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 5,
+              "changed_clock_hands": 0
+            },
+            "35": {
+              "receivers": 35,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 8,
+              "changed_clock_hands": 0
+            },
+            "36": {
+              "receivers": 31,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "37": {
+              "receivers": 29,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 7,
+              "changed_clock_hands": 0
+            },
+            "38": {
+              "receivers": 24,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 9,
+              "changed_clock_hands": 0
+            },
+            "39": {
+              "receivers": 20,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "40": {
+              "receivers": 18,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "41": {
+              "receivers": 18,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "42": {
+              "receivers": 17,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "43": {
+              "receivers": 13,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 3,
+              "changed_clock_hands": 0
+            },
+            "44": {
+              "receivers": 10,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 4,
+              "changed_clock_hands": 0
+            },
+            "45": {
+              "receivers": 7,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 2,
+              "changed_clock_hands": 0
+            },
+            "46": {
+              "receivers": 2,
+              "changed_material_rows": 0,
+              "native_clock_appointments": 1,
+              "changed_clock_hands": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "level202_conditional_bookings": {
+    "input_sha256": {
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+    },
+    "earliest_possible_halo_version": 3001,
+    "scope": "Conditional new trials on certified original idle bookings. Multi-hop responses on this slice follow from the unchanged service rules.",
+    "distinct_certified_idle_receiver_Z_bookings": 155,
+    "archived_charged_neutral_outcomes": [
+      78,
+      77
+    ],
+    "new_preparation_changed_raw_corrected_receiver_counts": [
+      43,
+      155
+    ],
+    "failed_corrected_control_count": 0,
+    "example": {
+      "source_key_offset": 1430426150,
+      "partner_key_offset": 1430429209,
+      "receiver_key_offset": 1430426151,
+      "actual_receiver_word": 17,
+      "predicted_receiver_words_neutral_charged": [
+        19,
+        16
+      ]
+    },
+    "regional_delivery": {
+      "reporting_observers_checked": 13504501,
+      "original_incoming_active_copies_rebuilt": 2438101,
+      "original_held_partner_copies_rebuilt": 164968,
+      "visible_eligible_origins": 149,
+      "selected_source_key_offset": 1597160852,
+      "selected_receiver_key_offset": 1597160855,
+      "central_key_offset": 1597151118,
+      "central_version_of_source_sharp_report": 84,
+      "central_observed_sharp_load_in_both_arms": 2,
+      "core_receivers_with_changed_incoming_or_held_copy": 1,
+      "central_incoming_and_held_bytes_off": [
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "central_incoming_and_held_bytes_on": [
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "central_journal_input_preserved": "Both source initial load and enrollment are identical between charge treatments."
+    }
+  },
+  "level1_witness_array_sha256": {
+    "neutral": "25a59347791c92a2b0c7a1f988f5aa249b7901e925b059a2a07741225bf1db0a",
+    "charged": "020816368bbd7aa22780aace62c2c825650524ec6a1287b010493120435baac5",
+    "sharp_swap_receipts": "42a9ba6f45a79bcb7c916bc69fc3823af1abad990a9bb3fa9646a7704e33c16a",
+    "sharp_swap_rows": "31deaa7516ebce0e7feb9457217a7fe189780b3b788d7e2d85086389f1088d5e"
+  }
+}

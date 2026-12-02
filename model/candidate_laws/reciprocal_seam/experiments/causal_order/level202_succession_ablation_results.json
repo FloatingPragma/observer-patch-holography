@@ -1,0 +1,139 @@
+{
+  "release": "20261201-coupled-v2",
+  "seed": 2026120202,
+  "rows_sha256": "83965676b8958bf9deec4bf25e10e0f74b59e8c2f5d9e1e3e5420aeda701d5c7",
+  "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "intervention": "For each original extreme home separately replace its initial load 0 or 2 by 1. Fix all other loads, enrollments, ballots, native seams and guard. This changes total prepared load by one. Grade the primary shared strict/quiet decisions. Counterfactual results refer to this finite buffered execution.",
+  "buffered": {
+    "tested_extreme_sources": 3074211,
+    "public_decision_changes_from_zero": [
+      2153135,
+      813121,
+      95585,
+      11357,
+      943,
+      65,
+      5
+    ],
+    "maximum_changed_seams": 6
+  },
+  "sources_in_core": {
+    "tested_extreme_sources": 2857653,
+    "public_decision_changes_from_zero": [
+      2001336,
+      755907,
+      88897,
+      10571,
+      875,
+      62,
+      5
+    ],
+    "maximum_changed_seams": 6
+  },
+  "witness_columns": [
+    "left_key_offset",
+    "right_key_offset",
+    "left_slot",
+    "right_slot",
+    "book_depth",
+    "original_left_receipt_byte",
+    "original_right_receipt_byte",
+    "perturbed_strict",
+    "perturbed_left_preload",
+    "perturbed_right_preload"
+  ],
+  "witness_source_offset": 1550905272,
+  "witness_original_source_load": 2,
+  "witness_all_core": true,
+  "witness_distinct_owners": 7,
+  "witness_maximum_hops_to_any_changed_endpoint": 4,
+  "witness": [
+    [
+      1550905272,
+      1550905275,
+      1,
+      2,
+      2,
+      18,
+      24,
+      0,
+      1,
+      0
+    ],
+    [
+      1550905274,
+      1550905275,
+      1,
+      1,
+      5,
+      6,
+      9,
+      1,
+      2,
+      0
+    ],
+    [
+      1550905274,
+      1550905277,
+      2,
+      0,
+      6,
+      18,
+      24,
+      0,
+      1,
+      0
+    ],
+    [
+      1550905277,
+      1550905279,
+      1,
+      0,
+      38,
+      9,
+      6,
+      1,
+      0,
+      2
+    ],
+    [
+      1550905278,
+      1550905279,
+      1,
+      1,
+      41,
+      24,
+      18,
+      0,
+      0,
+      1
+    ],
+    [
+      1550905273,
+      1550905278,
+      0,
+      2,
+      42,
+      6,
+      9,
+      1,
+      2,
+      0
+    ]
+  ],
+  "witness_changed_final_home_loads": [
+    {
+      "key_offset": 1550905273,
+      "old": 2,
+      "new": 1,
+      "hops_from_source": 2
+    }
+  ],
+  "unmatched_control": {
+    "source_offset": 1430257667,
+    "source_original_load": 0,
+    "changed_decisions": 0,
+    "changed_final_home_loads": 1
+  },
+  "validation": "All enrolled baseline decisions and settled loads reproduced in direct replay. Perturbed maximal path exactly matched the independently run whole-batch guards and a direct unmatched control gave zero changed decisions."
+}

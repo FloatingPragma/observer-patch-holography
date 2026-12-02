@@ -1,0 +1,47 @@
+{
+  "release": "20261201-versioned-v3",
+  "core_radius": 3000,
+  "halo_rings": 96,
+  "buffered_owners": 14382469,
+  "reporting_owners": 13504501,
+  "reporting_owners_with_possible_exterior_dependence_at_terminal_read": 0,
+  "reporting_granted_sources": 2438364,
+  "source_core_to_receiver_core": 2437546,
+  "source_core_to_receiver_halo": 818,
+  "source_halo_to_receiver_core": 555,
+  "buffered_verified_bookings": 2553028,
+  "reporting_receivers_by_number_of_incoming_material_copies_zero_one_two_three": [
+    11066400,
+    2438101,
+    0,
+    0
+  ],
+  "all_classes_core_received_material_copies_by_enrolled_range": {
+    "one_hop": 2438101,
+    "other": 0
+  },
+  "held_stock_interventions_at_sources_of_core_receipts": {
+    "realized_settings_compared_to_matched_idle": 2273157,
+    "distinct_from_idle_word": 2258546,
+    "one_hop_copies_changed_on_raw_read": 14746,
+    "one_hop_copies_changed_on_chart_corrected_read": 48989,
+    "one_hop_copies_changed_on_either_read": 63000,
+    "realized_vs_idle_responses_at_two_ranges_in_one_reporting_receiver": 0
+  },
+  "reporting_receiver_with_two_distinct_enrolled_material_ranges": 0,
+  "observer_zero": {
+    "key_offset": 1597151118,
+    "received_material_copies": 0,
+    "changed_material_copies": 0
+  },
+  "photon_speed_over_c": null,
+  "scope": "All native terminal copies into the certified Level 202 reporting core. For each held-stock sender, replace its realized word with idle at the same chart, analyzer and fixed detector draws. Range counts enrolled reciprocal seams. The release has no free-field flight timestamp on these copies. A material pulse response does not determine helicity or photon identity.",
+  "input_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "native_response_table": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a"
+  }
+}

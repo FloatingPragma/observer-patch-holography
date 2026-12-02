@@ -133,7 +133,7 @@ def source_files() -> list[Path]:
     """Reading order is the filename prefix and nothing else.
 
     Every unit is named ``NN-<unit>.md`` where NN is its position, so sorting on the
-    prefix gives front matter, prologue, forty-one chapters, epilogue, appendices, with no
+    prefix gives front matter, prologue, forty chapters, epilogue, appendices, with no
     per-kind globbing and no hard-coded positions.  Duplicated prefixes are rejected
     rather than silently ordered by name.
     """

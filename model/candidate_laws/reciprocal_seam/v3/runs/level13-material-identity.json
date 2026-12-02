@@ -1,0 +1,38 @@
+{
+  "schema": "oph.reciprocal-seam.v3.material-identity.v1",
+  "candidate": "Reciprocal Seam v3",
+  "level": 13,
+  "seed": 2026120113,
+  "published_material_release": "20261201-coupled-v2",
+  "archived_manifest_sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0",
+  "registered_material_rows_sha256": "0d6b0ad78ad8f891f595cf7beb054cdd8e8834140cc9cd2355ead98c0a6bfa07",
+  "registered_geometry_sha256": {
+    "neighbors.u32": "7212d273e0e9c09e9b4382935d6e48018825c93b40c1d9ea9e4c9a86dc119ccd",
+    "reverse.u8": "8594d65093ae9a89d1355fc7bafa9f6fd7feb610aad4edcaa5af29bb01667f9e",
+    "ports.u8": "08df1b31053319f37dcc21f8b8bd23346eb0767a9bae5e3af4c53169a8ac082d"
+  },
+  "shards_verified_by_sha256_and_compared": 1280,
+  "independently_decompressed_frames": 327680,
+  "compressed_bytes_authenticated": 39925742396,
+  "owners_compared_exhaustively": 1342177280,
+  "scientific_row_bytes": 48,
+  "native_gateway_slots_per_owner": 3,
+  "scientific_bytes_compared": 64424509440,
+  "mismatching_owner_rows_by_field": {
+    "owner": 0,
+    "peers": 0,
+    "ports": 0,
+    "peer_ports": 0,
+    "science": 0
+  },
+  "field_definition": {
+    "owner": "native observer address",
+    "peers": "three native neighbor addresses",
+    "ports": "three local gateway ports",
+    "peer_ports": "three reciprocal gateway ports",
+    "science": "complete 48-byte booked material record"
+  },
+  "passed": true,
+  "scope": "All owner-addressed material and gateway fields on both Level 13 preparations. The versioned journal is a separate v3 output.",
+  "comparison_seconds": 93.969
+}

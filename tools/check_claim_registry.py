@@ -49,7 +49,7 @@ PREMISE_DEPENDENCY_CLASSIFICATIONS = {
 }
 PREMISE_ID = re.compile(r"^PR-(?:[0-9]{2}|[1-9][0-9]{2,})$")
 PREMISE_DEPENDENCY_PROJECTION_SHA256 = (
-    "89689f12e27ead34bbfeb1d5386f5bc0650d70a9174e8d139c8f2a6a4067117b"
+    "4c97621060d135edbb38933cd5aeb4eaac9a5ec11f7f1382ede3a5598bab0a40"
 )
 
 # Controlled claim classification (issue #512). `status` stays descriptive

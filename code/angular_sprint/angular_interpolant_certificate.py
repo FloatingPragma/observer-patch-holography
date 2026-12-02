@@ -714,7 +714,6 @@ def transfer_decision(data: dict[str, Any], equal_port: dict[str, Any]) -> dict[
         "code/a5_closure/manifests/classical_realization_receipt.json",
         "code/a5_closure/manifests/family_band_attachment_reference.json",
         "code/a5_closure/receipts/port_current_inner_reference.receipt.json",
-        "code/capacity_readback/runtime/source_derived_public_checkpoint_packet.json",
         "claims/frozen_prediction_register.json",
     ]
     sweep = ancestry_sweep(searched_surfaces)
@@ -815,7 +814,6 @@ PIN_RELATIVES = [
     "code/a5_closure/receipts/port_current_inner_reference.receipt.json",
     "code/a5_closure/manifests/classical_realization_receipt.json",
     "code/a5_closure/manifests/family_band_attachment_reference.json",
-    "code/capacity_readback/runtime/source_derived_public_checkpoint_packet.json",
     "claims/frozen_prediction_register.json",
 ]
 

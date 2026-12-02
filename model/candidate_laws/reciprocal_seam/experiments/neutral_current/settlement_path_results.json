@@ -1,0 +1,148 @@
+{
+  "release": "20261201-coupled-v2",
+  "owners": 320,
+  "seed": 2026120113,
+  "untreated_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "tables_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "source": [
+    8,
+    20
+  ],
+  "receiver": 13,
+  "baseline_forward_and_reversed_load_partner": [
+    [
+      1,
+      10
+    ],
+    [
+      0,
+      null
+    ]
+  ],
+  "changed_primary_decisions": [
+    {
+      "seam": [
+        8,
+        11
+      ],
+      "forward": {
+        "loads_before_offer": [
+          2,
+          0
+        ],
+        "public_decision": 1
+      },
+      "reversed": {
+        "loads_before_offer": [
+          0,
+          0
+        ],
+        "public_decision": 0
+      }
+    },
+    {
+      "seam": [
+        8,
+        20
+      ],
+      "forward": {
+        "loads_before_offer": [
+          1,
+          0
+        ],
+        "public_decision": 0
+      },
+      "reversed": {
+        "loads_before_offer": [
+          0,
+          2
+        ],
+        "public_decision": 1
+      }
+    },
+    {
+      "seam": [
+        10,
+        11
+      ],
+      "forward": {
+        "loads_before_offer": [
+          2,
+          1
+        ],
+        "public_decision": 0
+      },
+      "reversed": {
+        "loads_before_offer": [
+          2,
+          0
+        ],
+        "public_decision": 1
+      }
+    },
+    {
+      "seam": [
+        10,
+        13
+      ],
+      "forward": {
+        "loads_before_offer": [
+          2,
+          0
+        ],
+        "public_decision": 1
+      },
+      "reversed": {
+        "loads_before_offer": [
+          1,
+          0
+        ],
+        "public_decision": 0
+      }
+    }
+  ],
+  "ordering": "One legal service order from the sealed ballots. Each pair of entries uses the loads reconstructed at both endpoints and their agreed strict (1) or quiet (0) decision. The order is not an observer clock.",
+  "donors": 203,
+  "original_load_histogram": [
+    49,
+    223,
+    48
+  ],
+  "control": "Move one originally single home into an originally vacant home before enrollment, leaving the donor vacant. Repeat both source orientations for every originally single donor four or more gateways from the four-seam chain. The comparison fills 11 or the most distant originally vacant home (lowest address breaks ties).",
+  "panels": [
+    {
+      "vacancy_filled": 11,
+      "distance_from_chain": 0,
+      "outcomes_at_13": [
+        {
+          "forward_load_and_partner": [
+            1,
+            10
+          ],
+          "reversed_load_and_partner": [
+            1,
+            10
+          ],
+          "donors": 203
+        }
+      ]
+    },
+    {
+      "vacancy_filled": 136,
+      "distance_from_chain": 18,
+      "outcomes_at_13": [
+        {
+          "forward_load_and_partner": [
+            1,
+            10
+          ],
+          "reversed_load_and_partner": [
+            0,
+            null
+          ],
+          "donors": 203
+        }
+      ]
+    }
+  ]
+}

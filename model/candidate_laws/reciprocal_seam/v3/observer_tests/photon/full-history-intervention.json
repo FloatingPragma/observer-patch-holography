@@ -1,0 +1,83 @@
+{
+  "source_offset": 1597151115,
+  "booked_peer_offset": 1597151112,
+  "observer_0_offset": 1597151118,
+  "buffered_observers": 14382469,
+  "reporting_observers": 13504501,
+  "identical_material_columns_read_by_journal": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    47
+  ],
+  "arms": [
+    {
+      "trial": 0,
+      "analyzer": 2,
+      "held_bits_raw_corrected": [
+        1,
+        0
+      ],
+      "clock_bits": 6,
+      "clock_exposures": [
+        96,
+        180
+      ],
+      "booked_peer_copy": 10,
+      "source_columns_changed_from_release": [
+        29,
+        30,
+        33,
+        40,
+        42
+      ],
+      "peer_columns_changed_from_release": []
+    },
+    {
+      "trial": 76,
+      "analyzer": 2,
+      "held_bits_raw_corrected": [
+        0,
+        1
+      ],
+      "clock_bits": 14,
+      "clock_exposures": [
+        98,
+        182
+      ],
+      "booked_peer_copy": 9,
+      "source_columns_changed_from_release": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "peer_columns_changed_from_release": [
+        38
+      ]
+    }
+  ],
+  "shared_central_output": {
+    "origin_count": 13113716,
+    "last_exact_version": 3000,
+    "first_halo_version": 3001,
+    "raw_origin_rows_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534"
+  },
+  "input_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "native_response_table": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a"
+  },
+  "scope": "Native terminal word intervention on a fixed closed preparation and its original detector draws. Both arms have identical inputs to the complete observer-0 kernel; one shared kernel evaluation regenerates every reported origin, value, version and ingress for both."
+}

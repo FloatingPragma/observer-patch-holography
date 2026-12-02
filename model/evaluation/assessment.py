@@ -22,9 +22,16 @@ READOUTS = {
                                        "changed_law/biased_pair_fixed_area_entropy_slope_nats", None),
     "n4_register": ("Held detector click fraction at the supplied contrast on seam (0,1)",
                     "model/experiments/mamenas_visser/results.json", "commutator_click/held_full/frequency", None),
+    "frame_transport": ("Calculated total variation of the port readings of a load of port load −3 shared by two cells "
+                        "of the 20-cell federation after a weak full turn by the declared turn service in one cell, "
+                        "largest of four waits",
+                        "model/candidate_laws/frame_transport/results.json",
+                        "central_words/records_on_a_load_shared_by_two_cells/total_variation/b/weak_full_turn", None),
     "private_record_walk": ("Home-pair probability with eight sharp comparison signs at exposure 37",
                             "model/candidate_laws/private_record_walk/results.json",
                             "appointments/37/sharp_home", None),
+    "reciprocal_seam": ("Boundary-certified productive local journal versions at the central observer of the v3 Level 202 slice",
+                        "model/candidate_laws/reciprocal_seam/v3/runs/level202-central.json", "last_exact_version", None),
     "interval_echo": ("Traveller/home ratio for the designed closing filter on alternating 2- and 6-window handoffs",
                       "model/candidate_laws/interval_echo/RESULTS.json",
                       "cohorts/panels/alternating_2_6/three_bits/ratio",
@@ -165,6 +172,10 @@ def validate_support(key, record, definition, premise_status):
     evidence = record['evidence']
     if not isinstance(evidence, list) or len(evidence) != len(set(evidence)):
         raise ValueError(f"{key}: evidence must list distinct sources")
+    if "show_evidence_on_scorecard" in record:
+        show = record["show_evidence_on_scorecard"]
+        if type(show) is not bool or (show and not evidence):
+            raise ValueError(f"{key}: showing the assessment on the scorecard requires a Boolean and listed evidence")
     filing = record.get('filing', {})
     for source in evidence:
         # The upstream decision or review can document filing status; the candidate's physical evidence is local.

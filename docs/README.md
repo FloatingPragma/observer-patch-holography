@@ -109,7 +109,9 @@ for the correct native repair law: it runs on the fixed federation and fulfils
 the premises of the finite theorems together. [CANDIDATE.md](../model/candidate_laws/CANDIDATE.md)
 links each law’s scorecard. Run `python -m model evaluate` for a comparison.
 The main candidate is
-[Interval Echo](../model/candidate_laws/interval_echo/README.md), with its
+[Reciprocal Seam](../model/candidate_laws/reciprocal_seam/README.md) v3, with its
+[specification](../model/candidate_laws/reciprocal_seam/SPEC.md). The experimental candidate
+[Interval Echo](../model/candidate_laws/interval_echo/README.md) has its
 [specification](../model/candidate_laws/interval_echo/SPEC.md); its seam interaction is the reference candidate
 [A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md), with its
 [specification](../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md)

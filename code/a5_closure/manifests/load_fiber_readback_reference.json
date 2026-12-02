@@ -161,51 +161,6 @@
       "related_object": "the screen-sieve minimum total charge has an independent geometric source and is not a #625 load-fiber consumer",
       "requires_axiom_forced_issue_625_result": false,
       "typed_against_this_receipt": false
-    },
-    {
-      "binding_check": "token_presence_only",
-      "binding_token": "K = 4N/P",
-      "consumer": "code/capacity_readback/F_candidate_capK.py",
-      "consumes_A3_objective_curvature_receipt": false,
-      "consumes_declared_integer_counting_grammar": false,
-      "consumes_exact_discrete_quadratic_cost": false,
-      "dependency_class": "cell_count_symbol_not_load_fiber_consumer",
-      "imports_this_receipt": false,
-      "integer_fiber_source": null,
-      "quadratic_form_source": null,
-      "related_object": "the capacity candidate uses a cell-count symbol K, not the twelve-port load fiber",
-      "requires_axiom_forced_issue_625_result": false,
-      "typed_against_this_receipt": false
-    },
-    {
-      "binding_check": "token_presence_only",
-      "binding_token": "K = 4N/P",
-      "consumer": "code/capacity_readback/F_candidate_capL.py",
-      "consumes_A3_objective_curvature_receipt": false,
-      "consumes_declared_integer_counting_grammar": false,
-      "consumes_exact_discrete_quadratic_cost": false,
-      "dependency_class": "cell_count_symbol_not_load_fiber_consumer",
-      "imports_this_receipt": false,
-      "integer_fiber_source": null,
-      "quadratic_form_source": null,
-      "related_object": "the capacity candidate uses a marked-cell factor K, not the twelve-port load fiber",
-      "requires_axiom_forced_issue_625_result": false,
-      "typed_against_this_receipt": false
-    },
-    {
-      "binding_check": "token_presence_only",
-      "binding_token": "K = 4N/P",
-      "consumer": "code/capacity_readback/capacity_semantics_menu_certificate.py",
-      "consumes_A3_objective_curvature_receipt": false,
-      "consumes_declared_integer_counting_grammar": false,
-      "consumes_exact_discrete_quadratic_cost": false,
-      "dependency_class": "cell_product_hypothesis_not_load_fiber_consumer",
-      "imports_this_receipt": false,
-      "integer_fiber_source": null,
-      "quadratic_form_source": null,
-      "related_object": "the capacity menu audits a cell-product hypothesis and is not a twelve-port load-fiber consumer",
-      "requires_axiom_forced_issue_625_result": false,
-      "typed_against_this_receipt": false
     }
   ],
   "controls": {
@@ -708,7 +663,7 @@
     "membership_criterion": "in the identity/adjacency expansion alpha*I + beta*A, operational membership requires beta <= 0 and alpha + 5*beta >= 0",
     "theorem": "every operational comparison cost has nonpositive adjacency coefficient; a positive adjacency weight is a comparison reward, which the mismatch grammar cannot produce"
   },
-  "payload_sha256": "sha256:500e99b1937c6eea313c0f687baa0f2b97ca148e0dd9bac0dad0e87363b705c6",
+  "payload_sha256": "sha256:8872dd3ca1d743b8999723af920ce1d9779838979b4b47fd7b8fab8668a716fa",
   "quadratic_readback_lane": {
     "conclusion": "A3_objective_curvature_on_identity_ray_at_uniform_reference; exact_discrete_readback_identification_open",
     "invariance_menu": {

@@ -1,0 +1,143 @@
+{
+  "release": "20261201-coupled-v2",
+  "uncompressed_graph_sha256": "f175d66a396ac4e3e3fc8ed3c093dd7cdae30de16c042833ed13754fbf98707d",
+  "relation": "The authenticated primary material and enrollment order. Each distinct comparable endpoint pair defines one proper interval. Equal endpoints each give one singleton closed interval.",
+  "ordering_fraction": "Strict comparable pairs divided by all unordered pairs of distinct elements of each closed interval. Singleton fractions are undefined. The whole-order fraction is descriptive only. The four-dimensional limit theorem concerns growing, contained timelike intervals with calibrated count-volume and causal-order convergence.",
+  "primary_batch_bound": "Each nonterminal seam in a read-from chain must write a home load. Only strict formations write loads and they turn the two extrema into singles. Each home therefore takes part in at most one strict write. A preparation can supply an interior writer only at its own home. With the same one-batch event menu every interval has at most one interior event, at every sphere level.",
+  "arms": {
+    "source_0_2": {
+      "events": 800,
+      "distinct_comparable_endpoint_pairs": 1038,
+      "distinct_incomparable_pairs": 318562,
+      "strict_interior_size_counts_for_distinct_endpoints": {
+        "0": 960,
+        "1": 78
+      },
+      "closed_interval_size_counts_including_equal_endpoints": {
+        "1": 800,
+        "2": 960,
+        "3": 78
+      },
+      "max_strict_interior": 1,
+      "max_closed_size": 3,
+      "nonchain_intervals": 0,
+      "four_element_boolean_intervals": 0,
+      "proper_interval_ordering_fraction_counts": {
+        "1": 1038
+      },
+      "whole_order_fraction": "519/159800",
+      "height_layer_sizes": [
+        320,
+        444,
+        36
+      ],
+      "minimal_events": 320,
+      "maximal_events": 463,
+      "maximum_antichain": 463,
+      "example_per_strict_interior_size": {
+        "0": [
+          "p/0",
+          [],
+          "s/0/16"
+        ],
+        "1": [
+          "p/1",
+          [
+            "s/1/66"
+          ],
+          "s/1/3"
+        ]
+      }
+    },
+    "source_2_0": {
+      "events": 800,
+      "distinct_comparable_endpoint_pairs": 1040,
+      "distinct_incomparable_pairs": 318560,
+      "strict_interior_size_counts_for_distinct_endpoints": {
+        "0": 960,
+        "1": 80
+      },
+      "closed_interval_size_counts_including_equal_endpoints": {
+        "1": 800,
+        "2": 960,
+        "3": 80
+      },
+      "max_strict_interior": 1,
+      "max_closed_size": 3,
+      "nonchain_intervals": 0,
+      "four_element_boolean_intervals": 0,
+      "proper_interval_ordering_fraction_counts": {
+        "1": 1040
+      },
+      "whole_order_fraction": "13/3995",
+      "height_layer_sizes": [
+        320,
+        442,
+        38
+      ],
+      "minimal_events": 320,
+      "maximal_events": 463,
+      "maximum_antichain": 463,
+      "example_per_strict_interior_size": {
+        "0": [
+          "p/0",
+          [],
+          "s/0/16"
+        ],
+        "1": [
+          "p/1",
+          [
+            "s/1/66"
+          ],
+          "s/1/3"
+        ]
+      }
+    }
+  },
+  "boolean_diamond_control": {
+    "events": 4,
+    "distinct_comparable_endpoint_pairs": 5,
+    "distinct_incomparable_pairs": 1,
+    "strict_interior_size_counts_for_distinct_endpoints": {
+      "0": 4,
+      "2": 1
+    },
+    "closed_interval_size_counts_including_equal_endpoints": {
+      "1": 4,
+      "2": 4,
+      "4": 1
+    },
+    "max_strict_interior": 2,
+    "max_closed_size": 4,
+    "nonchain_intervals": 1,
+    "four_element_boolean_intervals": 1,
+    "proper_interval_ordering_fraction_counts": {
+      "5/6": 1,
+      "1": 4
+    },
+    "whole_order_fraction": "5/6",
+    "height_layer_sizes": [
+      1,
+      2,
+      1
+    ],
+    "minimal_events": 1,
+    "maximal_events": 1,
+    "maximum_antichain": 2,
+    "example_per_strict_interior_size": {
+      "2": [
+        "input",
+        [
+          "left",
+          "right"
+        ],
+        "answer"
+      ],
+      "0": [
+        "input",
+        [],
+        "left"
+      ]
+    }
+  }
+}

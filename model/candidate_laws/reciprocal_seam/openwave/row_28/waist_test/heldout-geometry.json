@@ -1,0 +1,253 @@
+{
+  "schema": "reciprocal-seam-v3.heldout-tag-geometry.v1",
+  "observer_offset": 1597151118,
+  "central_window": 16,
+  "central_first_receipts": 344,
+  "ancestral_events": 1951,
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "tag_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+  "clock_pulses_by_return_version_lower_estimate_upper_99_joint": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.81404,
+      0.95332,
+      1.09052
+    ],
+    [
+      1.83618,
+      1.95376,
+      2.0629
+    ],
+    [
+      2.8537,
+      2.97331,
+      3.09136
+    ],
+    [
+      3.85041,
+      3.96423,
+      4.0733
+    ],
+    [
+      4.86863,
+      4.97281,
+      5.07386
+    ],
+    [
+      5.85933,
+      5.96351,
+      6.06463
+    ],
+    [
+      6.84766,
+      6.96256,
+      7.0758
+    ],
+    [
+      7.85492,
+      7.97661,
+      8.09308
+    ],
+    [
+      8.83194,
+      8.95036,
+      9.07112
+    ],
+    [
+      9.83599,
+      9.9762,
+      10.11118
+    ],
+    [
+      10.87154,
+      10.97908,
+      11.08697
+    ],
+    [
+      11.85492,
+      11.97489,
+      12.0921
+    ],
+    [
+      12.85784,
+      12.96564,
+      13.06848
+    ],
+    [
+      13.87342,
+      13.97517,
+      14.07378
+    ],
+    [
+      14.87654,
+      14.98204,
+      15.0842
+    ],
+    [
+      15.85668,
+      15.97607,
+      16.09282
+    ]
+  ],
+  "assumptions": "Stationary reflectors, prompt reciprocal signal legs, no additional waiting, and central hand measuring proper duration. The triangle test also assumes locally Euclidean optical distances throughout the tested configurations.",
+  "folds": "All reflector pairs on the registered 2-, 4- and 8-pulse cohorts. Train on lower-address-first tours. Withhold their reverse for reciprocity. For each triple and each anchor, withhold both directions of the opposite edge and test its lower-address-first reading. Folds reuse recorded hand phases and are dependent.",
+  "level202_by_direct_return_version": {
+    "2": {
+      "station_count": 3,
+      "held_reverse_count": 3,
+      "held_reverse_misses": [],
+      "held_triangle_count": 3,
+      "training_already_excludes_flat_geometry": 0,
+      "held_flat_triangle_misses": [
+        {
+          "training_anchor_offset": 1597151106,
+          "withheld_pair_offsets": [
+            1597151113,
+            1597151119
+          ],
+          "training_tour_pulses": [
+            3.96423,
+            3.96423
+          ],
+          "predicted_upper_pulses": 3.84747,
+          "withheld_tour_pulses": [
+            3.85041,
+            3.96423,
+            4.0733
+          ]
+        },
+        {
+          "training_anchor_offset": 1597151113,
+          "withheld_pair_offsets": [
+            1597151106,
+            1597151119
+          ],
+          "training_tour_pulses": [
+            3.96423,
+            3.96423
+          ],
+          "predicted_upper_pulses": 3.84747,
+          "withheld_tour_pulses": [
+            3.85041,
+            3.96423,
+            4.0733
+          ]
+        },
+        {
+          "training_anchor_offset": 1597151119,
+          "withheld_pair_offsets": [
+            1597151106,
+            1597151113
+          ],
+          "training_tour_pulses": [
+            3.96423,
+            3.96423
+          ],
+          "predicted_upper_pulses": 3.84747,
+          "withheld_tour_pulses": [
+            3.85041,
+            3.96423,
+            4.0733
+          ]
+        }
+      ]
+    },
+    "4": {
+      "station_count": 5,
+      "held_reverse_count": 10,
+      "held_reverse_misses": [
+        {
+          "station_offsets": [
+            1597151115,
+            1597151117
+          ],
+          "predicted_from_forward_pulses": [
+            5.85933,
+            5.96351,
+            6.06463
+          ],
+          "withheld_reverse_pulses": [
+            7.85492,
+            7.97661,
+            8.09308
+          ]
+        }
+      ],
+      "held_triangle_count": 30,
+      "training_already_excludes_flat_geometry": 0,
+      "held_flat_triangle_misses": [
+        {
+          "training_anchor_offset": 1597150790,
+          "withheld_pair_offsets": [
+            1597151107,
+            1597151117
+          ],
+          "training_tour_pulses": [
+            7.97661,
+            7.97661
+          ],
+          "predicted_upper_pulses": 7.02797,
+          "withheld_tour_pulses": [
+            7.85492,
+            7.97661,
+            8.09308
+          ]
+        },
+        {
+          "training_anchor_offset": 1597151107,
+          "withheld_pair_offsets": [
+            1597150790,
+            1597151117
+          ],
+          "training_tour_pulses": [
+            7.97661,
+            7.97661
+          ],
+          "predicted_upper_pulses": 7.02797,
+          "withheld_tour_pulses": [
+            7.85492,
+            7.97661,
+            8.09308
+          ]
+        },
+        {
+          "training_anchor_offset": 1597151117,
+          "withheld_pair_offsets": [
+            1597150790,
+            1597151107
+          ],
+          "training_tour_pulses": [
+            7.97661,
+            7.97661
+          ],
+          "predicted_upper_pulses": 7.02797,
+          "withheld_tour_pulses": [
+            7.85492,
+            7.97661,
+            8.09308
+          ]
+        }
+      ]
+    },
+    "8": {
+      "station_count": 5,
+      "held_reverse_count": 10,
+      "held_reverse_misses": [],
+      "held_triangle_count": 30,
+      "training_already_excludes_flat_geometry": 0,
+      "held_flat_triangle_misses": []
+    }
+  },
+  "known_euclidean_control": {
+    "station_count": 4,
+    "held_reverse_count": 6,
+    "held_reverse_misses": [],
+    "held_triangle_count": 12,
+    "training_already_excludes_flat_geometry": 0,
+    "held_flat_triangle_misses": []
+  }
+}

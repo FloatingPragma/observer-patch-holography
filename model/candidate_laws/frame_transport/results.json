@@ -1,0 +1,2128 @@
+{
+ "candidate": "frame_transport",
+ "registers": {
+  "species": [
+   {
+    "name": "registered",
+    "port_load": 0,
+    "flux_per_face": 0,
+    "occupation": "stack",
+    "port_states": 3,
+    "memory_states": 11,
+    "agreement_energy": 8.0
+   },
+   {
+    "name": "a",
+    "port_load": 2,
+    "flux_per_face": 2,
+    "occupation": "exclusion",
+    "port_states": 2,
+    "memory_states": 7,
+    "agreement_energy": 8.0
+   },
+   {
+    "name": "b",
+    "port_load": -3,
+    "flux_per_face": 7,
+    "occupation": "exclusion",
+    "port_states": 2,
+    "memory_states": 7,
+    "agreement_energy": 8.0
+   }
+  ],
+  "flux_unit": "2 pi / 20",
+  "unit_port_load_flux_per_face": 11,
+  "faces": 20,
+  "cell_seams_with_a_link_phase": 19,
+  "port_register_states": 12,
+  "seam_register_states": 539,
+  "one_excitation_registers_on_the_cell": 36
+ },
+ "interval_echo_identity": {
+  "one_load_generator_minus_interval_echo": {
+   "one cell": 0.0,
+   "20 cells": 0.0,
+   "80 cells": 0.0,
+   "320 cells": 0.0
+  },
+  "registers": "the ports of Interval Echo with species index 0",
+  "rotations_minus_interval_echo": 0.0,
+  "couplings_between_species": 0,
+  "framed_seam_term_on_empty_ports_with_blank_memory": 0.0,
+  "largest_residual_below": 1e-10
+ },
+ "seam_law": {
+  "registered": {
+   "local_states": 99,
+   "directed_seams": 60,
+   "link_phases": [
+    0
+   ],
+   "largest_output_imbalance": 1,
+   "strict_inputs": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "local_states": 28,
+   "directed_seams": 60,
+   "link_phases": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+   ],
+   "largest_output_imbalance": 1,
+   "strict_inputs": [],
+   "largest_residual_below": 1e-10,
+   "reversal_without_the_exchange_sign_misses_by": 1.414214
+  },
+  "b": {
+   "local_states": 28,
+   "directed_seams": 60,
+   "link_phases": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19
+   ],
+   "largest_output_imbalance": 1,
+   "strict_inputs": [],
+   "largest_residual_below": 1e-10,
+   "reversal_without_the_exchange_sign_misses_by": 1.414214
+  }
+ },
+ "harness_by_species": {
+  "registered": {
+   "hermitian": "pass",
+   "locality": "pass",
+   "rotations": "pass",
+   "federation": "pass",
+   "rank_three_response": "pass",
+   "levels": "levels above the lowest: 1.381966 x3, 3.000000 x5, 3.618034 x3"
+  },
+  "a": {
+   "hermitian": "pass",
+   "locality": "pass",
+   "rotations": "pass",
+   "federation": "pass",
+   "rank_three_response": "fail",
+   "levels": "levels above the lowest: 2.000000 x5, 2.927051 x4"
+  },
+  "b": {
+   "hermitian": "pass",
+   "locality": "pass",
+   "rotations": "pass",
+   "federation": "pass",
+   "rank_three_response": "fail",
+   "levels": "levels above the lowest: 0.726543 x6, 2.853170 x4"
+  },
+  "whole_sector_without_agreement_energy_on_the_framed_loads": {
+   "rank_three_response": "fail",
+   "levels": "levels above the lowest: 0.494689 x2, 1.221232 x6, 2.000000 x5, 2.927051 x4"
+  }
+ },
+ "rotation_products": {
+  "port_permutations_that_commute_with_the_generator_without_port_phases": {
+   "registered": 60,
+   "a": 1,
+   "b": 1
+  },
+  "pairs_of_half_turns_about_perpendicular_axes": 15,
+  "sign_between_the_two_orders_of_such_a_pair": {
+   "registered": [
+    1
+   ],
+   "a": [
+    1
+   ],
+   "b": [
+    -1
+   ]
+  },
+  "product_phase_defect_across_all_registers": 2.0,
+  "largest_residual_below": 1e-10
+ },
+ "band": {
+  "registered_witness": {
+   "port_to_candidate_map": "ports of species 0",
+   "one_load_scalar_offset": 48.0,
+   "lifted_rank": 3
+  },
+  "slow_level": 1.381966,
+  "registered": {
+   "registered_witness_on_this_species": "returns",
+   "mean_generator_of_fair_address_writes": "-L/2",
+   "intertwiners_with_half_the_laplacian": 44,
+   "intertwiners_that_carry_the_slow_band": 9,
+   "nearest_level_to_the_slow_level": 0.0,
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "registered_witness_on_this_species": "stops: levels above the lowest: 2.000000 x5, 2.927051 x4",
+   "mean_generator_of_fair_address_writes": "-L/2",
+   "intertwiners_with_half_the_laplacian": 12,
+   "intertwiners_that_carry_the_slow_band": 0,
+   "nearest_level_to_the_slow_level": 0.690983,
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "registered_witness_on_this_species": "stops: levels above the lowest: 0.726543 x6, 2.853170 x4",
+   "mean_generator_of_fair_address_writes": "-L/2",
+   "intertwiners_with_half_the_laplacian": 0,
+   "intertwiners_that_carry_the_slow_band": 0,
+   "nearest_level_to_the_slow_level": 0.196294,
+   "largest_residual_below": 1e-10
+  }
+ },
+ "records": {
+  "registered": {
+   "contrasts_read": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+   ],
+   "inputs_of_contrast_two": 2,
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "contrasts_read": [
+    -1,
+    0,
+    1
+   ],
+   "inputs_of_contrast_two": 0,
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "contrasts_read": [
+    -1,
+    0,
+    1
+   ],
+   "inputs_of_contrast_two": 0,
+   "largest_residual_below": 1e-10
+  }
+ },
+ "local_operations": {
+  "registered": {
+   "local_states": 99,
+   "adaptive_branches": 81,
+   "seam_phases": 1,
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "local_states": 28,
+   "adaptive_branches": 16,
+   "seam_phases": 10,
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "local_states": 28,
+   "adaptive_branches": 16,
+   "seam_phases": 15,
+   "largest_residual_below": 1e-10
+  }
+ },
+ "flow": {
+  "sectors": [
+   {
+    "sector": "one registered load, one cell",
+    "states": 12,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one registered load, 20 cells",
+    "states": 240,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one a load, one cell",
+    "states": 12,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one a load, 20 cells",
+    "states": 240,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one b load, one cell",
+    "states": 12,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "one b load, 20 cells",
+    "states": 240,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "2 a loads, one cell",
+    "states": 66,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "3 a loads, one cell",
+    "states": 220,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "2 b loads, one cell",
+    "states": 66,
+    "asymmetry": 0.0
+   },
+   {
+    "sector": "3 b loads, one cell",
+    "states": 220,
+    "asymmetry": 0.0
+   }
+  ],
+  "largest_residual_below": 1e-10
+ },
+ "public_events": {
+  "registered": {
+   "histories": 9,
+   "histories_of_the_refinement": 17,
+   "probe_coordinates": 9801,
+   "seam_phases": 1,
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "histories": 4,
+   "histories_of_the_refinement": 7,
+   "probe_coordinates": 784,
+   "seam_phases": 10,
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "histories": 4,
+   "histories_of_the_refinement": 7,
+   "probe_coordinates": 784,
+   "seam_phases": 15,
+   "largest_residual_below": 1e-10
+  }
+ },
+ "port_turn_service": {
+  "least_cost_levels": {
+   "a": {
+    "cost": 0.690983,
+    "states": 3
+   },
+   "b": {
+    "cost": 1.185672,
+    "states": 2
+   }
+  },
+  "levels_of_one_load": {
+   "registered": [
+    [
+     0.0,
+     1
+    ],
+    [
+     1.381966,
+     3
+    ],
+    [
+     3.0,
+     5
+    ],
+    [
+     3.618034,
+     3
+    ]
+   ],
+   "a": [
+    [
+     0.690983,
+     3
+    ],
+    [
+     2.690983,
+     5
+    ],
+    [
+     3.618034,
+     4
+    ]
+   ],
+   "b": [
+    [
+     1.185672,
+     2
+    ],
+    [
+     1.912215,
+     6
+    ],
+    [
+     4.038842,
+     4
+    ]
+   ]
+  },
+  "twelve_turns": {
+   "rank": 12,
+   "closure": 12,
+   "centre": 1,
+   "visible_in_records": 12,
+   "trace_form": [
+    0.1,
+    2.5
+   ],
+   "brackets_checked": 66,
+   "rotation_identities_checked": 720,
+   "sum_of_the_twelve": [
+    2,
+    2,
+    2,
+    -3,
+    -3
+   ],
+   "levels_of_one_turn": [
+    -0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.5
+   ]
+  },
+  "one_species_alone": {
+   "a": {
+    "rank": 9,
+    "closure": 9,
+    "centre": 1,
+    "visible_in_records": 8
+   },
+   "b": {
+    "rank": 4,
+    "closure": 4,
+    "centre": 1,
+    "visible_in_records": 3
+   }
+  },
+  "with_the_occupation_of_one_species_at_port_0": {
+   "rank": 13,
+   "closure": 13,
+   "centre": 2,
+   "visible_in_records": 12
+  },
+  "bare_port_occupations_with_the_flow": {
+   "registered": {
+    "rank": 13,
+    "closure": 144,
+    "centre": 1,
+    "visible_in_records": 143
+   },
+   "a": {
+    "rank": 13,
+    "closure": 144,
+    "centre": 1,
+    "visible_in_records": 143
+   },
+   "b": {
+    "rank": 13,
+    "closure": 144,
+    "centre": 1,
+    "visible_in_records": 143
+   }
+  },
+  "bare_port_phase_as_a_turn": {
+   "strength": 0.05,
+   "turn_angle": 1.0,
+   "a": {
+    "leak_out_of_the_least_cost_level": 0.001225,
+    "operator_error_against_the_turn": 0.015578
+   },
+   "b": {
+    "leak_out_of_the_least_cost_level": 0.004277,
+    "operator_error_against_the_turn": 0.062309
+   }
+  },
+  "interval_echo_source_reaches_levels_of_states": {
+   "registered": [
+    3,
+    3
+   ],
+   "a": [
+    3,
+    5,
+    4
+   ],
+   "b": [
+    2,
+    6,
+    4
+   ]
+  },
+  "port_reading_after_opposite_turns": {
+   "a": {
+    "turn_angle": 0.41,
+    "largest_total_variation": 0.09067,
+    "ports_whose_turn_changes_the_reading": 10
+   },
+   "b": {
+    "turn_angle": 0.41,
+    "largest_total_variation": 0.083535,
+    "ports_whose_turn_changes_the_reading": 10
+   }
+  },
+  "largest_residual_below": 1e-10
+ },
+ "central_words": {
+  "ranks_on_three_levels_two_levels_and_jointly": [
+   9,
+   4,
+   12
+  ],
+  "word_labels": [
+   "centre turns of the three levels",
+   "weak full turns of the two levels",
+   "sixth turns of the common circle"
+  ],
+  "identity_words_are_the_multiples_of": [
+   2,
+   1,
+   1
+  ],
+  "order_of_the_group_of_identity_words": 6,
+  "schedules": {
+   "512": {
+    "largest_word_error_below": 1e-05,
+    "identity_words": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      1,
+      0,
+      2
+     ],
+     [
+      1,
+      1,
+      5
+     ],
+     [
+      2,
+      0,
+      4
+     ],
+     [
+      2,
+      1,
+      1
+     ]
+    ],
+    "weak_half_turn_distance_from_identity": 1.414213,
+    "weak_full_turn_distance_from_identity": 2.0
+   },
+   "2048": {
+    "largest_word_error_below": 1e-06,
+    "identity_words": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      1,
+      0,
+      2
+     ],
+     [
+      1,
+      1,
+      5
+     ],
+     [
+      2,
+      0,
+      4
+     ],
+     [
+      2,
+      1,
+      1
+     ]
+    ],
+    "weak_half_turn_distance_from_identity": 1.414214,
+    "weak_full_turn_distance_from_identity": 2.0
+   }
+  },
+  "weak_casimir_on_the_two_levels": [
+   0.75,
+   0.75
+  ],
+  "common_circle_on_the_three_and_the_two_levels": [
+   2,
+   -3
+  ],
+  "half_turn_squared": {
+   "a": [
+    [
+     -0.5,
+     -0.866025
+    ],
+    [
+     -0.5,
+     0.866025
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "b": [
+    [
+     -1.0,
+     0.0
+    ]
+   ]
+  },
+  "records_on_a_load_shared_by_two_cells": {
+   "cells": 20,
+   "seam_between_the_two_cells": [
+    1,
+    82
+   ],
+   "waits": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+   ],
+   "words_that_change_a_port_reading": 30,
+   "words": 36,
+   "smallest_change": 0.247065,
+   "total_variation": {
+    "a": {
+     "weak_full_turn": 0.0,
+     "centre_turn_of_the_three_levels": 0.247065,
+     "sixth_turn_of_the_common_circle": 0.247065,
+     "generator_of_the_identity_words": 0.0
+    },
+    "b": {
+     "weak_full_turn": 0.278011,
+     "centre_turn_of_the_three_levels": 0.0,
+     "sixth_turn_of_the_common_circle": 0.278011,
+     "generator_of_the_identity_words": 0.0
+    }
+   }
+  },
+  "loop_phases": {
+   "flux_per_face": {
+    "a": 2,
+    "b": 7
+   },
+   "central_elements": 20,
+   "faces_whose_loop_is_the_weak_full_turn": 10,
+   "orders_of_the_loop_elements": [
+    1,
+    2,
+    4,
+    5,
+    10,
+    20
+   ],
+   "loops_with_determinant_one_on_each_block": [
+    0,
+    10
+   ],
+   "loops_that_are_a_centre_turn_of_the_three_levels_alone": []
+  },
+  "largest_residual_below": 1e-10
+ },
+ "matter": {
+  "one_load": {
+   "a": {
+    "states": 3,
+    "directions_of_the_traceless_turns": 8,
+    "common_circle": 2
+   },
+   "b": {
+    "states": 2,
+    "directions_of_the_traceless_turns": 3,
+    "common_circle": -3
+   }
+  },
+  "fillings": {
+   "agreement_energy_8": {
+    "loads": {
+     "1 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 3,
+      "gap_above": 2.0,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true
+     },
+     "2 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 3,
+      "gap_above": 0.607694,
+      "weight_in_the_exterior_power": 0.387583,
+      "obeys_the_brackets_of_the_twelve_turns": false,
+      "read_on_one_seam": 0.987523
+     },
+     "3 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 1,
+      "gap_above": 0.006752,
+      "weight_in_the_exterior_power": 0.0,
+      "obeys_the_brackets_of_the_twelve_turns": false,
+      "read_on_one_face": 0.989771
+     },
+     "1 b": {
+      "states_of_the_lowest_level": 2,
+      "states_of_the_exterior_power": 2,
+      "gap_above": 0.726543,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true
+     },
+     "2 b": {
+      "states_of_the_lowest_level": 1,
+      "states_of_the_exterior_power": 1,
+      "gap_above": 0.386734,
+      "weight_in_the_exterior_power": 0.652867,
+      "obeys_the_brackets_of_the_twelve_turns": true,
+      "read_on_one_seam": 0.996075
+     }
+    },
+    "fillings": 11,
+    "fillings_with_the_states_of_the_exterior_algebra": 8,
+    "fillings_that_also_obey_the_brackets": 5,
+    "those_fillings": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "agreement_energy_0": {
+    "loads": {
+     "1 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 3,
+      "gap_above": 2.0,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true
+     },
+     "2 a": {
+      "states_of_the_lowest_level": 3,
+      "states_of_the_exterior_power": 3,
+      "gap_above": 2.0,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true,
+      "read_on_one_seam": 0.297746
+     },
+     "3 a": {
+      "states_of_the_lowest_level": 1,
+      "states_of_the_exterior_power": 1,
+      "gap_above": 2.0,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true,
+      "read_on_one_face": 0.013197
+     },
+     "1 b": {
+      "states_of_the_lowest_level": 2,
+      "states_of_the_exterior_power": 2,
+      "gap_above": 0.726543,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true
+     },
+     "2 b": {
+      "states_of_the_lowest_level": 1,
+      "states_of_the_exterior_power": 1,
+      "gap_above": 0.726543,
+      "weight_in_the_exterior_power": 1.0,
+      "obeys_the_brackets_of_the_twelve_turns": true,
+      "read_on_one_seam": 0.603006
+     }
+    },
+    "fillings": 11,
+    "fillings_with_the_states_of_the_exterior_algebra": 11,
+    "fillings_that_also_obey_the_brackets": 11,
+    "those_fillings": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  "three_a_loads_have_one_lowest_state_up_to_agreement_energy": 1.2309,
+  "turn_through_360_degrees": {
+   "a": {
+    "one_load": 1.0,
+    "two_loads": 1.0,
+    "exchange_sign_of_a_filled_seam": -1
+   },
+   "b": {
+    "one_load": -1.0,
+    "two_loads": 1.0,
+    "exchange_sign_of_a_filled_seam": -1
+   }
+  },
+  "handedness": {
+   "a": {
+    "reflections": 60,
+    "reflections_that_preserve_the_generator": 0,
+    "with_complex_conjugation": 60
+   },
+   "b": {
+    "reflections": 60,
+    "reflections_that_preserve_the_generator": 0,
+    "with_complex_conjugation": 60
+   }
+  },
+  "transport_between_two_cells_of_the_20_cell_federation": {
+   "a": {
+    "directions_of_the_level": 3,
+    "directions_the_seam_passes": 1,
+    "amplitude": 0.125,
+    "coupling_to_higher_levels": 0.490268,
+    "weight_of_the_lowest_levels_of_the_federation_in_the_least_cost_levels": 0.98914,
+    "read_outside_the_least_cost_levels_after_waits": {
+     "1": [
+      0.022825,
+      0.051084
+     ],
+     "5": [
+      0.014938,
+      0.046258
+     ],
+     "20": [
+      0.010452,
+      0.038514
+     ]
+    }
+   },
+   "b": {
+    "directions_of_the_level": 2,
+    "directions_the_seam_passes": 1,
+    "amplitude": 0.083333,
+    "coupling_to_higher_levels": 0.492692,
+    "weight_of_the_lowest_levels_of_the_federation_in_the_least_cost_levels": 0.958271,
+    "read_outside_the_least_cost_levels_after_waits": {
+     "1": [
+      0.013726,
+      0.087072
+     ],
+     "5": [
+      0.008014,
+      0.186873
+     ],
+     "20": [
+      0.017966,
+      0.145962
+     ]
+    }
+   }
+  },
+  "three_state_level_of_the_registered_load": 1.381966,
+  "largest_residual_below": 1e-10
+ },
+ "frames": {
+  "settled_cell": {
+   "turn_of_a_unit_port_load_round_one_unit_of_the_registered_load": "1/12 of a turn, one sixtieth through each of the five faces at its port",
+   "units_of_2_pi_over_60_through_every_face": 3,
+   "turns_round_the_whole_cell_for_a_unit_port_load": 1,
+   "flux_per_face_in_units_of_2_pi_over_20": {
+    "a": {
+     "from_the_registered_loads": 2,
+     "sign_of_an_odd_port_load": 0,
+     "seen": 2,
+     "species_flux": 2
+    },
+    "b": {
+     "from_the_registered_loads": 17,
+     "sign_of_an_odd_port_load": 10,
+     "seen": 7,
+     "species_flux": 7
+    }
+   },
+   "totals_with_single_valued_frames_are_multiples_of": {
+    "a": 6,
+    "b": 4,
+    "both": 12
+   },
+   "cost_minus_the_registered_cell_cost_below": 1e-12
+  },
+  "placements": {
+   "placements_of_twelve_units_with_loads_0_1_2": 73789,
+   "equal_on_opposite_ports": 141,
+   "a": {
+    "placements_with_one_least_cost_level": 1,
+    "of_them_equal_on_opposite_ports": 1,
+    "of_them_at_the_cost_of_the_settled_cell": 1,
+    "least_cost_from": 0.381312,
+    "least_cost_to": 0.690983
+   },
+   "b": {
+    "placements_with_one_least_cost_level": 141,
+    "of_them_equal_on_opposite_ports": 141,
+    "of_them_at_the_cost_of_the_settled_cell": 1,
+    "least_cost_from": 1.132721,
+    "least_cost_to": 1.256854
+   },
+   "spread_of_the_least_cost_levels_by_mismatch": {
+    "0": {
+     "placements": 1,
+     "a": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "2": {
+     "placements": 132,
+     "a": [
+      0.159618,
+      0.202681,
+      0.258538
+     ],
+     "b": [
+      0.038868,
+      0.042801,
+      0.046803
+     ]
+    },
+    "4": {
+     "placements": 2970,
+     "a": [
+      0.125301,
+      0.276609,
+      0.432744
+     ],
+     "b": [
+      0.0,
+      0.058476,
+      0.093259
+     ]
+    },
+    "6": {
+     "placements": 18480,
+     "a": [
+      0.097664,
+      0.337743,
+      0.592054
+     ],
+     "b": [
+      0.031835,
+      0.071839,
+      0.121808
+     ]
+    },
+    "8": {
+     "placements": 34650,
+     "a": [
+      0.128791,
+      0.386937,
+      0.671988
+     ],
+     "b": [
+      0.0,
+      0.082722,
+      0.163412
+     ]
+    },
+    "10": {
+     "placements": 16632,
+     "a": [
+      0.157559,
+      0.430374,
+      0.708099
+     ],
+     "b": [
+      0.014005,
+      0.095407,
+      0.204108
+     ]
+    },
+    "12": {
+     "placements": 924,
+     "a": [
+      0.225474,
+      0.467969,
+      0.768264
+     ],
+     "b": [
+      0.0,
+      0.108828,
+      0.196587
+     ]
+    }
+   }
+  },
+  "unit_of_registered_load": {
+   "effect_of_one_unit_at_a_port_as_a_multiple_of_the_turn_of_that_port": {
+    "a": {
+     "3": 0.260742,
+     "5": 0.184658,
+     "3'": 0.0
+    },
+    "b": {
+     "3": 0.0,
+     "5": 0.0,
+     "3'": 0.044721
+    }
+   },
+   "bands_of_port_deviations": "3 and 5 act on the three levels, 3' on the two levels",
+   "twelve_effects": {
+    "rank": 11,
+    "closure": 11,
+    "centre": 0,
+    "visible_in_records": 11
+   },
+   "trace_form": {
+    "positive_directions": 11,
+    "least_positive": 0.001
+   },
+   "directions_shared_with_the_centred_port_turns": 11,
+   "rotations_carry_the_effect_at_port_p_to_port_r_p_below": 1e-12,
+   "largest_residual_below": 1e-10
+  },
+  "port_service": {
+   "history": "one unit of the registered load is taken from a port to another port, held for an exposure and taken back; the framed load starts in the state of the least-cost level of one port and is read at a port",
+   "weak_against_the_level_spacing": {
+    "a": {
+     "spacing_above_the_least_cost_level": 2.0,
+     "seam_distance_1": {
+      "split": 0.159618,
+      "largest_probability_outside_the_least_cost_level": 0.004766
+     },
+     "seam_distance_2": {
+      "split": 0.234574,
+      "largest_probability_outside_the_least_cost_level": 0.011855
+     },
+     "seam_distance_3": {
+      "split": 0.258538,
+      "largest_probability_outside_the_least_cost_level": 0.014875
+     }
+    },
+    "b": {
+     "spacing_above_the_least_cost_level": 0.726543,
+     "seam_distance_1": {
+      "split": 0.038868,
+      "largest_probability_outside_the_least_cost_level": 0.014269
+     },
+     "seam_distance_2": {
+      "split": 0.046803,
+      "largest_probability_outside_the_least_cost_level": 0.015692
+     },
+     "seam_distance_3": {
+      "split": 0.042456,
+      "largest_probability_outside_the_least_cost_level": 0.009935
+     }
+    }
+   },
+   "largest_change_of_the_port_record": {
+    "a": {
+     "exposure_5": 0.277216,
+     "exposure_10": 0.495156,
+     "exposure_20": 0.646668,
+     "exposure_40": 0.595408
+    },
+    "b": {
+     "exposure_5": 0.113303,
+     "exposure_10": 0.12613,
+     "exposure_20": 0.225508,
+     "exposure_40": 0.387549
+    }
+   },
+   "directions_on_the_least_cost_levels": {
+    "moves": 132,
+    "a": {
+     "rank": 8,
+     "closure": 8,
+     "centre": 0,
+     "visible_in_records": 8
+    },
+    "b": {
+     "rank": 3,
+     "closure": 3,
+     "centre": 0,
+     "visible_in_records": 3
+    },
+    "both": {
+     "rank": 11,
+     "closure": 11,
+     "centre": 0,
+     "visible_in_records": 11
+    }
+   },
+   "order_of_two_moves": {
+    "pairs_of_moves": 400,
+    "exposures": [
+     8,
+     40
+    ],
+    "seed": 20261201,
+    "read_after_waits": 64,
+    "a": {
+     "mean_change_of_the_port_record_when_the_order_is_exchanged": 0.373809,
+     "largest": 0.738946,
+     "the_least_cost_level_alone_gives_each_port_record_to_within": 0.019304,
+     "the_same_move_twice_in_either_order_below": 1e-12
+    },
+    "b": {
+     "mean_change_of_the_port_record_when_the_order_is_exchanged": 0.12517,
+     "largest": 0.420164,
+     "the_least_cost_level_alone_gives_each_port_record_to_within": 0.016822,
+     "the_same_move_twice_in_either_order_below": 1e-12
+    }
+   }
+  },
+  "rechartings": {
+   "check": "a framed load prepared in the state of port s is read, after the history, as a framed load prepared in the state of port r(s); twelve ports, both species, exact evolution on the cell",
+   "histories_found_by": "a numerical search over sixteen moves and their exposures",
+   "by 72 degrees about a port": {
+    "port_map": [
+     0,
+     5,
+     6,
+     3,
+     2,
+     11,
+     8,
+     1,
+     9,
+     4,
+     7,
+     10
+    ],
+    "moves": 13,
+    "total_exposure": 260.46,
+    "a": {
+     "port_records_agree_to_within": 0.02793,
+     "untouched_load_against_the_same_target": 0.361803,
+     "least_probability_of_the_target_state": 0.970711,
+     "largest_probability_outside_the_least_cost_level": 0.028184
+    },
+    "b": {
+     "port_records_agree_to_within": 0.059965,
+     "untouched_load_against_the_same_target": 0.390273,
+     "least_probability_of_the_target_state": 0.909728,
+     "largest_probability_outside_the_least_cost_level": 0.088565
+    }
+   },
+   "by 120 degrees about a face": {
+    "port_map": [
+     1,
+     5,
+     6,
+     2,
+     10,
+     0,
+     3,
+     9,
+     4,
+     11,
+     8,
+     7
+    ],
+    "moves": 15,
+    "total_exposure": 220.52,
+    "a": {
+     "port_records_agree_to_within": 0.028765,
+     "untouched_load_against_the_same_target": 0.58541,
+     "least_probability_of_the_target_state": 0.96734,
+     "largest_probability_outside_the_least_cost_level": 0.031566
+    },
+    "b": {
+     "port_records_agree_to_within": 0.058316,
+     "untouched_load_against_the_same_target": 0.390273,
+     "least_probability_of_the_target_state": 0.897659,
+     "largest_probability_outside_the_least_cost_level": 0.099756
+    }
+   },
+   "by 180 degrees about a seam": {
+    "port_map": [
+     1,
+     0,
+     3,
+     2,
+     6,
+     7,
+     4,
+     5,
+     11,
+     10,
+     9,
+     8
+    ],
+    "moves": 12,
+    "total_exposure": 174.22,
+    "a": {
+     "port_records_agree_to_within": 0.038397,
+     "untouched_load_against_the_same_target": 0.809017,
+     "least_probability_of_the_target_state": 0.974583,
+     "largest_probability_outside_the_least_cost_level": 0.024454
+    },
+    "b": {
+     "port_records_agree_to_within": 0.080124,
+     "untouched_load_against_the_same_target": 0.539345,
+     "least_probability_of_the_target_state": 0.908342,
+     "largest_probability_outside_the_least_cost_level": 0.086134
+    }
+   }
+  },
+  "repair": {
+   "registered_seam_event_outputs": {
+    "2, 0": [
+     [
+      1,
+      1
+     ]
+    ],
+    "0, 2": [
+     [
+      1,
+      1
+     ]
+    ],
+    "2, 1": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "1, 0": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "1, 1": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "start": "two units on six ports and none on the other six; seams drawn at random",
+   "runs": 200,
+   "runs_that_end_with_one_unit_per_port": 200,
+   "seam_attempts": [
+    11,
+    92,
+    493
+   ],
+   "writes_on_a_difference_of_two": [
+    6,
+    6,
+    6
+   ],
+   "port_turns_before_the_last_write_rank_and_closure": [
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "port_turns_on_the_settled_cell_rank_and_closure": [
+    12,
+    12
+   ]
+  }
+ },
+ "gateways": {
+  "service": "write on a contrast of two or more, reading, fair bit for the exchange of whole contents",
+  "start": "every one of the five levels of every observer filled with probability 1/2",
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "level_0": {
+   "observers": 20,
+   "gateways": 30,
+   "colours_of_gateways": 4,
+   "charts_carry_the_gateway_port_to_its_partner": true,
+   "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "loops_of_observers": {
+    "of_five_observers": 12,
+    "of_six_observers": 0,
+    "by_order_of_the_rotation_around_the_loop": {
+     "1": 2,
+     "2": 3,
+     "3": 5,
+     "5": 2
+    }
+   },
+   "counts": {
+    "11": {
+     "rounds_until_repair_is_complete": 4,
+     "writes": [
+      2,
+      5
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 14,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      12,
+      8,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      1,
+      19,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "12": {
+     "rounds_until_repair_is_complete": 3,
+     "writes": [
+      3,
+      4
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 16,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      14,
+      6,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      20,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "13": {
+     "rounds_until_repair_is_complete": 2,
+     "writes": [
+      3,
+      3
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 12,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      7,
+      13,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      15,
+      5
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    }
+   },
+   "port_readings": {
+    "seed": 11,
+    "shared_records_equal_to_the_count_law": true,
+    "events_of_one_observer": 12,
+    "readings": 466,
+    "reading_probabilities_sum_to_one_within": 1e-12,
+    "a_second_run_gives_every_observer_the_same_records": true
+   }
+  },
+  "level_1": {
+   "observers": 80,
+   "gateways": 120,
+   "colours_of_gateways": 4,
+   "charts_carry_the_gateway_port_to_its_partner": true,
+   "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "loops_of_observers": {
+    "of_five_observers": 12,
+    "of_six_observers": 30,
+    "by_order_of_the_rotation_around_the_loop": {
+     "1": 12,
+     "2": 18,
+     "3": 12,
+     "5": 0
+    }
+   },
+   "counts": {
+    "11": {
+     "rounds_until_repair_is_complete": 8,
+     "writes": [
+      19,
+      17
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 74,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      39,
+      41,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      12,
+      68,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "12": {
+     "rounds_until_repair_is_complete": 40,
+     "writes": [
+      19,
+      18
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 74,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      41,
+      39,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      79,
+      1
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "13": {
+     "rounds_until_repair_is_complete": 20,
+     "writes": [
+      18,
+      18
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 72,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      56,
+      24,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      79,
+      1
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    }
+   },
+   "port_readings": {
+    "seed": 11,
+    "shared_records_equal_to_the_count_law": true,
+    "events_of_one_observer": 24,
+    "readings": 3768,
+    "reading_probabilities_sum_to_one_within": 1e-12,
+    "a_second_run_gives_every_observer_the_same_records": true
+   }
+  },
+  "level_2": {
+   "observers": 320,
+   "gateways": 480,
+   "colours_of_gateways": 5,
+   "charts_carry_the_gateway_port_to_its_partner": true,
+   "rotations_realized_by_closed_paths_of_gateway_crossings": 60,
+   "loops_of_observers": {
+    "of_five_observers": 12,
+    "of_six_observers": 150,
+    "by_order_of_the_rotation_around_the_loop": {
+     "1": 84,
+     "2": 16,
+     "3": 18,
+     "5": 44
+    }
+   },
+   "counts": {
+    "11": {
+     "rounds_until_repair_is_complete": 53,
+     "writes": [
+      76,
+      78
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 314,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      184,
+      136,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      9,
+      311,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "12": {
+     "rounds_until_repair_is_complete": 132,
+     "writes": [
+      80,
+      89
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 362,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      171,
+      149,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      7,
+      313,
+      0
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    },
+    "13": {
+     "rounds_until_repair_is_complete": 121,
+     "writes": [
+      72,
+      85
+     ],
+     "totals_kept": true,
+     "fall_of_the_squared_counts": 330,
+     "equal_to_the_sum_over_the_writes": true,
+     "observers_by_loads_of_port_load_plus_2": [
+      0,
+      158,
+      162,
+      0
+     ],
+     "observers_by_loads_of_port_load_minus_3": [
+      0,
+      312,
+      8
+     ],
+     "three_random_orders_of_service_give_the_same_records": true
+    }
+   },
+   "port_records_one_event_apart": {
+    "seed": 11,
+    "events_of_one_observer": 159,
+    "covariance_per_direction_of_each_band_of_port_deviations": {
+     "a": {
+      "pairs_of_records": 50497,
+      "3": 0.020809,
+      "5": 0.004362,
+      "3'": 0.000229
+     },
+     "b": {
+      "pairs_of_records": 47067,
+      "3": 0.000428,
+      "5": 1.8e-05,
+      "3'": 0.013825
+     }
+    }
+   }
+  },
+  "one_content_in_an_empty_federation": {
+   "preparation": "one content at observer 0, every other observer empty",
+   "rounds": 60,
+   "transport": "serviced: the declared service of the gateways",
+   "level_0": {
+    "one load of each species": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      60,
+      60,
+      60
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      null,
+      null,
+      null
+     ],
+     "observers_that_held_the_whole_block": [
+      19,
+      19,
+      19
+     ],
+     "observers_that_never_held_it": [
+      1,
+      1,
+      1
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 5
+    },
+    "control: two +2 loads": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      0,
+      0,
+      0
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_held_the_whole_block": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_never_held_it": [
+      19,
+      19,
+      19
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 0
+    }
+   },
+   "level_1": {
+    "one load of each species": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      60,
+      60,
+      60
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      null,
+      null,
+      null
+     ],
+     "observers_that_held_the_whole_block": [
+      38,
+      42,
+      36
+     ],
+     "observers_that_never_held_it": [
+      42,
+      38,
+      44
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 11
+    },
+    "control: two +2 loads": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      0,
+      0,
+      0
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_held_the_whole_block": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_never_held_it": [
+      79,
+      79,
+      79
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 0
+    }
+   },
+   "level_2": {
+    "one load of each species": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      60,
+      60,
+      60
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      null,
+      null,
+      null
+     ],
+     "observers_that_held_the_whole_block": [
+      41,
+      42,
+      43
+     ],
+     "observers_that_never_held_it": [
+      279,
+      278,
+      277
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 23
+    },
+    "control: two +2 loads": {
+     "rounds_in_which_one_observer_holds_the_whole_block": [
+      0,
+      0,
+      0
+     ],
+     "first_round_in_which_the_block_is_gone": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_held_the_whole_block": [
+      1,
+      1,
+      1
+     ],
+     "observers_that_never_held_it": [
+      319,
+      319,
+      319
+     ],
+     "largest_number_of_gateways_from_the_start_reached": 0
+    }
+   }
+  },
+  "class_register": {
+   "class_of_a_content": "3 \u00d7 (loads of port load \u22123) \u2212 2 \u00d7 (loads of port load +2), modulo 6",
+   "register_of_a_gateway": "the sum over its services of the class carried from its first end to its second, a function of the shared record of each service",
+   "regions": "the ball of observers within 1 to 4 gateways of every observer, once repair is complete",
+   "level_0": {
+    "11": {
+     "ends_of_services_checked": 240,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 80,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      1,
+      1
+     ]
+    },
+    "12": {
+     "ends_of_services_checked": 180,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 80,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      2,
+      2
+     ]
+    },
+    "13": {
+     "ends_of_services_checked": 120,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 80,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      3,
+      3
+     ]
+    }
+   },
+   "level_1": {
+    "11": {
+     "ends_of_services_checked": 1920,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 320,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      4,
+      4
+     ]
+    },
+    "12": {
+     "ends_of_services_checked": 9600,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 320,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      5,
+      5
+     ]
+    },
+    "13": {
+     "ends_of_services_checked": 4800,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 320,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      5,
+      5
+     ]
+    }
+   },
+   "level_2": {
+    "11": {
+     "ends_of_services_checked": 50880,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 1280,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      3,
+      3
+     ]
+    },
+    "12": {
+     "ends_of_services_checked": 126720,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 1280,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      1,
+      1
+     ]
+    },
+    "13": {
+     "ends_of_services_checked": 116160,
+     "class_differs_from_start_plus_signed_registers_at": 0,
+     "carried_class_differs_from_the_change_at_an_end_at": 0,
+     "regions_checked": 1280,
+     "class_inside_differs_from_the_registers_on_the_boundary_in": 0,
+     "sum_of_all_classes_modulo_six_at_start_and_end": [
+      2,
+      2
+     ]
+    }
+   },
+   "writes_by_classes_before_and_after": {
+    "0 + 0 -> 1 + 5": 4,
+    "0 + 0 -> 2 + 4": 5,
+    "0 + 0 -> 3 + 3": 1,
+    "0 + 1 -> 2 + 5": 33,
+    "0 + 2 -> 1 + 1": 11,
+    "0 + 2 -> 3 + 5": 11,
+    "0 + 2 -> 4 + 4": 16,
+    "0 + 3 -> 1 + 2": 3,
+    "0 + 3 -> 4 + 5": 7,
+    "0 + 4 -> 1 + 3": 18,
+    "0 + 4 -> 2 + 2": 8,
+    "0 + 4 -> 5 + 5": 15,
+    "0 + 5 -> 1 + 4": 34,
+    "1 + 3 -> 5 + 5": 35,
+    "2 + 2 -> 5 + 5": 47,
+    "2 + 3 -> 1 + 4": 32,
+    "2 + 4 -> 1 + 5": 139,
+    "3 + 3 -> 1 + 5": 6,
+    "3 + 4 -> 2 + 5": 29,
+    "3 + 5 -> 1 + 1": 54,
+    "4 + 4 -> 1 + 1": 71
+   },
+   "every_write_keeps_the_class_sum": true,
+   "writes_that_make_a_conjugate_pair_from_two_contents_of_class_zero": 10,
+   "writes_that_end_in_two_contents_of_class_zero": 0
+  }
+ },
+ "local_directions": {
+  "instrument": "one sharp load at each port on separate trials, read at its final port; the reader sees relabelled arrival probabilities at the registered exposure 1/8 and at twice and three times it",
+  "reader": "model/evaluation/patch_spatial_readout.py",
+  "registered": {
+   "multiplicity_of_the_slowest_nonconstant_response": 3,
+   "best_two_component_relative_gram_error": 0.57735,
+   "registered_equal_hop_inverse": {
+    "returns": true,
+    "fitted_edges": 30,
+    "fitted_hop_angle": 0.0625
+   },
+   "inverse_with_one_flux_through_every_triangle": {
+    "fitted_flux_in_twentieths_of_a_turn": 0,
+    "fitted_edges": 30,
+    "fitted_hop_angle": 0.0625,
+    "held_probabilities_predicted": 288
+   },
+   "held": [
+    {
+     "relative_exposure": 2,
+     "independently_read_multiplicity": 3
+    },
+    {
+     "relative_exposure": 3,
+     "independently_read_multiplicity": 3
+    }
+   ],
+   "largest_residual_below": 1e-10
+  },
+  "a": {
+   "multiplicity_of_the_slowest_nonconstant_response": 3,
+   "best_two_component_relative_gram_error": 0.57735,
+   "registered_equal_hop_inverse": {
+    "returns": false,
+    "largest_difference_to_the_table_of_the_registered_load": 1.73e-05
+   },
+   "inverse_with_one_flux_through_every_triangle": {
+    "fitted_flux_in_twentieths_of_a_turn": 2,
+    "fitted_edges": 30,
+    "fitted_hop_angle": 0.0625,
+    "held_probabilities_predicted": 288
+   },
+   "held": [
+    {
+     "relative_exposure": 2,
+     "independently_read_multiplicity": 3
+    },
+    {
+     "relative_exposure": 3,
+     "independently_read_multiplicity": 3
+    }
+   ],
+   "largest_residual_below": 1e-10
+  },
+  "b": {
+   "multiplicity_of_the_slowest_nonconstant_response": 3,
+   "best_two_component_relative_gram_error": 0.57735,
+   "registered_equal_hop_inverse": {
+    "returns": false,
+    "largest_difference_to_the_table_of_the_registered_load": 3.29e-05
+   },
+   "inverse_with_one_flux_through_every_triangle": {
+    "fitted_flux_in_twentieths_of_a_turn": 3,
+    "fitted_edges": 30,
+    "fitted_hop_angle": 0.0625,
+    "held_probabilities_predicted": 288
+   },
+   "held": [
+    {
+     "relative_exposure": 2,
+     "independently_read_multiplicity": 3
+    },
+    {
+     "relative_exposure": 3,
+     "independently_read_multiplicity": 3
+    }
+   ],
+   "largest_residual_below": 1e-10
+  }
+ },
+ "neighbour_directions": {
+  "instrument": "model/experiments/interval_echo_space/instrument.py with its sender sites, relabellings, exposures 2 and 4, gates and 4,194,304 trials per setting; the free evolution uses the one-load generator of the species on 20, 80 and 320 cells",
+  "registered": {
+   "sender_sites": 9,
+   "sites_with_three_local_components": 9,
+   "inferred_edges": [
+    30
+   ],
+   "exposure_2": {
+    "smallest_over_largest_singular_value": [
+     0.247591,
+     0.498547
+    ],
+    "two_component_relative_error": [
+     0.177346,
+     0.403179
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 0,
+    "single_neighbours": 27
+   },
+   "exposure_4": {
+    "smallest_over_largest_singular_value": [
+     0.205453,
+     0.2858
+    ],
+    "two_component_relative_error": [
+     0.163304,
+     0.246763
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 1,
+    "single_neighbours": 27
+   },
+   "equal_to_the_registered_result": true
+  },
+  "a": {
+   "sender_sites": 9,
+   "sites_with_three_local_components": 9,
+   "inferred_edges": [
+    30
+   ],
+   "exposure_2": {
+    "smallest_over_largest_singular_value": [
+     0.250252,
+     0.491434
+    ],
+    "two_component_relative_error": [
+     0.17894,
+     0.397514
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 0,
+    "single_neighbours": 27
+   },
+   "exposure_4": {
+    "smallest_over_largest_singular_value": [
+     0.294064,
+     0.488162
+    ],
+    "two_component_relative_error": [
+     0.205015,
+     0.381502
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 1,
+    "single_neighbours": 27
+   }
+  },
+  "b": {
+   "sender_sites": 9,
+   "sites_with_three_local_components": 9,
+   "inferred_edges": [
+    30
+   ],
+   "exposure_2": {
+    "smallest_over_largest_singular_value": [
+     0.263249,
+     0.534569
+    ],
+    "two_component_relative_error": [
+     0.184069,
+     0.420665
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 0,
+    "single_neighbours": 27
+   },
+   "exposure_4": {
+    "smallest_over_largest_singular_value": [
+     0.229564,
+     0.468144
+    ],
+    "two_component_relative_error": [
+     0.165346,
+     0.383131
+    ],
+    "exact_gates_passed": 9,
+    "held_words_decoded_from_finite_counts": 72,
+    "held_words": 72,
+    "finite_count_gates_passed": 9,
+    "single_neighbours_that_resolve_three_components": 0,
+    "single_neighbours": 27
+   }
+  }
+ }
+}

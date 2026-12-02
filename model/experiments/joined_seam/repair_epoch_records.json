@@ -1,0 +1,2412 @@
+{
+  "ports": [
+    0,
+    1,
+    10
+  ],
+  "columns": 15,
+  "terminal_occupations": [
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      2
+    ]
+  ],
+  "phase_comparisons": [
+    {
+      "arrival_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "source_phase": 1,
+      "control": "guard",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "source_phase": 1,
+      "control": "early_ready_copy",
+      "records": [
+        {
+          "early_read": "ready",
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "ready",
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "ready",
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "source_phase": 1,
+      "control": "signed_contrast_copy",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": -2,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": 2,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": -2,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": 2,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "source_phase": -1,
+      "control": "guard",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "source_phase": -1,
+      "control": "early_ready_copy",
+      "records": [
+        {
+          "early_read": "ready",
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "ready",
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "ready",
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "source_phase": -1,
+      "control": "signed_contrast_copy",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": -2,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": 2,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": -2,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": 2,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source_phase": 1,
+      "control": "guard",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source_phase": 1,
+      "control": "early_ready_copy",
+      "records": [
+        {
+          "early_read": "ready",
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "ready",
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "ready",
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source_phase": 1,
+      "control": "signed_contrast_copy",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": -2,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": 2,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": -2,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": 2,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source_phase": -1,
+      "control": "guard",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source_phase": -1,
+      "control": "early_ready_copy",
+      "records": [
+        {
+          "early_read": "ready",
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "ready",
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "ready",
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": "quiet",
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source_phase": -1,
+      "control": "signed_contrast_copy",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": -2,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": 2,
+          "weights": [
+            "1/4",
+            "0",
+            "0",
+            "1/4",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": -2,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": 2,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    }
+  ],
+  "flight_comparisons": [
+    {
+      "arrival_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "lower_pi_contact": "before",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "lower_pi_contact": "after",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "lower_pi_contact": "before",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "arrival_order": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "lower_pi_contact": "after",
+      "records": [
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            1
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "commit"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": [
+            0,
+            10
+          ],
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "commit"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "early_read": null,
+          "committed_edge": null,
+          "serviced": [
+            [
+              [
+                0,
+                1
+              ],
+              "quiet"
+            ],
+            [
+              [
+                0,
+                10
+              ],
+              "quiet"
+            ]
+          ],
+          "signed_contrast": null,
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    }
+  ]
+}

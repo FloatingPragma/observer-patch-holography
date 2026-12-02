@@ -44,7 +44,7 @@ by itself select a state or the connected group that implements rechartings.
 - **Justification policy.** A premise is justified operationally when observers recover it and the
   specification that implements it runs and reproduces their measurements.
   The carrier, the observer algebra, the repair law, the pixel closure
-  coordinate P and the observation-selected level of the cosmological carrier
+  coordinate P and the pinned level 202 of the cosmological carrier
   must meet that test; a construction choice needs no
   uniqueness theorem unless uniqueness is part of its claim.
 - **State-selection principle (A3).** On the declared feasible state space,
@@ -91,8 +91,8 @@ The carrier is hardware of the computation and no physical space. Physical
 space, time, fields and particles are effective descriptions that the
 observers inside the computation use for the records they agree on, and every
 test compares distributions of admissible observer records with what
-observers in our world record. The field approximation assumes a radial interval, a hyperbolic evolution and an admissible readout menu. Identifying such a menu in Interval Echo is open. The model supplies the carrier with its rank-three band, complete
-instruments and the count clocks of its observers; the readouts and the
+observers in our world record. The field approximation assumes a radial interval, a hyperbolic evolution and an admissible readout menu. The model supplies the carrier with its rank-three band, complete
+instruments, an authenticated causal order of the observers' journals and a cell clock; the readouts and the
 refinement family that the theorem consumes in addition are work in progress.
 Other finite constructions retain the hypotheses of their own theorems.
 
@@ -112,7 +112,7 @@ name parts of the basis above.
 
 | Library label | Registry name | Part of the basis |
 | --- | --- | --- |
-| A1 | `observer_screen_architecture` | The declared screen/carrier and complete-response hypotheses of the theorem; their source-specific realization requires a checked map |
+| A1 | `observer_screen_architecture` | The declared screen/carrier and complete-response hypotheses of the theorem, with the screen of our Universe fixed as the level-202 sphere of 20 × 4²⁰² cells; their source-specific realization requires a checked map |
 | A2 | `observer_meaning_agreement` | The agreement condition, together with the adopted response-endogeneity principle |
 | A3 | `conditional_maximum_randomness` | The adopted state-selection principle on its declared reference and constraint space |
 

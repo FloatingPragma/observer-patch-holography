@@ -229,7 +229,7 @@ Goal: raise the status of rows in the OPH register
 and in the Interval Echo scorecard (model/candidate_laws/interval_echo/SCORECARD.md).
 Aim to close one
 OpenWave criterion together with OPH premises that many observables wait on.
-Work on the main candidate law, Interval Echo, on the fixed carrier. Use as
+Work on the main candidate law, Reciprocal Seam v3, on the fixed carrier. Use as
 many parallel workers as the work allows, each in its own git worktree, and
 move OPH along as efficiently as you can.
 

@@ -1,0 +1,68 @@
+\section{Complete timing records and independently predicted images}
+\label{app:native-common-geometry}
+
+A finite observer comparison can identify one common source for different
+instruments without identifying those instruments with a proper metric.
+Let a timing instrument record, on each directed route, the first completed
+return or a timeout in finitely many retained bins. On an admitted source
+algebra, a block algebra with coordinates $x$, $\|x\|_2\le1$, let the bin
+probabilities obey
+a calibrated affine law
+\[
+ y=b+Ax .
+\]
+An independent image instrument launches a load and resolves pixels or an
+outside outcome. Its probability is $p_i=\operatorname{Tr}(E_i\rho)$ with
+an independently computed effect $E_i=K_i^\dagger K_i$, so
+$p_i=c_i+g_i^\mathsf{T}x$. Neither a postselection nor a source-dependent
+target gate enters this detector.
+
+\begin{theorem}[Complete timing records determine material-image probabilities]
+\label{thm:native-clock-image}
+On the admitted block algebra, let $y=b+Ax$ be the calibrated timing law
+with invertible $A$, and let an independently calibrated pixel effect have
+probability $p_i=c_i+g_i^\mathsf{T}x$. Then
+\[
+ p_i=c_i+w_i^\mathsf{T}(y-b),\qquad w_i=A^{-\mathsf{T}}g_i.
+\]
+If the recorded bin errors are bounded by $\epsilon_j$ and the affine
+calibration residual is bounded by $\delta_i$ on the admitted source
+domain, the prediction error is at most
+$\delta_i+\sum_j|w_{ij}|\epsilon_j$.
+\end{theorem}
+\begin{proof}
+Substitute $x=A^{-1}(y-b)$ into the independently measured linear effect.
+For perturbed records, the triangle inequality bounds the weighted sum
+of bin errors. The Lean declarations
+\nolinkurl{forecast_of_clock_inverse} and
+\nolinkurl{score_error_bound} check these two steps.
+\end{proof}
+The clock matrix is calibrated without image observations or the held
+source. A direction in the
+kernel of an incomplete clock map with a nonzero image response precludes
+any decoder from those clock records alone; this is
+\nolinkurl{no_forecast_on_hidden_direction}.
+
+\begin{proposition}[A mean-range blind direction prevents image prediction]
+\label{thm:native-mean-image-obstruction}
+Suppose a trace-preserving Hermitian source direction $D$ has zero response
+on every retained mean range and a nonzero response on a material pixel.
+For sufficiently small $t>0$, the positive stocks $I_d/d\pm tD$ on a
+$d$-dimensional source have the same mean records and different pixel
+probabilities. No function of those
+mean records alone predicts that pixel on the admitted source family.
+\end{proposition}
+\begin{proof}
+Both preparations are positive for $t\|D\|<1/d$ and normalized because
+$\operatorname{Tr}D=0$. Their mean difference is zero by linearity, while
+their pixel difference is $2t\operatorname{Tr}(E_iD)\ne0$. A decoder would
+assign two different outputs to identical inputs. The Lean declarations
+\nolinkurl{hidden_pair_records} and
+\nolinkurl{no_forecast_on_hidden_direction} check that obstruction.
+\end{proof}
+A complete timing instrument can therefore resolve a source ambiguity left
+by a mean-range survey. Its prediction does not define a scalar geometry by
+quotienting out directions selected from an entropy residual. Proper area,
+photon propagation, conserved regional stress and one universal geometric
+coupling require their own identifications. The formal module is
+\nolinkurl{Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonGeometry.lean}.

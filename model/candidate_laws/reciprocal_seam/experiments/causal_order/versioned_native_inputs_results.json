@@ -1,0 +1,106 @@
+{
+  "release": "20261201-coupled-v2",
+  "sphere_level": 2,
+  "native_owners": 320,
+  "arm": "source_2_0",
+  "input_menu": "Sharp own home as read by both endpoints of the first mutually enrolled seam. Isolated homes use their own seal.",
+  "source_owner_order": [
+    66,
+    51,
+    12
+  ],
+  "untreated_pilot_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "native_kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "detector_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "archive_parent_graph_sha256": "f175d66a396ac4e3e3fc8ed3c093dd7cdae30de16c042833ed13754fbf98707d",
+  "baseline_full_rows_sha256": "a3c78cfd705ef7bf79325ca76bdb7a100686be290cf4b0a648ea14961544c70c",
+  "baseline_payloads_sha256": "b06a99d53917fe444bb3ea725a1bbfadb3791dc5513b48b62e19bd08e739a03e",
+  "owners_with_a_peer_read": 320,
+  "native_enrollment_ballots_and_book_depths_identical_in_all_arms": true,
+  "interventions": [
+    {
+      "origin": 66,
+      "original_first_record": {
+        "owner": 66,
+        "value": 0,
+        "seam": "s/66/67",
+        "peer": 67,
+        "slot": 1,
+        "book_depth": 1,
+        "owner_receipt_byte": 4,
+        "peer_receipt_byte": 1
+      },
+      "altered_first_record": {
+        "owner": 66,
+        "value": 1,
+        "seam": "s/66/67",
+        "peer": 67,
+        "slot": 1,
+        "book_depth": 1,
+        "owner_receipt_byte": 5,
+        "peer_receipt_byte": 5
+      },
+      "changed_input_owners": [
+        66
+      ],
+      "full_rows_sha256": "aebf777b4a1e9aee67529718102e78505b9586ec7bfbbd1b1e8aff7afde87c98",
+      "payloads_sha256": "5b5dffcc2ed35ed2dbf8ffc9dac6a9848ea116e98c14eef87d8ce9f2d1751c1f"
+    },
+    {
+      "origin": 51,
+      "original_first_record": {
+        "owner": 51,
+        "value": 1,
+        "seam": "s/50/51",
+        "peer": 50,
+        "slot": 1,
+        "book_depth": 42,
+        "owner_receipt_byte": 1,
+        "peer_receipt_byte": 4
+      },
+      "altered_first_record": {
+        "owner": 51,
+        "value": 2,
+        "seam": "s/50/51",
+        "peer": 50,
+        "slot": 1,
+        "book_depth": 42,
+        "owner_receipt_byte": 18,
+        "peer_receipt_byte": 24
+      },
+      "changed_input_owners": [
+        51
+      ],
+      "full_rows_sha256": "b0dfea7497501599c5a8d3c92eea60f2bb4675157f6cb6c24f5a4bf32a9d1cb6",
+      "payloads_sha256": "9bee93d10e4a9020bf17f7105f0bcd2f98eee2d11d8b5112a8611e4fb81c67eb"
+    },
+    {
+      "origin": 12,
+      "original_first_record": {
+        "owner": 12,
+        "value": 2,
+        "seam": "s/1/12",
+        "peer": 1,
+        "slot": 2,
+        "book_depth": 4,
+        "owner_receipt_byte": 10,
+        "peer_receipt_byte": 10
+      },
+      "altered_first_record": {
+        "owner": 12,
+        "value": 0,
+        "seam": "s/1/12",
+        "peer": 1,
+        "slot": 2,
+        "book_depth": 4,
+        "owner_receipt_byte": 24,
+        "peer_receipt_byte": 18
+      },
+      "changed_input_owners": [
+        12
+      ],
+      "full_rows_sha256": "070345cfe993367ebaf7d6982d828e1ca326de8008f76ff839a3e1abf0f95983",
+      "payloads_sha256": "7d2eadb4afe1bc3a2ce3c7fa24c26f94b32f55ddc95662ba527055df583e909a"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "center_202": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "parent_201": "14150486996361639285511511897303516573666063235482896685187790732391125073041029861850142724972292228069585882339387155939",
+  "root_face": 1,
+  "child_digit": 2,
+  "radius_hops": 8,
+  "owners_per_disk": 109,
+  "three_port_incidences_compared": 327,
+  "internal_undirected_links": 144,
+  "matched_raw_cyclic_shifts": {
+    "0": 18,
+    "1": 46,
+    "2": 45
+  },
+  "center_gateway_labels_in_native_slot_order": {
+    "201": [
+      3,
+      1,
+      10
+    ],
+    "202": [
+      10,
+      3,
+      1
+    ]
+  },
+  "cross_parent_fine_links_per_coarse_seam": 2,
+  "unit_sphere_parent_to_child_central_chord_ratio_bound": "2 +/- 1e-48",
+  "selection": "Radius-eight native disks centred on the published radius-3000 slice observer and its Level 201 parent.",
+  "scope": "Local geometry and port assignments. Transfer of a measurement also requires corresponding preparations, laws, clocks, detectors and complete causal support.",
+  "level202_archive_check": {
+    "core_owners": 109,
+    "ordered_neighbor_and_reciprocal_slot_pairs": 327,
+    "terminal_bookings_with_both_observed_mouths_verified": 19,
+    "ingress_priority_control": {
+      "nonlocal_origin_records_verified": 85,
+      "equal_depth_ingress_ties": 37,
+      "selected_mouth_changed_with_parent_priority": 16,
+      "witness": {
+        "level202_origin_offset": 1597150786,
+        "version": 6,
+        "observed_gateway_label": 10,
+        "gateway_label_using_parent_priority": 1
+      },
+      "control": "Measured Level 202 enrollments, loads and first-arrival depths held fixed. Only the receiving centre uses the matched Level 201 raw slot order. This does not simulate a Level 201 preparation."
+    }
+  }
+}

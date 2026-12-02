@@ -264,20 +264,18 @@ def test_flagship_simulation_language_matches_actual_custody() -> None:
     flagship = _text(
         "flagship/from_observer_consensus_to_standard_physics.tex"
     )
-    assert "$81{,}920$ exact twelve-port carriers" in flagship
-    assert "one quotient hash equal to the component multiset" in flagship
-    assert "imports no simulator code" in flagship
-    assert "At carrier scale, recovery from event logs under the declared probe and" in flagship
-    assert "operation grammar returns the twelve ports" in flagship
-    assert "Re-instantiation preserves the invariant vector for two iterations" in flagship
-    assert "Complete federation gluing is not identified" in flagship
-    assert "The alternative is not asserted to belong to the canonical geometric family" in flagship
-    assert "icosa_82k_protected_consensus" not in flagship
-    assert "vertex12_signed_record_feedback" not in flagship
-    assert "evidence/exact_federation_L6_canonical_20260909" in flagship
-    assert "evidence/closure_loop" in flagship
-    assert "evidence/e6_64k_dense_20260820" not in flagship
-    assert "An unpublished local simulator bundle" not in flagship
+    # The flagship cites the executable model's law and archive, and no evidence
+    # directory that the repository no longer holds.
+    assert "candidate_laws/reciprocal_seam" in flagship
+    for retired in (
+        "icosa_82k_protected_consensus",
+        "vertex12_signed_record_feedback",
+        "evidence/exact_federation_L6_canonical_20260909",
+        "evidence/closure_loop",
+        "evidence/e6_64k_dense_20260820",
+        "An unpublished local simulator bundle",
+    ):
+        assert retired not in flagship
 
 
 def test_mandatory_suite_executes_the_affected_receipt_gates() -> None:

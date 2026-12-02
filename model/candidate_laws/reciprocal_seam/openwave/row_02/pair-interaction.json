@@ -1,0 +1,86 @@
+{
+  "core_bookings_sha256": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+  "addresses_candidate_and_partner": [
+    [
+      1597149965,
+      1597149967
+    ],
+    [
+      1597173462,
+      1597173463
+    ]
+  ],
+  "sharp_word_preparation_probability": "1/4",
+  "sharp_word_return_probability": "1",
+  "side_order": "read first birth then second, each on fresh copies",
+  "fringe_order": "other partner reads Z minus then plus",
+  "outcome_order": "lexicographic (-1,0,+1) at active endpoint, active partner, other partner",
+  "controls_and_native": {
+    "ordinary": {
+      "conditional_fringes": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "upper_tag_and_equal_X_signs": "0"
+    },
+    "one_body_phases": {
+      "conditional_fringes": [
+        [
+          "I",
+          "I"
+        ],
+        [
+          "-1",
+          "-1"
+        ]
+      ],
+      "upper_tag_and_equal_X_signs": "1/4"
+    },
+    "joint_quarter_turn": {
+      "conditional_fringes": [
+        [
+          "1",
+          "I"
+        ],
+        [
+          "1",
+          "I"
+        ]
+      ],
+      "upper_tag_and_equal_X_signs": "1/4"
+    },
+    "joint_half_turn": {
+      "conditional_fringes": [
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "upper_tag_and_equal_X_signs": "1/2"
+    },
+    "unread_fair_joint_phase": {
+      "conditional_fringes": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "upper_tag_and_equal_X_signs": "1/4"
+    }
+  },
+  "seven_independent_half_turn_misses": "1/128"
+}

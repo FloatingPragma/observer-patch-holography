@@ -1,0 +1,347 @@
+{
+  "source_order_uncompressed_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "domain": "Closed read-from interval from central preparation to central version 4.",
+  "events_in_coordinate_order": [
+    [
+      1597151118,
+      0
+    ],
+    [
+      1597151106,
+      1
+    ],
+    [
+      1597151113,
+      1
+    ],
+    [
+      1597151118,
+      1
+    ],
+    [
+      1597151119,
+      1
+    ],
+    [
+      1597150785,
+      2
+    ],
+    [
+      1597150790,
+      2
+    ],
+    [
+      1597151106,
+      2
+    ],
+    [
+      1597151107,
+      2
+    ],
+    [
+      1597151113,
+      2
+    ],
+    [
+      1597151115,
+      2
+    ],
+    [
+      1597151117,
+      2
+    ],
+    [
+      1597151118,
+      2
+    ],
+    [
+      1597151119,
+      2
+    ],
+    [
+      1597151106,
+      3
+    ],
+    [
+      1597151113,
+      3
+    ],
+    [
+      1597151118,
+      3
+    ],
+    [
+      1597151119,
+      3
+    ],
+    [
+      1597151118,
+      4
+    ]
+  ],
+  "flat_one_space_one_time_obstruction": {
+    "antichain": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "common_predecessor_on_antichain": 3,
+    "two_predecessor_intersections": [
+      {
+        "later_event": 7,
+        "predecessors_on_antichain": [
+          1,
+          3
+        ]
+      },
+      {
+        "later_event": 9,
+        "predecessors_on_antichain": [
+          2,
+          3
+        ]
+      },
+      {
+        "later_event": 13,
+        "predecessors_on_antichain": [
+          3,
+          4
+        ]
+      }
+    ],
+    "argument": "On a spacelike antichain in 1+1 Minkowski space, increasing t+x orders t-x decreasingly. The past cone of any one event intersects the antichain in a contiguous segment in this ordering. The three recorded two-element segments require the same central member to be adjacent to three distinct members. A linear ordering allows at most two."
+  },
+  "flat_two_space_one_time_coordinates_t_x_y": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      100,
+      75,
+      0
+    ],
+    [
+      100,
+      -38,
+      65
+    ],
+    [
+      100,
+      0,
+      0
+    ],
+    [
+      100,
+      -38,
+      -65
+    ],
+    [
+      200,
+      150,
+      -8
+    ],
+    [
+      200,
+      -70,
+      134
+    ],
+    [
+      200,
+      75,
+      0
+    ],
+    [
+      200,
+      150,
+      8
+    ],
+    [
+      200,
+      -38,
+      65
+    ],
+    [
+      200,
+      -82,
+      126
+    ],
+    [
+      200,
+      -82,
+      -126
+    ],
+    [
+      200,
+      0,
+      0
+    ],
+    [
+      200,
+      -38,
+      -65
+    ],
+    [
+      300,
+      75,
+      0
+    ],
+    [
+      300,
+      -38,
+      65
+    ],
+    [
+      300,
+      0,
+      0
+    ],
+    [
+      300,
+      -38,
+      -65
+    ],
+    [
+      400,
+      0,
+      0
+    ]
+  ],
+  "exact_all_pair_check": {
+    "events": 19,
+    "unordered_pairs_checked": 171,
+    "timelike_comparable_pairs": 81,
+    "spacelike_incomparable_pairs": 90,
+    "null_pairs": 0,
+    "minimum_absolute_squared_interval": 208
+  },
+  "flat_three_space_one_time_witness": "Append z=0 to every verified point.",
+  "nonplanar_order_witness": {
+    "owner_given_nonzero_z": 1597151106,
+    "which_events_move": "All events of this owner.",
+    "strict_order_preserved_for_z_squared_less_than": 4311,
+    "chosen_z_chart_units": 40,
+    "spatial_determinant_of_three_first_version_rays": 197600,
+    "squared_center_to_moved_range_on_planar_chart": 5625,
+    "squared_center_to_moved_range_on_raised_chart": 7225,
+    "all_pair_check_for_nonplanar_placement": {
+      "events": 19,
+      "unordered_pairs_checked": 171,
+      "timelike_comparable_pairs": 81,
+      "spacelike_incomparable_pairs": 90,
+      "null_pairs": 0,
+      "minimum_absolute_squared_interval": 208
+    },
+    "scope": "Alternative mathematical placements for the order comparison only. Neither z nor the predicted ranges are measured by these records."
+  },
+  "relative_motion_witness": {
+    "chart_units_per_previous_certificate_unit": 99,
+    "landmark_owner_offset": 1597151106,
+    "placements": {
+      "fixed": {
+        "central_coordinates_t_x_y_z": [
+          [
+            0,
+            0,
+            0,
+            4000
+          ],
+          [
+            9900,
+            0,
+            0,
+            4000
+          ],
+          [
+            19800,
+            0,
+            0,
+            4000
+          ],
+          [
+            29700,
+            0,
+            0,
+            4000
+          ],
+          [
+            39600,
+            0,
+            0,
+            4000
+          ]
+        ],
+        "central_squared_proper_duration_per_step": 98010000,
+        "squared_ranges_in_landmark_rest_frame": [
+          71130625,
+          71130625,
+          71130625,
+          71130625,
+          71130625
+        ],
+        "exact_order_check": {
+          "events": 19,
+          "unordered_pairs_checked": 171,
+          "timelike_comparable_pairs": 81,
+          "spacelike_incomparable_pairs": 90,
+          "null_pairs": 0,
+          "minimum_absolute_squared_interval": 2038608
+        }
+      },
+      "travelling": {
+        "central_coordinates_t_x_y_z": [
+          [
+            0,
+            0,
+            0,
+            4000
+          ],
+          [
+            10100,
+            0,
+            0,
+            2000
+          ],
+          [
+            20200,
+            0,
+            0,
+            0
+          ],
+          [
+            30300,
+            0,
+            0,
+            -2000
+          ],
+          [
+            40400,
+            0,
+            0,
+            -4000
+          ]
+        ],
+        "central_squared_proper_duration_per_step": 98010000,
+        "squared_ranges_in_landmark_rest_frame": [
+          71130625,
+          59130625,
+          55130625,
+          59130625,
+          71130625
+        ],
+        "exact_order_check": {
+          "events": 19,
+          "unordered_pairs_checked": 171,
+          "timelike_comparable_pairs": 81,
+          "spacelike_incomparable_pairs": 90,
+          "null_pairs": 0,
+          "minimum_absolute_squared_interval": 2038608
+        }
+      }
+    },
+    "scope": "All landmarks stay at the same fixed positions in both charts. Observer 0 starts at the same event. The candidate trajectories preserve the entire 19-event order and the same assigned central proper durations. These are competing predictions for relative motion, with no measured proper range assumed."
+  },
+  "scope": "The coordinates and unit speed are supplied to test whether the finite order admits a representation. Proper clocks, distances, volume sampling and propagation were not fitted or measured in this test."
+}

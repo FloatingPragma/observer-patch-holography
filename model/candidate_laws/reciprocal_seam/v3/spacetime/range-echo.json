@@ -1,0 +1,217 @@
+{
+  "schema": "reciprocal-seam-v3.range-echo.v1",
+  "observer_offset": 1597151118,
+  "moved_landmark_offset": 1597151106,
+  "central_slot": 0,
+  "native_first_arrival_version": 1,
+  "native_shared_load": 1,
+  "fixed_anchor_offsets": [
+    1597151113,
+    1597151119
+  ],
+  "moved_landmark_terminal_material_booking": {
+    "source": 1597151106,
+    "receiver": 1597151107,
+    "receiving_copy": 10,
+    "click_pattern": 4,
+    "source_return_bits_raw_corrected": [
+      1,
+      0
+    ],
+    "raw_exposure": 97,
+    "corrected_exposure": 181,
+    "trial_pulses": 1,
+    "remaining_swap_exposure": 12
+  },
+  "reference_chart_radius": 75.29276193632427,
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "tag_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+  "order_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "direct_return_version": 2,
+  "three_leg_return_version": 4,
+  "clock_pulses_lower_estimate_upper_99_joint": {
+    "three_direct_tags_one_timestamp": [
+      1.8361821,
+      1.9537645,
+      2.0629045
+    ],
+    "six_tours_one_timestamp": [
+      3.850413,
+      3.9642295,
+      4.0732984
+    ]
+  },
+  "target_placements": [
+    {
+      "target_z": 0,
+      "target_chart_range": 75.0,
+      "target_to_anchor_range_ratio": 0.9961117,
+      "predicted_target_direct_pulses_lower_estimate_upper": [
+        1.8290425,
+        1.9461676,
+        2.0548833
+      ],
+      "intervals_overlap_for_target_direct_return": true,
+      "reciprocal_excess_time_witness": {
+        "pulses_per_chart_unit": 0.01,
+        "leg_delays_pulses": [
+          [
+            1597151106,
+            1597151113,
+            0.7068547
+          ],
+          [
+            1597151106,
+            1597151118,
+            0.2268822
+          ],
+          [
+            1597151106,
+            1597151119,
+            0.7068547
+          ],
+          [
+            1597151113,
+            1597151118,
+            0.2239546
+          ],
+          [
+            1597151113,
+            1597151119,
+            0.7104651
+          ],
+          [
+            1597151118,
+            1597151119,
+            0.2239546
+          ]
+        ],
+        "central_direct_and_three_leg_routes_reproduced": 9,
+        "alternative_at_declared_hand_exposures_2_and_4": [
+          [
+            1597151106,
+            1597151113,
+            0.6963896
+          ],
+          [
+            1597151106,
+            1597151118,
+            0.25
+          ],
+          [
+            1597151106,
+            1597151119,
+            0.6963896
+          ],
+          [
+            1597151113,
+            1597151118,
+            0.2470724
+          ],
+          [
+            1597151113,
+            1597151119,
+            0.7
+          ],
+          [
+            1597151118,
+            1597151119,
+            0.2470724
+          ]
+        ]
+      }
+    },
+    {
+      "target_z": 40,
+      "target_chart_range": 85.0,
+      "target_to_anchor_range_ratio": 1.1289266,
+      "predicted_target_direct_pulses_lower_estimate_upper": [
+        2.0729148,
+        2.2056566,
+        2.3288677
+      ],
+      "intervals_overlap_for_target_direct_return": false,
+      "reciprocal_excess_time_witness": {
+        "pulses_per_chart_unit": 0.01,
+        "leg_delays_pulses": [
+          [
+            1597151106,
+            1597151113,
+            0.6468669
+          ],
+          [
+            1597151106,
+            1597151118,
+            0.1268822
+          ],
+          [
+            1597151106,
+            1597151119,
+            0.6468669
+          ],
+          [
+            1597151113,
+            1597151118,
+            0.2239546
+          ],
+          [
+            1597151113,
+            1597151119,
+            0.7104651
+          ],
+          [
+            1597151118,
+            1597151119,
+            0.2239546
+          ]
+        ],
+        "central_direct_and_three_leg_routes_reproduced": 9,
+        "alternative_at_declared_hand_exposures_2_and_4": [
+          [
+            1597151106,
+            1597151113,
+            0.6364018
+          ],
+          [
+            1597151106,
+            1597151118,
+            0.15
+          ],
+          [
+            1597151106,
+            1597151119,
+            0.6364018
+          ],
+          [
+            1597151113,
+            1597151118,
+            0.2470724
+          ],
+          [
+            1597151113,
+            1597151119,
+            0.7
+          ],
+          [
+            1597151118,
+            1597151119,
+            0.2470724
+          ]
+        ]
+      }
+    }
+  ],
+  "fixed_anchor_tour_control": {
+    "conditional_formula": "T_tour/T_direct = 1 + distance(anchor_1,anchor_2)/(2*anchor_radius) for prompt Euclidean legs and one positive conversion.",
+    "ratio": 1.8632968,
+    "predicted_prompt_tour_pulses": [
+      3.4213523,
+      3.640443,
+      3.8438033
+    ],
+    "adding_one_common_nonnegative_wait_per_leg": "The new ratio is a weighted mean of the prompt ratio and 3/2 (three versus two legs).",
+    "maximum_wait_model_tour_pulses": 3.8438033,
+    "gap_below_measured_lower_bound_pulses": 0.0066097
+  },
+  "scope": "Three native first receipts identify the landmarks. Echo tags and the per-commit pulse hand are additional instruments on matched preparations. Tags returning on the same version share a single clock estimate. The direct folds cannot be interpreted as independent clock draws. The fixed-anchor tour at a different version rejects the common prompt optical calibration in both placements at the registered joint coverage, conditional on the hand model. Allowing leg-specific reciprocal excess times fits the reported central duration estimates in both charts. No measured proper length, optical signal or measured excess time is inferred."
+}

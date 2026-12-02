@@ -213,30 +213,6 @@ CONSUMERS: tuple[tuple[str, str, str, bool, bool], ...] = (
         False,
         False,
     ),
-    (
-        "code/capacity_readback/F_candidate_capK.py",
-        "K = 4N/P",
-        "the capacity candidate uses a cell-count symbol K, not the twelve-port "
-        "load fiber",
-        False,
-        False,
-    ),
-    (
-        "code/capacity_readback/F_candidate_capL.py",
-        "K = 4N/P",
-        "the capacity candidate uses a marked-cell factor K, not the "
-        "twelve-port load fiber",
-        False,
-        False,
-    ),
-    (
-        "code/capacity_readback/capacity_semantics_menu_certificate.py",
-        "K = 4N/P",
-        "the capacity menu audits a cell-product hypothesis and is not a "
-        "twelve-port load-fiber consumer",
-        False,
-        False,
-    ),
 )
 
 SURFACE_CLASSIFICATION: dict[str, str] = {
@@ -262,15 +238,6 @@ SURFACE_CLASSIFICATION: dict[str, str] = {
     "code/particles/leptons/"
     "derive_charged_nonuniform_port_record_dynamics_no_go.py": (
         "downstream_screen_sieve_consumer_not_load_fiber_consumer"
-    ),
-    "code/capacity_readback/F_candidate_capK.py": (
-        "cell_count_symbol_not_load_fiber_consumer"
-    ),
-    "code/capacity_readback/F_candidate_capL.py": (
-        "cell_count_symbol_not_load_fiber_consumer"
-    ),
-    "code/capacity_readback/capacity_semantics_menu_certificate.py": (
-        "cell_product_hypothesis_not_load_fiber_consumer"
     ),
 }
 

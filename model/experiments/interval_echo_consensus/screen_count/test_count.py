@@ -3,11 +3,11 @@
 import gzip
 from itertools import combinations
 import json
-from pathlib import Path
 import numpy as np
 import pytest
 
 from .readback import HERE, summarize
+from .selector import confusable_inputs
 
 
 def receipt(stem):
@@ -75,7 +75,7 @@ def test_bin_and_receiver_replay():
         summarize(archive)
 
 
-def test_hidden_checkpoint_capacity(monkeypatch):
+def test_hidden_checkpoint_capacity():
     r = receipt("checkpoint")
     bank = [word(raw, 8)[0] for raw in r["raw"]]
     assert len(bank) == len(set(bank)) == 256
@@ -98,26 +98,17 @@ def test_hidden_checkpoint_capacity(monkeypatch):
     )
     # The finite evaluator receives one joint stochastic channel: the edge label
     # is hidden. Distinct possible errors for two inputs must be allowed.
-    monkeypatch.syspath_prepend(
-        str(Path(__file__).resolve().parents[4] / "code" / "capacity_readback")
+    destination = np.array(
+        [[bank[y] for y in row["unadjusted"]] for row in r["outcomes"]]
     )
-    from correctable_public_record_capacity import compound_confusability_graph
-
-    labels = [str(w) for w in bank]
-    rows = {
-        labels[x]: {labels[y]: 0.125 for y in r["outcomes"][x]["unadjusted"]}
-        for x in range(256)
-    }
-    graph = compound_confusability_graph(
-        labels, [{"name": "unread edge", "rows": rows}]
-    )
+    graph = confusable_inputs(bank, destination)
     for x in range(256):
         expected = {
-            labels[y]
+            bank[y]
             for y in range(256)
             if x >> 7 == y >> 7 and 1 <= (x ^ y).bit_count() <= 2
         }
-        assert graph[labels[x]] == expected
+        assert graph[bank[x]] == expected
     for panel in r["banks"]:
         terminal = [0] * 256
         for i, ct in enumerate(panel["starts"]):

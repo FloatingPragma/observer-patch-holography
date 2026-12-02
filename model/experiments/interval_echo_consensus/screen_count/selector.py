@@ -1,12 +1,11 @@
 """Acquire an unread physical selector and compare the resulting checkpoint kernels."""
 
 import argparse
-from functools import cache
+from itertools import combinations
 import gzip
 import json
 from math import log
 from pathlib import Path
-import sys
 
 import numpy as np
 
@@ -16,7 +15,6 @@ from .apparatus import (
     decode,
     exchange_word,
     federation,
-    pulse,
     rail_swaps,
     raw_word,
 )
@@ -98,17 +96,13 @@ def audited_labels(cfg, dimers):
 
 
 def native_plate():
-    from model.candidate_laws.interval_echo import candidate
-
-    law = candidate.native_law
-    a, b = [law.SRC.index(v) for v in ((1, 0), (0, 1))]
-    rail_swaps()
+    # rail_swaps checks invariance, the restricted native Hamiltonian, and all
+    # nine output probabilities before returning the exact exchange numerators.
+    swap_numerators = rail_swaps()
     transfers = {}
-    for name, t in (("parked", 0), ("half", np.pi / 2), ("full", np.pi)):
-        u = pulse(t)
-        columns = abs(u[:, [a, b]]) ** 2
-        np.testing.assert_allclose(columns[[a, b]].sum(axis=0), 1, atol=1e-12)
-        transfers[name] = np.round(columns[[a, b]], 14).tolist()
+    for name in ("parked", "half", "full"):
+        swap = swap_numerators[name] / 4
+        transfers[name] = [[1 - swap, swap], [swap, 1 - swap]]
     return transfers
 
 
@@ -143,41 +137,33 @@ def apply_control(cfg, raw_states, stations, labels, arm, width):
     return np.asarray(terminals).T
 
 
-@cache
-def evaluator():
-    directory = str(HERE.parents[3] / "code" / "capacity_readback")
-    sys.path.insert(0, directory)
-    try:
-        from correctable_public_record_capacity import compound_confusability_graph
-    finally:
-        sys.path.remove(directory)
-    return compound_confusability_graph
+def confusable_inputs(words, destination):
+    """Two inputs collide if some positive-weight selector on each gives the same word."""
+    graph = {word: set() for word in words}
+    if len(graph) != len(words) or destination.ndim != 2 or not destination.shape[1]:
+        raise ValueError("Expected distinct source words and a nonempty selector menu")
+    sources_by_output = {word: [] for word in words}
+    for source, outputs in zip(words, destination, strict=True):
+        if len(set(outputs)) != len(outputs):
+            raise ArithmeticError("Physical label fiber collision")
+        for output in outputs:
+            sources_by_output[output].append(source)
+    for sources in sources_by_output.values():
+        for left, right in combinations(sources, 2):
+            graph[left].add(right)
+            graph[right].add(left)
+    return graph
 
 
 def graphs(words, destination, arm):
     # Matrix rows use the sharp material input index. Public graph vertices
     # and counted outputs are the measured parity words only.
-    labels = [str(v) for v in words]
-    rows = {
-        x: {str(int(y)): 1 / len(outs) for y in outs}
-        for x, outs in zip(labels, destination)
-    }
-    if any(len(r) != destination.shape[1] for r in rows.values()):
-        raise ArithmeticError("Physical label fiber collision")
-    graph = evaluator()(
-        labels, [{"name": "unreported physical selector", "rows": rows}]
-    )
+    graph = confusable_inputs(words, destination)
     indexed = arm == "one"
-    if indexed:
-        known = [
-            {
-                "name": f"known {j}",
-                "rows": {x: {str(y): 1} for x, y in zip(labels, col)},
-            }
-            for j, col in enumerate(destination.T)
-        ]
-        if any(evaluator()(labels, known).values()):
-            raise ArithmeticError("Known permutations lost a record")
+    if indexed and any(
+        any(confusable_inputs(words, col[:, None]).values()) for col in destination.T
+    ):
+        raise ArithmeticError("Known permutations lost a record")
     # In each arm the measured decoder controls give disjoint output sets and
     # each source uses the full registered number of possible receipts.
     if arm == "one":
@@ -189,7 +175,7 @@ def graphs(words, destination, arm):
     else:
         chosen = list(range(256))
     if any(
-        str(words[j]) in graph[str(words[i])]
+        words[j] in graph[words[i]]
         for p, i in enumerate(chosen)
         for j in chosen[p + 1 :]
     ):
@@ -241,7 +227,8 @@ def acquire():
                 for x in range(size)
             ]
         )
-        assert np.array_equal(prior, np.full(size, 1 / size))
+        if not np.array_equal(prior, np.full(size, 1 / size)):
+            raise ArithmeticError("Native selector prior differs from the uniform menu")
         samples = np.array([grid_counts(rng, SHOTS, prior) for _ in range(256)])
         terminal_counts = np.zeros((256, 256), int)
         np.add.at(terminal_counts, (np.arange(256)[:, None], destination), samples)
@@ -269,7 +256,8 @@ def acquire():
             minimum_populated_count=int(terminal_counts[populated].min()),
             certificate=graphs(words, destination, name),
         )
-    assert checked == BINS
+    if checked != BINS:
+        raise ArithmeticError("Selector did not check the full terminal bin family")
     return dict(
         seed=SEED,
         shots_per_input_arm=SHOTS,

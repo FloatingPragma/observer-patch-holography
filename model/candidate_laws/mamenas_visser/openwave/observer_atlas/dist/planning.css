@@ -1,52 +1,24 @@
-:root {
-  color-scheme: light;
-  color: #172e2c;
-  background: #fbfcfa;
-  font: 15px/1.5 system-ui, sans-serif;
-  --accent: #06594e;
-  --muted: #4b6265;
-  --line: #d5e1db;
-}
+.atlas-page :where(h2, h3, p) { margin: 0; }
 
-* { box-sizing: border-box; }
-body { margin: 0; }
-main { width: min(1160px, calc(100% - 32px)); margin: auto; padding-bottom: 3rem; }
-a { color: var(--accent); text-underline-offset: 3px; }
-h1, h2, h3, p { margin: 0; }
-h1 { font-size: clamp(1.55rem, 4vw, 2.3rem); line-height: 1.12; letter-spacing: -.035em; }
-h2 { font-size: 1.3rem; }
-h3 { font-size: .95rem; }
-section { margin-top: 1.7rem; }
-:target { scroll-margin-top: 1rem; }
-[tabindex]:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-header, .plan-title, .plan-section-heading {
+.plan-section-heading {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
   gap: .35rem 1rem;
 }
-header { padding: .65rem 0; border-bottom: 1px solid var(--line); }
-nav { display: flex; gap: .9rem; font-size: .9rem; }
-nav [aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
-.plan-title { margin: .85rem 0 .4rem; }
 .plan-summary { margin-bottom: .65rem; color: var(--muted); font-size: .9rem; }
 .plan-grade {
   display: inline-block;
   padding: .04rem .32rem;
-  border-radius: 3px;
-  font-size: .77rem;
+  font-size: .875rem;
   font-weight: 650;
   white-space: nowrap;
 }
-.plan-grade-demonstrated { color: #00604d; background: #def3e9; }
-.plan-grade-partial { color: #80521b; background: #f9ebd3; }
-.plan-grade-open { color: #4b626b; background: #e8eef0; }
-.plan-scroll { overflow: auto; border: 1px solid var(--line); border-radius: 6px; }
+.plan-grade-demonstrated { color: #92e8b9; background: #102719; }
+.plan-grade-partial { color: var(--warning); background: var(--warning-surface); }
+.plan-grade-open { color: var(--muted); background: var(--tint); }
+.plan-scroll { overflow: auto; border: 1px solid var(--line); }
 .plan-scroll svg { display: block; width: 100%; min-width: 940px; height: auto; }
 
 .plan-section-heading output { color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -68,14 +40,97 @@ summary { cursor: pointer; }
 .plan-check-item label { font-weight: 650; cursor: pointer; }
 .plan-check-item label + .plan-grade { margin-inline-start: .25rem; }
 .plan-check-item p { margin-top: .12rem; max-width: 91ch; }
-.plan-checklist > li:target, .plan-issues details:has(:target) { background: #edf6f0; }
+.plan-checklist > li:target, .plan-issues details:has(:target) { background: var(--tint); }
 
 .plan-issues { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem 1.5rem; margin-top: .65rem; }
 .plan-issues section { margin: 0; }
 .plan-issues details { border-bottom: 1px solid var(--line); padding: .3rem 0; }
 .plan-issues details > p { padding: .3rem 0; }
-.plan-issues summary > span:first-child { color: #172e2c; margin-inline-end: .3rem; }
+.plan-issues summary > span:first-child { color: var(--ink); margin-inline-end: .3rem; }
 
 @media (max-width: 670px) {
   .plan-issues { grid-template-columns: 1fr; }
 }
+
+/* Structural route and research hold */
+.plan-hold {
+  padding: .8rem 1rem;
+  margin-top: .85rem;
+  border: 1px solid #6b4a21;
+  border-inline-start: 3px solid var(--warning);
+  background: var(--warning-surface);
+  font-size: 16px;
+}
+.plan-hold h2 { color: var(--warning); font-size: 1.1rem; }
+.plan-hold p { margin-top: .2rem; }
+.structural-intro { margin-top: .8rem; max-width: 84ch; }
+.structural-programme > p { margin-top: .35rem; max-width: 84ch; }
+.programme-variants { overflow: auto; margin-top: .7rem; }
+.programme-variants table { border-collapse: collapse; width: 100%; min-width: 28rem; }
+.programme-variants caption { text-align: start; font-weight: 650; margin-bottom: .25rem; }
+.programme-variants th, .programme-variants td {
+  border: 1px solid var(--line);
+  padding: .45rem .65rem;
+  text-align: start;
+  vertical-align: top;
+}
+.programme-variants th { background: var(--tint); }
+.programme-rules { margin: .65rem 0; padding-inline-start: 1.35rem; max-width: 90ch; }
+.programme-rules li { padding: .15rem 0; }
+.programme-packages { margin: .6rem 0 0; padding-inline-start: 1.65rem; }
+.programme-packages > li { padding: .5rem 0; border-top: 1px solid var(--line); }
+.programme-packages > li::marker { font-weight: 650; color: var(--accent); }
+.programme-packages > li:target { background: var(--tint); }
+.programme-packages summary { color: var(--ink); font-size: 1rem; font-weight: 650; }
+.programme-packages .plan-note { margin-top: .25rem; }
+.structural-index ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .25rem 1.8rem;
+  padding-inline-start: 1.4rem;
+  margin: .4rem 0 .85rem;
+}
+.structural-gates { margin: .4rem 0 0; padding-inline-start: 1.65rem; }
+.structural-gates > li { padding: .7rem 0; border-top: 1px solid var(--line); }
+.structural-gates > li::marker { font-weight: 650; color: var(--accent); }
+.structural-gates > li:target { background: var(--tint); }
+.structural-gates h3 { font-size: 1.08rem; }
+.premise-guide { margin-top: .45rem; max-width: 78ch; color: var(--muted); }
+.structural-checks { list-style: none; margin: .55rem 0 .7rem; padding: 0; }
+.structural-check {
+  display: grid;
+  grid-template-columns: 1.15rem minmax(0, 1fr);
+  gap: .55rem;
+  padding: .65rem .75rem;
+  border-block-start: 1px solid var(--line);
+  background: var(--surface);
+}
+.structural-check:target { background: var(--tint); }
+.structural-check input {
+  width: 1rem;
+  height: 1rem;
+  margin: .24rem 0 0;
+  accent-color: var(--accent);
+}
+.structural-check label { font-weight: 650; }
+.structural-check .plan-grade { margin-inline-start: .25rem; }
+.structural-check .premise-scope { color: var(--muted); font-size: .875rem; }
+.structural-check .premise-reason { max-width: 88ch; margin-block: .2rem; }
+.structural-criteria { margin-top: .45rem; }
+.structural-criteria summary { width: fit-content; color: var(--accent); font-size: .875rem; }
+.structural-gates dl, .programme-packages dl { margin: .4rem 0; }
+.structural-gates dl > div, .programme-packages dl > div {
+  display: grid;
+  grid-template-columns: minmax(8rem, 10rem) 1fr;
+  gap: .4rem;
+}
+.structural-gates dt, .programme-packages dt { font-weight: 600; }
+.structural-gates dd, .programme-packages dd { margin: 0 0 .25rem; }
+.structural-evidence, .structural-gates .plan-note, .structural-gates .plan-grade,
+.programme-packages .plan-note { font-size: .875rem; }
+
+@media (max-width: 540px) {
+  .structural-index ol { grid-template-columns: 1fr; }
+  .structural-gates dl > div, .programme-packages dl > div { display: block; }
+}
+/* End Structural route and research hold */

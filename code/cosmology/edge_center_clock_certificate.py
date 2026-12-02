@@ -901,13 +901,6 @@ def build(
                 "denominator_match_not_used_as_a_derivation": True,
                 "binding_theorem_present": False,
             },
-            "presence_reading": {
-                "artifact": "Lean/ObserverPatchHolography/CapacityClosurePrinciple.lean",
-                "statement": (
-                    "the finite one-step survival is the presence value 1 - P/24; "
-                    "e^(-P/24) is the depth limit, unreachable at any finite regulator"
-                ),
-            },
         },
         "carrier_tower": {
             "carrier": "icosahedral screen cellulation, edge-midpoint refinement",

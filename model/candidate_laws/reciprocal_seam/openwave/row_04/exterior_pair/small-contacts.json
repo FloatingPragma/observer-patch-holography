@@ -1,0 +1,81 @@
+[
+  {
+    "level": 1,
+    "seed": 2026120113,
+    "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+    "stations": 80,
+    "enclosed_formations": 3,
+    "eligible": []
+  },
+  {
+    "level": 2,
+    "seed": 2026120113,
+    "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+    "stations": 320,
+    "enclosed_formations": 20,
+    "eligible": []
+  },
+  {
+    "level": 3,
+    "seed": 2026120113,
+    "archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+    "stations": 1280,
+    "enclosed_formations": 61,
+    "eligible": []
+  },
+  {
+    "level": 4,
+    "seed": 2026120113,
+    "archive_sha256": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+    "stations": 5120,
+    "enclosed_formations": 218,
+    "eligible": [
+      {
+        "birth": [
+          2184,
+          2187
+        ],
+        "loads": [
+          2,
+          0
+        ],
+        "rank": 2,
+        "taps": [
+          {
+            "rank": 3,
+            "source": 2187,
+            "receiver": 2186
+          },
+          {
+            "rank": 8,
+            "source": 2184,
+            "receiver": 4676
+          }
+        ]
+      },
+      {
+        "birth": [
+          2394,
+          2417
+        ],
+        "loads": [
+          2,
+          0
+        ],
+        "rank": 1,
+        "taps": [
+          {
+            "rank": 9,
+            "source": 2417,
+            "receiver": 2419
+          },
+          {
+            "rank": 13,
+            "source": 2394,
+            "receiver": 2395
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "schema": "reciprocal-seam-v3.level202-two-path-emission.v1",
+  "receiver_offset": 1597151118,
+  "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "receiver_original_stock_code": 0,
+  "receiver_original_terminal_status_code": 2,
+  "receiver_original_peer_copy_bytes": [
+    255,
+    255,
+    255
+  ],
+  "original_center_receipts_replayed": 344,
+  "productive_ancestor_events": 1951,
+  "added_service_and_original_fact_digest": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+  "responding_booked_held_sources_by_added_service_duration": {
+    "2": 1,
+    "4": 1,
+    "10": 4,
+    "12": 2,
+    "14": 3,
+    "16": 4
+  },
+  "selection": "Two shortest distinct central tagged-service returns with a booked held-stock source; lowest address breaks a tie, before testing words.",
+  "panels": [
+    {
+      "source_offset": 1597151106,
+      "booked_peer_offset": 1597151107,
+      "booked_peer_receiving_slot": 1,
+      "realized_trial_and_analyzer": [
+        1,
+        17
+      ],
+      "realized_booked_copy_byte": 10,
+      "word_analyzer_pairs_versus_matched_idle": 3744,
+      "changed_raw_bit": 0,
+      "changed_corrected_bit": 0,
+      "changed_booked_copy_byte": 0,
+      "first_changed_corrected_bit_control": null,
+      "source_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "source_initial_fact_arrival_version": 1,
+      "central_ingress_slot_for_initial_fact": 0,
+      "added_service_return_version": 2,
+      "local_elapsed_pulses_on_added_service": 1.95376
+    },
+    {
+      "source_offset": 1597151115,
+      "booked_peer_offset": 1597151112,
+      "booked_peer_receiving_slot": 1,
+      "realized_trial_and_analyzer": [
+        57,
+        1
+      ],
+      "realized_booked_copy_byte": 10,
+      "word_analyzer_pairs_versus_matched_idle": 3744,
+      "changed_raw_bit": 130,
+      "changed_corrected_bit": 2,
+      "changed_booked_copy_byte": 130,
+      "first_changed_corrected_bit_control": {
+        "trial": 76,
+        "analyzer": 2,
+        "idle_booked_copy_byte": 10,
+        "intervention_booked_copy_byte": 9
+      },
+      "source_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623755",
+      "source_initial_fact_arrival_version": 2,
+      "central_ingress_slot_for_initial_fact": 2,
+      "added_service_return_version": 4,
+      "local_elapsed_pulses_on_added_service": 3.96423
+    }
+  ],
+  "added_service_difference_in_measured_pulses": 2.01047,
+  "booked_copy_writes_to_central_receiver_under_trial_interventions": 0,
+  "near_far_candidate_difference_pulses": null,
+  "near_far_certified_null_reference_difference_pulses": null,
+  "candidate_speed_over_c": null,
+  "scope": "Conditional native terminal replay on fixed grants, charts and detector draws. The held-stock bit writes only to its booked peer. These terminal interventions preserve the initial sharp-load journal and enrollment. The timed service tags are added instrumentation; their return duration includes comparison and acknowledgment. No timed free electromagnetic or independent null arrival was read on either path.",
+  "input_sha256": {
+    "native_response_table": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "central_journal": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "release": "20261201-versioned-v3",
+  "seed": 2026120202,
+  "core_bookings_sha256": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+  "input_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+  },
+  "native_address_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "candidate": 1597149965,
+  "original_held_partner": 1597149967,
+  "formation_rank": 1,
+  "vacant_receiver": 1597149962,
+  "service_rank": 2,
+  "sharp_input_candidate_then_receiver": [
+    1,
+    0
+  ],
+  "native_operands_high_ballot_then_low": [
+    1597149965,
+    1597149962
+  ],
+  "ballots": {
+    "1597149965": 18345348560158808253,
+    "1597149962": 3338872027194469393
+  },
+  "early_herald_probability": {
+    "upper": "1/2",
+    "lower": "1/2"
+  },
+  "tap": "On independent replicas, read a three-outcome weak Z at the vacant receiver immediately after the registered write, before unwrite. The archived primary receipt records a quiet service. The local stage meter and blank-return verification are added instruments.",
+  "booked_hand": "Parked during primary staging. Dependency rank orders the service; the early and staged taps carry no independently observed elapsed time.",
+  "conditional_on_held_partner_Z": {
+    "upper": {
+      "coin_branches": [
+        {
+          "coin": 0,
+          "signed_contrast": 1,
+          "location_of_tag": "receiver",
+          "receiver_Z": "lower",
+          "probability": "1/2"
+        },
+        {
+          "coin": 1,
+          "signed_contrast": 1,
+          "location_of_tag": "source",
+          "receiver_Z": "outside",
+          "probability": "1/2"
+        }
+      ],
+      "original_position_before_and_after_untapped_quiet_return": "source",
+      "untapped_blank_recovery": "1",
+      "receiver_Z_at_write": {
+        "lower": "1/2",
+        "outside": "1/2",
+        "upper": "0"
+      },
+      "joint_tap_and_clean_recovery": {
+        "lower": "1/4",
+        "outside": "1/4",
+        "upper": "0"
+      },
+      "receiver_Z_and_return_counts_clean_then_failed": {
+        "lower": [
+          236,
+          283
+        ],
+        "outside": [
+          243,
+          262
+        ],
+        "upper": [
+          0,
+          0
+        ]
+      }
+    },
+    "lower": {
+      "coin_branches": [
+        {
+          "coin": 0,
+          "signed_contrast": 1,
+          "location_of_tag": "receiver",
+          "receiver_Z": "upper",
+          "probability": "1/2"
+        },
+        {
+          "coin": 1,
+          "signed_contrast": 1,
+          "location_of_tag": "source",
+          "receiver_Z": "outside",
+          "probability": "1/2"
+        }
+      ],
+      "original_position_before_and_after_untapped_quiet_return": "source",
+      "untapped_blank_recovery": "1",
+      "receiver_Z_at_write": {
+        "lower": "0",
+        "outside": "1/2",
+        "upper": "1/2"
+      },
+      "joint_tap_and_clean_recovery": {
+        "lower": "0",
+        "outside": "1/4",
+        "upper": "1/4"
+      },
+      "receiver_Z_and_return_counts_clean_then_failed": {
+        "lower": [
+          0,
+          0
+        ],
+        "outside": [
+          271,
+          242
+        ],
+        "upper": [
+          258,
+          253
+        ]
+      }
+    }
+  },
+  "return_interpretation": "Without the tap the coherent quiet inverse returns the entire input. With the retained which-site reading, a return test onto the blank-input image passes with probability 1/2; conditioned on passing, the code is at the original site. A failed blank return has no assigned later trajectory.",
+  "equal_single_control": {
+    "rank": 3,
+    "peer": 1597149957,
+    "input_candidate_then_peer": [
+      1,
+      1
+    ],
+    "single_code_columns_checked": 25,
+    "candidate_signal_carried_to_peer_before_unwrite": 0
+  },
+  "fresh_samples": {
+    "conditional_replicas_per_herald": 1024,
+    "PCG64_seed": 2026120231
+  },
+  "inference": "The native write gives a transient one-gateway position response on this vacancy contact. These records supply no independently measured spatial impulse or kinetic energy."
+}

@@ -1,0 +1,540 @@
+{
+  "release": "20261201-coupled-v2",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "geometry_method": "Native oph_model_sim.bigboard.compose, checked against registered neighbor and reciprocal-slot recursion at every level, and all three original geometry arrays at the pilot.",
+  "geometry_source_sha256": {
+    "bigboard.py": "4d2dda5c3b30721d0dcf3e9b5f4cd69c7298411274ff4ce616793b7924c5ea90",
+    "boards.py": "14186325d771bd8c76a0d15497277a421a4aa117ea9494a63fb15600e2c29728"
+  },
+  "scope": "Complete spheres. All native owners and mutually enrolled primary seams included. A root preparation has height zero. Each endpoint-succession count is the number of seam comparisons, and exceeds the number of seam-to-seam steps by one. Book grades describe conflict-resource precedence.",
+  "seeds": [
+    2026120113,
+    2026120202,
+    2026120114,
+    2026120115
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "owners": 80,
+      "geometry_sha256": {
+        "neighbors.u32": "b7a1ad4779a0b600253d398703626c3da3654f3cbd24b0d8df2d2f70d7b7b808",
+        "reverse.u8": "466ee738c4cc132183db6445ac4e5ca4850022f0e4cdee7f230731dfa7334674",
+        "ports.u8": "909cd04756b9375c84bf5b4da208536f936273e5f9c0f530820185dcb6c35df6"
+      },
+      "range_across_preparations": {
+        "primary_read_from_height_edges": [
+          1,
+          2
+        ],
+        "endpoint_succession_max_seam_events": [
+          8,
+          11
+        ],
+        "maximum_book_depth": [
+          33,
+          45
+        ]
+      },
+      "runs": [
+        {
+          "seed": 2026120113,
+          "rows_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952",
+          "strict_seams": 3,
+          "enrolled": 105,
+          "seams_reading_earlier_writes": 2,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 11,
+          "maximum_book_depth": 38
+        },
+        {
+          "seed": 2026120202,
+          "rows_sha256": "84a6f7e891ca95b6dd19112f559120850c82150798cbd6dcb6665dae5c2ea38a",
+          "strict_seams": 3,
+          "enrolled": 102,
+          "seams_reading_earlier_writes": 5,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 8,
+          "maximum_book_depth": 33
+        },
+        {
+          "seed": 2026120114,
+          "rows_sha256": "7eab92f1d2eba67e06e1b22f103bf6ce1291999633cbb02816ec092e80dba072",
+          "strict_seams": 0,
+          "enrolled": 107,
+          "seams_reading_earlier_writes": 0,
+          "primary_read_from_height_edges": 1,
+          "endpoint_succession_max_seam_events": 10,
+          "maximum_book_depth": 40
+        },
+        {
+          "seed": 2026120115,
+          "rows_sha256": "37214b3e2c05c8ec1ec5a6228457b1fc3917f06111dbf86481c9938396b0cbd5",
+          "strict_seams": 2,
+          "enrolled": 102,
+          "seams_reading_earlier_writes": 5,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 10,
+          "maximum_book_depth": 45
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "owners": 320,
+      "geometry_sha256": {
+        "neighbors.u32": "26f473c938ff4482be650982c1ab576f79e2aa729691a9df73f52d441c32627a",
+        "reverse.u8": "0e318079ddcc03b7ab86ed8984f6ed713c98a806fdf9d8253e4a66e4b835dc18",
+        "ports.u8": "8f60f7d36680c3967f08375f059c3ec3d23dcff85e40f9416b93d75b6f9154d1"
+      },
+      "range_across_preparations": {
+        "primary_read_from_height_edges": [
+          2,
+          2
+        ],
+        "endpoint_succession_max_seam_events": [
+          10,
+          14
+        ],
+        "maximum_book_depth": [
+          39,
+          56
+        ]
+      },
+      "runs": [
+        {
+          "seed": 2026120113,
+          "rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+          "strict_seams": 20,
+          "enrolled": 411,
+          "seams_reading_earlier_writes": 36,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 13,
+          "maximum_book_depth": 51
+        },
+        {
+          "seed": 2026120202,
+          "rows_sha256": "05cd88179485bc6abb530dad0908ecdedac5a000cb5219bae37eba6cd00d2652",
+          "strict_seams": 19,
+          "enrolled": 424,
+          "seams_reading_earlier_writes": 31,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 14,
+          "maximum_book_depth": 39
+        },
+        {
+          "seed": 2026120114,
+          "rows_sha256": "b684cc7f3dc3d95aaa6ea8fef6ff7c224cf142185963071f2330a5d4991b0fba",
+          "strict_seams": 12,
+          "enrolled": 426,
+          "seams_reading_earlier_writes": 19,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 10,
+          "maximum_book_depth": 56
+        },
+        {
+          "seed": 2026120115,
+          "rows_sha256": "3811b000d49c57e02d819e5c5b3aa3d687b0def45d199e3fab6f7fc75d7f911f",
+          "strict_seams": 16,
+          "enrolled": 420,
+          "seams_reading_earlier_writes": 35,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 10,
+          "maximum_book_depth": 49
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "owners": 1280,
+      "geometry_sha256": {
+        "neighbors.u32": "f5dc4e3286f8537b4b0b2b5dfb6c5b8cdb7659e88c8e12ad1ecb85daf98feeb7",
+        "reverse.u8": "9ffc0ec6bcde24ac6a88f9bc56522c39e5272c38782182ef1ae0f59313110f44",
+        "ports.u8": "480e6dd5fca0b21e397332b09ffad30b71f9f5116c59ec38eae259cfdf051e43"
+      },
+      "range_across_preparations": {
+        "primary_read_from_height_edges": [
+          2,
+          2
+        ],
+        "endpoint_succession_max_seam_events": [
+          11,
+          12
+        ],
+        "maximum_book_depth": [
+          44,
+          50
+        ]
+      },
+      "runs": [
+        {
+          "seed": 2026120113,
+          "rows_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74",
+          "strict_seams": 61,
+          "enrolled": 1671,
+          "seams_reading_earlier_writes": 116,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 11,
+          "maximum_book_depth": 50
+        },
+        {
+          "seed": 2026120202,
+          "rows_sha256": "eb6bfcd5c26801debc5f0bd08c98d61c4ff517ffcc982e7427b50b0ebc239d8b",
+          "strict_seams": 75,
+          "enrolled": 1692,
+          "seams_reading_earlier_writes": 138,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 11,
+          "maximum_book_depth": 47
+        },
+        {
+          "seed": 2026120114,
+          "rows_sha256": "e984f8c8e6e2ff1fd257fbb3531943cdbf5b95a2ec754bb2ae0f50f6ab887ed6",
+          "strict_seams": 53,
+          "enrolled": 1662,
+          "seams_reading_earlier_writes": 96,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 11,
+          "maximum_book_depth": 44
+        },
+        {
+          "seed": 2026120115,
+          "rows_sha256": "fce19a806d382b1da2d4120b908afd99773688ff9e9c97c52dc4f2c001959449",
+          "strict_seams": 62,
+          "enrolled": 1689,
+          "seams_reading_earlier_writes": 122,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 12,
+          "maximum_book_depth": 47
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "owners": 5120,
+      "geometry_sha256": {
+        "neighbors.u32": "428d90cf411196275e3779abcb897f48e7e324dac6b000f9d0b390faee46233d",
+        "reverse.u8": "d02b168ab57ca536c18347082b3afa9e0e1f5ac411436c54ff612b355576c531",
+        "ports.u8": "d024444afd7f21e183e914da0f32b1597474ae7a08c82ef4820ab8c4ae5778fd"
+      },
+      "range_across_preparations": {
+        "primary_read_from_height_edges": [
+          2,
+          2
+        ],
+        "endpoint_succession_max_seam_events": [
+          12,
+          13
+        ],
+        "maximum_book_depth": [
+          49,
+          61
+        ]
+      },
+      "runs": [
+        {
+          "seed": 2026120113,
+          "rows_sha256": "0880edda9ca60fc220f60056b1cdf614082302c74c6e440333b5ce4daf46470f",
+          "strict_seams": 218,
+          "enrolled": 6789,
+          "seams_reading_earlier_writes": 388,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 12,
+          "maximum_book_depth": 55
+        },
+        {
+          "seed": 2026120202,
+          "rows_sha256": "c399457dbeab79b43d1afbfc8e6914fac6caaeb218d2a942f2eef45bb495bc01",
+          "strict_seams": 231,
+          "enrolled": 6763,
+          "seams_reading_earlier_writes": 429,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 12,
+          "maximum_book_depth": 49
+        },
+        {
+          "seed": 2026120114,
+          "rows_sha256": "fa6613744553ffbeddf3f84b8deb95d5db3f13dcf45c513e1f9309b75e9b9a36",
+          "strict_seams": 226,
+          "enrolled": 6694,
+          "seams_reading_earlier_writes": 407,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 13,
+          "maximum_book_depth": 49
+        },
+        {
+          "seed": 2026120115,
+          "rows_sha256": "51c66b9622dd1d849df72985b4ce4e3dba836926432e93d2654f7643d7c17559",
+          "strict_seams": 235,
+          "enrolled": 6764,
+          "seams_reading_earlier_writes": 432,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 13,
+          "maximum_book_depth": 61
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "owners": 20480,
+      "geometry_sha256": {
+        "neighbors.u32": "d75baca449f74406f03e9f5fe94c464062e97e8fd762b0722001772a924af425",
+        "reverse.u8": "52cce07372468d13afc929361192bada6767f00ac3457b47031ac24f3d084642",
+        "ports.u8": "5b1d7f04a35c13adc8a6020353b1448ec3e3173a43fc03dd2a51b60c0f7bab81"
+      },
+      "range_across_preparations": {
+        "primary_read_from_height_edges": [
+          2,
+          2
+        ],
+        "endpoint_succession_max_seam_events": [
+          13,
+          16
+        ],
+        "maximum_book_depth": [
+          54,
+          67
+        ]
+      },
+      "runs": [
+        {
+          "seed": 2026120113,
+          "rows_sha256": "a5d2b31a97fab1a5d2ee9b06b2e815e011ab8568bca9d9eba6e4fb41753406b5",
+          "strict_seams": 877,
+          "enrolled": 27031,
+          "seams_reading_earlier_writes": 1634,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 15,
+          "maximum_book_depth": 67
+        },
+        {
+          "seed": 2026120202,
+          "rows_sha256": "ad981520224e65b447909c49e6c873fb01fa5d90b05c07ac74692e5ca7e06b2c",
+          "strict_seams": 922,
+          "enrolled": 26983,
+          "seams_reading_earlier_writes": 1684,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 13,
+          "maximum_book_depth": 58
+        },
+        {
+          "seed": 2026120114,
+          "rows_sha256": "4b4f2cc7216f412a21f6da84ebd33f543d9648d67ce2ff087202c85eed2c423c",
+          "strict_seams": 896,
+          "enrolled": 26911,
+          "seams_reading_earlier_writes": 1656,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 14,
+          "maximum_book_depth": 54
+        },
+        {
+          "seed": 2026120115,
+          "rows_sha256": "14f75cecf554f1993ee3bc4d8790f9abcf15d7567a49d5e859fe7d43d7f6defb",
+          "strict_seams": 874,
+          "enrolled": 27048,
+          "seams_reading_earlier_writes": 1635,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 16,
+          "maximum_book_depth": 57
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "owners": 81920,
+      "geometry_sha256": {
+        "neighbors.u32": "f0ea6be276000a238c95f9d36bf1b9f2e91a05b817447df4884ba3fb50d30eac",
+        "reverse.u8": "d61450b0fce3425388993776bb7667ca644b4eba1cd48a7e0f8e2b96519eacad",
+        "ports.u8": "727368006a387787ec817538514c5a8c377cc568ed72ada879e753051df7223e"
+      },
+      "range_across_preparations": {
+        "primary_read_from_height_edges": [
+          2,
+          2
+        ],
+        "endpoint_succession_max_seam_events": [
+          15,
+          17
+        ],
+        "maximum_book_depth": [
+          58,
+          63
+        ]
+      },
+      "runs": [
+        {
+          "seed": 2026120113,
+          "rows_sha256": "cf30f6bf6e6983d135f92e8e6d1d84e5e56328a5472893c8d9d199880dfdb513",
+          "strict_seams": 3526,
+          "enrolled": 108060,
+          "seams_reading_earlier_writes": 6519,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 16,
+          "maximum_book_depth": 60
+        },
+        {
+          "seed": 2026120202,
+          "rows_sha256": "9a45631c330282484b2648861a09f832d42f6faf0dcc6c18041d426371e4ed28",
+          "strict_seams": 3615,
+          "enrolled": 108176,
+          "seams_reading_earlier_writes": 6734,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 15,
+          "maximum_book_depth": 60
+        },
+        {
+          "seed": 2026120114,
+          "rows_sha256": "074640c61323e381f3906145e814142aeff8aa1094eeb9603cdf3c3dd5c3431d",
+          "strict_seams": 3565,
+          "enrolled": 107881,
+          "seams_reading_earlier_writes": 6615,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 15,
+          "maximum_book_depth": 63
+        },
+        {
+          "seed": 2026120115,
+          "rows_sha256": "97b9ea5bfb3b939530ca829f5d4acd3add182a7b572b221917746f9294728936",
+          "strict_seams": 3614,
+          "enrolled": 108022,
+          "seams_reading_earlier_writes": 6769,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 17,
+          "maximum_book_depth": 58
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "owners": 327680,
+      "geometry_sha256": {
+        "neighbors.u32": "0c7f3849e197498326a6dd2b36a887f95cc202bd8a568a7a54c3bd2170a81d7b",
+        "reverse.u8": "c71a1de53090ead2ccc1222f796b4fa8681245465b9d3146ea352f2238fadda0",
+        "ports.u8": "16a2c06b7b8bdcb53dd4e1d13d75e8c37776b9aa4f71b3f09b60777d6343d14d"
+      },
+      "range_across_preparations": {
+        "primary_read_from_height_edges": [
+          2,
+          2
+        ],
+        "endpoint_succession_max_seam_events": [
+          16,
+          17
+        ],
+        "maximum_book_depth": [
+          60,
+          67
+        ]
+      },
+      "runs": [
+        {
+          "seed": 2026120113,
+          "rows_sha256": "f5a23f600583fd8c91da123a166cd19adae36f60e368e85f944330fe8f0e3bb5",
+          "strict_seams": 13839,
+          "enrolled": 432126,
+          "seams_reading_earlier_writes": 25770,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 16,
+          "maximum_book_depth": 63
+        },
+        {
+          "seed": 2026120202,
+          "rows_sha256": "0e24f6617821cd55d37599bc5f86868709806cccf692d597474608f09dd00533",
+          "strict_seams": 14149,
+          "enrolled": 431897,
+          "seams_reading_earlier_writes": 26181,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 17,
+          "maximum_book_depth": 67
+        },
+        {
+          "seed": 2026120114,
+          "rows_sha256": "14efce65a42c9eb91605044967567a6bd790a22fb65fcdf2b8cd66e20ab729d9",
+          "strict_seams": 14176,
+          "enrolled": 432100,
+          "seams_reading_earlier_writes": 26399,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 17,
+          "maximum_book_depth": 60
+        },
+        {
+          "seed": 2026120115,
+          "rows_sha256": "002a8563c7775902a29f5a5ec8ed543d746594a40fb34db61c9aaa2eaadd146c",
+          "strict_seams": 13891,
+          "enrolled": 431817,
+          "seams_reading_earlier_writes": 25906,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 17,
+          "maximum_book_depth": 63
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "owners": 1310720,
+      "geometry_sha256": {
+        "neighbors.u32": "7c6fdccacd61887d70e4138d8a30e23966d591088044e76e69e766b4122422e3",
+        "reverse.u8": "3edfb6fc0dc14f9124e1a5b60cde4401c56d53ccc1bff00153e8fd6a1ad4f66b",
+        "ports.u8": "cfec7593d09cf122aa380e0f63c64caec0468ef69ffd1015c981b7984b608b5a"
+      },
+      "range_across_preparations": {
+        "primary_read_from_height_edges": [
+          2,
+          2
+        ],
+        "endpoint_succession_max_seam_events": [
+          16,
+          18
+        ],
+        "maximum_book_depth": [
+          63,
+          72
+        ]
+      },
+      "runs": [
+        {
+          "seed": 2026120113,
+          "rows_sha256": "8cfda2a3b43ba1e30a7eaa1cd5c7583dbf7b25485ac523f18455b1b53ebdc254",
+          "strict_seams": 56001,
+          "enrolled": 1727513,
+          "seams_reading_earlier_writes": 104204,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 16,
+          "maximum_book_depth": 67
+        },
+        {
+          "seed": 2026120202,
+          "rows_sha256": "1a282ccfea7250dae9147ba05327697a172b702519a5fdc65044fbe1cefbe66d",
+          "strict_seams": 56384,
+          "enrolled": 1728058,
+          "seams_reading_earlier_writes": 104798,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 18,
+          "maximum_book_depth": 67
+        },
+        {
+          "seed": 2026120114,
+          "rows_sha256": "f654757a0a426c8cc2cbd8c46eb537d2852fe1a0e0fdd37365842daecae223ed",
+          "strict_seams": 56504,
+          "enrolled": 1727897,
+          "seams_reading_earlier_writes": 105465,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 18,
+          "maximum_book_depth": 72
+        },
+        {
+          "seed": 2026120115,
+          "rows_sha256": "93d1973b3c9f24021f711f45f4bac28ce89e2f1d85005af09846830a55b5d073",
+          "strict_seams": 55994,
+          "enrolled": 1728013,
+          "seams_reading_earlier_writes": 104237,
+          "primary_read_from_height_edges": 2,
+          "endpoint_succession_max_seam_events": 17,
+          "maximum_book_depth": 63
+        }
+      ]
+    }
+  ],
+  "verified_complete_pilot_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c"
+}

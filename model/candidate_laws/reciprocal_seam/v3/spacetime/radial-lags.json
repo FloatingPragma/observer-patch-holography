@@ -1,0 +1,187 @@
+{
+  "schema": "reciprocal-seam-v3.observer-relative-information-depth.v1",
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "material_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "views": [
+    {
+      "receiver_offset": 1597151118,
+      "tip_version": 16,
+      "initial_remote_origins": 343,
+      "authenticated_events_in_tip_past": 1951,
+      "eligible_later_source_updates": 1642,
+      "predictions_correct": 1589,
+      "different_first_version": [
+        {
+          "owner": 1597172105,
+          "source_version": 2,
+          "predicted": 13,
+          "observed": 15
+        },
+        {
+          "owner": 1597172105,
+          "source_version": 3,
+          "predicted": 14,
+          "observed": 16
+        }
+      ],
+      "without_receipt_through_tip": 51,
+      "version_8_slot_0_lag_and_example": {
+        "1": {
+          "source_offset": 1597151106,
+          "source_version": 7,
+          "initial_report_ingress": 0
+        },
+        "2": {
+          "source_offset": 1597150785,
+          "source_version": 6,
+          "initial_report_ingress": 0
+        },
+        "3": {
+          "source_offset": 1597150787,
+          "source_version": 5,
+          "initial_report_ingress": 0
+        },
+        "4": {
+          "source_offset": 1597150338,
+          "source_version": 4,
+          "initial_report_ingress": 0
+        },
+        "5": {
+          "source_offset": 1597150339,
+          "source_version": 3,
+          "initial_report_ingress": 0
+        },
+        "6": {
+          "source_offset": 1597150336,
+          "source_version": 2,
+          "initial_report_ingress": 0
+        },
+        "7": {
+          "source_offset": 1597150347,
+          "source_version": 1,
+          "initial_report_ingress": 0
+        }
+      }
+    },
+    {
+      "receiver_offset": 1597151106,
+      "tip_version": 16,
+      "initial_remote_origins": 353,
+      "authenticated_events_in_tip_past": 2031,
+      "eligible_later_source_updates": 1711,
+      "predictions_correct": 1657,
+      "different_first_version": [
+        {
+          "owner": 1597172105,
+          "source_version": 2,
+          "predicted": 12,
+          "observed": 14
+        },
+        {
+          "owner": 1597172105,
+          "source_version": 3,
+          "predicted": 13,
+          "observed": 15
+        },
+        {
+          "owner": 1597172105,
+          "source_version": 4,
+          "predicted": 14,
+          "observed": 16
+        },
+        {
+          "owner": 1597172110,
+          "source_version": 3,
+          "predicted": 12,
+          "observed": 16
+        }
+      ],
+      "without_receipt_through_tip": 50,
+      "version_8_slot_0_lag_and_example": {
+        "1": {
+          "source_offset": 1597150785,
+          "source_version": 7,
+          "initial_report_ingress": 0
+        },
+        "2": {
+          "source_offset": 1597150787,
+          "source_version": 6,
+          "initial_report_ingress": 0
+        },
+        "3": {
+          "source_offset": 1597150799,
+          "source_version": 5,
+          "initial_report_ingress": 0
+        },
+        "4": {
+          "source_offset": 1597150797,
+          "source_version": 4,
+          "initial_report_ingress": 0
+        },
+        "5": {
+          "source_offset": 1597150786,
+          "source_version": 3,
+          "initial_report_ingress": 0
+        },
+        "6": {
+          "source_offset": 1597150795,
+          "source_version": 2,
+          "initial_report_ingress": 0
+        },
+        "7": {
+          "source_offset": 1597150792,
+          "source_version": 1,
+          "initial_report_ingress": 0
+        }
+      }
+    }
+  ],
+  "recentered_shared_updates": {
+    "count": 1454,
+    "earlier_or_later_version_at_second_receiver": [
+      [
+        -1,
+        869
+      ],
+      [
+        1,
+        585
+      ]
+    ],
+    "change_predicted_by_difference_of_initial_lags": 1454,
+    "examples": {
+      "-1": {
+        "source_offset": 1597150336,
+        "source_version": 1,
+        "first_receiver_version_slot": [
+          7,
+          0
+        ],
+        "second_receiver_version_slot": [
+          6,
+          1
+        ]
+      },
+      "1": {
+        "source_offset": 1597150788,
+        "source_version": 1,
+        "first_receiver_version_slot": [
+          5,
+          2
+        ],
+        "second_receiver_version_slot": [
+          6,
+          2
+        ]
+      }
+    },
+    "event_list_sha256": "a1a8bf242e1617aba25ea09e41ba7543509638227cec594affb3400e72ea2b17"
+  },
+  "rule": "For each receiver and each named origin, use its initial sharp report's recorded version d as the lag. Predict that each later source snapshot v first contributes to the receiver at v+d. Select tests with v>=1 and v+d<=16 before consulting their outcomes. A missing contribution counts as a failed prediction in this window. For the single-slot examples all productive paths into that first central update use the displayed final peer, regardless of paths earlier in its past.",
+  "scope": "Receiver 0's original first receipts and authenticated productive dependencies on the two replayed histories. Source updates need not contain a new-field emission. Version is a local comparison index. Multiple lags at one receiving version and ingress establish coexisting information depths. A shared line of sight, physical range and expansion require separate observables."
+}

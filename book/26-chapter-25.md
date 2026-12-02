@@ -136,7 +136,7 @@ The single direction the light rays cannot see is exactly the direction the vacu
 
 A naive Planck-scale cutoff on quantum zero-point energies gives a vacuum energy density around a hundred and twenty orders of magnitude larger than the one inferred from the sky, whose cosmological constant is about 1.1 times ten to the minus fifty-second per square meter. The local balance never sees that number, so nothing ever had to cancel it.
 
-The cosmological model fixes a level-202 screen from astronomical distance and clock records. Identifying its calibrated area entropy with the recoverable records on one horizon fixes the tenth number on that branch. Chapter twenty-nine follows the count through to the sky.
+The design pins the screen at level 202, the only level that astronomical distances and the ages of old stars admit. Identifying its calibrated area entropy with the recoverable records on one horizon fixes the tenth number on that branch. Chapter twenty-nine follows the count through to the sky.
 
 ## Newton's constant is an area
 

@@ -1,0 +1,167 @@
+{
+  "birth_receipt_sha256": "89ddc1577b4198b264e4ae57decb13a8a54166062017572b7c45c68a10742310",
+  "probe": "Added work meter replayed after material acquisition on the ordered source, receiver seam. Each orientation starts with reserve 2 half-units and an unexcited secondary load. Pointers give final weight before unloading and secondary-load bit.",
+  "preparations": "Opposite charge assignments prepared at the same strict birth with identical incoming sharp loads. The original held partner retains the complementary charge.",
+  "levels": [
+    {
+      "level": 1,
+      "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "births": 1,
+      "identical_work_pointers": 1,
+      "pointer_histogram": [
+        {
+          "site": [
+            0,
+            0
+          ],
+          "bond": [
+            1,
+            0
+          ],
+          "bookings": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "births": 3,
+      "identical_work_pointers": 3,
+      "pointer_histogram": [
+        {
+          "site": [
+            0,
+            0
+          ],
+          "bond": [
+            1,
+            0
+          ],
+          "bookings": 1
+        },
+        {
+          "site": [
+            2,
+            0
+          ],
+          "bond": [
+            2,
+            0
+          ],
+          "bookings": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "births": 8,
+      "identical_work_pointers": 8,
+      "pointer_histogram": [
+        {
+          "site": [
+            0,
+            0
+          ],
+          "bond": [
+            0,
+            0
+          ],
+          "bookings": 2
+        },
+        {
+          "site": [
+            0,
+            0
+          ],
+          "bond": [
+            1,
+            0
+          ],
+          "bookings": 4
+        },
+        {
+          "site": [
+            2,
+            0
+          ],
+          "bond": [
+            2,
+            0
+          ],
+          "bookings": 2
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "archive_sha256": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+      "births": 27,
+      "identical_work_pointers": 27,
+      "pointer_histogram": [
+        {
+          "site": [
+            0,
+            0
+          ],
+          "bond": [
+            0,
+            0
+          ],
+          "bookings": 3
+        },
+        {
+          "site": [
+            0,
+            0
+          ],
+          "bond": [
+            1,
+            0
+          ],
+          "bookings": 21
+        },
+        {
+          "site": [
+            2,
+            0
+          ],
+          "bond": [
+            2,
+            0
+          ],
+          "bookings": 3
+        }
+      ]
+    }
+  ],
+  "level2_example": {
+    "source": 17,
+    "receiver": 19,
+    "held": 28,
+    "charge_receiver_then_held": [
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "terminal_source_receiver_loads": [
+      1,
+      2
+    ],
+    "pointers_in_each_orientation": {
+      "site": [
+        2,
+        0
+      ],
+      "bond": [
+        2,
+        0
+      ]
+    }
+  }
+}
