@@ -97,6 +97,31 @@ Report counting and calibration intervals jointly, including the common blank. I
 
 The ratio of the blank-subtracted two-copy and one-copy readings uses the same energy unit. An absolute second and a photon flight time are unnecessary for this comparison. On Level 202, include the full causal support of both preparations, all reference loads and the controls within the certified patch, or prove the transfer from a smaller construction. Journal versions label deliveries. Increasing their count alone supplies no rest-energy reading. [Level 202 coverage](../../v3/runs/level202-r3000/level202-central.json) · [Clock calibration](../../v3/clocks/UNITS.md)
 
+## Reproduction
+
+```bash
+python -O -m model.candidate_laws.reciprocal_seam.openwave.row_02.reservoir_balance --verify
+```
+
+Use Python 3.11 or later with the repository's scientific Python dependencies and a C++ compiler for the work-probe replay. The Atlas download overlays the row directory on the [RER source checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/b7e996d17a773a14f948ca9ab3319b39a42fd64b). From the checkout root run the commands below. The herald calculation reads the supplied core receipt. To verify its native inputs, supply the Level 202 material directory containing `rows.u8`, `neighbors.u32`, `core-mask.u8` and `keys.u64`. The work probe builds its calibration table or accepts its hash-verified binary with `--tables PATH`. [Level 202 data](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3-level202)
+
+```sh
+row=model.candidate_laws.reciprocal_seam.openwave.row_02
+python -B -m "$row.core_bookings" /path/to/level202-r3000/material --verify
+python -B -m "$row.herald" --verify
+python -B -m "$row.separated_bookings" --verify
+python -B -m "$row.common_port" --verify
+python -B -m "$row.load_work" --verify
+python -B -m "$row.transfer_weight" /path/to/level202-r3000/material --verify
+python -B -m "$row.tagged_energy" --verify
+python -B -m "$row.recoil" --verify
+python -B -m "$row.spatial_kick" --verify
+python -B -m "$row.coasting" /path/to/level202-r3000/material --verify
+python -B -m "$row.staged_motion" /path/to/level202-r3000/material --verify
+```
+
+The Atlas archive also includes the [regional split-charge experiment](../row_01/README.md) on these formations. To check the recoil inference with the repository’s Lean toolchain, run `lake build ObserverPatchHolography.EinsteinBranch.RecordMass` in `Lean/`, then `lake env lean ../model/candidate_laws/reciprocal_seam/openwave/row_02/RecoilReadout.lean` there.
+
 ## Weighing the interaction with two compensators
 
 The four complete v3 spheres retain 302 strict formations. On a replica of
@@ -157,31 +182,6 @@ The measurements distinguish a term shared by the two endpoints from a
 sum of one-site energies under a specified probe. Selecting the physical
 energy law and fixing a one-source rest-energy reference remain open.
 [Replay and controls](reservoir_balance.py)
-
-## Reproduction
-
-```bash
-python -O -m model.candidate_laws.reciprocal_seam.openwave.row_02.reservoir_balance --verify
-```
-
-Use Python 3.11 or later with the repository's scientific Python dependencies and a C++ compiler for the work-probe replay. The Atlas download overlays the row directory on the [RER source checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/b7e996d17a773a14f948ca9ab3319b39a42fd64b). From the checkout root run the commands below. The herald calculation reads the supplied core receipt. To verify its native inputs, supply the Level 202 material directory containing `rows.u8`, `neighbors.u32`, `core-mask.u8` and `keys.u64`. The work probe builds its calibration table or accepts its hash-verified binary with `--tables PATH`. [Level 202 data](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3-level202)
-
-```sh
-row=model.candidate_laws.reciprocal_seam.openwave.row_02
-python -B -m "$row.core_bookings" /path/to/level202-r3000/material --verify
-python -B -m "$row.herald" --verify
-python -B -m "$row.separated_bookings" --verify
-python -B -m "$row.common_port" --verify
-python -B -m "$row.load_work" --verify
-python -B -m "$row.transfer_weight" /path/to/level202-r3000/material --verify
-python -B -m "$row.tagged_energy" --verify
-python -B -m "$row.recoil" --verify
-python -B -m "$row.spatial_kick" --verify
-python -B -m "$row.coasting" /path/to/level202-r3000/material --verify
-python -B -m "$row.staged_motion" /path/to/level202-r3000/material --verify
-```
-
-The Atlas archive also includes the [regional split-charge experiment](../row_01/README.md) on these formations. To check the recoil inference with the repository’s Lean toolchain, run `lake build ObserverPatchHolography.EinsteinBranch.RecordMass` in `Lean/`, then `lake env lean ../model/candidate_laws/reciprocal_seam/openwave/row_02/RecoilReadout.lean` there.
 
 ## Relative phase during the native weak–vacancy contact
 
