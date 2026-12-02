@@ -172,6 +172,10 @@ def validate_support(key, record, definition, premise_status):
     evidence = record['evidence']
     if not isinstance(evidence, list) or len(evidence) != len(set(evidence)):
         raise ValueError(f"{key}: evidence must list distinct sources")
+    if "show_evidence_on_scorecard" in record:
+        show = record["show_evidence_on_scorecard"]
+        if type(show) is not bool or (show and not evidence):
+            raise ValueError(f"{key}: showing the assessment on the scorecard requires a Boolean and listed evidence")
     filing = record.get('filing', {})
     for source in evidence:
         # The upstream decision or review can document filing status; the candidate's physical evidence is local.

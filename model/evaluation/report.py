@@ -170,6 +170,10 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
                 grade = ''
                 if scope is None or key in scope:
                     grade = criterion_grade(case, directory)
+                    if case.get('show_evidence_on_scorecard'):
+                        cited = case.get('demonstrated_measurement', {}).get('source')
+                        sources = [entry for entry in case['evidence'] if entry != cited]
+                        grade += f". {case['note']} {links(sources, directory)}".rstrip()
                     for study in comparison_studies(case):
                         grade += f". Comparison · {comparison_link(study, directory)}"
                 cells.append(grade)
