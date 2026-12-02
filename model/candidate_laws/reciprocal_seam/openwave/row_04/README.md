@@ -1,0 +1,38 @@
+# Row 4 · Particle stability in free evolution
+
+OpenWave tests whether a prepared particle persists in free evolution. Its partial mark for OPH belongs to Interval Echo. This local Reciprocal Seam v3 experiment asks what the endpoints of a spontaneously formed pair and a later receiving observer can establish about that pair. [Row criterion and pin decision](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4) · [Reciprocal Seam specification](../../SPEC.md)
+
+**Full-credit review — HOLD.** With unreserved meters, observer 0 locates all 20 Level 2 weak pairs at their formation seams after release. Exchanging the complete stocks at quiet contacts leaves five pairs on their birth seams and fifteen on non-neighbouring sites. The proof establishes persistence of the local correlation under v3. Its identification as a particle and the independent reason for the quiet rule remain open. [Scientific review and formal derivation](REVIEW.md) · [Changed-law readings](FREE_READOUT.md#changing-the-quiet-service) · [Named observer](NAMED_OBSERVER.md)
+
+## Primary contacts
+
+Include every mutually enrolled double–vacancy repair on the four complete small spheres at seed 2026120113. Such a repair produces two adjacent units. At subsequent primary contacts read the load reported by both observers, in the order established by their shared booking depths. A zero or double at a forming endpoint rejects continued unit occupancy at that read. Each endpoint can participate in at most two further primary services on this preparation. All formations and intervals with no follow-up are counted. Booking depth orders these events and has no calibration in seconds.
+
+| Sphere level | Formations | Both ends read later | Later endpoint reads of one / all later reads | Formations with no later read | Original halves separated in the quiet-swap control |
+|---|---:|---:|---:|---:|---:|
+| 1 | 3 | 0 | 2 / 2 | 1 | 0 |
+| 2 | 20 | 9 | 39 / 39 | 3 | 15 |
+| 3 | 61 | 26 | 118 / 118 | 9 | 44 |
+| 4 | 218 | 84 | 396 / 396 | 22 | 168 |
+
+The native strict guard fires only on zero against two. A one-load stock therefore retains its load through every subsequent primary contact. For the control, change a quiet contact between two unit stocks to exchange the entire stocks. Give each formed half a trajectory label for this calculation. The control preserves the initial preparation, bookings, ordinary ternary readings and decisions of every primary contact. At primary closure, the original halves occupy non-neighbouring cells in 227 of the 302 formations, including 114 of the 119 formations with later reads at both ends. For example, at Level 2 the owners at 166 and 167 each re-read one unit twice. The swap control ends with the two original stocks at 166 and 164. The occupancy reader admits both histories. [Measured counts and control locations](results.json) · [Replay](read_pairs.py)
+
+## Original partner and third receiver
+
+On the complete Level 10 sphere we selected all booked original weak pairs with an idle port word, the same weak axis at both ends, and a receiver distinct from the forming partner. Of 272 such appointments, 165 had at least one further enrolled primary contact at each forming endpoint before readout. Both observers' records agree on unit occupancy at those contacts. At the chart-corrected terminal read, the original partner and the receiver recorded opposite bits in **165 of 165** cases. In 36 cases the two ends had experienced two further contacts in total, in 85 cases three, and in 44 cases four. An equal sign would reject perfect anticorrelation on this cohort.
+
+A control permutes the recorded partners cyclically in native source-address order within each weak axis and number of intervening contacts. It preserves the same measured bit marginals and yields opposite signs in **87 of 165** comparisons. The actual booked comparison therefore retains information specific to the pairing. Tracing the quiet-swap control back from those same stations gives the original pair at two appointments. At 52 appointments one endpoint would carry an initially held stock and at 111 both would. The registered formed-pair detector has no two-weak-stock reading on these replacement preparations. [Detector counts and witnesses](idle-pairs.json) · [Acquisition and control](idle_pairs.py)
+
+**Scope of the booked instrument.** Unit occupancy survives the undriven primary services. The original partner and a third station recover the expected weak-pair correlation at a booked read after those services. The terminal instrument reserves the original partner and uses the singlet comparison for a stock marked as formed. The [unreserved release experiment](FREE_READOUT.md) tests whether the same weak correlations are detectable across varying numbers of ordinary contacts, including an outcome for stocks outside the weak sector. Journal renewal carries the initial sharp readings. Those later versions supply no further material exposure.
+
+## Reproduction
+
+The same selection on the radius-3,000 Level 202 slice gives 150 idle, equal-axis third-station comparisons. In 96 of them both forming endpoints had further primary services. All 96 registered partners gave opposite signs, compared with 52 of 96 after cyclic reassignment within axis and contact count. Every endpoint, receiver, later contact peer and traced control stock in this cohort lay in the certified core. The original partner is reserved on both levels. [Safe-zone receipt](idle-pairs-202.json)
+
+From this directory, run the following commands with Python 3.11 or later and NumPy. The first reads the versioned archive manifest and its four complete-sphere NPZ files. A primary-only extract with the same level, seed, material rows, ordered neighbours and reciprocal ports gives the identical result. The second reads the Level 10 material files and checks them against the original digests. [Native run coverage](../../v3/RUNS.md) · [Level 10 rows](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/rows.u8) · [Neighbours](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/neighbors.u32) · [Reciprocal ports](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/reverse.u8)
+
+```sh
+python3 -B read_pairs.py --verify
+python3 -B idle_pairs.py /path/to/level10/material --verify
+python3 -B idle_pairs.py /path/to/level202-r3000/material --input-receipt ../../v3/runs/level202-r3000/level202-central.json --verify
+```

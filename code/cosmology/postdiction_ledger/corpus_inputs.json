@@ -108,26 +108,6 @@
       "source_file": "Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean",
       "anchor_text": "theorem CapacityLaw.cpl_forced_of_constN"
     },
-    "capacity_candidate_a": {
-      "kind": "value",
-      "value": 3.2921e+122,
-      "symbol": "N (capacity closure candidate, first)",
-      "source_file": "docs/archive/global_capacity_selection/CLOSURE_PRINCIPLE.tex",
-      "anchor_text": "the finite-presence candidate is \\(3.2921\\times10^{122}\\)"
-    },
-    "capacity_candidate_b": {
-      "kind": "value",
-      "value": 3.3001e+122,
-      "symbol": "N (capacity closure candidate, second)",
-      "source_file": "docs/archive/global_capacity_selection/CLOSURE_PRINCIPLE.tex",
-      "anchor_text": "the exponential candidate is \\(3.3001\\times10^{122}\\)"
-    },
-    "capacity_lambda_dictionary": {
-      "kind": "statement",
-      "statement": "Lambda = 3 pi / (N l_P^2): the record capacity read as the de Sitter horizon entropy in nats",
-      "source_file": "flagship/from_observer_consensus_to_standard_physics.tex",
-      "anchor_text": "N=\\frac{3\\pi}{\\Lambda\\ell_P^2}"
-    },
     "flagship_lambda_planck_central_display": {
       "kind": "display",
       "value": 1.0891e-52,
@@ -136,24 +116,6 @@
       "source_file": "flagship/from_observer_consensus_to_standard_physics.tex",
       "anchor_text": "$1.0891\\times10^{-52}$, $1.68$ percent below",
       "note": "Lambda = 3 Omega_Lambda H0^2/c^2 at the Planck base-LambdaCDM centrals; recomputed here from the public centrals and cross-checked to four significant digits"
-    },
-    "planck_chain_capacity_coordinate_display": {
-      "kind": "display",
-      "value": 3.3129e+122,
-      "source_file": "docs/archive/global_capacity_selection/CLOSURE_PRINCIPLE.tex",
-      "anchor_text": "comparison coordinate \\(3.3129\\times10^{122}\\)",
-      "note": "coordinate read back from the weighted Planck chain in the flagship; the ledger recomputes the central-value coordinate from the public centrals instead"
-    },
-    "capacity_lambda_percent_display": {
-      "kind": "display",
-      "values": [
-        0.62,
-        0.38
-      ],
-      "decimals": 2,
-      "source_file": "docs/archive/global_capacity_selection/LIKELIHOOD_COMPARISON.tex",
-      "anchor_text": "differing from the Planck-central value by \\(+0.62\\) and \\(+0.38\\) percent",
-      "note": "flagship percent distances of the candidate Lambda values from the Planck-central Lambda"
     },
     "btfr_exponent_four": {
       "kind": "value",

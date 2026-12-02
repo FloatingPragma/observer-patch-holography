@@ -277,7 +277,6 @@ class LoadFiberReadbackTests(unittest.TestCase):
             "code/a5_closure/echosahedral_selector_certificate.py", paths
         )
         self.assertIn("Lean/Screen/UnitSplit12.lean", paths)
-        self.assertIn("code/capacity_readback/F_candidate_capK.py", paths)
         integer_consumers = {
             row["consumer"]
             for row in ledger

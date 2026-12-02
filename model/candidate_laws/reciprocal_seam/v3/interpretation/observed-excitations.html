@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Observed excitations · Reciprocal Seam v3 · Observer Patch Holography</title>
+  <style>
+    :root { color-scheme: dark; --bg: #000; --ink: #c9fbfb; --text: #c7dadb; --muted: #9bbfc1; --accent: #4af1f2; --line: #27434a; --surface: #071115; --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.65 system-ui, sans-serif; }
+    .wrap { width: min(74rem, calc(100% - 2.5rem)); margin-inline: auto; }
+    header { background: radial-gradient(ellipse at top left, #0a262a, transparent 65%); border-bottom: 1px solid var(--line); }
+    header .wrap { padding-block: 2rem 1.15rem; }
+    .brand { display: inline-block; color: var(--ink); font: 550 clamp(.95rem, 2.5vw, 1.55rem)/1.3 var(--mono); text-decoration: none; letter-spacing: .1em; text-transform: uppercase; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; margin-top: .8rem; font: .875rem/1.5 var(--mono); }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover, a:focus-visible { color: #fff; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: .25rem; }
+    article { max-width: 56rem; width: 100%; padding-block: clamp(2rem, 6vw, 4.75rem) 4rem; }
+    h1, h2 { color: var(--ink); font-family: var(--mono); letter-spacing: -.045em; line-height: 1.15; }
+    h1 { font-size: clamp(2.1rem, 6vw, 4.35rem); margin: .15em 0 .35em; }
+    h2 { font-size: clamp(1.38rem, 3vw, 2rem); margin: 0 0 .7em; }
+    .edition, caption { color: var(--muted); font: .9rem/1.55 var(--mono); }
+    .lead { max-width: 51rem; font-size: clamp(1.04rem, 2.2vw, 1.27rem); color: var(--ink); }
+    section { padding-block: 1.7rem .5rem; margin-block: 1.4rem; border-top: 1px solid var(--line); scroll-margin: 1rem; }
+    p { max-width: 79ch; margin: .75rem 0; }
+    .evidence { margin-block: .9rem; display: flex; gap: .45rem 1.4rem; flex-wrap: wrap; font: .9rem/1.5 var(--mono); }
+    table { border-collapse: collapse; margin-block: 1rem; width: 100%; font-size: .94rem; }
+    caption { text-align: left; padding-bottom: .45rem; }
+    th, td { text-align: left; vertical-align: top; padding: .5rem .65rem; border-bottom: 1px solid var(--line); }
+    thead { background: var(--surface); } th { color: var(--ink); }
+    .ledger td:nth-child(n+2), .ledger th:nth-child(n+2) { text-align: right; font-variant-numeric: tabular-nums; }
+    .unit { color: var(--ink); font-family: var(--mono); font-variant-numeric: tabular-nums; }
+    @media (max-width: 40rem) { .wrap { width: calc(100% - 1.6rem); } td, th { padding: .45rem .3rem; } .ledger { font-size: .82rem; } }
+    @media print { :root { --bg: white; --ink: black; --text: black; --muted: #333; --accent: #125666; --line: #bbb; --surface: #eee; } header { background: none; } article { padding-top: 1rem; } section { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="https://floatingpragma.io/">Observer Patch Holography</a>
+    <nav aria-label="Research records"><a href="../catalogue.json">Run downloads</a><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3">Observer API</a><a href="#matter">Matter</a><a href="#radiation">Light</a><a href="#scalar">Scalar response</a><a href="#clock">Clocks</a></nav>
+  </div></header>
+  <main class="wrap"><article>
+    <div class="edition">Reciprocal Seam v3 · 1 December 2026</div>
+    <h1>Observed excitations</h1>
+    <p class="lead">A repair formed a weakly correlated pair. A third observer received one half and recorded a detector outcome that it could compare with the source. We can trace that exchange through the observers’ own measurements. Separate electromagnetic and scalar measurements test which fields could describe those observers’ experiences.</p>
+
+    <section id="matter">
+      <h2>Which defect reached the detector?</h2>
+      <p>On the 320-observer Level 2 sphere, observer 0 formed a pair with observer 64. Its scheduled transfer carried one half to observer 3 and back. Observer 3 recorded which kind of stock arrived and the detector bits at its own incoming port. Observers around the original seam shared their settled signed increments to read the two bordering faces.</p>
+      <table><caption>Matched Level 2 preparations at the same total load</caption>
+        <thead><tr><th scope="col">Loads at 0 and 64</th><th scope="col">Bordering face sums</th><th scope="col">Observer 3’s raw / corrected bit</th></tr></thead>
+        <tbody><tr><td>One and one</td><td>0, 0</td><td>0 / 1 on reference stock</td></tr>
+        <tr><td>Two and zero</td><td>+1, −1</td><td>1 / 1 on the formed half</td></tr>
+        <tr><td>Zero and two</td><td>−1, +1</td><td>1 / 1 on the formed half</td></tr></tbody>
+      </table>
+      <p>Across all 52 qualifying seams at this seed, replacing the pair changed the receiving stock in 52 cases and a detector bit in 44. Reversing the signs preserved the detector bits in all 52. The encompassing contour gave zero throughout 404 tested deformations. This detector distinguishes pair formation. A different measurement is needed to read its orientation at arrival.</p>
+      <div class="evidence"><a href="../tests/matter.json">Matched source, partner and receiver results</a></div>
+      <p>A stronger test used every component of the Level 10 sphere. Of 115,523 booked original weak halves reaching a third observer, 2,909 arrived where <strong>all three incident face sums were zero</strong>. In 2,787 of these cases a forming face had a nonzero sum. Source 6722 and partner 12673 had sums +1 and 0. Receiver 6723 recorded raw/corrected bits 0/1 at port 1 with three zero sums. The proposed settled face winding therefore fails as a universal co-moving marker. Other invariants and transient fields require their own comparisons.</p>
+      <div class="evidence"><a href="../tests/matter/level10-transported-curls.json">Whole-sphere census and ordered contours</a><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level10/observers/6723?round=2">Read observer 6723’s material record</a></div>
+
+      <h2>What would identify an electron?</h2>
+      <p>An electron can deposit charge or transfer momentum in a detector. It can also scatter a probe elsewhere. If the outgoing signal or an agreed detector report reaches an observer, that observer can infer the electron whenever the measurement distinguishes it from alternatives. On Level 2, a pulse change at observer 52 changed its corrected bit and the copy at its booked neighbour 55. Observer 13 received their original loads and had identical complete histories across those two preparations.</p>
+      <p>On Level 10, observer 19 received a material comparison from source 17, whose partner was 28. All 574 idle, aligned-axis comparisons in observer 0’s enrolled component gave opposite signs at the actual partners. This measures the internal weak correlation. The declared colourless doublet allows electric charges 0 and −1 on a calibrated weak axis. A lepton doublet and a conjugate scalar doublet share these internal charges.</p>
+      <p>The next species test would relate the carried stock to an invariant that survives transport, measure its negative unit electric charge against calibrated references, and resolve physical spin ½ by spatial rotation or exchange interferometry. A measured mass and persistence or decay signature could then distinguish an electron from other charged leptons.</p>
+      <div class="evidence"><a href="../measurement/particles/level10-observer0.json">Level 10 particle measurements</a><a href="../tests/photon.json">Booked pulse control</a></div>
+
+      <h2>Mass ratios from observer records</h2>
+      <p>In a relativistic effective description the rest mass equals the excitation’s total energy above the same reference at rest divided by c². At several momenta test <span class="unit">E² − c²|p|² = m²c⁴</span>, reserve one momentum for a prediction, and use a common energy and clock calibration for all three branches. The OPH kinematic mass-shell identity takes a mass parameter as input. The booked weak-axis probabilities cannot fix that parameter. Adding a common energy offset in the measured stock sector multiplies its evolution by a phase that cancels from every one of those probabilities.</p>
+      <p>The experimental charged-lepton mass pattern is approximately <span class="unit">1 ∶ 206.7683 ∶ 3477.37</span>. Two independent ratios could test three independently observed, charged spin-½ masses even before calibrating kilograms. The released v3 measurements supply no three such rest energies. A muon or tau could appear as an unstable internal excitation, with its decay products carrying the identifying evidence.</p>
+      <div class="evidence"><a href="https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf">Particle Data Group masses, spins and lifetimes</a></div>
+    </section>
+
+    <section id="radiation"><h2>How would a photon stand out?</h2>
+      <p>A photon is a massless spin-one quantum of the electromagnetic field. It can carry information between detectors and need not carry a localized protected winding. Other fields can share the same vacuum light cone. The combination of electromagnetic coupling, transverse polarization and clocked null propagation distinguishes an electromagnetic wave. Resolving a single photon additionally requires a quantum-sensitive observation, such as a heralded emission with calibrated absorption.</p>
+      <p>The Level 10 held-stock measurements distinguished the calibrated electric generator, with weak-component contrast 0.1967 and simultaneous 95% interval [0.1476, 0.2459]. The hypercharge contrast was 0.0014 [−0.0232, 0.0259]. On Level 2, observers 5 and 14 received changed sharp-load reports from sources 99 and 74 at the expected enrolled distances. For the booked source pulses, 7,488 remote pulse/analyzer comparisons at each receiver gave identical local material records. The one-seam 52→55 positive control did change the receiver’s bit.</p>
+      <p>The decisive flight experiment would release the same signal toward field-sensitive receivers at independently measured ranges and record local clock times, with a parked source as control. A singlet and upper weak-doublet probe can select the electric direction by their signed nonzero and null responses. The lower component then gives a held-out prediction. Test two transverse polarizations and compare arrivals with an independently established null cone in overlapping observer frames.</p>
+      <div class="evidence"><a href="../tests/photon.json">Remote field and causal report controls</a><a href="../measurement/particles/level10-observer0.json">Electric and hypercharge projections</a></div>
+    </section>
+
+    <section id="scalar"><h2>Does the pair contain a Higgs-like mode?</h2>
+      <p>Level 2 observer 17 measured a pair formed with 28 and booked through 19. Holding clock exposure fixed, two previously untested rotations returned singlet fractions 0.92145 and 0.80016. The angular model predicted 0.92731 and 0.81551, within the simultaneous 95% halfwidth of 0.04093. These observations resolve relative angular response. An independent radial oscillation at fixed orientation or a released neutral scalar pole would advance a Higgs identification. A mass-generation claim also needs a measured vacuum scale and coupling to the same propagating fields.</p>
+      <div class="evidence"><a href="../tests/scalar.json">Four matched preparations at observer 17</a></div>
+    </section>
+
+    <section id="clock"><h2>What time and speed are measurable?</h2>
+      <p>A journal version orders the observations learned in one productive update. The booked material clock independently measures phase. Across the Level 10 material appointments its measured angular frequencies were 1.381997 outbound and 1.381940 on return per native exposure unit. Both simultaneous 99% intervals included the gap (5 − √5)/2. Observer 0 made 6,143 productive journal updates. The archive contains no accompanying phase sample for those individual updates. A separate Level 1 clock instrument deliberately applied one π/6 pulse per commit, advancing the hand by about 0.115164 of a revolution. That coupling was tested on its stated preparation.</p>
+      <p>Even assuming one pulse per repair and one equal-length null hop per pulse, assigning 1 ns and 0.299792458 m to each hop gives exactly the same native observations and speed as assigning 2 ns and 0.599584916 m. Fixing c sets the length/time ratio. An independent dimensional frequency or length reference would fix the absolute scale. Local phase readings at consecutive commits would then establish a repair cadence in seconds.</p>
+      <p>Before choosing a second, one receiver could time near and far round trips of the candidate and an independent null reference over the same stationary paths. After correcting turnaround delays, the ratio of the two near-to-far elapsed-time differences gives the candidate’s speed in units of c. Multiplying this measured ratio by 299,792,458 m/s would give its speed in SI. V3 already records first arrivals of original load reports. A clocked free electromagnetic flight has yet to supply this ratio.</p>
+      <div class="evidence"><a href="../measurement/clocks/results.json">Material-clock spectroscopy and controls</a><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level10/journal/6143">Final productive version at Level 10 observer 0</a><a href="https://www.bipm.org/en/measurement-units/si-defining-constants">SI defining constants</a></div>
+    </section>
+
+    <section id="coverage"><h2>How many material encounters entered these records?</h2>
+      <p>The delivery census verified every available original source-to-neighbour comparison across the Level 10 sphere and the buffered Level 202 calculation. Each reporting observer received at most one incoming terminal material copy. Zero reporting observers both made a terminal appointment of their own and received an incoming copy. A deep journal adds successive reports of initial readings. Its version count by itself cannot supply a freely evolving material track.</p>
+      <table class="ledger"><caption>Measured coverage on the two reporting regions</caption>
+        <thead><tr><th scope="col">Reporting region</th><th scope="col">Observers</th><th scope="col">Received material copies</th><th scope="col">Formed-pair copies</th></tr></thead>
+        <tbody><tr><th scope="row">Level 10 complete sphere</th><td>20,971,520</td><td>3,785,140</td><td>256,892</td></tr>
+        <tr><th scope="row">Level 202 reporting slice</th><td>13,504,501</td><td>2,438,101</td><td>164,944</td></tr></tbody>
+      </table>
+      <div class="evidence"><a href="../tests/release/results.json">Delivery census with source hashes</a><a href="../catalogue.json">Public simulation downloads</a></div>
+    </section>
+  </article></main>
+</body>
+</html>

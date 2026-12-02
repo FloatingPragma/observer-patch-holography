@@ -15,7 +15,6 @@ import copy
 from decimal import Decimal, getcontext
 from fractions import Fraction
 import json
-import math
 from pathlib import Path
 import re
 from typing import Any, Mapping
@@ -450,36 +449,6 @@ def _check_dark_negative(
     return failures
 
 
-def _check_planck(payload: Mapping[str, Any], row: Mapping[str, Any]) -> list[str]:
-    failures: list[str] = []
-    input_pointer = str(row.get("planck_input_pointer", ""))
-    output_pointer = str(row.get("planck_output_pointer", ""))
-    if input_pointer == output_pointer:
-        failures.append("planck_input_output_pointers_overlap")
-        return failures
-    inputs = _json_pointer(payload, input_pointer)
-    outputs = _json_pointer(payload, output_pointer)
-    n_crc = float(inputs["N_CRC"])
-    c = 299_792_458.0
-    hbar = 1.054_571_817e-34
-    grav = 6.674_30e-11
-    mpc = 3.085_677_581_491_367e22
-    for name, combo in inputs["combos"].items():
-        omega_l = float(combo["OmegaL"][0])
-        h0 = float(combo["H0"][0])
-        lam = 3.0 * omega_l * (h0 * 1e3 / mpc) ** 2 / c**2
-        lp2 = hbar * grav / c**3
-        computed_n = 3.0 * math.pi / (lam * lp2)
-        output = outputs[name]
-        if not math.isclose(float(output["N_Lambda"]), computed_n, rel_tol=2e-15):
-            failures.append(f"planck_N_Lambda_recomputation_failed:{name}")
-        if not math.isclose(float(output["gap_ratio"]), n_crc / computed_n, rel_tol=2e-15):
-            failures.append(f"planck_gap_ratio_recomputation_failed:{name}")
-        if not math.isclose(float(output["gap_ln"]), math.log(n_crc / computed_n), rel_tol=2e-15):
-            failures.append(f"planck_gap_log_recomputation_failed:{name}")
-    return failures
-
-
 def _check_a5_coefficient(payload: Mapping[str, Any], _row: Mapping[str, Any]) -> list[str]:
     types = {
         entry.get("lie_type")
@@ -694,8 +663,6 @@ def audit_registry(
                 failures.extend(_check_naturality_nonidentifiability(payload, row))
             elif kind == "dark_negative_control":
                 failures.extend(_check_dark_negative(payload, row, root=root))
-            elif kind == "planck_separation":
-                failures.extend(_check_planck(payload, row))
             elif kind == "a5_coefficient":
                 failures.extend(_check_a5_coefficient(payload, row))
             elif kind == "a5_current":

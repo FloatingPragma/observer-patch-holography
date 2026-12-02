@@ -186,7 +186,7 @@
       "unit": "km s^-1 Mpc^-1",
       "dataset": "Planck 2018 TT,TE,EE+lowE+lensing (base LambdaCDM)",
       "citation": "Planck Collaboration (2020), Planck 2018 results. VI, arXiv:1807.06209, Table 2",
-      "provenance_note": "Table 2 column TT,TE,EE+lowE+lensing; the abstract quotes the rounded H0 = 67.4 +/- 0.5; the same centrals are consumed in code/capacity_readback/planck_posterior/planck_lambda_to_N_propagation.json"
+      "provenance_note": "Table 2 column TT,TE,EE+lowE+lensing; the abstract quotes the rounded H0 = 67.4 +/- 0.5"
     },
     "planck2018_vi_omega_lambda": {
       "quantity": "Omega_Lambda",
@@ -194,7 +194,7 @@
       "uncertainty": 0.0073,
       "dataset": "Planck 2018 TT,TE,EE+lowE+lensing (base LambdaCDM)",
       "citation": "Planck Collaboration (2020), Planck 2018 results. VI, arXiv:1807.06209, Table 2",
-      "provenance_note": "Table 2 column TT,TE,EE+lowE+lensing; the same centrals are consumed in code/capacity_readback/planck_posterior/planck_lambda_to_N_propagation.json"
+      "provenance_note": "Table 2 column TT,TE,EE+lowE+lensing"
     },
     "codata2022_planck_length": {
       "quantity": "Planck length l_P",

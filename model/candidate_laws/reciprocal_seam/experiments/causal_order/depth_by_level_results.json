@@ -1,0 +1,86 @@
+{
+  "release": "20261201-coupled-v2",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "domain": "One sealed primary batch on the full trivalent sphere. One preparation per owner, one joint opportunity per seam. The depth unit is a certified writer-to-consumer link.",
+  "pair_identity": "If E is the number of seams and R the number of endpoint reads of an earlier strict write, there are exactly 2E + 2R strictly comparable pairs.",
+  "terminal_scope": "The independently booked finite terminal comparisons have no recursively consumed terminal output in this release.",
+  "full_sphere_scope": "The bounds apply to the mathematical local rule at each level. The measured Level 202 run covers a buffered slice. Its fully interior height-two witness attains the bound in any completion preserving those receipts.",
+  "spheres": [
+    {
+      "level": 0,
+      "owners": "20",
+      "primary_events": "50",
+      "material_depth_upper_edges": 2,
+      "maximum_closed_primary_interval_upper_events": 3,
+      "primary_comparable_pairs_lower": "60",
+      "primary_comparable_pairs_upper": "140",
+      "primary_comparisons_per_observer": 3,
+      "exchangeable_ballot_succession": {
+        "seam_events_ceiling_at_99_percent": 30,
+        "strict_exceedance_probability_upper": 0,
+        "decreasing_owner_path_threshold": 21
+      }
+    },
+    {
+      "level": 2,
+      "owners": "320",
+      "primary_events": "800",
+      "material_depth_upper_edges": 2,
+      "maximum_closed_primary_interval_upper_events": 3,
+      "primary_comparable_pairs_lower": "960",
+      "primary_comparable_pairs_upper": "2240",
+      "primary_comparisons_per_observer": 3,
+      "exchangeable_ballot_succession": {
+        "seam_events_ceiling_at_99_percent": 78,
+        "strict_exceedance_probability_upper": 0.009992159816108034,
+        "decreasing_owner_path_threshold": 27
+      }
+    },
+    {
+      "level": 8,
+      "owners": "1310720",
+      "primary_events": "3276800",
+      "material_depth_upper_edges": 2,
+      "maximum_closed_primary_interval_upper_events": 3,
+      "primary_comparable_pairs_lower": "3932160",
+      "primary_comparable_pairs_upper": "9175040",
+      "primary_comparisons_per_observer": 3,
+      "exchangeable_ballot_succession": {
+        "seam_events_ceiling_at_99_percent": 99,
+        "strict_exceedance_probability_upper": 0.0031656829375888377,
+        "decreasing_owner_path_threshold": 34
+      }
+    },
+    {
+      "level": 13,
+      "owners": "1342177280",
+      "primary_events": "3355443200",
+      "material_depth_upper_edges": 2,
+      "maximum_closed_primary_interval_upper_events": 3,
+      "primary_comparable_pairs_lower": "4026531840",
+      "primary_comparable_pairs_upper": "9395240960",
+      "primary_comparisons_per_observer": 3,
+      "exchangeable_ballot_succession": {
+        "seam_events_ceiling_at_99_percent": 111,
+        "strict_exceedance_probability_upper": 0.00749499684338132,
+        "decreasing_owner_path_threshold": 38
+      }
+    },
+    {
+      "level": 202,
+      "owners": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+      "primary_events": "2065799902469526871724735337602409499463764634263378810264527485232518097613472955703716282624110265148722537578197994700800",
+      "material_depth_upper_edges": 2,
+      "maximum_closed_primary_interval_upper_events": 3,
+      "primary_comparable_pairs_lower": "2478959882963432246069682405122891399356517561116054572317432982279021717136167546844459539148932318178467045093837593640960",
+      "primary_comparable_pairs_upper": "5784239726914675240829258945286746598498540975937460668740676958651050673317724275970405591347508742416423105218954385162240",
+      "primary_comparisons_per_observer": 3,
+      "exchangeable_ballot_succession": {
+        "seam_events_ceiling_at_99_percent": 441,
+        "strict_exceedance_probability_upper": 0.0020649663109383125,
+        "decreasing_owner_path_threshold": 148
+      }
+    }
+  ],
+  "succession_assumption": "Additional uniform random permutation of all owner ranks. A chain switches endpoints at shared seams. The numerical probability concerns succession of enrolled comparisons only. The registered seeded 64-bit ballot generator does not establish this full-sphere permutation law."
+}

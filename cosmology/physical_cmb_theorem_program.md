@@ -6,7 +6,7 @@ A declared conservative-record population with complete local neighbour reads an
 
 On the same family the spatially flat expanding background has an exact finite form. The layered read law in comoving coordinates is conformally invariant, so the flat order is the causal order of every spatially flat expanding history; the scale factor enters only as the record-density weight `a^4` per comoving cell and conformal tick that a constant physical event density assigns; the count clock and proper-time ratio obey an enclosure involving both diamonds' scale-factor extrema and agree in the shrinking-diamond limit for a continuous positive profile; and the redshift is the fourth root of a record-count ratio for congruent comoving diamonds when the profile is constant within each, or in that shrinking-window limit. Fixed finite diamonds can retain a continuum clock bias. These statements are proved in `paper/tex_fragments/SOURCE_NET_FLRW_RECORD_DENSITY.tex` and machine-checked in `Lean/Geometry/SourceNetConformalRecordDensity.lean`. The record-production profile is a supplied datum on this family; the Friedmann equation is, in this language, a law for that profile, and no statement derives it.
 
-On a supplied fixed spatial cone, the charged scalar action supports controlled real-sector continuum trajectories, a neutral interacting Hilbert space with explicit initial states, and a Jacobi clock on regular nonturning solutions. On the golden source population itself, a positive source-metric scalar action has a finite-time continuum limit with an explicit detector bound, a canonical quantization with a unique ground state, and a certified joint spatial and temporal refinement of one compact detector. For a massless scalar the limiting characteristics are the null cone, and the high-frequency limit is the null-geodesic Liouville flow, which supplies the free-flow generator of the transport paper on the flat family for a scalar record field. These constructions use declared geometry, action parameters and energy; cosmological source selection, expanding geometry and physical calibration require the conditions below.
+On the golden source population, a positive source-metric scalar action has a finite-time continuum limit with an explicit detector bound, a canonical quantization with a unique ground state, and a certified joint spatial and temporal refinement of one compact detector. For a massless scalar the limiting characteristics are the null cone, and the high-frequency limit is the null-geodesic Liouville flow, which supplies the free-flow generator of the transport paper on the flat family for a scalar record field. These constructions use declared geometry, action parameters and energy; cosmological source selection, expanding geometry and physical calibration require the conditions below.
 
 ## Supplied constructions
 
@@ -67,12 +67,6 @@ The detailed interfaces live in:
 - `cosmology/oph_boltzmann_transport_derivation.tex`
 - `paper/tex_fragments/SOURCE_NET_FLRW_RECORD_DENSITY.tex`
 - `paper/tex_fragments/CROSSING_READ_AREA_LAW.tex`
-- `paper/tex_fragments/PRIMORDIAL_BRIDGE_THEOREMS.tex`
-- `paper/tex_fragments/PHYSICAL_SCALE_BRIDGE_THEOREMS.tex`
-- `paper/tex_fragments/FINITE_COVARIANT_PARENT_THEOREMS.tex`
-- `paper/tex_fragments/WHITNEY_REAL_CONTINUUM.tex`
-- `paper/tex_fragments/WHITNEY_INTERACTING_QUANTUM.tex`
-- `paper/tex_fragments/WHITNEY_EPHEMERIS_CLOCK.tex`
 - `paper/tex_fragments/SOURCE_NET_CAUSAL_LIMIT.tex`
 - `paper/tex_fragments/SOURCE_COUNT_CLOCK.tex`
 - `paper/tex_fragments/SOURCE_METRIC_SCALAR_CONTINUUM.tex`

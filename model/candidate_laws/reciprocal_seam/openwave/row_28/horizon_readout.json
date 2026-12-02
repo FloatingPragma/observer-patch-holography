@@ -1,0 +1,144 @@
+{
+  "law": "Reciprocal Seam v3",
+  "measurement": "A named observer's distinct sharp-load origins received through each local version.",
+  "level202": {
+    "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "base_seed": 2026120202,
+    "original_journal_sha256": "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350",
+    "extended_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "original_window_last_version": 2582,
+    "extended_window_last_version": 3000,
+    "unchanged_initial_receipts": 9710871,
+    "subsequent_new_origins": 3402845,
+    "origins_at_first_new_version": 7506,
+    "receiver_closure_certified": false,
+    "duration_pairs": [
+      {
+        "version": 16,
+        "first_distinct_origins": 344,
+        "double_version_distinct_origins": 1405,
+        "excess_over_four_times_first": 29
+      },
+      {
+        "version": 32,
+        "first_distinct_origins": 1405,
+        "double_version_distinct_origins": 5767,
+        "excess_over_four_times_first": 147
+      },
+      {
+        "version": 64,
+        "first_distinct_origins": 5767,
+        "double_version_distinct_origins": 23502,
+        "excess_over_four_times_first": 434
+      },
+      {
+        "version": 128,
+        "first_distinct_origins": 23502,
+        "double_version_distinct_origins": 94610,
+        "excess_over_four_times_first": 602
+      },
+      {
+        "version": 256,
+        "first_distinct_origins": 94610,
+        "double_version_distinct_origins": 379959,
+        "excess_over_four_times_first": 1519
+      },
+      {
+        "version": 512,
+        "first_distinct_origins": 379959,
+        "double_version_distinct_origins": 1523685,
+        "excess_over_four_times_first": 3849
+      },
+      {
+        "version": 1024,
+        "first_distinct_origins": 1523685,
+        "double_version_distinct_origins": 6107011,
+        "excess_over_four_times_first": 12271
+      }
+    ],
+    "alternative_radial_null_readbacks": [
+      {
+        "hypothetical_horizon_radius": 60000,
+        "origins_with_reproduced_arrival_version": 13113716,
+        "assigned_areal_radius_at_last_arrival": 2997.5025
+      },
+      {
+        "hypothetical_horizon_radius": 120000,
+        "origins_with_reproduced_arrival_version": 13113716,
+        "assigned_areal_radius_at_last_arrival": 2999.37516
+      }
+    ]
+  },
+  "level13": {
+    "receiver": "0",
+    "journal_sha256": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
+    "seal_version": 49152,
+    "reached_origins_in_sealed_record": 1338637098,
+    "updates_with_paired_clock_sample": 0,
+    "duration_pairs": [
+      {
+        "version": 16,
+        "first_distinct_origins": 302,
+        "double_version_distinct_origins": 1198,
+        "excess_over_four_times_first": -10
+      },
+      {
+        "version": 32,
+        "first_distinct_origins": 1198,
+        "double_version_distinct_origins": 4816,
+        "excess_over_four_times_first": 24
+      },
+      {
+        "version": 64,
+        "first_distinct_origins": 4816,
+        "double_version_distinct_origins": 19525,
+        "excess_over_four_times_first": 261
+      },
+      {
+        "version": 128,
+        "first_distinct_origins": 19525,
+        "double_version_distinct_origins": 78877,
+        "excess_over_four_times_first": 777
+      },
+      {
+        "version": 256,
+        "first_distinct_origins": 78877,
+        "double_version_distinct_origins": 316784,
+        "excess_over_four_times_first": 1276
+      },
+      {
+        "version": 512,
+        "first_distinct_origins": 316784,
+        "double_version_distinct_origins": 1270389,
+        "excess_over_four_times_first": 3253
+      },
+      {
+        "version": 1024,
+        "first_distinct_origins": 1270389,
+        "double_version_distinct_origins": 5090142,
+        "excess_over_four_times_first": 8586
+      }
+    ],
+    "alternative_radial_null_readbacks": [
+      {
+        "hypothetical_horizon_radius": 60000,
+        "origins_with_reproduced_arrival_version": 1338637098,
+        "assigned_areal_radius_at_last_arrival": 40477.50803
+      },
+      {
+        "hypothetical_horizon_radius": 120000,
+        "origins_with_reproduced_arrival_version": 1338637098,
+        "assigned_areal_radius_at_last_arrival": 46575.10967
+      }
+    ]
+  },
+  "tested_dictionary": "Equal proper duration per journal version and proper central diamond waist area proportional to distinct received origins with a common positive factor.",
+  "static_patch_necessary_relation": "A(2T) = 4 A(T)/(1 + A(T)/A_H)^2 < 4 A(T) for A(T), A_H > 0.",
+  "calibrated_static_patch_positive_control": {
+    "reference_horizon_area": "400",
+    "first_area": "25",
+    "second_area": "25600/289",
+    "inferred_horizon_area": "400",
+    "held_four_duration_area_predicted_and_read": "29593600/124609"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "source_release": "20261201-coupled-v2, independent primary-cut replay",
+  "booked_extension": "One vacancy grant. Continue on the receiving home's actual vacancy and shared prior receipt. Exchange with the first unvisited held single on a mutually enrolled quiet native seam, in local slot order. Record entry slot. When exhausted, return via entry seam. Stop at exhausted source. Restage blank exchange contacts, retain signed sharp pre/post receipts and private stock references. No per-hop external requests.",
+  "domain": "This serial continuation and its finite per-home visit/entry memory are additional services. Edges leaving the named ball are declined. Strict capture is a separate matched variant on the same primary cut. No terminal cohort of the archived run has been spliced into either treatment.",
+  "level": 202,
+  "center_index": 8490873,
+  "radius": 384,
+  "patch_owners": 221761,
+  "all_vacancy_sources": 22123,
+  "input_sha256": {
+    "rows.u8": "83965676b8958bf9deec4bf25e10e0f74b59e8c2f5d9e1e3e5420aeda701d5c7",
+    "geometry.json": "5f313d298a9a05f35f3643f383bfd32752de3af42b6ab8f38953bee02e6bdac7",
+    "neighbors.u32": "4f254b7975dac5f74d17328909de099195977008e33aabb408762b985921870c",
+    "reverse.u8": "508600d0eba1e30412afbf44e813d7f894b11c6e0f7adb4e440067b320d2feb8",
+    "core-mask.u8": "c08e3cdb7e9b3c366043bcfe19b991789c3e1c10e2b1151b9aac1d997b12bb05",
+    "keys.u64": "807875cfdfc503b7834d8258b582cc625dd27508cc83ab737cf6022a98977df8",
+    "summary.json": "548ef1849032cd0b545aab39f9eb696e2cf6ec4e2411a6e4e2ab33cab1147b3d"
+  },
+  "calibration": {
+    "vacant_vs_known_double_click": 1,
+    "five_held_single_columns_click": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "double_vs_known_double_click": 0,
+    "moving_vacancy_signed_contrast_before_after": [
+      -1,
+      1
+    ]
+  },
+  "quantiles_definition": "nearest empirical ranks, all patch vacancies, including isolated sources, of distinct held singles reachable before return",
+  "reachable_single_quantiles": {
+    "0": 0,
+    "0.25": 20,
+    "0.5": 80,
+    "0.75": 235,
+    "0.9": 466,
+    "0.99": 1054,
+    "1": 1536
+  },
+  "isolated_vacancies": 608,
+  "source_selection": "Nearest vacancy by radius then owner index; separately maximum reachable distinct held singles among all patch vacancies, ties by radius then owner index.",
+  "history_columns": [
+    "event",
+    "sender",
+    "slot",
+    "receiver",
+    "back_slot",
+    "direction",
+    "sender_prior_writer_0_means_cut_input",
+    "receiver_prior_writer_0_means_cut_input",
+    "moved_vacant_stock_origin",
+    "moved_single_stock_origin"
+  ],
+  "record_decode": "Each emitted row has jointly verified source/peer loads (0,1) before SWAP and (1,0) after, with the endpoints reading opposite ordered coordinate conventions. Event index describes the ancestry of this one serialized vacancy. Stock identity tags verify the exact permutation separately from the sharp material detector.",
+  "center_nearest": {
+    "source_index": 8490864,
+    "source_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623749",
+    "distinct_owners": 192,
+    "outbound_transfers": 191,
+    "return_transfers": 191,
+    "successive_material_transfers": 382,
+    "prior_transfer_consumption_links": 381,
+    "largest_outbound_tree_depth": 40,
+    "maximum_local_transfer_receipts": 6,
+    "local_transfer_receipt_histogram": {
+      "2": 50,
+      "4": 94,
+      "6": 48
+    },
+    "original_home_stock_identities_and_loads_restored": true,
+    "closure": "tour closed at source",
+    "farthest_receiver_by_shortest_native_gateway_distance": 28,
+    "farthest_receiver_index": 8490428,
+    "farthest_receiver_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623313",
+    "farthest_receiver_first_live_transfer": 214,
+    "farthest_receiver_live_load_before_after": [
+      1,
+      0
+    ],
+    "intervention": {
+      "common_prefix_transfers": 1,
+      "added_operation": "One full stock swap back at the first seam before honoring the identical pending continuation",
+      "following_admissions": 0,
+      "observed_guard": "held launch permission, current home read occupied",
+      "distant_receiver_load_after_settlement": 1,
+      "distant_known_double_vacancy_click_live_at_receipt": 1,
+      "distant_known_double_vacancy_click_intervened": 0
+    },
+    "strict_capture_enabled_at_first_eligible_gate": {
+      "outcome": "strict double-vacancy capture",
+      "capture": {
+        "exchange_prefix": 4,
+        "strict_event": 5,
+        "vacancy_owner": 8490883,
+        "slot": 0,
+        "double_owner": 8490127,
+        "reciprocal_slot": 2,
+        "loads_after": [
+          1,
+          1
+        ],
+        "signed_collar_as_seen_from_vacancy": -2,
+        "formed_weak_pair": "antisymmetric"
+      }
+    }
+  },
+  "maximum_reach": {
+    "source_index": 9143316,
+    "source_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357549276201",
+    "distinct_owners": 1537,
+    "outbound_transfers": 1536,
+    "return_transfers": 1536,
+    "successive_material_transfers": 3072,
+    "prior_transfer_consumption_links": 3071,
+    "largest_outbound_tree_depth": 200,
+    "maximum_local_transfer_receipts": 6,
+    "local_transfer_receipt_histogram": {
+      "2": 343,
+      "4": 853,
+      "6": 341
+    },
+    "original_home_stock_identities_and_loads_restored": true,
+    "closure": "tour closed at source",
+    "farthest_receiver_by_shortest_native_gateway_distance": 75,
+    "farthest_receiver_index": 9337778,
+    "farthest_receiver_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357549470663",
+    "farthest_receiver_first_live_transfer": 1339,
+    "farthest_receiver_live_load_before_after": [
+      1,
+      0
+    ],
+    "intervention": {
+      "common_prefix_transfers": 1,
+      "added_operation": "One full stock swap back at the first seam before honoring the identical pending continuation",
+      "following_admissions": 0,
+      "observed_guard": "held launch permission, current home read occupied",
+      "distant_receiver_load_after_settlement": 1,
+      "distant_known_double_vacancy_click_live_at_receipt": 1,
+      "distant_known_double_vacancy_click_intervened": 0
+    },
+    "strict_capture_enabled_at_first_eligible_gate": {
+      "outcome": "strict double-vacancy capture",
+      "capture": {
+        "exchange_prefix": 12,
+        "strict_event": 13,
+        "vacancy_owner": 9143312,
+        "slot": 1,
+        "double_owner": 9143314,
+        "reciprocal_slot": 0,
+        "loads_after": [
+          1,
+          1
+        ],
+        "signed_collar_as_seen_from_vacancy": -2,
+        "formed_weak_pair": "antisymmetric"
+      }
+    }
+  },
+  "export_verification": "Full reread of both saved event streams. Endpoints, enrollment, primary quiet status, prior writer stamps, pre/post sharp loads, incoming stock identity, DFS returns and permutation closure verified independently.",
+  "finite_bound": "For this one-grant instrument, n newly visited occupied homes give exactly n first visits and n parent returns. Height in transfer events is 2n and each observer signs at most twice its native degree. The closed radius-384 experiment does not determine the component size or temporal depth under any other booking or scale.",
+  "detector_reporting": "Pre/post sharp signed contrast is the measured event readout evaluated on the transferred archived material sectors. Known-double click probabilities are exact calibrated consequences on matched cohorts. No destructive double capture is inserted into the uninterrupted tours.",
+  "history_file": "level202_continuation_histories.json.gz",
+  "history_sha256": "483d17e773c6d05cbff028635036da4751fec89ef56c84243525462e2f1025ad"
+}

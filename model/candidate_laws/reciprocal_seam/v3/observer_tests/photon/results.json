@@ -1,0 +1,229 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 2,
+  "seed": 2026120113,
+  "material_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "response_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "journal_sha256": "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b",
+  "primary_receiver": 5,
+  "replication_receiver": 14,
+  "selection": "First two held-stock owners with acquired detectors by native ID. Sources are the lowest eligible uncopied held-stock owners at the two nearest distinct enrolled distances from receiver 1 (native 5), at least two hops from each receiver. Selection uses geometry and booking fields.",
+  "receivers": {
+    "5": {
+      "baseline_terminal": {
+        "status": "acquired",
+        "route_slot": 1,
+        "dependency_certificate": true,
+        "signed_chart_index": 30,
+        "source_mouth": 3,
+        "receiver_mouth": 0,
+        "launched_address": 3,
+        "received_address": 0,
+        "trial_index": 133,
+        "clock_exposure_pi_over_six": [
+          98,
+          182
+        ],
+        "clock_port_zero_clicks": {
+          "raw_return_cosine": 0,
+          "raw_return_sine": 1,
+          "corrected_return_cosine": 0,
+          "corrected_return_sine": 1
+        },
+        "signed_collar_control": {
+          "initial_phase": "-i",
+          "copy_orientation": false,
+          "positive_reunion": false
+        },
+        "held_code_analyzer": 1,
+        "joint_plus": [
+          1,
+          1
+        ],
+        "receiver_comparison_copies": []
+      },
+      "origins": 317,
+      "last_productive_version": 23,
+      "seal": 24,
+      "local_trial_analyzer_positive_control_changes": 0
+    },
+    "14": {
+      "baseline_terminal": {
+        "status": "acquired",
+        "route_slot": 1,
+        "dependency_certificate": true,
+        "signed_chart_index": 30,
+        "source_mouth": 8,
+        "receiver_mouth": 10,
+        "launched_address": 8,
+        "received_address": 10,
+        "trial_index": 82,
+        "clock_exposure_pi_over_six": [
+          98,
+          182
+        ],
+        "clock_port_zero_clicks": {
+          "raw_return_cosine": 0,
+          "raw_return_sine": 1,
+          "corrected_return_cosine": 0,
+          "corrected_return_sine": 0
+        },
+        "signed_collar_control": {
+          "initial_phase": "-i",
+          "copy_orientation": true,
+          "positive_reunion": true
+        },
+        "held_code_analyzer": 0,
+        "joint_plus": [
+          0,
+          1
+        ],
+        "receiver_comparison_copies": []
+      },
+      "origins": 317,
+      "last_productive_version": 23,
+      "seal": 24,
+      "local_trial_analyzer_positive_control_changes": 103
+    }
+  },
+  "remote_source_tests": [
+    {
+      "source": 99,
+      "booked_destination": 96,
+      "source_analyzer": 0,
+      "source_trials_with_changed_held_outcome": [],
+      "source_trials_with_changed_booked_peer_copy": [],
+      "receivers": {
+        "5": {
+          "distance": 4,
+          "initial_load_report_version": 4,
+          "initial_load_report_value": 1,
+          "remote_trial_analyzer_pairs": 3744,
+          "changed_entire_material_rows": 0
+        },
+        "14": {
+          "distance": 5,
+          "initial_load_report_version": 5,
+          "initial_load_report_value": 1,
+          "remote_trial_analyzer_pairs": 3744,
+          "changed_entire_material_rows": 0
+        }
+      },
+      "source_phase_reunion": [
+        true,
+        false
+      ],
+      "changed_material_owners_on_phase_reversal": [
+        99
+      ]
+    },
+    {
+      "source": 74,
+      "booked_destination": 75,
+      "source_analyzer": 17,
+      "source_trials_with_changed_held_outcome": [],
+      "source_trials_with_changed_booked_peer_copy": [],
+      "receivers": {
+        "5": {
+          "distance": 5,
+          "initial_load_report_version": 5,
+          "initial_load_report_value": 1,
+          "remote_trial_analyzer_pairs": 3744,
+          "changed_entire_material_rows": 0
+        },
+        "14": {
+          "distance": 8,
+          "initial_load_report_version": 8,
+          "initial_load_report_value": 1,
+          "remote_trial_analyzer_pairs": 3744,
+          "changed_entire_material_rows": 0
+        }
+      },
+      "source_phase_reunion": [
+        true,
+        false
+      ],
+      "changed_material_owners_on_phase_reversal": [
+        74
+      ]
+    }
+  ],
+  "booked_pulse_emitter_control": {
+    "source": 52,
+    "booked_destination": 55,
+    "source_trials": [
+      0,
+      26
+    ],
+    "source_analyzer": 23,
+    "remote_receiver_material_changes": {
+      "5": 0,
+      "14": 0
+    },
+    "source_report_version": {
+      "5": 14,
+      "14": 14
+    },
+    "recorded_corrected_bits_at_source_and_booked_peer": [
+      1,
+      0
+    ]
+  },
+  "swapped_initial_sharp_load_control": {
+    "5": {
+      "99": [
+        {
+          "version": 4,
+          "sharp_load": 0,
+          "incoming_slot": 0
+        },
+        {
+          "version": 4,
+          "sharp_load": 2,
+          "incoming_slot": 0
+        }
+      ],
+      "74": [
+        {
+          "version": 5,
+          "sharp_load": 2,
+          "incoming_slot": 1
+        },
+        {
+          "version": 5,
+          "sharp_load": 0,
+          "incoming_slot": 1
+        }
+      ]
+    },
+    "14": {
+      "99": [
+        {
+          "version": 5,
+          "sharp_load": 0,
+          "incoming_slot": 1
+        },
+        {
+          "version": 5,
+          "sharp_load": 2,
+          "incoming_slot": 1
+        }
+      ],
+      "74": [
+        {
+          "version": 8,
+          "sharp_load": 2,
+          "incoming_slot": 1
+        },
+        {
+          "version": 8,
+          "sharp_load": 0,
+          "incoming_slot": 1
+        }
+      ]
+    }
+  },
+  "timing_interface": "The material clock reads its booked round trip. The versions of sharp reports have no paired material-clock sampling or range measurement.",
+  "trial_menu": "156 non-idle local port-generator or ordered-pair words versus idle for each of 24 receiver code analyzers, plus independent uncopied collar reversal. Fixed native detector draws within comparisons.",
+  "scope": "Two prepared sources and two held-code receivers on the registered native sphere. Source settings are booked interventions. Detector menus measure code responses and do not include transverse radiation polarizations."
+}

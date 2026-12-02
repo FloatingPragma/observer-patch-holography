@@ -1,0 +1,427 @@
+{
+  "release": "20261201-coupled-v2",
+  "ballot_seed": 2026120113,
+  "untreated_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "source": [
+    8,
+    20
+  ],
+  "target": [
+    13,
+    10
+  ],
+  "gateway_distance": 3,
+  "native_slots": [
+    0,
+    2
+  ],
+  "native_ports": [
+    0,
+    3
+  ],
+  "known_input_loads": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "known_double_reference_ready_by_input_basis": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "known_single_reference_ready_by_input_basis": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_weak_outcome_order": [
+    "--",
+    "-+",
+    "+-",
+    "++",
+    "no joint read"
+  ],
+  "draw_seed": 130010,
+  "copies_per_read_setting": 16384,
+  "arms": {
+    "source_2_0": {
+      "before_primary_on_fresh_copy": {
+        "home_at_13_and_10": [
+          0,
+          2
+        ],
+        "known_double_against_13_ready_probability": 1.0,
+        "known_double_against_13_ready_count": 16384
+      },
+      "old_status_at_13_and_10": [
+        1,
+        1
+      ],
+      "original_terminal_status": [
+        3,
+        7
+      ],
+      "custodied_partner_of_10": 13,
+      "new_pointer_probabilities": {
+        "two_original_residents_ready": 0.0,
+        "known_double_against_original_13_ready": 0.0,
+        "known_single_against_original_13_ready": 0.0,
+        "known_double_against_original_10_ready": 0.0,
+        "aligned_weak_outcomes": [
+          0.0,
+          0.5,
+          0.5,
+          0.0,
+          0
+        ],
+        "perpendicular_weak_outcomes": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0
+        ]
+      },
+      "locally_clocked_copies": [
+        {
+          "hand_only_round_trips": 0,
+          "hand_parked": false,
+          "exposure_in_pi_over_six": 0,
+          "hand_probabilities": [
+            0.3110042339640731,
+            0.16666666666666666
+          ],
+          "hand_plus_counts": [
+            5149,
+            2787
+          ],
+          "measured_hand_phase_radians_principal": 0.023290067837259443,
+          "simultaneous_95_circular_phase_radius": 0.13491490206252219,
+          "material_counts": {
+            "two_original_residents_ready": 0,
+            "known_double_against_original_13_ready": 0,
+            "known_single_against_original_13_ready": 0,
+            "known_double_against_original_10_ready": 0,
+            "aligned_weak_outcomes": [
+              0,
+              8244,
+              8140,
+              0,
+              0
+            ],
+            "perpendicular_weak_outcomes": [
+              4049,
+              4037,
+              4172,
+              4126,
+              0
+            ]
+          }
+        },
+        {
+          "hand_only_round_trips": 1,
+          "hand_parked": false,
+          "exposure_in_pi_over_six": 12,
+          "hand_probabilities": [
+            0.06023663660402424,
+            0.2641652924733844
+          ],
+          "hand_plus_counts": [
+            989,
+            4368
+          ],
+          "measured_hand_phase_radians_principal": 2.3870616685183195,
+          "simultaneous_95_circular_phase_radius": 0.13653551796116953,
+          "material_counts": {
+            "two_original_residents_ready": 0,
+            "known_double_against_original_13_ready": 0,
+            "known_single_against_original_13_ready": 0,
+            "known_double_against_original_10_ready": 0,
+            "aligned_weak_outcomes": [
+              0,
+              8282,
+              8102,
+              0,
+              0
+            ],
+            "perpendicular_weak_outcomes": [
+              4131,
+              4034,
+              4087,
+              4132,
+              0
+            ]
+          }
+        },
+        {
+          "hand_only_round_trips": 2,
+          "hand_parked": false,
+          "exposure_in_pi_over_six": 24,
+          "hand_probabilities": [
+            0.17928548309152492,
+            0.02288176201611211
+          ],
+          "hand_plus_counts": [
+            3002,
+            374
+          ],
+          "measured_hand_phase_radians_principal": -1.4561666853269768,
+          "simultaneous_95_circular_phase_radius": 0.13759067175372805,
+          "material_counts": {
+            "two_original_residents_ready": 0,
+            "known_double_against_original_13_ready": 0,
+            "known_single_against_original_13_ready": 0,
+            "known_double_against_original_10_ready": 0,
+            "aligned_weak_outcomes": [
+              0,
+              8180,
+              8204,
+              0,
+              0
+            ],
+            "perpendicular_weak_outcomes": [
+              4088,
+              4080,
+              4113,
+              4103,
+              0
+            ]
+          }
+        },
+        {
+          "hand_only_round_trips": 2,
+          "hand_parked": true,
+          "exposure_in_pi_over_six": 0,
+          "hand_probabilities": [
+            0.3110042339640731,
+            0.16666666666666666
+          ],
+          "hand_plus_counts": [
+            5041,
+            2764
+          ],
+          "measured_hand_phase_radians_principal": 0.014426931470976956,
+          "simultaneous_95_circular_phase_radius": 0.1412868003727679,
+          "material_counts": {
+            "two_original_residents_ready": 0,
+            "known_double_against_original_13_ready": 0,
+            "known_single_against_original_13_ready": 0,
+            "known_double_against_original_10_ready": 0,
+            "aligned_weak_outcomes": [
+              0,
+              8130,
+              8254,
+              0,
+              0
+            ],
+            "perpendicular_weak_outcomes": [
+              4077,
+              4087,
+              4220,
+              4000,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "source_0_2": {
+      "before_primary_on_fresh_copy": {
+        "home_at_13_and_10": [
+          0,
+          2
+        ],
+        "known_double_against_13_ready_probability": 1.0,
+        "known_double_against_13_ready_count": 16384
+      },
+      "old_status_at_13_and_10": [
+        0,
+        0
+      ],
+      "original_terminal_status": [
+        2,
+        7
+      ],
+      "custodied_partner_of_10": 11,
+      "new_pointer_probabilities": {
+        "two_original_residents_ready": 0.0,
+        "known_double_against_original_13_ready": 1.0,
+        "known_single_against_original_13_ready": 0.0,
+        "known_double_against_original_10_ready": 0.0,
+        "aligned_weak_outcomes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "perpendicular_weak_outcomes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "locally_clocked_copies": [
+        {
+          "hand_only_round_trips": 0,
+          "hand_parked": false,
+          "exposure_in_pi_over_six": 0,
+          "hand_probabilities": [
+            0.3110042339640731,
+            0.16666666666666666
+          ],
+          "hand_plus_counts": [
+            5108,
+            2785
+          ],
+          "measured_hand_phase_radians_principal": 0.02285076114225357,
+          "simultaneous_95_circular_phase_radius": 0.1372576685869065,
+          "material_counts": {
+            "two_original_residents_ready": 0,
+            "known_double_against_original_13_ready": 16384,
+            "known_single_against_original_13_ready": 0,
+            "known_double_against_original_10_ready": 0,
+            "aligned_weak_outcomes": [
+              0,
+              0,
+              0,
+              0,
+              16384
+            ],
+            "perpendicular_weak_outcomes": [
+              0,
+              0,
+              0,
+              0,
+              16384
+            ]
+          }
+        },
+        {
+          "hand_only_round_trips": 1,
+          "hand_parked": false,
+          "exposure_in_pi_over_six": 12,
+          "hand_probabilities": [
+            0.06023663660402424,
+            0.2641652924733844
+          ],
+          "hand_plus_counts": [
+            948,
+            4333
+          ],
+          "measured_hand_phase_radians_principal": 2.409418424957022,
+          "simultaneous_95_circular_phase_radius": 0.13616306053222982,
+          "material_counts": {
+            "two_original_residents_ready": 0,
+            "known_double_against_original_13_ready": 16384,
+            "known_single_against_original_13_ready": 0,
+            "known_double_against_original_10_ready": 0,
+            "aligned_weak_outcomes": [
+              0,
+              0,
+              0,
+              0,
+              16384
+            ],
+            "perpendicular_weak_outcomes": [
+              0,
+              0,
+              0,
+              0,
+              16384
+            ]
+          }
+        },
+        {
+          "hand_only_round_trips": 2,
+          "hand_parked": false,
+          "exposure_in_pi_over_six": 24,
+          "hand_probabilities": [
+            0.17928548309152492,
+            0.02288176201611211
+          ],
+          "hand_plus_counts": [
+            2905,
+            343
+          ],
+          "measured_hand_phase_radians_principal": -1.497911560604494,
+          "simultaneous_95_circular_phase_radius": 0.1363306373891808,
+          "material_counts": {
+            "two_original_residents_ready": 0,
+            "known_double_against_original_13_ready": 16384,
+            "known_single_against_original_13_ready": 0,
+            "known_double_against_original_10_ready": 0,
+            "aligned_weak_outcomes": [
+              0,
+              0,
+              0,
+              0,
+              16384
+            ],
+            "perpendicular_weak_outcomes": [
+              0,
+              0,
+              0,
+              0,
+              16384
+            ]
+          }
+        },
+        {
+          "hand_only_round_trips": 2,
+          "hand_parked": true,
+          "exposure_in_pi_over_six": 0,
+          "hand_probabilities": [
+            0.3110042339640731,
+            0.16666666666666666
+          ],
+          "hand_plus_counts": [
+            5177,
+            2652
+          ],
+          "measured_hand_phase_radians_principal": -0.03214589229311327,
+          "simultaneous_95_circular_phase_radius": 0.13332849606670505,
+          "material_counts": {
+            "two_original_residents_ready": 0,
+            "known_double_against_original_13_ready": 16384,
+            "known_single_against_original_13_ready": 0,
+            "known_double_against_original_10_ready": 0,
+            "aligned_weak_outcomes": [
+              0,
+              0,
+              0,
+              0,
+              16384
+            ],
+            "perpendicular_weak_outcomes": [
+              0,
+              0,
+              0,
+              0,
+              16384
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "apparatus": "After native settlement and completion of the original bookings, supply a fresh local reservation at the same mutually enrolled physical seam and a blank work collar. Stage a sharp reference at the opposite mouth on a dedicated work stock, leaving the peer home untouched. Query the native contrast-two ready effect against the original resident and release the reference without committing a material write. The location-swapped and original two-resident controls use fresh copies. A separate joint weak read checks the weak block at 13 before any spin read at 10. A vacant result enters as no joint read; otherwise the two endpoints consent to read their original shared pair in its formation frame. Earlier receipts and source labels never select the pointer effect.",
+  "clock": "In fresh matched cohorts for observer 13, independently enroll its spatial hand and an isolated clock-only work resource. One pair of pi swaps is a booked 12 units of pi/6 hand exposure. Sample the two native port-zero quadratures with independent readout streams. Holding applies identity to the resident stocks; a separate control parks the hand. Hand probabilities and counts date the readings relative to the start of this additional apparatus. There is no native hand acquisition at 13 in either original run, and no emission or arrival timestamp.",
+  "scope": "The target was fixed from the earlier exhaustive seam scan. Source contrast and custody are conditional on its registered 320-observer preparation. Detector samples are repeated calibrated preparations rather than independently selected spheres. This later instrument supplies a local material observation on the same settled seam."
+}

@@ -16,7 +16,7 @@ This focused hostile review checks the three claims against the OpenWave submiss
 
 | Row | Can reasonable extra effort prepare a submission? | Smallest useful next step |
 | --- | --- | --- |
-| OW-08 | The scientific pin, publication and simulator are public. The complete source preserves the preloaded orbital levels. | Measure formation work or field-energy loss on this same prepared pair, with a fixed neutral detector and an energy-matched sham. |
+| OW-08 | The joint source, corridor and receiver readings balance every transported rung. Later detectors give identical readings for the two cold stock orders after the first sharp comparison. | Couple a work meter to the incoming pair or its field before or during that comparison. Require a same-release payment and a matched sham, with the work coupling verified on the candidate. [Source classification and finite comparison instrument](../row_08/fixed_receiver/README.md#which-energy-measurements-can-survive-the-collision) |
 | OW-04 | **Possibly, if the missing source exists.** A bounded provenance investigation is justified. A successful outcome is not assured by more simulation. | Obtain the original endpoint derivation or off-tracker notes and check whether they independently fix the addressed mixed-input operation. If they do, complete the row-specific package; otherwise treat the alternative proof route as research. |
 | OW-31 | **No, on the available evidence.** A replay or document revision cannot remove the documented target selection. | Independently fix the material realization and source choices, or prove a domain/refinement result that removes their influence on the claimed hydrogen-like spectrum. |
 

@@ -4,41 +4,28 @@
 
 The model also makes predictions through finite implications. An experiment establishes the precursor from records that observers can compare. If a theorem on that construction takes precisely this precursor and all other hypotheses are satisfied, the resulting observable is proved within the theorem's domain. [Premise closure](../AGENTS.md#closing-a-physical-premise)
 
-The main candidate law of the [executable model](../model/README.md) is
-[Interval Echo](../model/candidate_laws/interval_echo/README.md). It runs the contrast-memory law, a simple
-local rule by which neighbouring observers settle their disagreements. A finite observer patch carries a
-material clock. Its closing filter implements the special-relativistic rate for reciprocal relay journeys and reproduces the calibration within the stated precision. The contrast-memory law alone is the reference
-candidate, A-contrast-memory-spherical-v1, and the
-[scalar channel](../model/candidate_laws/scalar_channel/README.md) is a further candidate on the same carrier.
-In the written-field extension, a boundary-flux reader follows the freely moving signed load, and a distant probe detects a confined source. Four-face orbital preparations change the motion and can stay behind when two loads exchange. A separate first-order generator takes its three-band hierarchy from an installed mass operator. Adding one degree-five port compresses the ratios. [Written-field experiment](../model/candidate_laws/interval_echo/openwave/electron_field/README.md)
+The main candidate law of the [executable model](../model/README.md) is the
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md). Each triangular cell of the spherical
+screen hosts one observer with twelve ports and three gateways. Observers prepare sharp loads 0, 1 and 2. Where an
+enrolled gateway joins a double and a vacancy, a strict repair leaves two single loads that share a weak singlet and
+an oriented collar; every other comparison leaves the loads in place. Booked instruments read a five-level code on a
+single load, the weak pair and a cell clock. Each observer renews a journal from its neighbours' previous versions and
+seals it at the first comparison that adds nothing, so every accepted schedule gives the same journals.
 
-On a separate interacting ring, a sender adds or removes one unit and keeps a spin reference. After selecting two accessible energies together and waiting half their beat period, receivers halfway around the ring record the material sign and recover spin entangled with that reference on the same trial. Doubling the ring changes the lower formation energy from 0.417546 to 0.395474 in reservoir-corrected units. Physical identification requires an electric response, a calibrated rest mass and a charged-lepton family assignment on the same propagating branch. [Translation, formation and recoil](../model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/README.md) · [Independent eight-site receivers](../model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md)
+The hypothesis is that the agreed records of its observers reproduce the observable physics of our Universe. The
+[specification](../model/candidate_laws/reciprocal_seam/SPEC.md), the
+[simulations and records](../model/candidate_laws/reciprocal_seam/v3/RUNS.md) and the
+[executable-model paper](../paper/executable_observer_construction.pdf) state the law and what its observers read.
+The [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html) publishes the observer
+histories, particle and force measurements and the defect census.
 
-The executable observer is a candidate and may change as the research goes on.
-The hypothesis is
-that the agreed records of its observers reproduce the observable physics of
-our Universe. The [specification](../model/candidate_laws/interval_echo/SPEC.md) of Interval Echo, the
-[specification](../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md) and
-[binding theorem](../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md) of its seam interaction and the
-[executable-model paper](../paper/executable_observer_construction.pdf)
-state the laws and what their observers read.
-
-The model produces a bound pair that persists in free evolution and can be
-detected on the observers' agreed records. Under the scalar channel an object on four seams is kept for
-every interval and carries a prepared clock, which an observer reads from
-counts in units of its own reference. The clock and binding results use the specified couplings.
-
-The following outputs meet specific premises of the finite theorems.
-Its cell is the twelve-port carrier whose slow response has
-rank three, and one load of its law moves on that response. Its write is the
-seam rule that four requirements single out. Its readers are complete
-instruments with orthogonal projectors, its reading of the presence of a
-pair is the projective instrument of that event, and its public records are
-never erased. Its observers count their own events and relate their counts
-through shared records. The selected port service closes on twelve generators of the stated Lie type. The plain menu has seventeen visible directions. The
-[executable-model paper](../paper/executable_observer_construction.pdf) lists
-these joins with what follows for the observers of the model, and names the
-outputs that the other theorems consume.
+The following outputs meet specific premises of the finite theorems. Every observer's journal reaches one complete
+public history under every accepted schedule, which discharges the consensus paper's normal-form theorem on the
+journals. The twelve port generators on the five-level code span su(3) ⊕ su(2) ⊕ u(1), and two vertex turns realize
+the sixty proper port rotations. The cell's slow band has rank three and sets the cell clock. Journal labels form a
+commutative record algebra with additive counts. The
+[executable-model paper](../paper/executable_observer_construction.pdf) lists these joins and the premises that
+remain to be measured.
 
 ## Closure and a specified construction
 
@@ -57,49 +44,32 @@ physical comparisons with all calibration inputs visible.
 
 ## The model
 
-The carrier is a federation of complete twelve-port icosahedral cells (the
-theory's Lean library calls the cell the echosahedron) joined by external
-seams that form a matching on ports. Every port holds a load of 0, 1 or 2.
-Every seam keeps a private memory of eleven states, coherent working memory
-of its two port observers and no public record. The memory writes the
-contrast of the two loads, gives it a phase and unwrites it; on the loads this
-echo acts exactly as
+The carrier is the fixed spherical federation of level L: the twenty faces of an icosahedron, each divided into four
+triangles L times, with one echosahedron in each of the 20·4^L triangles. Each cell is one native observer. Its twelve
+ports are its interfaces, and three of them are gateways to the neighbouring cells. The pinned cosmological design is
+level 202.
 
-    H_kappa = (1/2) sum_e (I - SWAP_e) + kappa (6 sum_v n_v^2 - 2 sum_e n_a n_b),
+Each observer starts with a sharp home load of 0, 1 or 2 (probabilities 1/7, 5/7, 1/7) and enrolls each gateway with
+probability 15/16 under sealed ballots. On an enrolled gateway the coarse guard asks whether the absolute contrast is
+two. If so, the strict write turns the double and the vacancy into two single loads that share a weak singlet and
+record an oriented collar; total load is conserved and the sum of squared loads falls by two. Otherwise the quiet
+branch restores the loads. A single load carries a five-level code with three colour and two weak levels. Each port
+acts on it by H_p = P_p − Q_p, with rank-one projectors fixed by the two oriented spectral frames of the cell. The cell
+clock reads two spatial modes at port zero, whose gap is (5 − √5)/2.
 
-an exchange of loads plus an agreement energy with coupling `kappa`. A local
-emitter writes a pair of loads on one seam. A reader on every seam admits a
-record only when the copies of its two port observers are valid and agree.
-
-On every federation of complete cells, for `kappa > 3`, a pair of loads
-written on one seam is read as a pair on some seam with probability at least
-`1 - 40/(2 kappa - 6)^2` at any chosen first reading of a fresh preparation, independent of the number of
-cells. The pair is read on seams other than the first, nothing holds it but
-the law, and the same law without the agreement energy loses it. Run as local
-events with no common clock, the pair holds when every port observer serves
-each of its seams once per round, in any order.
-
-The scalar channel puts one mode that holds one object or none on every seam
-and on every pair of seams at a port, at two opposite levels, so every
-frequency of the law obeys `omega^2 = m^2 + lambda` with `lambda` a level of
-the graph of seams. Its reference state has every negative level filled. On a
-ring of four seams with alternating signs the law holds an object and
-couples it to nothing else: its excitation is kept for every interval, and
-after a pulse its seam record swings at the difference of its two levels
-([cage](../model/experiments/cage/README.md)).
+At version r an observer compares its catalogue with its enrolled neighbours' catalogues at version r − 1, appends
+every reading it lacked with its supplier and the supplier's version, and seals at the first comparison that adds
+nothing. Version r holds exactly the readings that originate within r enrolled gateways. A journal version counts
+gateway distance; elapsed time comes from the cell clock.
 
 ### Supplied
 
-- the coupling `kappa`. The pinned law assigns 8. A separate finite construction recovers 8 by using the same repair records to compare the eight overlaps of a standard seam and to read one exchange-parity unit. The choice of parity reader and of the complete cell as the common standard enters this derivation. [Memory-reference test](../model/experiments/interval_echo_consensus/README.md)
-- the coherent generator on the private seam memory;
-- the reference registers of the degree term on ports with five seams;
-- the emitter with its fuel, coupling and duration, and the reader;
-- the evolution parameter of the runs with a continuous parameter;
-- the routing of the external seams of the federation;
-- for the scalar channel: its two coefficients, the prepared reference, the
-  operators on a profile with their pulses, and the fuel dial;
-- for the cosmological carrier: the observation-selected subdivision level 202,
-  selected by distance and clock records, and the matter fraction of the
+- the preparation probabilities, the enrollment probability, the ballots and the service priority;
+- the coarse guard, the strict write and the quiet branch;
+- the booked terminal instrument, its detector calibration and the contact angle π/6 of the port pulse;
+- the clock exposures of booked services;
+- expandable record storage for the journals;
+- for the cosmological carrier: the pinned level 202, the calibrated cell area and the matter fraction of the
   present-epoch benchmark. [Cosmological carrier](../model/README.md#cosmological-carrier-and-calibrated-postdictions)
 
 ## How the model is tested
@@ -114,25 +84,23 @@ distributions of admissible observer records and what observers in our world
 record. A difference between microscopic state encodings is no failure of
 the model, and a resemblance between them is no success.
 
-The field approximation assumes a radial interval, a hyperbolic evolution and an admissible readout menu. Identifying such a menu in Interval Echo is open. The flagship's proposition on smooth
+The field approximation assumes a radial interval, a hyperbolic evolution and an admissible readout menu. The reciprocal seam records admit both a 2+1D screen fit and a 3+1D fit, and a separable radial assignment of ports is excluded. The flagship's proposition on smooth
 effective field descriptions shows that for every finite admissible menu of
 observer readouts a smooth (1+3)-dimensional Lorentzian field theory
 reproduces their complete predictions, and the spacetime paper gives the
-rank-three spatial carrier and the causal and count limits. The programmed cube supplies a chart. A third spatial direction in freely exchanged records remains open. The executable model supplies part of the premises of
-those theorems with its own local clocks and records: the carrier with its
-rank-three band, complete instruments and the count clocks of its observers.
-The readouts in field form, the order of events with its placement and the
-refinement family that the theorems consume in addition are work in
-progress.
+rank-three spatial carrier and the causal and count limits. The executable model supplies part of the premises of
+those theorems with its own records: the carrier with its rank-three band, an authenticated causal order of
+journal events and a cell clock. The readouts in field form, the placement of events and the refinement family that
+the theorems consume in addition are work in progress.
 
 ## Work in progress
 
-| Observable | What the model has to supply |
+| Observable | What the law's records have to supply |
 | --- | --- |
-| Clocks and energy | Proper-time normalization from each finite patch’s own retained events across general observer motion, and a clock that starts with no supplied phase. |
-| Interacting fields | A record of currents that later events read, and the twelve port currents from the law's own services on the bound object. |
-| Particles | A selection of the couplings, the class of an object as a record, one limiting speed for all objects, and one law that carries the objects of both candidate laws, moving and interacting. |
-| Gravity | A patch union has an additive material energy and a measurable boundary flux. The Einstein comparison also requires a common metric, momentum transport and matched entropy, area and stress under refinement. [Regional continuity experiment](../model/experiments/interval_echo_null_balance/README.md) |
+| Clocks | A clock reading at each journal update, so that versions acquire durations, and clock comparisons between moving observers. |
+| Particles | Physical spin, coupling to an independently calibrated electric field, rest energy and generation of the weak-doublet components; free travel of a released excitation. |
+| Forces | A released transverse signal detected at two ranges, a link-phase response that selects the physical gauge group, and a colour-singlet energy at several separations. |
+| Gravity | Proper areas and volumes surveyed by the observers, regional entropy and independently measured stress on the same balls, and the refinement bounds of the matched-regional theorem. |
 | Independent comparison | Complete joint observations and interventions, input ancestry, uncertainties and rejection criteria compared with independent measurements. |
 
 These requirements are conjunctive. An exact identity, a finite transition,

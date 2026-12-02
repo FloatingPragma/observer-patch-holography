@@ -1,0 +1,27 @@
+\paragraph{Which curvature is determined by a station survey?}
+Consider a finite station survey whose enrolled tetrahedra each have
+volume greater than 1.57 and sides of length at most 3 in range units.
+The Euclidean inradius of each thus exceeds $3(1.57)/(9\sqrt 3)>0.30$.
+Inside one of them place two disjoint balls of radius $a=1/16$, the first
+about the incenter and the second at distance $3a$ from it. Let
+$b_i=u_i^2(1-u_i^2)^4$ on each unit-scaled radius $u_i<1$, extended by
+zero. Put $c=3a^2/8$ and $w=cs(b_1-b_2)$, $|s|<1$. In the ultrastatic
+metric $-dt^2+(1+w)^{2/3}d\mathbf{x}^2$ every straight station edge
+remains a shortest path. Each support is at distance greater than $1/20$
+from every edge line. Visiting a support lengthens the Euclidean trip
+by a factor at least $\sqrt{1+4(1/20)^2/9}$, exceeding the largest
+possible shortening factor $(1-c)^{-1/3}$. Boundary clocks are fixed.
+The total proper volume retains its flat value, since its density
+is $1+w$ and the two profile integrals agree. Even the metric and
+its first derivatives at the first center are independent of $s$.
+There the spatial Ricci tensor is $-sI$, giving
+$R_{ab}k^ak^b=-s$ for every normalized null direction.
+Small proper balls about the center distinguish these descriptions:
+$V(B_R)/(4\pi R^3/3)=1+sR^2/10+O(R^4)$.
+The example proves nonuniqueness from this finite survey, including
+its total-volume constraint. Taking the support radii to zero about a
+point outside all enrolled straight rays makes these metrics approach the
+flat metric in $C^1$, while their null Ricci at that point stays fixed.
+A dynamical theorem on the model source would have to select the
+physical completion. The calculation is reproducible in
+\path{code/matched_einstein_limit/source_implication/full_algebra/reuse/metric_interiors.py}.

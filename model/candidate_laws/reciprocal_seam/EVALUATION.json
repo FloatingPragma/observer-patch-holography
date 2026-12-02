@@ -2,8 +2,8 @@
  "schema": "oph.law_evaluation.v2",
  "candidate": "reciprocal_seam",
  "title": "Reciprocal Seam",
- "role": "experimental",
- "summary": "Two observers grant the same seam request and compare their own completion readings. Signed repair, repeat refusal and whole-stock transport share an executable gateway protocol.",
+ "role": "main",
+ "summary": "Reciprocal Seam v3 retains the coupled native measurements and lets each observer complete a versioned history from mutually enrolled neighbors’ prior readings.",
  "parameters": {
   "port_register": {
    "value": [
@@ -23,33 +23,29 @@
    "quantity": "dimensionless seam coupling and exposure giving a whole-stock swap"
   },
   "initial_stock": {
-   "value": "uniform over the seven basis levels, independently prepared at the enrolled home",
+   "value": "sharp load 0 or 2 with probability 1/7 each; a five-level single stock with its held reference with probability 5/7",
    "provenance": "designed",
-   "quantity": "initial material preparation"
+   "quantity": "registered material preparation"
   },
-  "request_vote": {
-   "value": "one fair native strict-write coin per cell, then lowest pending matching colour",
+  "appointment": {
+   "value": "sealed distinct ballot words, 15/16 endpoint enrollment, support-ordered service and one exclusive sibling reservation",
    "provenance": "designed",
-   "quantity": "first-round voting preparation and subsequent local choice rule"
+   "quantity": "finite primary and terminal scheduling rule"
   },
-  "service_tape": {
-   "value": "cuts 1–4 grant and serve, 5–7 swap, 8–10 repeat service, 11–13 swap, 14 read",
+  "coupled_current": {
+   "value": "one common setting H_p = P_p - Q_p on the transported five-level stock",
    "provenance": "designed",
-   "quantity": "booked sequence on the three shared gateway matchings"
-  },
-  "receipt_supplies": {
-   "value": "double at the lower address, vacancy at the higher address",
-   "provenance": "designed",
-   "quantity": "orientation of each locally prepared completion witness"
+   "quantity": "geometric port-to-stock coupling, with calibrated signed exposure and proper chart pulses"
   },
   "terminal_analyzers": {
-   "value": [
-    "X",
-    "Y",
-    "Z"
-   ],
+   "value": "24 held-code coordinates or two axes on the formed weak stock and its original partner; independent clock and collar cohorts",
    "provenance": "designed",
-   "quantity": "matching axes measured on separate preparations in a supplied common weak frame"
+   "quantity": "registered internal detector settings"
+  },
+  "versioned_observation": {
+   "value": "start with each owner’s first jointly read home load or isolated seal, append unseen readings from the previous local versions on enrolled gateways, select the lowest native slot for a duplicate, and seal after one empty update",
+   "provenance": "designed",
+   "quantity": "v3 classical observer journal rule"
   }
  },
  "checks": {
@@ -96,8 +92,8 @@
  },
  "premise_counts": {
   "law": {
-   "fulfilled": 0,
-   "partial": 1,
+   "fulfilled": 1,
+   "partial": 0,
    "open": 141,
    "fails": 0
   },
@@ -108,9 +104,9 @@
    "fails": 0
   },
   "import": {
-   "fulfilled": 0,
+   "fulfilled": 1,
    "partial": 0,
-   "open": 3,
+   "open": 2,
    "fails": 0
   }
  },
@@ -121,14 +117,15 @@
    "statement": "Declared repair moves close every covered local mismatch, overlapping moves complete to a common local diamond on the protected observation quotient, and every accepted nontrivial transaction strictly lowers one declared well-founded measure. Normal endpoints from sources with equal protected observation then agree exactly when the observation identifies consistent states.",
    "type": "structural_rule",
    "role": "law",
-   "status": "partial",
+   "status": "fulfilled",
    "evidence": [
     "SPEC.md",
-    "replay/joined_run.cpp",
-    "../../../docs/research/LSS202_DATA.md#joined-law",
-    "level13_audit.json"
+    "experiments/causal_order/VERSIONED_REPAIR.md",
+    "experiments/causal_order/versioned_peaks_results.json",
+    "v3/engine.py",
+    "v3/runs/manifest.json"
    ],
-   "note": "Both observers must vote for the same gateway before service. Grants in a fixed round have disjoint owners, so permuting those deliveries preserves the public records. Each strict repair lowers the sum of squared loads by two. Joinability of competing repairs across rounds or interleaved transfers remains open."
+   "note": "On a fixed native primary preparation, v3 preserves the enrolled graph and sharp source readings. Every accepted local comparison appends an immutable, port-attributed version or a closure seal. A finite count of remaining versions and seals strictly decreases, concurrent appends commute with identical supplier records, and an unfinished component has an enabled update. Consistency is exactly complete, sealed component knowledge. These witnesses discharge the consensus theorem on the full classical journals from a fixed primary cut."
   },
   {
    "id": "PR-02",
@@ -139,10 +136,10 @@
    "status": "partial",
    "evidence": [
     "SPEC.md",
-    "../../../docs/research/LSS202_DATA.md#joined-law",
-    "level13_audit.json"
+    "coupled/row_schema.json",
+    "FINDINGS.md"
    ],
-   "note": "The two sharp endpoint loads distinguish receipt orientations. Observers recover the typed outcome by comparing that reading with their earlier completion record on the same gateway. The archive checks these local records through the declared cuts. A complete shared algebra for wider histories and refinements remains open."
+   "note": "Typed reciprocal receipts, native port addresses and terminal binary effects have operational readbacks. Incompatible destructive detector settings use distinct preparations. A complete local public algebra with natural restrictions on every refined history is a wider premise."
   },
   {
    "id": "PR-03",
@@ -230,9 +227,13 @@
    "statement": "Three classical facts enter the gauge classification: the splitting L = Z(L) + [L, L] of a compact Lie algebra, surjectivity of the exponential map on compact connected groups, and the classification of compact simple Lie algebras with its dimension list. The bridge steps declared as classical inputs in A5OPH.lean and TrichotomyCases.lean fall under this row.",
    "type": "external_mathematics",
    "role": "import",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
+    "coupled/gauge/atomic-rechart.json",
+    "FINDINGS.md"
+   ],
+   "note": "The cell classification imports the compact reductive splitting, compact connected exponential map and compact-simple dimension list specified by the gauge paper. On the declared block action there is also a direct identification by trace and dimension."
   },
   {
    "id": "PR-12",
@@ -523,10 +524,10 @@
    "status": "partial",
    "evidence": [
     "SPEC.md",
-    "replay/joined_run.cpp",
-    "../../../docs/research/LSS202_DATA.md#joined-law"
+    "coupled/coupled_run.cpp",
+    "FINDINGS.md"
    ],
-   "note": "Each grant uses two observers and their declared port and seam registers. Whole-stock swaps carry the enrolled stock and its correlations across the physical gateway. The cut-by-cut dependence bound uses the supplied bookings and readout menu."
+   "note": "The paired code or formed stock, its matched reference, and each authorized comparison have explicit finite supports. Cross-end readbacks and protected partner custody were audited. Wider local-operation and refinement menus require further attachment."
   },
   {
    "id": "PR-45",
@@ -1910,11 +1911,11 @@
   }
  ],
  "measurement": {
-  "label": "Mismatching histories in the cross-end grant, receipt and transfer audit of 1,342,177,280 level-13 observers",
-  "value": 0,
+  "label": "Boundary-certified productive local journal versions at the central observer of the v3 Level 202 slice",
+  "value": 2582,
   "standard_error": null,
-  "source": "model/candidate_laws/reciprocal_seam/level13_audit.json",
-  "pointer": "/mismatching_rows",
+  "source": "model/candidate_laws/reciprocal_seam/v3/runs/level202-central.json",
+  "pointer": "/last_exact_version",
   "error_pointer": null
  },
  "requirements": [
@@ -1939,9 +1940,12 @@
       "PR-02",
       "PR-11"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The native carrier, typed seams and declared common five-level response have the finite record checks in this release. Source-bound triple overlaps, a degree-one identification with the sphere and naturality on the full admissible refinement family exceed the two archived runs.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
+      "model/candidate_laws/reciprocal_seam/SPEC.md"
+     ]
     },
     {
      "id": "A2",
@@ -1952,9 +1956,12 @@
       "docs/AXIOM_REFERENCE.md"
      ],
      "premises": [],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "Within a sealed generation reciprocal readers agree. The exact common code admits sixty proper maps; six of twelve separately enrolled five-gateway sphere circuits completed and decoded at distinct basepoints. Composition of all sixty closed overlap actions at the same native observer and naturality under unspecified refinements remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
+      "model/candidate_laws/reciprocal_seam/SPEC.md"
+     ]
     },
     {
      "id": "A3",
@@ -1991,11 +1998,10 @@
      ],
      "premises": [],
      "status": "partial",
-     "note": "On the declared sharp preparations the guarded strict write takes an ordered double and vacancy to two load-one stocks and records the contrast. It preserves total load and lowers the sum of squared loads by two. The experiment supplies the initial stocks, routes and bookings.",
+     "note": "A mutually enrolled double and vacancy give two weak stocks with reciprocal strict receipts. Total load is preserved; on sharp inputs each strict write decreases the squared-load sum by two. The matched collar probe retains the coherent signed-component control.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam/SPEC.md",
-      "model/candidate_laws/reciprocal_seam/replay/joined_run.cpp",
-      "docs/research/LSS202_DATA.md#joined-law"
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
+      "model/candidate_laws/reciprocal_seam/SPEC.md"
      ]
     },
     {
@@ -2008,9 +2014,12 @@
       "paper/executable_observer_construction.tex"
      ],
      "premises": [],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The oriented cell has the two exact spectral triplets. The lower spatial projector has rank three and is preserved by decoded proper charts. The production clock resolves the corresponding two-mode gap. General dynamical band selection across refinements was not measured.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
+      "model/candidate_laws/reciprocal_seam/SPEC.md"
+     ]
     },
     {
      "id": "FT-RECORD",
@@ -2024,22 +2033,14 @@
       "PR-02"
      ],
      "status": "partial",
-     "note": "Each endpoint measures its own sharp gateway receipt. The orientation and remembered work mark jointly distinguish a strict completion, quiet completion and repeat refusal. The archive verifies the two-end records on the prepared service, with full coverage of the reported rows.",
+     "note": "Every reporting owner has three reciprocal sharp-load service slots, ballot and offer data, plus a terminal status. Reciprocal Seam v3 also records newly discovered sharp values, origins, supplying ports and versions, and one local closure seal. The registered code and clock comparison arms use distinct matched preparations on the native primary history.",
      "evidence": [
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
       "model/candidate_laws/reciprocal_seam/SPEC.md",
-      "model/candidate_laws/reciprocal_seam/replay/verify_rows.cpp",
-      "model/candidate_laws/reciprocal_seam/level13_audit.json",
-      "docs/research/LSS202_DATA.md#joined-law"
-     ],
-     "demonstrated_measurement": {
-      "kind": "record",
-      "label": "Zero mismatching rows in the audit of 1,342,177,280 level-13 observers",
-      "source": "model/candidate_laws/reciprocal_seam/level13_audit.json",
-      "observer": "One echosahedron at each endpoint of a native shared gateway.",
-      "instrument": "Each endpoint reads its own stock load after the seam echo and compares it with its earlier completion record.",
-      "clock": "The protocol records cut ordinals through cut 14.",
-      "outcomes": "Reciprocal votes, complementary sharp loads with a common typed outcome, and preserved work marks and material loads on the specified branches."
-     }
+      "model/candidate_laws/reciprocal_seam/v3/engine.py",
+      "model/candidate_laws/reciprocal_seam/v3/runs/manifest.json",
+      "model/candidate_laws/reciprocal_seam/v3/runs/level202-central.json"
+     ]
     },
     {
      "id": "FT-LOCAL",
@@ -2096,13 +2097,20 @@
      "premises": [
       "PR-01"
      ],
-     "status": "partial",
-     "note": "With the ballots fixed before a round begins, reciprocal grants have disjoint owners and commute on the public records. Each strict commit lowers squared-load sum by two. Both spherical runs verify the recorded grants and receipts, including repeat refusals. The wider overlapping-fork, fairness and completion premises remain open.",
+     "status": "demonstrated",
+     "note": "For a fixed completed native primary preparation, every maximal accepted v3 journal schedule reaches the same sealed histories, including each sharp value, selected supplying port and earlier version. The journals preserve their boundary, productive updates and seals strictly descend, enabled appends commute, and the least unfinished version supplies completeness. All 6,964 competing update pairs on the native seven-observer subexperiment joined. Eight distinct full 320-observer dispatches gave identical complete journals in the controlled preparation.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam/SPEC.md",
-      "model/candidate_laws/reciprocal_seam/level13_audit.json",
-      "docs/research/LSS202_DATA.md#joined-law"
-     ]
+      "model/candidate_laws/reciprocal_seam/experiments/causal_order/VERSIONED_REPAIR.md",
+      "model/candidate_laws/reciprocal_seam/experiments/causal_order/versioned_peaks_results.json",
+      "model/candidate_laws/reciprocal_seam/experiments/causal_order/versioned_repair_results.json",
+      "model/candidate_laws/reciprocal_seam/v3/engine.py",
+      "model/candidate_laws/reciprocal_seam/v3/runs/manifest.json"
+     ],
+     "full_credit": {
+      "kind": "construction",
+      "scope": "Complete classical journals on the finite mutually enrolled observer graph, conditional on one fixed native primary cut",
+      "source": "model/candidate_laws/reciprocal_seam/experiments/causal_order/versioned_peaks_results.json"
+     }
     },
     {
      "id": "FT-STRICT-WEDGE",
@@ -2134,9 +2142,12 @@
       "PR-64",
       "PR-65"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The empirical weights of completed record labels are nonnegative, normalized and additive under disjoint unions. They give a unique positive diagonal state on that public event algebra. Matched booked stock measurements use the specified density matrices and Born effects. Universal noncontextual additivity on coexisting noncommutative effects is a wider premise.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
+      "model/candidate_laws/reciprocal_seam/SPEC.md"
+     ]
     },
     {
      "id": "FT-CURRENT",
@@ -2149,9 +2160,22 @@
      "premises": [
       "PR-11"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "On the declared common five-level service the twelve Hermitian generators have positive trace Gram form and span the twelve-dimensional traceless 3+2 block algebra. All 66 brackets close. Native pulse words act on the same code and realize all sixty proper port rotations by conjugation. On the level-13 sphere, 34,524,431 signed detector exposures resolve all twelve directions at the simultaneous 95% threshold. The cell conclusion is the finite Standard Model Lie type. Actual accepted closed paths across the federation have a separate A2 assessment.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
+      "model/candidate_laws/reciprocal_seam/SPEC.md",
+      "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json"
+     ],
+     "full_credit": {
+      "kind": "construction",
+      "scope": "Single protected five-level code under the specified common reversible port service",
+      "source": "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json",
+      "observer": "A local owner and its held stock reference.",
+      "instrument": "Paired signed current slopes and conjugation of the same matrices by native chart pulse words.",
+      "clock": "Matched signed port exposure on the booked code.",
+      "outcomes": "Twelve independent current slopes, 66 closed brackets, rank eleven derived span, and 60 proper maps."
+     }
     },
     {
      "id": "FT-GLOBAL",
@@ -2168,9 +2192,12 @@
       "PR-46",
       "PR-54"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The continuous five-level matrix representation has the diagonal order-six kernel. Signed material collars also give variable measured face circulations. Their coupling to a one-sixth-turn seam-link phase, Wilson response and physical line spectrum selecting the gauge quotient require a same-source test.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
+      "model/candidate_laws/reciprocal_seam/SPEC.md"
+     ]
     },
     {
      "id": "FT-MATTER",
@@ -2188,10 +2215,10 @@
       "PR-59"
      ],
      "status": "partial",
-     "note": "The declared material register has a three-plus-two load-one sector. A granted strict write supplies the weak determinant and the booked swaps preserve pair correlations observed in separate matched analyzer cohorts. Physical spin, chirality, fermion statistics and a joint gauge attachment remain open.",
+     "note": "A strict seam service forms a weak determinant pair, which observers recognize by same-axis comparisons following booked transport. Chirality, physical spin, electromagnetic charge and species identification require additional calibrations on that excitation.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam/SPEC.md",
-      "docs/research/LSS202_DATA.md#joined-law"
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
+      "model/candidate_laws/reciprocal_seam/SPEC.md"
      ]
     }
    ]
@@ -2224,8 +2251,10 @@
       "PR-74"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Table 1 in Section 7 of the spacetime paper lists the law’s records for this premise: one causal order under every schedule, a clock frequency per booked exposure and three response directions. Proper-volume and area surveys in observer frames, a reciprocal ranging instrument and a clock rate per event would discharge it.",
+     "evidence": [
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
+     ]
     },
     {
      "id": "G2",
@@ -2243,8 +2272,10 @@
       "PR-53"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Table 1 in Section 7 of the spacetime paper lists the law’s records for this premise: trivial modular flow on journal labels. Regional modular energy compared with independently measured work and momentum flux on the same ball would discharge it.",
+     "evidence": [
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
+     ]
     },
     {
      "id": "G3",
@@ -2259,8 +2290,10 @@
       "PR-28"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Table 1 in Section 7 of the spacetime paper lists the law’s records for this premise: strict writes conserve total load. A stress tensor of the same material with pressure and flux balance would discharge it.",
+     "evidence": [
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
+     ]
     },
     {
      "id": "G4",
@@ -2278,8 +2311,10 @@
       "PR-28"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Table 1 in Section 7 of the spacetime paper lists the law’s records for this premise: 0.130812 nats at fixed arrival-based area. Completions with independently measured areas and volumes testing ln d − ηA = c + λV would discharge it.",
+     "evidence": [
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
+     ]
     },
     {
      "id": "G5",
@@ -2296,8 +2331,10 @@
       "PR-28"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Table 1 in Section 7 of the spacetime paper lists the law’s records for this premise: matched level-201 and level-202 wiring. The three errors on one source in ten frames, between the cell and curvature scales, would discharge it.",
+     "evidence": [
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
+     ]
     },
     {
      "id": "G6",
@@ -2314,8 +2351,10 @@
       "PR-28"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Table 1 in Section 7 of the spacetime paper lists the law’s records for this premise: no measured coupling. One ordinary calibration and vacuum predicting independently identified sources would discharge it.",
+     "evidence": [
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
+     ]
     }
    ]
   },
@@ -2481,21 +2520,12 @@
       "model/experiments/cage/PROOF.md"
      ],
      "status": "partial",
-     "note": "Formation receipts and route records trace both weak stocks to nonadjacent detectors after three booked exchanges. All 2,844 traceable held repeat pairs had opposite terminal outcomes in each separate matched X, Y and Z cohort. Reassigning partners within matched groups gave rates near one half. The supplied motion schedule, common analyzer frame and singlet sampling bound the test to correlation-preserving transport.",
+     "note": "Strict formation supplies an original weak partner. A booked sibling crossing reaches a receiving observer before return. Original, reassigned and cross-axis comparisons distinguish the correlation. Free propagation, invariant mass and a transported protected flux require further instruments.",
      "evidence": [
+      "model/candidate_laws/reciprocal_seam/FINDINGS.md",
       "model/candidate_laws/reciprocal_seam/SPEC.md",
-      "model/candidate_laws/reciprocal_seam/replay/joined_run.cpp",
-      "docs/research/LSS202_DATA.md#joined-law"
-     ],
-     "demonstrated_measurement": {
-      "kind": "record",
-      "label": "Held-out two-detector comparison on 2,844 traceable repeat pairs",
-      "source": "docs/research/LSS202_DATA.md#joined-law",
-      "observer": "Two forming echosahedra and the two terminal detector echosahedra.",
-      "instrument": "Local gateway receipts and booked stock transfers followed by terminal weak readouts in a supplied common frame on separate matched preparations.",
-      "clock": "The declared booking order labels formation, each of three transfers, and the terminal detector cut.",
-      "outcomes": "Opposite outcomes on all three axes for each reconstructed partner pair, compared to reassigned partners within the same formation group."
-     }
+      "model/candidate_laws/reciprocal_seam/DEFECT_CATALOGUE.md"
+     ]
     },
     {
      "id": "PATCH-05",
@@ -2653,8 +2683,22 @@
       "https://github.com/openwave-labs/openwave/pull/754"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The strict write and quiet restoration preserve a localized weak pair through every ordinary primary service after formation. Exchanging equal-load stocks preserves the correlations while dispersing most pairs. The effective particle identification and the independent origin of local restoration remain open for full credit.",
+     "demonstrated_measurement": {
+      "label": "Blind comparison locates released weak pairs",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_04/quiet-swap-meter.json",
+      "observer": "Level 2 observer 0, receiving the signed records of 317 stations on matched preparations.",
+      "instrument": "Unreserved three-outcome local weak meters on 13 preparations per axis, with all 50,086 address pairs searched.",
+      "clock": "Ordered ordinary primary services after formation, at most two per endpoint.",
+      "outcomes": "The named observer identifies all 20 formation edges on v3, five after quiet 1,1 exchanges, and zero under the product control."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/REVIEW.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/WeakRelease.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/named-observer.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/quiet-swap-meter.json"
+     ]
     },
     {
      "id": "OW-05",
@@ -3001,8 +3045,21 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L132"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "On the registered clock branch, the Level 10 outbound calibration predicts all 32 held-out Level 202 clock counts. Through journal version 16, a flat geometry and two de Sitter radii reproduce the central observer’s 344 sharp readings and the same 84 direct and 46 transverse returns under the specified relay. All three geometries also fit the separate seven-mark beacon comparison. The relative clock calibration supplies no proper-time attachment for that beacon or independent shell area. The horizon amplitude and corresponding acceleration follow if the observer identifies the physical horizon.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/BEACON_READBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/clock-curvature-test.json",
+      "model/candidate_laws/reciprocal_seam/v3/clocks/frequency-transfer.json"
+     ],
+     "demonstrated_measurement": {
+      "label": "Level 10 clock calibration predicts 32 Level 202 detector counts",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/v3/clocks/frequency-transfer.json",
+      "observer": "Booked material sources on the Level 10 sphere and the Level 202 slice.",
+      "instrument": "Source clock-hand cosine and sine click counts binned by registered exposure.",
+      "clock": "Turns of the native phase hand per booked π/6 pulse.",
+      "outcomes": "The unshifted rate fits all 32 target counts. Shifting the rate down or up by 0.1% puts 13 or 9 counts outside the predictive bounds, respectively."
+     }
     },
     {
      "id": "OW-29",

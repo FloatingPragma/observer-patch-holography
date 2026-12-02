@@ -1,0 +1,159 @@
+{
+  "source_order_uncompressed_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "central_tip_version": 16,
+  "central_offset": 1597151118,
+  "target_offset": 1597151106,
+  "fifth_offset": 1597150790,
+  "anchor_offsets": [
+    1597151106,
+    1597151113,
+    1597151118,
+    1597151119
+  ],
+  "selection": "Compare all positioned owners whose events occur in the archived past of central version 16. A held pair has at least one event outside the original 19-event interval. The fifth station is the sole owner whose comparisons with the target switch predicted order in the two registered charts. Multiple pairs on the same stationary histories test one threshold.",
+  "fixed_positions": {
+    "1597150785": [
+      150,
+      -8
+    ],
+    "1597150790": [
+      -70,
+      134
+    ],
+    "1597151106": [
+      75,
+      0
+    ],
+    "1597151107": [
+      150,
+      8
+    ],
+    "1597151113": [
+      -38,
+      65
+    ],
+    "1597151115": [
+      -82,
+      126
+    ],
+    "1597151117": [
+      -82,
+      -126
+    ],
+    "1597151118": [
+      0,
+      0
+    ],
+    "1597151119": [
+      -38,
+      -65
+    ]
+  },
+  "fifth_target_squared_planar_separation": 38981,
+  "sensitive_version_gaps": [
+    2
+  ],
+  "sensitive_pairs_all_incomparable": 27,
+  "first_contributions_in_reported_past": [
+    {
+      "source": 1597151106,
+      "receiver": 1597150790,
+      "first_recorded_contribution_by_version_lag": {
+        "3": 12
+      },
+      "source_events_without_receipt_before_tip": 4
+    },
+    {
+      "source": 1597150790,
+      "receiver": 1597151106,
+      "first_recorded_contribution_by_version_lag": {
+        "3": 13
+      },
+      "source_events_without_receipt_before_tip": 2
+    },
+    {
+      "source": 1597151106,
+      "receiver": 1597151118,
+      "first_recorded_contribution_by_version_lag": {
+        "1": 16
+      },
+      "source_events_without_receipt_before_tip": 0
+    },
+    {
+      "source": 1597151118,
+      "receiver": 1597151106,
+      "first_recorded_contribution_by_version_lag": {
+        "1": 15
+      },
+      "source_events_without_receipt_before_tip": 2
+    }
+  ],
+  "panels": {
+    "training": {
+      "pairs": 171,
+      "planar_75_matches": 171,
+      "raised_85_matches": 171
+    },
+    "four_held": {
+      "pairs": 1989,
+      "planar_75_matches": 1989,
+      "raised_85_matches": 1989
+    },
+    "five_held": {
+      "pairs": 3055,
+      "planar_75_matches": 3028,
+      "raised_85_matches": 3055
+    },
+    "nine_held": {
+      "pairs": 9559,
+      "planar_75_matches": 9173,
+      "raised_85_matches": 9200
+    },
+    "target_pairs_held": {
+      "pairs": 2053,
+      "planar_75_matches": 2026,
+      "raised_85_matches": 2053
+    }
+  },
+  "conditional_depth_squared_bounds_lower_exclusive_upper_inclusive": {
+    "five": [
+      1019,
+      4375
+    ],
+    "all_target_comparisons": [
+      1019,
+      4311
+    ]
+  },
+  "five_panel_range_lower_exclusive_in_original_chart_units": 81.51073548925933,
+  "nine_panel_common_held_errors_touching_only_unmoved_owners": 359,
+  "planar_75_with_fifth_shifted_to_x_minus_74": {
+    "training_matches": 171,
+    "five_held_matches": 3055
+  },
+  "same_station_pair_and_signed_version_lag_with_opposite_order": [
+    {
+      "earlier": [
+        1597151117,
+        0
+      ],
+      "later": [
+        1597151115,
+        2
+      ],
+      "later_reads_from_earlier_transitively": true
+    },
+    {
+      "earlier": [
+        1597151117,
+        2
+      ],
+      "later": [
+        1597151115,
+        4
+      ],
+      "later_reads_from_earlier_transitively": false
+    }
+  ],
+  "scope": "Order is transitive read-from dependence in the complete finite past, including paths through other owners. Version is a journal ordinal. The numerical bounds assume the static supplied positions, common rates, t=100*version and unit cone speed. The shifted fifth is an alternate fit. The repeated station-pair example defeats every stationary flat placement with a common constant version rate, even with constant per-station offsets. These data do not give a physical length or a light travel time."
+}

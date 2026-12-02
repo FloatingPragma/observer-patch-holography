@@ -2,7 +2,6 @@
   "allowed_classes": [
     "conditional_theorem_postdiction",
     "shared_baseline",
-    "closure_candidate_display",
     "fitted_comparison_value",
     "not_evaluable"
   ],
@@ -14,7 +13,6 @@
     "not_evaluable"
   ],
   "class_descriptions": {
-    "closure_candidate_display": "target-informed declared map",
     "conditional_theorem_postdiction": "value follows from a corpus theorem under named premises and was exposed after the data",
     "fitted_comparison_value": "fitted comparison value with no source value",
     "not_evaluable": "no comparison contract",
@@ -94,33 +92,8 @@
     },
     {
       "anchor_verified": true,
-      "corpus_input_id": "capacity_candidate_a",
-      "source_file": "docs/archive/global_capacity_selection/CLOSURE_PRINCIPLE.tex"
-    },
-    {
-      "anchor_verified": true,
-      "corpus_input_id": "capacity_candidate_b",
-      "source_file": "docs/archive/global_capacity_selection/CLOSURE_PRINCIPLE.tex"
-    },
-    {
-      "anchor_verified": true,
-      "corpus_input_id": "capacity_lambda_dictionary",
-      "source_file": "flagship/from_observer_consensus_to_standard_physics.tex"
-    },
-    {
-      "anchor_verified": true,
       "corpus_input_id": "flagship_lambda_planck_central_display",
       "source_file": "flagship/from_observer_consensus_to_standard_physics.tex"
-    },
-    {
-      "anchor_verified": true,
-      "corpus_input_id": "planck_chain_capacity_coordinate_display",
-      "source_file": "docs/archive/global_capacity_selection/CLOSURE_PRINCIPLE.tex"
-    },
-    {
-      "anchor_verified": true,
-      "corpus_input_id": "capacity_lambda_percent_display",
-      "source_file": "docs/archive/global_capacity_selection/LIKELIHOOD_COMPARISON.tex"
     },
     {
       "anchor_verified": true,
@@ -163,8 +136,6 @@
     "P_fwd": 1.630972095858897,
     "a_dS_m_s2": 5.415298493722932e-10,
     "c_H0_m_s2": 6.54443616922538e-10,
-    "capacity_coordinate_desi_dr2_display": 3.1757814202121453e+122,
-    "capacity_coordinate_planck_central": 3.3125933167309256e+122,
     "euler_number": 2.718281828459045,
     "golden_ratio": 1.618033988749895,
     "megaparsec_m": 3.085677581491367e+22,
@@ -203,19 +174,19 @@
   },
   "pins": {
     "code/cosmology/fixed_capacity_wlaw/runtime/official_desi_dr2_fz13_retrospective.json": "52abfd4ca15424420b4b4c55160660648279de0bdd1b404a242c4b3dab4c1473",
-    "code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py": "38480ac373d809d6a34354a0f0f983243f62954487461bb949201c307c25feb6",
-    "code/cosmology/postdiction_ledger/corpus_inputs.json": "7d67f684194f14107b02066eabdbb7ee8deb908496376c457f4e85174a285ac8",
-    "code/cosmology/postdiction_ledger/public_inputs.json": "ce7d58fa6c35bad5d14262a6ad1c0b1e4371010fc2254134e91193dcd9a7a436",
-    "code/cosmology/postdiction_ledger/test_cosmology_postdiction_ledger.py": "8871e6b6826f0f6db5475c422773fad7f49e6f2a69d9b6a3373c0246ee7466ad",
-    "code/cosmology/postdiction_ledger/verify_cosmology_postdiction_ledger_independent.py": "ba3faeaf68503a07f9e985cb83872d2e7b52584ed2571aa5729ddb556a802221",
+    "code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py": "a3c0d38ff184d046577829155a222463aa8746318ab656757132eed7b780acc6",
+    "code/cosmology/postdiction_ledger/corpus_inputs.json": "0e66a30848fed2393a60150e29c612d702ce1ef7032b372b746a23f4e1d9735f",
+    "code/cosmology/postdiction_ledger/public_inputs.json": "0c7d14c553f41c912fd990b78258321e925d22137e0f8fd9627e2837bc24d900",
+    "code/cosmology/postdiction_ledger/test_cosmology_postdiction_ledger.py": "389dd917e8eef18cbb55de59c79253718253088c463bfc789169809211e1c431",
+    "code/cosmology/postdiction_ledger/verify_cosmology_postdiction_ledger_independent.py": "e7da1f92520793e527f5c904d5d9c66da079034a1b063f00439af194c059040d",
     "code/cosmology/rar_deep_regime/receipts/sparc_deep_regime_diagnostic.json": "b52c06698523ada1b8fe6337f61d81b5a0c57421c03453679dccf1872f56f2e9",
     "code/cosmology/rar_deep_regime/receipts/sparc_full_rar_calibration.json": "204ec809099937ffdb95ba77ae26f1343b49e9378a6c030c6b3494d29f28525f",
     "code/cosmology/tilt_posterior/likelihood_slice.json": "c8d8481e3807f407217e52aad7aa21f5d1993877e5deeb826d4956443fe6680d"
   },
   "promotes_nothing": true,
   "public_inputs_schema": "oph.cosmology.postdiction_ledger.public_inputs.v1",
-  "row_count": 53,
-  "rows_sha256": "c056d9650c242d035369ac048fbf518c38741956f9939c8a48d06589c88ee76a",
+  "row_count": 49,
+  "rows_sha256": "29922de4af5ea439010e37ddc0d586f32b6237f7a36fef540cfd70dc344816d0",
   "schema": "oph.cosmology.postdiction_ledger.v1",
   "sections": [
     {
@@ -1675,212 +1646,6 @@
         }
       ],
       "title": "Background and dark energy"
-    },
-    {
-      "id": "capacity_lambda",
-      "rows": [
-        {
-          "citation": "Planck Collaboration (2020), Planck 2018 results. VI, arXiv:1807.06209, Table 2",
-          "class": "closure_candidate_display",
-          "corpus_source_ids": [
-            "capacity_candidate_a",
-            "capacity_lambda_dictionary",
-            "flagship_lambda_planck_central_display",
-            "capacity_lambda_percent_display"
-          ],
-          "dataset": "Planck 2018 TT,TE,EE+lowE+lensing base-LambdaCDM centrals",
-          "discriminates_from_baseline": false,
-          "epistemic_note": "Target-informed declared map: the capacity coordinate N = 3 pi/(Lambda l_P^2) is read from the data and both candidates were exposed after it, so the residual carries no predictive weight. Large N explains the small dimensional constant, not the closeness of the residual: a relative capacity residual delta gives a relative constant residual -delta/(1+delta). The DESI display is a base-LambdaCDM posterior display whose centrals (H0 = 68.17, Omega_Lambda = 0.6972) differ from the Planck 2018 centrals; that shift moves the coordinate by about four percent, larger than the candidate spread. Seen data. Central-value display without an uncertainty; percent residuals only.",
-          "extras": {
-            "percent_residual_in_capacity": -0.6186487374535222,
-            "percent_residual_in_lambda": 0.6224998247600534,
-            "planck_chain_capacity_coordinate_display": 3.3129e+122
-          },
-          "measurement": {
-            "capacity_coordinate": 3.3125933167309256e+122,
-            "inputs": {
-              "H0_km_s_Mpc": 67.36,
-              "Omega_Lambda": 0.6847
-            },
-            "kind": "central_value_display",
-            "sigma": null,
-            "unit": "m^-2",
-            "value": 1.0891388337006832e-52
-          },
-          "measurement_display": "1.0891e-52 m^-2 (central; no uncertainty attached)",
-          "oph_premises": [
-            "capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2)",
-            "candidate N from the closure hypothesis (declared, target-informed map)",
-            "calibration import of hbar, G, and c through l_P"
-          ],
-          "oph_value": 1.0959187210318637e-52,
-          "oph_value_display": "1.0959e-52 m^-2",
-          "oph_value_exact_rational": null,
-          "prospective_data": "DESI DR3; Euclid (background posterior displays only)",
-          "public_input_ids": [
-            "planck2018_vi_h0",
-            "planck2018_vi_omega_lambda",
-            "codata2022_planck_length",
-            "si_speed_of_light",
-            "iau2015_megaparsec"
-          ],
-          "quantity": "Lambda from N = 3.2921e+122 (candidate a)",
-          "row_id": "lambda_capacity_candidate_a_planck2018_central",
-          "section": "capacity_lambda",
-          "sigma_distance": null,
-          "sigma_distance_kind": "none_central_value_display",
-          "verdict": "not_evaluable"
-        },
-        {
-          "citation": "DESI Collaboration (2025), DESI DR2 Results II, arXiv:2503.14738; official Cobaya chains, https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/",
-          "class": "closure_candidate_display",
-          "corpus_source_ids": [
-            "capacity_candidate_a",
-            "capacity_lambda_dictionary",
-            "official_desi_dr2_fz13_retrospective"
-          ],
-          "dataset": "DESI DR2 BAO + CMB flat base-LambdaCDM chains, sample-level Lambda l_P^2 display",
-          "discriminates_from_baseline": false,
-          "epistemic_note": "Target-informed declared map: the capacity coordinate N = 3 pi/(Lambda l_P^2) is read from the data and both candidates were exposed after it, so the residual carries no predictive weight. Large N explains the small dimensional constant, not the closeness of the residual: a relative capacity residual delta gives a relative constant residual -delta/(1+delta). The DESI display is a base-LambdaCDM posterior display whose centrals (H0 = 68.17, Omega_Lambda = 0.6972) differ from the Planck 2018 centrals; that shift moves the coordinate by about four percent, larger than the candidate spread. Seen data. A target-informed display carries no verdict; the standardized distance is display information only.",
-          "extras": {
-            "percent_residual_in_capacity": 3.662675870812432,
-            "percent_residual_in_lambda": -3.5332638676788273,
-            "standardized_distance_display": -2.6361438828693995
-          },
-          "measurement": {
-            "capacity_coordinate": 3.1757814202121453e+122,
-            "kind": "gaussian",
-            "sigma": 3.9776584184203244e-124,
-            "unit": null,
-            "value": 2.9677036022648546e-122,
-            "weighted_step_cdf_quantiles": {
-              "0.025": 2.8899743161519555e-122,
-              "0.160": 2.9285219918249906e-122,
-              "0.500": 2.967622673450945e-122,
-              "0.840": 3.007628784196439e-122,
-              "0.975": 3.045302329664984e-122
-            }
-          },
-          "measurement_display": "2.96770e-122 +/- 3.97766e-124 (weighted mean and std)",
-          "oph_premises": [
-            "capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2)",
-            "candidate N from the closure hypothesis (declared, target-informed map)",
-            "calibration import of hbar, G, and c through l_P"
-          ],
-          "oph_value": 2.8628468031862275e-122,
-          "oph_value_display": "2.86285e-122",
-          "oph_value_exact_rational": null,
-          "prospective_data": "DESI DR3; Euclid (background posterior displays only)",
-          "public_input_ids": [],
-          "quantity": "Lambda l_P^2 = 3 pi/N, N = 3.2921e+122 (candidate a)",
-          "row_id": "lambda_lp2_capacity_candidate_a_desi_dr2_display",
-          "section": "capacity_lambda",
-          "sigma_distance": null,
-          "sigma_distance_kind": "none_not_evaluable",
-          "verdict": "not_evaluable"
-        },
-        {
-          "citation": "Planck Collaboration (2020), Planck 2018 results. VI, arXiv:1807.06209, Table 2",
-          "class": "closure_candidate_display",
-          "corpus_source_ids": [
-            "capacity_candidate_b",
-            "capacity_lambda_dictionary",
-            "flagship_lambda_planck_central_display",
-            "capacity_lambda_percent_display"
-          ],
-          "dataset": "Planck 2018 TT,TE,EE+lowE+lensing base-LambdaCDM centrals",
-          "discriminates_from_baseline": false,
-          "epistemic_note": "Target-informed declared map: the capacity coordinate N = 3 pi/(Lambda l_P^2) is read from the data and both candidates were exposed after it, so the residual carries no predictive weight. Large N explains the small dimensional constant, not the closeness of the residual: a relative capacity residual delta gives a relative constant residual -delta/(1+delta). The DESI display is a base-LambdaCDM posterior display whose centrals (H0 = 68.17, Omega_Lambda = 0.6972) differ from the Planck 2018 centrals; that shift moves the coordinate by about four percent, larger than the candidate spread. Seen data. Central-value display without an uncertainty; percent residuals only.",
-          "extras": {
-            "percent_residual_in_capacity": -0.37714610688325345,
-            "percent_residual_in_lambda": 0.37857388354673766,
-            "planck_chain_capacity_coordinate_display": 3.3129e+122
-          },
-          "measurement": {
-            "capacity_coordinate": 3.3125933167309256e+122,
-            "inputs": {
-              "H0_km_s_Mpc": 67.36,
-              "Omega_Lambda": 0.6847
-            },
-            "kind": "central_value_display",
-            "sigma": null,
-            "unit": "m^-2",
-            "value": 1.0891388337006832e-52
-          },
-          "measurement_display": "1.0891e-52 m^-2 (central; no uncertainty attached)",
-          "oph_premises": [
-            "capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2)",
-            "candidate N from the closure hypothesis (declared, target-informed map)",
-            "calibration import of hbar, G, and c through l_P"
-          ],
-          "oph_value": 1.0932620288806396e-52,
-          "oph_value_display": "1.0933e-52 m^-2",
-          "oph_value_exact_rational": null,
-          "prospective_data": "DESI DR3; Euclid (background posterior displays only)",
-          "public_input_ids": [
-            "planck2018_vi_h0",
-            "planck2018_vi_omega_lambda",
-            "codata2022_planck_length",
-            "si_speed_of_light",
-            "iau2015_megaparsec"
-          ],
-          "quantity": "Lambda from N = 3.3001e+122 (candidate b)",
-          "row_id": "lambda_capacity_candidate_b_planck2018_central",
-          "section": "capacity_lambda",
-          "sigma_distance": null,
-          "sigma_distance_kind": "none_central_value_display",
-          "verdict": "not_evaluable"
-        },
-        {
-          "citation": "DESI Collaboration (2025), DESI DR2 Results II, arXiv:2503.14738; official Cobaya chains, https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/",
-          "class": "closure_candidate_display",
-          "corpus_source_ids": [
-            "capacity_candidate_b",
-            "capacity_lambda_dictionary",
-            "official_desi_dr2_fz13_retrospective"
-          ],
-          "dataset": "DESI DR2 BAO + CMB flat base-LambdaCDM chains, sample-level Lambda l_P^2 display",
-          "discriminates_from_baseline": false,
-          "epistemic_note": "Target-informed declared map: the capacity coordinate N = 3 pi/(Lambda l_P^2) is read from the data and both candidates were exposed after it, so the residual carries no predictive weight. Large N explains the small dimensional constant, not the closeness of the residual: a relative capacity residual delta gives a relative constant residual -delta/(1+delta). The DESI display is a base-LambdaCDM posterior display whose centrals (H0 = 68.17, Omega_Lambda = 0.6972) differ from the Planck 2018 centrals; that shift moves the coordinate by about four percent, larger than the candidate spread. Seen data. A target-informed display carries no verdict; the standardized distance is display information only.",
-          "extras": {
-            "percent_residual_in_capacity": 3.9145823763762087,
-            "percent_residual_in_lambda": -3.7671155355248267,
-            "standardized_distance_display": -2.8106190046768247
-          },
-          "measurement": {
-            "capacity_coordinate": 3.1757814202121453e+122,
-            "kind": "gaussian",
-            "sigma": 3.9776584184203244e-124,
-            "unit": null,
-            "value": 2.9677036022648546e-122,
-            "weighted_step_cdf_quantiles": {
-              "0.025": 2.8899743161519555e-122,
-              "0.160": 2.9285219918249906e-122,
-              "0.500": 2.967622673450945e-122,
-              "0.840": 3.007628784196439e-122,
-              "0.975": 3.045302329664984e-122
-            }
-          },
-          "measurement_display": "2.96770e-122 +/- 3.97766e-124 (weighted mean and std)",
-          "oph_premises": [
-            "capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2)",
-            "candidate N from the closure hypothesis (declared, target-informed map)",
-            "calibration import of hbar, G, and c through l_P"
-          ],
-          "oph_value": 2.8559067788156054e-122,
-          "oph_value_display": "2.85591e-122",
-          "oph_value_exact_rational": null,
-          "prospective_data": "DESI DR3; Euclid (background posterior displays only)",
-          "public_input_ids": [],
-          "quantity": "Lambda l_P^2 = 3 pi/N, N = 3.3001e+122 (candidate b)",
-          "row_id": "lambda_lp2_capacity_candidate_b_desi_dr2_display",
-          "section": "capacity_lambda",
-          "sigma_distance": null,
-          "sigma_distance_kind": "none_not_evaluable",
-          "verdict": "not_evaluable"
-        }
-      ],
-      "title": "Capacity and the cosmological constant"
     },
     {
       "id": "dark_sector",

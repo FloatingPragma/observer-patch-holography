@@ -3,7 +3,7 @@ from model.candidate_laws.contrast_memory_spherical_v1 import candidate as contr
 
 NAME = "interval_echo"
 TITLE = "Interval Echo"
-ROLE = "main"
+ROLE = "experimental"
 SUMMARY = ("A finite patch carries the signed contrast repair, its hand and its interval memory. "
            "A completed handoff filters the fresh closing mark through a bounded first-return walk.")
 DOCUMENTS = {"readme": "README.md", "specification": "SPEC.md"}

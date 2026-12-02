@@ -1,4 +1,4 @@
-"""Register the published Reciprocal Seam observer protocol."""
+"""Register the Reciprocal Seam observer protocol and its versioned replays."""
 
 from model.executable_model.carrier import CELL_SEAMS
 
@@ -7,9 +7,9 @@ from .evidence import JOINT, PREMISES
 
 NAME = 'reciprocal_seam'
 TITLE = 'Reciprocal Seam'
-ROLE = 'experimental'
-SUMMARY = ('Two observers grant the same seam request and compare their own completion readings. '
-           'Signed repair, repeat refusal and whole-stock transport share an executable gateway protocol.')
+ROLE = 'main'
+SUMMARY = ('Reciprocal Seam v3 retains the coupled native measurements and lets each observer '
+           'complete a versioned history from mutually enrolled neighbors’ prior readings.')
 LABELLING = CELL_SEAMS
 BOOKED_PROTOCOL = True
 
@@ -25,34 +25,41 @@ PARAMETERS = {
         'quantity': 'dimensionless seam coupling and exposure giving a whole-stock swap',
     },
     'initial_stock': {
-        'value': 'uniform over the seven basis levels, independently prepared at the enrolled home',
+        'value': 'sharp load 0 or 2 with probability 1/7 each; a five-level single stock with its held reference with probability 5/7',
         'provenance': 'designed',
-        'quantity': 'initial material preparation',
+        'quantity': 'registered material preparation',
     },
-    'request_vote': {
-        'value': 'one fair native strict-write coin per cell, then lowest pending matching colour',
+    'appointment': {
+        'value': 'sealed distinct ballot words, 15/16 endpoint enrollment, support-ordered service and one exclusive sibling reservation',
         'provenance': 'designed',
-        'quantity': 'first-round voting preparation and subsequent local choice rule',
+        'quantity': 'finite primary and terminal scheduling rule',
     },
-    'service_tape': {
-        'value': 'cuts 1–4 grant and serve, 5–7 swap, 8–10 repeat service, 11–13 swap, 14 read',
+    'coupled_current': {
+        'value': 'one common setting H_p = P_p - Q_p on the transported five-level stock',
         'provenance': 'designed',
-        'quantity': 'booked sequence on the three shared gateway matchings',
-    },
-    'receipt_supplies': {
-        'value': 'double at the lower address, vacancy at the higher address',
-        'provenance': 'designed',
-        'quantity': 'orientation of each locally prepared completion witness',
+        'quantity': 'geometric port-to-stock coupling, with calibrated signed exposure and proper chart pulses',
     },
     'terminal_analyzers': {
-        'value': ['X', 'Y', 'Z'],
+        'value': '24 held-code coordinates or two axes on the formed weak stock and its original partner; independent clock and collar cohorts',
         'provenance': 'designed',
-        'quantity': 'matching axes measured on separate preparations in a supplied common weak frame',
+        'quantity': 'registered internal detector settings',
+    },
+    'versioned_observation': {
+        'value': 'start with each owner’s first jointly read home load or isolated seal, '
+                 'append unseen readings from the previous local versions on enrolled gateways, '
+                 'select the lowest native slot for a duplicate, and seal after one empty update',
+        'provenance': 'designed',
+        'quantity': 'v3 classical observer journal rule',
     },
 }
 
 
 def run(argv=None):
-    from .replay import main
+    from argparse import ArgumentParser
+    from . import coupled, replay
+    from .v3 import runner
 
-    return main(argv)
+    p = ArgumentParser(add_help=False)
+    p.add_argument('--version', choices=('v1', 'v2', 'v3'), default='v3')
+    args, rest = p.parse_known_args(argv)
+    return {'v1': replay.main, 'v2': coupled.main, 'v3': runner.main}[args.version](rest)

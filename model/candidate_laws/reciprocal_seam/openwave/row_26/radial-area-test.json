@@ -1,0 +1,67 @@
+{
+  "construction": "Reciprocal Seam v3, Level 1, registered nine-site added guide",
+  "range_receipt_sha256": "ee12b01ff2b21922bea0d722ea9dac4e29a4ed0df40301a8c7bea49d51224d47",
+  "route": [
+    7,
+    5,
+    2,
+    24,
+    27,
+    25,
+    66,
+    67,
+    64
+  ],
+  "readings": [
+    {
+      "source": 5,
+      "receiver": 7,
+      "range_from_rounded_signed_readings": 1.015727,
+      "third_mode_prediction": 0.094624,
+      "held_third_mode": 0.09551214
+    },
+    {
+      "source": 67,
+      "receiver": 7,
+      "range_from_rounded_signed_readings": 7.008419,
+      "third_mode_prediction": 0.122125,
+      "held_third_mode": 0.12142855
+    },
+    {
+      "source": 5,
+      "receiver": 64,
+      "range_from_rounded_signed_readings": 7.025087,
+      "third_mode_prediction": 0.096614,
+      "held_third_mode": 0.09554074
+    },
+    {
+      "source": 67,
+      "receiver": 64,
+      "range_from_rounded_signed_readings": 0.96821,
+      "third_mode_prediction": 0.123447,
+      "held_third_mode": 0.12154499
+    }
+  ],
+  "control_family": "Static spherically symmetric comparison metrics, with the same time and radial line elements and the same one-dimensional guide operation. R is the comparison ball's radial proper distance. The angular metric factor is 1 + (sign/16) h(r/R).",
+  "cases": [
+    {
+      "angular_perturbation": "-1/16",
+      "proper_volume_over_flat_volume": 1,
+      "boundary_area_over_flat_area": 0.9375,
+      "equatorial_circumference_over_2pi_R": 0.968245837
+    },
+    {
+      "angular_perturbation": "0/16",
+      "proper_volume_over_flat_volume": 1,
+      "boundary_area_over_flat_area": 1.0,
+      "equatorial_circumference_over_2pi_R": 1.0
+    },
+    {
+      "angular_perturbation": "1/16",
+      "proper_volume_over_flat_volume": 1,
+      "boundary_area_over_flat_area": 1.0625,
+      "equatorial_circumference_over_2pi_R": 1.030776406
+    }
+  ],
+  "scope": "Tests what the measured one-dimensional guide determines, even granting it as a proper radial ruler. These are kinematic alternatives. No identification of the guide as a bulk wave, a stress source, or an Einstein solution is made."
+}

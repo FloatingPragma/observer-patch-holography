@@ -1,0 +1,107 @@
+{
+  "schema": "reciprocal-seam-v3.landmark-elevation-resolution.v1",
+  "observer_offset": 1597151118,
+  "target_and_two_fixed_offsets": [
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "order_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "fits": [
+    {
+      "depth": 0,
+      "charted_range": 75.0,
+      "versions_per_chart_unit": 0.01557566,
+      "fixed_source_training_timestamps": 24,
+      "largest_calibration_error_versions": 0.22162293,
+      "held_target_timestamps": [
+        {
+          "receiver": 1597150785,
+          "predicted_versions": 0.94153234,
+          "recorded_version": 1
+        },
+        {
+          "receiver": 1597150790,
+          "predicted_versions": 2.79591008,
+          "recorded_version": 3
+        },
+        {
+          "receiver": 1597151107,
+          "predicted_versions": 0.94153234,
+          "recorded_version": 1
+        },
+        {
+          "receiver": 1597151113,
+          "predicted_versions": 1.91158425,
+          "recorded_version": 2
+        },
+        {
+          "receiver": 1597151115,
+          "predicted_versions": 2.89385795,
+          "recorded_version": 3
+        },
+        {
+          "receiver": 1597151117,
+          "predicted_versions": 2.89385795,
+          "recorded_version": 3
+        },
+        {
+          "receiver": 1597151119,
+          "predicted_versions": 1.91158425,
+          "recorded_version": 2
+        }
+      ],
+      "largest_held_error_versions": 0.20408992,
+      "exact_held_versions_after_rounding": 7
+    },
+    {
+      "depth": 40,
+      "charted_range": 85.0,
+      "versions_per_chart_unit": 0.01557566,
+      "fixed_source_training_timestamps": 24,
+      "largest_calibration_error_versions": 0.22162293,
+      "held_target_timestamps": [
+        {
+          "receiver": 1597150785,
+          "predicted_versions": 0.94075637,
+          "recorded_version": 1
+        },
+        {
+          "receiver": 1597150790,
+          "predicted_versions": 2.70263054,
+          "recorded_version": 3
+        },
+        {
+          "receiver": 1597151107,
+          "predicted_versions": 0.94075637,
+          "recorded_version": 1
+        },
+        {
+          "receiver": 1597151113,
+          "predicted_versions": 1.84926262,
+          "recorded_version": 2
+        },
+        {
+          "receiver": 1597151115,
+          "predicted_versions": 2.79939992,
+          "recorded_version": 3
+        },
+        {
+          "receiver": 1597151117,
+          "predicted_versions": 2.79939992,
+          "recorded_version": 3
+        },
+        {
+          "receiver": 1597151119,
+          "predicted_versions": 1.84926262,
+          "recorded_version": 2
+        }
+      ],
+      "largest_held_error_versions": 0.29736946,
+      "exact_held_versions_after_rounding": 7
+    }
+  ],
+  "largest_difference_between_held_predictions_versions": 0.09445803,
+  "scope": "Finite-range Euclidean pulse timing witness on the earlier chart positions. The three fixed emitters calibrate additive emission and receiver offsets and one positive common time per chart unit by least squares. One central target timestamp fixes its unknown emission epoch. The remaining seven target timings are held out. Rounding continuous predictions to whole journal versions is a hypothetical acquisition rule. The native archive has ordinal first receipts and supplies no sub-version field phase, surveyed physical array or proper clock for these sharp reports."
+}

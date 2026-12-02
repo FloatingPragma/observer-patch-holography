@@ -56,6 +56,12 @@ def topology(level, root):
 
 def audit_records(library_path, rows, adjacent, back):
     """Read both ends of every archived event with the release's independent audit."""
+    owners = len(adjacent)
+    if (owners == 0 or rows.shape != (owners, ROW_BYTES) or rows.dtype != np.uint8
+            or adjacent.shape != (owners, 3) or adjacent.dtype != np.dtype("<u4")
+            or back.shape != adjacent.shape or back.dtype != np.uint8
+            or not all(a.flags.c_contiguous for a in (rows, adjacent, back))):
+        raise ValueError("Wrong typed row or gateway arrays for the native readback")
     library = ctypes.CDLL(str(library_path))
     check = library.audit
     count = ctypes.c_uint64
@@ -63,7 +69,6 @@ def audit_records(library_path, rows, adjacent, back):
     check.argtypes = [pointer] * 5 + [count, count, pointer]
     check.restype = None
     totals = (count * 32)()
-    owners = len(adjacent)
     check(rows.ctypes.data, adjacent.ctypes.data, back.ctypes.data, None, None,
           owners, owners, ctypes.addressof(totals))
     if totals[26] or totals[27] or totals[29] != owners:
@@ -87,13 +92,14 @@ def audit_records(library_path, rows, adjacent, back):
     }
 
 
-def replay(level, seed, fixture):
-    """Compile the released kernel and read back a small native sphere."""
+def generate(level, seed, fixture):
+    """Execute the bound kernel and geometry, before applying any outcome test."""
     if sys.byteorder != "little":
         raise ValueError("The released kernel requires little-endian geometry and row offsets")
     arrays = topology(level, fixture["native_root"])
-    adjacent, back, _, _ = arrays
-    owners = len(adjacent)
+    owners = len(arrays[0])
+    if set(fixture["source_sha256"]) != {"joined_run.cpp", "verify_rows.cpp", "joined_decode.py"}:
+        raise ValueError("The kernel, decoder and cross-end verifier require source bindings")
     for name, expected in fixture["source_sha256"].items():
         if sha256((HERE / name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Release source differs from its recorded hash: {name}")
@@ -106,14 +112,11 @@ def replay(level, seed, fixture):
         work = Path(folder)
         for name, array in zip(GEOMETRY_FILES, arrays):
             array.tofile(work / name)
-        kernel, verifier = work / "joined_run", work / "verify_rows.so"
+        kernel = work / "joined_run"
         # The finite pilot needs no OpenMP runtime. The serial build uses the same
         # kernel and the release receipt checks its complete output.
-        compile_command = ["c++", "-O2", "-std=c++17"]
-        subprocess.run([*compile_command, HERE / "joined_run.cpp", "-o", kernel],
+        subprocess.run(["c++", "-O2", "-std=c++17", HERE / "joined_run.cpp", "-o", kernel],
                        check=True)
-        subprocess.run([*compile_command, "-shared", "-fPIC", HERE / "verify_rows.cpp",
-                        "-o", verifier], check=True)
         rows_path, summary_path = work / "rows.u8", work / "summary.json"
         subprocess.run([
             kernel, "--owners", str(owners), "--seed", str(seed), "--keys", "implicit",
@@ -124,9 +127,19 @@ def replay(level, seed, fixture):
         row_bytes = rows_path.read_bytes()
         rows = np.frombuffer(row_bytes, dtype=np.uint8).reshape(owners, ROW_BYTES)
         summary = json.loads(summary_path.read_text())
-        audit = audit_records(verifier, rows, adjacent, back)
+    return rows, arrays, summary
 
-    rows_hash = sha256(row_bytes).hexdigest()
+
+def replay(level, seed, fixture):
+    """Compile the released kernel and verify the complete deposited observer history."""
+    rows, arrays, summary = generate(level, seed, fixture)
+    with TemporaryDirectory(prefix="reciprocal-seam-verify-") as folder:
+        verifier = Path(folder) / "verify_rows.so"
+        subprocess.run(["c++", "-O2", "-std=c++17", "-shared", "-fPIC", HERE / "verify_rows.cpp",
+                        "-o", verifier], check=True)
+        audit = audit_records(verifier, rows, arrays[0], arrays[1])
+
+    rows_hash = sha256(rows.tobytes()).hexdigest()
     recorded_pilot = (level, seed) == (fixture["level"], fixture["seed"])
     if recorded_pilot:
         expected_audit = {key: fixture["audit"][key] for key in audit}

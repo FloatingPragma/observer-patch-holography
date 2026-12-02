@@ -1,0 +1,106 @@
+{
+  "accepted_seam": [
+    1,
+    0
+  ],
+  "route_after_commit": [
+    [
+      1,
+      82
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      10,
+      20
+    ]
+  ],
+  "observer_cells": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      6
+    ]
+  ],
+  "private_read_ports": [
+    20,
+    82
+  ],
+  "auxiliary_seams": [
+    [
+      12,
+      13
+    ],
+    [
+      72,
+      73
+    ]
+  ],
+  "arrival_orders_checked_per_arm": 2,
+  "local_read_orders_checked_per_arrival_order": 2,
+  "table_entry_order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "independent_joint_extension": [
+    "9/16",
+    "3/16",
+    "3/16",
+    "1/16"
+  ],
+  "decoder_arms": {
+    "aligned": {
+      "complete_leaves_per_order": 64,
+      "raw_weight_per_leaf": "1/64",
+      "marginal_first": [
+        "3/8",
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "marginal_second": [
+        "3/8",
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "joint_errors_given_either_shared_bit": [
+        "5/8",
+        "1/8",
+        "1/8",
+        "1/8"
+      ],
+      "private_record_agreement": "3/4"
+    },
+    "reversed": {
+      "complete_leaves_per_order": 64,
+      "raw_weight_per_leaf": "1/64",
+      "marginal_first": [
+        "3/8",
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "marginal_second": [
+        "3/8",
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "joint_errors_given_either_shared_bit": [
+        "1/2",
+        "1/4",
+        "1/4",
+        "0"
+      ],
+      "private_record_agreement": "1/2"
+    }
+  }
+}

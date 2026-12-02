@@ -1,0 +1,311 @@
+{
+  "law": "Reciprocal Seam v3",
+  "input_receipt": "core-bookings.json",
+  "input_receipt_sha256": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+  "native_address_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "population": "Two preselected disjoint births of the 21 with two later services at each endpoint in the registered Level 202 radius-64 neighborhood.",
+  "selected_births_and_quiet_contacts": [
+    {
+      "endpoints": [
+        1597149965,
+        1597149967
+      ],
+      "formation_rank": 1,
+      "formation_loads": [
+        2,
+        0
+      ],
+      "later_contacts_by_endpoint": [
+        [
+          {
+            "peer_offset": 1597149962,
+            "rank": 2,
+            "own_load": 1,
+            "peer_load": 0,
+            "decision": "quiet"
+          },
+          {
+            "peer_offset": 1597149957,
+            "rank": 3,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          }
+        ],
+        [
+          {
+            "peer_offset": 1597149964,
+            "rank": 4,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          },
+          {
+            "peer_offset": 1597149966,
+            "rank": 14,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          }
+        ]
+      ]
+    },
+    {
+      "endpoints": [
+        1597173462,
+        1597173463
+      ],
+      "formation_rank": 10,
+      "formation_loads": [
+        0,
+        2
+      ],
+      "later_contacts_by_endpoint": [
+        [
+          {
+            "peer_offset": 1597173417,
+            "rank": 29,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          },
+          {
+            "peer_offset": 1597173468,
+            "rank": 30,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          }
+        ],
+        [
+          {
+            "peer_offset": 1597173460,
+            "rank": 11,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          },
+          {
+            "peer_offset": 1597173461,
+            "rank": 12,
+            "own_load": 1,
+            "peer_load": 0,
+            "decision": "quiet"
+          }
+        ]
+      ]
+    }
+  ],
+  "apparatus": "Add a local projective weak Z meter at the higher-address partner immediately after its strict repair. Use the same aligned three-outcome Z analyzer at the lower-address original endpoint after all ordinary primary services, before terminal bookings. Each arm retains every repeat and compares both addressed reports.",
+  "quiet_return": "The exact seven-level write followed by the quiet contrast guard and unwrite equals the identity on all 47 quiet basis columns and zero on strict columns. Tensoring this identity with the spectator identity preserves the conditioned branch through each listed contact.",
+  "controls": "Each formed source is contracted from its native strict write, tracing its collar. The sham independently replaces each pair by the product of its own two marginals before the early measurement.",
+  "sampler": {
+    "numpy_bit_generator": "PCG64",
+    "seed_sequence": [
+      202612020219,
+      "arm_index"
+    ],
+    "arm_order": [
+      "formed",
+      "product_of_marginals"
+    ],
+    "independent_matched_preparations_per_arm": 1024
+  },
+  "outcome_order": [
+    "lower",
+    "upper",
+    "outside"
+  ],
+  "reading_order": "Single-pair matrix rows are partner heralds; columns are candidate releases. In cohort labels the two readings follow selected birth order. Unlisted outcomes have exact probability and observed count zero.",
+  "arms": {
+    "formed": {
+      "one_pair_joint_probability": [
+        [
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "1/2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "unconditioned_lower_at_release_per_candidate": {
+        "probability": "1/2",
+        "observed_by_birth": [
+          503,
+          536
+        ]
+      },
+      "cohorts": {
+        "lower,lower": {
+          "herald_probability": "1/4",
+          "observed": 240,
+          "release": {
+            "upper,upper": {
+              "conditional_probability": "1",
+              "observed": 240
+            }
+          }
+        },
+        "lower,upper": {
+          "herald_probability": "1/4",
+          "observed": 281,
+          "release": {
+            "upper,lower": {
+              "conditional_probability": "1",
+              "observed": 281
+            }
+          }
+        },
+        "upper,lower": {
+          "herald_probability": "1/4",
+          "observed": 248,
+          "release": {
+            "lower,upper": {
+              "conditional_probability": "1",
+              "observed": 248
+            }
+          }
+        },
+        "upper,upper": {
+          "herald_probability": "1/4",
+          "observed": 255,
+          "release": {
+            "lower,lower": {
+              "conditional_probability": "1",
+              "observed": 255
+            }
+          }
+        }
+      },
+      "outside_in_any_record": 0,
+      "all_ordered_four_byte_records_sha256": "f24ae738e3e03f0c898a8c871d714cc93f60ceb085d912d979c6113614b9faa9"
+    },
+    "product_of_marginals": {
+      "one_pair_joint_probability": [
+        [
+          "1/4",
+          "1/4",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "unconditioned_lower_at_release_per_candidate": {
+        "probability": "1/2",
+        "observed_by_birth": [
+          506,
+          516
+        ]
+      },
+      "cohorts": {
+        "lower,lower": {
+          "herald_probability": "1/4",
+          "observed": 267,
+          "release": {
+            "lower,lower": {
+              "conditional_probability": "1/4",
+              "observed": 62
+            },
+            "lower,upper": {
+              "conditional_probability": "1/4",
+              "observed": 57
+            },
+            "upper,lower": {
+              "conditional_probability": "1/4",
+              "observed": 70
+            },
+            "upper,upper": {
+              "conditional_probability": "1/4",
+              "observed": 78
+            }
+          }
+        },
+        "lower,upper": {
+          "herald_probability": "1/4",
+          "observed": 240,
+          "release": {
+            "lower,lower": {
+              "conditional_probability": "1/4",
+              "observed": 64
+            },
+            "lower,upper": {
+              "conditional_probability": "1/4",
+              "observed": 61
+            },
+            "upper,lower": {
+              "conditional_probability": "1/4",
+              "observed": 54
+            },
+            "upper,upper": {
+              "conditional_probability": "1/4",
+              "observed": 61
+            }
+          }
+        },
+        "upper,lower": {
+          "herald_probability": "1/4",
+          "observed": 249,
+          "release": {
+            "lower,lower": {
+              "conditional_probability": "1/4",
+              "observed": 63
+            },
+            "lower,upper": {
+              "conditional_probability": "1/4",
+              "observed": 66
+            },
+            "upper,lower": {
+              "conditional_probability": "1/4",
+              "observed": 62
+            },
+            "upper,upper": {
+              "conditional_probability": "1/4",
+              "observed": 58
+            }
+          }
+        },
+        "upper,upper": {
+          "herald_probability": "1/4",
+          "observed": 268,
+          "release": {
+            "lower,lower": {
+              "conditional_probability": "1/4",
+              "observed": 75
+            },
+            "lower,upper": {
+              "conditional_probability": "1/4",
+              "observed": 58
+            },
+            "upper,lower": {
+              "conditional_probability": "1/4",
+              "observed": 66
+            },
+            "upper,upper": {
+              "conditional_probability": "1/4",
+              "observed": 69
+            }
+          }
+        }
+      },
+      "outside_in_any_record": 0,
+      "all_ordered_four_byte_records_sha256": "ae0764a3f4bd73e4f26e47582f6e52a1bef245d9a2ac85d71994610aab596e8c"
+    }
+  },
+  "scope": "The sharp contacts are archived. The two-time Z readings are newly simulated on matched preparations. A Z-diagonal anticorrelated mixture also passes this test. The released weak component remains localized at its original endpoint on this finite primary interval. Charge in SI, energy, generation and transport require further measurements."
+}

@@ -7,8 +7,8 @@ claims. These artifacts let a reader recompute the
 finite and numerical parts, inspect their inputs, and see which physical bridge
 each result requires.
 
-The candidate executable model is [A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md),
-whose contrast-memory law is a candidate native repair law. This directory
+The main candidate law of the executable model is the
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md). This directory
 contains supporting component calculations; their source-specific hypotheses
 are stated individually.
 

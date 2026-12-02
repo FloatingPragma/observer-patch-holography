@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 from energy_release import HERE, exact, pair_after, unbounded, stroke_records
-from energy_routes import apparatus, public_capacity, rotate
+from energy_routes import apparatus, rotate
 
 
 def test_stochastic_energy_contact_from_the_four_state_matrix():
@@ -146,12 +146,6 @@ def test_tomography_and_evolution_of_every_region():
     # positions visible in the rotated region.
     np.testing.assert_equal(x.diagonal(), [0, 0])
     assert z[0, 0] != z[1, 1]
-    # Dropping the stroke count makes rotations of a word indistinguishable.
-    policy = json.loads((HERE / "protocol.json").read_text())
-    caps = public_capacity(policy)
-    assert [
-        caps[k]["M0"] for k in ("collective", "one", "any_two", "count_hidden")
-    ] == [8, 2, 4, 4]
 
 
 def test_clock_counts_actual_read_changes_and_moves_the_three_native_axes():

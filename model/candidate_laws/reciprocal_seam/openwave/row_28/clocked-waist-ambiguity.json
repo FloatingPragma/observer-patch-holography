@@ -1,0 +1,72 @@
+{
+  "scope": "Central sharp journal through version 16 and conditional tagged return instrument on its actual dependencies. Proper-time normalization and placements are countermodel assumptions.",
+  "receiver_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "input_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "input_material_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "last_version_tested": 16,
+  "central_archived_first_receipts_compared": 344,
+  "original_events_in_tip_past": 1951,
+  "direct_returns": {
+    "2": 3,
+    "4": 5,
+    "6": 6,
+    "8": 5,
+    "10": 9,
+    "12": 15,
+    "14": 19,
+    "16": 22
+  },
+  "ordered_transverse_readings_compared": 46,
+  "reverse_order_disagreements": [
+    [
+      4,
+      1597151115,
+      1597151117,
+      6,
+      8
+    ]
+  ],
+  "common_local_rule": "Transmit the recorded snapshot at the supplying appointment. Admit it at the recipient's next appointment.",
+  "common_off_center_static_lapse": 0.999511599,
+  "curvature_models": [
+    {
+      "assigned_horizon_radius": 2,
+      "horizon_area_over_pi": 16,
+      "waist_areas_over_pi_at_2_4_8": [
+        3.416836273,
+        9.280410534,
+        14.869586802
+      ],
+      "second_to_first_waist_ratio": 2.716082889,
+      "horizon_area_over_pi_if_proper_waists_measured": 16.0,
+      "held_8_pulse_area_over_pi_from_first_two": 14.869586802,
+      "hypothetical_prompt_radar_duration_to_shell": 0.125040714,
+      "horizon_radius_from_prompt_radar_and_lapse_control": 2.0,
+      "maximum_link_flight_in_replay": 0.124335504,
+      "all_station_distances_bounded_by": 0.12512219,
+      "joint_observation_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac"
+    },
+    {
+      "assigned_horizon_radius": 4,
+      "horizon_area_over_pi": 64,
+      "waist_areas_over_pi_at_2_4_8": [
+        3.839049676,
+        13.66734509,
+        37.121642137
+      ],
+      "second_to_first_waist_ratio": 3.560085501,
+      "horizon_area_over_pi_if_proper_waists_measured": 64.0,
+      "held_8_pulse_area_over_pi_from_first_two": 37.121642137,
+      "hypothetical_prompt_radar_duration_to_shell": 0.250081428,
+      "horizon_radius_from_prompt_radar_and_lapse_control": 4.0,
+      "maximum_link_flight_in_replay": 0.248671008,
+      "all_station_distances_bounded_by": 0.250244379,
+      "joint_observation_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac"
+    }
+  ]
+}

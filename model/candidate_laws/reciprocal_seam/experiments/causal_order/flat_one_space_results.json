@@ -1,0 +1,90 @@
+{
+  "input_uncompressed_sha256": "f175d66a396ac4e3e3fc8ed3c093dd7cdae30de16c042833ed13754fbf98707d",
+  "premise": "An exact Minkowski order embedding must preserve and reflect causal order. In flat 1+1 its future cone is coordinatewise increase in u=t+x and v=t-x. Use units in which the null speed is one.",
+  "argument": "On this five-event antichain, u increases exactly when v decreases. Otherwise two roots would be comparable. The predecessors of any single event among these roots form the intersection of a prefix in u and a suffix in u, hence a contiguous segment. Each of the five two-root segments would require a distinct adjacency in one linear ordering of the five roots. Every such ordering has only four adjacencies.",
+  "scope": "This obstruction applies to an exact global order embedding into ordinary flat Minkowski 1+1 with arbitrary real event positions and times. It leaves curved geometries, different spatial topologies, approximate coarse descriptions and higher-dimensional embeddings to their own tests.",
+  "arms": {
+    "source_0_2": {
+      "antichain": [
+        "p/0",
+        "p/64",
+        "p/48",
+        "p/32",
+        "p/16"
+      ],
+      "restricted_past_of_seams": {
+        "s/0/64": [
+          "p/0",
+          "p/64"
+        ],
+        "s/48/64": [
+          "p/48",
+          "p/64"
+        ],
+        "s/32/48": [
+          "p/32",
+          "p/48"
+        ],
+        "s/16/32": [
+          "p/16",
+          "p/32"
+        ],
+        "s/0/16": [
+          "p/0",
+          "p/16"
+        ]
+      },
+      "linear_orders_by_number_of_realized_adjacent_pairs": {
+        "0": 10,
+        "1": 20,
+        "2": 60,
+        "3": 20,
+        "4": 10
+      },
+      "required_pairs": 5,
+      "linear_orders_realizing_all_pairs": 0,
+      "exact_flat_1_plus_1_order_embedding_exists": false
+    },
+    "source_2_0": {
+      "antichain": [
+        "p/0",
+        "p/64",
+        "p/48",
+        "p/32",
+        "p/16"
+      ],
+      "restricted_past_of_seams": {
+        "s/0/64": [
+          "p/0",
+          "p/64"
+        ],
+        "s/48/64": [
+          "p/48",
+          "p/64"
+        ],
+        "s/32/48": [
+          "p/32",
+          "p/48"
+        ],
+        "s/16/32": [
+          "p/16",
+          "p/32"
+        ],
+        "s/0/16": [
+          "p/0",
+          "p/16"
+        ]
+      },
+      "linear_orders_by_number_of_realized_adjacent_pairs": {
+        "0": 10,
+        "1": 20,
+        "2": 60,
+        "3": 20,
+        "4": 10
+      },
+      "required_pairs": 5,
+      "linear_orders_realizing_all_pairs": 0,
+      "exact_flat_1_plus_1_order_embedding_exists": false
+    }
+  }
+}

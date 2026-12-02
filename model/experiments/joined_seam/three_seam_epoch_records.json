@@ -1,0 +1,5079 @@
+{
+  "address_keyed_order_classes": [
+    [
+      "AGB"
+    ],
+    [
+      "ABG",
+      "BAG"
+    ],
+    [
+      "GAB",
+      "GBA"
+    ],
+    [
+      "BGA"
+    ]
+  ],
+  "all_order_agreement_material_columns": 2375,
+  "all_order_agreement_sharp_load_classes": 71,
+  "checked_source_columns_per_number_of_writes": {
+    "ABG": [
+      2137,
+      260,
+      4
+    ],
+    "AGB": [
+      2137,
+      260,
+      4
+    ],
+    "BAG": [
+      2137,
+      260,
+      4
+    ],
+    "BGA": [
+      2137,
+      260,
+      4
+    ],
+    "GAB": [
+      2137,
+      262,
+      2
+    ],
+    "GBA": [
+      2137,
+      262,
+      2
+    ]
+  },
+  "coherent_two_collar_phase_weights": {
+    "+1,+1": {
+      "+1,+1": "1",
+      "+1,-1": "0",
+      "-1,+1": "0",
+      "-1,-1": "0"
+    },
+    "+1,-1": {
+      "+1,+1": "0",
+      "+1,-1": "1",
+      "-1,+1": "0",
+      "-1,-1": "0"
+    },
+    "-1,+1": {
+      "+1,+1": "0",
+      "+1,-1": "0",
+      "-1,+1": "1",
+      "-1,-1": "0"
+    },
+    "-1,-1": {
+      "+1,+1": "0",
+      "+1,-1": "0",
+      "-1,+1": "0",
+      "-1,-1": "1"
+    }
+  },
+  "collar_address_order": [
+    "A",
+    "G",
+    "B"
+  ],
+  "collar_index_fields": [
+    "coin",
+    "signed_contrast"
+  ],
+  "differing_columns_by_order_pair": {
+    "ABG": {
+      "ABG": 0,
+      "AGB": 12,
+      "BAG": 0,
+      "BGA": 12,
+      "GAB": 26,
+      "GBA": 26
+    },
+    "AGB": {
+      "ABG": 12,
+      "AGB": 0,
+      "BAG": 12,
+      "BGA": 24,
+      "GAB": 14,
+      "GBA": 14
+    },
+    "BAG": {
+      "ABG": 0,
+      "AGB": 12,
+      "BAG": 0,
+      "BGA": 12,
+      "GAB": 26,
+      "GBA": 26
+    },
+    "BGA": {
+      "ABG": 12,
+      "AGB": 24,
+      "BAG": 12,
+      "BGA": 0,
+      "GAB": 14,
+      "GBA": 14
+    },
+    "GAB": {
+      "ABG": 26,
+      "AGB": 14,
+      "BAG": 26,
+      "BGA": 14,
+      "GAB": 0,
+      "GBA": 0
+    },
+    "GBA": {
+      "ABG": 26,
+      "AGB": 14,
+      "BAG": 26,
+      "BGA": 14,
+      "GAB": 0,
+      "GBA": 0
+    }
+  },
+  "exact_clock_records_all_orders": {
+    "angle": "3*sqrt(5)*pi/20 + 3*pi/4",
+    "cosine_read": [
+      "cos(pi*(3*sqrt(5)/20 + 3/4))/2 + 1/2",
+      "1/2 - cos(pi*(3*sqrt(5)/20 + 3/4))/2"
+    ],
+    "exposure_in_pi_units": 3,
+    "sine_read": [
+      "sin(pi*(3*sqrt(5)/20 + 3/4))/2 + 1/2",
+      "1/2 - sin(pi*(3*sqrt(5)/20 + 3/4))/2"
+    ]
+  },
+  "full_control_tapes": {
+    "port_1_doubled": {
+      "ABG": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              4,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              4,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              5,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              5,
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "quiet",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "G"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "AGB": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              4,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              4,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              5,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              5,
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "quiet",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "B"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "BAG": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              4,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              4,
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              5,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              null
+            ],
+            "stocks": [
+              5,
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "quiet",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "quiet",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "G"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "BGA": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "quiet",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "A"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "GAB": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "B"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "GBA": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "A"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    "port_82_doubled": {
+      "ABG": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "quiet",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "G"
+          }
+        ],
+        "source_loads": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "AGB": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "quiet",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "B"
+          }
+        ],
+        "source_loads": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "BAG": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "G"
+          }
+        ],
+        "source_loads": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "BGA": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              0,
+              0,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "A"
+          }
+        ],
+        "source_loads": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "GAB": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "B"
+          }
+        ],
+        "source_loads": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "GBA": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "A"
+          }
+        ],
+        "source_loads": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    "ports_0_and_82_doubled": {
+      "ABG": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "G"
+          }
+        ],
+        "source_loads": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          6,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "AGB": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "commit",
+            "seam": "B"
+          }
+        ],
+        "source_loads": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          6,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "BAG": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "G"
+          }
+        ],
+        "source_loads": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          6,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "BGA": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                0,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                2
+              ],
+              null,
+              [
+                1,
+                2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "commit",
+            "seam": "A"
+          }
+        ],
+        "source_loads": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          6,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "GAB": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              6,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              6,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              6,
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              6,
+              5,
+              4,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "B"
+          }
+        ],
+        "source_loads": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          6,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      "GBA": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              6,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              6,
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              6,
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                -2
+              ],
+              null
+            ],
+            "stocks": [
+              6,
+              5,
+              4,
+              0
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "A"
+          }
+        ],
+        "source_loads": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "source_stocks": [
+          6,
+          0,
+          6,
+          0
+        ],
+        "terminal_loads": [
+          2,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    "ports_1_and_83_doubled": {
+      "ABG": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "G"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          6
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "AGB": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "commit",
+            "seam": "B"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          6
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "BAG": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "commit",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "G"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          6
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "BGA": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              4,
+              5,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "-1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                0,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                0,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          {
+            "amplitude": "1/4",
+            "collars_by_address": [
+              [
+                1,
+                -2
+              ],
+              null,
+              [
+                1,
+                -2
+              ]
+            ],
+            "stocks": [
+              5,
+              4,
+              5,
+              4
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "commit",
+          "B": "commit",
+          "G": "quiet"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "commit",
+            "seam": "A"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          6
+        ],
+        "terminal_loads": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "GAB": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              6
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              6
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "A"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "B"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          6
+        ],
+        "terminal_loads": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "GBA": {
+        "coherent_terminal_column": [
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "amplitude": "1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              6
+            ]
+          },
+          {
+            "amplitude": "-1/2",
+            "collars_by_address": [
+              null,
+              [
+                1,
+                2
+              ],
+              null
+            ],
+            "stocks": [
+              0,
+              5,
+              4,
+              6
+            ]
+          }
+        ],
+        "pre_epoch_request_arrival_order": [
+          "A",
+          "G",
+          "B"
+        ],
+        "results_by_address": {
+          "A": "quiet",
+          "B": "quiet",
+          "G": "commit"
+        },
+        "service_log": [
+          {
+            "end_time_in_pi_units": 1,
+            "result": "commit",
+            "seam": "G"
+          },
+          {
+            "end_time_in_pi_units": 2,
+            "result": "quiet",
+            "seam": "B"
+          },
+          {
+            "end_time_in_pi_units": 3,
+            "result": "quiet",
+            "seam": "A"
+          }
+        ],
+        "source_loads": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "source_stocks": [
+          0,
+          6,
+          0,
+          6
+        ],
+        "terminal_loads": [
+          0,
+          1,
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "hand_lift": {
+    "blank_input_columns": 196,
+    "distinct_written_indices": 408,
+    "levels_per_port": 14
+  },
+  "initial_loads_with_overlapping_ready_seams": [
+    [
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      0,
+      2,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      2,
+      1
+    ],
+    [
+      2,
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      0,
+      2
+    ]
+  ],
+  "ports": [
+    0,
+    1,
+    82,
+    83
+  ],
+  "seams_by_label": {
+    "A": [
+      0,
+      1
+    ],
+    "B": [
+      82,
+      83
+    ],
+    "G": [
+      1,
+      82
+    ]
+  },
+  "source_basis_column_count": 2401,
+  "tape_sha256_by_order": {
+    "ABG": "21a38ef68ad203bb4656e034746a38867d37a73702155fe915b3a1aba40b2e69",
+    "AGB": "5f3fb50524d00875e1dd9ab6957ebb4e13d239dff92bca913f54bd6f9d4e4957",
+    "BAG": "af5034047dde2be610e37fe97da718f034f0289130f00c69fbe2d2db03836c20",
+    "BGA": "2fdae377f8ab14465faf0081f38ab729c43639cb4149dbd2f997d7b07ea17460",
+    "GAB": "0caaa1da8927a011e98343d64cc7dac33580c93bb80341da71d867862f1ecfd3",
+    "GBA": "f88a3d6469a5910c1b5375ac65638d684846ab9f20a20179f575cac734aa5151"
+  }
+}

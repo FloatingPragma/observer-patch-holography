@@ -52,7 +52,7 @@ Apply the [choice test](#the-forced-or-chosen-test) at design time. [Row 4 decis
 - Nothing in this repository authorizes an agent to post upstream, open or update an upstream pull request, propose
   or move the pin, or record a cell award. Research authorization covers local work, and the owner's authorization
   of one version does not extend to another.
-- Contributors bring M10 work to this repository, and the owner files it upstream. A collaborator's draft pull
+- Contributors prepare each completed row here. The human owner files its upstream pull request. A collaborator's draft pull
   request to OpenWave is merged here and closed upstream until the owner files the result.
 - The upstream [M10 agent orientation][orientation3] states the working rules of the column: "These bind the
   author's agents exactly as they bind the maintainers'." Its first rule is to read the open pull request's
@@ -1144,13 +1144,28 @@ after the maintainers decide.
 
 ## 11. The packet
 
-A candidate's research evidence, local reviews and research HOLD packets live in `model/candidate_laws/<law>/openwave/`.
-The scorecard's OpenWave entries cite that evidence. Requested submission preparations belong in the
-[submission archive](../openwave/README.md) under `openwave/YYYY-MM-DD-row-NN-under-preparation/`.
-Each result row has its own package and PR. Use the preparation date while preparing, the filing date for submitted
-packages and the finalization date for ready packages. Add the PR number once assigned. Record the PR text, exact platform changes,
-source pin, candidate preparation, replay commands, input data and simulator link as applicable. Preserve the filed
-version and record the maintainer decision separately. A scientific packet contains the following material.
+A candidate's research evidence, independent scientific review and HOLD findings live in `model/candidate_laws/<law>/openwave/`.
+The scorecard cites that evidence. First audit the actual observer measurements and derivation against every clause
+of the official row on the named law. Once that scientific audit supports full credit, prepare
+`openwave/<n>/PR.md` in the [submission archive](../openwave/README.md). Use the decimal row number, for example
+`openwave/28/PR.md`. This file is the proposed upstream PR text. Include the necessary data alongside it, with
+the exact source, outgoing diff, controls, receipts and replay. For a large archive, include the inputs needed
+for the bounded headline check and link the full data through an immutable, checksum-verified manifest.
+
+**Theorem-led rows.** Give the complete derivation in readable mathematics and in formal statements. Trace each
+premise to an observer measurement or an earlier proved implication on the same construction and domain. Link
+each formal implication to its named Lean declaration and proof at an immutable revision, with the command that
+checks the proof. Identify how the measured quantities instantiate the formal hypotheses. Carry calibrations,
+uncertainties and refinement bounds to the row's conclusion. A reader should be able to follow the argument
+in `PR.md` and use the linked formal derivation to verify every theorem step.
+
+**Atlas explanation and filing.** Give each completed row its own illustrated HTML page in `experiment-atlas/`.
+Link it from the OpenWave tab at the row and from `PR.md`. Use the overview page's beginner style. Start with
+what the observers measured, compared and recorded by shared agreement, then explain what follows and what
+outcome would challenge it. Audit the exact outgoing package, including that page, against sections 9 and 10. Give the
+human owner the reviewed `PR.md`, audit and Atlas links for each cleared row. The owner files its PR. Record
+the filing date, URL and eventual maintainer decision with the packet. Existing dated packages document
+earlier preparations and filings.
 
 | Artifact | Required contents |
 | --- | --- |
@@ -1249,6 +1264,8 @@ What the maintainers do with a filing shapes it:
 - Choices the outcome turns on: <each with its alternative, the outcome under it, and what was known when it was chosen>
 - Method and replay: <method note, command, expected output and runtime>
 - Review and scoped findings: <audit and completed submission checklist>
+- Theorem-led result, if applicable: <complete informal argument, measured premises and named Lean proofs>
+- Beginner-friendly Atlas page: <link and the observer comparison it explains>
 - Simulation or visualization: <owner-supplied URL and what it shows>
 ```
 
@@ -1275,9 +1292,9 @@ What the maintainers do with a filing shapes it:
    its supporting material, including any pin proposal and cover text. When the claim, the source files, the evidence or
    the outgoing text changes, Codex rechecks the affected items and records a new version-bound verdict.
 6. **Release the source and the pull request together.** The owner's final authorization of the cleared version
-   makes it **READY TO SEND**. Push the audited commit to this repository, download that commit without credentials,
-   verify the packet files against the manifest and run the replay, then open the matching OpenWave pull request
-   with source links naming that commit. If public verification fails, the package waits. Record the source and
+   makes it **READY TO SEND**. Publish the audited commit to this repository, download that commit without credentials,
+   verify the packet files against the manifest and run the replay. The human owner opens the matching OpenWave pull
+   request using `PR.md` and source links naming that commit. If public verification fails, the package waits. Record the source and
    pull-request links with the packet, and later the maintainers' decision and the cell revision.
 7. **Run the upstream linters.** In the upstream checkout, run `python3 dev_docs/utils/check_roadmaps.py` for
    roadmap changes and `python3 dev_docs/utils/check_models_md.py` for matrix or count changes. Read the outputs,

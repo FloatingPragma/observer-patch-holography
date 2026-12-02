@@ -1,0 +1,81 @@
+{
+  "origin_count": 1307271,
+  "last_exact_version": 1535,
+  "first_halo_version": null,
+  "deepest_origin_key_offset": 851968,
+  "deepest_origin_load": 2,
+  "direct_signal_replay": {
+    "dispatch_orders": 2,
+    "matched_handoffs_in_each_order": 1535,
+    "received_sharp_load": 2,
+    "visited_core_owners_in_each_order": 1307269
+  },
+  "supplier_offsets_by_native_slot": [
+    262144,
+    3,
+    65536
+  ],
+  "release": "20261201-versioned-v3",
+  "base_release": "20261201-coupled-v2",
+  "level": 8,
+  "base_seed": 2026120113,
+  "reporting_owners": 1310720,
+  "buffered_owners": 1310720,
+  "observer_native_address": "0",
+  "key_offset_base": "0",
+  "scope": "Preselected observer 0's complete history and closure seal on the complete level-8 sphere.",
+  "closure_certified": true,
+  "seal_version": 1536,
+  "method": "Exact per-origin arrival and lowest-slot supplier on all mutually enrolled native gateways. The farthest source was propagated forward in two distinct sender orders. The first twelve receiver versions were separately executed under two asynchronous schedules.",
+  "native_input_provenance": {
+    "release": "20261201-coupled-v2",
+    "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "boundary_header_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+    "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "geometry_sha256": {
+      "neighbors.u32": "7c6fdccacd61887d70e4138d8a30e23966d591088044e76e69e766b4122422e3",
+      "reverse.u8": "3edfb6fc0dc14f9124e1a5b60cde4401c56d53ccc1bff00153e8fd6a1ad4f66b",
+      "ports.u8": "cfec7593d09cf122aa380e0f63c64caec0468ef69ffd1015c981b7984b608b5a"
+    },
+    "rows_sha256": "8cfda2a3b43ba1e30a7eaa1cd5c7583dbf7b25485ac523f18455b1b53ebdc254"
+  },
+  "enrolled_seams_on_sphere": 1727513,
+  "load_counts": [
+    186402,
+    933737,
+    187132
+  ],
+  "ingress_counts_slots_0_1_2_self": [
+    529299,
+    3,
+    777968,
+    1
+  ],
+  "asynchronous_control": {
+    "last_checked_version": 12,
+    "origins_compared": 156,
+    "orders": [
+      "ascending",
+      "descending"
+    ],
+    "dispatch_sha256": [
+      "0c67e7bee806f62ea1392e9ec051156b25be334f67372014a7dfb3cc87f6edf2",
+      "c8288185efaaf10f8dd907344dc0c63b422a47774edd5a3bb173818fc18b65e8"
+    ]
+  },
+  "journal": "level8-observer0-journal.npz",
+  "journal_file_bytes": 791596,
+  "journal_file_sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
+  "raw_origin_rows_sha256": "f7ceb6d1bb7c4588de7d67b7692d671ee522131b0b06eb90d80838376ae82013",
+  "route": "level8-observer0-route.txt.gz",
+  "route_file_sha256": "34e2fe2b2a9dffd35b42cd65603dfe8de3e0e876be1d270230f0868dc6847d21",
+  "route_columns": [
+    "receiving_key_offset",
+    "receiving_version",
+    "receiving_native_slot",
+    "supplying_key_offset"
+  ],
+  "journal_codec": "NPZ sorted native origin IDs as offset_delta. Cumulative version_delta is first arrival. port_and_load divmod 4 gives receiving port and measured load. Slot 3 is the local origin. The nonlocal supplier version is the arrival version minus one.",
+  "full_primary_elapsed_seconds": 4.727,
+  "selected_kernel_elapsed_seconds": 0.664
+}

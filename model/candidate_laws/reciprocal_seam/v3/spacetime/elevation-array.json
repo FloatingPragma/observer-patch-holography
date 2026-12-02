@@ -1,0 +1,205 @@
+{
+  "schema": "reciprocal-seam-v3.target-reception-array.v1",
+  "origins_home_target_fixed1_fixed2": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "archived_central_prefix_receipts": 344,
+  "local_version_cut": 16,
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "material_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "array_rows_sha256": "a66df1e144b723fa88fa8c94ce56e8d90608a9687f96dd4bfb54b32dd1140189",
+  "differential_profiles": {
+    "train_2_to_10": {
+      "receivers": 130,
+      "target_fixed1_fixed2_count": [
+        [
+          -2,
+          -2,
+          -2,
+          2
+        ],
+        [
+          -2,
+          0,
+          -2,
+          25
+        ],
+        [
+          -2,
+          0,
+          0,
+          44
+        ],
+        [
+          0,
+          -2,
+          -2,
+          35
+        ],
+        [
+          0,
+          -2,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -2,
+          23
+        ]
+      ]
+    },
+    "held_11_to_15": {
+      "receivers": 165,
+      "target_fixed1_fixed2_count": [
+        [
+          -2,
+          -2,
+          -2,
+          11
+        ],
+        [
+          -2,
+          0,
+          -2,
+          37
+        ],
+        [
+          -2,
+          0,
+          0,
+          50
+        ],
+        [
+          0,
+          -2,
+          -2,
+          44
+        ],
+        [
+          0,
+          0,
+          -2,
+          23
+        ]
+      ]
+    }
+  },
+  "held_same_shell_witness": [
+    {
+      "receiver": 1597150369,
+      "central_report_version": 14,
+      "forward_version_ingress_load_by_origin": [
+        [
+          14,
+          0,
+          2
+        ],
+        [
+          13,
+          0,
+          1
+        ],
+        [
+          13,
+          0,
+          1
+        ],
+        [
+          13,
+          0,
+          1
+        ]
+      ],
+      "target_fixed1_fixed2_differentials": [
+        -2,
+        -2,
+        -2
+      ]
+    },
+    {
+      "receiver": 1597150800,
+      "central_report_version": 14,
+      "forward_version_ingress_load_by_origin": [
+        [
+          14,
+          1,
+          2
+        ],
+        [
+          15,
+          1,
+          1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          13,
+          1,
+          1
+        ]
+      ],
+      "target_fixed1_fixed2_differentials": [
+        0,
+        -2,
+        -2
+      ]
+    }
+  ],
+  "calibration": {
+    "arrival_matrix_receivers_by_origins": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        0
+      ]
+    ],
+    "ruler_premises": "Fixed stations, reciprocal prompt direct flights, common constant version-to-proper-time rate and speed. A station contributes its own source at version zero; averaging opposite origin-to-receiver lags eliminates arbitrary station clock offsets.",
+    "training": "The three home distances equal 1 in common lag units. The fixed-to-fixed distance is 2 and forces opposite directions. The measured target-to-fixed1 distance is also 2, placing the target opposite fixed1 and hence at fixed2.",
+    "held_target_to_fixed2_lag_predicted": 0,
+    "held_target_to_fixed2_lag_observed_each_way": 2,
+    "equivalent_cosine_gram_eigenvalues": [
+      -1,
+      2,
+      2
+    ]
+  },
+  "ambiguity_with_reciprocal_service_delays": {
+    "assumed_chart_time_per_version": 100,
+    "named_radius_upper_bound": 85,
+    "alternative_other_station_radius_upper_bound": 1,
+    "proof": "Keep the named home and three source locations of either trial chart. Assign the remaining receivers distinct positions in a radius-one ball around home. No two of the three named sources share a direct enrolled link. Every used link therefore has length at most 86. With chart speed one, a reciprocal wait of 100 minus this link length gives every report the same one-version leg duration. The native schedule and slot tie-break are identical for the two elevations on the entire array. This exhibits ambiguity under unknown link delays for sharp arrivals; it asserts no metric/causal-order equivalence for the complete observer histories."
+  },
+  "scope": "Native original preparation loads, ingress and first-arrival versions. The central original prefix is checked against the release, and forward observations elsewhere are replays. The panels are disjoint groups of receivers selected by the central arrival version of their own reports. A target contrast in this array means source-specific directional routing; a Euclidean sky bearing or a calibrated material-field wavefront would require a further independently verified measurement."
+}

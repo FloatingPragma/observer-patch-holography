@@ -1,0 +1,262 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 202,
+  "seed": 202612020101,
+  "trials_per_word": 4096,
+  "native_address_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "three_times_Q_over_e_vacancy_colours_upper_lower_double": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    -3,
+    -3
+  ],
+  "coupling": "Q=sum_p(1/12-w_p,z/4)H_p, calibrated against the upper and lower weak references. The moment probes use finite signed turns of pi/6 on actual code supports, not a constructed charge-eigenvalue measurement.",
+  "protocol": "After the higher endpoint's upper herald, apply the previously declared balanced split to the two singles and command two full-stock exchanges along the recorded quiet route. At primary release use fresh pointer preparations at each listed site. A local Y meter reads a single signed turn. A local X meter reads the real overlap of two ordered signed turns. The product of two independent local Y readouts measures their cross response.",
+  "gain_control": "Replace the active path response at each site with the scalar phases exp(plus or minus i phi), sin(phi)=-1/4; the same weighted analysis gives -1/2 at each site and +1/4 for each second and cross moment. This is an instrument sensitivity control.",
+  "births": [
+    {
+      "candidate_and_herald": [
+        1597149965,
+        1597149967
+      ],
+      "two_commanded_swaps": [
+        1597149965,
+        1597149957,
+        1597149959
+      ],
+      "meter_sites_L_then_R": [
+        1597149959,
+        1597149967
+      ],
+      "split_unit": {
+        "L": {
+          "expectation": -0.5,
+          "measured": -0.4968273786513392,
+          "simultaneous_99_interval": [
+            -0.5487878054255108,
+            -0.4448669518771676
+          ],
+          "signed_word_panels": 24,
+          "plus_counts_u32le_sha256": "513ea568110510fe22b29853a8f813ec0d3633412fc8e6ae55127dc7ef320577"
+        },
+        "R": {
+          "expectation": -0.5,
+          "measured": -0.5063566973750389,
+          "simultaneous_99_interval": [
+            -0.5583171241492104,
+            -0.4543962706008673
+          ],
+          "signed_word_panels": 24,
+          "plus_counts_u32le_sha256": "4af8efe3e6068949baa421482357bc72341c6080b0e7ab1d251a59d54517d8e2"
+        },
+        "L_squared": {
+          "expectation": 0.5,
+          "measured": 0.5012695108340465,
+          "simultaneous_99_interval": [
+            0.4588440000293899,
+            0.543695021638703
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "238d3dbe59f67c012748082d682f10b6d556bb6c483d858acfc7fa4aa074e7d7"
+        },
+        "R_squared": {
+          "expectation": 0.5,
+          "measured": 0.5045177228334183,
+          "simultaneous_99_interval": [
+            0.4620922120287618,
+            0.5469432336380748
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "ecc84ee354f1084c6432a7ae0f88b036a03a429b75783fa0e41f64437f09aa0d"
+        },
+        "L_times_R": {
+          "expectation": 0,
+          "measured": 0.007662441338733375,
+          "simultaneous_99_interval": [
+            -0.03476306946592318,
+            0.05008795214338993
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "23749079a18b02da490e924e972ec4241620b53cb397ced0e3d536c069640d76"
+        }
+      },
+      "two_half_response_calibrators": {
+        "L": {
+          "expectation": -0.5,
+          "measured": -0.4925059472154161,
+          "simultaneous_99_interval": [
+            -0.5444663739895876,
+            -0.4405455204412445
+          ],
+          "signed_word_panels": 24,
+          "plus_counts_u32le_sha256": "19b875f3d19ef064b0a4e982ec3699906c980b11b5600fd0ac0e9b18270bacb9"
+        },
+        "R": {
+          "expectation": -0.5,
+          "measured": -0.5073707861184573,
+          "simultaneous_99_interval": [
+            -0.5593312128926289,
+            -0.45541035934428575
+          ],
+          "signed_word_panels": 24,
+          "plus_counts_u32le_sha256": "b09642077319eb0bb44f8ea5052d6c138ed9f6ce4c4eb8c8ea9c1b7964ccefdd"
+        },
+        "L_squared": {
+          "expectation": 0.25,
+          "measured": 0.2466222433323504,
+          "simultaneous_99_interval": [
+            0.20419673252769382,
+            0.28904775413700695
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "f648bed15ca06d158369caa0eaacb7e577cd7d6e3f7bbf108537b83114c068d7"
+        },
+        "R_squared": {
+          "expectation": 0.25,
+          "measured": 0.2550826591700229,
+          "simultaneous_99_interval": [
+            0.2126571483653663,
+            0.29750816997467944
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "17cac15de2c3049669d9d2b0fad15450d3ea974b86b4aef4544390a9b93b4668"
+        },
+        "L_times_R": {
+          "expectation": 0.25,
+          "measured": 0.23393491574406583,
+          "simultaneous_99_interval": [
+            0.19150940493940927,
+            0.2763604265487224
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "6bf72d374da6619b4f2b134055d872de31cce2dec12f554227edc387188c2744"
+        }
+      }
+    },
+    {
+      "candidate_and_herald": [
+        1597173462,
+        1597173463
+      ],
+      "two_commanded_swaps": [
+        1597173462,
+        1597173468,
+        1597173471
+      ],
+      "meter_sites_L_then_R": [
+        1597173471,
+        1597173463
+      ],
+      "split_unit": {
+        "L": {
+          "expectation": -0.5,
+          "measured": -0.4956314541291875,
+          "simultaneous_99_interval": [
+            -0.5475918809033591,
+            -0.44367102735501596
+          ],
+          "signed_word_panels": 24,
+          "plus_counts_u32le_sha256": "064a579f1065c312802d8be6e61c0656f7dccec6f471ff4707e4d19375b6c207"
+        },
+        "R": {
+          "expectation": -0.5,
+          "measured": -0.4920851495941106,
+          "simultaneous_99_interval": [
+            -0.5440455763682821,
+            -0.44012472281993903
+          ],
+          "signed_word_panels": 24,
+          "plus_counts_u32le_sha256": "dfc78919623abd5e9a89bc98daee67f7c54c5aca4dcdf24050c7e4cf59799266"
+        },
+        "L_squared": {
+          "expectation": 0.5,
+          "measured": 0.5020763181956039,
+          "simultaneous_99_interval": [
+            0.4596508073909474,
+            0.5445018290002605
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "5d2fb29c248128827c174b579c10cd9e6a5d608dc8e7ad1cc17865f84429530c"
+        },
+        "R_squared": {
+          "expectation": 0.5,
+          "measured": 0.5003899182478043,
+          "simultaneous_99_interval": [
+            0.45796440744314776,
+            0.5428154290524608
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "7796e7df99c54d65d6ec81d349c7fdf3fd475f0110875910ce57465f7b2fd92c"
+        },
+        "L_times_R": {
+          "expectation": 0,
+          "measured": -0.0013655771066247747,
+          "simultaneous_99_interval": [
+            -0.043791087911281334,
+            0.04105993369803178
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "834f4879c0d7323c9906aabd8a84bbe8d9999aa9bf456a40ad143ce92c23a1e3"
+        }
+      },
+      "two_half_response_calibrators": {
+        "L": {
+          "expectation": -0.5,
+          "measured": -0.5002900556577392,
+          "simultaneous_99_interval": [
+            -0.5522504824319108,
+            -0.44832962888356764
+          ],
+          "signed_word_panels": 24,
+          "plus_counts_u32le_sha256": "c58e3f456dfbb615b4300190dd149235665d66d957867826e087e22c5cf2fb09"
+        },
+        "R": {
+          "expectation": -0.5,
+          "measured": -0.49758343891870455,
+          "simultaneous_99_interval": [
+            -0.549543865692876,
+            -0.445623012144533
+          ],
+          "signed_word_panels": 24,
+          "plus_counts_u32le_sha256": "b2e5cc60a43ad3b54fe25701289ebeaec66c6cbc4212b11f91413f3e53fdabf9"
+        },
+        "L_squared": {
+          "expectation": 0.25,
+          "measured": 0.25365726623162976,
+          "simultaneous_99_interval": [
+            0.2112317554269732,
+            0.2960827770362863
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "09b3241eec5699a58756c43db6350acfa89656e50c6c24c159c6bb00c975a9a9"
+        },
+        "R_squared": {
+          "expectation": 0.25,
+          "measured": 0.25395968047558526,
+          "simultaneous_99_interval": [
+            0.2115341696709287,
+            0.2963851912802418
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "a8627a17ca33450e20f2b5c1921a469bfddf2b13593268338fa1b065fda4f6e1"
+        },
+        "L_times_R": {
+          "expectation": 0.25,
+          "measured": 0.2495553341927087,
+          "simultaneous_99_interval": [
+            0.20712982338805214,
+            0.29198084499736526
+          ],
+          "signed_word_panels": 576,
+          "plus_counts_u32le_sha256": "56f595866ce42a1ed00f628cbe7a7c867c8e026b1cb7375f1ebbd5714e9bf8b9"
+        }
+      }
+    }
+  ],
+  "uncertainty": "Hoeffding for independent binary pointer repeats per word, simultaneous 99% union bound over 20 moments. Calibration and ideal branch operations are assumed.",
+  "exterior": "Changing the location of the one lower sign between the two output stations changes only their joint weak factor. All other stocks have the same reduced preparation after the same two full swaps and the recorded quiet services. Any release-time meter restricted to those other stocks has zero distinguishing contrast. This statement presumes no earlier accumulated field-sensitive or which-way meter.",
+  "scope": "Fresh simulated pointer readings on matched archived sharp histories. Transport and splitting use commanded gates. The measurements use the stocks inside two separated regions. A spatial boundary flux equal to the measured electric charge on all independently separable effective excitations remains open."
+}

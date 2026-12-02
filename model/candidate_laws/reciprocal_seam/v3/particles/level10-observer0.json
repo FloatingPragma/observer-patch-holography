@@ -1,0 +1,478 @@
+{
+  "release": "20261201-versioned-v3",
+  "material_release": "20261201-coupled-v2",
+  "level": 10,
+  "seed": 2026120113,
+  "sphere_owners": 20971520,
+  "journal_receiver": 0,
+  "journal_members": 20916303,
+  "journal_productive_versions": 6143,
+  "journal_file_sha256": "10686aed822a5a28d4b5c8a17cba049524f121d55e83e769d2687f457dcb0f1b",
+  "rows_sha256": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+  "detector_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "calibration_contract_sha256": "47142f2e53356f9c666491bf70c4db7a6f43ec3b7bd517f56237e36fa0317cb8",
+  "whole_sphere_native_material": {
+    "strict_seams": 899851,
+    "acquisitions": 3785140
+  },
+  "matched_source_material_census": {
+    "held_assays": 3525095,
+    "formed_pair_assays": 256733,
+    "formed_endpoints": 1798896,
+    "formed_active_to_third": 115507,
+    "acquired_source_slot_copies": 3781828,
+    "paired_original_sign_records": 256733,
+    "idle_aligned": 574,
+    "idle_aligned_opposite": 574,
+    "idle_cross": 1054,
+    "idle_cross_equal": 523,
+    "formed_strict_pairs_in_enrolled_component": 899448
+  },
+  "electromagnetic_projection": {
+    "Y": {
+      "00-11": {
+        "admissions": 22287,
+        "measured": -0.0008687550491294736,
+        "interval95_family": [
+          -0.0257096418190293,
+          0.023972131720770354
+        ],
+        "registered_expectation": 0.0
+      },
+      "11-22": {
+        "admissions": 22581,
+        "measured": 0.008750912164984278,
+        "interval95_family": [
+          -0.01592307419849944,
+          0.03342489852846799
+        ],
+        "registered_expectation": 0.0
+      },
+      "01_re": {
+        "admissions": 22532,
+        "measured": 0.0036913238879003668,
+        "interval95_family": [
+          -0.021008083525930255,
+          0.02839073130173099
+        ],
+        "registered_expectation": 0.0
+      },
+      "01_im": {
+        "admissions": 22122,
+        "measured": -0.010129520430363567,
+        "interval95_family": [
+          -0.03506087475955884,
+          0.014801833898831704
+        ],
+        "registered_expectation": 0.0
+      },
+      "02_re": {
+        "admissions": 22394,
+        "measured": 0.007649210417556326,
+        "interval95_family": [
+          -0.017129488928772713,
+          0.03242790976388536
+        ],
+        "registered_expectation": 0.0
+      },
+      "02_im": {
+        "admissions": 22441,
+        "measured": -0.0014370636007648326,
+        "interval95_family": [
+          -0.026194466367706427,
+          0.023320339166176762
+        ],
+        "registered_expectation": 0.0
+      },
+      "12_re": {
+        "admissions": 22283,
+        "measured": 0.0014182067260345246,
+        "interval95_family": [
+          -0.023420589394787576,
+          0.026257002846856628
+        ],
+        "registered_expectation": 0.0
+      },
+      "12_im": {
+        "admissions": 22350,
+        "measured": -0.010698297818883179,
+        "interval95_family": [
+          -0.03550042924661739,
+          0.014103833608851039
+        ],
+        "registered_expectation": 0.0
+      },
+      "33-44": {
+        "admissions": 22750,
+        "measured": 0.0013650517569614657,
+        "interval95_family": [
+          -0.02321498291834754,
+          0.02594508643227047
+        ],
+        "registered_expectation": 0.0
+      },
+      "34_re": {
+        "admissions": 22455,
+        "measured": -0.006281975535763835,
+        "interval95_family": [
+          -0.03102546458455411,
+          0.01846151351302644
+        ],
+        "registered_expectation": 0.0
+      },
+      "34_im": {
+        "admissions": 22588,
+        "measured": -0.0029928256784750723,
+        "interval95_family": [
+          -0.02766694350181901,
+          0.021681292144868865
+        ],
+        "registered_expectation": 0.0
+      },
+      "22-33": {
+        "admissions": 22412,
+        "measured": 0.16079925947040433,
+        "interval95_family": [
+          0.13603595640012323,
+          0.18556256254068543
+        ],
+        "registered_expectation": 0.15773502691896255
+      }
+    },
+    "Q": {
+      "00-11": {
+        "admissions": 22287,
+        "measured": 0.0016338525206314458,
+        "interval95_family": [
+          -0.04794013733496954,
+          0.05120784237623243
+        ],
+        "registered_expectation": 0.0
+      },
+      "11-22": {
+        "admissions": 22581,
+        "measured": 0.01822537939464119,
+        "interval95_family": [
+          -0.031072342887517212,
+          0.06752310167679959
+        ],
+        "registered_expectation": 0.0
+      },
+      "01_re": {
+        "admissions": 22532,
+        "measured": -0.010211699613733412,
+        "interval95_family": [
+          -0.059938923386596954,
+          0.03951552415913012
+        ],
+        "registered_expectation": 0.0
+      },
+      "01_im": {
+        "admissions": 22122,
+        "measured": -0.0009584139553730671,
+        "interval95_family": [
+          -0.051059653506921016,
+          0.049142825596174874
+        ],
+        "registered_expectation": 0.0
+      },
+      "02_re": {
+        "admissions": 22394,
+        "measured": -0.0027358569978341157,
+        "interval95_family": [
+          -0.052231119049124204,
+          0.04675940505345597
+        ],
+        "registered_expectation": 0.0
+      },
+      "02_im": {
+        "admissions": 22441,
+        "measured": 0.010344039918661334,
+        "interval95_family": [
+          -0.03893078419859482,
+          0.059618864035917485
+        ],
+        "registered_expectation": 0.0
+      },
+      "12_re": {
+        "admissions": 22283,
+        "measured": -0.005594747235541146,
+        "interval95_family": [
+          -0.055256139549741096,
+          0.0440666450786588
+        ],
+        "registered_expectation": 0.0
+      },
+      "12_im": {
+        "admissions": 22350,
+        "measured": 0.006013138830864757,
+        "interval95_family": [
+          -0.043389209416876545,
+          0.05541548707860605
+        ],
+        "registered_expectation": 0.0
+      },
+      "33-44": {
+        "admissions": 22750,
+        "measured": 0.19672378617314645,
+        "interval95_family": [
+          0.14756980929614505,
+          0.24587776305014786
+        ],
+        "registered_expectation": 0.18928203230275506
+      },
+      "34_re": {
+        "admissions": 22455,
+        "measured": 0.012958489454517965,
+        "interval95_family": [
+          -0.03679447009059722,
+          0.06271144899963316
+        ],
+        "registered_expectation": 0.0
+      },
+      "34_im": {
+        "admissions": 22588,
+        "measured": -0.013538820184085101,
+        "interval95_family": [
+          -0.0629077347454883,
+          0.03583009437731811
+        ],
+        "registered_expectation": 0.0
+      },
+      "22-33": {
+        "admissions": 22412,
+        "measured": 0.06498092971854863,
+        "interval95_family": [
+          0.015527717566131492,
+          0.11443414187096576
+        ],
+        "registered_expectation": 0.06309401076758502
+      }
+    }
+  },
+  "pooled_original_weak_pair_scalar_chart30": {
+    "idle": {
+      "admitted_trial_settings": 1,
+      "aligned_comparisons": 574,
+      "equal_records": 0,
+      "singlet_return_from_measured_counts": 1.0,
+      "simultaneous_95_interval": [
+        0.8885505299609963,
+        1.0
+      ],
+      "predicted_singlet_return_exact": "1",
+      "predicted_singlet_return": 1.0
+    },
+    "single_positive": {
+      "admitted_trial_settings": 12,
+      "aligned_comparisons": 6614,
+      "equal_records": 317,
+      "singlet_return_from_measured_counts": 0.928240639414276,
+      "simultaneous_95_interval": [
+        0.895340314808239,
+        0.9611409640203131
+      ],
+      "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+      "predicted_singlet_return": 0.9330127018922193
+    },
+    "single_negative": {
+      "admitted_trial_settings": 12,
+      "aligned_comparisons": 6612,
+      "equal_records": 313,
+      "singlet_return_from_measured_counts": 0.9299998511898657,
+      "simultaneous_95_interval": [
+        0.8970600816626392,
+        0.9629396207170923
+      ],
+      "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+      "predicted_singlet_return": 0.9330127018922193
+    },
+    "single_both_signs": {
+      "admitted_trial_settings": 24,
+      "aligned_comparisons": 13226,
+      "equal_records": 630,
+      "singlet_return_from_measured_counts": 0.9291202453020708,
+      "simultaneous_95_interval": [
+        0.9058422526067726,
+        0.952398237997369
+      ],
+      "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+      "predicted_singlet_return": 0.9330127018922193
+    },
+    "two_pulses_axis_cosine_-1": {
+      "admitted_trial_settings": 12,
+      "aligned_comparisons": 6474,
+      "equal_records": 0,
+      "singlet_return_from_measured_counts": 1.0,
+      "simultaneous_95_interval": [
+        0.9667412324973984,
+        1.0
+      ],
+      "predicted_singlet_return_exact": "1",
+      "predicted_singlet_return": 1.0
+    },
+    "two_pulses_axis_cosine_-sqrt(5)/5": {
+      "admitted_trial_settings": 60,
+      "aligned_comparisons": 32809,
+      "equal_records": 1590,
+      "singlet_return_from_measured_counts": 0.9272808083330719,
+      "simultaneous_95_interval": [
+        0.912510383303543,
+        0.9420512333626009
+      ],
+      "predicted_singlet_return_exact": "sqrt(5)/40 + sqrt(3)/5 + 21/40",
+      "predicted_singlet_return": 0.9273118609512702
+    },
+    "two_pulses_axis_cosine_sqrt(5)/5": {
+      "admitted_trial_settings": 60,
+      "aligned_comparisons": 32773,
+      "equal_records": 3952,
+      "singlet_return_from_measured_counts": 0.8189487843314516,
+      "simultaneous_95_interval": [
+        0.8041676537384549,
+        0.8337299149244483
+      ],
+      "predicted_singlet_return_exact": "-sqrt(5)/40 + sqrt(3)/5 + 21/40",
+      "predicted_singlet_return": 0.8155084620762807
+    }
+  },
+  "first_eligible_isolated_collar_with_third_receiver_in_native_address_order": {
+    "source": 17,
+    "partner": 28,
+    "receiver": 19,
+    "two_faces": [
+      [
+        [
+          17,
+          28,
+          1
+        ],
+        [
+          28,
+          22,
+          0
+        ],
+        [
+          22,
+          201,
+          0
+        ],
+        [
+          201,
+          206,
+          0
+        ],
+        [
+          206,
+          194,
+          0
+        ],
+        [
+          194,
+          17,
+          0
+        ]
+      ],
+      [
+        [
+          28,
+          17,
+          -1
+        ],
+        [
+          17,
+          19,
+          0
+        ],
+        [
+          19,
+          18,
+          0
+        ],
+        [
+          18,
+          30,
+          0
+        ],
+        [
+          30,
+          31,
+          0
+        ],
+        [
+          31,
+          28,
+          0
+        ]
+      ]
+    ],
+    "outer_edges": [
+      [
+        28,
+        22,
+        0
+      ],
+      [
+        22,
+        201,
+        0
+      ],
+      [
+        201,
+        206,
+        0
+      ],
+      [
+        206,
+        194,
+        0
+      ],
+      [
+        194,
+        17,
+        0
+      ],
+      [
+        17,
+        19,
+        0
+      ],
+      [
+        19,
+        18,
+        0
+      ],
+      [
+        18,
+        30,
+        0
+      ],
+      [
+        30,
+        31,
+        0
+      ],
+      [
+        31,
+        28,
+        0
+      ]
+    ],
+    "outer_sum": 0,
+    "source_journal_reading_at_owner_0": {
+      "version": 16,
+      "initial_load": 2,
+      "receiving_slot": 2
+    },
+    "partner_journal_reading_at_owner_0": {
+      "version": 15,
+      "initial_load": 0,
+      "receiving_slot": 2
+    },
+    "receiver_journal_reading_at_owner_0": {
+      "version": 17,
+      "initial_load": 2,
+      "receiving_slot": 2
+    }
+  }
+}

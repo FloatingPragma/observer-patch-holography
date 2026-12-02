@@ -1,0 +1,264 @@
+{
+  "level": 2,
+  "seed": 2026120113,
+  "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "single_history_certificates": [
+    {
+      "level": 1,
+      "observer": 0,
+      "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "reachable_origins": 80,
+      "certified_pairs": [
+        {
+          "addresses": [
+            1,
+            3
+          ],
+          "later_contacts_on_unblinding": [
+            0,
+            0
+          ]
+        },
+        {
+          "addresses": [
+            25,
+            66
+          ],
+          "later_contacts_on_unblinding": [
+            1,
+            0
+          ]
+        }
+      ],
+      "total_measured_formations_inside_observer_component": 3
+    },
+    {
+      "level": 2,
+      "observer": 0,
+      "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "reachable_origins": 317,
+      "certified_pairs": [
+        {
+          "addresses": [
+            17,
+            28
+          ],
+          "later_contacts_on_unblinding": [
+            2,
+            1
+          ]
+        },
+        {
+          "addresses": [
+            36,
+            148
+          ],
+          "later_contacts_on_unblinding": [
+            2,
+            1
+          ]
+        },
+        {
+          "addresses": [
+            177,
+            188
+          ],
+          "later_contacts_on_unblinding": [
+            1,
+            0
+          ]
+        },
+        {
+          "addresses": [
+            218,
+            289
+          ],
+          "later_contacts_on_unblinding": [
+            0,
+            0
+          ]
+        },
+        {
+          "addresses": [
+            234,
+            235
+          ],
+          "later_contacts_on_unblinding": [
+            0,
+            0
+          ]
+        },
+        {
+          "addresses": [
+            250,
+            253
+          ],
+          "later_contacts_on_unblinding": [
+            0,
+            0
+          ]
+        },
+        {
+          "addresses": [
+            264,
+            267
+          ],
+          "later_contacts_on_unblinding": [
+            0,
+            1
+          ]
+        },
+        {
+          "addresses": [
+            276,
+            279
+          ],
+          "later_contacts_on_unblinding": [
+            1,
+            0
+          ]
+        }
+      ],
+      "total_measured_formations_inside_observer_component": 20
+    }
+  ],
+  "native_single_history": {
+    "endpoint_consent_withheld_at": [
+      101,
+      2
+    ],
+    "pair_addresses": [
+      101,
+      266
+    ],
+    "strict_reciprocal_receipt_bytes": [
+      18,
+      24
+    ],
+    "withheld_reciprocal_receipt_bytes": [
+      50,
+      56
+    ],
+    "original_subsequent_primary_contacts": [
+      2,
+      2
+    ],
+    "observer": 0,
+    "received_origins": 317,
+    "pair_origin_arrival_versions": [
+      11,
+      12
+    ],
+    "productive_versions": 24,
+    "seal_version": 25,
+    "own_native_record_common_sha256": "fa6c5a26a497e616ced8da1822817990af9949add6eb1e5fab504799983d102d",
+    "own_native_booked_status_byte": 2,
+    "journal_common_sha256": "3326c44e9963eb790cddb7346aece7ff694c272787119beb1cc7d1b20c1fd855",
+    "same_native_record_and_full_journal_in_reachable_component": 152,
+    "of_these_with_own_granted_native_detector": 32,
+    "withheld_sphere_rows_sha256": "16df8a1be496d1095a1f4c3d64830c4d86325a052974ed73d281076c70709292"
+  },
+  "additional_classical_meter_collection": {
+    "receiver": 0,
+    "reachable_addresses": 317,
+    "unordered_address_pairs": 50086,
+    "registered_axes": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "copies_per_axis_per_arm": 13,
+    "one_X_copy_opposite_sign_pairs": 4130,
+    "identified_from_forwarded_meter_records": [
+      [
+        1,
+        66
+      ],
+      [
+        8,
+        20
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        17,
+        28
+      ],
+      [
+        36,
+        148
+      ],
+      [
+        84,
+        87
+      ],
+      [
+        100,
+        103
+      ],
+      [
+        101,
+        266
+      ],
+      [
+        122,
+        125
+      ],
+      [
+        166,
+        167
+      ],
+      [
+        177,
+        188
+      ],
+      [
+        193,
+        204
+      ],
+      [
+        218,
+        289
+      ],
+      [
+        234,
+        235
+      ],
+      [
+        250,
+        253
+      ],
+      [
+        257,
+        259
+      ],
+      [
+        264,
+        267
+      ],
+      [
+        276,
+        279
+      ],
+      [
+        277,
+        285
+      ],
+      [
+        310,
+        311
+      ]
+    ],
+    "true_positives": 20,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "four_later_contact_pairs_identified": 3,
+    "product_control_selected_pairs": 0,
+    "familywise_separable_false_selection_bound": 0.00679449597962458,
+    "familywise_bound_one_fewer_copy_per_axis": 0.022931423931232958
+  }
+}

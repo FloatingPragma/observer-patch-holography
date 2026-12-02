@@ -1,0 +1,113 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 202,
+  "source_seed": 2026120202,
+  "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "geometry_radius": 64,
+  "measured_sites": 6241,
+  "internal_formation_count": 249,
+  "followed_formed_pairs": 110,
+  "four_followups_formed_pairs": 21,
+  "held_pairs_with_followups": 1611,
+  "inputs_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+  },
+  "readout_seed": 2026120204,
+  "independent_releases_per_axis": 128,
+  "settings": {
+    "X": {
+      "all_ball_readings_sha256": "a9b13bb300495b6e39686c841ea9b192fba6fb925afd6798cd3539dbdf45d60b",
+      "sham_ball_readings_sha256": "78a1dbd3a4246e6f57f73dcf61ddb3ba729fe9d616d3e1acc6b9559e0e303b46",
+      "formed_with_followups": [
+        14080,
+        0,
+        0
+      ],
+      "four_followups_formed": [
+        2688,
+        0,
+        0
+      ],
+      "four_followups_destroyed_correlation": [
+        1355,
+        0,
+        1333
+      ],
+      "held_with_followups": [
+        16554,
+        173131,
+        16523
+      ]
+    },
+    "Y": {
+      "all_ball_readings_sha256": "9843465617ba40471fc683a6aef31cb2c2a2fdc9b795aef49222b1438aaa0fa7",
+      "sham_ball_readings_sha256": "99788500361050ad0677cc6512dcdc3092d87b4bfd109332c5aec7758c3049a2",
+      "formed_with_followups": [
+        14080,
+        0,
+        0
+      ],
+      "four_followups_formed": [
+        2688,
+        0,
+        0
+      ],
+      "four_followups_destroyed_correlation": [
+        1338,
+        0,
+        1350
+      ],
+      "held_with_followups": [
+        16694,
+        172833,
+        16681
+      ]
+    },
+    "Z": {
+      "all_ball_readings_sha256": "af05365d2a71afca4c8570b3b28e39467a407f169f24778002de53ea70df99bb",
+      "sham_ball_readings_sha256": "62dee2ed39ff034a5fa93887471787dab4cd27b328a83915748b0bd9c6a209be",
+      "formed_with_followups": [
+        14080,
+        0,
+        0
+      ],
+      "four_followups_formed": [
+        2688,
+        0,
+        0
+      ],
+      "four_followups_destroyed_correlation": [
+        1381,
+        0,
+        1307
+      ],
+      "held_with_followups": [
+        16512,
+        173362,
+        16334
+      ]
+    }
+  },
+  "dense_four_site_validation": {
+    "probabilities_checked": 243,
+    "maximum_difference_below": 1e-12,
+    "axes_X_Y_Z": [
+      {
+        "partner_opposite": 1.0,
+        "unrelated_opposite": 0.5
+      },
+      {
+        "partner_opposite": 1.0,
+        "unrelated_opposite": 0.5
+      },
+      {
+        "partner_opposite": 1.0,
+        "unrelated_opposite": 0.5
+      }
+    ]
+  }
+}

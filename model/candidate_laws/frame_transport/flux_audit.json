@@ -1,0 +1,292 @@
+{
+  "boundary_counter": {
+    "compensated_charged_seam_operators_compared": 720,
+    "fixed_chart_register_period": 240,
+    "independent_mouth_periods": [
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240,
+      240
+    ],
+    "legal_zero_export_placements_compared": 135,
+    "registered_crossing_lift": {
+      "memory_and_port_basis_dimension": 99,
+      "native_write_branches": 18,
+      "signed_exports_in_complete_basis": {
+        "echo": [
+          -1,
+          0,
+          1
+        ],
+        "free_seam_at_quarter_exposure": [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "same_face_holonomy_period_both_species": 60
+  },
+  "native_registered_crossing": {
+    "allowed_common_totals": [
+      0,
+      12,
+      24
+    ],
+    "allowed_totals_by_charge": {
+      "a": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "b": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    },
+    "crossing": {
+      "coins": [
+        0,
+        1
+      ],
+      "ports": [
+        1,
+        82
+      ],
+      "registered_continuation_outputs_by_coin": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "registered_totals_after_isolated_swap": [
+        10,
+        14
+      ],
+      "registered_totals_after_write": [
+        11,
+        13
+      ],
+      "signed_contrast": 2,
+      "whole_cell_residues_in_twelfths": {
+        "a": [
+          10,
+          2
+        ],
+        "b": [
+          3,
+          9
+        ]
+      }
+    },
+    "placements_by_number_of_escaping_coins": {
+      "0": 1816709931,
+      "1": 2469768228,
+      "2": 1158633522
+    },
+    "placements_by_witness_writes_zero_if_safe": {
+      "0": 3,
+      "1": 3628401750,
+      "2": 1816690042,
+      "3": 19886
+    },
+    "two_cell_registered_placements": 5445111681,
+    "universally_safe_registered_span_dimension_by_federation": {
+      "20": 3,
+      "320": 3,
+      "80": 3
+    }
+  },
+  "passive_port_reader": {
+    "coin_records": {
+      "0": {
+        "giver": {
+          "a": {
+            "iid_discrimination": {
+              "repetitions_per_start_and_exposure_for_one_percent_error": 29599,
+              "total_independent_trials": 1065564
+            },
+            "largest_total_variation_over_starts_by_exposure": [
+              4.92731e-05,
+              0.0004286814,
+              0.0015368848
+            ],
+            "upper_bound_on_each_reconstructed_port_error": 0.00600532
+          },
+          "b": {
+            "iid_discrimination": {
+              "repetitions_per_start_and_exposure_for_one_percent_error": 9460,
+              "total_independent_trials": 340560
+            },
+            "largest_total_variation_over_starts_by_exposure": [
+              6.14677e-05,
+              0.0005440382,
+              0.001979608
+            ],
+            "upper_bound_on_each_reconstructed_port_error": 0.01504288
+          }
+        },
+        "receiver": {
+          "a": {
+            "iid_discrimination": {
+              "repetitions_per_start_and_exposure_for_one_percent_error": 31867,
+              "total_independent_trials": 1147212
+            },
+            "largest_total_variation_over_starts_by_exposure": [
+              4.90005e-05,
+              0.0004240906,
+              0.0015146178
+            ],
+            "upper_bound_on_each_reconstructed_port_error": 0.00600532
+          },
+          "b": {
+            "iid_discrimination": {
+              "repetitions_per_start_and_exposure_for_one_percent_error": 10174,
+              "total_independent_trials": 366264
+            },
+            "largest_total_variation_over_starts_by_exposure": [
+              6.18852e-05,
+              0.0005517614,
+              0.002022388
+            ],
+            "upper_bound_on_each_reconstructed_port_error": 0.01504288
+          }
+        }
+      },
+      "1": {
+        "giver": {
+          "a": {
+            "iid_discrimination": {
+              "repetitions_per_start_and_exposure_for_one_percent_error": 29599,
+              "total_independent_trials": 1065564
+            },
+            "largest_total_variation_over_starts_by_exposure": [
+              4.92731e-05,
+              0.0004286814,
+              0.0015368848
+            ],
+            "upper_bound_on_each_reconstructed_port_error": 0.00600532
+          },
+          "b": {
+            "iid_discrimination": {
+              "repetitions_per_start_and_exposure_for_one_percent_error": 9460,
+              "total_independent_trials": 340560
+            },
+            "largest_total_variation_over_starts_by_exposure": [
+              6.14677e-05,
+              0.0005440382,
+              0.001979608
+            ],
+            "upper_bound_on_each_reconstructed_port_error": 0.01504288
+          }
+        },
+        "receiver": {
+          "a": {
+            "iid_discrimination": {
+              "repetitions_per_start_and_exposure_for_one_percent_error": 31867,
+              "total_independent_trials": 1147212
+            },
+            "largest_total_variation_over_starts_by_exposure": [
+              4.90005e-05,
+              0.0004240906,
+              0.0015146178
+            ],
+            "upper_bound_on_each_reconstructed_port_error": 0.00600532
+          },
+          "b": {
+            "iid_discrimination": {
+              "repetitions_per_start_and_exposure_for_one_percent_error": 10174,
+              "total_independent_trials": 366264
+            },
+            "largest_total_variation_over_starts_by_exposure": [
+              6.18852e-05,
+              0.0005517614,
+              0.002022388
+            ],
+            "upper_bound_on_each_reconstructed_port_error": 0.01504288
+          }
+        }
+      }
+    },
+    "exposures": [
+      0.125,
+      0.25,
+      0.375
+    ],
+    "maximum_cubic_truncation_error": 1.232145e-05,
+    "native_gateway_endpoints": [
+      1,
+      82
+    ]
+  },
+  "repeated_circuit": {
+    "federations": [
+      {
+        "cells": 20,
+        "external_seams": 30,
+        "independent_chords": 11,
+        "minimum_joint_bits_for_face_history": 65
+      },
+      {
+        "cells": 80,
+        "external_seams": 120,
+        "independent_chords": 41,
+        "minimum_joint_bits_for_face_history": 243
+      },
+      {
+        "cells": 320,
+        "external_seams": 480,
+        "independent_chords": 161,
+        "minimum_joint_bits_for_face_history": 952
+      }
+    ],
+    "repeated_circuit": {
+      "different_two_charge_readings": 60,
+      "face": [
+        0,
+        5,
+        1
+      ],
+      "first_quadrature_repeat": 60,
+      "hole": 2,
+      "port_walk": [
+        1,
+        82,
+        72,
+        182,
+        190,
+        60,
+        61,
+        68,
+        22,
+        18,
+        20,
+        10,
+        0,
+        1
+      ],
+      "pulses_per_circuit": 13
+    }
+  }
+}

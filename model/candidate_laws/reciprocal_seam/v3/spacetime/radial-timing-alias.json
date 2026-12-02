@@ -1,0 +1,45 @@
+{
+  "schema": "reciprocal-seam-v3.radial-timing-alias.v1",
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "receiver_offset": 1597151118,
+  "certified_cut": 16,
+  "native_slot": 0,
+  "positive_origins": 163,
+  "first_receipts_by_load": {
+    "1": 131,
+    "2": 32
+  },
+  "analysis_window_in_versions": 18,
+  "analysis_epochs": [
+    {
+      "analysis_epoch_in_journal_versions": 0,
+      "max_third_sine_coefficient_prediction_error": 8.881784197001252e-16,
+      "max_fraction_error_compared_with_normalized_arrival": 1.3183898417423734e-16,
+      "max_complex_modulus_difference_from_recorded_load": 2.220446049250313e-16
+    },
+    {
+      "analysis_epoch_in_journal_versions": -1,
+      "max_third_sine_coefficient_prediction_error": 8.881784197001252e-16,
+      "max_fraction_error_compared_with_normalized_arrival": 2.220446049250313e-16,
+      "max_complex_modulus_difference_from_recorded_load": 2.220446049250313e-16
+    }
+  ],
+  "two_fixed_origins": [
+    {
+      "origin_offset": 1597150346,
+      "version": 8,
+      "sharp_load": 1,
+      "decoded_fraction_epoch_0": 0.44444444,
+      "decoded_fraction_epoch_minus_1": 0.5
+    },
+    {
+      "origin_offset": 1597150398,
+      "version": 10,
+      "sharp_load": 1,
+      "decoded_fraction_epoch_0": 0.55555556,
+      "decoded_fraction_epoch_minus_1": 0.61111111
+    }
+  ],
+  "fraction_shift_for_every_origin": "1/18",
+  "scope": "The transform acts on one localized acquisition already recorded per source. The third projection uses the same acquisition; it is a false-positive control, not an independently acquired field amplitude. The three full complex moduli all equal the recorded load. Changing the analysis phase reference moves every sine-only inferred coordinate while retaining the same observer, sources and records."
+}

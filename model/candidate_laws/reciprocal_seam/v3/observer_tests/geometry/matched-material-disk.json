@@ -1,0 +1,45 @@
+{
+  "release": "20261201-versioned-v3",
+  "levels": [
+    10,
+    13
+  ],
+  "shared_seed": 2026120113,
+  "center_native_address": 1048575,
+  "radius_native_hops": 256,
+  "selection": "Level 13 census disk centered geometrically in shard zero. On Level 10 use the same numeric address. Compute disk masks independently by native graph distance.",
+  "compared_owners": 98689,
+  "ordered_neighbors_per_owner": 3,
+  "material_bytes_per_owner": 48,
+  "membership_mismatches": 0,
+  "ordered_neighbor_mismatches": 0,
+  "material_byte_mismatches": 0,
+  "shared_sha256": {
+    "sorted_native_addresses_le_u32": "0a17bcfaf0a5886370ca06e8eed9ee20631265e6d7b9e658475ef34626140da4",
+    "ordered_neighbors_le_u32": "c3e3b401c92736fc66e294db68b3ebdade0504eef9bb56797284f9900088de15",
+    "material_rows_u8": "aa4d866a79babde464b3e4eb616fe7034f915663cca740276a8d30b9c8e66d4b"
+  },
+  "inputs": {
+    "level10": {
+      "neighbors.u32": {
+        "url": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/neighbors.u32",
+        "sha256": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b"
+      },
+      "rows.u8": {
+        "url": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/rows.u8",
+        "sha256": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b"
+      }
+    },
+    "level13_manifest": {
+      "url": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json",
+      "sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+    },
+    "level13_shard": {
+      "url": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/records/00000.jlh",
+      "sha256": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d"
+    },
+    "level13_v3_material_identity": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13-material-identity.json"
+  },
+  "reproduce": "Place the two Level 10 inputs in LEVEL10_DIR. Run python3 matched_material_disk.py LEVEL10_DIR MANIFEST_JSON SHARD_JLH. If the v3 identity receipt is absent locally, download it from the listed URL and pass --level13-identity FILE.",
+  "scope": "One shared-seed addressed interior and its 48-byte native material records. Versioned histories, temperatures, particle masses and abundance across seeds require separate comparisons."
+}

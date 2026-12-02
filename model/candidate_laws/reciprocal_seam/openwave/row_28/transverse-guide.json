@@ -1,0 +1,276 @@
+{
+  "central_observer": 1597151118,
+  "level202_material_sha256": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+  "level202_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "compact_ball_sha256": "1ecaf12cc8012f9e9f13e5886434fecc73d961d9300a43bd026196a992e44f01",
+  "echo_survey_sha256": "2bdc95ad68c61c7e1de29f56525b414d0de72c99ba8660bc55f22a7174d19379",
+  "enrolled_ball_owners": 344,
+  "mutually_enrolled_links": 424,
+  "links_joining_equal_native_depth_parity": 0,
+  "echo_shells": [
+    {
+      "return_version": 2,
+      "responders": 3,
+      "within_shell_mutually_enrolled_edges": 0
+    },
+    {
+      "return_version": 4,
+      "responders": 5,
+      "within_shell_mutually_enrolled_edges": 0
+    },
+    {
+      "return_version": 6,
+      "responders": 6,
+      "within_shell_mutually_enrolled_edges": 0
+    },
+    {
+      "return_version": 8,
+      "responders": 5,
+      "within_shell_mutually_enrolled_edges": 0
+    },
+    {
+      "return_version": 10,
+      "responders": 9,
+      "within_shell_mutually_enrolled_edges": 0
+    },
+    {
+      "return_version": 12,
+      "responders": 15,
+      "within_shell_mutually_enrolled_edges": 0
+    },
+    {
+      "return_version": 14,
+      "responders": 19,
+      "within_shell_mutually_enrolled_edges": 0
+    },
+    {
+      "return_version": 16,
+      "responders": 22,
+      "within_shell_mutually_enrolled_edges": 0
+    }
+  ],
+  "selected_beacon_offset": 1597151106,
+  "named_beacon_native_clock_booking_receiver": 1597151107,
+  "instrument": "Added isolated coherent seam guide on native enrolled links, H=3I-A, signed phase comparator and common pi/6 dwell. The active route, local gains and guide length are part of the measurement apparatus.",
+  "guide_sites_in_every_arm": 21,
+  "sampling_taps": 512,
+  "binomial_copies_per_tap_per_phase_arm": 33554432,
+  "sampling_seed": 2026120228,
+  "click_arrays_sha256": "a172b0d56e33498815b38c287ee1b52e913aefd50a91186ada16de0066a33212",
+  "train_design_condition_number": 1.1540365945455207,
+  "held_design_condition_number": 1.232120819596268,
+  "conditional_simultaneous_confidence": 0.99,
+  "modal_estimate_absolute_error_bound": 5.242640906210926e-05,
+  "guide_measurements": {
+    "center_to_beacon": {
+      "receiver": 1597151118,
+      "source": 1597151106,
+      "guide_owners_in_order": [
+        1597151118,
+        1597151106,
+        1597150785,
+        1597150787,
+        1597150784,
+        1597151104,
+        1597151107,
+        1597151105,
+        1597150338,
+        1597150339,
+        1597150336,
+        1597171776,
+        1597171779,
+        1597171777,
+        1597171788,
+        1597171782,
+        1597171783,
+        1597171780,
+        1597171824,
+        1597171800,
+        1597171803
+      ],
+      "enrolled_route_edges_to_source": 1,
+      "measured_reference_first_three": [
+        0.0015206682046983461,
+        0.005905438414908983,
+        0.012863676130255741
+      ],
+      "measured_source_first_two": [
+        0.002391550501366895,
+        0.00900443322794376
+      ],
+      "inferred_guide_range": 1.1018028647163969,
+      "range_joint_99": [
+        0.0,
+        2.007719370987548
+      ],
+      "predicted_third": 0.01843529619839342,
+      "predicted_third_joint_99": [
+        0.01665045256184598,
+        0.020303768432732648
+      ],
+      "held_third_reading": 0.018545777626256744
+    },
+    "center_to_second": {
+      "receiver": 1597151118,
+      "source": 1597151113,
+      "guide_owners_in_order": [
+        1597151118,
+        1597151113,
+        1597150790,
+        1597150796,
+        1597150785,
+        1597150787,
+        1597150784,
+        1597151104,
+        1597151107,
+        1597151105,
+        1597150338,
+        1597150339,
+        1597150336,
+        1597171776,
+        1597171779,
+        1597171777,
+        1597171788,
+        1597171782,
+        1597171783,
+        1597171780,
+        1597171824
+      ],
+      "enrolled_route_edges_to_source": 1,
+      "measured_reference_first_three": [
+        0.0015135190479872798,
+        0.005920427927420883,
+        0.01286318018164137
+      ],
+      "measured_source_first_two": [
+        0.002371351727480058,
+        0.009012861559274705
+      ],
+      "inferred_guide_range": 0.9660700892706633,
+      "range_joint_99": [
+        0.0,
+        1.9215728774148717
+      ],
+      "predicted_third": 0.018616472195435954,
+      "predicted_third_joint_99": [
+        0.016817412291196578,
+        0.020500418357399162
+      ],
+      "held_third_reading": 0.018551797450863945
+    },
+    "short_detour": {
+      "receiver": 1597151113,
+      "source": 1597151106,
+      "guide_owners_in_order": [
+        1597151113,
+        1597150790,
+        1597150796,
+        1597150785,
+        1597151106,
+        1597151107,
+        1597151104,
+        1597150784,
+        1597172096,
+        1597172099,
+        1597172097,
+        1597150786,
+        1597150798,
+        1597150793,
+        1597150795,
+        1597150792,
+        1597150840,
+        1597150820,
+        1597150823,
+        1597150821,
+        1597150829
+      ],
+      "enrolled_route_edges_to_source": 4,
+      "measured_reference_first_three": [
+        0.00149051835126715,
+        0.005918221652889104,
+        0.01285359447255334
+      ],
+      "measured_source_first_two": [
+        0.0055065895354539755,
+        0.016462240372691766
+      ],
+      "inferred_guide_range": 4.059566252674509,
+      "range_joint_99": [
+        3.774208235851443,
+        4.326912537901047
+      ],
+      "predicted_third": 0.020228011410306057,
+      "predicted_third_joint_99": [
+        0.018224630881220658,
+        0.022267090748369515
+      ],
+      "held_third_reading": 0.020639701054523764
+    },
+    "disjoint_detour": {
+      "receiver": 1597151113,
+      "source": 1597151106,
+      "guide_owners_in_order": [
+        1597151113,
+        1597151115,
+        1597151114,
+        1597151161,
+        1597151166,
+        1597151154,
+        1597151109,
+        1597151111,
+        1597151108,
+        1597150344,
+        1597150347,
+        1597150345,
+        1597150350,
+        1597150338,
+        1597151105,
+        1597151107,
+        1597151106,
+        1597150785,
+        1597150787,
+        1597150784,
+        1597151104
+      ],
+      "enrolled_route_edges_to_source": 16,
+      "measured_reference_first_three": [
+        0.0015257018426083407,
+        0.005913374615967956,
+        0.012878709854556487
+      ],
+      "measured_source_first_two": [
+        0.005521335659352969,
+        -0.016489242603841634
+      ],
+      "inferred_guide_range": 16.02926063126675,
+      "range_joint_99": [
+        15.758642000223084,
+        16.31868271408155
+      ],
+      "predicted_third": 0.0208726321212893,
+      "predicted_third_joint_99": [
+        0.018873308207876197,
+        0.022908961295744497
+      ],
+      "held_third_reading": 0.02064453254151874
+    }
+  },
+  "severed_first_link_max_observed_contrast": 0.0004107952117919922,
+  "simultaneous_cut_contrast_allowance": 0.0005886334804849642,
+  "sum_of_central_radial_ranges_upper_bound": 3.9292922484024198,
+  "shorter_transverse_detour_lower_bound": 3.774208235851443,
+  "shorter_detour_exceeds_radial_triangle_bound": false,
+  "longer_transverse_detour_lower_bound": 15.758642000223084,
+  "longer_detour_exceeds_radial_triangle_bound": true,
+  "two_detour_range_intervals_disjoint": true,
+  "proper_shell_area_from_these_records": null,
+  "inference": "Both reflectors are identified on the same central echo shell. Traversing different enrolled paths between them changes the measured guide range. The longer detour exceeds the sum of the radial ranges, so those three readings cannot all be shortest distances in one bulk metric. The shorter comparison remains unresolved at this precision. No enrolled path stays on the observed shell between distinct reflectors, so the guide has not surveyed an arc confined to that shell. These results constrain this instrument and the eight tested echo shells.",
+  "original_interleaved_analysis_on_same_clicks": {
+    "train_design_condition_number": 48.69909025703183,
+    "held_design_condition_number": 49.12993537426103,
+    "sum_of_central_radial_ranges_upper_bound": 14.731645791448457,
+    "shorter_transverse_detour_lower_bound": 0.0,
+    "shorter_detour_exceeds_radial_triangle_bound": false
+  },
+  "training_split": "The original two-on/two-off time split poorly separates mode two on this longer path. The first 256 taps fit and the last 256 test the modes on the same counts. The union bound covers both splits."
+}

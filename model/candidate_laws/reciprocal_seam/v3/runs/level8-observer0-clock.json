@@ -1,0 +1,113 @@
+{
+  "release": "20261201-versioned-v3",
+  "material_base": "20261201-coupled-v2",
+  "level": 8,
+  "observer": 0,
+  "base_seed": 2026120113,
+  "native_owners": 1310720,
+  "whole_native_rows_sha256": "8cfda2a3b43ba1e30a7eaa1cd5c7583dbf7b25485ac523f18455b1b53ebdc254",
+  "journal_npz_sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
+  "material_row_48_bytes_hex": "00010200180105071c0020001d001c0c00bb6235e3750801ffffffffffffffffffffffffffffffffffffffffffffff01",
+  "material_cut_2": {
+    "owner": "0",
+    "gateways": [
+      {
+        "owner": "262144",
+        "local_port": 3,
+        "peer_port": 0
+      },
+      {
+        "owner": "3",
+        "local_port": 1,
+        "peer_port": 2
+      },
+      {
+        "owner": "65536",
+        "local_port": 10,
+        "peer_port": 8
+      }
+    ],
+    "record": {
+      "cut": 2,
+      "prepared_home_load": 0,
+      "sealed_gateway_offers": [
+        true,
+        true,
+        true
+      ],
+      "owner_ballot": "8494692020311297052",
+      "final_home_load": 1,
+      "payload": "formed_weak_singlet_half",
+      "formed_partner_slot": 0,
+      "book_receipts": [
+        {
+          "slot": 0,
+          "self_prepared_or_carried_load": 0,
+          "peer_prepared_or_carried_load": 2,
+          "status": "strict",
+          "book_dependency_depth": 28
+        },
+        {
+          "slot": 1,
+          "self_prepared_or_carried_load": 1,
+          "peer_prepared_or_carried_load": 0,
+          "status": "quiet",
+          "book_dependency_depth": 32
+        },
+        {
+          "slot": 2,
+          "self_prepared_or_carried_load": 1,
+          "peer_prepared_or_carried_load": 1,
+          "status": "quiet",
+          "book_dependency_depth": 29
+        }
+      ],
+      "terminal": {
+        "status": "receiver_protects_formed_stock",
+        "route_slot": 1,
+        "dependency_certificate": true,
+        "receiver_comparison_copies": []
+      }
+    }
+  },
+  "native_terminal_guard": {
+    "source_formed_partner": 262144,
+    "prospective_receiver": 3,
+    "receivers_formed_partner": 1,
+    "status_byte": 8,
+    "status": "receiver_protects_formed_stock",
+    "clock_quadrature_byte_33": 255,
+    "clock_exposure_bytes_40_to_43": [
+      255,
+      255,
+      255,
+      255
+    ]
+  },
+  "journal_counts": {
+    "all_distinct_origin_readings": 1307271,
+    "initial_self_readings": 1,
+    "nonlocal_origin_arrivals": 1307270,
+    "productive_local_comparison_commits": 1535,
+    "one_empty_closure_commit_at_version": 1536,
+    "postpreparation_commits_including_seal": 1536,
+    "journal_versions_including_initial_and_seal": 1537,
+    "example_arrivals_by_version": {
+      "1": 3,
+      "561": 1372,
+      "1535": 1
+    }
+  },
+  "clock_comparison": {
+    "observer_acquired_a_terminal_clock_comparison": false,
+    "journal_updates_with_a_clock_sample": 0,
+    "elapsed_ticks": null,
+    "interpretation": "The 255 values in the refused terminal record are absent-data sentinels. Each journal update gathers new tagged sharp home readings. No clock quadrature or elapsed time was sampled at those updates."
+  },
+  "references": [
+    "level8-observer0.json",
+    "../../coupled/row_schema.json",
+    "../../coupled/coupled_decode.py",
+    "../../SPEC.md"
+  ]
+}

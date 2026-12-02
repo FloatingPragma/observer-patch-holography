@@ -1,0 +1,225 @@
+{
+  "origin_count": 20916303,
+  "last_exact_version": 6143,
+  "first_halo_version": null,
+  "deepest_origin_key_offset": 13631488,
+  "deepest_origin_load": 1,
+  "direct_signal_replay": {
+    "dispatch_orders": 2,
+    "matched_handoffs_in_each_order": 6143,
+    "received_sharp_load": 1,
+    "visited_core_owners_in_each_order": 20916303
+  },
+  "supplier_offsets_by_native_slot": [
+    4194304,
+    3,
+    1048576
+  ],
+  "complete_graph_census": {
+    "owners": 20971520,
+    "enrolled_seams": 27648762,
+    "components": 44864,
+    "implied_origin_memberships": 437491731271872,
+    "size_multiplicities": [
+      [
+        1,
+        37076
+      ],
+      [
+        2,
+        6041
+      ],
+      [
+        3,
+        1273
+      ],
+      [
+        4,
+        303
+      ],
+      [
+        5,
+        75
+      ],
+      [
+        6,
+        51
+      ],
+      [
+        7,
+        26
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        20916303,
+        1
+      ]
+    ]
+  },
+  "release": "20261201-versioned-v3",
+  "base_release": "20261201-coupled-v2",
+  "level": 10,
+  "base_seed": 2026120113,
+  "key_offset_base": "0",
+  "observer_native_address": "0",
+  "reporting_owners": 20971520,
+  "closure_certified": true,
+  "seal_version": 6144,
+  "remote_origin_readings": 20916302,
+  "snapshots_including_home_and_seal": 6145,
+  "productive_commits": 6143,
+  "closure_commits": 1,
+  "origins_per_update": {
+    "first_update": 3,
+    "peak_count": 5419,
+    "first_peak_version": 2269,
+    "last_productive_count": 1
+  },
+  "clock_readout": {
+    "selected_owner_native_terminal": {
+      "status": "no_single_stock",
+      "route_slot": 1,
+      "dependency_certificate": true,
+      "receiver_comparison_copies": []
+    },
+    "v3_updates_with_paired_clock_sample": 0,
+    "sphere_native_terminal_acquisitions": 3785140,
+    "positive_control_selection": "Lowest native ID with an acquired terminal appointment",
+    "positive_control_owner": 5,
+    "positive_control_terminal": {
+      "status": "acquired",
+      "route_slot": 1,
+      "dependency_certificate": true,
+      "signed_chart_index": 30,
+      "source_mouth": 3,
+      "receiver_mouth": 0,
+      "launched_address": 3,
+      "received_address": 0,
+      "trial_index": 133,
+      "clock_exposure_pi_over_six": [
+        98,
+        182
+      ],
+      "clock_port_zero_clicks": {
+        "raw_return_cosine": 0,
+        "raw_return_sine": 1,
+        "corrected_return_cosine": 0,
+        "corrected_return_sine": 1
+      },
+      "signed_collar_control": {
+        "initial_phase": "-i",
+        "copy_orientation": false,
+        "positive_reunion": false
+      },
+      "held_code_analyzer": 1,
+      "joint_plus": [
+        1,
+        1
+      ],
+      "receiver_comparison_copies": []
+    },
+    "clock_relation": "The two booked material exposures belong to the v2 terminal instrument. A v3 productive commit or closure seal has no measured accompanying material phase in this release."
+  },
+  "native_input_provenance": {
+    "release": "20261201-coupled-v2",
+    "level": 10,
+    "seed": 2026120113,
+    "owners": 20971520,
+    "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "boundary_header_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+    "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "geometry_sha256": {
+      "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+      "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466",
+      "ports.u8": "455cde051f74010ed10a1024d55225d01be85a4e139cd36123d7290bb7c85402"
+    },
+    "rows_sha256": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+    "summary_sha256": "67d8ed2164a33cea8ed038532b04d2b75201bfb898389994d043e75253269e50",
+    "row_bytes": 48,
+    "rows_file_bytes": 1006632960,
+    "material_execution_seconds": 15.638
+  },
+  "native_geometry": {
+    "level": 10,
+    "owners": 20971520,
+    "coverage": "complete native sphere",
+    "chunk_owners": 32768,
+    "geometry_sha256": {
+      "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+      "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466",
+      "ports.u8": "455cde051f74010ed10a1024d55225d01be85a4e139cd36123d7290bb7c85402"
+    },
+    "geometry_bytes": {
+      "neighbors.u32": 251658240,
+      "reverse.u8": 62914560,
+      "ports.u8": 62914560
+    },
+    "gateway_clashes_repaired_by_native_assignment": 0,
+    "numerically_fragile_gateway_choices": 0,
+    "all_reciprocal_slots_and_rooted_gateway_ids_rechecked": true,
+    "native_geometry_sources_sha256": {
+      "bigboard.py": "4d2dda5c3b30721d0dcf3e9b5f4cd69c7298411274ff4ce616793b7924c5ea90",
+      "boards.py": "14186325d771bd8c76a0d15497277a421a4aa117ea9494a63fb15600e2c29728"
+    },
+    "elapsed_seconds": 35.688,
+    "peak_rss_bytes": 1685880832
+  },
+  "native_primary_seams": {
+    "strict": 899851,
+    "quiet": 26748911,
+    "abstained": 3808518
+  },
+  "load_counts": [
+    2987349,
+    14939125,
+    2989829
+  ],
+  "ingress_counts_slots_0_1_2_self": [
+    8985263,
+    3,
+    11931036,
+    1
+  ],
+  "asynchronous_control": {
+    "last_checked_version": 12,
+    "origins_compared": 167,
+    "orders": [
+      "ascending",
+      "descending"
+    ],
+    "dispatch_sha256": [
+      "4e7fc6aacf8a0916a776d1c64f8ca211391a4d443daa83ea6a8e65db9fb3eb7a",
+      "582288f21c79a9218684e20a2ed640b9e8477acc56da9b86f14e56b55ac5afe1"
+    ]
+  },
+  "selected_kernel_elapsed_seconds": 11.08,
+  "selected_kernel_sha256": "8b3ff8958fc8d9a74a0b824a58f01c629eaec7bdbafc22040a5b7121bb1960b6",
+  "journal": "level10-observer0-journal.npz",
+  "journal_file_sha256": "10686aed822a5a28d4b5c8a17cba049524f121d55e83e769d2687f457dcb0f1b",
+  "journal_file_bytes": 12356698,
+  "raw_origin_rows_sha256": "2f160397385b533f7cdf880bd8154a7c9b6249630f86b50315c72503c7b5fed6",
+  "route": "level10-observer0-route.txt.gz",
+  "route_file_sha256": "8ad7b6d319784ea50d085e31d8c6b582afefd7dd751d4260f54070aac8afcdcd",
+  "route_columns": [
+    "receiving_key_offset",
+    "receiving_version",
+    "receiving_native_slot",
+    "supplying_key_offset"
+  ],
+  "scope": "Complete material preparation and full enrolled-component census. The selected observer's entire journal is evaluated by the proved first-arrival relation. Opposite local dispatches check its first versions and independent forward replays of its farthest tag check all links to that origin. Membership totals across components follow from the finite consensus theorem."
+}

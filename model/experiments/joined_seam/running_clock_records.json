@@ -1,0 +1,1030 @@
+{
+  "clock_lift": {
+    "levels_per_port": 14,
+    "blank_input_columns": 196,
+    "distinct_written_indices": 408
+  },
+  "onsite_hand_rate_in_exchange_units": "sqrt(5)/40 + 1/8",
+  "donor": "Q_p=0 Mamenas-Visser first triplet, internal seam (0,1), fixed contrast s=1",
+  "gateway": [
+    0,
+    12
+  ],
+  "exact_comparisons": {
+    "half_crossing": {
+      "exposure_in_pi_units": "1/2",
+      "arrival_probability": "1/2",
+      "relative_hand_phase": "sqrt(5)*pi/40 + pi/8",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "cos(sqrt(5)*pi/40 + pi/8)/4 + 1/4"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/4 - cos(sqrt(5)*pi/40 + pi/8)/4"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "cos(sqrt(5)*pi/40 + pi/8)/4 + 1/4"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/4 - cos(sqrt(5)*pi/40 + pi/8)/4"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "sin(sqrt(5)*pi/40 + pi/8)/4 + 1/4"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/4 - sin(sqrt(5)*pi/40 + pi/8)/4"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "sin(sqrt(5)*pi/40 + pi/8)/4 + 1/4"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/4 - sin(sqrt(5)*pi/40 + pi/8)/4"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ]
+      }
+    },
+    "one_running_crossing": {
+      "exposure_in_pi_units": "1",
+      "arrival_probability": "1",
+      "relative_hand_phase": "sqrt(5)*pi/20 + pi/4",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "cos(sqrt(5)*pi/20 + pi/4)/2 + 1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/2 - cos(sqrt(5)*pi/20 + pi/4)/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "sin(sqrt(5)*pi/20 + pi/4)/2 + 1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/2 - sin(sqrt(5)*pi/20 + pi/4)/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ]
+      }
+    },
+    "one_parked_crossing": {
+      "exposure_in_pi_units": "1",
+      "arrival_probability": "1",
+      "relative_hand_phase": "0",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "1"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ]
+      }
+    },
+    "one_stationary_wait": {
+      "exposure_in_pi_units": "1",
+      "arrival_probability": "0",
+      "relative_hand_phase": "sqrt(5)*pi/20 + pi/4",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "cos(sqrt(5)*pi/20 + pi/4)/2 + 1/2"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/2 - cos(sqrt(5)*pi/20 + pi/4)/2"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "sin(sqrt(5)*pi/20 + pi/4)/2 + 1/2"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/2 - sin(sqrt(5)*pi/20 + pi/4)/2"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ]
+      }
+    },
+    "routed_running_word": {
+      "exposure_in_pi_units": "84",
+      "arrival_probability": "1",
+      "relative_hand_phase": "21*sqrt(5)*pi/5 + 21*pi",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "1/2 - cos(21*sqrt(5)*pi/5)/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "cos(21*sqrt(5)*pi/5)/2 + 1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "1/2 - sin(21*sqrt(5)*pi/5)/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "sin(21*sqrt(5)*pi/5)/2 + 1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ]
+      }
+    },
+    "routed_parked_word": {
+      "exposure_in_pi_units": "84",
+      "arrival_probability": "1",
+      "relative_hand_phase": "0",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "1"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ]
+      }
+    },
+    "central_turn_original_analyzer": {
+      "exposure_in_pi_units": "1",
+      "arrival_probability": "1",
+      "relative_hand_phase": "sqrt(5)*pi/20 + pi/4",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "cos(sqrt(5)*pi/20 + pi/4)/50 + 1/50"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "12*cos(sqrt(5)*pi/20 + pi/4)/25 + 12/25"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/50 - cos(sqrt(5)*pi/20 + pi/4)/50"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "12/25 - 12*cos(sqrt(5)*pi/20 + pi/4)/25"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "sin(sqrt(5)*pi/20 + pi/4)/50 + 1/50"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "12*sin(sqrt(5)*pi/20 + pi/4)/25 + 12/25"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/50 - sin(sqrt(5)*pi/20 + pi/4)/50"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "12/25 - 12*sin(sqrt(5)*pi/20 + pi/4)/25"
+          }
+        ]
+      }
+    },
+    "central_turn_matched_analyzer": {
+      "exposure_in_pi_units": "1",
+      "arrival_probability": "1",
+      "relative_hand_phase": "sqrt(5)*pi/20 + pi/4",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "cos(sqrt(5)*pi/20 + pi/4)/2 + 1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/2 - cos(sqrt(5)*pi/20 + pi/4)/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "sin(sqrt(5)*pi/20 + pi/4)/2 + 1/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/2 - sin(sqrt(5)*pi/20 + pi/4)/2"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          }
+        ]
+      }
+    },
+    "replacement_matched_analyzer": {
+      "exposure_in_pi_units": "1",
+      "arrival_probability": "1",
+      "relative_hand_phase": "sqrt(5)*pi/20 + pi/4",
+      "records": {
+        "Z": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "cos(sqrt(5)*pi/20 + pi/4)/50 + 1/50"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "12*cos(sqrt(5)*pi/20 + pi/4)/25 + 12/25"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/50 - cos(sqrt(5)*pi/20 + pi/4)/50"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "12/25 - 12*cos(sqrt(5)*pi/20 + pi/4)/25"
+          }
+        ],
+        "X": [
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "0"
+          },
+          {
+            "observer": "launch",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "0"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": true,
+            "probability": "sin(sqrt(5)*pi/20 + pi/4)/50 + 1/50"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": 1,
+            "reference_match": false,
+            "probability": "12*sin(sqrt(5)*pi/20 + pi/4)/25 + 12/25"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": true,
+            "probability": "1/50 - sin(sqrt(5)*pi/20 + pi/4)/50"
+          },
+          {
+            "observer": "arrival",
+            "hand_sign": -1,
+            "reference_match": false,
+            "probability": "12/25 - 12*sin(sqrt(5)*pi/20 + pi/4)/25"
+          }
+        ]
+      }
+    }
+  },
+  "matched_ten_contact_comparison": {
+    "fixed_elapsed_exposure_in_pi_units": "10",
+    "idle_bank_durations_in_pi_units": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "3/2",
+      "3/2",
+      "3/2",
+      "3/2",
+      "3/2"
+    ],
+    "changed_sign_bank_durations_in_pi_units": [
+      "3/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "3/2",
+      "3/2",
+      "3/2",
+      "3/2"
+    ],
+    "hand_phase_for_both_banks": "sqrt(5)*pi/2 + 5*pi/2",
+    "joint_readers_see_same_hand": {
+      "Z": [
+        "1/2 - sin(sqrt(5)*pi/2)/2",
+        "sin(sqrt(5)*pi/2)/2 + 1/2"
+      ],
+      "X": [
+        "cos(sqrt(5)*pi/2)/2 + 1/2",
+        "1/2 - cos(sqrt(5)*pi/2)/2"
+      ]
+    }
+  },
+  "partial_swap_readout_with_hand_overlap_controls": {
+    "same_hand": [
+      "1",
+      "0"
+    ],
+    "half_overlap": [
+      "3/4",
+      "1/4"
+    ],
+    "orthogonal_hand": [
+      "1/2",
+      "1/2"
+    ]
+  }
+}
