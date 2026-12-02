@@ -1,0 +1,114 @@
+{
+  "observations_sha256": "deea6d09d4f84eac556839fc12703d4c5179819b540d2a6d2c029176ff0bbc9a",
+  "pin": "a08d3f44a9f9a5b7c048dfb73780d8423566e2f6",
+  "drives": {
+    "released": {
+      "configurations": 64,
+      "equal_index_polynomials": {
+        "1": {
+          "configurations_admitting_a_labeling": 0,
+          "admissible_labelings": 0,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "499121/1200000",
+          "largest_extra_guide_radius_across_configurations": "2651783/6000000"
+        },
+        "2": {
+          "configurations_admitting_a_labeling": 0,
+          "admissible_labelings": 0,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "311371/750000",
+          "largest_extra_guide_radius_across_configurations": "662837/1500000"
+        },
+        "3": {
+          "configurations_admitting_a_labeling": 64,
+          "admissible_labelings": 256,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "0",
+          "largest_extra_guide_radius_across_configurations": "0"
+        }
+      },
+      "held_fifth_excludes_all_quadratics": 64,
+      "held_fifth_surviving_anchor_labelings": 0,
+      "two_clock_example_l202_variant_0": {
+        "r": [
+          2.25,
+          2.85,
+          5.0,
+          7.15,
+          7.75
+        ],
+        "free": [
+          0.0,
+          109.090909,
+          500.0,
+          890.909091,
+          1000.0
+        ],
+        "attractive": [
+          0.0,
+          78.920159,
+          428.862781,
+          865.036034,
+          1000.0
+        ]
+      },
+      "shortest_witness_launch_gap_rounded_down": 77
+    },
+    "affine": {
+      "configurations": 64,
+      "equal_index_polynomials": {
+        "1": {
+          "configurations_admitting_a_labeling": 64,
+          "admissible_labelings": 128,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "0",
+          "largest_extra_guide_radius_across_configurations": "0"
+        },
+        "2": {
+          "configurations_admitting_a_labeling": 64,
+          "admissible_labelings": 128,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "0",
+          "largest_extra_guide_radius_across_configurations": "0"
+        },
+        "3": {
+          "configurations_admitting_a_labeling": 64,
+          "admissible_labelings": 256,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "0",
+          "largest_extra_guide_radius_across_configurations": "0"
+        }
+      },
+      "held_fifth_excludes_all_quadratics": 0,
+      "held_fifth_surviving_anchor_labelings": 128
+    },
+    "quadratic": {
+      "configurations": 64,
+      "equal_index_polynomials": {
+        "1": {
+          "configurations_admitting_a_labeling": 0,
+          "admissible_labelings": 0,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "1822373/6000000",
+          "largest_extra_guide_radius_across_configurations": "2042831/6000000"
+        },
+        "2": {
+          "configurations_admitting_a_labeling": 64,
+          "admissible_labelings": 128,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "0",
+          "largest_extra_guide_radius_across_configurations": "0"
+        },
+        "3": {
+          "configurations_admitting_a_labeling": 64,
+          "admissible_labelings": 384,
+          "tested_labelings": 1024,
+          "smallest_extra_guide_radius_across_configurations": "0",
+          "largest_extra_guide_radius_across_configurations": "0"
+        }
+      },
+      "held_fifth_excludes_all_quadratics": 0,
+      "held_fifth_surviving_anchor_labelings": 128
+    }
+  }
+}

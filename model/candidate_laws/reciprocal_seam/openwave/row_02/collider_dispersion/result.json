@@ -1,0 +1,172 @@
+{
+  "settings": 1584,
+  "simultaneous_pointer_error_budget": 0.01,
+  "training_clocks": 12,
+  "level13_low_mode_clock_amplitude": [
+    0.883905038,
+    1.086100793
+  ],
+  "held_settings": 384,
+  "held_jointly_compatible_with_training": true,
+  "level13_all_clocks_midpoint": 0.999881581,
+  "level202_fixed_clock_and_current_hits": 264,
+  "level202_settings": 264,
+  "pooled_clock_and_current_amplitude": [
+    0.997072503,
+    1.002911499
+  ],
+  "inverse_curvature_in_ring_units": [
+    0.997096953,
+    1.002936092
+  ],
+  "common_period_in_port_steps": 360,
+  "first_band_failures": {
+    "l13": {
+      "parabolic_clock_and_current": {
+        "last_compatible_abs_mode_over_length": "2/15",
+        "first_incompatible_abs_mode_over_length": "1/6",
+        "settings_in_band": 48,
+        "witnesses_individually_pass_ratio_test": true,
+        "incompatible_subset_fixture_length_mode": [
+          [
+            161780,
+            24,
+            4
+          ]
+        ]
+      },
+      "relativistic_clock_only": {
+        "last_compatible_abs_mode_over_length": "5/18",
+        "first_incompatible_abs_mode_over_length": "7/24",
+        "settings_in_band": 80,
+        "witnesses_individually_pass_ratio_test": true,
+        "incompatible_subset_fixture_length_mode": [
+          [
+            1719147,
+            30,
+            -4
+          ],
+          [
+            1719147,
+            24,
+            6
+          ],
+          [
+            161780,
+            24,
+            -7
+          ]
+        ]
+      }
+    },
+    "l202": {
+      "parabolic_clock_and_current": {
+        "last_compatible_abs_mode_over_length": "2/15",
+        "first_incompatible_abs_mode_over_length": "1/6",
+        "settings_in_band": 96,
+        "witnesses_individually_pass_ratio_test": true,
+        "incompatible_subset_fixture_length_mode": [
+          [
+            4290827250,
+            24,
+            4
+          ]
+        ]
+      },
+      "relativistic_clock_only": {
+        "last_compatible_abs_mode_over_length": "5/18",
+        "first_incompatible_abs_mode_over_length": "7/24",
+        "settings_in_band": 160,
+        "witnesses_individually_pass_ratio_test": true,
+        "incompatible_subset_fixture_length_mode": [
+          [
+            4290827250,
+            30,
+            4
+          ],
+          [
+            4290827250,
+            24,
+            6
+          ],
+          [
+            4290827250,
+            24,
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "calibration_panels": {
+    "dirac-zero": {
+      "settings": 396,
+      "input_inside_both": 396,
+      "joint_clock_rest_interval": [
+        0.0,
+        0.007696777
+      ]
+    },
+    "dirac-light": {
+      "settings": 396,
+      "input_inside_both": 396,
+      "joint_clock_rest_interval": [
+        0.42250977,
+        0.478301328
+      ]
+    },
+    "dirac-heavy": {
+      "settings": 396,
+      "input_inside_both": 396,
+      "joint_clock_rest_interval": [
+        1.175013943,
+        1.446792198
+      ]
+    }
+  },
+  "commensurate_clocks": {
+    "frequency_period": "8 pi",
+    "signed_mean_radius": 0.021116839,
+    "explicit_alias_speed_parameter": 1921.046707,
+    "explicit_alias_rest_energy": 25.887672,
+    "explicit_alias_by_momentum": [
+      {
+        "abs_mode_over_length": "2/15",
+        "settings": 12,
+        "short_winding": 63,
+        "frequency": 1583.692849364,
+        "principal_representative": 0.330151954,
+        "maximum_quadrature_discrepancy": 0.008822088,
+        "settings_inside_all_four_clock_bounds": 12,
+        "predicted_speed": 1920.798224049,
+        "settings_inside_current_bounds": 0
+      },
+      {
+        "abs_mode_over_length": "1/4",
+        "settings": 12,
+        "short_winding": 119,
+        "frequency": 2991.796481707,
+        "principal_representative": 1.000275489,
+        "maximum_quadrature_discrepancy": 0.008999037,
+        "settings_inside_all_four_clock_bounds": 12,
+        "predicted_speed": 1920.976017591,
+        "settings_inside_current_bounds": 0
+      },
+      {
+        "abs_mode_over_length": "7/24",
+        "settings": 12,
+        "short_winding": 139,
+        "frequency": 3494.709470748,
+        "principal_representative": 1.258439956,
+        "maximum_quadrature_discrepancy": 0.009244211,
+        "settings_inside_all_four_clock_bounds": 12,
+        "predicted_speed": 1920.994771164,
+        "settings_inside_current_bounds": 0
+      }
+    ],
+    "distinct_momentum_magnitudes": 29,
+    "minimum_raw_clock_slack": 0.009513327,
+    "guaranteed_open_frequency_halfwidth": 0.00237833,
+    "largest_measured_p_times_upper_speed": 2.00033884
+  }
+}
