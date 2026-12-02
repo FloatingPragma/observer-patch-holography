@@ -1,0 +1,60 @@
+{
+  "release": "20261201-versioned-v3",
+  "seed": 2026120202,
+  "run_receipt_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+  "address_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "endpoints": [
+    1597149965,
+    1597149967
+  ],
+  "endpoint_and_peer_rows": {
+    "1597149957": {
+      "peers": [
+        1597149965,
+        1597149959,
+        1597150002
+      ],
+      "material_bytes": "010101ff05050507030021002400448557f0702a7a100701ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    "1597149962": {
+      "peers": [
+        1597150009,
+        1597149963,
+        1597149965
+      ],
+      "material_bytes": "000000ff0404040713001a000200112c6a2b6b0e562e0201ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    "1597149964": {
+      "peers": [
+        1597149958,
+        1597149967,
+        1597149953
+      ],
+      "material_bytes": "010101ff090505070500040006009178c21374a47afc0701ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    "1597149965": {
+      "peers": [
+        1597149962,
+        1597149967,
+        1597149957
+      ],
+      "material_bytes": "0201020101120507020001000300bd58fd5051c597fe01011e0a080a083710ffff04020302ffffff6200b60002ffff01"
+    },
+    "1597149966": {
+      "peers": [
+        1597149954,
+        1597149967,
+        1597149961
+      ],
+      "material_bytes": "010101ff0105050708000e000f002cc5270179aec9170701ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    "1597149967": {
+      "peers": [
+        1597149965,
+        1597149966,
+        1597149964
+      ],
+      "material_bytes": "000102001805050701000e000400d977ee8e871fb6c20302ffffffffffffffffffffffffff12ffffffffffffff000301"
+    }
+  }
+}

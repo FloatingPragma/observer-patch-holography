@@ -85,6 +85,15 @@ def tree(density, taps):
     return leaves
 
 
+def exterior_after(stocks, W, receiver, meter, undo):
+    """Read the untouched quiet return, or the alternative that bypasses staging."""
+    inputs = [(VACANT, w) if receiver == 0 else (w, VACANT) for w in WEAK]
+    selected = [stocks.index(pair) for pair in inputs]
+    output = W.H * W[:, selected] if undo else sp.eye(len(stocks))[:, selected]
+    local = sp.kronecker_product(meter, sp.eye(N)) if receiver == 0 else sp.kronecker_product(sp.eye(N), meter)
+    return output.H * local * output
+
+
 def run():
     stocks, labels, W = write_basis()
     singlet = strict_density(stocks, labels, W, (VACANT, DOUBLE))
@@ -98,20 +107,27 @@ def run():
     shots = 4096
     seed = 2026120243
     hands = {}
+    inactive = {}
     for axis_index, (axis, meters) in enumerate(zip("XYZ", effects(), strict=True)):
         taps = {}
+        after = {}
         for sign, detector in zip(SIGNS, meters, strict=True):
             # The registered effects contain Gaussian dyadics (0, 1, ±1/2, ±i/2).
             meter = sp.Matrix(detector).applyfunc(lambda z: sp.nsimplify(z))
             require(meter.H == meter and meter * meter == meter, "Invalid exterior projector")
             taps[sign] = tap(stocks, labels, W, 0, meter)
             require(taps[sign] == tap(stocks, labels, W, 1, meter), "Orientation changes the tap")
-            for side in (0, 1):
-                for w in WEAK:
-                    pair = (VACANT, w) if side == 0 else (w, VACANT)
-                    returned = (W.H * W[:, stocks.index(pair)])
-                    require(returned == sp.eye(len(stocks))[:, stocks.index(pair)], "Incomplete undo")
-                    require(meter[VACANT, VACANT] == int(sign == "outside"), "Vacancy calibration fails")
+            for protocol, undo in (("after_untapped_return", True), ("quiet_bypass", False)):
+                effect = exterior_after(stocks, W, 0, meter, undo)
+                require(effect == exterior_after(stocks, W, 1, meter, undo), "Control depends on orientation")
+                after.setdefault(protocol, {})[sign] = effect
+        for protocol, controls in after.items():
+            for name, density in preparations.items():
+                joint = {f"{s}/{t}": sp.trace(density * sp.kronecker_product(controls[s], controls[t]))
+                         for s, t in product(SIGNS, repeat=2)}
+                observed = {key: str(value) for key, value in joint.items() if value != 0}
+                require(observed == {"outside/outside": "1"}, "Finished or bypassed contact produced a sign")
+                inactive.setdefault(protocol, {}).setdefault(axis, {})[name] = observed
         require(sum((a + b for a, b in taps.values()), sp.zeros(2)) == sp.eye(2), "Incomplete tap")
         arms = {}
         for prep_index, (name, density) in enumerate(preparations.items()):
@@ -134,8 +150,7 @@ def run():
         hands[axis] = arms
     return {"release": "20261201-versioned-v3", "shots_per_axis_and_arm": shots,
             "PCG64_seed": seed, "stock_order": list(WEAK), "meters": hands,
-            "native_untapped_read_after_each_return": {"outside/outside": "1"},
-            "changed_quiet_service_omits_write_and_undo": {"outside/outside": "1"}}
+            "exterior_controls_nonzero_outcomes": inactive}
 
 
 if __name__ == "__main__":

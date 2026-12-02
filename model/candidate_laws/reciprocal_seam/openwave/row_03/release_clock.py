@@ -5,6 +5,7 @@ from collections import defaultdict
 from functools import cache
 from hashlib import sha256
 from itertools import product
+from math import log, sqrt
 import json
 from pathlib import Path
 
@@ -15,6 +16,7 @@ from model.experiments.joined_seam.replay import (
     DOUBLE, LOADS, VACANT, WEAK_DOWN, WEAK_UP, charged_write,
 )
 from ..row_04.exact_release import verify as verify_native_columns
+from ..row_30.cross_level import level202_rows
 from ...v3.thermal_probes.work.work_probe import observed
 
 HERE = Path(__file__).resolve().parent
@@ -102,17 +104,42 @@ def cuts(level):
     return next(c for c in candidates if c[0] == (166, 167))
 
 
+def extract_large_contacts(folder):
+    path = RUNS / "level202-r3000/level202-central.json"
+    digest = sha256(path.read_bytes()).hexdigest()
+    require(digest == "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+            "Changed Level 202 run receipt")
+    receipt = json.loads(path.read_text())
+    reader = level202_rows(folder, receipt)
+    ends = (1597149965, 1597149967)
+    needed = set(ends)
+    for site in ends:
+        needed.update(reader(np.uint64(site))[0])
+    rows = {}
+    for site in sorted(needed):
+        peers, raw = reader(np.uint64(site))
+        rows[str(site)] = {"peers": peers, "material_bytes": raw.tobytes().hex()}
+    return {"release": "20261201-versioned-v3", "seed": receipt["base_seed"],
+            "run_receipt_sha256": digest, "address_offset_base": receipt["key_offset_base"],
+            "endpoints": ends, "endpoint_and_peer_rows": rows}
+
+
 def large_cuts():
-    path = HERE.parent / "row_02/core-bookings.json"
-    record = json.loads(path.read_text())
-    expected = "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac"
-    require(record["run_receipt_sha256"] == expected, "Changed certified release")
-    pair = record["selected_pairs"][0]
-    ends = pair["endpoints"]
-    later = sorted((e["rank"], site, e["peer_offset"], e["peer_load"])
-                   for site, events in zip(ends, pair["later_contacts_by_endpoint"], strict=True)
-                   for e in events)
-    return tuple(ends), pair["formation_rank"], pair["formation_loads"], later
+    record = json.loads((HERE / "level202-contacts.json").read_text())
+    ends = tuple(record["endpoints"])
+    rows = record["endpoint_and_peer_rows"]
+
+    def reader(site):
+        r = rows[str(site)]
+        return r["peers"], np.frombuffer(bytes.fromhex(r["material_bytes"]), dtype=np.uint8)
+
+    history = observed(reader)
+    depth, _, q, p, decision = next(e for e in history(ends[0])[2] if e[1] == ends[1])
+    require(decision == 1, "Level 202 pair lacks a strict birth")
+    later = sorted((d, site, peer, other) for site in ends
+                   for d, peer, own, other, _ in history(site)[2] if d > depth)
+    require(len(later) == 4, "Changed Level 202 exposure")
+    return ends, depth, (q, p), later
 
 
 @cache
@@ -121,8 +148,10 @@ def tensor(loads, turns, background):
     rho = sp.eye(4) / 4 if background else birth_density(loads)
     delta = sp.kronecker_product(sp.diag(1, sp.I ** turns), sp.eye(2))
     rho = delta * rho * delta.H
-    return tuple(tuple(int(sp.trace(rho * sp.kronecker_product(i, j))) for j in PAULI)
-                 for i in PAULI)
+    entries = tuple(tuple(sp.trace(rho * sp.kronecker_product(i, j)) for j in PAULI)
+                    for i in PAULI)
+    require(all(v in (-1, 0, 1) for row in entries for v in row), "Unexpected signed-axis law")
+    return tuple(tuple(int(v) for v in row) for row in entries)
 
 
 def compare(level, witness, weights):
@@ -153,7 +182,7 @@ def compare(level, witness, weights):
                         probabilities[[0, 2], 1] = float(1-q)/2
                 require(np.all(probabilities >= 0) and probabilities.sum() == 1, "Incomplete readout")
                 histograms.append(rng.multinomial(SHOTS, probabilities.ravel()).reshape(3, 3).tolist())
-            arms[label] = {"conditional_tensor_ABC_order_XYZ": matrix,
+            arms[label] = {"correlation_tensor_given_both_weak_XYZ": matrix,
                            "two_quadratures_including_outside": [str(-q * matrix[i][0]) for i in (0, 1)],
                            "XX_YX_signed_histograms": histograms}
         records.append({"cut": stage, "dependency_rank": depth, "serviced_endpoint": site,
@@ -184,10 +213,26 @@ def run():
     require(longest[2]["arms"]["driven"]["two_quadratures_including_outside"] == ["0", "1"] and
             longest[4]["arms"]["driven"]["two_quadratures_including_outside"] == ["-1", "0"],
             "Quarter-turn control escaped the meter")
+    innovations = []
+    signs = np.array([-1, 0, 1])
+    for profile in profiles:
+        for record in profile["records"]:
+            for arm in record["arms"].values():
+                for counts, exact in zip(arm["XX_YX_signed_histograms"],
+                                         arm["two_quadratures_including_outside"], strict=True):
+                    counts = np.array(counts)
+                    require(counts.sum() == SHOTS, "Lost a meter outcome")
+                    measured = -(signs @ counts @ signs) / SHOTS
+                    innovations.append(abs(measured - float(sp.Rational(exact))))
+    halfwidth = sqrt(2 * log(2 * len(innovations) / 0.01) / SHOTS)
     return {"law": "Reciprocal Seam 20261201-versioned-v3", "material_seed_levels_1_and_2": 2026120113,
             "small_archive_sha256": ARCHIVES,
-            "level202_bookings_sha256": sha256((HERE.parent / "row_02/core-bookings.json").read_bytes()).hexdigest(),
+            "level202_contacts_sha256": sha256((HERE / "level202-contacts.json").read_bytes()).hexdigest(),
+            "material_seed_level202": 2026120202,
             "shots_per_setting": SHOTS, "readout_seed": SEED,
+            "finite_draws": {"quadratures": len(innovations),
+                             "simultaneous_99pct_Hoeffding_halfwidth": round(halfwidth, 6),
+                             "maximum_absolute_difference_from_exact": max(innovations)},
             "histogram_outcomes_each_site": ["minus", "outside weak", "plus"],
             "histogram_axes": ["X at first endpoint, X at second", "Y at first endpoint, X at second"],
             "staged_code_weight_home_then_peer_by_neighbour_load":
@@ -198,7 +243,12 @@ def run():
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--verify", action="store_true")
+    cli.add_argument("--level202-material", type=Path,
+                     help="Authenticate the compact contacts against the full certified material files")
     args = cli.parse_args()
+    if args.level202_material:
+        extracted = json.dumps(extract_large_contacts(args.level202_material), indent=2) + "\n"
+        require(extracted == (HERE / "level202-contacts.json").read_text(), "Level 202 extraction differs")
     material = json.dumps(run(), indent=2) + "\n"
     if args.verify:
         require(material == (HERE / "release-clock.json").read_text(), "Release-clock receipt differs")
