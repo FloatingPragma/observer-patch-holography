@@ -97,7 +97,7 @@ diagnostics, not a closed-loop measurement.
 The intended claim runs the other way: a unique, complete closure map would expose the
 hypothesis to a sharp landing test. The repository has global uniqueness certificates
 for each declared incomplete pixel map; the completed physical Thomson map is the open
-object. The cosmological capacity is a calibration: the observation-selected level-202 carrier and the
+object. The cosmological capacity is fixed by the design: the pinned level-202 carrier and the
 pixel give `N = 5 P 4^202`, and the vacuum amplitude `Omega_Lambda h^2 = 0.305449` is rigid,
 since adjacent levels differ by a factor four. A measured amplitude outside that value tests the
 pixel and the horizon identification directly. The corpus does not prove that the strange-loop

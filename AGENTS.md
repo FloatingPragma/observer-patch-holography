@@ -117,11 +117,13 @@ chosen using comparison data are calibration inputs;
 agreement with those inputs is not an independent prediction. Changes to the
 construction or interpretation must preserve that input ancestry.
 
-For the cosmological benchmark, treat level 202 as an observation-selected
-carrier input. Cite the distance and clock records that select the integer.
-Carry the cell-area, physical horizon capacity and comoving clock premises
-through the finite postdictions. The archived size-selection proposals are
-historical comparisons. [Executable cosmology benchmark](model/README.md#cosmological-carrier-and-calibrated-postdictions)
+Level 202 is part of the pinned OPH architecture. Its values (the
+cosmological constant, the vacuum rate, the horizon capacity and, with the
+measured matter fraction, the present expansion rate and age) are fixed
+predictions of the design. State where they are in tension with current fits.
+State once that the band from BAO distances and stellar ages admits only level
+202 on the integer grid. Carry the cell-area, physical horizon capacity and
+comoving clock premises through the predictions. [Executable cosmology benchmark](model/README.md#cosmological-carrier-and-calibrated-postdictions)
 
 ## Progress tracking
 

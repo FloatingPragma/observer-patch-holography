@@ -96,19 +96,19 @@ Charges, families, couplings and mixing angles all come out of the same carrier,
 
 The question expects an evasion, on the assumption that a structure either explains everything or is hiding something.
 
-The stopping point is printed to the same precision as the results. The charges, the forces, the three families and the balance on the lepton face come out of the carrier. The Cabibbo angle does not come out of its geometry. Every angle between two symmetry axes of the twelve-port solid was enumerated, four hundred and sixty-five of them, and the smallest nonzero one is 20.9052 degrees, while the angle measured in the laboratory is 13.0029. Quark mixing is the tilt between how the up-type and the down-type quark cores sit against the settled reference, and computing that tilt is work in progress.
+The stopping point is printed to the same precision as the results. The charges, the forces and the three families come out of the carrier. The Cabibbo angle does not come out of its geometry. Every angle between two symmetry axes of the twelve-port solid was enumerated, four hundred and sixty-five of them, and the smallest nonzero one is 20.9052 degrees, while the angle measured in the laboratory is 13.0029. Quark mixing is the tilt between how the up-type and the down-type quark cores sit against the settled reference.
 
-The fine-structure loop certifies 137.035660 where the quoted measurement reads 137.035999, and the interval enclosure rules out numerical error as the source of the difference. The last two and a half parts per million sit in the quark cloud between the screen cell and the laboratory's low-energy reading. Wissner-Gross's entangled-pair expression has inverse 137.035999189566 and returns the same grain to seven decimal places.
+The fine-structure loop certifies 137.035660 where the quoted measurement reads 137.035999, and the interval enclosure rules out numerical error as the source of the difference. Closing the last two and a half parts per million requires the quark cloud between the screen cell and the laboratory's low-energy reading, computed whole in the loop's own convention. Wissner-Gross's entangled-pair expression has inverse 137.035999189566 and returns the same grain to seven decimal places.
 
-Underneath all of it sits one static rule: split the difference, let a fair coin place the odd unit, write down what the repair did, and keep the records that later repairs read. The rule explains nothing further. It is the fixed point chapter thirty-seven's loop closes on, and everything else in the book is a reading of what it does.
+Underneath all of it sits one static rule: split the difference, let a fair coin place the odd unit, write down what the repair did, and keep the records that later repairs read. The rule explains nothing further. It is the fixed point chapter thirty-six's loop closes on, and everything else in the book is a reading of what it does.
 
 ## You knew the answers before you started
 
-Every one of these numbers was measured decades before the arithmetic that lands on it was written down. Sommerfeld put the fine-structure constant into physics in 1916, the tau mass has been known since the 1970s, and matching a number in a table is what any sufficiently flexible scheme can do.
+Every one of these numbers was measured decades before the arithmetic that lands on it was written down. Sommerfeld put the fine-structure constant into physics in 1916, and matching a number in a table is what any sufficiently flexible scheme can do.
 
 The complaint assumes flexibility, and flexibility is countable.
 
-Every map here is fixed before its output is read. The grain equation has one solution and no dial. The face balance has no free parameter: the scale and the twist cancel, and the one ratio left is fixed by two fair coins. A scheme that matches a table by adjusting itself leaves fingerprints, a parameter whose value tracks the target, and there is none here to find.
+Every map here is fixed before its output is read. The grain equation has one solution and no dial. A scheme that matches a table by adjusting itself leaves fingerprints, a parameter whose value tracks the target, and there is none here to find.
 
 Because the horizon's capacity is fixed, dark energy's pressure-to-density ratio is exactly minus one at every epoch, $w=-1$, with no field rolling anywhere to absorb a change. The test is live: five thousand and twenty robotic fibers on the four-meter Mayall telescope at Kitt Peak collect the spectra that decide it. Their second data release leans against a constant ratio, by 2.6 to 3.9 standard units across its combinations, and the third release is the test fixed in advance. A measured evolution of $w$ breaks the account.
 
@@ -132,7 +132,7 @@ Put the question to the inventory and look for the second end. Name the entry th
 
 The word computed arrives with fake attached to it. Watch one repair: a disagreement that was there is gone, the total sits where it started, and which of seven arrangements the seam held is gone from the readings. That is a change in the world, carried out by arithmetic. Coffee tastes the way it does by the same route, and so does a magnetic field. And nothing is stepping any of it: eighty-one thousand nine hundred and twenty patches reached agreement on every seam between them without a tick from anywhere. The cycles in that run's trace belong to the computer that kept it.
 
-Appendix D explains how to replay the common matter and field construction and the separate finite observer examples on a laptop. The laptop is inside the world that rule describes. Running the program makes a model of the rule, the way a weather program makes a model of rain, and nothing outside the world is running the world.
+Appendix D explains how to replay the simulated world's law and the separate finite observer examples on a laptop. The laptop is inside the world that rule describes. Running the program makes a model of the rule, the way a weather program makes a model of rain, and nothing outside the world is running the world.
 
 ## Does an observer have to be conscious?
 
@@ -142,7 +142,7 @@ The assumption is that observing is a mental act, so the word carries a mind whe
 
 Keeping records takes three things and not one of them is a mind: a bounded view, somewhere to write, and a reading that makes a difference. A thermostat screwed to a classroom wall has all three. None of the results built on the list requires an observer to have a mind.
 
-Consciousness is a special case, defined in chapter forty at the size the structure supports: owned boundary repair, read from the inside. An observer that holds coordinates on its own state, and computes its next move off them, is reading the half of the record that the map to the public list deletes. Which organizations of that reading are lived, and how finely a person's runs, are questions that chapter takes up. Nothing in the structure lets a wish move an entry.
+Consciousness is a special case, defined in chapter thirty-nine at the size the structure supports: owned boundary repair, read from the inside. An observer that holds coordinates on its own state, and computes its next move off them, is reading the half of the record that the map to the public list deletes. Which organizations of that reading are lived, and how finely a person's runs, are questions that chapter takes up. Nothing in the structure lets a wish move an entry.
 
 ## Isn't the loop circular?
 

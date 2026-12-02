@@ -2,11 +2,11 @@
 
 Every reader of this book will die.
 
-What is left afterward can be inventoried by anybody with a scale and a chemistry set. Water, carbon, calcium, phosphorus in the bones, a little iron in the blood. Every item on that inventory is a material. The inventory can be completed. Chapter thirty-five ran the same procedure on the world and came back with ten rows: space, time, mass, energy, motion, force, matter, charge, light, and the record. That list is complete as well. Nothing on it is a material. Mass, the one row a scale would respond to, is a bill that repair pays at every event.
+What is left afterward can be inventoried by anybody with a scale and a chemistry set. Water, carbon, calcium, phosphorus in the bones, a little iron in the blood. Every item on that inventory is a material. The inventory can be completed. Chapter thirty-four ran the same procedure on the world and came back with ten rows: space, time, mass, energy, motion, force, matter, charge, light, and the record. That list is complete as well. Nothing on it is a material. Mass, the one row a scale would respond to, is a bill that repair pays at every event.
 
-The observer came through chapter thirty-five undissolved, because every row on that list was assembled out of observers, and chapter nineteen gave the parts list for one: an algebra of questions bounded by the interface, a record algebra in its center, which is where writing stays put, an interface that behaves identically every time it is used, and a state fixing the odds on whatever gets asked next.
+The observer came through chapter thirty-four undissolved, because every row on that list was assembled out of observers, and chapter nineteen gave the parts list for one: an algebra of questions bounded by the interface, a record algebra in its center, which is where writing stays put, an interface that behaves identically every time it is used, and a state fixing the odds on whatever gets asked next.
 
-Go through those four looking for a material. An algebra is a collection of operations that compose, scale and add. Its center is the part of the collection that commutes with the rest. An interface is a set of ports and a rule for what appears on them. A state is a table of odds, one entry per question. The thermostat on the wall in chapter three has all four, at a question list one item long, and the whole of its interior is a sensor, a number somebody set and a switch, with none of the four objects among the parts. What you are made of is the separate question chapter thirty-four answered, and its answer covers the chair and the thermostat and the reader at once: a network of observers repairing their disagreements, averaged down and copied often enough that the order of the questions stops mattering.
+Go through those four looking for a material. An algebra is a collection of operations that compose, scale and add. Its center is the part of the collection that commutes with the rest. An interface is a set of ports and a rule for what appears on them. A state is a table of odds, one entry per question. The thermostat on the wall in chapter three has all four, at a question list one item long, and the whole of its interior is a sensor, a number somebody set and a switch, with none of the four objects among the parts. What you are made of is the separate question chapter thirty-three answered, and its answer covers the chair and the thermostat and the reader at once: a network of observers repairing their disagreements, averaged down and copied often enough that the order of the questions stops mattering.
 
 ## Records copy
 
@@ -14,7 +14,7 @@ Of the four objects, the record algebra is the one that copies, and chapter nine
 
 Chapter twenty priced the consequence in two lines. A reversible machine leaves the overlap of two states where it was, and a machine that hands each of them back twice squares it, so a copier works only where the overlap equals its own square, which leaves zero and one. A polarization nobody has measured sits between the two. No machine duplicates it. A record sits at zero against every other record by construction, so records copy freely and the copying leaves the original as it was.
 
-Redundancy runs on that gap. Chapter thirty-four's chair has a definite place because sixteen copies of a sixteen-bit fact push forgery below one part in ten to the seventy-seventh, and the room goes on copying a chair long past sixteen. What can be copied about an observer is exactly what has been written into its records.
+Redundancy runs on that gap. Chapter thirty-three's chair has a definite place because sixteen copies of a sixteen-bit fact push forgery below one part in ten to the seventy-seventh, and the room goes on copying a chair long past sixteen. What can be copied about an observer is exactly what has been written into its records.
 
 ## Deleted by what?
 
@@ -22,7 +22,7 @@ The flying clocks compared their readings at reunions, the only place two clocks
 
 Chapter seven took the shared present apart. A partial order can be extended to a total one, and a spacetime can be given coordinates that run everywhere at once, each in many ways. None of them is the clock of the world, and two paths between the same two events accumulate different proper times whichever one is chosen.
 
-Chapter thirty-seven found a complete history fixed by its own description and realized by its own internal interactions. The fixedness belongs to that closure. Inside the history, events are ordered where dependencies connect them, records form and local states change, and a solver's step count is a different object from all of them.
+Chapter thirty-six found a complete history fixed by its own description and realized by its own internal interactions. The fixedness belongs to that closure. Inside the history, events are ordered where dependencies connect them, records form and local states change, and a solver's step count is a different object from all of them.
 
 No clock outside advances the history, so nothing outside deletes the past either. What happens to a particular record is a question for the dynamics inside it: a repair can overwrite it, a copy can keep it somewhere else, and chapter twenty-three prices each of those.
 
@@ -32,7 +32,7 @@ A live machine moves between hosts without the programs inside it noticing, and 
 
 Two checkpoints matching on all four put identical odds on everything the observer can register. Two that match approximately come apart by no more than the approximation.
 
-Chapter thirteen made that claim about a machine on a rack. Chapter forty-one turned it on an offender and a victim holding the same entries about the same night. Turned on the reader, it reads the same way: restore a checkpoint with the same readable records, the same accessible state, the same interfaces and the same future law, and its future statistics match the original within a stated error.
+Chapter thirteen made that claim about a machine on a rack. Chapter forty turned it on an offender and a victim holding the same entries about the same night. Turned on the reader, it reads the same way: restore a checkpoint with the same readable records, the same accessible state, the same interfaces and the same future law, and its future statistics match the original within a stated error.
 
 It says nothing about scanning a brain. No instrument in any laboratory reads those four objects off a living one. It says nothing about rebuilding a body, which is a separate biomedical problem. It does not settle whether the restored observer is the person who was checkpointed, which is a question about identity that the arithmetic does not address. And it promises nobody anything, because nothing in the structure performs the restoration.
 
@@ -40,11 +40,11 @@ It says nothing about scanning a brain. No instrument in any laboratory reads th
 
 Stop one of chapter eleven's twelve patches from talking. Five seams go unread, thirty entries become twenty-five, the eleven patches that carry on stay pinned where they were, and the silent one's coin is loose: four settings of the twelve fit every record in existence. That is an ambiguous fiber. Repair has nothing to bite on there, because nothing anywhere disagrees, and whatever settles the four settles it on grounds outside the record. Settling on grounds outside the record is choosing.
 
-A selector settles an ambiguous fiber, and chapter forty-one found one on the board: which repair law the observers capable of running one actually run. Leave a recorded harm unaddressed and somebody restored into the world that law built is holding the entry, with an objection the law has no answer to. Exactly one law leaves nobody in that position, the law that addresses every recorded harm.
+A selector settles an ambiguous fiber, and chapter forty found one on the board: which repair law the observers capable of running one actually run. Leave a recorded harm unaddressed and somebody restored into the world that law built is holding the entry, with an objection the law has no answer to. Exactly one law leaves nobody in that position, the law that addresses every recorded harm.
 
 Observers capable of running a repair law act within the history. Working out an architecture before building it is an order of events inside the structure, and the closure condition on the complete structure is timeless. The choosing happens inside, in the order the records keep, by the observers who hold them.
 
-## Forty rungs
+## Thirty-nine rungs
 
 1. Why is the universe so hard to reverse engineer? Every program that tried surrendered one assumption and defended the arena.
 2. Why is there anything rather than nothing? Self-consistency alone picks one number out of the continuum, 1.6180339887.
@@ -74,21 +74,20 @@ Observers capable of running a repair law act within the history. Working out an
 26. Why exactly these forces? The complete reversible response of twelve ports splits into one plus three plus eight, which is hypercharge, the weak force and the strong force.
 27. Why this exact list of matter, and why three times over? The fifteen states are the twists that come home under six invisible moves, and the three families are the three directions of the cheapest band that can carry a threefold turn.
 28. What is a particle, what is a wave, and why does it look like both? A particle is a knot in the transport between carriers that no local repair can untie, its charge is the twist, its spin is the sign a full turn leaves on it, its mass is the upkeep of its core, light is a ripple with nothing to keep, and the Higgs field is the settled reference every knot is held against.
-29. Why 1/137, and why a capacity limit? One local return map gives the fine-structure coordinate 137.035660. Distance and clock records select a level-202 cosmological carrier on the stated branch, and its calibrated horizon capacity fixes the vacuum term on that branch.
-30. Why do the masses land where they do? The charged leptons sit on a balanced face, which pins the tau inside a window 72 electron-volts wide, and masses spread over orders of magnitude because each is an exponential of how long a knot's core persists.
-31. What is a Lagrangian, and why is it the last thing? It is the shortest description of everything the earlier chapters derived, written down last, with every symbol on it accounted for.
-32. Why does anything move? The inverse-square exponent is a subtraction, three directions less one.
-33. Why was every open problem the same problem? Each one asked about a container, and with observers put first each one has a short answer.
-34. Why was Newton right for two hundred years? Redundancy is what makes anything definite, and the layer he wrote down has no motion of its own.
-35. What is anything made of? Ten entries, each a rate, a count, a rank, a cost or a commitment, and no substances.
-36. Why these laws and not others? The average score climbs at the rate the survivors disagree with each other, the rule that takes the whole share is the static rule of the primitive observer, and the laws of physics are what that rule cannot erase.
-37. Why does the loop have no beginning? The complete history is its own intrinsic realization, and its closure equation carries no step counter and no outside start.
-38. Why does anything try to persist? No amount of private repair reaches a state that one network update reaches with certainty.
-39. Why is a bacterium freer than an atom? Room to be otherwise increases the further down the tree you go.
-40. Does it feel like anything, and what is left to decide? The endpoint is fixed relative to the boundary data, and what you admit, emit, repair, ignore, confess, protect and amplify is the boundary data.
+29. Why 1/137, and why a capacity limit? One local return map gives the fine-structure coordinate 137.035660. The pinned level-202 screen, the one level that distances and stellar ages admit, fixes the vacuum term through its calibrated horizon capacity.
+30. What is a Lagrangian, and why is it the last thing? It is the shortest description of everything the earlier chapters derived, written down last, with every symbol on it accounted for.
+31. Why does anything move? The inverse-square exponent is a subtraction, three directions less one.
+32. Why was every open problem the same problem? Each one asked about a container, and with observers put first each one has a short answer.
+33. Why was Newton right for two hundred years? Redundancy is what makes anything definite, and the layer he wrote down has no motion of its own.
+34. What is anything made of? Ten entries, each a rate, a count, a rank, a cost or a commitment, and no substances.
+35. Why these laws and not others? The average score climbs at the rate the survivors disagree with each other, the rule that takes the whole share is the static rule of the primitive observer, and the laws of physics are what that rule cannot erase.
+36. Why does the loop have no beginning? The complete history is its own intrinsic realization, and its closure equation carries no step counter and no outside start.
+37. Why does anything try to persist? No amount of private repair reaches a state that one network update reaches with certainty.
+38. Why is a bacterium freer than an atom? Room to be otherwise increases the further down the tree you go.
+39. Does it feel like anything, and what is left to decide? The endpoint is fixed relative to the boundary data, and what you admit, emit, repair, ignore, confess, protect and amplify is the boundary data.
 
-There are forty-one questions in the book and forty rungs on that ladder. The forty-first is the one under your feet. Chapter forty-one put a number on an act: the repair load it leaves the observers it reaches, summed out to the horizon. Then it left the writing to whoever is holding the book.
+There are forty questions in the book and thirty-nine rungs on that ladder. The fortieth is the one under your feet. Chapter forty put a number on an act: the repair load it leaves the observers it reaches, summed out to the horizon. Then it left the writing to whoever is holding the book.
 
-The records other observers keep of you were written by what you did to them, and records are the whole of what any selector has to work on. Chapter forty-one put the old names back on both destinations. The mechanism runs the same without them. The part of you held somewhere other than in you is what those records say. Any restoration has to be consistent with it. There is no choice about being recorded. The choice is what the record says, and everybody is writing one.
+The records other observers keep of you were written by what you did to them, and records are the whole of what any selector has to work on. Chapter forty put the old names back on both destinations. The mechanism runs the same without them. The part of you held somewhere other than in you is what those records say. Any restoration has to be consistent with it. There is no choice about being recorded. The choice is what the record says, and everybody is writing one.
 
 Paradise, on these terms, is settled by the entries, and names the continuation of observers whose records admit repaired participation with each other.

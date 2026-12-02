@@ -20,14 +20,12 @@ The main candidate is [Reciprocal Seam](candidate_laws/reciprocal_seam/README.md
 
 ## Cosmological carrier and calibrated postdictions
 
-The cosmological benchmark takes the observation-selected level **202** as
-a carrier input. Each of the twenty icosahedral faces has four children
+The architecture pins level **202**. Each of the twenty icosahedral faces has four children
 per subdivision and one echosahedron per final triangle. This gives
-exactly **20 × 4²⁰² cells**. Distance ratios and galaxy clock records
-select this integer on the stated area-calibrated horizon and flat
-dust-plus-vacuum branch. The local candidate laws and the smaller replays
-retain their declared levels. [Finite census](executable_model/spherical_carrier.py) ·
-[Distance and clock records](candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md)
+exactly **20 × 4²⁰² cells**. On the stated area-calibrated horizon and flat
+dust-plus-vacuum branch, the band from BAO distances and stellar ages admits only
+this integer: levels 201, 202 and 203 give vacuum rates of 110.53, 55.27 and 27.63
+km/s/Mpc. The smaller replays retain their declared levels. [Finite census](executable_model/spherical_carrier.py)
 
 Run `python -m model cosmology` for the exact inventory and the
 conditional horizon, vacuum and comoving-clock values. The area and horizon
@@ -36,8 +34,10 @@ identification gives an entropy of **3.369254034 × 10¹²² nats** and
 With the Planck benchmark matter fraction 0.3153, the stated flat
 dust-plus-vacuum history gives **66.7912 km/s/Mpc** at the present epoch
 and a comoving proper age of **13.9183 Gyr**. The vacuum horizon time is
-**17.6920 Gyr**. The joint DESI BAO+CMB flat-ΛCDM comparison places the
-calculated amplitude 4.284 posterior standard deviations below its mean.
+**17.6920 Gyr**. These are fixed predictions of the design. The joint DESI BAO+CMB flat-ΛCDM
+fit places the predicted amplitude 4.28 posterior standard deviations below its
+mean, and the present rate lies 1.2 standard deviations below Planck's 67.4 ± 0.5
+and 6.0 below the distance ladder's 73.04 ± 1.04.
 The physical claim requires the calibrated area entropy and the measured
 correctable capacity to describe the same horizon records.
 [Executable postdictions](cosmology.py) ·

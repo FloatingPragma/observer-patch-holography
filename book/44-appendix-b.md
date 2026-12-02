@@ -130,7 +130,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Leaky abstraction.** An account that lets you get on with the work while the machinery stays out of sight, good until the machinery does something the account has no words for. Joel Spolsky wrote the rule down in 2002, and the everyday container picture of space and time leaks in at least six places.
 
-**Mass.** A particle's rest energy divided by the square of the speed of light: the excess maintenance its core costs per tick, read on the region's clock. In the relativistic description it is the invariant in \(m^2c^4=E^2-c^2p^2\). A core's mass falls exponentially with the number of ticks it persists between repairs, which is why masses span many orders of magnitude while charges come in whole sixths.
+**Mass.** A particle's rest energy divided by the square of the speed of light: the excess maintenance its core costs per tick, read on the region's clock. In the relativistic description it is the invariant in \(m^2c^4=E^2-c^2p^2\).
 
 **Memory law.** The rule for what a continuing observer keeps. Each repair's record enters a small working buffer, older records leave it for an exported archive, and the observer chooses where to look next from what the buffer holds. Archive and buffer together reconstruct the whole history.
 
@@ -140,7 +140,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Momentum.** What a pattern carries as it drifts across the seam network, conserved because the laws do not care where you are. Newton listed it second among his definitions and called it the quantity of motion.
 
-**Native observer.** The smallest observer the model runs: one port of a twelve-port cell, with the seams it shares with its five or six neighbours. It counts the events of its own seams, and that count is its clock. It admits a record on a seam only when the observer at the other end holds the same report.
+**Native observer.** The smallest observer the model runs: one triangular cell of the screen, holding twelve ports and joined to three neighbouring cells by gateways. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbours' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed. The observer's clock is a separate instrument: the turning phase of two of its cell's own modes, read from arrivals at one port.
 
 **Natural selection.** Variation, heredity and differential persistence running together. The list closes at three, and nothing on it decides anything. At the bottom it runs on patterns under one static rule: what persists under repair is physics, from conserved totals to stable defects. Self-repairing patterns built from those persist and copy, and the same arithmetic runs on them.
 
@@ -226,4 +226,4 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Zero-error capacity.** The rate at which messages can be sent with no chance of confusion. On the ring of five symbols the largest one-use code has two messages; used many times over, the ring carries the square root of five messages per use, or log base two of that in bits.
 
-**Zombie.** A philosophical hypothetical: a physical duplicate without experience. The identity account of experience that chapter forty takes leaves no room for one.
+**Zombie.** A philosophical hypothetical: a physical duplicate without experience. The identity account of experience that chapter thirty-nine takes leaves no room for one.
