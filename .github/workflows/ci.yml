@@ -92,6 +92,7 @@ jobs:
           python -B -O -W error -m "$rows.row_02.balance_laws" --verify
           python -B -O -W error -m "$rows.row_02.pair_interaction" --verify
           python -B -O -W error -m "$rows.row_02.stock_flight" --verify
+          python -B -O -W error -m "$rows.row_03.release_clock" --verify
           python -B -O -W error -m "$rows.row_26.closed_surfaces" --verify
       - name: Fixed carrier, candidate laws and their evaluation
         if: matrix.suite == 'replays'
