@@ -18,39 +18,39 @@ their mathematical subject without repeating the full program.
 Begin with the flagship synthesis,
 [*Observers Who Read Their Universe into Existence*](../flagship/from_observer_consensus_to_standard_physics.pdf).
 The construction paper,
-[*An Executable Observer for Observer Patch Holography: Specification, Memory and Agreed Records*](executable_observer_construction.pdf),
-specifies the contrast-memory reference interaction used by Interval Echo. The contrast-memory law
-is a candidate native repair law: every seam keeps a private memory of the
-contrast between the loads of its two ports, and on the loads the memory acts
-as an exchange plus an agreement energy. The paper proves that a pair of loads
-written on one seam stays together on every federation of complete cells, and
-reports what the port observers read. The [basis](../docs/BASIS.md)
-distinguishes closure, operational agreement, and the adopted state and
-response principles.
+[*An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure*](executable_observer_construction.pdf),
+specifies the reciprocal seam law, the main candidate law of the executable model. Each cell of the fixed spherical
+federation hosts one observer. A strict repair turns a double and a vacancy on an enrolled gateway into two single
+loads that share a weak singlet, and each observer renews a journal from its neighbours' previous versions until a
+comparison adds nothing. The paper proves that every accepted schedule gives each observer the same complete journal
+and that the port currents span su(3) ⊕ su(2) ⊕ u(1), and reports what observers measure on complete spheres of up to
+1,342,177,280 observers and on a slice of the pinned level-202 sphere. The [basis](../docs/BASIS.md) distinguishes
+closure, operational agreement, and the adopted state and response principles.
 
-The model reproduces particle stability on its observers' agreed records. Its
-carrier is hardware of the computation and no physical space: every test
-compares distributions of admissible observer records with what observers in
-our world record, and the flagship proves that observers who inhabit the
-simulation can describe their experiences as relativistic 3+1D continuum
-spacetimes. The [specification](../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md) and the
-[proof of the binding theorem](../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md) sit beside the
-code.
+The carrier is hardware of the computation and no physical space: every test compares distributions of admissible
+observer records with what observers in our world record. The [specification](../model/candidate_laws/reciprocal_seam/SPEC.md)
+sits beside the code, and the [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html)
+publishes the observer histories, particle and force measurements and the defect census.
 
-The particle paper follows what arrives with a moving material charge. In the written-field experiment a distant probe detects the source, and two loads can exchange while their orbital labels stay in the original cells. On a separate interacting ring, two neighboring receivers record one excess or missing material unit and recover spin entangled with the sender’s reference on the same trial. The ring supplies the spinor and its fermion algebra. An electron assignment requires electric charge, calibrated rest mass and the lepton family of this branch. [Particle paper](deriving_the_particle_zoo_from_observer_consistency.pdf) · [Two-site measurement](../model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md)
+The particle paper follows the weak singlet pair that a strict repair forms. Its partners read opposite signs on every
+axis, a third observer reads the carried half's lower or upper weak component with code charge −1 or 0, and an
+unreserved meter finds the pair correlation intact after every later ordinary service. Physical spin, rest energy and
+the generation of the branch need further measurements on the same excitation.
+[Particle paper](deriving_the_particle_zoo_from_observer_consistency.pdf)
 
 The [geometry paper](recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
-states the conditional stress and generalized-volume entropy relation. The Einstein interpretation of the executable model requires a common physical defect assignment and an interacting continuum.
+states the conditional stress and generalized-volume entropy relation. The Einstein interpretation of the executable
+model requires proper areas, regional entropy and independently measured stress on the same regions.
 
 | Paper | Role |
 | --- | --- |
 | [Observers Who Read Their Universe into Existence](../flagship/from_observer_consensus_to_standard_physics.pdf) ([source](../flagship/from_observer_consensus_to_standard_physics.tex)) | Flagship synthesis: the OPH proposal, finite theorem stack, source specification, physical reconstruction and status of each implication; [PhilPapers entry](https://philpapers.org/rec/MUEFOC) |
-| [An Executable Observer for Observer Patch Holography: Specification, Memory and Agreed Records](executable_observer_construction.pdf) ([source](executable_observer_construction.tex)) | The A-contrast-memory-spherical-v1 specification, the contrast-memory law, the binding theorem, particle stability on agreed records, bound objects, port response and the unrecovered collar |
+| [An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure](executable_observer_construction.pdf) ([source](executable_observer_construction.tex)) | The reciprocal seam law: specification, journal consensus, exact current algebra, runs on complete spheres and the level-202 slice, and what observers measure |
 | [Reality as a Consensus Protocol](reality_as_consensus_protocol.pdf) ([source](reality_as_consensus_protocol.tex)) | Layer 1: local agreement repair, quotient normal forms, provenance order, and cycle holonomy as the residue repair cannot remove |
 | [Observers Are All You Need](observers_are_all_you_need.pdf) ([source](observers_are_all_you_need.tex)) | Layer 3: observers, records, quantum and thermodynamic identities, and the closure equations |
 | [Recovering Observer Spacetime and Einstein Dynamics](recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ([source](recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)) | Layers 4 and 6: clocks, causal order and geometry from the same process, and the conditional Einstein implication with its realization premises |
 | [Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises](deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ([source](deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex)) | Layer 5, gauge half: gauge structure as overlap transport and the compact Lie type under complete-response premises |
-| [Particles from Observer Consistency: Defect Classes, Statistics and the Bound Objects of an Executable Observer](deriving_the_particle_zoo_from_observer_consistency.pdf) ([source](deriving_the_particle_zoo_from_observer_consistency.tex)) | Layer 5, matter half: defect classes and Standard Model centre classes, statistics, and the bound objects of the executable model |
+| [Particles from Observer Consistency: Defect Classes, Statistics and the Excitations of the Reciprocal Seam Law](deriving_the_particle_zoo_from_observer_consistency.pdf) ([source](deriving_the_particle_zoo_from_observer_consistency.tex)) | Layer 5, matter half: defect classes and Standard Model centre classes, statistics, and the excitations of the reciprocal seam law |
 | [Twelve-Port Icosahedral Carriers and Native Seam Repair](screen_microphysics_and_observer_synchronization.pdf) ([source](screen_microphysics_and_observer_synchronization.tex)) | Layer 2: the twelve-port carrier, seam rule, record laws and federation |
 
 The face-circulant identity is developed in [The Positive-Chamber Koide Identity for

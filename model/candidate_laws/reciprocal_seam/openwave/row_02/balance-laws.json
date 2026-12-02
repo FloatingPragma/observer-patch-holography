@@ -1,0 +1,138 @@
+{
+  "input_stocks": 49,
+  "retained_coin_contrast_sectors": 10,
+  "two_endpoint_balance": {
+    "real_symmetric_and_collar": {
+      "unknowns": 66,
+      "constraint_rank": 53,
+      "dimension": 13
+    },
+    "imaginary_skew": {
+      "unknowns": 42,
+      "constraint_rank": 38,
+      "dimension": 4
+    }
+  },
+  "mean_only_control": {
+    "coin_prices": [
+      1,
+      -1
+    ],
+    "coin_cost_mean_each_input": 0,
+    "coin_cost_variance_each_input": 1
+  },
+  "written_work_prediction": {
+    "calibration_coin_contrast": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "readings_coin_contrast": [
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "coefficients_on_calibration_readings": [
+      [
+        -2,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "competing_assignments_same_closed_load_work": [
+    {
+      "load_offset": 0,
+      "upper_minus_vacancy": 1,
+      "lower_minus_vacancy": 3,
+      "double_minus_vacancy": 5,
+      "strict_collar_cost": 1,
+      "work_for_upper_to_lower": 2
+    },
+    {
+      "load_offset": 2,
+      "upper_minus_vacancy": 3,
+      "lower_minus_vacancy": 5,
+      "double_minus_vacancy": 9,
+      "strict_collar_cost": 1,
+      "work_for_upper_to_lower": 2
+    }
+  ]
+}

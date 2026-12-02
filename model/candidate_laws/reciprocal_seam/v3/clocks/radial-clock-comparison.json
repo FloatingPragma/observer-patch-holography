@@ -1,0 +1,141 @@
+{
+  "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+  "endpoints": [
+    {
+      "receiver": 7,
+      "receiver_terminal_exposures_in_pi_over_six": null,
+      "receiver_comparison_copies": [
+        {
+          "slot": 0,
+          "stock": "prepared_choi_stock",
+          "raw_sender_read": 1,
+          "corrected_sender_read": 1
+        }
+      ],
+      "source_readings": [
+        {
+          "source": 5,
+          "native_first_receipt_version": 1,
+          "source_terminal_exposures_in_pi_over_six": [
+            98,
+            182
+          ],
+          "guide_range_seams": 1.01572705,
+          "guide_joint_99_interval_seams": [
+            0.82160788,
+            1.18809327
+          ]
+        },
+        {
+          "source": 67,
+          "native_first_receipt_version": 7,
+          "source_terminal_exposures_in_pi_over_six": [
+            98,
+            182
+          ],
+          "guide_range_seams": 7.00841776,
+          "guide_joint_99_interval_seams": [
+            6.85332302,
+            7.18036028
+          ]
+        }
+      ],
+      "guide_far_to_near_ratio": 6.899902646089814,
+      "guide_joint_99_ratio_enclosure": [
+        5.768337548111859,
+        8.7394004546305
+      ]
+    },
+    {
+      "receiver": 64,
+      "receiver_terminal_exposures_in_pi_over_six": null,
+      "receiver_comparison_copies": [
+        {
+          "slot": 1,
+          "stock": "prepared_choi_stock",
+          "raw_sender_read": 0,
+          "corrected_sender_read": 0
+        }
+      ],
+      "source_readings": [
+        {
+          "source": 67,
+          "native_first_receipt_version": 1,
+          "source_terminal_exposures_in_pi_over_six": [
+            98,
+            182
+          ],
+          "guide_range_seams": 0.96821032,
+          "guide_joint_99_interval_seams": [
+            0.79383064,
+            1.12516127
+          ]
+        },
+        {
+          "source": 5,
+          "native_first_receipt_version": 7,
+          "source_terminal_exposures_in_pi_over_six": [
+            98,
+            182
+          ],
+          "guide_range_seams": 7.02508756,
+          "guide_joint_99_interval_seams": [
+            6.848521,
+            7.2248464
+          ]
+        }
+      ],
+      "guide_far_to_near_ratio": 7.255745383916173,
+      "guide_joint_99_ratio_enclosure": [
+        6.086701686772422,
+        9.101244063847169
+      ]
+    }
+  ],
+  "counterfactual_unit_assignments": [
+    {
+      "assumed_seconds_per_pulse": 5.391247e-44,
+      "metres_per_seam_if_null_speed_is_one_seam_per_pulse": 1.6162551898151262e-35,
+      "source_5_endpoint_ranges": [
+        {
+          "receiver": 7,
+          "metres": 1.641674115998108e-35,
+          "conditional_joint_99_interval_metres": [
+            1.3279280000430034e-35,
+            1.920261913621924e-35
+          ]
+        },
+        {
+          "receiver": 64,
+          "metres": 1.1354334227755683e-34,
+          "conditional_joint_99_interval_metres": [
+            1.1068957608807877e-34,
+            1.1677195489617131e-34
+          ]
+        }
+      ]
+    },
+    {
+      "assumed_seconds_per_pulse": 1.0782494e-43,
+      "metres_per_seam_if_null_speed_is_one_seam_per_pulse": 3.2325103796302523e-35,
+      "source_5_endpoint_ranges": [
+        {
+          "receiver": 7,
+          "metres": 3.283348231996216e-35,
+          "conditional_joint_99_interval_metres": [
+            2.655856000086007e-35,
+            3.840523827243848e-35
+          ]
+        },
+        {
+          "receiver": 64,
+          "metres": 2.2708668455511366e-34,
+          "conditional_joint_99_interval_metres": [
+            2.2137915217615755e-34,
+            2.3354390979234262e-34
+          ]
+        }
+      ]
+    }
+  ]
+}

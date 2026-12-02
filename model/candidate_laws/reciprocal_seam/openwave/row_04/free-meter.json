@@ -1,0 +1,365 @@
+{
+  "readout_seed": 2026120204,
+  "independent_releases_per_axis": 128,
+  "dense_four_site_validation": {
+    "probabilities_checked": 243,
+    "maximum_difference_below": 1e-12,
+    "axes_X_Y_Z": [
+      {
+        "partner_opposite": 1.0,
+        "unrelated_opposite": 0.5
+      },
+      {
+        "partner_opposite": 1.0,
+        "unrelated_opposite": 0.5
+      },
+      {
+        "partner_opposite": 1.0,
+        "unrelated_opposite": 0.5
+      }
+    ]
+  },
+  "joint_read_histogram_order": [
+    "opposite weak",
+    "outside weak on at least one stock",
+    "same weak"
+  ],
+  "runs": [
+    {
+      "level": 1,
+      "owners": 80,
+      "seed": 2026120113,
+      "primary_rows_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952",
+      "formed_pairs": 3,
+      "with_followups_at_each_end": 0,
+      "two_followups_each_end": 0,
+      "quiet_initial_unit_pairs_with_followups": 25,
+      "settings": {
+        "X": {
+          "all_station_readings_sha256": "b481893c2907cff75fa430aa9949576c2ec2b460466a1a60a55bf51c67fa2d6e",
+          "uncorrelated_control_sha256": "57c8cfdecb8cac78b2a9d2dd49204e7315b1230c59cf9d82ca254258e46fefb8",
+          "later_formed": [
+            0,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            0,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            0,
+            0,
+            0
+          ],
+          "later_held": [
+            253,
+            2712,
+            235
+          ]
+        },
+        "Y": {
+          "all_station_readings_sha256": "779ac9649dc72b7fdd6a3cbe57319bb1867cf28005da23eb7d1a55ebd9cca601",
+          "uncorrelated_control_sha256": "ae84838a2059224268d6c90b29efd3942d6cdd739e7f78cc28e3b8b158334b7e",
+          "later_formed": [
+            0,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            0,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            0,
+            0,
+            0
+          ],
+          "later_held": [
+            238,
+            2713,
+            249
+          ]
+        },
+        "Z": {
+          "all_station_readings_sha256": "4aee0568eda9abb88cf55a8374ccbd1bdc47bc59e33117932f4823d9faff524e",
+          "uncorrelated_control_sha256": "dd0ba3b0f126e89b54f9e388a4235e11138c1c3fa3d577cc9e3b52c5a3f100f5",
+          "later_formed": [
+            0,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            0,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            0,
+            0,
+            0
+          ],
+          "later_held": [
+            237,
+            2718,
+            245
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "owners": 320,
+      "seed": 2026120113,
+      "primary_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+      "formed_pairs": 20,
+      "with_followups_at_each_end": 9,
+      "two_followups_each_end": 3,
+      "quiet_initial_unit_pairs_with_followups": 83,
+      "settings": {
+        "X": {
+          "all_station_readings_sha256": "9013e6d7ef0bbe747ec1dfa0598d4b19c932b6ae55ea83b2478bb24865526e03",
+          "uncorrelated_control_sha256": "b38e20fbad23d5877fed2d71f891558b187220367e23de9e594ceea07e132580",
+          "later_formed": [
+            1152,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            384,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            195,
+            0,
+            189
+          ],
+          "later_held": [
+            928,
+            8811,
+            885
+          ]
+        },
+        "Y": {
+          "all_station_readings_sha256": "18612c90ec67940ee4bc7bd9c2f2f757647b178699ade39b0be661b5d2ea2314",
+          "uncorrelated_control_sha256": "9d1fc98314ba77ce98d2ef4214d6f7124c302d278f787650558bd605fd485b8d",
+          "later_formed": [
+            1152,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            384,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            190,
+            0,
+            194
+          ],
+          "later_held": [
+            894,
+            8865,
+            865
+          ]
+        },
+        "Z": {
+          "all_station_readings_sha256": "cc097f0f97654dc632f114bbc2806115ee648e4fade45503dfcc5c6bd297999a",
+          "uncorrelated_control_sha256": "08d82bd1f8e82a18b0d36eac9831d37b72c749c4bfa64a66c1ac4ad17a0216e2",
+          "later_formed": [
+            1152,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            384,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            193,
+            0,
+            191
+          ],
+          "later_held": [
+            807,
+            8973,
+            844
+          ]
+        }
+      }
+    },
+    {
+      "level": 3,
+      "owners": 1280,
+      "seed": 2026120113,
+      "primary_rows_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74",
+      "formed_pairs": 61,
+      "with_followups_at_each_end": 26,
+      "two_followups_each_end": 6,
+      "quiet_initial_unit_pairs_with_followups": 331,
+      "settings": {
+        "X": {
+          "all_station_readings_sha256": "b672e130a4e144abd74daab77381c91ccac2ae663011f2604b9ecc170ebd102b",
+          "uncorrelated_control_sha256": "fa5e47ed752e84b69b55acbfc2cee7e201c5482ecbef977cf05741eed89c71b6",
+          "later_formed": [
+            3328,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            768,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            377,
+            0,
+            391
+          ],
+          "later_held": [
+            3486,
+            35495,
+            3387
+          ]
+        },
+        "Y": {
+          "all_station_readings_sha256": "1f63ccc1cf9d04c5e90acf48ceee4ca35b5a35781f14250a530ddfb9d589947d",
+          "uncorrelated_control_sha256": "ba22a95750c4def0c4deb89638813a610c9720d2c2ecf9d04e7948be2629b615",
+          "later_formed": [
+            3328,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            768,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            383,
+            0,
+            385
+          ],
+          "later_held": [
+            3366,
+            35525,
+            3477
+          ]
+        },
+        "Z": {
+          "all_station_readings_sha256": "15a80b9f1974843fd5ad0187c1c531669f166864f4e83b5521c2a0c955602d32",
+          "uncorrelated_control_sha256": "e1986ce1cf268f086add0118525c108db5d1c1300a742a10affed0867c678773",
+          "later_formed": [
+            3328,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            768,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            401,
+            0,
+            367
+          ],
+          "later_held": [
+            3398,
+            35535,
+            3435
+          ]
+        }
+      }
+    },
+    {
+      "level": 4,
+      "owners": 5120,
+      "seed": 2026120113,
+      "primary_rows_sha256": "0880edda9ca60fc220f60056b1cdf614082302c74c6e440333b5ce4daf46470f",
+      "formed_pairs": 218,
+      "with_followups_at_each_end": 84,
+      "two_followups_each_end": 14,
+      "quiet_initial_unit_pairs_with_followups": 1365,
+      "settings": {
+        "X": {
+          "all_station_readings_sha256": "9ee4c7ca6ac9d93d22c795d53575e45cb2c2866f75047aae1d4d9e21adf2f7dc",
+          "uncorrelated_control_sha256": "4f6b2ca684947b747a980391181e4a01dea2447eb0760a7e2661fc835248aa02",
+          "later_formed": [
+            10752,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            1792,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            856,
+            0,
+            936
+          ],
+          "later_held": [
+            13966,
+            146792,
+            13962
+          ]
+        },
+        "Y": {
+          "all_station_readings_sha256": "e92def668566295de6e8ba62468ce2d1fc6fac9f44246f1b6bb805a825e70e99",
+          "uncorrelated_control_sha256": "2962ad12c915cf8baa948526f2549fc52305686447fcb42a0dcbbeb62b50a9a1",
+          "later_formed": [
+            10752,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            1792,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            894,
+            0,
+            898
+          ],
+          "later_held": [
+            14144,
+            146613,
+            13963
+          ]
+        },
+        "Z": {
+          "all_station_readings_sha256": "590c28724e4158e18456345c3797bc4849aa5b7536e53c0dfef947122f59b952",
+          "uncorrelated_control_sha256": "a2af3427564745b974b515d5298278b29d443f5afed3cc7a978423aa5e1d10f6",
+          "later_formed": [
+            10752,
+            0,
+            0
+          ],
+          "four_followups_formed": [
+            1792,
+            0,
+            0
+          ],
+          "four_followups_destroyed_correlation": [
+            929,
+            0,
+            863
+          ],
+          "later_held": [
+            14095,
+            146716,
+            13909
+          ]
+        }
+      }
+    }
+  ]
+}

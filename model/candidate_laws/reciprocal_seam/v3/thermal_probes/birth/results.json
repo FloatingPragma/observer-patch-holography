@@ -1,0 +1,1261 @@
+{
+  "preparation": "At the enrolled strict formation callback, prepare (upper,lower) or (lower,upper) on the two new stocks. Total calibrated Q/e equals -1.",
+  "counterfactual_apparatus": "Charge-conserving joint preparation with parked port pulse and registered weak Z analyzers at both ends; primary Book, routing, detector copies and versioned journal are native.",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "boundary_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+  "preparation_unitary": {
+    "full_two_stock_basis_Q_over_e": [
+      0,
+      -1,
+      -1,
+      -2
+    ],
+    "singlet_to_orientations_rotation_angles": [
+      "+pi/4",
+      "-pi/4"
+    ],
+    "commutator_with_total_Q_exact_zero": true
+  },
+  "complete_spheres": [
+    {
+      "level": 1,
+      "owners": 80,
+      "sealed_observers_per_scheduled_run": 80,
+      "productive_commits_per_scheduled_run": 898,
+      "full_untreated_and_switched_journal_replays": 3,
+      "complete_history_digest_input": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "formed_source_bookings_total": 1,
+      "counts_across_distinct_bookings": {
+        "birth_count": 1,
+        "births_with_later_enrolled_contact": 1,
+        "later_direct_contacts_on_pair_ends": 1,
+        "reachable_remote_station_trials": 76,
+        "reachable_remote_independent_bookings": 13,
+        "changed_independent_remote_bookings": 0,
+        "remote_independent_weak_Z_bookings": 0,
+        "changed_complete_journals": 0
+      },
+      "unchanged_station_records_across_switches": 77,
+      "independent_remote_bookings_by_enrolled_distance": {
+        "2": 1,
+        "4": 2,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 3
+      },
+      "births": [
+        {
+          "active": 25,
+          "held": 66,
+          "third": 27,
+          "strict_contact_dependency_rank": 8,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              1
+            ],
+            []
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 9
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "owners": 320,
+      "sealed_observers_per_scheduled_run": 320,
+      "productive_commits_per_scheduled_run": 7540,
+      "full_untreated_and_switched_journal_replays": 3,
+      "complete_history_digest_input": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "formed_source_bookings_total": 6,
+      "counts_across_distinct_bookings": {
+        "birth_count": 3,
+        "births_with_later_enrolled_contact": 3,
+        "later_direct_contacts_on_pair_ends": 8,
+        "reachable_remote_station_trials": 939,
+        "reachable_remote_independent_bookings": 162,
+        "changed_independent_remote_bookings": 0,
+        "remote_independent_weak_Z_bookings": 0,
+        "changed_complete_journals": 0
+      },
+      "unchanged_station_records_across_switches": 951,
+      "independent_remote_bookings_by_enrolled_distance": {
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 6,
+        "6": 5,
+        "7": 10,
+        "8": 9,
+        "9": 13,
+        "10": 6,
+        "11": 13,
+        "12": 13,
+        "13": 10,
+        "14": 11,
+        "15": 9,
+        "16": 13,
+        "17": 7,
+        "18": 9,
+        "19": 8,
+        "20": 7,
+        "21": 3,
+        "22": 4,
+        "23": 2
+      },
+      "births": [
+        {
+          "active": 17,
+          "held": 28,
+          "third": 19,
+          "strict_contact_dependency_rank": 2,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              2,
+              19
+            ],
+            [
+              31
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 23
+        },
+        {
+          "active": 36,
+          "held": 148,
+          "third": 39,
+          "strict_contact_dependency_rank": 8,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              39,
+              24
+            ],
+            [
+              151
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 21
+        },
+        {
+          "active": 122,
+          "held": 125,
+          "third": 123,
+          "strict_contact_dependency_rank": 16,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              123,
+              277
+            ],
+            []
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 22
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "owners": 1280,
+      "sealed_observers_per_scheduled_run": 1280,
+      "productive_commits_per_scheduled_run": 58518,
+      "full_untreated_and_switched_journal_replays": 3,
+      "complete_history_digest_input": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "formed_source_bookings_total": 16,
+      "counts_across_distinct_bookings": {
+        "birth_count": 8,
+        "births_with_later_enrolled_contact": 8,
+        "later_direct_contacts_on_pair_ends": 24,
+        "reachable_remote_station_trials": 10193,
+        "reachable_remote_independent_bookings": 1776,
+        "changed_independent_remote_bookings": 0,
+        "remote_independent_weak_Z_bookings": 46,
+        "changed_complete_journals": 0
+      },
+      "unchanged_station_records_across_switches": 10216,
+      "independent_remote_bookings_by_enrolled_distance": {
+        "2": 5,
+        "3": 8,
+        "4": 18,
+        "5": 16,
+        "6": 17,
+        "7": 22,
+        "8": 16,
+        "9": 31,
+        "10": 40,
+        "11": 38,
+        "12": 45,
+        "13": 41,
+        "14": 57,
+        "15": 51,
+        "16": 46,
+        "17": 53,
+        "18": 59,
+        "19": 51,
+        "20": 59,
+        "21": 60,
+        "22": 61,
+        "23": 60,
+        "24": 67,
+        "25": 59,
+        "26": 61,
+        "27": 56,
+        "28": 52,
+        "29": 63,
+        "30": 61,
+        "31": 61,
+        "32": 47,
+        "33": 51,
+        "34": 49,
+        "35": 46,
+        "36": 39,
+        "37": 39,
+        "38": 37,
+        "39": 25,
+        "40": 30,
+        "41": 20,
+        "42": 17,
+        "43": 20,
+        "44": 12,
+        "45": 6,
+        "46": 4
+      },
+      "births": [
+        {
+          "active": 17,
+          "held": 28,
+          "third": 19,
+          "strict_contact_dependency_rank": 3,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              402,
+              19
+            ],
+            [
+              31
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 45
+        },
+        {
+          "active": 122,
+          "held": 125,
+          "third": 123,
+          "strict_contact_dependency_rank": 16,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              123,
+              101
+            ],
+            []
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 46
+        },
+        {
+          "active": 136,
+          "held": 184,
+          "third": 139,
+          "strict_contact_dependency_rank": 11,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              196
+            ],
+            [
+              164,
+              187
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 44
+        },
+        {
+          "active": 340,
+          "held": 1000,
+          "third": 343,
+          "strict_contact_dependency_rank": 4,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              343,
+              372
+            ],
+            [
+              1012,
+              1003
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 43
+        },
+        {
+          "active": 353,
+          "held": 1218,
+          "third": 355,
+          "strict_contact_dependency_rank": 11,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              364,
+              355
+            ],
+            [
+              1230
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 45
+        },
+        {
+          "active": 546,
+          "held": 1169,
+          "third": 547,
+          "strict_contact_dependency_rank": 6,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              1180,
+              1171
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 46
+        },
+        {
+          "active": 613,
+          "held": 634,
+          "third": 615,
+          "strict_contact_dependency_rank": 1,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              615,
+              621
+            ],
+            [
+              637
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 43
+        },
+        {
+          "active": 726,
+          "held": 1049,
+          "third": 727,
+          "strict_contact_dependency_rank": 9,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              727,
+              732
+            ],
+            [
+              1051,
+              1054
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 46
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "owners": 5120,
+      "sealed_observers_per_scheduled_run": 5120,
+      "productive_commits_per_scheduled_run": 458034,
+      "full_untreated_and_switched_journal_replays": 3,
+      "complete_history_digest_input": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+      "formed_source_bookings_total": 50,
+      "counts_across_distinct_bookings": {
+        "birth_count": 27,
+        "births_with_later_enrolled_contact": 26,
+        "later_direct_contacts_on_pair_ends": 66,
+        "reachable_remote_station_trials": 137945,
+        "reachable_remote_independent_bookings": 24401,
+        "changed_independent_remote_bookings": 0,
+        "remote_independent_weak_Z_bookings": 343,
+        "changed_complete_journals": 0
+      },
+      "unchanged_station_records_across_switches": 138159,
+      "independent_remote_bookings_by_enrolled_distance": {
+        "2": 17,
+        "3": 42,
+        "4": 44,
+        "5": 54,
+        "6": 59,
+        "7": 87,
+        "8": 85,
+        "9": 106,
+        "10": 125,
+        "11": 154,
+        "12": 151,
+        "13": 155,
+        "14": 168,
+        "15": 198,
+        "16": 204,
+        "17": 233,
+        "18": 223,
+        "19": 212,
+        "20": 255,
+        "21": 250,
+        "22": 245,
+        "23": 278,
+        "24": 274,
+        "25": 291,
+        "26": 312,
+        "27": 306,
+        "28": 336,
+        "29": 334,
+        "30": 348,
+        "31": 359,
+        "32": 403,
+        "33": 357,
+        "34": 378,
+        "35": 404,
+        "36": 376,
+        "37": 386,
+        "38": 404,
+        "39": 417,
+        "40": 413,
+        "41": 385,
+        "42": 436,
+        "43": 406,
+        "44": 386,
+        "45": 432,
+        "46": 459,
+        "47": 454,
+        "48": 419,
+        "49": 410,
+        "50": 406,
+        "51": 431,
+        "52": 393,
+        "53": 419,
+        "54": 407,
+        "55": 409,
+        "56": 414,
+        "57": 386,
+        "58": 389,
+        "59": 391,
+        "60": 394,
+        "61": 388,
+        "62": 378,
+        "63": 393,
+        "64": 386,
+        "65": 357,
+        "66": 333,
+        "67": 338,
+        "68": 306,
+        "69": 327,
+        "70": 330,
+        "71": 269,
+        "72": 287,
+        "73": 294,
+        "74": 253,
+        "75": 224,
+        "76": 265,
+        "77": 210,
+        "78": 199,
+        "79": 192,
+        "80": 181,
+        "81": 159,
+        "82": 148,
+        "83": 132,
+        "84": 110,
+        "85": 78,
+        "86": 70,
+        "87": 58,
+        "88": 33,
+        "89": 15,
+        "90": 13,
+        "91": 5,
+        "92": 1
+      },
+      "births": [
+        {
+          "active": 17,
+          "held": 28,
+          "third": 19,
+          "strict_contact_dependency_rank": 2,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              194,
+              19
+            ],
+            [
+              31
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 88
+        },
+        {
+          "active": 122,
+          "held": 125,
+          "third": 123,
+          "strict_contact_dependency_rank": 16,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              123,
+              101
+            ],
+            []
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 89
+        },
+        {
+          "active": 136,
+          "held": 184,
+          "third": 139,
+          "strict_contact_dependency_rank": 11,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              164,
+              187
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 90
+        },
+        {
+          "active": 546,
+          "held": 737,
+          "third": 547,
+          "strict_contact_dependency_rank": 6,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              547
+            ],
+            []
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 86
+        },
+        {
+          "active": 613,
+          "held": 634,
+          "third": 615,
+          "strict_contact_dependency_rank": 1,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              615,
+              621
+            ],
+            [
+              637
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 88
+        },
+        {
+          "active": 726,
+          "held": 732,
+          "third": 727,
+          "strict_contact_dependency_rank": 17,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            []
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 87
+        },
+        {
+          "active": 838,
+          "held": 844,
+          "third": 839,
+          "strict_contact_dependency_rank": 6,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              2121,
+              839
+            ],
+            [
+              833,
+              847
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 92
+        },
+        {
+          "active": 1349,
+          "held": 1357,
+          "third": 1351,
+          "strict_contact_dependency_rank": 31,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              1354,
+              1359
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 91
+        },
+        {
+          "active": 1609,
+          "held": 1614,
+          "third": 1611,
+          "strict_contact_dependency_rank": 30,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              1615
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 91
+        },
+        {
+          "active": 1689,
+          "held": 1694,
+          "third": 1691,
+          "strict_contact_dependency_rank": 3,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              1691,
+              3878
+            ],
+            [
+              1695,
+              1682
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 88
+        },
+        {
+          "active": 2598,
+          "held": 2604,
+          "third": 2599,
+          "strict_contact_dependency_rank": 37,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              2599
+            ],
+            [
+              2607,
+              2593
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 87
+        },
+        {
+          "active": 3234,
+          "held": 3281,
+          "third": 3235,
+          "strict_contact_dependency_rank": 7,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              3235
+            ],
+            [
+              3283,
+              3292
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 86
+        },
+        {
+          "active": 3240,
+          "held": 3252,
+          "third": 3243,
+          "strict_contact_dependency_rank": 2,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              3243
+            ],
+            [
+              3220
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 86
+        },
+        {
+          "active": 3352,
+          "held": 3376,
+          "third": 3355,
+          "strict_contact_dependency_rank": 10,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              3355
+            ],
+            [
+              3332
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 89
+        },
+        {
+          "active": 3361,
+          "held": 3372,
+          "third": 3363,
+          "strict_contact_dependency_rank": 17,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              3375,
+              3366
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 88
+        },
+        {
+          "active": 3525,
+          "held": 3570,
+          "third": 3527,
+          "strict_contact_dependency_rank": 14,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              3533
+            ],
+            []
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 86
+        },
+        {
+          "active": 3574,
+          "held": 3580,
+          "third": 3575,
+          "strict_contact_dependency_rank": 6,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              3541,
+              3575
+            ],
+            [
+              3583,
+              3569
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 85
+        },
+        {
+          "active": 3642,
+          "held": 3645,
+          "third": 3643,
+          "strict_contact_dependency_rank": 18,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              3621,
+              3643
+            ],
+            [
+              3647,
+              3637
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 88
+        },
+        {
+          "active": 3664,
+          "held": 3792,
+          "third": 3667,
+          "strict_contact_dependency_rank": 2,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              3744,
+              3795
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 88
+        },
+        {
+          "active": 3877,
+          "held": 3885,
+          "third": 3879,
+          "strict_contact_dependency_rank": 9,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              3879,
+              3898
+            ],
+            [
+              3882
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 87
+        },
+        {
+          "active": 3893,
+          "held": 3901,
+          "third": 3895,
+          "strict_contact_dependency_rank": 21,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              3903,
+              3898
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 88
+        },
+        {
+          "active": 4129,
+          "held": 4140,
+          "third": 4131,
+          "strict_contact_dependency_rank": 12,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              4134,
+              4143
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 84
+        },
+        {
+          "active": 4442,
+          "held": 4465,
+          "third": 4443,
+          "strict_contact_dependency_rank": 9,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              4476,
+              4467
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 89
+        },
+        {
+          "active": 4585,
+          "held": 4590,
+          "third": 4587,
+          "strict_contact_dependency_rank": 5,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [],
+            [
+              4591,
+              4578
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 86
+        },
+        {
+          "active": 4666,
+          "held": 4669,
+          "third": 4667,
+          "strict_contact_dependency_rank": 30,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              4667,
+              4645
+            ],
+            [
+              4671
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 88
+        },
+        {
+          "active": 4842,
+          "held": 4853,
+          "third": 4843,
+          "strict_contact_dependency_rank": 20,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              4843
+            ],
+            [
+              4855,
+              4861
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 89
+        },
+        {
+          "active": 4874,
+          "held": 4921,
+          "third": 4875,
+          "strict_contact_dependency_rank": 5,
+          "subsequent_enrolled_other_stations_active_then_held": [
+            [
+              4875,
+              4877
+            ],
+            [
+              4926,
+              4923
+            ]
+          ],
+          "corrected_active_receiver_and_held_Q_over_e": [
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "farthest_independently_booked_receiver": 90
+        }
+      ]
+    }
+  ]
+}

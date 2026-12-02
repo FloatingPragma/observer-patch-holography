@@ -1,0 +1,46 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 13,
+  "receiver": "0",
+  "journal_sha256": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
+  "material_census_sha256": "553c649c1055ff7b69a2b07a4357b86273ad186be88649e44c3a0f09f87b5ffc",
+  "named_material_triple": {
+    "source": 573049,
+    "receiving_observer": 573051,
+    "original_partner": 573054,
+    "slot": 0,
+    "actual_incoming_byte": 18,
+    "raw_joint_bits": 3,
+    "corrected_joint_bits": 2
+  },
+  "recorded_origins_by_role": {
+    "source": {
+      "origin": 573049,
+      "sharp_initial_load": 2,
+      "first_receiving_version": 2001,
+      "native_receiving_slot": 0,
+      "immediate_supplier": 268435456
+    },
+    "original_partner": {
+      "origin": 573054,
+      "sharp_initial_load": 0,
+      "first_receiving_version": 2000,
+      "native_receiving_slot": 0,
+      "immediate_supplier": 268435456
+    },
+    "receiving_observer": {
+      "origin": 573051,
+      "sharp_initial_load": 0,
+      "first_receiving_version": 2002,
+      "native_receiving_slot": 0,
+      "immediate_supplier": 268435456
+    }
+  },
+  "observation_versions_in_order": [
+    2000,
+    2001,
+    2002
+  ],
+  "source_partner_symmetric_occupancy_score": 2,
+  "interpretation": "The named receiving station records the lower weak component. The distant observer's journal carries the triple's reachable initial sharp loads. Its delivered entries have no field for the terminal Z outcome, partner spin comparison or electric charge."
+}

@@ -188,7 +188,7 @@ S_{\mathrm{gen}}(p,d)
 Nonnegativity of relative entropy proves the result.
 \end{proof}
 
-Thus a logarithmic capacity \(N=\log M_0\) agrees exactly with the extremal
+Thus the logarithmic capacity \(\log M_0\) agrees exactly with the extremal
 generalized entropy when the closed screen carries total dimension \(M_0\).
 The same identity compares every admissible integer partition with total
 count \(M\): \(S_{\mathrm{gen}}(p,d)\le\log M\), with equality exactly at
@@ -321,9 +321,9 @@ For transfers of \(2\%\), \(5\%\), and \(10\%\),
 \log(0.95)=-0.051293\ldots,\qquad
 \log(0.90)=-0.105361\ldots.
 \]
-The fraction \(f\) refers to the dimension count \(M_0=e^N\), so these
+The fraction \(f\) refers to the dimension count \(M_0\), so these
 transfers lower the entropy maximum by at most about a tenth of a nat out
-of \(N\). Under the de Sitter dictionary, an observer of mass \(m\) lowers the
+of \(\log M_0\). Under the de Sitter dictionary, an observer of mass \(m\) lowers the
 horizon entropy, to first order in \(m\), by
 \[
  \frac{2\pi mc^2}{\hbar H_\Lambda}=\frac{mc^2}{k_BT_{\rm dS}}
@@ -331,11 +331,11 @@ horizon entropy, to first order in \(m\), by
 \]
 at the vacuum rate \(H_\Lambda=1.79110\times10^{-18}\,\mathrm s^{-1}\) of
 the carrier of Section~\ref{sec:eos}. This decrement is the fraction
-\(r_s/R\) of \(N\), with \(r_s=2Gm/c^2\) and \(R=c/H_\Lambda\), and it
+\(r_s/R\) of the horizon entropy, with \(r_s=2Gm/c^2\) and \(R=c/H_\Lambda\), and it
 corresponds to \(1-f=\exp\bigl(-2\pi mc^2/(\hbar H_\Lambda)\bigr)\). The
 Schwarzschild--de Sitter family ends at the Nariai mass
 \(c^2/(3G\sqrt\Lambda)\simeq4.338\times10^{52}\,\mathrm{kg}\), where the
-black-hole and cosmological horizons each carry \(N/3\).
+black-hole and cosmological horizons each carry one third of the de Sitter horizon entropy.
 
 The exact finite order and its analytic interpolation are the budget statements
 relevant to the shock sign. Proposition~\ref{prop:hessian} supplies compatible
@@ -360,7 +360,7 @@ Theorem~\ref{thm:transfersign} supplies the corresponding conditional sign
 mechanism. Identifying the capacity coordinate \(c_{\mathrm{obs}}\) with the
 observer mass used in the gravitational shock calculation is an additional
 physical dictionary. The finite entropy theorem and transfer law establish
-none of these identifications. On the observation-selected carrier of
+none of these identifications. On the pinned level-202 carrier of
 Section~\ref{sec:eos}, fixity of the total screen capacity is a property of
 the declared carrier, and the identification with horizon area is the pixel
 calibration together with the geometric identification of the screen with
@@ -381,13 +381,14 @@ with raw Laplacian eigenvalues
 \]
 respectively. This graph is the cell of the executable model of Observer
 Patch Holography~\cite{ophmodel}; one cell is one native observer and its
-twelve ports are its interfaces. Its ports, seams and cells are hardware of a computation and no space, and a test of the model compares what its observers record with what observers in our world record. Under the reference
-candidate law A-contrast-memory-spherical-v1, the contrast-memory law, every port holds a load \(0\),
-\(1\) or \(2\), every seam carries a private memory, and a
-single load moves with the generator \(L/2\) plus a constant, so the
-spectrum above, halved, gives the levels of one load on a fixed cell, with
-no shock reading. The main candidate law, Interval Echo, uses the same seam
-interaction and inherits these one-load levels.
+twelve ports are its interfaces. Its ports, seams and cells are hardware of a computation and no space, and a test of the model compares what its observers record with what observers in our world record. Under the
+reciprocal seam law a single load on one cell evolves with \(L/2\), so the
+spectrum above, halved, gives its levels. Each observer's cell clock is the
+relative phase of the uniform mode and the bright \(\mathbf3\) mode at one
+port, with gap \((5-\sqrt5)/2\); arrival counts on the complete level-10
+sphere give \(1.381997\) outbound and \(1.381940\) round trip, with
+simultaneous 99\% enclosures \([1.381823,1.382175]\) and
+\([1.381837,1.382028]\). These one-load levels carry no shock reading.
 
 \begin{assumption}[Discrete gauge transport
 \(\mathsf{DS\text{-}GAUGE}\)]
@@ -483,12 +484,7 @@ rotation-triplet Laplacian eigenvalues is
 \]
 on both carriers. The dodecahedral face graph gives
 \(\varphi^2=2.618033\ldots\), while the smooth
-\(\lambda_{\ell=2}/\lambda_{\ell=1}\) ratio is \(3\). The second candidate
-law of the executable model, the scalar channel, places one mode on every seam and
-on every pair of seams at a port; every frequency of one object obeys
-\(\omega^2=m^2+\lambda\) with \(\lambda\) a level of half the Laplacian of
-this line graph~\cite{ophmodel}, that is, an element of the edge-sector
-spectrum above, halved.
+\(\lambda_{\ell=2}/\lambda_{\ell=1}\) ratio is \(3\).
 
 Lemma~\ref{lem:linegraph} closes the port-versus-edge ambiguity once the
 nearest-neighbour Laplacian premise is accepted. It does not establish that
@@ -533,26 +529,21 @@ Reducing this intersection to the constants requires a separate
 irreducibility or intersection proof and is unnecessary for the scope
 statement here.
 
-The contrast-memory law, the reference candidate
-A-contrast-memory-spherical-v1~\cite{ophmodel}, is
-\(H_\kappa=\tfrac12\sum_e(I-\mathrm{SWAP}_e)+\kappa C\), with
-\(C=6\sum_vn_v^2-2\sum_en_an_b\) on the loads \(n_v\) and \(\kappa\) one
-dimensionless coupling. It
-acts on the loads of a fixed carrier and conserves their number and
-multiset. The main candidate law, Interval Echo, uses this seam interaction
-at \(\kappa=8\) on the same fixed carrier and adds a clock carried by each
-finite observer patch. The scalar channel, the second candidate law, acts on the modes of
-the same fixed carrier and conserves the number of its objects. No candidate
-law therefore changes a sector dimension, and the domain statement below
-applies to all three.
+The material repair of the reciprocal seam law~\cite{ophmodel} acts on the
+loads of the same fixed carrier, conserves total load and lowers the sum of
+squared loads by two at each strict write, so it changes no sector dimension,
+and the domain statement below applies to it. Its observer journals are
+appended in record storage that grows with the enrolled component, so the
+fixed-capacity premise covers them only through a local capacity
+construction.
 
 A horizon shock changes the sector dimensions \(d_\alpha\) in
 \[
 L_C=\sum_\alpha(\log d_\alpha)P_\alpha .
 \]
 Such a change deforms the configuration space and lies outside
-\(L^2(X_r,\pi_r)\) at fixed sector structure. None of these generators
-therefore acts on the sector-dimension shock. Their spectral gaps neither exclude
+\(L^2(X_r,\pi_r)\) at fixed sector structure. None of these operations
+therefore acts on the sector-dimension shock, and their gaps neither exclude
 nor supply the time-advance mode. The capacity-transfer law in
 Theorem~\ref{thm:transfersign} is a response input on the enlarged
 sector-dimension space; no dynamical generator on that space is supplied.
@@ -591,82 +582,30 @@ by themselves supply the rotational covariance assumed by a round
 horizon attachment. The conditional shock-spectrum identification must
 keep its metric and representation premises.
 
-\section{The fixed-capacity equation of state}
+\section{The level-202 screen}
 \label{sec:eos}
 
-The capacity reading of the cosmological-constant term supplies a
-conditional branch test through the dark-energy equation of state, and its
-algebraic law is machine-checked. Read the
-dark-energy density through the capacity relation as
-\(\rho_{\rm DE}(a)=\kappa/N(a)\), with \(\kappa\) the single positive
-constant packaging \(c^4\,3\pi/(8\pi G\,l_P^2)\), and define the effective
-equation of state through the FRW continuity relation,
-\(w(a)=-1-\tfrac13\,\mathrm d\ln\rho_{\rm DE}/\mathrm d\ln a\), which is
-the effective-fluid quantity projected by a \(w_0w_a\mathrm{CDM}\)
-analysis within its chosen cosmological likelihood. Three exact
-conditional statements follow, each proved in
-\texttt{FixedCapacityWLaw} of the Lean corpus with the capacity value
-cancelling throughout.
+The screen of our Universe is the level-202 sphere of the executable model,
+with \(C=20\cdot4^{202}\simeq8.2632\times10^{122}\) cells; it is the only
+integer level whose vacuum rate lies in the band
+\(34.51\)--\(94.55\) km\,s\(^{-1}\)\,Mpc\(^{-1}\) admitted by BAO distances
+and stellar ages. With the calibrated cell area \(P_\star\ell_P^2\),
+\(P_\star=1.6309682414\), its area is
+\(A_{202}=CP_\star\ell_P^2\simeq3.52057\times10^{53}\,\mathrm m^2\).
+Identifying the screen with one de Sitter horizon gives the radius
+\(R=\sqrt{A_{202}/4\pi}\simeq1.67379\times10^{26}\,\mathrm m\), the vacuum
+rate \(H_\Lambda=c/R=1.79110\times10^{-18}\,\mathrm s^{-1}\) and
+\(\Lambda=12\pi/A_{202}=1.0708\times10^{-52}\,\mathrm m^{-2}\). This vacuum
+amplitude lies \(4.28\) posterior standard deviations below the DESI DR2
+BAO+CMB flat \(\Lambda\)CDM mean~\cite{desidr2}.
 
-First, on the fixed-capacity branch, constant \(N\), the equation of state
-is \(w(a)=-1\) identically, and the CPL representation is forced to
-\((w_0,w_a)=(-1,0)\) exactly, with zero continuous freedom within that
-branch. This is the immediate consequence of the assumed
-\(\rho_{\rm DE}=\kappa/N\) identification and the continuity definition of
-\(w\); it does not derive fixed capacity, the density identification, or a
-closed dark sector. Second, the exact converse holds on the drift branch:
-\(w(a)=-1+\tfrac13\,\mathrm d\ln N/\mathrm d\ln a\), so any measured
-departure from \(-1\) is a capacity-drift readback only conditional on
-those same identifications; the power law
-\(N\propto a^{\varepsilon}\) gives the exact line
-\(w=-1+\varepsilon/3\). Third, if the record capacity is monotone
-nondecreasing, then \(w(a)\ge-1\) at every epoch: this conditional branch
-forbids a phantom equation of state, and an established
-\(w(a_0)<-1\) forces capacity loss at \(a_0\) through the strict readback.
-
-Empirical comparison is conditional on this capacity dictionary and on the
-cosmological likelihood. A fixed branch and a monotone branch are different
-hypotheses: failure of the fixed point cannot be rescued by switching to
-monotonicity. Compatibility with $(-1,0)$ is not distinctive support because
-it is also the standard $\Lambda$CDM point. The registered decision rules and
-retrospective DESI chain comparisons are given in the prediction ledger and
-cosmological analysis \cite{ophladder,ophcosmoledger,desidr2}. They are not
-direct measurements of capacity. The identity
-$N=3\pi/(\Lambda\ell_P^2)$ converts a cosmological posterior into a capacity
-posterior only after the de Sitter entropy dictionary is assumed. The
-icosahedral carrier at refinement level \(202\), selected from distance and
-clock records, has \(C=20\cdot4^{202}\) cells. With the calibrated pixel
-\(P_\star=1.6309682414\), the area of one cell in units of \(\ell_P^2\), it
-supplies \(N_{202}=CP_\star/4\simeq3.369\times10^{122}\) nats. The
-corresponding vacuum amplitude lies \(4.284\) posterior standard deviations
-below the DESI DR2 BAO+CMB flat \(\Lambda\)CDM mean~\cite{desidr2}.
-
-The continuity relation defines \(w\) from a supplied density history and
-supplies no work measurement: consensus about identical fixed-volume records
-cannot select an unobserved strain derivative, since
-\(H_\alpha(V)=Q(V/V_0)^{-\alpha}\) gives \(p/\rho=\alpha\). Three geometrically
-spaced energy readings identify the response within a family with \(\alpha\ge0\),
-which excludes \(w=-1\) at positive energy, and an additive energy offset changes
-\(p/\rho\) while leaving pressure unchanged~\cite{ophobservers}.
-
-A second conditional diagnostic uses the grain relation of the declared
-carrier. With the integer level fixed, \(N_{202}=5P\,4^{202}\) can drift only
-through the calibrated pixel. The gauge-width relation
-\(P=\varphi+\sqrt\pi\,\alpha\), with \(\varphi=(1+\sqrt5)/2\), gives
-\[
- \frac{\mathrm d\ln N}{\mathrm d\ln\alpha}=\frac{P-\varphi}{P}=+0.00793,
- \qquad
- w+1=0.00264\,\frac{\mathrm d\ln\alpha}{\mathrm d\ln a}.
-\]
-The optical-clock rate
-\(\dot\alpha/\alpha=(1.0\pm1.1)\times10^{-18}\) per year~\cite{lange2021},
-with the level-202 Hubble time \(1/H_0=14.64\) Gyr, gives
-\(w_0+1=(3.9\pm4.3)\times10^{-11}\). A departure \(w_0\approx-0.75\) of the
-size suggested by some CPL fits would need
-\(\dot\alpha/\alpha\approx6.5\times10^{-9}\) per year. The estimate is first
-order and assumes that the grain relation holds epoch by epoch with the
-measured \(\alpha\). The archived electroweak-bridge capacity route has the
-comparison tangent \([-0.2142,-0.2062]\).
+A screen of fixed size has the fixed total capacity that the entropy
+theorems above assume, and its vacuum term is a cosmological constant: the effective equation of state of the FRW
+continuity relation is \(w=-1\) at every epoch,
+\((w_0,w_a)=(-1,0)\). That point is shared with \(\Lambda\)CDM, so agreement
+with it is no distinctive support, and a confirmed evolving \(w\) would
+contradict the fixed screen together with its cell-area calibration and
+horizon identification.
 
 \section{Claim boundary}
 
@@ -747,39 +686,17 @@ Manifest authenticated by the replay:
 \bibitem{ophentropy}
 FloatingPragma,
 \emph{Tangent first laws and finite entropy changes}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2074/code/geometry/ENTROPY_FIRST_LAW_AUDIT.md}
-
-\bibitem{ophobservers}
-B.~M\"uller et al., \emph{Observers Are All You Need}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2074/paper/observers_are_all_you_need.pdf}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/code/geometry/ENTROPY_FIRST_LAW_AUDIT.md}
 
 \bibitem{ophmodel}
 B.~M\"uller, M.~Poneder, J.~Kim, and D.~A.~Friedman,
-\emph{An Executable Observer for Observer Patch Holography: Specification,
-Memory and Agreed Records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2074/paper/executable_observer_construction.pdf}.
+\emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law,
+Agreed Journals and What Observers Measure}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/executable_observer_construction.pdf}.
 
 \bibitem{ophEinstein}
 B.~M\"uller et al., \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2074/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
-
-\bibitem{ophladder}
-FloatingPragma,
-\emph{The frozen-prediction register}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2074/claims/frozen_prediction_register.json}
-
-\bibitem{ophcosmoledger}
-FloatingPragma,
-\emph{Cosmology postdiction ledger}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2074/code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md}
-
-\bibitem{lange2021}
-R.~Lange, N.~Huntemann, J.~M.~Rahm, C.~Sanner, H.~Shao, B.~Lipphardt,
-Chr.~Tamm, S.~Weyers, and E.~Peik,
-\emph{Improved Limits for Violations of Local Position Invariance from Atomic
-Clock Comparisons},
-Phys. Rev. Lett. \textbf{126}, 011102 (2021).
-\url{https://doi.org/10.1103/PhysRevLett.126.011102}
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
 
 \end{thebibliography}
 

@@ -1,0 +1,38 @@
+{
+  "law": "Reciprocal Seam v3",
+  "physical_branch": "Calibrated cell area and whole-screen de Sitter horizon. Expansion rate uses a spatially flat, expanding vacuum Einstein solution and comoving proper time.",
+  "astronomical_H_Lambda_interval_km_s_Mpc": [
+    "34.5088438134",
+    "94.5544925205"
+  ],
+  "calibrated_levels": {
+    "201": {
+      "inside_99_percent_distance_and_age_interval": false,
+      "Lambda_m_minus_2": "4.28329117969134390052142523860589609585050942351655985210037E-52",
+      "H_Lambda_km_s_Mpc": "110.534899379643974885875895376882808639125054707441302861914",
+      "vacuum_acceleration_per_second2": "1.28321004326177609027511325811584197707388763658436309401845E-35"
+    },
+    "202": {
+      "inside_99_percent_distance_and_age_interval": true,
+      "Lambda_m_minus_2": "1.07082279492283597513035630965147402396262735587913996302508E-52",
+      "H_Lambda_km_s_Mpc": "55.2674496898219874429379476884414043195625273537206514309568",
+      "vacuum_acceleration_per_second2": "3.20802510815444022568778314528960494268471909146090773504610E-36"
+    },
+    "203": {
+      "inside_99_percent_distance_and_age_interval": false,
+      "Lambda_m_minus_2": "2.67705698730708993782589077412868505990656838969784990756271E-53",
+      "H_Lambda_km_s_Mpc": "27.6337248449109937214689738442207021597812636768603257154785",
+      "vacuum_acceleration_per_second2": "8.02006277038610056421945786322401235671179772865226933761529E-37"
+    }
+  },
+  "level202_offset_from_flat_BAO_CMB_posterior_mean_in_SD": -4.284289,
+  "central_v3_journal": {
+    "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "core_radius": 3000,
+    "last_certified_version": 3000,
+    "first_halo_version": 3001,
+    "distinct_initial_origins": 13113716,
+    "repeated_origin_entries": 0,
+    "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318"
+  }
+}

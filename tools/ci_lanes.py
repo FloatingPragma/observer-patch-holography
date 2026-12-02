@@ -80,7 +80,7 @@ def einstein_lanes() -> list[Lane]:
         # discovers every test in the remaining hierarchy in the ordinary way.
         nested = [p for p in all_paths if any(q in p.parents for q in paths)]
         exclusions = [p for p in nested if not any(q in p.parents for q in nested)]
-        targets = [str(p) for p in paths] + [f"--ignore={p}" for p in exclusions]
+        targets = [p.as_posix() for p in paths] + [f"--ignore={p.as_posix()}" for p in exclusions]
         lanes.append(pytest_lane(f"einstein_{name}", minutes, " ".join(targets),
                                  profile="einstein", flags="-q -W error", env={**CODE, **BLAS1}))
     return lanes
@@ -89,7 +89,6 @@ def einstein_lanes() -> list[Lane]:
 LANES: tuple[Lane, ...] = (
     # ------------------------------------------------------------------
     # Push tier, root requirements: code/ replays and their controls.
-    pytest_lane("capacity_readback", 1, "code/capacity_readback -W error", env={"OPENBLAS_NUM_THREADS": "1"}),
     lane("causal_poset_archive", "push", "root", 2,
          "python evidence/source_net_causal_poset/verify_causal_poset_archive.py", env=BLAS1),
     pytest_lane("collar_gap", 1, "code/yang_mills/test_collar_gap_certificate.py "
@@ -117,6 +116,7 @@ LANES: tuple[Lane, ...] = (
          "python code/angular_sprint/kinetic_form_selection_certificate.py --verify",
          "python code/angular_sprint/verify_kinetic_form_selection_independent.py "
          "--receipt code/angular_sprint/runtime/kinetic_form_selection_receipt.json"),
+    pytest_lane("level202_screen", 0.5, "code/cosmology/level202_screen -W error", env={"OPENBLAS_NUM_THREADS": "1"}),
     pytest_lane("m1_interfaces", 1, "code/m1_interfaces"),
     pytest_lane("m1_necessity", 1.5, "code/m1_necessity"),
     pytest_lane("m1_operational_clocks", 1, "code/m1_operational_clocks"),
@@ -154,7 +154,7 @@ LANES: tuple[Lane, ...] = (
     *einstein_lanes(),
 
     # Push tier, model requirements (model/requirements.txt): programs of the
-    # main candidate law and the theory certificates that use the same pins.
+    # candidate laws and the theory certificates that use the same pins.
     lane("support_refinement", "push", "model", 2,
          "python -m pytest -q -W error code/support_refinement",
          "python -m support_refinement --check code/support_refinement/results.json", env={**CODE, **BLAS1}),
@@ -166,6 +166,8 @@ LANES: tuple[Lane, ...] = (
     lane("selection_certificates", "push", "model", 1,
          "python -m pytest -q -W error code/carrier_selection_reduction code/finite_instrument_calibration",
          env={**CODE, **BLAS1}),
+    lane("reciprocal_seam_v3_transport", "push", "model", 0.5,
+         "python -OB -W error -m model.candidate_laws.reciprocal_seam.v3.transport.replay --full --check", env=BLAS1),
     lane("screen_coherence", "push", "model", 0.5,
          "python -m pytest -q -W error code/cosmology/screen_coherence", env=BLAS1),
 )

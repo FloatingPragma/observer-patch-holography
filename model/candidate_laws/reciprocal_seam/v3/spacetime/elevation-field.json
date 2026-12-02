@@ -1,0 +1,85 @@
+{
+  "schema": "reciprocal-seam-v3.landmark-material-elevation.v1",
+  "central_observer_offset": 1597151118,
+  "landmarks_by_slot": [
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "sharp_arrival_version_ingress_load": [
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      1
+    ]
+  ],
+  "terminal_grant_status_by_landmark": [
+    1,
+    4,
+    7
+  ],
+  "central_terminal_detector_outcomes": 0,
+  "target_held_stock_sibling_destination_before_ballot": 1597151107,
+  "native_target_preparation_analyzer_settings_checked": 3768,
+  "booked_peer_copy_bytes_across_all_settings_on_original_draws": [
+    10
+  ],
+  "native_target_draw_at_booked_peer": {
+    "source_offset": 1597151106,
+    "booked_peer_offset": 1597151107,
+    "booked_peer_receiving_slot": 1,
+    "realized_trial_and_analyzer": [
+      1,
+      17
+    ],
+    "realized_booked_copy_byte": 10,
+    "word_analyzer_pairs_versus_matched_idle": 3744,
+    "changed_raw_bit": 0,
+    "changed_corrected_bit": 0,
+    "changed_booked_copy_byte": 0,
+    "first_changed_corrected_bit_control": null
+  },
+  "fresh_terminal_detector_control_at_booked_peer": {
+    "analyzer": 2,
+    "trials_selected_from_calibration": [
+      10,
+      76
+    ],
+    "corrected_click_probabilities": [
+      0.37818482216154625,
+      0.7032848692470917
+    ],
+    "matched_draws_per_arm": 65536,
+    "detector_seed": 20261202,
+    "corrected_click_counts": [
+      24819,
+      46111
+    ],
+    "paired_contrast_99_percent_Hoeffding_halfwidth": 0.006357904807495036
+  },
+  "booked_peer_corrected_probability_range_at_original_analyzer": [
+    0.5,
+    0.5
+  ],
+  "changed_journal_input_rows_across_all_settings": 0,
+  "distinct_observer_0_material_rows_across_all_settings": 1,
+  "observer_0_result": {
+    "origin_count": 13113716,
+    "through_certified_version": 3000,
+    "same_sharp_history_raw_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+    "local_material_row_sha256": "752474dde0819912ddecaae8ada75c962103fd273e7ae9b018e1ecf4eab9955e"
+  },
+  "native_response_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "journal_file_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "scope": "Fixed grants on the registered carrier. All native updates for the named target's held-stock pulse and analyzer can modify only its row and the booked receiver's copy. The test checks every setting on the native draws against the journal inputs. The changed-bit fields and the draws never enter the journal or observer 0's local material row. A fresh paired terminal-detector cohort checks the range of probabilities at the booked receiver. These internal material responses supply no calibrated bearing at observer 0. Other primary preparations, propagation channels and directional instruments require separate tests."
+}

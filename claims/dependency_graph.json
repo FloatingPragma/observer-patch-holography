@@ -31,7 +31,6 @@
     "OPH-GR-SOURCE-DIRECTION-EINSTEIN-COMPOSITION",
     "OPH-GR-D6-CAPACITY",
     "OPH-GR-D6-READBACK-NOGO",
-    "OPH-GR-D6-A5-FINITE-CONTROL",
     "OPH-GR-D6-HORIZON-RECORD",
     "OPH-GR-DS-MU2-IDENTITY",
     "OPH-GR-DS-CAPACITY-TRANSFER",
@@ -58,7 +57,6 @@
     "OPH-PUBLICIZATION-DYNAMICS-FINITE",
     "OPH-PUBLIC-PRIVATE-DYNAMICS-FINITE",
     "OPH-FINITE-QUANTUM-LIMITATION-SUITE",
-    "OPH-FINITE-EXTERIOR-COMPONENT-BRIDGE",
     "OPH-FINITE-BORN-FRAME-RANK-GAP",
     "OPH-THERMO-FOUR-LAW-PACKAGE",
     "OPH-THERMO-SOURCE-REALIZATION-AUDIT",
@@ -80,8 +78,6 @@
     "OPH-SM-ROUTE-IDENTIFICATION",
     "OPH-GAUGE-EXTERIOR-SM-WITNESS",
     "OPH-Q-PN-CLOSURE",
-    "OPH-Q-N-RESERVE-CANDIDATES",
-    "OPH-HIER-EW",
     "OPH-SCREEN-24-CLOCK-DETERMINANT",
     "OPH-SOURCE-DIMENSIONLESS-GAP",
     "OPH-SCREEN-MODULAR-GEARING",
@@ -114,7 +110,6 @@
     "OPH-EM-TEMPORAL-MAXWELL-EVOLUTION-CONTINUITY",
     "OPH-QUANTUM-HINGE-FIBERED-JOIN-AND-SLICE-REGION-DICHOTOMY",
     "OPH-QUANTUM-PHASE-MODEL-DETERMINATION-BOUNDARY",
-    "OPH-GEOMETRY-INTERNAL-CLOCK-REST-FREQUENCY",
     "OPH-SCREEN-ELECTROWEAK-BREAKING-COMPOSITION",
     "OPH-MECH-POLYNOMIAL-BOOST-SELECTION",
     "OPH-SCREEN-ASSEMBLED-STRUCTURAL-ACTION",
@@ -135,7 +130,6 @@
     "OPH-QFT-OPERATOR-LAYER-MORPHISM-BOUNDARY",
     "OPH-GEOMETRY-COMMON-WORLD-ISLAND-BRIDGE",
     "OPH-SCREEN-GAUGE-SECTOR-BRACKET-COMPLETION",
-    "OPH-SCREEN-CHARGED-CURRENT-DICTIONARY",
     "OPH-COMPUTATION-REPAIR-PROGRAM-BOUNDARY",
     "OPH-COMPUTATION-FIXED-FEDERATION-PROGRESS",
     "OPH-COMPUTATION-FIXED-FEDERATION-ENDPOINT",
@@ -166,7 +160,6 @@
     "OPH-DM-FINITE-CAP-GENERATOR-SPLIT",
     "OPH-QUANTUM-SOURCE-BOUND-INSTRUMENT-INTERFACE",
     "OPH-GEOMETRY-COMMON-WORLD-MAXWELL-CLOCK-JOIN",
-    "OPH-DE-FIXED-CAPACITY-WLAW",
     "OPH-GW-INTEGER-K-COMB-TEMPLATE",
     "OPH-CAL-SI-ANCHOR-IMPORT",
     "OPH-GEOMETRY-COMMON-WORLD-JOINT-ACTION",
@@ -231,7 +224,6 @@
     "OPH-WHITNEY-MAXWELL-METRIC-PRESSURE",
     "OPH-QUANTUM-TRIPLE-OPERATOR-JOIN",
     "OPH-FINITE-A3-SUPPORT",
-    "OPH-SPIN-EXCHANGE-SELECTION-BOUNDARY",
     "OPH-CONDITIONAL-PAULI-SCALAR-Q-SELECTION",
     "OPH-CONDITIONAL-PAULI-OPERATION-SELECTION",
     "OPH-SCALAR-SEAM-SOURCE-NONENTAILMENT",
@@ -266,8 +258,6 @@
     "OPH-GAUGE-PORT-PHASE-GLOBAL-FORM",
     "OPH-EW-COUPLING-CHAIN-DECLARED",
     "OPH-WRITTEN-FIELD-ORBITAL-DOUBLET",
-    "OPH-COMPUTATION-NATIVE-PAIR-MEAN-PROGRAM",
-    "OPH-CONTACT-RING-SIGNED-SPIN-TRANSPORT",
     "OPH-MAMENAS-VISSER-NEUTRAL-BOOKING-CENSUS"
   ],
   "edges": [
@@ -574,17 +564,7 @@
     {
       "from": "OPH-GR-D6-READBACK-NOGO",
       "to": "OPH-GR-D6-CAPACITY",
-      "role": "excludes normal-form-only, checkpoint-fixed, local-marginal, two-sided-attractor, geometric-tautology, and electroweak-producer shortcuts"
-    },
-    {
-      "from": "OPH-GR-D6-READBACK-NOGO",
-      "to": "OPH-GR-D6-A5-FINITE-CONTROL",
-      "role": "supplies the implementation-invariance boundary tested by the publicly inert A5 multiplicity"
-    },
-    {
-      "from": "OPH-GR-D6-CAPACITY",
-      "to": "OPH-GR-D6-HORIZON-RECORD",
-      "role": "supplies the finite decoder for correctable observer record capacity on a stated instrument"
+      "role": "excludes normal-form-only, checkpoint-fixed and local-marginal shortcuts"
     },
     {
       "from": "OPH-GR-D5",
@@ -594,7 +574,7 @@
     {
       "from": "OPH-BH-CROSSING-READ-AREA-LAW",
       "to": "OPH-GR-D6-HORIZON-RECORD",
-      "role": "supplies the exact seam-count area law and its Planck-area dictionary on the declared family as a finite counterpart of the horizon-record capacity reading; it supplies no physical horizon, no realized de Sitter branch and no value of N"
+      "role": "supplies the exact seam-count area law and its Planck-area dictionary on the declared family as a finite counterpart of the screen-area reading; it supplies no physical horizon and no realized de Sitter branch"
     },
     {
       "from": "OPH-GR-D5",
@@ -614,7 +594,7 @@
     {
       "from": "OPH-GR-D6-HORIZON-RECORD",
       "to": "OPH-GR-DS-SHOCK-SIGN-ATTACHMENT",
-      "role": "supplies the conditional horizon-record dictionary on the observation-selected carrier"
+      "role": "supplies the conditional de Sitter horizon identification of the level-202 screen"
     },
     {
       "from": "OPH-GR-E2E-BRANCH-ENTRY",
@@ -757,11 +737,6 @@
       "role": "supplies the finite projective record-partition interface; B10 proves the complete commutant readout quotient and the supplied-partition public-record adaptor, including factorization through pinching, surjectivity onto the projector span, commutation with the partition commutant, and an exact distinction control, without selecting a physical detector algebra"
     },
     {
-      "from": "OPH-SCREEN-SUPER-TANNAKIAN-MATTER-LIFT",
-      "to": "OPH-FINITE-EXTERIOR-COMPONENT-BRIDGE",
-      "role": "supplies the declared exterior matter weights and common central kernel; the bounded bridge realizes their exterior basis and carries the supplied weights as a character action on the component-labelled product of mapped projector ranges, with exact operator and selected-support kernels, without ambient-projector conjugation or source-selected physical matter"
-    },
-    {
       "from": "OPH-SCREEN-ECHOSAHEDRAL-SELECTOR",
       "to": "OPH-FINITE-BORN-FRAME-RANK-GAP",
       "role": "supplies the declared twelve-port incidence and central-atom manifest audited against the separate nonphysical spinor projector adapter; no public quantum-effect producer or Born-rule derivation follows"
@@ -902,36 +877,6 @@
       "role": "supplies the independently recognized A5 screen-current compact group on its declared branch"
     },
     {
-      "from": "OPH-HIER-EW",
-      "to": "OPH-Q-N-RESERVE-CANDIDATES",
-      "role": "supplies the conditional uncorrected coordinate N_0 only after the common screen/electroweak load premise; it supplies no global capacity attachment"
-    },
-    {
-      "from": "OPH-Q-PN-CLOSURE",
-      "to": "OPH-HIER-EW",
-      "role": "supplies P and N only after their respective physical closure receipts; the bounded N counterfamily is not a direct value and the EW/Higgs relation is downstream"
-    },
-    {
-      "from": "OPH-GR-D6-CAPACITY",
-      "to": "OPH-HIER-EW",
-      "role": "historical source of N for the archived bridge comparison; the declared carrier takes N from the level-202 census"
-    },
-    {
-      "from": "OPH-GAUGE-EXTERIOR-SM-WITNESS",
-      "to": "OPH-HIER-EW",
-      "role": "supplies the exact four-copy weak multiplicity and additive-load mathematics"
-    },
-    {
-      "from": "OPH-GAUGE-D7-D9",
-      "to": "OPH-HIER-EW",
-      "role": "supplies the conditional electroweak matter packet inside its declared representation menu; it does not supply the physical screen load line"
-    },
-    {
-      "from": "OPH-SCREEN-A5-SM-RECOGNITION",
-      "to": "OPH-HIER-EW",
-      "role": "supplies the abstract screen-current Lie type and conditional matrix/matter fixtures; COMMON-EW-LOAD-CARRIER must identify source-normalized screen and weak load lines, and laboratory matter attachment is a separate gate"
-    },
-    {
       "from": "OPH-GAUGE-D7-D9",
       "to": "OPH-SCREEN-24-CLOCK-DETERMINANT",
       "role": "supplies the charged-lepton determinant line; the 24-clock and natural attachment remain independent physical gates"
@@ -964,7 +909,7 @@
     {
       "from": "OPH-GR-D6-HORIZON-RECORD",
       "to": "OPH-DM-CONT",
-      "role": "supplies conditional cosmological branch context after horizon-record saturation"
+      "role": "supplies conditional cosmological branch context from the level-202 screen and its horizon identification"
     },
     {
       "from": "OPH-GAUGE-D7-D9",
@@ -1142,11 +1087,6 @@
       "role": "supplies the ideal static phase model, committed web effects, and count literals whose inhabitant set the target reduces to one complex state coordinate with a decidable receipt window"
     },
     {
-      "from": "OPH-GEOMETRY-KINEMATIC-MASS-SHELL",
-      "to": "OPH-GEOMETRY-INTERNAL-CLOCK-REST-FREQUENCY",
-      "role": "supplies the committed mass-shell packet, frame hyperboloid, and oriented transports on which the internal-clock identities and the shell-completeness lemma are stated"
-    },
-    {
       "from": "OPH-GAUGE-EXTERIOR-SM-WITNESS",
       "to": "OPH-SCREEN-ELECTROWEAK-BREAKING-COMPOSITION",
       "role": "supplies the committed exterior-table scalar row, parity sectors, and one-Higgs invariant-line grammar whose charges the composed receipt balances; it supplies no scalar dynamics or breaking law"
@@ -1187,11 +1127,6 @@
       "role": "supplies the declared Hermitian Lorentz module, its determinant quadratic form, and the oriented map and overlap-cocycle interfaces on which the cone order and its invariances are stated"
     },
     {
-      "from": "OPH-GEOMETRY-INTERNAL-CLOCK-REST-FREQUENCY",
-      "to": "OPH-GEOMETRY-FREE-EVOLUTION-PERSISTENCE",
-      "role": "supplies the declared plane-wave states, phase readouts, and internal clock whose identity with the flow phase along the state's own frame is a clause of the composed persistence receipt"
-    },
-    {
       "from": "OPH-QUANTUM-TSIRELSON-SATURATION",
       "to": "OPH-EVENTALGEBRA-SOURCE-REACHABILITY-DIAGONAL-CHSH",
       "role": "supplies the declared saturating Bell state, the committed diagonal CHSH bound, and the slot-interface witness against which the reachability class is delimited"
@@ -1225,11 +1160,6 @@
       "from": "OPH-GEOMETRY-KINEMATIC-MASS-SHELL",
       "to": "OPH-GEOMETRY-COMMON-WORLD-TWO-ISLAND-WITNESS",
       "role": "supplies the kinematic mass-shell packet the record carries at its declared mass and state frame"
-    },
-    {
-      "from": "OPH-GEOMETRY-INTERNAL-CLOCK-REST-FREQUENCY",
-      "to": "OPH-GEOMETRY-COMMON-WORLD-TWO-ISLAND-WITNESS",
-      "role": "supplies the internal-clock packet and the clock identity read at the record's shared mass and frame fields"
     },
     {
       "from": "OPH-GEOMETRY-FREE-EVOLUTION-PERSISTENCE",
@@ -1305,16 +1235,6 @@
       "from": "OPH-SCREEN-ASSEMBLED-STRUCTURAL-ACTION",
       "to": "OPH-SCREEN-GAUGE-SECTOR-BRACKET-COMPLETION",
       "role": "supplies the committed assembled action, premise bundle, diagonal pairing, and constraint-row receipts the invariant-form completion extends and factors through"
-    },
-    {
-      "from": "OPH-SCREEN-ELECTROWEAK-BREAKING-COMPOSITION",
-      "to": "OPH-SCREEN-CHARGED-CURRENT-DICTIONARY",
-      "role": "supplies the committed electroweak-breaking premise bundle, broken directions, and infinitesimal action the charged dictionary is derived on"
-    },
-    {
-      "from": "OPH-SCREEN-NEUTRAL-CURRENT-DICTIONARY",
-      "to": "OPH-SCREEN-CHARGED-CURRENT-DICTIONARY",
-      "role": "supplies the committed photon and Z directions and neutral units gZ and e consumed by the charge-step and commutator-join receipts"
     },
     {
       "from": "OPH-COMPUTATION-REPAIR-PROGRAM-BOUNDARY",
@@ -1575,11 +1495,6 @@
       "from": "OPH-EM-CERTIFIED-SCALED-STEP-INSTRUMENT",
       "to": "OPH-GEOMETRY-COMMON-WORLD-MAXWELL-CLOCK-JOIN",
       "role": "supplies the certified-instrument structure and rational bounds the joined 4/5 inhabitant carries; it supplies no record fields and no join"
-    },
-    {
-      "from": "OPH-DM-CONT",
-      "to": "OPH-DE-FIXED-CAPACITY-WLAW",
-      "role": "supplies the closed-dark-sector reading of the scored expansion history the P4 premise names; it supplies no capacity relation and no equation-of-state theorem"
     },
     {
       "from": "OPH-EM-CERTIFIED-SCALED-STEP-INSTRUMENT",
@@ -2032,9 +1947,9 @@
       "role": "supplies the layered read law, the flat causal order and the equal-cell count law of the declared golden family on which the conformal invariance and the sigma^4 record-density weight are stated; it supplies no expansion profile, physical clock or continuum limit"
     },
     {
-      "from": "OPH-DE-FIXED-CAPACITY-WLAW",
+      "from": "OPH-GR-D6-HORIZON-RECORD",
       "to": "OPH-COSMO-FLRW-RECORD-DENSITY",
-      "role": "supplies the fixed-capacity branch whose de Sitter history is the profile inhabitant a = -1/(H eta) with record density proportional to (H eta)^(-4); it supplies no derivation of that profile from record production"
+      "role": "supplies the de Sitter vacuum of the level-202 screen whose history is the profile inhabitant a = -1/(H eta) with record density proportional to (H eta)^(-4); it supplies no derivation of that profile from record production"
     },
     {
       "from": "OPH-GR-D4B-SOURCE-CAUSAL-CONTINUUM",
@@ -2047,9 +1962,9 @@
       "role": "supplies the conditional tilt, running, tensor and isocurvature values that the primordial rows compare; it supplies no public measurement and no verdict"
     },
     {
-      "from": "OPH-DE-FIXED-CAPACITY-WLAW",
+      "from": "OPH-GR-D6-HORIZON-RECORD",
       "to": "OPH-COSMO-POSTDICTION-LEDGER",
-      "role": "supplies the fixed-capacity point (-1, 0) and the official DESI DR2 chain receipt that the dark-energy rows compare under the Gaussian moment diagnostic; it supplies no score"
+      "role": "supplies the constant vacuum of the level-202 screen, whose equation of state is the point (-1, 0) that the dark-energy rows compare under the Gaussian moment diagnostic; it supplies no score"
     },
     {
       "from": "OPH-DM-MATCHED-OBSERVABLE-DIAGNOSTIC",
@@ -2272,9 +2187,9 @@
       "role": "Supplies the primordial bridge, physical mode basis, radial-null, positivity, forward-projection, and source-dilation or tomography conditions that the structure-formation requirements name for growth seeds; no source instantiation is inherited."
     },
     {
-      "from": "OPH-DE-FIXED-CAPACITY-WLAW",
+      "from": "OPH-GR-D6-HORIZON-RECORD",
       "to": "OPH-COSMO-VACUUM-ENSEMBLE-CLASSIFICATION",
-      "role": "Supplies the fixed-capacity dictionary Lambda l_P^2 = 3 pi / N and the w = -1 branch that the companion reports as target-informed diagnostics of a frozen formula; the classification derives no capacity value."
+      "role": "supplies Lambda = 12 pi / A_202 of the level-202 screen and its w = -1 vacuum, which the companion reports as target-informed diagnostics of a frozen formula; the classification derives no screen area."
     },
     {
       "from": "OPH-GR-D5",
@@ -2282,9 +2197,9 @@
       "role": "Supplies the conditional Einstein branch whose Lorentzian metric and Friedmann dynamics the transport premises take as supplied geometry; no physical spacetime attachment is inherited."
     },
     {
-      "from": "OPH-DE-FIXED-CAPACITY-WLAW",
+      "from": "OPH-GR-D6-HORIZON-RECORD",
       "to": "OPH-COSMO-BOLTZMANN-TRANSPORT-REDUCTION",
-      "role": "Supplies the capacity relation Lambda l_star^2 = 3 pi / N_star used in the Einstein-branch input with N_star from the level-202 census and the calibrated pixel; no dark-energy verdict is inherited."
+      "role": "supplies Lambda = 12 pi / A_202 of the level-202 screen used in the Einstein-branch input; no dark-energy verdict is inherited."
     },
     {
       "from": "OPH-COSMO-SCREEN-SPECTRUM",

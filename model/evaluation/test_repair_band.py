@@ -50,3 +50,25 @@ def test_known_coupling_gram_does_not_fix_scalar_squared_energies(monkeypatch):
     monkeypatch.setattr(candidate, "generator", lambda _: changed)
     with pytest.raises(ArithmeticError, match="incompatible generator or Gram frame"):
         repair_band.measure(candidate)
+
+
+def test_species_keyed_ports_map_into_the_species_of_the_first_register():
+    from types import SimpleNamespace
+    from scipy.linalg import block_diag
+    from model.executable_model import CELL_SEAMS
+
+    kinetic = cell().laplacian().toarray() / 2
+    flat = np.diag(np.arange(12.0))
+
+    def candidate(first, second):
+        operator = block_diag(first, second)
+        return SimpleNamespace(NAME="two_species", LABELLING=CELL_SEAMS, generator=lambda _: operator,
+                               response=lambda _: operator,
+                               basis=lambda _: [("port", p, s) for s in (0, 1) for p in range(12)])
+
+    row = repair_band.measure(candidate(kinetic + 3 * np.eye(12), flat + 20 * np.eye(12)))
+    assert row["port_to_candidate_map"] == "ports of species 0"
+    assert row["one_load_scalar_offset"] == 3 and row["lifted_rank"] == 3
+    # The band is asked of the first register's species. A species that lacks it stops the witness.
+    with pytest.raises(ArithmeticError, match="incompatible generator or Gram frame"):
+        repair_band.measure(candidate(flat + 20 * np.eye(12), kinetic + 3 * np.eye(12)))

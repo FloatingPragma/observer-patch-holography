@@ -1,0 +1,179 @@
+{
+  "release": "20261201-coupled-v2",
+  "level": 202,
+  "seed": 2026120202,
+  "input_sha256": {
+    "rows.u8": "83965676b8958bf9deec4bf25e10e0f74b59e8c2f5d9e1e3e5420aeda701d5c7",
+    "geometry.json": "5f313d298a9a05f35f3643f383bfd32752de3af42b6ab8f38953bee02e6bdac7",
+    "neighbors.u32": "4f254b7975dac5f74d17328909de099195977008e33aabb408762b985921870c",
+    "reverse.u8": "508600d0eba1e30412afbf44e813d7f894b11c6e0f7adb4e440067b320d2feb8",
+    "core-mask.u8": "c08e3cdb7e9b3c366043bcfe19b991789c3e1c10e2b1151b9aac1d997b12bb05",
+    "keys.u64": "807875cfdfc503b7834d8258b582cc625dd27508cc83ab737cf6022a98977df8",
+    "summary.json": "548ef1849032cd0b545aab39f9eb696e2cf6ec4e2411a6e4e2ab33cab1147b3d"
+  },
+  "reporting_owners": 10003960,
+  "buffered_owners": 10761544,
+  "omitted_exterior_stubs": 12054,
+  "scope": "The buffered finite execution includes its retained halo. Target seams incident on the reporting core have certified exterior-independent records. Core\u2013halo target events can cite a halo preparation or strict seam. The core-incident table counts target seams, without deleting those supplying parents. Halo-only observations describe the buffered replay.",
+  "relation": "Each recorded opportunity consumes the two sealed enrollment versions. Each mutually enrolled seam also reads both reconstructed sharp home values. A changed load has exactly one strict writer, jointly retained at a distinct incident seam earlier in local order. A strict writer consumes two preparation loads and leaves two singles, so a later strict writer cannot consume either output. Quiet comparisons retain material. Book precedence is reported separately.",
+  "by_endpoint_membership": {
+    "core_core": {
+      "shared_opportunities": 15000129,
+      "quiet": 12754412,
+      "strict": 427976,
+      "abstained": 1817741,
+      "height_one_seams": 14203002,
+      "height_two_seams": 797127,
+      "quiet_seams_reading_two_earlier_formations": 11487,
+      "endpoint_reads_from_strict_writers": 808614,
+      "residual_double_vacancy_enrolled": 0,
+      "residual_double_vacancy_abstained": 46495,
+      "maximum_book_depth": 74
+    },
+    "core_halo": {
+      "shared_opportunities": 11622,
+      "quiet": 9854,
+      "strict": 365,
+      "abstained": 1403,
+      "height_one_seams": 10984,
+      "height_two_seams": 638,
+      "quiet_seams_reading_two_earlier_formations": 5,
+      "endpoint_reads_from_strict_writers": 643,
+      "residual_double_vacancy_enrolled": 0,
+      "residual_double_vacancy_abstained": 41,
+      "maximum_book_depth": 60
+    },
+    "halo_halo": {
+      "shared_opportunities": 1124538,
+      "quiet": 956346,
+      "strict": 32197,
+      "abstained": 135995,
+      "height_one_seams": 1064819,
+      "height_two_seams": 59719,
+      "quiet_seams_reading_two_earlier_formations": 852,
+      "endpoint_reads_from_strict_writers": 60571,
+      "residual_double_vacancy_enrolled": 0,
+      "residual_double_vacancy_abstained": 3441,
+      "maximum_book_depth": 67
+    }
+  },
+  "all_buffered": {
+    "shared_opportunities": 16136289,
+    "quiet": 13720612,
+    "strict": 460538,
+    "abstained": 1955139,
+    "height_one_seams": 15278805,
+    "height_two_seams": 857484,
+    "quiet_seams_reading_two_earlier_formations": 12344,
+    "endpoint_reads_from_strict_writers": 869828,
+    "residual_double_vacancy_enrolled": 0,
+    "residual_double_vacancy_abstained": 49977,
+    "maximum_book_depth": 74
+  },
+  "incident_on_core": {
+    "shared_opportunities": 15011751,
+    "quiet": 12764266,
+    "strict": 428341,
+    "abstained": 1819144,
+    "height_one_seams": 14213986,
+    "height_two_seams": 797765,
+    "quiet_seams_reading_two_earlier_formations": 11492,
+    "endpoint_reads_from_strict_writers": 809257,
+    "residual_double_vacancy_enrolled": 0,
+    "residual_double_vacancy_abstained": 46536,
+    "maximum_book_depth": 74
+  },
+  "reporting_witness": {
+    "owners": [
+      {
+        "buffer_ordinal": 33460,
+        "native_decimal_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381768805",
+        "sealed_load": 0,
+        "settled_load": 1
+      },
+      {
+        "buffer_ordinal": 33468,
+        "native_decimal_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381768813",
+        "sealed_load": 2,
+        "settled_load": 1
+      },
+      {
+        "buffer_ordinal": 33481,
+        "native_decimal_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381768826",
+        "sealed_load": 2,
+        "settled_load": 1
+      },
+      {
+        "buffer_ordinal": 33470,
+        "native_decimal_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381768815",
+        "sealed_load": 0,
+        "settled_load": 1
+      }
+    ],
+    "strict_parent_seams": [
+      {
+        "owners": [
+          33460,
+          33481
+        ],
+        "port_slots": [
+          2,
+          0
+        ],
+        "book_depth": 10
+      },
+      {
+        "owners": [
+          33468,
+          33470
+        ],
+        "port_slots": [
+          1,
+          0
+        ],
+        "book_depth": 30
+      }
+    ],
+    "quiet_comparison": {
+      "owners": [
+        33460,
+        33468
+      ],
+      "port_slots": [
+        0,
+        2
+      ],
+      "read_loads": [
+        1,
+        1
+      ],
+      "book_depth": 31
+    }
+  },
+  "full_buffered_primary_order": {
+    "events": 26897833,
+    "height_zero_preparations": 10761544,
+    "height_one": 15278805,
+    "height_two": 857484,
+    "maximum_material_enrollment_height": 2,
+    "direct_writer_edges": 33142406,
+    "hasse_covers": 32272578,
+    "strict_ordered_pairs": 34012234,
+    "whole_order_comparable_fraction": 9.4022237990746e-08,
+    "strict_seams_by_number_of_later_quiet_readers": {
+      "0": 54627,
+      "1": 116799,
+      "2": 152699,
+      "3": 98021,
+      "4": 38392
+    },
+    "intervals_with_one_interior_event": 1739656,
+    "maximum_closed_interval_events": 3,
+    "count_proof": "Each seam receives both endpoint preparations, directly or through its material writer. Each read from an earlier strict seam adds that writer and its other endpoint's preparation to ancestry. Distinct strict seams have disjoint owners; the other endpoint is outside the target seam. Thus each such read adds two comparable pairs and two three-event intervals."
+  },
+  "terminal_core": {
+    "acquired_held_stock": 1684160,
+    "acquired_formed_stock": 122262,
+    "scope": "These booked comparisons follow primary settlement. The formed half is read against its original partner; no terminal output is consumed by a later terminal probe in this release."
+  }
+}

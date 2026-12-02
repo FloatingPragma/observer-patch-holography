@@ -1,0 +1,50 @@
+{
+  "schema": "reciprocal-seam-v3.conditional-material-field.v1",
+  "source_offset": 1597151115,
+  "booked_peer_offset": 1597151112,
+  "observer_0_offset": 1597151118,
+  "chart": 31,
+  "analyzer": 2,
+  "source_preparation_trials": [
+    0,
+    76
+  ],
+  "native_response_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "material_input_sha256": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+  "unchanged_central_row_sha256": "752474dde0819912ddecaae8ada75c962103fd273e7ae9b018e1ecf4eab9955e",
+  "central_clock_or_booked_peer_read_in_local_material_row": false,
+  "unchanged_central_history": {
+    "origin_count": 13113716,
+    "last_exact_version": 3000,
+    "first_halo_version": 3001,
+    "raw_origin_rows_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534"
+  },
+  "replay_receipt": "../observer_tests/photon/full-history-intervention.json",
+  "corrected_click_native_thresholds_over_2_to_53": [
+    4503599627370496,
+    6334626950153020
+  ],
+  "corrected_click_probabilities": [
+    0.5,
+    0.7032848692470917
+  ],
+  "signed_means_for_2_bit_minus_1": [
+    0.0,
+    0.4065697384941833
+  ],
+  "binary_total_variation_distance": 0.20328486924709166,
+  "least_possible_worst_arm_absolute_probability_error": 0.10164243462354583,
+  "least_possible_worst_arm_absolute_signed_mean_error": 0.20328486924709166,
+  "matched_detector_control": {
+    "copies_per_arm": 131072,
+    "detector_seed": 20261202,
+    "corrected_click_counts": [
+      65788,
+      92266
+    ],
+    "copies_with_a_changed_read": 26478,
+    "empirical_difference_of_click_frequencies": 0.2020111083984375,
+    "joint_99_percent_Hoeffding_halfwidth_under_independent_copies": 0.004939873486654138
+  },
+  "scope": "The preparation setting changes at the remote emitter and is absent from observer 0's data. The target is its booked peer's corrected-bit expectation in each arm, conditional on that setting. Only the source and receiving peer terminal rows can change. Observer 0 has the same certified sharp catalogue and complete local material row for all matched terminal detector draws. Any fixed decoder on this input gives a single Bernoulli probability; the midpoint of the two arm probabilities attains the stated minimum worst-arm error. A decoder given the remote setting, a prior-weighted mixture, joint correlations, or predictions restricted to observer 0's own measurements is a different target. No spacetime distance or physical signal speed is used."
+}

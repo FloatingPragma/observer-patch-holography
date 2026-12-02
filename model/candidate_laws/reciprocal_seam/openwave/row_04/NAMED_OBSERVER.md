@@ -1,0 +1,29 @@
+# Which released pairs can observer 0 identify?
+
+One completed v3 history locates some weak pairs. On the smallest archived sphere, Level 1, observer 0 identifies the pairs at **1–3 and 25–66** from its own recorded measurements and the known physical gateway wiring. On Level 2 the same rule identifies **8 of 20** formations in its connected component. These predictions use neither birth receipts nor partner labels. [Executable and blind scoring](named_observer.py) · [Results and addresses](named-observer.json)
+
+## Finite inference from one history
+
+1. The v3 comparison rule makes the first version at which a tagged origin reaches a receiver its shortest enrolled gateway distance. A nonlocal origin first seen at version r therefore has at least one enrolled physical neighbour at version r−1. If the public wiring gives it only one possible such neighbour, the observer can certify that seam's enrollment. The previous-version union proves this distance property for every accepted complete schedule. [Versioned repair](../../SPEC.md)
+2. Keep a certified seam whose recorded home readings are double and vacant. At either end, require the partner to be the only physically adjacent, reachable origin with the opposite initial load. At seal the named receiver has all the origins in its enrolled component. An enrolled seam to an unrecorded origin would bring that origin into the component. A foreign unrecorded load therefore cannot compete. The test uses full publicly specified sphere wiring and a sealed component.
+3. Each native strict write consumes a double and a vacancy, producing two singles. Every other primary service returns its input. No service creates a new double or vacancy. Both selected stocks must retain their original values until the certified seam is served, regardless of its ballot priority. Its strict write therefore occurs. Thereafter the single at each end always encounters the quiet branch. The blank-seam write followed by its adjoint restores this stock even when entangled with its partner. Thus independent aligned weak detectors at the primary release would read opposite signs on each of the three axes. [Strict and quiet channel checks](FREE_READOUT.md)
+
+The Level 1 material receipts, opened after prediction, confirm both pairs out of three actual formations. Pair 25–66 underwent one further ordinary material contact. At Level 2 pairs 17–28 and 36–148 each underwent two more contacts at one end and one at the other. The single-history inference predicts survival up to release. These specific contact counts come from the independent material receipts. The earlier archived endpoint meters confirm the predicted weak correlations on separately prepared copies. A terminal measurement can consume or rotate its probe. This inference concerns the primary release cut. [Released-pair measurement](FREE_READOUT.md)
+
+## A pair the same receiver cannot identify
+
+On the original Level 2 sphere, 101–266 forms and undergoes two more contacts at each end. A compiled wrapper removes only observer 101's consent on that gateway before settlement. The registered material, acquisition and v3 journal operations execute unchanged. Without that consent the endpoint receipts record a refusal. All 320 original material rows reproduce byte for byte in the untreated arm. [Preparation wrapper](observer_consent.cpp)
+
+Observer 0 receives the readings from 101 and 266 at versions 11 and 12 in both arms. Its complete native record, all 24 productive versions, their tagged readings and suppliers, and the seal at version 25 agree. This equality holds for 152 receivers in the affected component, including 32 that have a granted native terminal detector. A decoder of those records must return the same answer in both preparations although the 101–266 formation changes. This establishes an obstruction to complete localization in an individual native history. [Native counterexample receipt](named-observer.json)
+
+## Added measurement that resolves the ambiguity
+
+Give every station the same unreserved weak meter at release. For each matched preparation, encode its one signed reading in a fresh classical catalogue and run the v3 previous-version union. Observer 0 receives readings from 317 stations. The blind search compares all 50,086 address pairs in that observer's records. One X preparation leaves 4,130 opposite-sign pairs. Across **13 preparations on each of X, Y and Z**, observer 0 identifies all 20 formations, including the three with four later contacts, with zero false or missed pairs. The product-of-marginals control yields zero. This is an added readout on 39 independent preparations per arm. Observer 0 receives two addressed classical reports for each comparison. The two local meters do the physical measuring. [Routed experiment](named_observer.py) · [Meter preparation and separate arms](FREE_READOUT.md)
+
+For identical preparations across axes, a separable pair's three opposite-sign probabilities sum to at most two. With n independent copies per axis, the chance of an all-opposite result is at most (2/3)^(3n). Summing over the full search gives a false-selection probability below 0.00680 for n=13. At n=12 the same bound exceeds 0.0229, so 13 is the smallest equal allocation certified at 1% by this bound. This inference allows dependencies between different station pairs.
+
+For OpenWave row 4 this closes a named observer's inference of localized, persistent two-site weak correlations at finite primary release. Identification of such a correlation as an excitation in that observer's effective field still needs an operational field observable with that identification. [Row 4 evidence](README.md)
+
+## Reproduction
+
+From the RER root run `python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_04.named_observer --verify`. The test builds the registered acquisition table in a temporary directory or accepts its hash-verified file through `--table PATH`.

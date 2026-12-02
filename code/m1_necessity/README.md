@@ -120,8 +120,8 @@ The proved limit is sqrt(2); these finite values illustrate it rather than
 establish it. The slow approach also warns against inferring isotropy from
 only the smallest graphs.
 
-The eight direct consumer rows and all 156 claims in their registered
-dependency closure are bound by full-row hashes; the receipt also retains
+The receipt binds full-row hashes for the five direct consumers and the
+other 94 claims reachable through registered dependencies. It retains
 their exact assumptions and edge roles. A new consumer,
 an omitted intervention, altered source, substituted stencil, forged count,
 empty route catalog or false action certificate makes verification fail.

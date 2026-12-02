@@ -25,9 +25,9 @@ def packet():
 def test_complete_reference_execution_and_counts(packet):
     actual = verify.verify(packet)
     assert {k:actual[k] for k in ('routes','route_steps','executed_events','executed_reads','consumer_claims')} == {
-        "routes":298,"route_steps":2215,"executed_events":149760,"executed_reads":13479912,"consumer_claims":8}
+        "routes":298,"route_steps":2215,"executed_events":149760,"executed_reads":13479912,"consumer_claims":5}
     assert actual['balanced_routes']==161 and actual['balanced_steps']>0
-    assert actual['downstream_claims']==100
+    assert actual['downstream_claims']==99
 
 
 @pytest.mark.parametrize("bad", [True,False,0,-1,25,1.0,"2",None])

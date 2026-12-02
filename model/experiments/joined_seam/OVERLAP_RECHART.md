@@ -1,0 +1,46 @@
+# A booked gateway return carrying a rechart
+
+The port programmes and native seam exchanges give a declared gateway protocol on the joined source. On its successful returns, twelve vertex bookings generate all sixty proper rechartings of the twelve-port cell and both internal lifts of each rechart. A double half-turn returns every address while changing the held colour/weak reference with certainty. The same stock routes with identity programmes preserve that reference. [Exact replay](overlap_rechart.py) · [Frozen records](overlap_rechart_records.json)
+
+## Compile the rechart from the existing port programmes
+
+Use the golden frame $v_p$ of the twelve-current programme and its Galois conjugate $w_p$. Check its edges and outward-oriented faces against the actual carrier. Write $n_p=v_p/\|v_p\|$, $m_p=w_p/\|w_p\|$ and let $\bar p$ be the antipodal port. The circular colour ray uses the positive eigenspace of $-i[n_p]_\times$ and the weak ray uses the positive eigenspace of $m_p\cdot\sigma$. Their antipodal rays are orthogonal. The differences of the antipodal projectors are
+
+$$
+P_p-P_{\bar p}=-i[n_p]_\times,\qquad
+Q_p-Q_{\bar p}=m_p\cdot\sigma.
+$$
+
+Book $p$ at $\theta=2\pi/5$ and its antipode at $-\theta$. The normalized returned-stock programme on the code gives $e^{i\theta(P_p-Q_p)}e^{-i\theta(P_{\bar p}-Q_{\bar p})}$. The two factors commute. The product acts as the real $2\pi/5$ rotation about $n_p$ on colour and as $e^{-i\theta m_p\cdot\sigma}$ on weak. Set $\varphi=(1+\sqrt5)/2$. In the binary lift used by the chart read this is precisely $\rho(-q_p)$ for $q_p=(\varphi/2,\varphi^{-1}v_p/2)$. The replay checks both matrices directly using the same frame as the programme. The proper coordinate rotations and their weak lifts carry all twelve programme projectors covariantly. [Programme and its reversible directions](PROGRAM_TURN.md) · [Lift and earlier stock-blind comparison](RECHART.md)
+
+## Book the gateway history on the prototype
+
+Enroll a sharp source port on the first cell of the actual federation. Route its stock through port 1 to port 82 by full seam exchanges. At port 82 book the two programme words against its neighbouring port in the receiving cell. If every stock returns, bring the original stock back through the gateway and restore its starting address. Then run the fixed native address swaps for the proper rotation about $n_p$. The right observer's custody record and the left observer's final address and code reads are part of the same accepted word. The replay verifies the gateway route and arrival for all 144 sharp-source and booking pairs. The held conjugate reference remains untouched.
+
+Each programme uses the existing clock-matched scheduling and return instrument. Padding holds the material stock while the clock runs. Two identical full exchanges pad the address permutation by two slots without changing its action. Both arms have the same exposure and produce the same successful custody and address tape. A refusal retains its position in the attempted word, stops further material updates and leaves the remaining slots to the hand alone. No address is inferred from a refused branch. [Running hand and full exchange](RUNNING_CLOCK.md)
+
+The accepted inverse uses the antipodal booking with a newly prepared bank. It reverses both the address action and the normalized code action. Enumerating the actual booking generators and their compositions reaches 120 normalized internal lifts over 60 address maps. The closure compares returned material and reference records. It leaves the return and refusal probabilities in the measured denominator.
+
+## Read the closed return
+
+Take the shortest compiled word giving the half-turn about the $x$ axis. Book it twice. Every address returns and the active code acquires $\operatorname{diag}(I_3,-I_2)$. Prepare one colour stock and one weak stock on seam $(3,48)$ and split them with the native $\pi/2$ contact. The two orders have the same total charge. Send the active arm from port 3 through the gateway word and hold the other arm at port 48. After the return to port 3, use the inverse split and compare the ordered outputs. The compiled return reverses the order with certainty conditional on every stock returning. The identity programme on the same custody and address tape preserves it. A separate maximally entangled five-level cohort gives conditional reference match $1/25$ for the compiled turn and one for idle.
+
+Let $x=\cos^2(\pi/5)=(3+\sqrt5)/8$ and let $L$ be the number of vertex bookings. One vertex booking completes at raw weight $x^{16}$ independently of the carried code. The closed word completes at $x^{16L}$. The replay keeps the first-refusal weight at every programme contact in the maximally entangled cohort. In the balanced colour/weak cohort it records the aggregate first-refusal probability and both final outcomes. The gateway word gives the two terminal clocks the same elapsed time even on refusals. The comparison arms use the same separate preparation and reunion appointments. [Raw and conditional outcomes](overlap_rechart_records.json)
+
+## Two fixed bookings and one tunable programme
+
+Keep only the fixed vertex bookings at ports 2 and 6. Exact enumeration reaches the same 60 address maps and 120 internal lifts. Each individual vertex booking has order five, so two is the minimum number of distinct fixed bookings from this set. The same double half-turn is expressible with these two bookings. The longest shortest word over the 120 lifts takes nine appointments with the two-booking menu and three with the twelve-booking menu. With $L$ appointments the raw return weight is $x^{16L}$, so the number of distinct options and the efficiency of a returned word are separate comparisons.
+
+Consider a sequential interface with one enrolled stock. A chart-identity current appointment visits the same service port, runs one two-bank word at port setting 2, and returns the stock to its source. The two fixed rechart bookings keep the routes and paired settings above. Preselect the internal settings uniformly across the sharp-source family. The route can depend on the source address to visit and return, with its elapsed time padded as above. An intermediate custody observation has no authority to arm a different programme. Keep the ordered route records, every return and first refusal, and terminate the material action on refusal.
+
+On a successful word, any sharp starting address $j$ gives return at $a(j)$ and the same normalized code operation $U$ on the stock and any untouched reference. Its return amplitude has one scalar factor independent of $j$ and of the code. The chart map $a$ is a product of the booked permutations. The code action $U$ is a product in $S(U(3)\times U(2))$. These properties hold by induction over completed appointments. At matched chart and final custody, the relative normalized code action thus has at most twelve infinitesimal directions. The rechart words move port 2 to every port. Their exact covariance conjugates the one tunable programme to the programme at each corresponding port. The twelve independent tangents of the programme Gram matrix then attain the bound. The two fixed booking types generate chart transport. Ordinary tunable turns act on the code at fixed chart and serve as current probes. [Current norm and Lie closure](PROGRAM_TURN.md#twelve-booked-directions-and-lie-closure)
+
+The same chart, code and elapsed time can give different outcome laws. Two opposite $\pi/2$ programmes cancel on the successful code and complete with weight $2^{-16}$. Two zero-strength words at the same exposure leave that code unchanged with weight one. The route and refusal tapes remain part of the complete records. The twelve-direction bound is for the reversible normalized code response on the specified sharp-input interface. An observer allowed to arm a second programme conditional on custody can distinguish additional directions. [Matched custody obstruction](CUSTODY_RESPONSE.md)
+
+With the internal collar $(0,1)$ protected, recompile both fixed vertex bookings using the remaining internal seams. The replay checks all 24 starting-port and booking pairs. The programme still visits gateway $(1,82)$ and returns before its matching address swap word. Every route avoids the protected address, and the two booked permutations and their code operators are unchanged. Pad the approach with clock-only exposure and the address word with pairs of swaps on a blank seam. The common elapsed exposure is $44\pi$ per booking. This checks sharp starting positions under the internal-first repair boundary. It requires the gateway and all compiled contacts to be blank. [Protected repair and two coherent rails](TIED_APPOINTMENT.md)
+
+This construction gives the address map and its internal implementer on the same accepted gateway history. A candidate-wide result requires the law to realize this operational restriction and account for the admitted coherent-address, repair and wider overlap histories, natural interpretation, and refinement. The 60 maps refer to local carrier charts. Their action on typed gateway attachments needs its own translation rule.
+
+Run the replay from the RER root.
+
+    PYTHONPATH=code:. python3 -B -m model.experiments.joined_seam.overlap_rechart --check

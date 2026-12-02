@@ -257,6 +257,10 @@ SOURCES = {
     "x_pooled_work": ("Phase-pooled X work against an independent store", OPENWAVE / "row_11/large_slice/lepton_search/x_pooled_work/README.md"),
     "collective_partner_tag": ("Joint three-sector tag on a shared marked turn", OPENWAVE / "row_11/large_slice/lean_lepton_evidence/collective_partner_tag/README.md"),
     "scalar_booked_field_control": ("Timed scalar return with booked local face pulses", OPENWAVE / "row_11/large_slice/boson_search/scalar_booked_field_control/README.md"),
+    "x_whole_spatial_turn": ("Whole spatial turn on the dressed X arrival", OPENWAVE / "row_11/large_slice/lepton_search/x_whole_spatial_turn/README.md"),
+    "collective_transverse_receiver": ("Two collective transverse directions on one receiver clock", OPENWAVE / "row_11/large_slice/boson_search/collective_transverse_receiver/README.md"),
+    "cold_current_attachment": ("Gauge attachment of the cold optical transition", OPENWAVE / "row_11/large_slice/boson_search/cold_current_attachment/README.md"),
+    "native_record_reach": ("Native ordinary source response in complete local records", OPENWAVE / "row_11/large_slice/boson_search/native_record_reach/README.md"),
     "archive_particle_premises": ("Lean particle and force premises on the 10-million-cell archive", OPENWAVE / "row_11/large_slice/LEAN_PARTICLE_PREMISES.md"),
     "archive_mass_calibration": ("Held mass and clock calibrations on archived sphere settings", OPENWAVE / "row_11/large_slice/MASS_CALIBRATION.md"),
     "archive_boson_search": ("W, Z, scalar, photon and colour comparisons on nine archive settings", OPENWAVE / "row_11/large_slice/boson_search/README.md"),
@@ -274,6 +278,7 @@ SOURCES = {
     "held_transfer": ("OW-26 held strain comparison", OPENWAVE / "gravity_geometry/row26_stationarity/proper_ball/HELD_TRANSFER.md"),
     "ow08_status": ("OW-08 scientific filing assessment", OPENWAVE / "submission_readiness/REVIEW.md"),
     "ow08_fixed_receiver": ("OW-08 fixed receiver and energy provenance", OPENWAVE / "row_08/fixed_receiver/README.md"),
+    "ow08_orbital_exchange": ("Which orbital receivers can absorb the one-end placement gap?", OPENWAVE / "row_08/orbital_exchange/README.md"),
     "repair_fixed_points": ("Tracial repair calibration and fixed points", OPENWAVE / "row_04/number_closure/README.md"),
     "ow09_status": ("OW-09 local decision", REVIEW_PACKETS / "row_09_submission/STATUS.json"),
     "ow08_full_packet": ("Frozen OW-08 source/time/wire packet", REVIEW_PACKETS / "row_08_submission/README.md"),
@@ -395,12 +400,13 @@ SOURCES["hypotheses_index"] = ("Family tests and conclusions", FAMILY / "family_
 SOURCES["discriminators_index"] = ("Particle identity and reference tests", FAMILY / "family_discriminators/README.md")
 STATIC = {"": ("index.html", "text/html"), "atlas.css": ("atlas.css", "text/css"),
           "atlas.js": ("atlas.js", "text/javascript"), "guide.js": ("guide.js", "text/javascript"),
+          "atlas-theme.css": ("atlas-theme.css", "text/css"),
           "planning.css": ("planning.css", "text/css"),
           "planning.js": ("planning.js", "text/javascript")}
 
 
 def read(name):
-    return json.loads(SOURCES[name][1].read_text())
+    return json.loads(SOURCES[name][1].read_text(encoding="utf-8"))
 
 
 def measurements(records):
@@ -673,7 +679,7 @@ def observer_metrology(targets):
             evidence.append(source_key)
         study = {**card, "key": key, "sources": evidence}
         if key == "antimatter":
-            evidence.extend(("ow08_status", "ow08_fixed_receiver", "ow08_full_packet"))
+            evidence.extend(("ow08_status", "ow08_fixed_receiver", "ow08_orbital_exchange", "ow08_full_packet"))
             sample = json.loads((folder / "results.json").read_bytes())
             study["pairRecords"] = {k: sample[k] for k in ("summary", "labs", "stops", "shots")}
             study["related"] = ["decay_products", "conserved_charge", "electron_identity"]
@@ -1032,6 +1038,10 @@ def catalogue():
     assignments = particle_assignments({r["id"] for r in particle_rows})
     mass["symmetries"].append(json.loads((FAMILY / "assignments/angular/symmetry.json").read_bytes()))
     return {
+        "researchRoutes": {
+            route: {"status": "active" if route == "structural" else "hold", "url": planning.route_url(route, False)}
+            for route in planning.ROUTES
+        },
         "assignments": assignments, "particleMap": particle_map(set(assignments)),
         "properties": particle_properties(set(assignments)),
         "hypotheses": particle_hypotheses(particle_rows),
@@ -1071,15 +1081,20 @@ class AtlasHandler(BaseHTTPRequestHandler):
         if path == "catalogue.json":
             content, kind = self.server.catalogue, "application/json"
         elif path in {"planning", "planning.svg"} or path.startswith("planning/"):
-            endpoint = {"planning": "smart", "planning.svg": "smart.svg"}.get(path, path.removeprefix("planning/"))
+            endpoint = {"planning": "structural", "planning/": "structural", "planning.svg": "smart.svg"}.get(
+                path, path.removeprefix("planning/")
+            )
             route = endpoint.removesuffix(".svg")
-            if route not in planning.ROUTES:
+            if route not in planning.ROUTES or endpoint == "structural.svg":
                 self.send_error(404)
                 return
-            grades = planning.read_assessments(OPENWAVE)
-            if endpoint.endswith(".svg"):
+            if route == "structural":
+                content, kind = planning.page(route, {}, {}).encode(), "text/html"
+            elif endpoint.endswith(".svg"):
+                grades = planning.read_assessments(OPENWAVE)
                 content, kind = planning.diagram(route, grades).encode(), "image/svg+xml"
             else:
+                grades = planning.read_assessments(OPENWAVE)
                 content, kind = planning.page(route, grades, planning.read_row_titles(OPENWAVE)).encode(), "text/html"
         elif path in STATIC:
             filename, kind = STATIC[path]

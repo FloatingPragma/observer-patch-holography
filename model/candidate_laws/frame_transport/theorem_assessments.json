@@ -1,0 +1,151 @@
+{
+  "A1": {
+    "status": "partial",
+    "note": "With no framed load the candidate is Interval Echo: its one-load generator differs from Interval Echo's by 0 on one cell and on 20, 80 and 320 cells, so the sphere, the patch records and the current service of Interval Echo apply on the registered load. On the five least-cost levels of the framed loads of one cell, twelve port turns are independent, closed and traceless with a positive trace form. The registered loads of the cell give the link phase of the framed loads, one twelfth of a turn of a unit port load around each unit; one unit at a port then acts on the levels as the turn of that port, and moves of one unit give eleven of the twelve directions. The part of the occupation of one species at one port that stays on the least-cost levels adds no direction visible in records. Bare addressed port phases with the flow of the cell give one load 143 visible directions, so the restriction to the turn service is declared. The registered load does not answer the port turns. Exhaustion of the response directions and refinement of the framed levels have no test.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/frames.py",
+      "model/candidate_laws/frame_transport/turns.py",
+      "model/candidate_laws/frame_transport/SPEC.md",
+      "model/candidate_laws/interval_echo/CURRENTS.md"
+    ]
+  },
+  "A2": {
+    "status": "partial",
+    "note": "With no framed load the candidate is Interval Echo, and its agreement evidence applies on the registered load. On the framed levels each of the sixty rotations of the cell carries the turn of port p to the turn of port r(p), in all 720 cases. Two half-turns about perpendicular axes commute up to +1 on the registered load and on the +2 load and up to −1 on the −3 load. Products of rotations therefore agree within each species and differ by a sign between species. On one cell, histories of moves of one unit of the registered load perform the rotations by 72, 120 and 180 degrees on the framed levels: a framed load prepared at port s is read as one prepared at port r(s), with port records within 0.038397 (+2) and 0.080124 (−3). The histories come from a numerical search and the unit is held by the observer. Under the declared service of a gateway, closed paths of gateway crossings realize all sixty rotations of the cell on 20, 80 and 320 cells, with charts taken from the incidence of the gateway ports, and three random orders of service give the same shared records. The service is declared and its word through the gateway seam is not compiled. No refinement was measured on a framed load.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/gateways.py",
+      "model/candidate_laws/frame_transport/frames.py",
+      "model/candidate_laws/frame_transport/law.py",
+      "model/candidate_laws/frame_transport/turns.py"
+    ]
+  },
+  "A3": {
+    "status": "partial",
+    "note": "With no framed load the candidate is Interval Echo, whose two-observer projection moves rails of loads 0 and 2. A framed load holds at most one unit on a port and has no such rail. No projection, reference or constraint family was built on a framed load.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/interval_echo/projection.json"
+    ]
+  },
+  "FT-SEAM": {
+    "status": "demonstrated",
+    "note": "On the registered load the directed write is Interval Echo's seam isometry, with the strict decrease on the inputs (2, 0) and (0, 2). On each framed load the write keeps the total load, balances its two outputs, uses a fair tie bit and respects endpoint exchange on all sixty directed seams of the cell. A framed load holds at most one unit on a port, so no input has contrast two and no write lowers the squared endpoint loads.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/law.py",
+      "model/candidate_laws/frame_transport/test_frame_transport.py",
+      "model/candidate_laws/contrast_memory_spherical_v1/law.py",
+      "model/candidate_laws/contrast_memory_spherical_v1/test_model.py"
+    ]
+  },
+  "FT-BAND": {
+    "status": "demonstrated",
+    "note": "The band holds on the registered load. Fair address writes on the thirty seams give the mean generator −L/2 of the port at which observers find a load, for every species. The inclusion of the registered-load ports intertwines the one-load response minus 48 with L/2 and carries all three directions of the Gram band. The band witness fails on the sector of each framed load: the first level above its lowest has five and six states, and no intertwiner with L/2 carries a slow direction.",
+    "evidence": [
+      "model/evaluation/repair_band.py",
+      "model/evaluation/repair_band.json",
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/candidate.py"
+    ]
+  },
+  "FT-RECORD": {
+    "status": "demonstrated",
+    "note": "For every species the written labels of the seam memory are orthogonal projectors on the input contrast, at every link phase of the cell. On the registered load the strict write, its unwrite and an immediate reread are exact, and the sharp rails of loads 0 and 2 carry Interval Echo's pointer records. A framed load has no rail of loads 0 and 2.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/law.py",
+      "model/candidate_laws/interval_echo/projection.json"
+    ]
+  },
+  "FT-LOCAL": {
+    "status": "demonstrated",
+    "note": "For every species the adaptive echo-and-read branches on one seam form a complete family, and summing their outcomes keeps the marginal of a maximally entangled disjoint reference. This covers 81 branches on the 99 local states of the registered load and 16 branches on the 28 local states of a framed load, at every link phase of the cell. A framed pulse preserves sharp registered occupations. When the source coherently controls the field on a total-twelve cell, a charged-probe circuit changes the source's later Ramsey port report. A disjoint quantum reference retains its marginal. The controller and the sharp reads are supplied, as in Interval Echo.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/witness.py",
+      "model/candidate_laws/frame_transport/probe_records.json"
+    ]
+  },
+  "FT-FLOW": {
+    "status": "demonstrated",
+    "note": "The generators tested with a fixed registered background are Hermitian on the one-load sectors on one and 20 cells and the two- and three-load framed sectors on one cell. Their exponentials satisfy the group law. With mobile registered loads a boundary exchange can take two legal cells to totals 10 and 14. The prescribed charged face phases then violate closed-surface cancellation. The fixed-background flow does not extend by summing the separate generators on that mixed sector.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/law.py",
+      "model/candidate_laws/frame_transport/flux_audit.json"
+    ]
+  },
+  "FT-PROJECTION": {
+    "status": "demonstrated",
+    "note": "The projection holds on the registered load, where the candidate is Interval Echo: its two-observer replay moves rails of loads 0 and 2 through the registered seam. A framed load holds at most one unit on a port and takes no part in the replay.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/interval_echo/projection.json",
+      "model/candidate_laws/interval_echo/projection.py"
+    ]
+  },
+  "FT-CONFLUENCE": {
+    "status": "demonstrated",
+    "note": "The repair relation acts on the registered load, where the candidate is Interval Echo with its registered consensus evidence. A framed load has no input and no memory label of contrast two, so the strict service accepts no request on it and it enters no fork. The link phase of a framed load reads the registered loads and changes none of them.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/interval_echo/consensus.json",
+      "model/candidate_laws/interval_echo/CONSENSUS.md"
+    ]
+  },
+  "FT-STRICT-WEDGE": {
+    "status": "demonstrated",
+    "note": "The strict two-request service holds on the registered load, where the candidate is Interval Echo with its registered wedge and phase records on 20, 80 and 320 cells. A framed load has no input and no memory label of contrast two, so the service accepts no request on it.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/experiments/interval_echo_consensus/results.json",
+      "model/experiments/interval_echo_consensus/phase.json"
+    ]
+  },
+  "FT-BORN": {
+    "status": "demonstrated",
+    "note": "The registered public-event grammar compiles on the seam of every species at every link phase of the cell: 9 histories against 17 in the refinement on the 99 states of the registered load, and 4 against 7 on the 28 states of a framed load. Complete effects, refined effects, effects after a further echo and the trace pairing agree within 10⁻¹⁰. The quantum instrument and the trace pairing are supplied, as in Interval Echo.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/witness.py",
+      "model/experiments/interval_echo_consensus/public_event_grammar/grammar.py"
+    ]
+  },
+  "FT-CURRENT": {
+    "status": "partial",
+    "note": "On the registered load the candidate is Interval Echo, whose registered current service gives twelve independent visible closed directions on its one-load and bound-pair sectors. On the five least-cost levels of the framed loads the twelve port turns have rank 12 and closure 12, a trace form between 0.1 and 2.5, 66 brackets inside their span and 720 rotation identities. Opposite turns of one port by 0.41 change the port reading of a load by up to 0.09067 (+2) and 0.083535 (−3) in total variation. The exact turns are exponentials of a declared service: a bare port phase at strength 0.05, applied for a turn angle of 1, leaves the least-cost level with probability up to 0.001225 and 0.004277. Interval Echo's current instrument is outside its domain on a framed load, whose antipodal source reaches levels of 3, 5 and 4 or 2, 6 and 4 states. The registered load does not answer the port turns. Through the link phase it applies them: one unit at a port acts on the levels as the turn of that port with the weights 0.260742 and 0.184658 on the three levels and 0.044721 on the two levels, the 132 moves of one unit give eleven independent closed directions, a moved unit leaves a framed load outside its least-cost level with probability at most 0.015692, and exchanging the order of two moves changes the port record by 0.373809 (+2) and 0.12517 (−3) on average. The unit is placed and held by the observer, and the twelfth direction is a number on each framed species.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/frames.py",
+      "model/candidate_laws/frame_transport/turns.py",
+      "model/candidate_laws/interval_echo/currents.json",
+      "model/candidate_laws/interval_echo/CURRENTS.md"
+    ],
+    "demonstrated_measurement": {
+      "kind": "state",
+      "label": "Interval Echo's current service on the registered load",
+      "source": "model/candidate_laws/interval_echo/currents.json"
+    }
+  },
+  "FT-GLOBAL": {
+    "status": "partial",
+    "note": "On the five least-cost levels the twelve turns have ranks 9, 4 and 12 on the three levels, the two levels and jointly. The two levels carry a weak part of Casimir 0.75, and a turn through 360 degrees acts on them as −1. In the registered central-word test the weak full turn is at distance 2 from the identity, where Interval Echo's pair gives the identity. The six words that act as the identity are the multiples of (2, 1, 1), one cyclic group of order six. On a load shared by two cells of the 20-cell federation, 30 of the 36 central words change later port readings and the six identity words change none. A loop around m faces of the cell acts as one of twenty central elements, and ten faces give the weak full turn. The turns and their word schedules of 512 and 2048 steps are a declared service on one cell. The class of a content is recorded on its gateways: the class that a service carries is a function of its shared record, and at every service on 20, 80 and 320 cells the class of an observer's content equals its class at the start plus the signed sum of the registers of its three gateways. The registers act on no content. No loop of the cell acts as an element of order three, the seam between two cells passes one direction of three and one of two, and no flux or line attachment was built.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/gateways.py",
+      "model/candidate_laws/frame_transport/turns.py",
+      "model/experiments/interval_echo_gauge/result.json"
+    ]
+  },
+  "FT-MATTER": {
+    "status": "open",
+    "note": "One load of port load +2 has three least-cost states that answer eight traceless turn directions and the common circle at +2. One load of port load −3 has two states that answer three directions and the circle at −3, and a turn through 360 degrees gives it the sign −1. At agreement energy 8, 8 of the 11 fillings of one cell have the number of states of the exterior algebra of the five levels and 5 also obey the brackets of the twelve turns. The lowest levels of two and three loads are read on one seam or one face with probability above 0.98. With no agreement energy on the framed loads all 11 fillings obey them, and the multiplicity check of the harness then fails. The exchange sign −1 of a filled seam is specified. No reflection of the cell preserves the generator of a framed load. The seam between two cells passes one direction of three and one of two, and a load settled in one cell is read outside the least-cost levels of every cell with probability up to 0.051 and 0.187. Spacetime spin, chirality, transport of the five levels and a family band on the framed loads have no evidence. The three-state band of the Gram projector belongs to the registered load and the five levels to the framed loads, so no single excitation carries both. A deviation of the registered load in that band acts on the three levels as three of the eight colour directions, so the band is no gauge-neutral family factor here. With no agreement energy the twelve blocks of fillings are multiplets of the colour and weak parts of the turns with the hypercharges of one generation of quark and lepton fields and their conjugates, and every write of a gateway keeps the class sum modulo six. All 17 particle identifications are open.",
+    "evidence": [
+      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/frame_transport/witness.py",
+      "model/candidate_laws/frame_transport/particle_search/results.json"
+    ]
+  }
+}

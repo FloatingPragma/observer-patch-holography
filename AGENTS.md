@@ -16,6 +16,36 @@ For a worked example, the twelve-tag matching rule fixes the emitted word law. T
 
 Use the [public simulation archive](https://floatingpragma.ai/experiments/lss202-data.html) when it contains the required records. Bind the law, run, address or sampled region, observation window, reader and input digest. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
 
+**Candidate minimality.** Find the simplest executable construction that satisfies the full OPH premise chain on one observer interface. Reuse operations, settings and records where the required comparisons permit it. Test a proposed removal against the complete instruments and all affected implications. Count independent controls and assumptions alongside registers and operations. A claim of minimality requires a specified class of alternatives and a lower bound within it. [Candidate selection](model/candidate_laws/CANDIDATE.md#minimality)
+
+**Atlas research order: Structural first. Smart and Showy are on HOLD.** The
+[Structural route](model/candidate_laws/mamenas_visser/openwave/observer_atlas/structural.py)
+defines the observer records, finite implications and stopping points. Work on
+the smallest unresolved structural premise before commissioning either route's
+experiments, larger slice searches or result submissions. Exact proofs,
+discriminating small tests and evidence audits remain active. Stop an excluded
+mechanism within the theorem's domain; record a changed law or instrument as a
+separate construction. A reviewed premise chain and explicit release scope are
+required to reopen deferred work. A row grade or browser checkmark cannot
+release the hold. This research order preserves all scoped evidence and does
+not add a requirement to detect a theorem's consequence directly.
+
+Use the [Structural work programme](model/candidate_laws/mamenas_visser/openwave/observer_atlas/structural_program.py)
+for bounded source contracts and deciding tests. Delivery/quadrupole variants
+are comparison proposals, not adopted candidates. Preserve the separate repair,
+transport, phase-response, matter-code and spin/statistics obligations. A
+larger run needs a named size-dependent observer reading and a scoped release.
+
+Select one law by the observer records it can supply to the whole OPH theorem
+chain. Start with the complete accessible current and preservation of the
+five-level matter code on one cell for each registered law. Treat a combination
+as a declared construction with its own outcome laws and premise map. Keep
+Interval Echo as the OpenWave pin pending review of the joined evidence.
+On that source, verify the rank-three spatial channel, the complete faithful
+twelve-direction port response and endogenous overlap rechartings for the Lie
+theorem, and the hypotheses of the consensus theorems on the declared records.
+[Candidate selection programme](model/candidate_laws/CANDIDATE.md#select-one-law-for-the-oph-theorem-chain)
+
 Research results belong in the papers, the Lean library and the code. The
 [writing style guide](docs/policies/STYLE_GUIDE.md) binds all prose. When a calculation is corrected, replace its claims in the active papers, summaries and evaluation. Present the strongest supported result, its uncertainty and the controls that distinguish competing explanations.
 
@@ -43,11 +73,11 @@ orthogonal classical record, not an arbitrary quantum state.
 The executable model in [model/](model/README.md) has a fixed carrier,
 [model/executable_model](model/executable_model/README.md), and candidate laws in
 [model/candidate_laws](model/candidate_laws/CANDIDATE.md). The main candidate is
-[Interval Echo](model/candidate_laws/interval_echo/README.md), specified in its [patch-clock specification](model/candidate_laws/interval_echo/SPEC.md). The contrast-memory seam is the reference candidate and the scalar channel is a separate candidate. The shared [scorecard template](model/evaluation/SCORECARD.md) specifies A1–A3, the finite theorem premises on one process, the observer experiments, the 31 OpenWave phenomena and the Standard Model particle inventory. Every calibration has declared provenance. A candidate gets a folder with a `candidate.py`. Run `python -m model evaluate --write`
+[Reciprocal Seam](model/candidate_laws/reciprocal_seam/README.md) v3, specified in its [specification](model/candidate_laws/reciprocal_seam/SPEC.md). Interval Echo is an experimental candidate and the OpenWave pin. The contrast-memory seam is the reference candidate and the scalar channel is a separate candidate. The shared [scorecard template](model/evaluation/SCORECARD.md) specifies A1–A3, the finite theorem premises on one process, the observer experiments, the 31 OpenWave phenomena and the Standard Model particle inventory. Every calibration has declared provenance. A candidate gets a folder with a `candidate.py`. Run `python -m model evaluate --write`
 to generate the template, each candidate's scorecard and its evaluation receipt. Use a candidate's law, carrier, emitter and reader for model claims. Independent
 component proofs retain their own hypotheses and require an explicit source map.
 
-Use the [main candidate specification](model/candidate_laws/interval_echo/SPEC.md)
+Use the [main candidate specification](model/candidate_laws/reciprocal_seam/SPEC.md)
 and [executable-model hypothesis](docs/OPH_EXECUTABLE_HYPOTHESIS.md).
 The carrier, code, repair law, scheduler, preparation and observer apparatus
 may be declared design choices. Do not make proof that these choices are
@@ -87,11 +117,15 @@ chosen using comparison data are calibration inputs;
 agreement with those inputs is not an independent prediction. Changes to the
 construction or interpretation must preserve that input ancestry.
 
-For the cosmological benchmark, treat level 202 as an observation-selected
-carrier input. Cite the distance and clock records that select the integer.
-Carry the cell-area, physical horizon capacity and comoving clock premises
-through the finite postdictions. The archived size-selection proposals are
-historical comparisons. [Executable cosmology benchmark](model/README.md#cosmological-carrier-and-calibrated-postdictions)
+Level 202 is part of the pinned OPH architecture: our Universe runs on the
+level-202 sphere, and its size belongs to premise A1. Its values (the screen
+area, the horizon radius, the cosmological constant, the vacuum rate and,
+with the measured matter fraction, the present expansion rate and age) are
+fixed predictions of the design. They follow from the cell count and the
+calibrated cell area; no separate capacity enters. State where they are in tension with current fits.
+State once that the band from BAO distances and stellar ages admits only level
+202 on the integer grid. Carry the cell-area, horizon-identification and
+comoving clock premises through the predictions. [Executable cosmology benchmark](model/README.md#cosmological-carrier-and-calibrated-postdictions)
 
 ## Progress tracking
 
@@ -108,8 +142,8 @@ Progress is tracked in two places, described in
 
 Read both before choosing research work. The ledger shows which observables
 are Conditional on premises the executable model has not shown. The status page
-lists how many observables each premise supports. The Interval Echo scorecard shows
-which criteria the main candidate leaves partial or open. [Interval Echo scorecard](model/candidate_laws/interval_echo/SCORECARD.md)
+lists how many observables each premise supports. The Reciprocal Seam scorecard shows
+which criteria the main candidate leaves partial or open. [Reciprocal Seam scorecard](model/candidate_laws/reciprocal_seam/SCORECARD.md)
 
 When a result changes the standing of an observable or a premise, update its
 row in the same change and run `python tools/check_observables.py`. Keep `what`
@@ -130,11 +164,13 @@ Mamenas-Visser results. Each assessment names the actual law, preparation and
 observer instrument; a result transfers only through an explicit proved
 connection on the claimed domain.
 
-Use the [OpenWave submission archive](openwave/README.md) for exact packages
-filed, finalized for filing, or explicitly requested for submission preparation.
-Start each package name with its date and row; append `under-preparation` for
-a preparation. Keep working research drafts, HOLD reviews and additional
-experiments in the tested law's OpenWave directory.
+Keep working research drafts, HOLD reviews and experiments in the tested law's OpenWave directory.
+After the full scientific criterion passes independent audit, prepare `openwave/<n>/PR.md`
+and the necessary data for that completed row. Use its decimal number, for example `openwave/28/PR.md`.
+Link the beginner-friendly experiment-atlas page. For a theorem-led result trace each premise from
+observer records or an established theorem, with the full informal argument and formal derivation linked
+to its Lean source. The human owner files after the exact outgoing package passes review.
+[Submission packages](openwave/README.md)
 
 Any work aimed at a row of the OpenWave comparison table follows the
 [OpenWave submission guidelines](docs/OPENWAVE_SUBMISSION_GUIDELINES.md):

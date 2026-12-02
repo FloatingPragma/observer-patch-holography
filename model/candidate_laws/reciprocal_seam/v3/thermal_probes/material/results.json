@@ -1,0 +1,529 @@
+{
+  "whole_sphere_native_controls": {
+    "level2": {
+      "owners": 320,
+      "native_paired_full_runs": 446,
+      "terminal_and_all_enrolled_receipt_mismatches": 0,
+      "seed": 2026120113,
+      "corrected_weak_Z_receive_comparisons": {
+        "retained_bookings": 0,
+        "changed_sign_at_retained_booking": 0,
+        "added_bookings": 12,
+        "removed_bookings": 0
+      },
+      "baseline_row_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c"
+    },
+    "level3": {
+      "owners": 1280,
+      "native_paired_full_runs": 1838,
+      "terminal_and_all_enrolled_receipt_mismatches": 0,
+      "seed": 2026120113,
+      "corrected_weak_Z_receive_comparisons": {
+        "retained_bookings": 11024,
+        "changed_sign_at_retained_booking": 0,
+        "added_bookings": 50,
+        "removed_bookings": 4
+      },
+      "baseline_row_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74"
+    }
+  },
+  "level13": {
+    "center_native_key_offset": 0,
+    "source_disk_gateway_radius": 64,
+    "sites_in_source_disk": 5249,
+    "initial_single_sources": 3730,
+    "-1": {
+      "transfers_histogram": {
+        "0": 2626,
+        "1": 975,
+        "2": 116,
+        "3": 12,
+        "4": 1
+      },
+      "final_enrolled_distance_histogram": {
+        "0": 2626,
+        "1": 975,
+        "2": 116,
+        "3": 12,
+        "4": 1
+      },
+      "arrived_and_remeasured_at_later_contact": {
+        "1": 609,
+        "2": 72,
+        "3": 6,
+        "4": 1
+      },
+      "dilute_transfers_histogram": {
+        "0": 3730
+      },
+      "longest_distance_witness": {
+        "source": 67108984,
+        "final_enrolled_distance": 4,
+        "holder_sequence": [
+          67108984,
+          67108964,
+          67108967,
+          67108966,
+          67108972
+        ],
+        "local_comparisons": [
+          [
+            9,
+            67108984,
+            67108987,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            10,
+            67108984,
+            67108964,
+            2,
+            1,
+            2,
+            0,
+            1,
+            2,
+            1,
+            1
+          ],
+          [
+            23,
+            67108964,
+            67108967,
+            1,
+            2,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            24,
+            67108967,
+            67108966,
+            1,
+            1,
+            2,
+            0,
+            1,
+            2,
+            1,
+            1
+          ],
+          [
+            33,
+            67108966,
+            67108972,
+            2,
+            2,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            35,
+            67108972,
+            67108961,
+            2,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "1": {
+      "transfers_histogram": {
+        "0": 2570,
+        "1": 1017,
+        "2": 127,
+        "3": 14,
+        "4": 2
+      },
+      "final_enrolled_distance_histogram": {
+        "0": 2570,
+        "1": 1017,
+        "2": 128,
+        "3": 14,
+        "4": 1
+      },
+      "arrived_and_remeasured_at_later_contact": {
+        "1": 611,
+        "2": 75,
+        "3": 9,
+        "4": 1
+      },
+      "dilute_transfers_histogram": {
+        "0": 3730
+      },
+      "longest_distance_witness": {
+        "source": 268435632,
+        "final_enrolled_distance": 4,
+        "holder_sequence": [
+          268435632,
+          268435608,
+          100,
+          103,
+          101
+        ],
+        "local_comparisons": [
+          [
+            1,
+            268435632,
+            268435635,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          [
+            5,
+            268435632,
+            268435588,
+            2,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          [
+            13,
+            268435632,
+            268435608,
+            0,
+            1,
+            0,
+            2,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            29,
+            268435608,
+            100,
+            0,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          [
+            30,
+            100,
+            103,
+            1,
+            1,
+            0,
+            2,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            32,
+            103,
+            102,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            34,
+            103,
+            101,
+            0,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          [
+            35,
+            101,
+            122,
+            2,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "level202": {
+    "center_native_key_offset": 1597151118,
+    "source_disk_gateway_radius": 64,
+    "sites_in_source_disk": 6241,
+    "initial_single_sources": 4509,
+    "-1": {
+      "transfers_histogram": {
+        "0": 3146,
+        "1": 1211,
+        "2": 140,
+        "3": 11,
+        "4": 1
+      },
+      "final_enrolled_distance_histogram": {
+        "0": 3146,
+        "1": 1211,
+        "2": 140,
+        "3": 11,
+        "4": 1
+      },
+      "arrived_and_remeasured_at_later_contact": {
+        "1": 742,
+        "2": 70,
+        "3": 3,
+        "4": 1
+      },
+      "dilute_transfers_histogram": {
+        "0": 4509
+      },
+      "longest_distance_witness": {
+        "source": 1597171854,
+        "final_enrolled_distance": 4,
+        "holder_sequence": [
+          1597171854,
+          1597171849,
+          1597171851,
+          1597171848,
+          1597172612
+        ],
+        "local_comparisons": [
+          [
+            4,
+            1597171854,
+            1597171842,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            8,
+            1597171854,
+            1597171849,
+            2,
+            1,
+            2,
+            0,
+            1,
+            2,
+            1,
+            1
+          ],
+          [
+            16,
+            1597171849,
+            1597171851,
+            1,
+            2,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            21,
+            1597171851,
+            1597171848,
+            2,
+            1,
+            2,
+            0,
+            1,
+            2,
+            1,
+            1
+          ],
+          [
+            22,
+            1597171848,
+            1597172612,
+            0,
+            2,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            25,
+            1597172612,
+            1597172615,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "1": {
+      "transfers_histogram": {
+        "0": 3190,
+        "1": 1163,
+        "2": 139,
+        "3": 16,
+        "4": 1
+      },
+      "final_enrolled_distance_histogram": {
+        "0": 3190,
+        "1": 1163,
+        "2": 140,
+        "3": 16
+      },
+      "arrived_and_remeasured_at_later_contact": {
+        "1": 721,
+        "2": 84,
+        "3": 6
+      },
+      "dilute_transfers_histogram": {
+        "0": 4509
+      },
+      "longest_distance_witness": {
+        "source": 1597150986,
+        "final_enrolled_distance": 3,
+        "holder_sequence": [
+          1597150986,
+          1597150987,
+          1597150984,
+          1597150276
+        ],
+        "local_comparisons": [
+          [
+            1,
+            1597150986,
+            1597150987,
+            1,
+            1,
+            0,
+            2,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            10,
+            1597150987,
+            1597150985,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            11,
+            1597150987,
+            1597150984,
+            2,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          [
+            38,
+            1597150984,
+            1597150276,
+            0,
+            1,
+            0,
+            2,
+            1,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "witness_comparison_columns": [
+    "order",
+    "holder_before",
+    "peer",
+    "slot",
+    "sham_pre_home",
+    "sham_pre_peer",
+    "intervention_pre_home",
+    "sham_post_home",
+    "sham_post_peer",
+    "intervention_post_home",
+    "intervention_post_peer"
+  ],
+  "level13_shard_sha256": {
+    "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+    "00256.jlh": "f8b6856efd283bd3a48fd2465d6781a50c440b18c90f58435801fa7d88cb02a9",
+    "00064.jlh": "2095e160e00014f8c98512c322d7cda1fdf1ddb31853023ec5846bcfe194ddb5",
+    "00192.jlh": "31bf0b3d07bcf9c3915c7d16ed3c7b0640659d29e0639d84a293b4d616e9e33c",
+    "00128.jlh": "5aa930aa79c8148596a853de7dd276baddd1893c490dbbc893617570feb4edea"
+  },
+  "level202_material_sha256": {
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  }
+}

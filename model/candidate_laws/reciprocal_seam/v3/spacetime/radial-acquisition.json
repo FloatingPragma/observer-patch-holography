@@ -1,0 +1,267 @@
+{
+  "schema": "reciprocal-seam-v3.native-and-added-radial-acquisition.v1",
+  "level": 1,
+  "native_observers": 80,
+  "native_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+  "native_response_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "native_journal_sha256": "2c49ff1f22d1abb925fd3cb4db321ba4888d15e61bf02d286f6350aff5207db0",
+  "selected_shared_receipt_path": [
+    7,
+    5,
+    2,
+    24,
+    27,
+    25,
+    66,
+    67,
+    64
+  ],
+  "native_material_phase_comparisons": [
+    {
+      "source": 5,
+      "booked_receiver": 7,
+      "other_endpoint": 64,
+      "booked_and_other_sharp_hops": [
+        1,
+        7
+      ],
+      "native_source_port": 6,
+      "native_analyzer": 2,
+      "signed_words": [
+        13,
+        14
+      ],
+      "native_booked_copy_bytes_on_registered_draws": [
+        11,
+        11
+      ],
+      "replicated_corrected_clicks_per_word": [
+        326035,
+        197553
+      ],
+      "copies_per_word": 524288,
+      "signed_probability_contrast_at_booked_receiver": 0.24505997,
+      "joint_99_contrast_error": 0.00239038,
+      "other_endpoint_entire_material_record_identical": true,
+      "complete_sharp_journal_identical": true
+    },
+    {
+      "source": 67,
+      "booked_receiver": 64,
+      "other_endpoint": 7,
+      "booked_and_other_sharp_hops": [
+        1,
+        7
+      ],
+      "native_source_port": 6,
+      "native_analyzer": 2,
+      "signed_words": [
+        13,
+        14
+      ],
+      "native_booked_copy_bytes_on_registered_draws": [
+        8,
+        8
+      ],
+      "replicated_corrected_clicks_per_word": [
+        312370,
+        212739
+      ],
+      "copies_per_word": 524288,
+      "signed_probability_contrast_at_booked_receiver": 0.19003105,
+      "joint_99_contrast_error": 0.00239038,
+      "other_endpoint_entire_material_record_identical": true,
+      "complete_sharp_journal_identical": true
+    }
+  ],
+  "added_path_experiment": {
+    "model": "Added isolated unit-exchange chain with H=3I-A, one coherent stock, signed local reference and shared pi/6 dwell. Boundary sites outside the surveyed path have zero amplitude. The native material law has no such repeated coherent forwarding or endpoint interferometer.",
+    "calibration": "Path frequencies fixed before sampling. The first three gains at each endpoint come from a fresh launch at that endpoint. Training uses ticks congruent to 0 or 1 modulo 4 and the held third harmonic uses the other two phases. Both designs resolve all nine modes. Position from the Dirichlet wall is reduced by one site to give distance from the actual observer.",
+    "complete_mesh_control": "Open every enrolled seam under the same added hopping operation, keeping both source and receiver fixed. The same path frequencies are fitted and tested on the same disjoint time grids.",
+    "severed_control": [
+      27,
+      25
+    ],
+    "taps_per_trace": 384,
+    "shots_per_sign_per_tap": 524288,
+    "joint_99_held_trace_error_if_path_modes_apply": 0.00511676,
+    "off_path_control": {
+      "source": 5,
+      "side_receiver": 1,
+      "adjacent_enrolled_chain_site": 25,
+      "max_abs_signed_click_contrast_isolated_and_all_seams_open": [
+        0.00353241,
+        0.13416862
+      ],
+      "joint_99_null_allowance": 0.00477261,
+      "count_hashes": [
+        "3a6710a01063936e86891d97fbc99eb386f452877ae833307261ba016a5bca8b",
+        "1d5128b96c6cd24db33c8fafd8bb5ecd3b6de4146069bb2137c3eff3d50cf33f"
+      ]
+    },
+    "two_frame_baseline_check": [
+      {
+        "source": 5,
+        "sum_of_inferred_endpoint_ranges": 8.04081461,
+        "joint_99_sum_interval": [
+          7.67012888,
+          8.41293967
+        ],
+        "recorded_baseline_hops": 8
+      },
+      {
+        "source": 67,
+        "sum_of_inferred_endpoint_ranges": 7.97662808,
+        "joint_99_sum_interval": [
+          7.64715366,
+          8.30552155
+        ],
+        "recorded_baseline_hops": 8
+      }
+    ],
+    "joint_99_amplitude_error": 0.00040723,
+    "endpoint_results": [
+      {
+        "receiver": 7,
+        "local_calibration_counts_sha256": "165cc4c8cf3927374c4d4ff468d1ac9a19af48a37353e6e43b4f47d0eb7cda5c",
+        "measured_gain_reference_first_three": [
+          0.014333,
+          0.0518154,
+          0.09817503
+        ],
+        "tests": [
+          {
+            "first_two_measured_amplitudes": [
+              0.02260823,
+              0.06930235
+            ],
+            "inferred_range_in_seam_units": 1.01572705,
+            "joint_99_range_interval": [
+              0.82160788,
+              1.18809327
+            ],
+            "predicted_signed_third": 0.09462449,
+            "prediction_interval": [
+              0.08473265,
+              0.10489077
+            ],
+            "held_signed_third": 0.09551214,
+            "source": 5,
+            "receiver": 7,
+            "held_chain_hops": 1,
+            "target_counts_sha256": "f955b4a7cd153b4e7894e607eafca96cbad3587a74d27540ff6f84ff91fb102f",
+            "isolated_path_held_trace_rms": 0.00101773,
+            "isolated_path_max_held_error": 0.00290764,
+            "held_grid_sample_ranks": [
+              9,
+              9
+            ],
+            "all_enrolled_seams_held_trace_rms_using_same_path_modes": 0.05823621,
+            "all_enrolled_seams_max_held_error": 0.1471564
+          },
+          {
+            "first_two_measured_amplitudes": [
+              0.0286613,
+              -0.08834391
+            ],
+            "inferred_range_in_seam_units": 7.00841776,
+            "joint_99_range_interval": [
+              6.85332302,
+              7.18036028
+            ],
+            "predicted_signed_third": 0.12212517,
+            "prediction_interval": [
+              0.11093864,
+              0.13365362
+            ],
+            "held_signed_third": 0.12142855,
+            "source": 67,
+            "receiver": 7,
+            "held_chain_hops": 7,
+            "target_counts_sha256": "8f407f2fba62bd79e98730d8832d75f0231101338dbbad9abbf00479e0dfb20c",
+            "isolated_path_held_trace_rms": 0.00099469,
+            "isolated_path_max_held_error": 0.00256197,
+            "held_grid_sample_ranks": [
+              9,
+              9
+            ],
+            "all_enrolled_seams_held_trace_rms_using_same_path_modes": 0.05224056,
+            "all_enrolled_seams_max_held_error": 0.14652821,
+            "cut_seam_maximum_measured_absolute_click_contrast": 0.0027771
+          }
+        ]
+      },
+      {
+        "receiver": 64,
+        "local_calibration_counts_sha256": "40fbf558a8e8a751e4d524d33ff4fa898758afed44176fe2f2e2ba5e0e4e7efd",
+        "measured_gain_reference_first_three": [
+          0.01446084,
+          0.05186283,
+          0.09821872
+        ],
+        "tests": [
+          {
+            "first_two_measured_amplitudes": [
+              0.02249573,
+              -0.06932428
+            ],
+            "inferred_range_in_seam_units": 7.02508756,
+            "joint_99_range_interval": [
+              6.848521,
+              7.2248464
+            ],
+            "predicted_signed_third": 0.09661433,
+            "prediction_interval": [
+              0.08667321,
+              0.10693604
+            ],
+            "held_signed_third": 0.09554074,
+            "source": 5,
+            "receiver": 64,
+            "held_chain_hops": 7,
+            "target_counts_sha256": "2c9ce7ac6fde61f8ee05889342c986e2776d25a5b1baab663e85db2fd4e017af",
+            "isolated_path_held_trace_rms": 0.00096024,
+            "isolated_path_max_held_error": 0.00352327,
+            "held_grid_sample_ranks": [
+              9,
+              9
+            ],
+            "all_enrolled_seams_held_trace_rms_using_same_path_modes": 0.038954,
+            "all_enrolled_seams_max_held_error": 0.10104496,
+            "cut_seam_maximum_measured_absolute_click_contrast": 0.00283051
+          },
+          {
+            "first_two_measured_amplitudes": [
+              0.02860525,
+              0.08828421
+            ],
+            "inferred_range_in_seam_units": 0.96821032,
+            "joint_99_range_interval": [
+              0.79383064,
+              1.12516127
+            ],
+            "predicted_signed_third": 0.12344698,
+            "prediction_interval": [
+              0.11226007,
+              0.13497863
+            ],
+            "held_signed_third": 0.12154499,
+            "source": 67,
+            "receiver": 64,
+            "held_chain_hops": 1,
+            "target_counts_sha256": "865478ea5aa65678acbaf2f60e6e35e9862fa2c913bea0c165f42a97baadb6a5",
+            "isolated_path_held_trace_rms": 0.00094851,
+            "isolated_path_max_held_error": 0.00284251,
+            "held_grid_sample_ranks": [
+              9,
+              9
+            ],
+            "all_enrolled_seams_held_trace_rms_using_same_path_modes": 0.0734635,
+            "all_enrolled_seams_max_held_error": 0.18186619
+          }
+        ]
+      }
+    ]
+  },
+  "scope": "The unchanged bookings and journal certify phase-sensitive readout at one hop for each source and its absence at the opposite endpoint in this fixed preparation. Distance reconstruction is demonstrated only for the additional path instrument; enrolled route length is its held truth, not a physical length in a v3 continuum."
+}

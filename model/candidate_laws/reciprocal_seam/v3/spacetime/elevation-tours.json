@@ -1,0 +1,63 @@
+{
+  "schema": "reciprocal-seam-v3.elevation-from-tours.v1",
+  "observer_offset": 1597151118,
+  "landmarks": [
+    1597151106,
+    1597151113,
+    1597151119
+  ],
+  "target_offset": 1597151106,
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "tag_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+  "shared_direct_duration_joint_99_lower_estimate_upper": [
+    1.836182134,
+    1.953764453,
+    2.062904472
+  ],
+  "shared_tour_duration_joint_99_lower_estimate_upper": [
+    3.850413005,
+    3.964229506,
+    4.073298401
+  ],
+  "launch_phase_box_width_in_pulses": 0.107326248,
+  "ratio_lower_using_separate_duration_intervals": 1.866500877,
+  "ratio_lower_retaining_shared_launch_phase": 1.918527643,
+  "maximum_equiangular_prompt_ratio_any_euclidean_dimension": 1.866025404,
+  "maximum_common_direction_cosine_in_clock_bands": -0.68738606,
+  "upper_bound_on_gram_eigenvalue_for_sum_direction": -0.37477212,
+  "gap_in_pulses_at_closest_joint_phase_rectangle_corner": 0.108307103,
+  "per_duration_additional_systematic_error_allowing_rectangle_to_touch_limit": 0.037790001,
+  "synthetic_prompt_optical_controls": [
+    {
+      "target_control_range": 75.0,
+      "direct_durations_in_control_units": [
+        150.0,
+        150.58552387,
+        150.58552387
+      ],
+      "target_fixed1_target_fixed2_fixed1_fixed2_tour_durations": [
+        280.65379906,
+        280.65379906,
+        280.58552387
+      ],
+      "recovered_absolute_sine_of_elevation": 0.0,
+      "recovered_elevation_degrees": 0.0
+    },
+    {
+      "target_control_range": 85.0,
+      "direct_durations_in_control_units": [
+        170.0,
+        150.58552387,
+        150.58552387
+      ],
+      "target_fixed1_target_fixed2_fixed1_fixed2_tour_durations": [
+        296.65258006,
+        296.65258006,
+        280.58552387
+      ],
+      "recovered_absolute_sine_of_elevation": 0.47058824,
+      "recovered_elevation_degrees": 28.07248694
+    }
+  ],
+  "scope": "Common direct and transverse clock readings give two timestamps. Their joint bands are conditional on independent calibrated hand preparations and the declared per-commit clock convention. No coordinate or port-direction data enter the observed Gram test. It excludes stationary, prompt, reciprocal Euclidean optical ranges for this instrument in any spatial dimension. A common nonnegative wait per leg also fails because it mixes the prompt ratio with 3/2. Route-specific waits, time binning, optical curvature or further clock errors require different models. The two simulated optical controls test the estimator on supplied geometry."
+}

@@ -16,7 +16,7 @@ CENSUS = ROOT / "code/born_context_phase_lift/BORN_CONTEXT_WEB_PAYLOAD.v1.json"
 
 # The verifier is the independent checkout anchor for this fixed run. The
 # native acquisition separately reconstructs every branch's pulse-word hash.
-ARCHIVED_RUN = "87be13ecb9c40295e593dd3ceb28bfd5499888182ee1a280084dec77a0d50afb"
+ARCHIVED_RUN = "c8c7622f74b84fcf6e001a5da7684cbc5338d9bc6b8a1381bbebc4a9d3e710fe"
 
 
 def check(condition, message):

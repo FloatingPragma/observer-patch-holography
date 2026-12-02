@@ -1,0 +1,139 @@
+{
+  "release": "20261201-coupled-v2",
+  "owners": 320,
+  "seed": 2026120113,
+  "pilot_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+  "acquisition_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "later_measurement_sha256": "3b68cb7303c258abffbc6a2c25740ab282b71c3eee26a0b4c2c52a7746e4409c",
+  "scope": "Primary cuts 0 and 1. Per arm p/i identifies i's one sealed preparation and s/a/b identifies the single reciprocal primary decision for a<b. Addresses align the two preparations for comparison. Each arm has its own event payloads and writer versions. The exclusive terminal instruments have separately prepared cohorts.",
+  "labels": "Each preparation writes the sharp home load and three endpoint enrollment bits. Each seam row certifies the two recorded enrollment decisions and, on mutual enrollment, both sharp input loads reconstructed and verified from reciprocal receipts. The outcome is quiet=0, strict=1 or abstained=3. The sharp load pair is unavailable as a material measurement on abstention. This explicit enriched comparison menu has greater support than the coarse one-bit decision alone.",
+  "ancestry": "Reads map each register to its last committed writer and exact pre-read value. Writes give the committed post-values. The wire format supplies the endpoint values and Book depths. Replay reconstructs and checks the writer identifiers. Only a strict write replaces two home loads. Enrolled services at a common endpoint have increasing Book depths. The Hasse covers of their generated order are exported separately. Ballot serialization and conflict depth provide no clock.",
+  "later_scope": "Each arm extends the log with one specified reading using a fresh double reference, fixed consent and a separate clock resource on seam 13\u201310. The later meter certifies home/13 alone as its primary material input. Its 16,384 simulated copies agree on this deterministic vacancy effect. The primary statistics cover the original bookings. The population clock phase dates the read relative to the start of this instrument.",
+  "graph_file": "primary_orders.json.gz",
+  "arms": {
+    "source_2_0": {
+      "row_sha256": "a3c78cfd705ef7bf79325ca76bdb7a100686be290cf4b0a648ea14961544c70c",
+      "decisions": {
+        "0": 391,
+        "1": 20,
+        "3": 69
+      },
+      "maximum_book_depth": 51,
+      "alternate_service_order_reproduced_identical_certificates": true,
+      "order_free_writer_reconstruction": {
+        "enrollment_from_own_seal": 960,
+        "material_from_own_seal": 782,
+        "material_from_unique_strict_receipt": 40,
+        "settled_home_writers": 320
+      },
+      "read_from": {
+        "events": 800,
+        "direct_edges": 1000,
+        "covers": 960,
+        "strict_ordered_pairs": 1040,
+        "roots": 320,
+        "maximum_height_in_edges": 2,
+        "target_height": 1,
+        "source_to_target_paths": {
+          "p/8": null,
+          "p/20": null,
+          "s/8/20": null
+        }
+      },
+      "endpoint_succession": {
+        "events": 800,
+        "direct_edges": 960,
+        "covers": 960,
+        "strict_ordered_pairs": 4564,
+        "roots": 320,
+        "maximum_height_in_edges": 13,
+        "target_height": 6,
+        "source_to_target_paths": {
+          "p/8": [
+            "p/8",
+            "s/8/11",
+            "s/10/11",
+            "s/10/13"
+          ],
+          "p/20": null,
+          "s/8/20": null
+        }
+      },
+      "later": {
+        "event": "later/13/vacancy",
+        "primary_parent": "s/10/13",
+        "read_register": "home/13",
+        "read_value": 1,
+        "known_double_reference_ready": 0.0,
+        "plus_count_on_matched_copies": 0,
+        "copies": 16384,
+        "exposure_in_pi_over_six": 12,
+        "locally_read_hand_phase": 2.3870616685183195,
+        "prep_8_or_20_is_material_ancestor": false
+      }
+    },
+    "source_0_2": {
+      "row_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+      "decisions": {
+        "0": 391,
+        "1": 20,
+        "3": 69
+      },
+      "maximum_book_depth": 51,
+      "alternate_service_order_reproduced_identical_certificates": true,
+      "order_free_writer_reconstruction": {
+        "enrollment_from_own_seal": 960,
+        "material_from_own_seal": 783,
+        "material_from_unique_strict_receipt": 39,
+        "settled_home_writers": 320
+      },
+      "read_from": {
+        "events": 800,
+        "direct_edges": 999,
+        "covers": 960,
+        "strict_ordered_pairs": 1038,
+        "roots": 320,
+        "maximum_height_in_edges": 2,
+        "target_height": 2,
+        "source_to_target_paths": {
+          "p/8": null,
+          "p/20": null,
+          "s/8/20": null
+        }
+      },
+      "endpoint_succession": {
+        "events": 800,
+        "direct_edges": 960,
+        "covers": 960,
+        "strict_ordered_pairs": 4564,
+        "roots": 320,
+        "maximum_height_in_edges": 13,
+        "target_height": 6,
+        "source_to_target_paths": {
+          "p/8": [
+            "p/8",
+            "s/8/11",
+            "s/10/11",
+            "s/10/13"
+          ],
+          "p/20": null,
+          "s/8/20": null
+        }
+      },
+      "later": {
+        "event": "later/13/vacancy",
+        "primary_parent": "p/13",
+        "read_register": "home/13",
+        "read_value": 0,
+        "known_double_reference_ready": 1.0,
+        "plus_count_on_matched_copies": 16384,
+        "copies": 16384,
+        "exposure_in_pi_over_six": 12,
+        "locally_read_hand_phase": 2.409418424957022,
+        "prep_8_or_20_is_material_ancestor": false
+      }
+    }
+  },
+  "uncompressed_graph_sha256": "f175d66a396ac4e3e3fc8ed3c093dd7cdae30de16c042833ed13754fbf98707d"
+}

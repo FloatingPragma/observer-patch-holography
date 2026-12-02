@@ -14,7 +14,6 @@ class Task:
     status: str = ""
     observed: str = ""
     observed_source: str = ""
-    effort: int = 2
     outcome: str = ""
     completed: bool = False
 
@@ -407,7 +406,7 @@ SMART_JOINS = (
          observed="Surface arrivals predict held work. Both ranging clocks respond to gateway diversion, and the relay cut erases the distant key. On the 10M optical route, two-hop shared signs respond to the source while the distant terminal detectors stay fixed.",
          observed_source=f"{CUT_EVIDENCE}/boson_search/photon_routes.md"),
     Task("gravity-records", "Attach stress to measured geometry",
-         "/sources/gravity_chain", ("priority-26-nonrotor-native-reservoir", "priority-20-native-reciprocal-current-loop"), status="open", effort=3,
+         "/sources/gravity_chain", ("priority-26-nonrotor-native-reservoir", "priority-20-native-reciprocal-current-loop"), status="open",
          observed="The fixed-volume entropy and area implication applies to the conditioned cell. Kept and refused payments give opposite work slopes, and the second calibrated clock reverses the volume contrast."),
     Task("decay-records", "Join current and daughter records",
          "/sources/plan_OW-09", ("priority-24-independent-physical-product-time",), status="partial",
@@ -932,19 +931,36 @@ SHOWY_RECORDED = (
          "/sources/scalar_booked_field_control", ("archive-scalar-timed-field-return",), completed=True,
          outcome="Use locally supported face pulses at the held bookings and identify the latest common start. Compare the full electric and face reads and the net and separate store entries on both commands.",
          observed="A supplied controller starting at appointment 12 of sweep 1000 matches all eight held returns and net work 19/60. A start at 13 cannot reach those targets. Copying one separate refund bit restores the half-rate of wrong commands."),
+    Task("archive-x-whole-spatial-turn", "Compare the entire dressed X under a full spatial turn",
+         "/sources/x_whole_spatial_turn", ("archive-x-pooled-work",), completed=True,
+         outcome="Measure charge and the signed field on the tagged arrival. Carry every material and field register through the full turn and perpendicular half-turn commutator. Compare both with an independently calibrated spinor.",
+         observed="The dressed X gives positive signs on both closed words. The spinor control gives negative signs on both. A supplied scalar phase gives a negative full turn and a positive commutator."),
+    Task("archive-collective-transverse-receiver", "Compare two collective transverse arrivals on one clock",
+         "/sources/collective_transverse_receiver", ("archive-cold-optical-carrier-phase",), completed=True,
+         outcome="Keep one coherent excitation across three preparations of a single gateway. Calibrate the collective receiver and one common clock. Compare both transverse directions, the longitudinal reference and opposite circular launches on cold arrivals.",
+         observed="Both transverse responses share the same positive gap on the supplied collective instrument. Copying the occupied route removes the circular distinction at unchanged cold-collection probability."),
+    Task("archive-cold-current-attachment", "Test the cold optical transition against the extracted current",
+         "/sources/cold_current_attachment", ("archive-cold-optical-carrier-phase",), completed=True,
+         outcome="Calibrate two fixed turns on the same receiver. Compare the colour and neutral response of the cold transition, and check whether the fixed common colour action preserves the collective cold reference.",
+         observed="The fixed clear-triplet transition has a colour response and is unchanged by either tested neutral current. The three-copy cold reference changes under the tested common colour action. A measured collective singlet attachment remains open."),
+    Task("archive-native-record-reach", "Compare full native local histories outside the changed material",
+         "/sources/native_record_reach", ("archive-cold-optical-carrier-phase",), completed=True,
+         outcome="Change the polarization of one owner at a time at three held openings. Preserve every sector and comparison draw. Compare all captured internal signs, shared words, terminal clicks and clocks.",
+         observed="Across 36 interventions, 795 sign changes are heard at passive contacts outside the material component. Beyond its neighbors, equality of the full local records excludes a retarded response for any decoder of those records."),
 )
 
 
 SHOWY_STAGES = (
     (
         Task("photon-absorption", "Measure a native optical absorption",
-             "/sources/photon_native_routes", ("archive-cold-optical-carrier-phase",), status="partial",
-             observed="Two routes deliver the same cold polarization at the matched receiver. Its longitudinal component is resolved. Ordinary availability and an independent transverse response on the arriving mode remain open.",
-             observed_source="/sources/cold_optical_carrier_phase"),
+             "/sources/photon_native_routes", ("archive-native-record-reach", "archive-cold-current-attachment"),
+             status="partial",
+             observed="The ordinary local records bound the retarded effect of a polarization change. Both the fixed triplet and the proposed common colour attachment of the three-copy preparation fail the neutral-source comparison.",
+             observed_source="/sources/cold_current_attachment"),
         Task("electron-release", "Follow a freely released charged donor",
-             "/sources/electron_direct_arrival", ("archive-x-pooled-work",), status="open",
-             observed="An independent store pays the pooled orbital work at the held switch. Both same-ruler controls give zero exchange. Native free work and physical displacement remain open.",
-             observed_source="/sources/x_pooled_work"),
+             "/sources/electron_direct_arrival", ("archive-x-whole-spatial-turn",), status="open",
+             observed="The dressed X carries one model charge unit on the retained arrival. Its full turn and perpendicular commutator give the vector signs. A source with a verified whole-carrier spinor action remains open.",
+             observed_source="/sources/x_whole_spatial_turn"),
         Task("neutral-tags", "Tag neutral products by interaction",
              "/sources/plan_OW-09", ("archive-collective-partner-tag",), status="partial",
              observed="Two marked ports conserve a joint three-sector tag under their common turn. The frequency depends on the spectator, and the label changes under the next single-port service. A current that selects a transportable species remains open.",
@@ -960,9 +976,10 @@ SHOWY_STAGES = (
     ),
     (
         Task("photon-dispersion", "Test the absorbed mode at held momenta",
-             "/sources/photon_native_routes", ("photon-absorption", "archive-cold-optical-carrier-phase"), status="open",
-             observed="On the held paths the vacuum-relative carrier phase is consistent with zero, while the extra clock turn produces a resolved phase. Physical momentum and a common-gap transverse pair remain open.",
-             observed_source="/sources/cold_optical_carrier_phase"),
+             "/sources/photon_native_routes", ("photon-absorption", "archive-collective-transverse-receiver"),
+             status="open",
+             observed="The supplied three-copy receiver verifies a same-gap transverse pair in its decoded chart. The link to the electric current, independent physical momentum and free frequency law remain open.",
+             observed_source="/sources/collective_transverse_receiver"),
         Task("native-four-momentum", "Calibrate native momentum and energy",
              "/sources/archive_mass_calibration", ("electron-release",), status="open",
              observed="The phase-pooled orbital exchange is independently paid by the store. Changing the comparison ruler changes the recorded work. Independent physical momentum and free kinetic work remain open.",

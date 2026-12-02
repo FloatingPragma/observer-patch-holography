@@ -4,7 +4,32 @@
 
 Each experiment tests the next measurable premise of an existing finite theorem. Credit the implication when the joint observer records establish that premise on the stated construction, carrying the calibration and count uncertainties through the result. [Research instructions](../AGENTS.md)
 
-The research plan has two dependency graphs. [Smart](http://127.0.0.1:8765/planning/smart) ranks ready experiments by outstanding OpenWave rows per estimated setup effort. Its row grades come from the [law’s assessment register](../assessments.json). [Showy](http://127.0.0.1:8765/planning/showy) starts with two 10M comparisons in parallel. One asks whether the optical source loses energy that a matched receiver absorbs. The other asks whether a freely released charged excitation carries a donor-specific tag and a signed current. Each successful source measurement unlocks its own momentum comparison. All three charged-lepton masses remain held out. Smart also lists the distinct release and source-selection decisions for the OW-08, OW-04 and OW-09 preparations. Select a graph node to reach its checklist item or issue group. [Cross-row theorem review](THEOREM_REVIEW.md)
+[Structural](http://127.0.0.1:8765/planning/structural) is the active route.
+**Smart and Showy are on HOLD.** Each structural stopping point identifies the
+observer records, the finite implication and the result that passes or stops
+the tested mechanism. Exact proofs, discriminating small tests and evidence
+audits remain active. A reviewed premise chain and explicit release scope are
+required before deferred experiments, larger slice searches or result
+submissions resume. Browser checkmarks cannot release the hold.
+[Gate definitions](structural.py) · [Research order](../AGENTS.md#maintain-the-observer-atlas-research-order)
+
+The [work programme](structural_program.py) gives ten bounded constructions and
+tests. It begins with four delivery/current contracts, independent repair and
+transport checks, and a charge decoder on the prepared interface. The
+five-level code and fermionic hopping packages address the missing matter
+structure. Source formation, guide inertia, family spectra and physical scale
+have separate tests. Each package names its smallest apparatus, controls,
+pass/stop conditions and required artifact. These are plans; no candidate is
+adopted and no unresolved premise is credited by writing them.
+
+[Smart](http://127.0.0.1:8765/planning/smart) retains the row decisions and
+[Showy](http://127.0.0.1:8765/planning/showy) retains the particle-spectrum
+route as deferred plans. Their recorded comparisons and evidence links remain
+available. The row grade comes from the [law’s assessment register](../assessments.json).
+A crossed-out comparison records a completed test; it does not discharge an
+unmeasured structural premise. All three charged-lepton masses remain held out.
+The experiment descriptions below retain their source scope.
+[Cross-row theorem review](THEOREM_REVIEW.md)
 
 The first Smart batch compared matched-spectrum fusion, open-path recoil, the interior receiver attachment, continuity on the actual emitted product, and volume-dependent work. The five receipt banks and the exact scope of each result are available with the replay command. [Smart route first batch](smart_batch/README.md)
 
@@ -122,13 +147,27 @@ Completed Smart comparisons are crossed out in the checklist, with open successo
 - **OW-20.** On the supplied split comparison, the joined four records give one signed unit per enrolled source, reversed with the source. Withholding either tag gives zero. Endpoint energy laws retain the mean half-rung pickup. [Observer records and finite implication](../row_20/shared_current_pointer/README.md)
 - **OW-24.** Both stations exclude zero work on all 9,464 resolved two-sweep clock comparisons. The closest centre case gives joined charge and clear readings with positive work. Stretching the clear timing changes the independent clock records. [Observer records and finite implication](../row_24/collective_block_clocks/README.md)
 
-Each route has a numbered experiment checklist with the records to compare, any prerequisite experiment, and evidence links. Checks save in the browser. [Smart checklist](http://127.0.0.1:8765/planning/smart#checklist) · [Showy checklist](http://127.0.0.1:8765/planning/showy#checklist)
+Structural has stopping points with explicit pass and stop conditions. The
+deferred routes retain their numbered experiment checklists and evidence
+links. Pending checks are disabled during the hold; recorded comparisons keep
+their completed marks. Saved browser checks cannot establish a premise or
+release a route. [Structural stopping points](http://127.0.0.1:8765/planning/structural)
+· [Smart checklist](http://127.0.0.1:8765/planning/smart#checklist)
+· [Showy checklist](http://127.0.0.1:8765/planning/showy#checklist)
 
-Generate the GitHub Pages snapshot from the RER root. The destination is the `experiment-atlas` submodule beside RER. When those pages already exist, the export updates the route diagrams, checklists, row register and baseline evidence while preserving the authored simulation sections and menus.
+Generate the three GitHub Pages routes from the RER root. The destination is
+the `experiment-atlas` submodule beside RER. The export updates route content,
+hold behavior and planning navigation while preserving authored research
+sections and ancillary pages. The Structural route is `structural.html`;
+Smart keeps `index.html` and Showy keeps `showy.html` for existing links.
 
 ```sh
 .venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.observer_atlas.export_site ../experiment-atlas
 ```
+
+Use `--hold-only` before the destination to add Structural and apply the hold
+to an existing published snapshot without importing other local research
+changes. That mode preserves the snapshot's evidence and row grades.
 
 The first two Showy experiments use the same 18 archived formed donors. The interaction decoder finds zero compensated charge-and-daughter events across three recording cadences. Independent displacement and phase readers resolve cyclic recoil controls while the native displacement stays inside a 0.0452-edge bound. A shared physical linear-momentum and energy reading is a separate premise. [Mass-blind tags](http://127.0.0.1:8765/sources/lepton_tags_free) · [Common recoil meter](http://127.0.0.1:8765/sources/common_recoil)
 
@@ -181,6 +220,8 @@ The released-line receiver comparison is crossed out on Smart. The cold receiver
 The [Standard Model particle map](http://127.0.0.1:8765/#particles/map) groups 19 targets by their measured candidate and remaining identification premise. Open any group to compare the observed result with the source-specific control. Each particle and the three Standard Model interaction pages link the supporting comparisons. [Physical references](https://pdg.lbl.gov/2026/listings/particle_properties.html)
 
 The pair bench joins the native particle–hole source to independent observer-time calibration and a matched exterior clock. Opposite finite Coulomb-source defects disappear and neutral positive generator energy reaches the receiver on the same original-start events. At the booked source seam the fixed receiver traces that energy to the incoming orbital excitation. A separate ordering control shows that the first sharp comparison erases stock order on either sign. The parked field meter also records work on bypass. The local row assessment is Partial. Full-credit filing is on hold until a same-release comparison establishes that the disappearing defects supplied energy to the neutral excitation. Equal spectra on the nearby unmatched clock did not identify its transfer map. The frozen packet and component reviews retain their bound calculation scope. [Pair bench](http://127.0.0.1:8765/#measurements/antimatter) · [Fixed receiver](../row_08/fixed_receiver/README.md) · [Energy-origin controls](../row_08/README.md#can-an-outgoing-energy-reading-identify-what-paid-for-it) · [Frozen OW-08 packet](../review_packets/row_08_submission/README.md)
+
+The Smart closure for OW-09 uses an independently recorded formation sequence. Both sectors and every one of the 1,000 centre postings enter the retained outlet. Two stations join emission, zero excess current and positive inertia below 0.3 of the fixed reference in the lighter sector. The next row decision is the OW-02 complete-work comparison. [OW-09 closure](../row_09/formation_enrollment/README.md)
 
 The emitted-product bench displays the actual source/current join and the finite inertia comparison. The cooled donor is retained in the two-hole source and host fields; an opposite-sector standard resolves the native current unit. Independent spatial SWAP fringes and two-lag flight records give a finest weak/reference inertia ratio below 1/19 in both stations and all four signed windings. Eight native turns per shift make that same source heavier than 3.56 references. The same rod and observed strong hand fix the comparison. [Emitted-product bench](http://127.0.0.1:8765/#measurements/decay_products) · [Actual current](../row_09/current_attachment/README.md) · [Finite inertia](../row_09/weak_inertia/README.md) · [Full OW-09 packet](../review_packets/row_09_submission/README.md)
 

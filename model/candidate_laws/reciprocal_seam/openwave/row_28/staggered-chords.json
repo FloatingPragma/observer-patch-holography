@@ -1,0 +1,347 @@
+{
+  "central_offset": 1597151118,
+  "selected_reflector_offsets": [
+    1597151106,
+    1597151113
+  ],
+  "native_ingress_mouth_ids": [
+    10,
+    1
+  ],
+  "compact_ball_sha256": "1ecaf12cc8012f9e9f13e5886434fecc73d961d9300a43bd026196a992e44f01",
+  "guide_receipt_sha256": "990b127830ed809547439c8ac0a608265ec8c211621ec6cc1dbb5b005e273b22",
+  "registered_mouth_file_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+  "source_signed_word_at_centre": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "central_native_material_booking": {
+    "key_offset": 1597151118,
+    "opportunity_status": 2,
+    "booked": false,
+    "received_terminal_copies_by_slot": [
+      255,
+      255,
+      255
+    ]
+  },
+  "nearest_shell_two_step_paths": [
+    {
+      "reflectors": [
+        1597151106,
+        1597151113
+      ],
+      "possible_intermediates": [
+        1597151118
+      ]
+    },
+    {
+      "reflectors": [
+        1597151106,
+        1597151119
+      ],
+      "possible_intermediates": [
+        1597151118
+      ]
+    },
+    {
+      "reflectors": [
+        1597151113,
+        1597151119
+      ],
+      "possible_intermediates": [
+        1597151118
+      ]
+    }
+  ],
+  "annuli": [
+    {
+      "central_depth": 1,
+      "echo_reflectors": 3,
+      "all_native_stations_at_depth": 3,
+      "inner_relays": {
+        "stations": 4,
+        "edges": 3,
+        "components": 1,
+        "cycle_rank": 0
+      },
+      "outer_relays": {
+        "stations": 8,
+        "edges": 5,
+        "components": 3,
+        "cycle_rank": 0
+      },
+      "inner_and_outer_relays": {
+        "stations": 9,
+        "edges": 8,
+        "components": 1,
+        "cycle_rank": 0
+      },
+      "two_layer_control": {
+        "stations": 15,
+        "edges": 16,
+        "components": 1,
+        "cycle_rank": 2
+      }
+    },
+    {
+      "central_depth": 2,
+      "echo_reflectors": 5,
+      "all_native_stations_at_depth": 5,
+      "inner_relays": {
+        "stations": 8,
+        "edges": 5,
+        "components": 3,
+        "cycle_rank": 0
+      },
+      "outer_relays": {
+        "stations": 11,
+        "edges": 8,
+        "components": 3,
+        "cycle_rank": 0
+      },
+      "inner_and_outer_relays": {
+        "stations": 14,
+        "edges": 13,
+        "components": 1,
+        "cycle_rank": 0
+      },
+      "two_layer_control": {
+        "stations": 20,
+        "edges": 22,
+        "components": 1,
+        "cycle_rank": 3
+      }
+    },
+    {
+      "central_depth": 3,
+      "echo_reflectors": 6,
+      "all_native_stations_at_depth": 6,
+      "inner_relays": {
+        "stations": 11,
+        "edges": 8,
+        "components": 3,
+        "cycle_rank": 0
+      },
+      "outer_relays": {
+        "stations": 11,
+        "edges": 6,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "inner_and_outer_relays": {
+        "stations": 16,
+        "edges": 14,
+        "components": 2,
+        "cycle_rank": 0
+      },
+      "two_layer_control": {
+        "stations": 28,
+        "edges": 28,
+        "components": 1,
+        "cycle_rank": 1
+      }
+    },
+    {
+      "central_depth": 4,
+      "echo_reflectors": 5,
+      "all_native_stations_at_depth": 5,
+      "inner_relays": {
+        "stations": 11,
+        "edges": 6,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "outer_relays": {
+        "stations": 14,
+        "edges": 9,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "inner_and_outer_relays": {
+        "stations": 20,
+        "edges": 15,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "two_layer_control": {
+        "stations": 40,
+        "edges": 38,
+        "components": 2,
+        "cycle_rank": 0
+      }
+    },
+    {
+      "central_depth": 5,
+      "echo_reflectors": 9,
+      "all_native_stations_at_depth": 9,
+      "inner_relays": {
+        "stations": 14,
+        "edges": 9,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "outer_relays": {
+        "stations": 24,
+        "edges": 15,
+        "components": 9,
+        "cycle_rank": 0
+      },
+      "inner_and_outer_relays": {
+        "stations": 29,
+        "edges": 24,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "two_layer_control": {
+        "stations": 54,
+        "edges": 53,
+        "components": 2,
+        "cycle_rank": 1
+      }
+    },
+    {
+      "central_depth": 6,
+      "echo_reflectors": 15,
+      "all_native_stations_at_depth": 15,
+      "inner_relays": {
+        "stations": 24,
+        "edges": 15,
+        "components": 9,
+        "cycle_rank": 0
+      },
+      "outer_relays": {
+        "stations": 34,
+        "edges": 23,
+        "components": 11,
+        "cycle_rank": 0
+      },
+      "inner_and_outer_relays": {
+        "stations": 43,
+        "edges": 38,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "two_layer_control": {
+        "stations": 71,
+        "edges": 76,
+        "components": 1,
+        "cycle_rank": 6
+      }
+    },
+    {
+      "central_depth": 7,
+      "echo_reflectors": 19,
+      "all_native_stations_at_depth": 19,
+      "inner_relays": {
+        "stations": 34,
+        "edges": 23,
+        "components": 11,
+        "cycle_rank": 0
+      },
+      "outer_relays": {
+        "stations": 42,
+        "edges": 29,
+        "components": 13,
+        "cycle_rank": 0
+      },
+      "inner_and_outer_relays": {
+        "stations": 57,
+        "edges": 52,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "two_layer_control": {
+        "stations": 90,
+        "edges": 99,
+        "components": 1,
+        "cycle_rank": 10
+      }
+    },
+    {
+      "central_depth": 8,
+      "echo_reflectors": 22,
+      "all_native_stations_at_depth": 23,
+      "inner_relays": {
+        "stations": 42,
+        "edges": 29,
+        "components": 13,
+        "cycle_rank": 0
+      },
+      "outer_relays": {
+        "stations": 47,
+        "edges": 32,
+        "components": 15,
+        "cycle_rank": 0
+      },
+      "inner_and_outer_relays": {
+        "stations": 66,
+        "edges": 61,
+        "components": 5,
+        "cycle_rank": 0
+      },
+      "two_layer_control": {
+        "stations": 105,
+        "edges": 116,
+        "components": 1,
+        "cycle_rank": 12
+      }
+    }
+  ],
+  "full_ball_graph": {
+    "stations": 344,
+    "edges": 424,
+    "components": 1,
+    "cycle_rank": 81
+  },
+  "inference_on_relays": "Each one-layer annulus includes every native station at depths k-1 through k+1. Zero cycle rank excludes any non-retracing staggered circumference in the tested annulus. A cycle of pair labels obtained by contracting the same central relay is not a closed non-retracing trail of native links.",
+  "flat_optical_chord_test": {
+    "native_slow_cosine": -0.447213595499958,
+    "native_hardware_angle_degrees": 116.56505117707799,
+    "radial_upper_bounds": [
+      2.007719370987548,
+      1.9215728774148717
+    ],
+    "short_detour_lower_bound": 3.774208235851443,
+    "straight_chord_upper_if_hardware_angle_is_sky_angle": 3.342762449702684,
+    "straight_chord_upper_if_regular_planar_120_degrees": 3.403139504135148,
+    "minimum_possible_flat_sky_angle_degrees_if_all_three_ranges_are_direct": 147.6897660924904,
+    "conditional_simultaneous_coverage_of_ranges": 0.99
+  },
+  "static_optical_chord_test": {
+    "preselected_crest_ratio_bounds": [
+      0.99910304,
+      1.00084828
+    ],
+    "maximum_common_optical_radius_over_horizon_radius": 0.042370649481692856,
+    "chord_upper_on_hardware_angle_hypothesis": 3.2701533071379147,
+    "minimum_sky_angle_degrees_if_ranges_are_direct": 158.08499023286078,
+    "joint_sampling_coverage_lower_bound_by_union": 0.98,
+    "premises": "Both guides read prompt direct optical geodesic lengths on one centered static de Sitter shell. The identifiable crests carry proper source to central periods. The conditional hardware prediction also identifies the two mouth vectors with the sky directions."
+  },
+  "finite_symmetry_control": {
+    "full_point_bearings_and_radii_kept": 12,
+    "all_straight_bulk_chords_kept": 66,
+    "face_centred_caps": 20,
+    "cap_inner_and_outer_angles_radians": [
+      0.1,
+      0.2
+    ],
+    "nearest_cap_centres_radians": 0.7297276562269663,
+    "nearest_sampled_port_to_cap_centre_radians": 0.652358139784368,
+    "interpolated_area_increase_fraction_lower_bound": 0.14987504165922538,
+    "scope": "Finite samples and exact icosahedral symmetry admit distinct smooth surface interpolations in a fixed Euclidean ambient metric. The bulged surface is not a geodesic sphere of fixed radius."
+  },
+  "proper_area": null,
+  "verdict": "The measured detour cannot be that direct chord under the tested angle and metric identifications. The hardware response and ingress identify ports; the central native record supplies no independently calibrated sky-angle measurement. Wider annuli can have genuine circuits. Converting one of their path lengths into the circumference or area of a single effective shell requires a further observational attachment."
+}

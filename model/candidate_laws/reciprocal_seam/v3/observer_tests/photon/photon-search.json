@@ -1,0 +1,419 @@
+{
+  "release": "20261201-versioned-v3",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "method": "Full native held-stock menu, formed-stock realized Pauli axes, fixed native draws; grouped trials with observed endpoints and full independent one-source enumeration on Level 2.",
+  "remote_definition": "Enrolled graph distance at least two, with the originating sharp report reachable.",
+  "levels": [
+    {
+      "level": 1,
+      "owners": 80,
+      "seed": 2026120113,
+      "material_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952",
+      "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+      "journal_sha256": "ac5f9b3e42a3cc638a52abb08b284c8a2548169104d6293176cbc65d55298eb3",
+      "reachable_journal_entries": 6400,
+      "acquired_sources": 14,
+      "held_sources": 13,
+      "formed_sources": 1,
+      "distinct_formed_axis_pairs_present": 1,
+      "booked_comparisons": 48828,
+      "group_nonidle_runs": 3744,
+      "additional_one_source_nonidle_runs": 0,
+      "receiver_rows_per_one_source_run": 80,
+      "source_settings_with_changed_clock_reading": 29820,
+      "source_settings_with_changed_booked_copy": 1480,
+      "held_sources_with_changed_booked_copy": 6,
+      "formed_sources_with_changed_booked_copy": 0,
+      "formed_sources_with_changed_passive_read": 1,
+      "formed_settings_with_changed_passive_read": 72,
+      "reachable_remote_source_receiver_setting_comparisons": 3714672,
+      "remote_comparisons_after_changed_booked_copy": 112480,
+      "enrolled_remote_material_changes": 0,
+      "phase_settings_tested": 28,
+      "local_reunion_bits_changed_on_sign_reversal": 9,
+      "independent_phase_receiver_changes": 0,
+      "pulse_or_phase_journal_changes": 0,
+      "named_pulse_control": null,
+      "journal_arrivals": {
+        "entries_with_one_two_three_equally_early_suppliers": [
+          5283,
+          985,
+          52
+        ],
+        "named_multiple_route_arrival": {
+          "receiver": 0,
+          "origin": 24,
+          "version": 5,
+          "suppliers": [
+            3,
+            4
+          ],
+          "supplying_slots": [
+            1,
+            2
+          ],
+          "selected_slot": 1,
+          "recorded_load": 1
+        }
+      },
+      "sharp_load_changes": {
+        "alternatives": 160,
+        "remote_primary_load_changes": 11,
+        "remote_terminal_status_changes": 19,
+        "remote_booked_copy_changes": 9,
+        "remote_copy_comparisons_with_same_present_stock_class": 2138,
+        "remote_same_class_copy_bit_changes": 0,
+        "changes_to_remote_formed_partner_bits_with_same_present_axis": 0,
+        "unreachable_receivers_with_changed_booked_copy": 0,
+        "furthest_enrolled_distance_with_changed_copy": 3,
+        "furthest_witness": {
+          "source": 28,
+          "original_load": 0,
+          "altered_load": 2,
+          "receiver": 27,
+          "enrolled_distance": 3,
+          "incoming_slots_before": [
+            16,
+            255,
+            255
+          ],
+          "incoming_slots_after": [
+            255,
+            255,
+            255
+          ],
+          "changed_slot_suppliers": [
+            25
+          ],
+          "settled_payload_at_suppliers_before": [
+            2
+          ],
+          "settled_payload_at_suppliers_after": [
+            0
+          ],
+          "supplier_terminal_status_before": [
+            1
+          ],
+          "supplier_terminal_status_after": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "owners": 320,
+      "seed": 2026120113,
+      "material_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c",
+      "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+      "journal_sha256": "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b",
+      "reachable_journal_entries": 100498,
+      "acquired_sources": 55,
+      "held_sources": 49,
+      "formed_sources": 6,
+      "distinct_formed_axis_pairs_present": 4,
+      "booked_comparisons": 184392,
+      "group_nonidle_runs": 3744,
+      "additional_one_source_nonidle_runs": 184392,
+      "receiver_rows_per_one_source_run": 320,
+      "source_settings_with_changed_clock_reading": 99816,
+      "source_settings_with_changed_booked_copy": 2611,
+      "held_sources_with_changed_booked_copy": 20,
+      "formed_sources_with_changed_booked_copy": 0,
+      "formed_sources_with_changed_passive_read": 4,
+      "formed_settings_with_changed_passive_read": 269,
+      "reachable_remote_source_receiver_setting_comparisons": 57767112,
+      "remote_comparisons_after_changed_booked_copy": 818119,
+      "enrolled_remote_material_changes": 0,
+      "phase_settings_tested": 110,
+      "local_reunion_bits_changed_on_sign_reversal": 24,
+      "independent_phase_receiver_changes": 0,
+      "pulse_or_phase_journal_changes": 0,
+      "named_pulse_control": {
+        "source": 69,
+        "booked_receiver": 71,
+        "source_trial": 1,
+        "held_code_analyzer": 0,
+        "changed_material_owners": [
+          69,
+          71
+        ],
+        "booked_receiver_raw_corrected_bits": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "most_distant_reachable_receiver": 217,
+        "distant_receiver_report_version": 23,
+        "distant_receiver_original_load": 1,
+        "distant_receiver_material_changed": false
+      },
+      "journal_arrivals": {
+        "entries_with_one_two_three_equally_early_suppliers": [
+          79306,
+          20445,
+          427
+        ],
+        "named_multiple_route_arrival": {
+          "receiver": 0,
+          "origin": 2,
+          "version": 12,
+          "suppliers": [
+            64,
+            3,
+            16
+          ],
+          "supplying_slots": [
+            0,
+            1,
+            2
+          ],
+          "selected_slot": 0,
+          "recorded_load": 1
+        }
+      },
+      "sharp_load_changes": {
+        "alternatives": 640,
+        "remote_primary_load_changes": 41,
+        "remote_terminal_status_changes": 66,
+        "remote_booked_copy_changes": 25,
+        "remote_copy_comparisons_with_same_present_stock_class": 34463,
+        "remote_same_class_copy_bit_changes": 0,
+        "changes_to_remote_formed_partner_bits_with_same_present_axis": 0,
+        "unreachable_receivers_with_changed_booked_copy": 0,
+        "furthest_enrolled_distance_with_changed_copy": 3,
+        "furthest_witness": {
+          "source": 22,
+          "original_load": 1,
+          "altered_load": 2,
+          "receiver": 19,
+          "enrolled_distance": 3,
+          "incoming_slots_before": [
+            18,
+            255,
+            255
+          ],
+          "incoming_slots_after": [
+            255,
+            255,
+            255
+          ],
+          "changed_slot_suppliers": [
+            17
+          ],
+          "settled_payload_at_suppliers_before": [
+            2
+          ],
+          "settled_payload_at_suppliers_after": [
+            0
+          ],
+          "supplier_terminal_status_before": [
+            1
+          ],
+          "supplier_terminal_status_after": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "level": 3,
+      "owners": 1280,
+      "seed": 2026120113,
+      "material_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74",
+      "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+      "journal_sha256": "7478a49be8954a1f52c1fc534f672ceddcb06602708ee8f7965e5aafc7e5d9f7",
+      "reachable_journal_entries": 1633286,
+      "acquired_sources": 223,
+      "held_sources": 207,
+      "formed_sources": 16,
+      "distinct_formed_axis_pairs_present": 8,
+      "booked_comparisons": 777504,
+      "group_nonidle_runs": 3744,
+      "additional_one_source_nonidle_runs": 0,
+      "receiver_rows_per_one_source_run": 1280,
+      "source_settings_with_changed_clock_reading": 385224,
+      "source_settings_with_changed_booked_copy": 24053,
+      "held_sources_with_changed_booked_copy": 90,
+      "formed_sources_with_changed_booked_copy": 0,
+      "formed_sources_with_changed_passive_read": 11,
+      "formed_settings_with_changed_passive_read": 486,
+      "reachable_remote_source_receiver_setting_comparisons": 990780180,
+      "remote_comparisons_after_changed_booked_copy": 30654289,
+      "enrolled_remote_material_changes": 0,
+      "phase_settings_tested": 446,
+      "local_reunion_bits_changed_on_sign_reversal": 101,
+      "independent_phase_receiver_changes": 0,
+      "pulse_or_phase_journal_changes": 0,
+      "named_pulse_control": null,
+      "journal_arrivals": {
+        "entries_with_one_two_three_equally_early_suppliers": [
+          1202049,
+          421673,
+          8284
+        ],
+        "named_multiple_route_arrival": {
+          "receiver": 0,
+          "origin": 6,
+          "version": 10,
+          "suppliers": [
+            256,
+            3,
+            64
+          ],
+          "supplying_slots": [
+            0,
+            1,
+            2
+          ],
+          "selected_slot": 0,
+          "recorded_load": 1
+        }
+      },
+      "sharp_load_changes": {
+        "alternatives": 2560,
+        "remote_primary_load_changes": 125,
+        "remote_terminal_status_changes": 238,
+        "remote_booked_copy_changes": 82,
+        "remote_copy_comparisons_with_same_present_stock_class": 568325,
+        "remote_same_class_copy_bit_changes": 0,
+        "changes_to_remote_formed_partner_bits_with_same_present_axis": 0,
+        "unreachable_receivers_with_changed_booked_copy": 0,
+        "furthest_enrolled_distance_with_changed_copy": 3,
+        "furthest_witness": {
+          "source": 22,
+          "original_load": 1,
+          "altered_load": 2,
+          "receiver": 19,
+          "enrolled_distance": 3,
+          "incoming_slots_before": [
+            18,
+            255,
+            255
+          ],
+          "incoming_slots_after": [
+            255,
+            255,
+            255
+          ],
+          "changed_slot_suppliers": [
+            17
+          ],
+          "settled_payload_at_suppliers_before": [
+            2
+          ],
+          "settled_payload_at_suppliers_after": [
+            0
+          ],
+          "supplier_terminal_status_before": [
+            1
+          ],
+          "supplier_terminal_status_after": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "level": 4,
+      "owners": 5120,
+      "seed": 2026120113,
+      "material_sha256": "0880edda9ca60fc220f60056b1cdf614082302c74c6e440333b5ce4daf46470f",
+      "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+      "journal_sha256": "e719ddc1dc87f6dbf1b4ba59a331a0486251e4957b9729edf4b8f16ca7b756c4",
+      "reachable_journal_entries": 26142776,
+      "acquired_sources": 905,
+      "held_sources": 855,
+      "formed_sources": 50,
+      "distinct_formed_axis_pairs_present": 9,
+      "booked_comparisons": 3208920,
+      "group_nonidle_runs": 3744,
+      "additional_one_source_nonidle_runs": 0,
+      "receiver_rows_per_one_source_run": 5120,
+      "source_settings_with_changed_clock_reading": 1402704,
+      "source_settings_with_changed_booked_copy": 92946,
+      "held_sources_with_changed_booked_copy": 376,
+      "formed_sources_with_changed_booked_copy": 0,
+      "formed_sources_with_changed_passive_read": 42,
+      "formed_settings_with_changed_passive_read": 1703,
+      "reachable_remote_source_receiver_setting_comparisons": 16395245412,
+      "remote_comparisons_after_changed_booked_copy": 474890890,
+      "enrolled_remote_material_changes": 0,
+      "phase_settings_tested": 1810,
+      "local_reunion_bits_changed_on_sign_reversal": 473,
+      "independent_phase_receiver_changes": 0,
+      "pulse_or_phase_journal_changes": 0,
+      "named_pulse_control": null,
+      "journal_arrivals": {
+        "entries_with_one_two_three_equally_early_suppliers": [
+          18239377,
+          7742119,
+          156160
+        ],
+        "named_multiple_route_arrival": {
+          "receiver": 0,
+          "origin": 4,
+          "version": 8,
+          "suppliers": [
+            1024,
+            3
+          ],
+          "supplying_slots": [
+            0,
+            1
+          ],
+          "selected_slot": 0,
+          "recorded_load": 1
+        }
+      },
+      "sharp_load_changes": {
+        "alternatives": 10240,
+        "remote_primary_load_changes": 442,
+        "remote_terminal_status_changes": 920,
+        "remote_booked_copy_changes": 353,
+        "remote_copy_comparisons_with_same_present_stock_class": 9247749,
+        "remote_same_class_copy_bit_changes": 0,
+        "changes_to_remote_formed_partner_bits_with_same_present_axis": 0,
+        "unreachable_receivers_with_changed_booked_copy": 0,
+        "furthest_enrolled_distance_with_changed_copy": 4,
+        "furthest_witness": {
+          "source": 3108,
+          "original_load": 1,
+          "altered_load": 0,
+          "receiver": 3335,
+          "enrolled_distance": 4,
+          "incoming_slots_before": [
+            255,
+            255,
+            255
+          ],
+          "incoming_slots_after": [
+            255,
+            9,
+            255
+          ],
+          "changed_slot_suppliers": [
+            3334
+          ],
+          "settled_payload_at_suppliers_before": [
+            1
+          ],
+          "settled_payload_at_suppliers_after": [
+            1
+          ],
+          "supplier_terminal_status_before": [
+            8
+          ],
+          "supplier_terminal_status_after": [
+            1
+          ]
+        }
+      }
+    }
+  ]
+}

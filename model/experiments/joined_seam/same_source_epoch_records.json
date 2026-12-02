@@ -1,0 +1,235 @@
+{
+  "wedge_requests_in_fixed_priority_order": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      82
+    ]
+  ],
+  "complete_blank_input_columns": 78,
+  "accepted_columns": 3,
+  "quiet_columns": 75,
+  "branch_map_equality_for_reverse_arrivals_and_both_priorities": true,
+  "settled_pass_again_commits": 0,
+  "local_phase_records_by_winning_seam": {
+    "(1, 0)": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "(1, 82)": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "joined_coherent_record_factors": {
+    "programme": {
+      "idle": {
+        "physical_exposures_in_pi_units": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "3/2",
+          "3/2",
+          "3/2",
+          "3/2",
+          "3/2"
+        ],
+        "raw_first_refusal_weights": [
+          "1/2",
+          "1/4",
+          "1/8",
+          "1/32",
+          "1/32",
+          "1/32",
+          "1/64",
+          "1/128",
+          "1/512",
+          "1/512"
+        ],
+        "raw_antisymmetric_and_symmetric_weights": [
+          "1/256",
+          "0"
+        ]
+      },
+      "armed": {
+        "physical_exposures_in_pi_units": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "3/2",
+          "3/2",
+          "3/2",
+          "3/2",
+          "1/2",
+          "3/2"
+        ],
+        "raw_first_refusal_weights": [
+          "1/2",
+          "1/4",
+          "1/8",
+          "1/32",
+          "1/32",
+          "1/32",
+          "1/64",
+          "1/128",
+          "1/512",
+          "1/512"
+        ],
+        "raw_antisymmetric_and_symmetric_weights": [
+          "0",
+          "1/256"
+        ]
+      }
+    },
+    "clock": {
+      "exposure_in_pi_units": 12,
+      "angle": "3*sqrt(5)*pi/5 + 3*pi",
+      "cosine_read": [
+        "cos(pi*(3*sqrt(5)/5 + 3))/2 + 1/2",
+        "1/2 - cos(pi*(3*sqrt(5)/5 + 3))/2"
+      ],
+      "sine_read": [
+        "sin(pi*(3*sqrt(5)/5 + 3))/2 + 1/2",
+        "1/2 - sin(pi*(3*sqrt(5)/5 + 3))/2"
+      ]
+    },
+    "clock_time_padded_after_first_refusal": true,
+    "accepted_seam": [
+      1,
+      0
+    ],
+    "code_and_reference_ports": [
+      0,
+      82
+    ],
+    "phase_plus_and_minus_weights_by_source": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "stale_ready": {
+    "fresh_read": {
+      "disagreement": 1,
+      "second_commit_probability": "0"
+    },
+    "stale_force_output": {
+      "0": {
+        "raw": "1/2",
+        "terminal_loads": [
+          0,
+          1,
+          1
+        ],
+        "unlicensed_written_contrast": 1
+      },
+      "1": {
+        "raw": "1/2",
+        "terminal_loads": [
+          1,
+          1,
+          0
+        ],
+        "unlicensed_written_contrast": 1
+      }
+    },
+    "flight_between_check_and_commit": [
+      {
+        "booked_pi_swap": [
+          1,
+          0
+        ],
+        "snapshot_signed_contrast": 2,
+        "fresh_signed_contrast": 0,
+        "fresh_ready": false,
+        "signed_contrasts_written_on_fresh_commit": []
+      },
+      {
+        "booked_pi_swap": [
+          1,
+          82
+        ],
+        "snapshot_signed_contrast": 2,
+        "fresh_signed_contrast": -2,
+        "fresh_ready": true,
+        "signed_contrasts_written_on_fresh_commit": [
+          -2
+        ]
+      }
+    ]
+  },
+  "flight_interleave": {
+    "arms": [
+      {
+        "before": [
+          1,
+          0
+        ],
+        "after": [
+          1,
+          82
+        ],
+        "ordered_written_flags": [
+          1,
+          0
+        ]
+      },
+      {
+        "before": [
+          1,
+          82
+        ],
+        "after": [
+          1,
+          0
+        ],
+        "ordered_written_flags": [
+          0,
+          1
+        ]
+      }
+    ],
+    "same_clock_factors": {
+      "exposure_in_pi_units": 13,
+      "angle": "13*sqrt(5)*pi/20 + 13*pi/4",
+      "cosine_read": [
+        "cos(pi*(13*sqrt(5)/20 + 13/4))/2 + 1/2",
+        "1/2 - cos(pi*(13*sqrt(5)/20 + 13/4))/2"
+      ],
+      "sine_read": [
+        "sin(pi*(13*sqrt(5)/20 + 13/4))/2 + 1/2",
+        "1/2 - sin(pi*(13*sqrt(5)/20 + 13/4))/2"
+      ]
+    },
+    "same_code_and_reference_ports": [
+      0,
+      82
+    ],
+    "same_signed_contrast": -2,
+    "same_current_records_as_in_joined_coherent_factors": true,
+    "protected_written_address_total_variation": "1"
+  }
+}

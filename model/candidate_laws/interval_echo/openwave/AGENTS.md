@@ -11,6 +11,11 @@ the law that generated them. A comparison construction retains its own domain;
 its inclusion here does not establish a result on the pinned Interval Echo law.
 No result transfers between the two laws without an explicit connection proof.
 
+Use registered Interval Echo as a control for the common-law search. Give the
+native current response and code-preservation tests their own records. Keep the
+guarded current and configured magnetic-band apparatus as supplied controls.
+[Candidate selection programme](../../CANDIDATE.md#select-one-law-for-the-oph-theorem-chain)
+
 `submission_preparation/` contains the frozen `oph-meta/openwave` research
 workspace, including all 31 row directories, local filing drafts and source
 bundles. `SUBMISSION_PREPARATION.json` records its paths, byte counts and SHA-256

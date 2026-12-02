@@ -1,0 +1,213 @@
+{
+  "release": "20261201-versioned-v3",
+  "scope": "Positive control using the v3 enrolled topology. Field evolution, signed meter, immediate transponder and simultaneous layer clock are supplied. This receipt does not assign a speed to a native v3 excitation.",
+  "inputs_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "central_offset": 1597151118,
+  "reflector_offsets_near_far": [
+    1597151106,
+    1597151115
+  ],
+  "first_front_outward_paths": [
+    [
+      1597151118,
+      1597151106
+    ],
+    [
+      1597151118,
+      1597151113,
+      1597151115
+    ]
+  ],
+  "enrolled_patch_radius": 9,
+  "vertices": 110,
+  "edges": 130,
+  "maximum_layers_observed_per_leg": 6,
+  "source_dipoles": [
+    [
+      1597151118,
+      1597151119
+    ],
+    [
+      1597151106,
+      1597150785
+    ],
+    [
+      1597151115,
+      1597151112
+    ]
+  ],
+  "reference": "Separate Boolean marker traversing one enrolled gateway per layer; reflector relaunch is immediate.",
+  "reference_echo_layers_near_far": [
+    2,
+    4
+  ],
+  "field_arms": [
+    {
+      "layers_per_field_update": 1,
+      "absolute_contrast_above": "0",
+      "legs": [
+        {
+          "reflector_offset": 1597151106,
+          "outward": {
+            "layer": 1,
+            "signed_contrast": "1/8"
+          },
+          "return_from_relaunch": {
+            "layer": 1,
+            "signed_contrast": "1/8"
+          },
+          "echo_layer": 2
+        },
+        {
+          "reflector_offset": 1597151115,
+          "outward": {
+            "layer": 2,
+            "signed_contrast": "1/128"
+          },
+          "return_from_relaunch": {
+            "layer": 2,
+            "signed_contrast": "1/128"
+          },
+          "echo_layer": 4
+        }
+      ],
+      "differential_speed_ratio": "1"
+    },
+    {
+      "layers_per_field_update": 1,
+      "absolute_contrast_above": "1/100",
+      "legs": [
+        {
+          "reflector_offset": 1597151106,
+          "outward": {
+            "layer": 1,
+            "signed_contrast": "1/8"
+          },
+          "return_from_relaunch": {
+            "layer": 1,
+            "signed_contrast": "1/8"
+          },
+          "echo_layer": 2
+        },
+        {
+          "reflector_offset": 1597151115,
+          "outward": {
+            "layer": 3,
+            "signed_contrast": "69/2048"
+          },
+          "return_from_relaunch": {
+            "layer": 3,
+            "signed_contrast": "35/1024"
+          },
+          "echo_layer": 6
+        }
+      ],
+      "differential_speed_ratio": "1/2"
+    },
+    {
+      "layers_per_field_update": 2,
+      "absolute_contrast_above": "0",
+      "legs": [
+        {
+          "reflector_offset": 1597151106,
+          "outward": {
+            "layer": 2,
+            "signed_contrast": "1/8"
+          },
+          "return_from_relaunch": {
+            "layer": 2,
+            "signed_contrast": "1/8"
+          },
+          "echo_layer": 4
+        },
+        {
+          "reflector_offset": 1597151115,
+          "outward": {
+            "layer": 4,
+            "signed_contrast": "1/128"
+          },
+          "return_from_relaunch": {
+            "layer": 4,
+            "signed_contrast": "1/128"
+          },
+          "echo_layer": 8
+        }
+      ],
+      "differential_speed_ratio": "1/2"
+    },
+    {
+      "layers_per_field_update": 2,
+      "absolute_contrast_above": "1/100",
+      "legs": [
+        {
+          "reflector_offset": 1597151106,
+          "outward": {
+            "layer": 2,
+            "signed_contrast": "1/8"
+          },
+          "return_from_relaunch": {
+            "layer": 2,
+            "signed_contrast": "1/8"
+          },
+          "echo_layer": 4
+        },
+        {
+          "reflector_offset": 1597151115,
+          "outward": {
+            "layer": 6,
+            "signed_contrast": "69/2048"
+          },
+          "return_from_relaunch": {
+            "layer": 6,
+            "signed_contrast": "35/1024"
+          },
+          "echo_layer": 12
+        }
+      ],
+      "differential_speed_ratio": "1/4"
+    },
+    {
+      "layers_per_field_update": 0,
+      "absolute_contrast_above": "0",
+      "legs": [
+        {
+          "reflector_offset": 1597151106,
+          "outward": null,
+          "return_from_relaunch": null,
+          "echo_layer": null
+        },
+        {
+          "reflector_offset": 1597151115,
+          "outward": null,
+          "return_from_relaunch": null,
+          "echo_layer": null
+        }
+      ],
+      "differential_speed_ratio": null
+    },
+    {
+      "layers_per_field_update": 0,
+      "absolute_contrast_above": "1/100",
+      "legs": [
+        {
+          "reflector_offset": 1597151106,
+          "outward": null,
+          "return_from_relaunch": null,
+          "echo_layer": null
+        },
+        {
+          "reflector_offset": 1597151115,
+          "outward": null,
+          "return_from_relaunch": null,
+          "echo_layer": null
+        }
+      ],
+      "differential_speed_ratio": null
+    }
+  ]
+}

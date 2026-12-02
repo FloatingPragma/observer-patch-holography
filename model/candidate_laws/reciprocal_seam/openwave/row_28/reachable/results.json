@@ -1,0 +1,1189 @@
+{
+  "release": "20261201-versioned-v3",
+  "completed_spheres": [
+    {
+      "level": 1,
+      "receiver": 13,
+      "sphere_observers": 80,
+      "reachable_sharp_origins": 80,
+      "unreachable_sharp_origins": 0,
+      "unaccepted_physical_gateways_at_final_component_cut": 0,
+      "seal_version": 12,
+      "journal_layers": [
+        {
+          "version": 0,
+          "new_origins": 1,
+          "seen": 1,
+          "enrolled_links_to_unseen_origins": 3
+        },
+        {
+          "version": 1,
+          "new_origins": 3,
+          "seen": 4,
+          "enrolled_links_to_unseen_origins": 5
+        },
+        {
+          "version": 2,
+          "new_origins": 5,
+          "seen": 9,
+          "enrolled_links_to_unseen_origins": 8
+        },
+        {
+          "version": 3,
+          "new_origins": 7,
+          "seen": 16,
+          "enrolled_links_to_unseen_origins": 12
+        },
+        {
+          "version": 4,
+          "new_origins": 10,
+          "seen": 26,
+          "enrolled_links_to_unseen_origins": 10
+        },
+        {
+          "version": 5,
+          "new_origins": 9,
+          "seen": 35,
+          "enrolled_links_to_unseen_origins": 14
+        },
+        {
+          "version": 6,
+          "new_origins": 11,
+          "seen": 46,
+          "enrolled_links_to_unseen_origins": 12
+        },
+        {
+          "version": 7,
+          "new_origins": 11,
+          "seen": 57,
+          "enrolled_links_to_unseen_origins": 12
+        },
+        {
+          "version": 8,
+          "new_origins": 9,
+          "seen": 66,
+          "enrolled_links_to_unseen_origins": 10
+        },
+        {
+          "version": 9,
+          "new_origins": 8,
+          "seen": 74,
+          "enrolled_links_to_unseen_origins": 5
+        },
+        {
+          "version": 10,
+          "new_origins": 4,
+          "seen": 78,
+          "enrolled_links_to_unseen_origins": 3
+        },
+        {
+          "version": 11,
+          "new_origins": 2,
+          "seen": 80,
+          "enrolled_links_to_unseen_origins": 0
+        }
+      ],
+      "input_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "reachable_ordered_pairs_with_equal_reverse_first_version": 6400
+    },
+    {
+      "level": 2,
+      "receiver": 13,
+      "sphere_observers": 320,
+      "reachable_sharp_origins": 317,
+      "unreachable_sharp_origins": 3,
+      "unaccepted_physical_gateways_at_final_component_cut": 5,
+      "seal_version": 23,
+      "journal_layers": [
+        {
+          "version": 0,
+          "new_origins": 1,
+          "seen": 1,
+          "enrolled_links_to_unseen_origins": 3
+        },
+        {
+          "version": 1,
+          "new_origins": 3,
+          "seen": 4,
+          "enrolled_links_to_unseen_origins": 5
+        },
+        {
+          "version": 2,
+          "new_origins": 5,
+          "seen": 9,
+          "enrolled_links_to_unseen_origins": 8
+        },
+        {
+          "version": 3,
+          "new_origins": 7,
+          "seen": 16,
+          "enrolled_links_to_unseen_origins": 10
+        },
+        {
+          "version": 4,
+          "new_origins": 9,
+          "seen": 25,
+          "enrolled_links_to_unseen_origins": 14
+        },
+        {
+          "version": 5,
+          "new_origins": 12,
+          "seen": 37,
+          "enrolled_links_to_unseen_origins": 16
+        },
+        {
+          "version": 6,
+          "new_origins": 13,
+          "seen": 50,
+          "enrolled_links_to_unseen_origins": 21
+        },
+        {
+          "version": 7,
+          "new_origins": 16,
+          "seen": 66,
+          "enrolled_links_to_unseen_origins": 20
+        },
+        {
+          "version": 8,
+          "new_origins": 17,
+          "seen": 83,
+          "enrolled_links_to_unseen_origins": 22
+        },
+        {
+          "version": 9,
+          "new_origins": 17,
+          "seen": 100,
+          "enrolled_links_to_unseen_origins": 24
+        },
+        {
+          "version": 10,
+          "new_origins": 22,
+          "seen": 122,
+          "enrolled_links_to_unseen_origins": 25
+        },
+        {
+          "version": 11,
+          "new_origins": 19,
+          "seen": 141,
+          "enrolled_links_to_unseen_origins": 25
+        },
+        {
+          "version": 12,
+          "new_origins": 23,
+          "seen": 164,
+          "enrolled_links_to_unseen_origins": 28
+        },
+        {
+          "version": 13,
+          "new_origins": 25,
+          "seen": 189,
+          "enrolled_links_to_unseen_origins": 29
+        },
+        {
+          "version": 14,
+          "new_origins": 22,
+          "seen": 211,
+          "enrolled_links_to_unseen_origins": 25
+        },
+        {
+          "version": 15,
+          "new_origins": 21,
+          "seen": 232,
+          "enrolled_links_to_unseen_origins": 24
+        },
+        {
+          "version": 16,
+          "new_origins": 19,
+          "seen": 251,
+          "enrolled_links_to_unseen_origins": 19
+        },
+        {
+          "version": 17,
+          "new_origins": 15,
+          "seen": 266,
+          "enrolled_links_to_unseen_origins": 19
+        },
+        {
+          "version": 18,
+          "new_origins": 17,
+          "seen": 283,
+          "enrolled_links_to_unseen_origins": 21
+        },
+        {
+          "version": 19,
+          "new_origins": 15,
+          "seen": 298,
+          "enrolled_links_to_unseen_origins": 14
+        },
+        {
+          "version": 20,
+          "new_origins": 11,
+          "seen": 309,
+          "enrolled_links_to_unseen_origins": 8
+        },
+        {
+          "version": 21,
+          "new_origins": 6,
+          "seen": 315,
+          "enrolled_links_to_unseen_origins": 4
+        },
+        {
+          "version": 22,
+          "new_origins": 2,
+          "seen": 317,
+          "enrolled_links_to_unseen_origins": 0
+        }
+      ],
+      "input_archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "reachable_ordered_pairs_with_equal_reverse_first_version": 100498
+    },
+    {
+      "level": 3,
+      "receiver": 13,
+      "sphere_observers": 1280,
+      "reachable_sharp_origins": 1278,
+      "unreachable_sharp_origins": 2,
+      "unaccepted_physical_gateways_at_final_component_cut": 6,
+      "seal_version": 45,
+      "journal_layers": [
+        {
+          "version": 0,
+          "new_origins": 1,
+          "seen": 1,
+          "enrolled_links_to_unseen_origins": 3
+        },
+        {
+          "version": 1,
+          "new_origins": 3,
+          "seen": 4,
+          "enrolled_links_to_unseen_origins": 5
+        },
+        {
+          "version": 2,
+          "new_origins": 5,
+          "seen": 9,
+          "enrolled_links_to_unseen_origins": 10
+        },
+        {
+          "version": 3,
+          "new_origins": 8,
+          "seen": 17,
+          "enrolled_links_to_unseen_origins": 9
+        },
+        {
+          "version": 4,
+          "new_origins": 8,
+          "seen": 25,
+          "enrolled_links_to_unseen_origins": 12
+        },
+        {
+          "version": 5,
+          "new_origins": 11,
+          "seen": 36,
+          "enrolled_links_to_unseen_origins": 18
+        },
+        {
+          "version": 6,
+          "new_origins": 16,
+          "seen": 52,
+          "enrolled_links_to_unseen_origins": 25
+        },
+        {
+          "version": 7,
+          "new_origins": 19,
+          "seen": 71,
+          "enrolled_links_to_unseen_origins": 28
+        },
+        {
+          "version": 8,
+          "new_origins": 24,
+          "seen": 95,
+          "enrolled_links_to_unseen_origins": 31
+        },
+        {
+          "version": 9,
+          "new_origins": 24,
+          "seen": 119,
+          "enrolled_links_to_unseen_origins": 32
+        },
+        {
+          "version": 10,
+          "new_origins": 27,
+          "seen": 146,
+          "enrolled_links_to_unseen_origins": 34
+        },
+        {
+          "version": 11,
+          "new_origins": 25,
+          "seen": 171,
+          "enrolled_links_to_unseen_origins": 32
+        },
+        {
+          "version": 12,
+          "new_origins": 28,
+          "seen": 199,
+          "enrolled_links_to_unseen_origins": 38
+        },
+        {
+          "version": 13,
+          "new_origins": 30,
+          "seen": 229,
+          "enrolled_links_to_unseen_origins": 37
+        },
+        {
+          "version": 14,
+          "new_origins": 28,
+          "seen": 257,
+          "enrolled_links_to_unseen_origins": 40
+        },
+        {
+          "version": 15,
+          "new_origins": 32,
+          "seen": 289,
+          "enrolled_links_to_unseen_origins": 43
+        },
+        {
+          "version": 16,
+          "new_origins": 34,
+          "seen": 323,
+          "enrolled_links_to_unseen_origins": 48
+        },
+        {
+          "version": 17,
+          "new_origins": 36,
+          "seen": 359,
+          "enrolled_links_to_unseen_origins": 47
+        },
+        {
+          "version": 18,
+          "new_origins": 38,
+          "seen": 397,
+          "enrolled_links_to_unseen_origins": 53
+        },
+        {
+          "version": 19,
+          "new_origins": 39,
+          "seen": 436,
+          "enrolled_links_to_unseen_origins": 51
+        },
+        {
+          "version": 20,
+          "new_origins": 43,
+          "seen": 479,
+          "enrolled_links_to_unseen_origins": 60
+        },
+        {
+          "version": 21,
+          "new_origins": 47,
+          "seen": 526,
+          "enrolled_links_to_unseen_origins": 51
+        },
+        {
+          "version": 22,
+          "new_origins": 45,
+          "seen": 571,
+          "enrolled_links_to_unseen_origins": 59
+        },
+        {
+          "version": 23,
+          "new_origins": 45,
+          "seen": 616,
+          "enrolled_links_to_unseen_origins": 53
+        },
+        {
+          "version": 24,
+          "new_origins": 43,
+          "seen": 659,
+          "enrolled_links_to_unseen_origins": 56
+        },
+        {
+          "version": 25,
+          "new_origins": 45,
+          "seen": 704,
+          "enrolled_links_to_unseen_origins": 53
+        },
+        {
+          "version": 26,
+          "new_origins": 44,
+          "seen": 748,
+          "enrolled_links_to_unseen_origins": 56
+        },
+        {
+          "version": 27,
+          "new_origins": 43,
+          "seen": 791,
+          "enrolled_links_to_unseen_origins": 56
+        },
+        {
+          "version": 28,
+          "new_origins": 49,
+          "seen": 840,
+          "enrolled_links_to_unseen_origins": 63
+        },
+        {
+          "version": 29,
+          "new_origins": 46,
+          "seen": 886,
+          "enrolled_links_to_unseen_origins": 46
+        },
+        {
+          "version": 30,
+          "new_origins": 38,
+          "seen": 924,
+          "enrolled_links_to_unseen_origins": 47
+        },
+        {
+          "version": 31,
+          "new_origins": 36,
+          "seen": 960,
+          "enrolled_links_to_unseen_origins": 41
+        },
+        {
+          "version": 32,
+          "new_origins": 36,
+          "seen": 996,
+          "enrolled_links_to_unseen_origins": 53
+        },
+        {
+          "version": 33,
+          "new_origins": 36,
+          "seen": 1032,
+          "enrolled_links_to_unseen_origins": 44
+        },
+        {
+          "version": 34,
+          "new_origins": 35,
+          "seen": 1067,
+          "enrolled_links_to_unseen_origins": 45
+        },
+        {
+          "version": 35,
+          "new_origins": 35,
+          "seen": 1102,
+          "enrolled_links_to_unseen_origins": 47
+        },
+        {
+          "version": 36,
+          "new_origins": 37,
+          "seen": 1139,
+          "enrolled_links_to_unseen_origins": 51
+        },
+        {
+          "version": 37,
+          "new_origins": 35,
+          "seen": 1174,
+          "enrolled_links_to_unseen_origins": 40
+        },
+        {
+          "version": 38,
+          "new_origins": 27,
+          "seen": 1201,
+          "enrolled_links_to_unseen_origins": 33
+        },
+        {
+          "version": 39,
+          "new_origins": 21,
+          "seen": 1222,
+          "enrolled_links_to_unseen_origins": 21
+        },
+        {
+          "version": 40,
+          "new_origins": 16,
+          "seen": 1238,
+          "enrolled_links_to_unseen_origins": 17
+        },
+        {
+          "version": 41,
+          "new_origins": 13,
+          "seen": 1251,
+          "enrolled_links_to_unseen_origins": 15
+        },
+        {
+          "version": 42,
+          "new_origins": 12,
+          "seen": 1263,
+          "enrolled_links_to_unseen_origins": 14
+        },
+        {
+          "version": 43,
+          "new_origins": 10,
+          "seen": 1273,
+          "enrolled_links_to_unseen_origins": 12
+        },
+        {
+          "version": 44,
+          "new_origins": 5,
+          "seen": 1278,
+          "enrolled_links_to_unseen_origins": 0
+        }
+      ],
+      "input_archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "reachable_ordered_pairs_with_equal_reverse_first_version": 1633286
+    },
+    {
+      "level": 4,
+      "receiver": 13,
+      "sphere_observers": 5120,
+      "reachable_sharp_origins": 5113,
+      "unreachable_sharp_origins": 7,
+      "unaccepted_physical_gateways_at_final_component_cut": 21,
+      "seal_version": 93,
+      "journal_layers": [
+        {
+          "version": 0,
+          "new_origins": 1,
+          "seen": 1,
+          "enrolled_links_to_unseen_origins": 3
+        },
+        {
+          "version": 1,
+          "new_origins": 3,
+          "seen": 4,
+          "enrolled_links_to_unseen_origins": 5
+        },
+        {
+          "version": 2,
+          "new_origins": 5,
+          "seen": 9,
+          "enrolled_links_to_unseen_origins": 10
+        },
+        {
+          "version": 3,
+          "new_origins": 8,
+          "seen": 17,
+          "enrolled_links_to_unseen_origins": 10
+        },
+        {
+          "version": 4,
+          "new_origins": 9,
+          "seen": 26,
+          "enrolled_links_to_unseen_origins": 15
+        },
+        {
+          "version": 5,
+          "new_origins": 13,
+          "seen": 39,
+          "enrolled_links_to_unseen_origins": 21
+        },
+        {
+          "version": 6,
+          "new_origins": 17,
+          "seen": 56,
+          "enrolled_links_to_unseen_origins": 24
+        },
+        {
+          "version": 7,
+          "new_origins": 18,
+          "seen": 74,
+          "enrolled_links_to_unseen_origins": 26
+        },
+        {
+          "version": 8,
+          "new_origins": 23,
+          "seen": 97,
+          "enrolled_links_to_unseen_origins": 35
+        },
+        {
+          "version": 9,
+          "new_origins": 27,
+          "seen": 124,
+          "enrolled_links_to_unseen_origins": 38
+        },
+        {
+          "version": 10,
+          "new_origins": 30,
+          "seen": 154,
+          "enrolled_links_to_unseen_origins": 38
+        },
+        {
+          "version": 11,
+          "new_origins": 26,
+          "seen": 180,
+          "enrolled_links_to_unseen_origins": 30
+        },
+        {
+          "version": 12,
+          "new_origins": 26,
+          "seen": 206,
+          "enrolled_links_to_unseen_origins": 37
+        },
+        {
+          "version": 13,
+          "new_origins": 31,
+          "seen": 237,
+          "enrolled_links_to_unseen_origins": 41
+        },
+        {
+          "version": 14,
+          "new_origins": 31,
+          "seen": 268,
+          "enrolled_links_to_unseen_origins": 41
+        },
+        {
+          "version": 15,
+          "new_origins": 32,
+          "seen": 300,
+          "enrolled_links_to_unseen_origins": 44
+        },
+        {
+          "version": 16,
+          "new_origins": 38,
+          "seen": 338,
+          "enrolled_links_to_unseen_origins": 54
+        },
+        {
+          "version": 17,
+          "new_origins": 42,
+          "seen": 380,
+          "enrolled_links_to_unseen_origins": 56
+        },
+        {
+          "version": 18,
+          "new_origins": 44,
+          "seen": 424,
+          "enrolled_links_to_unseen_origins": 60
+        },
+        {
+          "version": 19,
+          "new_origins": 46,
+          "seen": 470,
+          "enrolled_links_to_unseen_origins": 54
+        },
+        {
+          "version": 20,
+          "new_origins": 46,
+          "seen": 516,
+          "enrolled_links_to_unseen_origins": 67
+        },
+        {
+          "version": 21,
+          "new_origins": 49,
+          "seen": 565,
+          "enrolled_links_to_unseen_origins": 63
+        },
+        {
+          "version": 22,
+          "new_origins": 54,
+          "seen": 619,
+          "enrolled_links_to_unseen_origins": 77
+        },
+        {
+          "version": 23,
+          "new_origins": 56,
+          "seen": 675,
+          "enrolled_links_to_unseen_origins": 65
+        },
+        {
+          "version": 24,
+          "new_origins": 56,
+          "seen": 731,
+          "enrolled_links_to_unseen_origins": 75
+        },
+        {
+          "version": 25,
+          "new_origins": 58,
+          "seen": 789,
+          "enrolled_links_to_unseen_origins": 82
+        },
+        {
+          "version": 26,
+          "new_origins": 65,
+          "seen": 854,
+          "enrolled_links_to_unseen_origins": 91
+        },
+        {
+          "version": 27,
+          "new_origins": 72,
+          "seen": 926,
+          "enrolled_links_to_unseen_origins": 96
+        },
+        {
+          "version": 28,
+          "new_origins": 71,
+          "seen": 997,
+          "enrolled_links_to_unseen_origins": 91
+        },
+        {
+          "version": 29,
+          "new_origins": 73,
+          "seen": 1070,
+          "enrolled_links_to_unseen_origins": 94
+        },
+        {
+          "version": 30,
+          "new_origins": 76,
+          "seen": 1146,
+          "enrolled_links_to_unseen_origins": 99
+        },
+        {
+          "version": 31,
+          "new_origins": 72,
+          "seen": 1218,
+          "enrolled_links_to_unseen_origins": 91
+        },
+        {
+          "version": 32,
+          "new_origins": 71,
+          "seen": 1289,
+          "enrolled_links_to_unseen_origins": 100
+        },
+        {
+          "version": 33,
+          "new_origins": 77,
+          "seen": 1366,
+          "enrolled_links_to_unseen_origins": 100
+        },
+        {
+          "version": 34,
+          "new_origins": 79,
+          "seen": 1445,
+          "enrolled_links_to_unseen_origins": 106
+        },
+        {
+          "version": 35,
+          "new_origins": 79,
+          "seen": 1524,
+          "enrolled_links_to_unseen_origins": 94
+        },
+        {
+          "version": 36,
+          "new_origins": 75,
+          "seen": 1599,
+          "enrolled_links_to_unseen_origins": 103
+        },
+        {
+          "version": 37,
+          "new_origins": 80,
+          "seen": 1679,
+          "enrolled_links_to_unseen_origins": 103
+        },
+        {
+          "version": 38,
+          "new_origins": 83,
+          "seen": 1762,
+          "enrolled_links_to_unseen_origins": 112
+        },
+        {
+          "version": 39,
+          "new_origins": 82,
+          "seen": 1844,
+          "enrolled_links_to_unseen_origins": 116
+        },
+        {
+          "version": 40,
+          "new_origins": 91,
+          "seen": 1935,
+          "enrolled_links_to_unseen_origins": 122
+        },
+        {
+          "version": 41,
+          "new_origins": 93,
+          "seen": 2028,
+          "enrolled_links_to_unseen_origins": 123
+        },
+        {
+          "version": 42,
+          "new_origins": 89,
+          "seen": 2117,
+          "enrolled_links_to_unseen_origins": 122
+        },
+        {
+          "version": 43,
+          "new_origins": 91,
+          "seen": 2208,
+          "enrolled_links_to_unseen_origins": 118
+        },
+        {
+          "version": 44,
+          "new_origins": 89,
+          "seen": 2297,
+          "enrolled_links_to_unseen_origins": 120
+        },
+        {
+          "version": 45,
+          "new_origins": 86,
+          "seen": 2383,
+          "enrolled_links_to_unseen_origins": 107
+        },
+        {
+          "version": 46,
+          "new_origins": 83,
+          "seen": 2466,
+          "enrolled_links_to_unseen_origins": 112
+        },
+        {
+          "version": 47,
+          "new_origins": 79,
+          "seen": 2545,
+          "enrolled_links_to_unseen_origins": 104
+        },
+        {
+          "version": 48,
+          "new_origins": 82,
+          "seen": 2627,
+          "enrolled_links_to_unseen_origins": 108
+        },
+        {
+          "version": 49,
+          "new_origins": 82,
+          "seen": 2709,
+          "enrolled_links_to_unseen_origins": 108
+        },
+        {
+          "version": 50,
+          "new_origins": 83,
+          "seen": 2792,
+          "enrolled_links_to_unseen_origins": 112
+        },
+        {
+          "version": 51,
+          "new_origins": 84,
+          "seen": 2876,
+          "enrolled_links_to_unseen_origins": 97
+        },
+        {
+          "version": 52,
+          "new_origins": 79,
+          "seen": 2955,
+          "enrolled_links_to_unseen_origins": 111
+        },
+        {
+          "version": 53,
+          "new_origins": 87,
+          "seen": 3042,
+          "enrolled_links_to_unseen_origins": 110
+        },
+        {
+          "version": 54,
+          "new_origins": 84,
+          "seen": 3126,
+          "enrolled_links_to_unseen_origins": 114
+        },
+        {
+          "version": 55,
+          "new_origins": 86,
+          "seen": 3212,
+          "enrolled_links_to_unseen_origins": 109
+        },
+        {
+          "version": 56,
+          "new_origins": 88,
+          "seen": 3300,
+          "enrolled_links_to_unseen_origins": 124
+        },
+        {
+          "version": 57,
+          "new_origins": 89,
+          "seen": 3389,
+          "enrolled_links_to_unseen_origins": 102
+        },
+        {
+          "version": 58,
+          "new_origins": 79,
+          "seen": 3468,
+          "enrolled_links_to_unseen_origins": 105
+        },
+        {
+          "version": 59,
+          "new_origins": 78,
+          "seen": 3546,
+          "enrolled_links_to_unseen_origins": 99
+        },
+        {
+          "version": 60,
+          "new_origins": 79,
+          "seen": 3625,
+          "enrolled_links_to_unseen_origins": 109
+        },
+        {
+          "version": 61,
+          "new_origins": 83,
+          "seen": 3708,
+          "enrolled_links_to_unseen_origins": 95
+        },
+        {
+          "version": 62,
+          "new_origins": 76,
+          "seen": 3784,
+          "enrolled_links_to_unseen_origins": 108
+        },
+        {
+          "version": 63,
+          "new_origins": 79,
+          "seen": 3863,
+          "enrolled_links_to_unseen_origins": 97
+        },
+        {
+          "version": 64,
+          "new_origins": 80,
+          "seen": 3943,
+          "enrolled_links_to_unseen_origins": 110
+        },
+        {
+          "version": 65,
+          "new_origins": 81,
+          "seen": 4024,
+          "enrolled_links_to_unseen_origins": 102
+        },
+        {
+          "version": 66,
+          "new_origins": 79,
+          "seen": 4103,
+          "enrolled_links_to_unseen_origins": 106
+        },
+        {
+          "version": 67,
+          "new_origins": 73,
+          "seen": 4176,
+          "enrolled_links_to_unseen_origins": 85
+        },
+        {
+          "version": 68,
+          "new_origins": 72,
+          "seen": 4248,
+          "enrolled_links_to_unseen_origins": 93
+        },
+        {
+          "version": 69,
+          "new_origins": 64,
+          "seen": 4312,
+          "enrolled_links_to_unseen_origins": 71
+        },
+        {
+          "version": 70,
+          "new_origins": 60,
+          "seen": 4372,
+          "enrolled_links_to_unseen_origins": 86
+        },
+        {
+          "version": 71,
+          "new_origins": 60,
+          "seen": 4432,
+          "enrolled_links_to_unseen_origins": 63
+        },
+        {
+          "version": 72,
+          "new_origins": 56,
+          "seen": 4488,
+          "enrolled_links_to_unseen_origins": 74
+        },
+        {
+          "version": 73,
+          "new_origins": 57,
+          "seen": 4545,
+          "enrolled_links_to_unseen_origins": 76
+        },
+        {
+          "version": 74,
+          "new_origins": 60,
+          "seen": 4605,
+          "enrolled_links_to_unseen_origins": 75
+        },
+        {
+          "version": 75,
+          "new_origins": 54,
+          "seen": 4659,
+          "enrolled_links_to_unseen_origins": 63
+        },
+        {
+          "version": 76,
+          "new_origins": 50,
+          "seen": 4709,
+          "enrolled_links_to_unseen_origins": 68
+        },
+        {
+          "version": 77,
+          "new_origins": 44,
+          "seen": 4753,
+          "enrolled_links_to_unseen_origins": 49
+        },
+        {
+          "version": 78,
+          "new_origins": 38,
+          "seen": 4791,
+          "enrolled_links_to_unseen_origins": 52
+        },
+        {
+          "version": 79,
+          "new_origins": 39,
+          "seen": 4830,
+          "enrolled_links_to_unseen_origins": 56
+        },
+        {
+          "version": 80,
+          "new_origins": 42,
+          "seen": 4872,
+          "enrolled_links_to_unseen_origins": 52
+        },
+        {
+          "version": 81,
+          "new_origins": 36,
+          "seen": 4908,
+          "enrolled_links_to_unseen_origins": 47
+        },
+        {
+          "version": 82,
+          "new_origins": 31,
+          "seen": 4939,
+          "enrolled_links_to_unseen_origins": 39
+        },
+        {
+          "version": 83,
+          "new_origins": 28,
+          "seen": 4967,
+          "enrolled_links_to_unseen_origins": 32
+        },
+        {
+          "version": 84,
+          "new_origins": 24,
+          "seen": 4991,
+          "enrolled_links_to_unseen_origins": 30
+        },
+        {
+          "version": 85,
+          "new_origins": 24,
+          "seen": 5015,
+          "enrolled_links_to_unseen_origins": 36
+        },
+        {
+          "version": 86,
+          "new_origins": 26,
+          "seen": 5041,
+          "enrolled_links_to_unseen_origins": 27
+        },
+        {
+          "version": 87,
+          "new_origins": 19,
+          "seen": 5060,
+          "enrolled_links_to_unseen_origins": 21
+        },
+        {
+          "version": 88,
+          "new_origins": 14,
+          "seen": 5074,
+          "enrolled_links_to_unseen_origins": 17
+        },
+        {
+          "version": 89,
+          "new_origins": 15,
+          "seen": 5089,
+          "enrolled_links_to_unseen_origins": 19
+        },
+        {
+          "version": 90,
+          "new_origins": 12,
+          "seen": 5101,
+          "enrolled_links_to_unseen_origins": 14
+        },
+        {
+          "version": 91,
+          "new_origins": 8,
+          "seen": 5109,
+          "enrolled_links_to_unseen_origins": 9
+        },
+        {
+          "version": 92,
+          "new_origins": 4,
+          "seen": 5113,
+          "enrolled_links_to_unseen_origins": 0
+        }
+      ],
+      "input_archive_sha256": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+      "reachable_ordered_pairs_with_equal_reverse_first_version": 26142776
+    }
+  ],
+  "level2_matched_native_runs": {
+    "sharp_initial_control": {
+      "tested_source_receiver_pairs": 102400,
+      "changed_sharp_journal_pairs": 100498,
+      "unchanged_sharp_journal_pairs": 1902,
+      "out_of_component_changes_declined_operand": 7,
+      "out_of_component_changes_accepted_receipt": 0,
+      "out_of_component_changes_terminal_fields": 0,
+      "out_of_component_changes_material_record": 7
+    },
+    "named_observer": {
+      "sharp_interventions_visible_to_receiver": 317,
+      "remote_sharp_interventions_excluded": 3
+    },
+    "outside_sharp_component_examples": {
+      "declined_operand": {
+        "changed_source": 72,
+        "changed_preparation": [
+          1,
+          2
+        ],
+        "receiver": 112,
+        "changed_record_byte_offsets": [
+          4
+        ],
+        "unchanged_journal_at_receiver": true
+      },
+      "material_record": {
+        "changed_source": 72,
+        "changed_preparation": [
+          1,
+          2
+        ],
+        "receiver": 112,
+        "changed_record_byte_offsets": [
+          4
+        ],
+        "unchanged_journal_at_receiver": true
+      }
+    },
+    "reachable_and_unreachable_joint_preparations": {
+      "receiver": 13,
+      "reachable_sender_ids": [
+        8,
+        20,
+        52
+      ],
+      "unreachable_sender_id": 112,
+      "carrier_preparations": 81,
+      "distinct_receiver_material_and_sharp_histories": 27,
+      "preparations_per_identical_receiver_output": 3,
+      "scope": "Locally commanded ternary sharp preparations on four sites, with all other draws fixed."
+    },
+    "terminal_control": {
+      "tested_single_booking_interventions": 55,
+      "changed_remote_detector_copies": 1,
+      "changed_sharp_journals": 0,
+      "example": {
+        "source": 52,
+        "booked_receiver": 55,
+        "third_observer": 13,
+        "registered_arm_setting": [
+          0,
+          26
+        ],
+        "raw_corrected_receiver_bits": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "changed_native_records": [
+          52,
+          55
+        ],
+        "sharp_journal_version_at_third_for_source": 15,
+        "sharp_journal_version_at_third_for_receiver": 14,
+        "third_full_material_and_journal_identical": true
+      }
+    }
+  },
+  "level202": {
+    "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "observed_sharp_origins": 13113716,
+    "last_certified_version": 3000,
+    "origins_at_last_certified_version": 8754,
+    "first_reachable_halo_version": 3001,
+    "has_closure_seal": false
+  }
+}

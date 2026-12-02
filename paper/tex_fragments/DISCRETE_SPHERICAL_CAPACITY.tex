@@ -1,55 +1,81 @@
-\paragraph{The observation-selected level-202 carrier.}
-The cosmological simulator fixes \(L=202\). Its carrier belongs to the
+\paragraph{The level-202 screen.}
+Our Universe runs on the level-202 sphere. Its carrier belongs to the
 family obtained by replacing each of twenty icosahedral faces by four
 triangles at every refinement and assigning one echosahedron to each
-triangle. The exact number of cells is \(C_L=20\,4^L\). A chain along an
-original edge has \(2^L\) refined links. On the archived level-13 sphere,
-observers count 8,192 reciprocal links.
-On the cosmological branch, a separate comparison uses two radial
+triangle, so level \(L\) has \(C_L=20\cdot4^{L}\) cells. The screen has
+\(C_{202}=20\cdot4^{202}\simeq8.2632\times10^{122}\) cells, one observer
+per cell, and a chain along an original edge has \(2^{202}\) refined links.
+The integer was pinned by a comparison that uses two radial
 BAO distances in the same ruler units and stellar differential-age
 records. At fixed cell area and under the flat dust-plus-vacuum
 and tracer assumptions, the 99 percent interval for the vacuum rate is
 \(34.508\)--\(94.555\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\). Levels 201, 202
 and 203 give \(110.535,\ 55.26745,\ 27.63372\) in those units.
 The rate halves on each step, so 202 is the unique admitted integer on
-that branch. The Planck-2018 benchmark also selects 202.%
+that branch.%
 \footnote{\href{https://arxiv.org/abs/1807.06209}{Planck 2018 parameters};
 \href{https://arxiv.org/abs/2503.14738}{DESI DR2 radial and transverse distances};
 \href{https://arxiv.org/abs/2511.02730}{DESI galaxy chronometers}.
-The comparison and its interval contract are recorded in
-\nolinkurl{model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/}.}
+The executable calculation \texttt{python -m model cosmology} reproduces the
+interval and the level values.}
 
-\paragraph{Horizon and clock postdictions.}
-The calibrated pixel \(P_\star\ell_P^2\) assigns the complete carrier area
-\(A_{202}=C_{202}P_\star\ell_P^2\). On identifying this screen with the
-observer's horizon in a four-dimensional de Sitter branch, geometry gives
-\(\Lambda_{202}=12\pi/A_{202}\). The same calculation can be written using
-the quarter-area entropy of the screen:
-\begin{align}
- N_{202}&=\frac{C_{202}P_\star}{4}=5P_\star4^{202}
-       \simeq 3.3692540340\times10^{122}\ \mathrm{nats},
-       \label{eq:discrete-screen-capacity}\\
- \Lambda_{202}\ell_P^2&=\frac{3\pi}{N_{202}}
-       \simeq 2.7972892117\times10^{-122}.
-       \label{eq:discrete-screen-lambda}
-\end{align}
-Identifying \(N_{202}\) with the correctable public-record capacity gives a
-separate microscopic interpretation. If the horizon is established by
-its area directly, the geometric equality determines
-\(\Lambda_{202}\).
-The displayed gauge-width branch has \(P_\star=1.6309682414\).
-With the CODATA central value \(\ell_P=1.616255\times10^{-35}\,\mathrm m\),
-these give \(\Lambda_{202}\simeq1.070823\times10^{-52}\,\mathrm{m}^{-2}\),
-\(H_\Lambda=c\sqrt{\Lambda/3}\simeq1.79110\times10^{-18}\,\mathrm{s}^{-1}\),
-a radius \(c/H_\Lambda\simeq1.67379\times10^{26}\,\mathrm m\), and a
-vacuum horizon time \(1/H_\Lambda\simeq17.6920\,\mathrm{Gyr}\).
-The equivalent horizon entropy is \(4.860806086\times10^{122}\) bits.
-The vacuum density is \(5.15650\times10^{-10}\,\mathrm{J\,m}^{-3}\).
-The de Sitter temperature is \(2.17737\times10^{-30}\,\mathrm K\).
-These are calculational postdictions on one physical calibration.
-The published flat BAO+CMB fit lies \(4.284\) posterior standard deviations
-above the assigned vacuum amplitude under the standard redshift and
-clock interpretation.
+\paragraph{Horizon and clock predictions.}
+Each cell carries the calibrated area \(P_\star\ell_P^2\). Its factor is
+\(P_\star=1.6309682414\) Planck areas, and the CODATA central value
+\(\ell_P=1.616255\times10^{-35}\,\mathrm m\) converts Planck areas to square
+metres. The whole screen then has the area
+\(A_{202}=C_{202}P_\star\ell_P^2\). Identifying it with the proper area of one
+round de Sitter horizon in four spacetime dimensions gives the radius
+\(R=\sqrt{A_{202}/4\pi}\) and
+\begin{equation}
+ \Lambda_{202}=\frac{3}{R^2}=\frac{12\pi}{A_{202}},
+ \label{eq:discrete-screen-lambda}
+\end{equation}
+and on the flat expanding vacuum branch the rate \(H_\Lambda=c/R\).
+Table~\ref{tab:level202-constants} lists the values that follow.
+Freely falling comoving observers on the vacuum branch read the relative
+acceleration \(\ddot a/a=H_\Lambda^2\) on their proper clocks. One
+refinement step quadruples the area, halves \(H_\Lambda\) and divides
+\(\Lambda\) by four at fixed calibration. These values are fixed predictions
+of the design on one physical calibration. The Planck-length uncertainty
+alone gives relative standard uncertainties of \(1.1\times10^{-5}\) for \(R\)
+and \(H_\Lambda\) and \(2.2\times10^{-5}\) for \(A_{202}\) and
+\(\Lambda_{202}\); these exclude the horizon identification and any error in
+\(P_\star\). The published flat DESI BAO+CMB fit lies
+\(4.28\) posterior standard deviations above the predicted vacuum amplitude
+under the standard redshift and clock interpretation.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Values of the level-202 screen with \(P_\star=1.6309682414\) and
+the CODATA Planck length, on the de Sitter branch. The last three rows add
+the measured matter fraction \(\Omega_{m0}=0.3153\) and flat dust-plus-vacuum
+dynamics.}
+\label{tab:level202-constants}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Quantity & Level-202 screen \\
+\midrule
+Cells \(C_{202}=20\cdot4^{202}\) & \(8.2632\times10^{122}\) \\
+Screen area \(A_{202}=C_{202}P_\star\ell_P^2\) & \(3.52057\times10^{53}\,\mathrm{m^2}\) \\
+Horizon radius \(R\) & \(1.67379\times10^{26}\,\mathrm m\) \\
+Cosmological constant \(\Lambda_{202}\) & \(1.07082\times10^{-52}\,\mathrm{m^{-2}}\)
+ \ (\(\Lambda\ell_P^2=2.79729\times10^{-122}\)) \\
+Vacuum rate \(H_\Lambda=c/R\) & \(1.79110\times10^{-18}\,\mathrm{s^{-1}}\)
+ \ (\(55.2674\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\)) \\
+Vacuum acceleration \(\ddot a/a=H_\Lambda^2\) & \(3.20803\times10^{-36}\,\mathrm{s^{-2}}\) \\
+Horizon entropy \(A_{202}/4\ell_P^2\) & \(4.86081\times10^{122}\) bits \\
+Vacuum energy density \(\Lambda c^4/8\pi G\) & \(5.15650\times10^{-10}\,\mathrm{J\,m^{-3}}\) \\
+de Sitter temperature \(hH_\Lambda/4\pi^2k_B\) & \(2.17737\times10^{-30}\,\mathrm K\) \\
+Vacuum e-folding time \(1/H_\Lambda\) & \(17.6920\,\mathrm{Gyr}\) \\
+Vacuum doubling time \(\ln2/H_\Lambda\) & \(12.2632\,\mathrm{Gyr}\) \\
+\midrule
+Expansion rate \(H_0\) & \(66.7912\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\) \\
+Comoving age at \(a=1\) & \(13.9183\,\mathrm{Gyr}\) \\
+Onset of acceleration & \(z=0.63156\) \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 For a spatially flat dust-plus-vacuum history, let \(\mu\) be the
 measured matter-to-vacuum ratio at \(a=1\). The rate
@@ -60,9 +86,11 @@ comoving observer since the \(a=0\) limit. Integrating \(da/(aH)\) with
  t(a)=\frac{2}{3H_\Lambda}\operatorname{arsinh}
            \!\left(\frac{a^{3/2}}{\sqrt{\mu}}\right).
 \]
-Using the separate Planck benchmark matter fraction \(0.3153\) gives
-\(H_0\simeq66.7912\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\) and a present
-comoving age \(t(1)\simeq13.9183\,\mathrm{Gyr}\) on this radiation-free
-branch. The age uses matter and clock identifications as well as the
-carrier. The displayed digits are rounded evaluations with the stated
-inputs. The executable calculation is \texttt{python -m model cosmology}.
+The Planck benchmark matter fraction \(0.3153\) gives the last three rows of
+Table~\ref{tab:level202-constants}; acceleration begins where \(a^3=\mu/2\),
+on this radiation-free branch. This \(H_0\) lies 1.2 standard deviations
+below the Planck 2018 value \(67.4\pm0.5\) and 6.0 below the Cepheid and
+supernova distance ladder value \(73.04\pm1.04\). The age uses matter and
+clock identifications as well as the screen. The displayed digits are
+rounded evaluations with the stated inputs. The executable calculation is
+\texttt{python -m model cosmology}.

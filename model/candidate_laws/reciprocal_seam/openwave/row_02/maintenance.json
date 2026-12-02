@@ -1,0 +1,261 @@
+{
+  "law": "20261201-versioned-v3",
+  "source_manifest_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+  "radius": 64,
+  "background_stations_examined": 6241,
+  "native_address_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "arms": [
+    {
+      "offset_candidate_then_partner": [
+        1597149965,
+        1597149967
+      ],
+      "birth_rank": 1,
+      "actual_candidate_birth_collar": {
+        "signed_contrast": 2,
+        "strict_guard": 1,
+        "staged_coin_X_plus": "1",
+        "staged_coin_entropy_bits": 0
+      },
+      "same_sites_two_initial_singles_birth_collar": {
+        "signed_contrast": 0,
+        "strict_guard": 0,
+        "staged_coin_X_plus": "1",
+        "staged_coin_entropy_bits": 0
+      },
+      "candidate_post_birth_records_rank_peer_own_peer_decision": [
+        [
+          2,
+          1597149962,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1597149957,
+          1,
+          1,
+          0
+        ]
+      ],
+      "tagged_lower_upper_and_same_site_no_birth_post_collars": [
+        {
+          "signed_contrast": 1,
+          "strict_guard": 0,
+          "staged_coin_X_plus": "1/2",
+          "staged_coin_entropy_bits": 1
+        },
+        {
+          "signed_contrast": 0,
+          "strict_guard": 0,
+          "staged_coin_X_plus": "1",
+          "staged_coin_entropy_bits": 0
+        }
+      ],
+      "post_birth_counts_per_candidate_in_each_arm": {
+        "services": 2,
+        "quiet_unwrites": 2,
+        "strict_writes": 0,
+        "endpoint_load_changes": 0
+      },
+      "native_unformed_single": {
+        "matching_stations": 7,
+        "example_offset": 1597153251,
+        "example_later_receipts": [
+          [
+            2,
+            1597153250,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1597153249,
+            1,
+            1,
+            0
+          ]
+        ],
+        "staged_collars": [
+          {
+            "signed_contrast": 1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          }
+        ]
+      },
+      "native_vacancy": {
+        "matching_stations": 1,
+        "example_offset": 1597152065,
+        "example_later_receipts": [
+          [
+            2,
+            1597151874,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            1597152067,
+            0,
+            1,
+            0
+          ]
+        ],
+        "staged_collars": [
+          {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          }
+        ]
+      },
+      "reported_elapsed_proper_time_for_these_services": null
+    },
+    {
+      "offset_candidate_then_partner": [
+        1597173462,
+        1597173463
+      ],
+      "birth_rank": 10,
+      "actual_candidate_birth_collar": {
+        "signed_contrast": -2,
+        "strict_guard": 1,
+        "staged_coin_X_plus": "1",
+        "staged_coin_entropy_bits": 0
+      },
+      "same_sites_two_initial_singles_birth_collar": {
+        "signed_contrast": 0,
+        "strict_guard": 0,
+        "staged_coin_X_plus": "1",
+        "staged_coin_entropy_bits": 0
+      },
+      "candidate_post_birth_records_rank_peer_own_peer_decision": [
+        [
+          29,
+          1597173417,
+          1,
+          1,
+          0
+        ],
+        [
+          30,
+          1597173468,
+          1,
+          1,
+          0
+        ]
+      ],
+      "tagged_lower_upper_and_same_site_no_birth_post_collars": [
+        {
+          "signed_contrast": 0,
+          "strict_guard": 0,
+          "staged_coin_X_plus": "1",
+          "staged_coin_entropy_bits": 0
+        },
+        {
+          "signed_contrast": 0,
+          "strict_guard": 0,
+          "staged_coin_X_plus": "1",
+          "staged_coin_entropy_bits": 0
+        }
+      ],
+      "post_birth_counts_per_candidate_in_each_arm": {
+        "services": 2,
+        "quiet_unwrites": 2,
+        "strict_writes": 0,
+        "endpoint_load_changes": 0
+      },
+      "native_unformed_single": {
+        "matching_stations": 17,
+        "example_offset": 1597149971,
+        "example_later_receipts": [
+          [
+            29,
+            1597149969,
+            1,
+            1,
+            0
+          ],
+          [
+            30,
+            1597149968,
+            1,
+            1,
+            0
+          ]
+        ],
+        "staged_collars": [
+          {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          }
+        ]
+      },
+      "native_vacancy": {
+        "matching_stations": 7,
+        "example_offset": 1597150304,
+        "example_later_receipts": [
+          [
+            29,
+            1597150307,
+            0,
+            1,
+            0
+          ],
+          [
+            30,
+            1597158544,
+            0,
+            1,
+            0
+          ]
+        ],
+        "staged_collars": [
+          {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          }
+        ]
+      },
+      "reported_elapsed_proper_time_for_these_services": null
+    }
+  ],
+  "readout": "Primary sharp receipts are archived. The staged-collar X probability is an exact diagnostic on a fresh copy for each contact, before unwrite. Both the coin density and the signed contrast are independent of internal stock within each verified load sector. An upper or lower early partner tag has the same two later candidate collars.",
+  "positive_control": "At birth both orientations of the actual complementary pair fire the strict guard with probability one and retain signed contrast +2 or -2. Substituting two initially single stocks with identical enrollment gives signed contrast zero, quiet guard and unwrite. After this first service their sharp trajectories agree.",
+  "counts_scope": "A quiet contact commits reciprocal sharp receipts, stages a comparison and restores the stock. The certified material return is the identity on the entire quiet subspace including spectators. Tracing its temporary coin can give one bit of entropy. The coherent unwrite uses the retained stocks and supplies no heat or irreversible reset measurement. Tape entries, energy paid per service and proper duration are different observer quantities.",
+  "energy_and_time": "For these two services per candidate the excess number of strict writes, quiet unwrites or changed loads over same-site unformed singles is zero. Peak collar entropy can also occur at a vacancy and depends on the neighboring load. The dependency ranks order the receipts. The sample contains neither a proper-time series of repeated repairs nor a calorimeter reading per operation; no rest energy follows."
+}

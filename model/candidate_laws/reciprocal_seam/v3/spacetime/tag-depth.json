@@ -1,0 +1,64 @@
+{
+  "central_observer_offset": 1597151118,
+  "central_tip_version": 16,
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "tag_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+  "causal_order_uncompressed_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "original_first_arrivals_through_tip": 344,
+  "landmarks_with_tag_return": 84,
+  "occupied_slot_and_return_version_pairs": 24,
+  "return_version_and_counts_at_ingress_slots_0_1_2": [
+    [
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      1,
+      2
+    ],
+    [
+      6,
+      4,
+      1,
+      1
+    ],
+    [
+      8,
+      3,
+      1,
+      1
+    ],
+    [
+      10,
+      5,
+      2,
+      2
+    ],
+    [
+      12,
+      8,
+      4,
+      3
+    ],
+    [
+      14,
+      10,
+      6,
+      3
+    ],
+    [
+      16,
+      12,
+      7,
+      3
+    ]
+  ],
+  "return_version_minus_twice_first_arrival_version_counts": {
+    "0": 84
+  },
+  "scope": "First arrival and ingress are native sharp-journal records. Return versions are from an added tag service on the same productive dependencies. Each version is an ordinal in the central journal. A first ingress identifies a seam, and a return identifies a service duration."
+}

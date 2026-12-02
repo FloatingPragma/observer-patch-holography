@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+import gzip
 from hashlib import sha256
 from itertools import combinations
 import json
@@ -10,10 +11,7 @@ from pathlib import Path
 from .apparatus import PORTS, Checkpoint, primary_read
 
 HERE = Path(__file__).resolve().parent
-PACKET = (
-    HERE.parents[4]
-    / "code/capacity_readback/runtime/source_derived_public_checkpoint_packet.json"
-)
+PACKET = HERE / "checkpoint.json.gz"
 SLOTS = [f"{p}/{orientation}" for p in PORTS for orientation in ("write", "check")]
 HELD = "r3_s1_a1_f1"
 IDENTITY = "r0_s0_a0_f0"
@@ -137,7 +135,7 @@ def access(tables):
 
 def read_reference():
     """Use the exact packet at the protocol's named source revision ab22d7439."""
-    data = PACKET.read_bytes()
+    data = gzip.decompress(PACKET.read_bytes())
     if (
         sha256(data).hexdigest()
         != "3604147f715327abdc96ad56160fa5ff5384af767d0a57c49beae5b92f3ed96a"

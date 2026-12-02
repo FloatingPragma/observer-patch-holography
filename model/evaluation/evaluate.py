@@ -52,18 +52,37 @@ def dense(H):
     return H.toarray() if hasattr(H, 'toarray') else np.asarray(H)
 
 
+def roundoff(value, floor=1e-12):
+    """Format a defect for a receipt. The digits of nonzero roundoff depend on the platform, so it is a bound."""
+    return f'below {floor:.1e}' if 0 < value < floor else f'{value:.1e}'
+
+
 def register_at(label, port):
-    """Map the ports of a register. A wedge has an unoriented support and a fixed middle port."""
-    kind, where = label
+    """Map the ports of a register. A wedge has an unoriented support and a fixed middle port.
+
+    A key may end with one species index, which the map keeps.
+    """
+    kind, where, *species = label
+    if len(species) > 1:
+        raise ValueError(f'a register key carries at most one species index: {label!r}')
+    species = tuple(map(operator.index, species))
     if kind == 'port':
-        return kind, port(where)
+        return (kind, port(where), *species)
     if kind == 'seam':
         a, b = map(port, where)
-        return kind, tuple(sorted((a, b)))
+        return (kind, tuple(sorted((a, b))), *species)
     if kind == 'wedge':
         a, b, c = map(port, where)
-        return kind, (min(a, c), b, max(a, c))
+        return (kind, (min(a, c), b, max(a, c)), *species)
     raise ValueError(f'unknown register kind {kind!r}')
+
+
+def species_groups(labels):
+    """The positions of the registers of each species, or one group when no key carries a species index."""
+    groups = {}
+    for position, label in enumerate(labels):
+        groups.setdefault(tuple(label[2:]), []).append(position)
+    return list(groups.values())
 
 
 def native_basis(labels, port_count, seamset):
@@ -73,7 +92,7 @@ def native_basis(labels, port_count, seamset):
         return set()
     if not keys or len(keys) != len(labels):
         return set()
-    for kind, where in keys:
+    for kind, where, *_ in keys:
         if kind == 'port' and not 0 <= where < port_count:
             return set()
         if kind == 'seam' and where not in seamset:
@@ -105,13 +124,18 @@ def generator_defects(H, labels, seamset):
     H, _ = normalized_operator(H)
     asym = float(abs(H - H.conj().T).max())
     i, j, values = sparse.find(H)
+
+    def joined(first, second):
+        # Registers of different species are not incident, so a coupling between them counts as nonlocal.
+        return tuple(first[2:]) == tuple(second[2:]) and incident(first[:2], second[:2], seamset)
+
     far = sum(1 for a, b, v in zip(i, j, values)
-              if abs(v) > 1e-12 and not incident(labels[a], labels[b], seamset))
+              if abs(v) > 1e-12 and not joined(labels[a], labels[b]))
     return asym, far
 
 
-def rotation_composition_defect(actions):
-    """Compare two successive register maps with their product on rays."""
+def rotation_composition_defect(actions, groups=(slice(None),)):
+    """Compare two successive register maps with their product on rays, within each group of registers."""
     worst = 0.0
     for right, (targets, right_phases) in actions.items():
         for left, (_, left_phases) in actions.items():
@@ -119,7 +143,9 @@ def rotation_composition_defect(actions):
             product_phases = actions[product][1]
             relative = left_phases[targets] * right_phases * product_phases.conj()
             # One common phase cancels in every record. Relative phases between registers survive.
-            worst = max(worst, float(np.max(np.abs(relative - relative[0]))))
+            # No coupling joins registers of different species, so one phase cancels for each species.
+            for group in groups:
+                worst = max(worst, float(np.max(np.abs(relative[group] - relative[group][0]))))
     return worst
 
 
@@ -160,6 +186,8 @@ def carrier_checks(cand):
         out['seam_cptp'] = seam_channel_check(cand)
         if not hasattr(cand, 'generator'):
             return out
+    if getattr(cand, 'BOOKED_PROTOCOL', False) and not hasattr(cand, 'generator'):
+        return out
     cell = fixed.cell()
     H = dense(cand.generator(cell))
     labels = cand.basis(cell)
@@ -171,7 +199,7 @@ def carrier_checks(cand):
         return out
     asym, far = generator_defects(H, labels, seams)
     out['hermitian'] = {'status': 'pass' if asym < 1e-12 else 'fail',
-                        'detail': f'largest asymmetry {asym:.1e}'}
+                        'detail': f'largest asymmetry {roundoff(asym)}'}
     if far is None:
         return out
     out['locality'] = {'status': 'pass' if far == 0 else 'fail',
@@ -194,13 +222,13 @@ def carrier_checks(cand):
         worst = max(worst, float(np.abs(abs(P) - support).max()),
                     float(np.abs(P @ normalized @ P.conj().T - normalized).max()))
         actions[moved] = (targets, P[targets, np.arange(len(labels))])
-    composition = rotation_composition_defect(actions) if worst < 1e-10 else 0.0
+    composition = rotation_composition_defect(actions, species_groups(labels)) if worst < 1e-10 else 0.0
     if composition >= 1e-10:
         out['rotations'] = {'status': 'fail',
                             'detail': f'rotation products disagree on relative register phases (largest defect {composition:.1e})'}
     else:
         out['rotations'] = {'status': 'pass' if worst < 1e-10 else 'fail',
-                            'detail': f'commutes with the sixty rotations of the cell (largest defect {worst:.1e})'}
+                            'detail': f'commutes with the sixty rotations of the cell (largest defect {roundoff(worst)})'}
     out['rank_three_response'] = rank_check(cand.response(cell), H, labels)
     out['federation'] = federation_check(cand, cell_keys, iso, fixed)
     return out
@@ -215,8 +243,8 @@ def rank_check(response, generator, labels):
         expected = generator
         source = 'generator'
     else:
-        seams = [i for i, (register, _) in enumerate(labels) if register == 'seam']
-        wedges = [i for i, (register, _) in enumerate(labels) if register == 'wedge']
+        seams = [i for i, (register, *_) in enumerate(labels) if register == 'seam']
+        wedges = [i for i, (register, *_) in enumerate(labels) if register == 'wedge']
         if (not wedges or len(seams) + len(wedges) != len(labels)
                 or matrix.shape != (len(seams), len(seams))):
             return {'status': 'fail', 'detail': 'the response must act on all registers or on the seam block of a seam-wedge generator'}

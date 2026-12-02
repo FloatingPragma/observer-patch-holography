@@ -1,0 +1,891 @@
+{
+  "release": "20261201-versioned-v3",
+  "unit": "radians per native booked exposure unit",
+  "tested_quadratures": 244,
+  "conditional_simultaneous_coverage": 0.99,
+  "runs": {
+    "level10": {
+      "seed": 2026120113,
+      "reporting_owners": 20971520,
+      "material_rows_sha256": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+      "selected_receipt_sha256": "3cd51f38bf94f75f4e1ec7199b187a91ba78e8b859fd606342e4b2baa05b3c6c"
+    },
+    "level202_r3000": {
+      "seed": 2026120202,
+      "reporting_owners": 13504501,
+      "material_rows_sha256": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "selected_receipt_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac"
+    }
+  },
+  "meaning": "Fixed registered hand measured with two distinct material stocks. The instrument measures the hand's phase at a native exposure. It has no matrix element measuring a propagating particle's excess energy above vacuum.",
+  "groups": [
+    {
+      "carrier": "level10",
+      "stock": "held_reference",
+      "arm": "outbound",
+      "acquired_sources": 3528248,
+      "fitted_on_registered_clock_branch": 1.3819875665245396,
+      "surviving_intervals_over_alias_period": [
+        [
+          1.3818040874496502,
+          1.382178085756388
+        ]
+      ],
+      "tested_clock_gap": 1.381966011250105,
+      "quadratures_outside_simultaneous_bound": 0,
+      "bins_exposure_preparations_cosine_sine": [
+        [
+          13,
+          2,
+          0,
+          0
+        ],
+        [
+          14,
+          62,
+          3,
+          3
+        ],
+        [
+          23,
+          5,
+          0,
+          1
+        ],
+        [
+          24,
+          1,
+          0,
+          0
+        ],
+        [
+          25,
+          1,
+          0,
+          0
+        ],
+        [
+          26,
+          12,
+          3,
+          3
+        ],
+        [
+          37,
+          1,
+          0,
+          1
+        ],
+        [
+          38,
+          15,
+          0,
+          4
+        ],
+        [
+          47,
+          1,
+          0,
+          0
+        ],
+        [
+          49,
+          21,
+          2,
+          0
+        ],
+        [
+          50,
+          168,
+          31,
+          4
+        ],
+        [
+          59,
+          11,
+          2,
+          0
+        ],
+        [
+          60,
+          5,
+          2,
+          1
+        ],
+        [
+          61,
+          25,
+          9,
+          7
+        ],
+        [
+          62,
+          257,
+          72,
+          66
+        ],
+        [
+          71,
+          21,
+          4,
+          6
+        ],
+        [
+          72,
+          3,
+          0,
+          2
+        ],
+        [
+          73,
+          8,
+          1,
+          2
+        ],
+        [
+          74,
+          112,
+          2,
+          18
+        ],
+        [
+          83,
+          11,
+          0,
+          3
+        ],
+        [
+          84,
+          2,
+          0,
+          1
+        ],
+        [
+          85,
+          31,
+          7,
+          1
+        ],
+        [
+          86,
+          360,
+          100,
+          34
+        ],
+        [
+          95,
+          26,
+          12,
+          0
+        ],
+        [
+          96,
+          22345,
+          6671,
+          4871
+        ],
+        [
+          97,
+          269049,
+          63161,
+          78988
+        ],
+        [
+          98,
+          2965370,
+          397559,
+          911935
+        ],
+        [
+          107,
+          269586,
+          27818,
+          80087
+        ],
+        [
+          108,
+          9,
+          0,
+          2
+        ],
+        [
+          109,
+          52,
+          1,
+          3
+        ],
+        [
+          110,
+          606,
+          78,
+          24
+        ],
+        [
+          119,
+          70,
+          7,
+          2
+        ]
+      ]
+    },
+    {
+      "carrier": "level10",
+      "stock": "held_reference",
+      "arm": "corrected_return",
+      "acquired_sources": 3528248,
+      "fitted_on_registered_clock_branch": 1.38193794725665,
+      "surviving_intervals_over_alias_period": [
+        [
+          1.3818301703878437,
+          1.382032945834957
+        ]
+      ],
+      "tested_clock_gap": 1.381966011250105,
+      "quadratures_outside_simultaneous_bound": 0,
+      "bins_exposure_preparations_cosine_sine": [
+        [
+          13,
+          2,
+          0,
+          0
+        ],
+        [
+          14,
+          62,
+          3,
+          2
+        ],
+        [
+          23,
+          5,
+          0,
+          0
+        ],
+        [
+          36,
+          1,
+          1,
+          1
+        ],
+        [
+          37,
+          1,
+          0,
+          1
+        ],
+        [
+          38,
+          12,
+          0,
+          2
+        ],
+        [
+          61,
+          1,
+          1,
+          0
+        ],
+        [
+          62,
+          15,
+          2,
+          2
+        ],
+        [
+          71,
+          1,
+          0,
+          0
+        ],
+        [
+          85,
+          21,
+          4,
+          0
+        ],
+        [
+          86,
+          168,
+          53,
+          16
+        ],
+        [
+          95,
+          11,
+          3,
+          1
+        ],
+        [
+          108,
+          5,
+          0,
+          3
+        ],
+        [
+          109,
+          25,
+          1,
+          4
+        ],
+        [
+          110,
+          257,
+          18,
+          13
+        ],
+        [
+          119,
+          21,
+          3,
+          0
+        ],
+        [
+          132,
+          3,
+          1,
+          1
+        ],
+        [
+          133,
+          8,
+          2,
+          4
+        ],
+        [
+          134,
+          112,
+          5,
+          23
+        ],
+        [
+          143,
+          11,
+          0,
+          0
+        ],
+        [
+          156,
+          2,
+          2,
+          0
+        ],
+        [
+          157,
+          31,
+          7,
+          9
+        ],
+        [
+          158,
+          360,
+          84,
+          109
+        ],
+        [
+          167,
+          26,
+          1,
+          4
+        ],
+        [
+          180,
+          22345,
+          3289,
+          539
+        ],
+        [
+          181,
+          269049,
+          66416,
+          12510
+        ],
+        [
+          182,
+          2965370,
+          909317,
+          385956
+        ],
+        [
+          191,
+          269586,
+          83462,
+          44315
+        ],
+        [
+          204,
+          9,
+          0,
+          2
+        ],
+        [
+          205,
+          52,
+          2,
+          4
+        ],
+        [
+          206,
+          606,
+          88,
+          18
+        ],
+        [
+          215,
+          70,
+          10,
+          2
+        ]
+      ]
+    },
+    {
+      "carrier": "level10",
+      "stock": "formed_weak_pair",
+      "arm": "outbound",
+      "acquired_sources": 256892,
+      "fitted_on_registered_clock_branch": 1.382122884754851,
+      "surviving_intervals_over_alias_period": [
+        [
+          1.3814185210199086,
+          1.3828074429765387
+        ]
+      ],
+      "tested_clock_gap": 1.381966011250105,
+      "quadratures_outside_simultaneous_bound": 0,
+      "bins_exposure_preparations_cosine_sine": [
+        [
+          13,
+          1,
+          0,
+          0
+        ],
+        [
+          14,
+          2,
+          0,
+          0
+        ],
+        [
+          26,
+          2,
+          1,
+          0
+        ],
+        [
+          35,
+          1,
+          0,
+          0
+        ],
+        [
+          38,
+          1,
+          0,
+          1
+        ],
+        [
+          50,
+          11,
+          3,
+          0
+        ],
+        [
+          59,
+          1,
+          0,
+          0
+        ],
+        [
+          61,
+          1,
+          0,
+          0
+        ],
+        [
+          62,
+          26,
+          3,
+          7
+        ],
+        [
+          73,
+          3,
+          0,
+          0
+        ],
+        [
+          74,
+          5,
+          1,
+          2
+        ],
+        [
+          85,
+          1,
+          1,
+          0
+        ],
+        [
+          86,
+          26,
+          6,
+          1
+        ],
+        [
+          95,
+          1,
+          0,
+          0
+        ],
+        [
+          96,
+          1630,
+          493,
+          319
+        ],
+        [
+          97,
+          19519,
+          4548,
+          5709
+        ],
+        [
+          98,
+          215730,
+          28737,
+          66658
+        ],
+        [
+          107,
+          19862,
+          1968,
+          5822
+        ],
+        [
+          109,
+          5,
+          0,
+          2
+        ],
+        [
+          110,
+          59,
+          7,
+          2
+        ],
+        [
+          119,
+          5,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "carrier": "level10",
+      "stock": "formed_weak_pair",
+      "arm": "corrected_return",
+      "acquired_sources": 256892,
+      "fitted_on_registered_clock_branch": 1.381968389234519,
+      "surviving_intervals_over_alias_period": [
+        [
+          1.3815626576989002,
+          1.3823144709128898
+        ]
+      ],
+      "tested_clock_gap": 1.381966011250105,
+      "quadratures_outside_simultaneous_bound": 0,
+      "bins_exposure_preparations_cosine_sine": [
+        [
+          13,
+          1,
+          0,
+          0
+        ],
+        [
+          14,
+          2,
+          0,
+          1
+        ],
+        [
+          38,
+          2,
+          0,
+          1
+        ],
+        [
+          47,
+          1,
+          0,
+          0
+        ],
+        [
+          62,
+          1,
+          0,
+          0
+        ],
+        [
+          86,
+          11,
+          1,
+          4
+        ],
+        [
+          95,
+          1,
+          0,
+          0
+        ],
+        [
+          109,
+          1,
+          0,
+          0
+        ],
+        [
+          110,
+          26,
+          2,
+          2
+        ],
+        [
+          133,
+          3,
+          0,
+          1
+        ],
+        [
+          134,
+          5,
+          0,
+          0
+        ],
+        [
+          157,
+          1,
+          0,
+          0
+        ],
+        [
+          158,
+          26,
+          7,
+          5
+        ],
+        [
+          167,
+          1,
+          0,
+          0
+        ],
+        [
+          180,
+          1630,
+          263,
+          45
+        ],
+        [
+          181,
+          19519,
+          4852,
+          922
+        ],
+        [
+          182,
+          215730,
+          66171,
+          28103
+        ],
+        [
+          191,
+          19862,
+          6168,
+          3294
+        ],
+        [
+          205,
+          5,
+          0,
+          1
+        ],
+        [
+          206,
+          59,
+          8,
+          1
+        ],
+        [
+          215,
+          5,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "carrier": "level202_r3000",
+      "stock": "held_reference",
+      "arm": "outbound",
+      "acquired_sources": 2273398,
+      "fitted_on_registered_clock_branch": 1.3820585614458427,
+      "surviving_intervals_over_alias_period": [
+        [
+          1.3818175151832706,
+          1.3822835806810807
+        ]
+      ],
+      "tested_clock_gap": 1.381966011250105,
+      "quadratures_outside_simultaneous_bound": 0,
+      "bins_exposure_preparations_cosine_sine": [
+        [
+          96,
+          14618,
+          4413,
+          3171
+        ],
+        [
+          97,
+          172806,
+          40527,
+          50915
+        ],
+        [
+          98,
+          1912275,
+          255555,
+          586117
+        ],
+        [
+          107,
+          173699,
+          17998,
+          50933
+        ]
+      ]
+    },
+    {
+      "carrier": "level202_r3000",
+      "stock": "held_reference",
+      "arm": "corrected_return",
+      "acquired_sources": 2273398,
+      "fitted_on_registered_clock_branch": 1.3819635620655344,
+      "surviving_intervals_over_alias_period": [
+        [
+          1.381821981168929,
+          1.3820743896817456
+        ]
+      ],
+      "tested_clock_gap": 1.381966011250105,
+      "quadratures_outside_simultaneous_bound": 0,
+      "bins_exposure_preparations_cosine_sine": [
+        [
+          180,
+          14618,
+          2231,
+          392
+        ],
+        [
+          181,
+          172806,
+          42741,
+          8310
+        ],
+        [
+          182,
+          1912275,
+          586046,
+          249316
+        ],
+        [
+          191,
+          173699,
+          54105,
+          28481
+        ]
+      ]
+    },
+    {
+      "carrier": "level202_r3000",
+      "stock": "formed_weak_pair",
+      "arm": "outbound",
+      "acquired_sources": 164966,
+      "fitted_on_registered_clock_branch": 1.3820439150226613,
+      "surviving_intervals_over_alias_period": [
+        [
+          1.381158179985119,
+          1.3828891086149178
+        ]
+      ],
+      "tested_clock_gap": 1.381966011250105,
+      "quadratures_outside_simultaneous_bound": 0,
+      "bins_exposure_preparations_cosine_sine": [
+        [
+          96,
+          989,
+          297,
+          203
+        ],
+        [
+          97,
+          12667,
+          2974,
+          3721
+        ],
+        [
+          98,
+          138634,
+          18558,
+          42522
+        ],
+        [
+          107,
+          12676,
+          1302,
+          3664
+        ]
+      ]
+    },
+    {
+      "carrier": "level202_r3000",
+      "stock": "formed_weak_pair",
+      "arm": "corrected_return",
+      "acquired_sources": 164966,
+      "fitted_on_registered_clock_branch": 1.3820099365404959,
+      "surviving_intervals_over_alias_period": [
+        [
+          1.381533441840583,
+          1.3824699437883605
+        ]
+      ],
+      "tested_clock_gap": 1.381966011250105,
+      "quadratures_outside_simultaneous_bound": 0,
+      "bins_exposure_preparations_cosine_sine": [
+        [
+          180,
+          989,
+          154,
+          22
+        ],
+        [
+          181,
+          12667,
+          3136,
+          592
+        ],
+        [
+          182,
+          138634,
+          42443,
+          18178
+        ],
+        [
+          191,
+          12676,
+          3996,
+          2108
+        ]
+      ]
+    }
+  ]
+}

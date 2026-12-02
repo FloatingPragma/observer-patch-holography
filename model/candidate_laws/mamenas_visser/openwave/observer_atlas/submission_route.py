@@ -1,4 +1,4 @@
-"""Next decisions in the three dated Mamenas–Visser OpenWave preparations."""
+"""Publication work and other Mamenas–Visser OpenWave preparations."""
 
 from dataclasses import dataclass
 
@@ -23,11 +23,24 @@ SUBMISSION_ROUTE = (
         "Antimatter and annihilation",
         "Opposite source charges disappear and a matched receiver records neutral transfer "
         "of preloaded orbital energy at the booked source seam. The local row assessment is Partial. "
-        "A parked field meter records work with or without the collision.",
-        "Measure a loss of pair-formation or field energy on the release that delivers "
-        "the neutral excitation. Full-credit filing remains on hold.",
+        "Each matched receiver gain balances a preloaded source loss. Cold defects can disappear without a rung change.",
+        "Compare a field or work record written before or during impact on otherwise matched cold orders. "
+        "Their first retained sign erases the ordering information from every later detector.",
         "/sources/ow08_fixed_receiver",
     ),
+    SubmissionStep(
+        9,
+        "Light neutral decay products",
+        "The pre-existing formation rule enrolls both sectors, and the joined observer records "
+        "establish a light neutral release on the retained guide.",
+        "Bind the new result to the exact source and protocol, confirm the task and timing, "
+        "and independently audit the outgoing row and candidate pin.",
+        "https://github.com/FloatingPragma/observer-patch-holography/blob/main/"
+        "openwave/2026-11-30-row-09-under-preparation/README.md",
+    ),
+)
+
+OTHER_PREPARATIONS = (
     SubmissionStep(
         4,
         "Particle stability",
@@ -36,15 +49,5 @@ SUBMISSION_ROUTE = (
         "The original repair calibration covers the first five active contacts of a tracial hole. "
         "Establish the independent basis of the recurrent pair service before filing.",
         "/sources/repair_fixed_points",
-    ),
-    SubmissionStep(
-        9,
-        "Light neutral decay products",
-        "On the selected decay source the collected excitation has zero excess charge "
-        "and an upper bound of 0.05251 on transport inertia relative to the reference. "
-        "The finite eight-sign calculation gives three lighter settings. Seeded readouts retain heavy settings and refusals.",
-        "Enroll parent transitions by an independent clock. Keep the donor and measure charge "
-        "and two-lag flight on its daughter across all eligible settings.",
-        ARCHIVE + "2026-11-30-row-09-under-preparation/README.md",
     ),
 )

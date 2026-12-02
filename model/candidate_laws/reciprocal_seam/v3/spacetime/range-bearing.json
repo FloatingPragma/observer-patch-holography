@@ -1,0 +1,55 @@
+{
+  "schema": "reciprocal-seam-v3.landmark-bearing.v1",
+  "observer_offset": 1597151118,
+  "landmarks_by_native_slot": [
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "central_mouth_ids": [
+    10,
+    3,
+    1
+  ],
+  "native_order_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "native_port_labels_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+  "native_slow_response": {
+    "angle_degrees_target_fixed1_target_fixed2_fixed1_fixed2": [
+      116.56505118,
+      116.56505118,
+      116.56505118
+    ],
+    "target_absolute_normal_component": 0.52573111,
+    "elevation_above_two_fixed_bearings_degrees": 31.71747441
+  },
+  "chart_predictions": [
+    {
+      "target_chart_range": 75.0,
+      "angle_degrees_target_fixed1_target_fixed2_fixed1_fixed2": [
+        120.31121323,
+        120.31121323,
+        119.37757355
+      ],
+      "target_absolute_normal_component": 0.0,
+      "elevation_above_two_fixed_bearings_degrees": 0.0
+    },
+    {
+      "target_chart_range": 85.0,
+      "angle_degrees_target_fixed1_target_fixed2_fixed1_fixed2": [
+        116.44384725,
+        116.44384725,
+        119.37757355
+      ],
+      "target_absolute_normal_component": 0.47058824,
+      "elevation_above_two_fixed_bearings_degrees": 28.07248694
+    }
+  ],
+  "range_if_one_target_port_angle_were_a_sky_angle": 84.6401908,
+  "fixed_landmark_control": {
+    "dot_product": -2781,
+    "product_of_squared_lengths": 32137561,
+    "native_cosine_squared": "1/5",
+    "matches_native_sky_angle_exactly": false
+  },
+  "scope": "The three first-version receipts identify the mouths. The native slow Gram supplies their internal response correlations. Its interpretation as the physical sky-angle Gram fails the fixed-landmark control for these placements. A separate signed bearing relative to the plane of the two fixed landmarks would discriminate the placements, even without a physical length or a travel-time calibration. Its acquisition from observer measurements remains open."
+}

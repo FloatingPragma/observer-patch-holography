@@ -1,0 +1,60 @@
+{
+  "schema": "reciprocal-seam-v3.material-fronts.v1",
+  "central_owner_offset": 1597151118,
+  "last_central_version": 16,
+  "archived_origin_count": 344,
+  "booked_held_sources": 54,
+  "booked_formed_sources": 4,
+  "reciprocal_active_bit_copies_verified": 58,
+  "untouched_partner_reads_verified": 4,
+  "formed_appointments_with_three_distinct_stations": 1,
+  "three_station_example": {
+    "active_offset": 1597171782,
+    "initial_report_version": 11,
+    "active_raw_corrected_bits": [
+      0,
+      0
+    ],
+    "booked_receiver_offset": 1597171783,
+    "peer_copy_byte": 16,
+    "passive_partner_offset": 1597171788,
+    "partner_axis_and_bits": [
+      2,
+      2
+    ]
+  },
+  "bookings_by_number_of_four_views_with_active_outcome": [
+    57,
+    1,
+    0,
+    0,
+    0
+  ],
+  "source_hands_with_exposures_and_all_four_click_bits_replayed": 58,
+  "bookings_with_hand_at_a_second_material_endpoint": 0,
+  "bookings_whose_hand_and_stock_class_recur_at_different_central_report_versions": 46,
+  "equal_hand_example": {
+    "stock_class_exposure_out_exposure_back_hand_bits": [
+      1,
+      98,
+      182,
+      1
+    ],
+    "near_owner_offset_and_central_version": [
+      1597150797,
+      5
+    ],
+    "far_owner_offset_and_central_version": [
+      1597150931,
+      16
+    ]
+  },
+  "native_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "material_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "scope": "The source list comprises all initial facts in observer 0's archived version-16 prefix. Booked active read and booked peer copy are the same outcome; the untouched partner measures the other half of a formed pair. The four hand clicks use matched preparations at a single booked source. Their exposures follow its chart word and pulse setting. The report version, hand exposure, and transported mouth pointer have distinct calibration. A reception-time difference of one material crest across independent stations is absent from this menu."
+}
