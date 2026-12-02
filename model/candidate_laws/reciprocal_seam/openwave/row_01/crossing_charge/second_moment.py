@@ -12,7 +12,7 @@ from hashlib import sha256
 from math import log, sqrt
 
 import numpy as np
-from tools import strict_json
+from ... import receipts
 
 from model.experiments.joined_seam.replay import charged_write
 from .probe import HERE, STAGED, TRIALS, calibrated_turns, exact_reduction, require
@@ -79,7 +79,7 @@ if __name__ == "__main__":
     args = cli.parse_args()
     result = run()
     if args.verify:
-        require(strict_json.matches(HERE / "squared-charge.json", result), "Second-moment receipt differs")
+        require(receipts.matches(HERE / "squared-charge.json", result), "Second-moment receipt differs")
         print("Verified native and reference first and second charge moments.")
     else:
         print(json.dumps(result, indent=2))

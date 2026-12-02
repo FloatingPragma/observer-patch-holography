@@ -7,7 +7,7 @@ from itertools import product
 import json
 
 import sympy as sp
-from tools import strict_json
+from .. import receipts
 
 from model.experiments.joined_seam.replay import DOUBLE, LOADS, VACANT, WEAK_DOWN, WEAK_UP, charged_write
 from ..row_04.exact_release import verify as verify_native
@@ -178,7 +178,7 @@ if __name__ == "__main__":
     args = cli.parse_args()
     result = run(args.outcomes)
     if args.verify:
-        require(strict_json.matches(HERE / "pair-interaction.json", result),
+        require(receipts.matches(HERE / "pair-interaction.json", result),
                 "Two-formation phase receipt differs")
         print("Verified both conditioning directions, all phase controls and the seven-release test.")
     else:
