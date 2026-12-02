@@ -62,3 +62,18 @@ class DefaultRunTest(TestCase):
                          {"archive": run["archive"], "primary_rows_match": True, "journal_match": True})
         self.assertFalse(compare_with_stored(run, rows, "0" * 64)["journal_match"])
         self.assertFalse(compare_with_stored(run, rows[::-1], run["journal_sha256"])["primary_rows_match"])
+
+    def test_a_platform_whose_detector_table_differs_checks_the_archived_run(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from unittest.mock import patch
+        from . import runner
+
+        out = StringIO()
+        with patch.object(runner, "release_table", return_value=None), redirect_stdout(out):
+            self.assertEqual(runner.main([]), 0)
+        report = json.loads(out.getvalue())
+        self.assertEqual(report["method"], "archived material, every first arrival recomputed")
+        self.assertEqual(report["stored_run"], {"archive": "level2-seed2026120113.npz",
+                                                "primary_rows_match": True, "journal_match": True})
+        self.assertEqual((report["journals"]["productive_updates"], report["journals"]["terminal_seals"]), (7540, 320))
