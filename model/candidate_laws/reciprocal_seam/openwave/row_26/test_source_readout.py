@@ -44,30 +44,33 @@ class UnitComparison(unittest.TestCase):
             services = readout.contacts(archive["neighbors"], archive["reverse"], base, records)
             edges = np.array([(a, b) for _, a, b, _, _ in services])
             seals, transfers = readout.sweep(records[..., 0], services, "native")
-            # Observer 13 owns the pre-existing source experiment's ranging apparatus.
-            lags = (archive["first_receipts"] >> 4)[13]
-            _, panels = readout.survey(lags[None, :], edges, np.diff(seals, axis=1),
+            lags = archive["first_receipts"] >> 4
+            _, panels = readout.survey(lags, edges, np.diff(seals, axis=1),
                                        np.diff(transfers, axis=1), True)
+            # Decode signed transfers from both endpoint receipts, independently of the sweep.
+            def reported_units(stations, slots):
+                words = records[:, :, stations, 4 + slots]
+                return np.where(words & 16, np.where((words & 3) == 2, 1, -1), 0)
+
+            _, a, b, sa, sb = np.array(services).T
+            units = reported_units(a, sa)
+            np.testing.assert_array_equal(units, -reported_units(b, sb))
+            load_change = np.diff(records[..., 1].astype(int), axis=1)
+            transfer_change = np.diff(units, axis=1)
             for menu in panels:
-                exposed = set(map(int, np.flatnonzero(lags < menu["threshold"])))
-                groups = {}
-                for source in range(len(base)):
-                    if source in exposed:
-                        continue
-                    words = []
-                    for arm in records[source]:
-                        signed = []
-                        for _, a, b, sa, sb in services:
-                            if a in exposed and b in exposed:
-                                pair = []
-                                for word in (arm[a, 4 + sa], arm[b, 4 + sb]):
-                                    pair.append((1 if word & 3 == 2 else -1) if word & 16 else 0)
-                                self.assertEqual(pair[0], -pair[1])
-                                signed.append(pair[0])
-                        words.append([int(arm[i, 1]) for i in sorted(exposed)] + signed)
-                    contrast = tuple(int(v) for v in np.diff(words, axis=0).flat)
-                    groups.setdefault(contrast, []).append(source)
-                self.assertEqual(list(groups.values()), menu["classes"]["ordered_seals_and_flows"])
+                exposed = lags[menu["receiver"]] < menu["threshold"]
+                ordered = load_change[:, :, exposed]
+                complete = np.concatenate((ordered, transfer_change[:, :, exposed[a] & exposed[b]]), axis=2)
+                for name, readings in (("ordered_seals_and_flows", complete), ("ordered_unit_seals", ordered),
+                                       ("two_unit_seal", ordered.sum(axis=1))):
+                    groups, silent = {}, []
+                    for source in np.flatnonzero(~exposed):
+                        word = readings[source]
+                        groups.setdefault(word.tobytes(), []).append(int(source))
+                        if not word.any():
+                            silent.append(int(source))
+                    self.assertEqual(list(groups.values()), menu["classes"][name])
+                    self.assertEqual(silent, menu["silent_sources"][name])
 
 
 if __name__ == "__main__":

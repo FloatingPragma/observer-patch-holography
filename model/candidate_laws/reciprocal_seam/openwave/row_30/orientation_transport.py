@@ -180,11 +180,15 @@ def ring(size, a, b, full=False):
     alternating[::2] = (-1.)**cell_index/np.sqrt(cells)
     evolution = np.eye(size, dtype=complex)
     classical = np.eye(size)
+    detector_digest = sha256()
     odd_weight, separation, reverse, all_readings = [], [], [], []
     for n in range(5):
         p, q = probabilities(evolution), classical.copy()
         close(p.sum(axis=0), np.ones(size), "Missing detector address")
         close(q.sum(axis=0), np.ones(size), "Lost unread-environment outcomes")
+        # Bind every address at fixed precision in starting-home then receiver order.
+        for panel in (p, q):
+            detector_digest.update(np.rint(panel.T * 2**36).astype("<u8").tobytes())
         odd_probability = probabilities(evolution @ alternating)[1::2].sum()
         close(odd_probability, np.sin(n*(a-b))**2, "Alternating input odd-site reading")
         odd_weight.append(round(float(odd_probability), 10))
@@ -198,7 +202,8 @@ def ring(size, a, b, full=False):
                                  "site_copied_after_each_matching": q.T.round(12).tolist()})
         evolution = period @ evolution
         classical = markov @ classical
-    result = {"eigenphases_per_period": bands, "alternating_preparation_odd_probability": odd_weight,
+    result = {"every_detector_q36_u64le_sha256": detector_digest.hexdigest(),
+              "eigenphases_per_period": bands, "alternating_preparation_odd_probability": odd_weight,
               "max_localized_total_variation_after_copy": separation, "min_copied_reverse_return": reverse}
     if full:
         result["every_start_and_receiver"] = all_readings

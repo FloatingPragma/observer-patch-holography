@@ -179,7 +179,7 @@ def run(full=False):
               ("dual_drive_half_turn", turns[0], ref@ref@turns[0], "coherent")]
     rng = np.random.Generator(np.random.PCG64(SEED))
     digest = sha256()
-    tables, measured, controls = {}, {}, {}
+    tables, inferred, sampled, controls = {}, {}, {}, {}
     # Each menu uses eight signed statistics in [-1,1]. Rounding a cumulative
     # cut to a grid point perturbs the mean of any signed six-bin read by <=5/GRID.
     radius = sqrt(2*log(2*8*len(menus)/0.01)/SHOTS) + 5/GRID
@@ -187,27 +187,37 @@ def run(full=False):
     for name, u, v, law in menus:
         panel = read_law(write, heralds, u, v, ref, law)
         exact = decode(panel)
+        inferred[name] = exact
         target = u.conj().T @ v if law == "coherent" else (0*EYE if law == "coin_copy" else (1+1j)*EYE)
         require(np.linalg.norm(exact-target) < 1e-12, "Phase meter fails the gate or control")
         counts = draw(panel, rng)
         digest.update(counts.astype("<u4").tobytes())
         if full:
             tables[name] = counts.tolist()
-        measured[name] = decode(counts/SHOTS)
-        require(np.linalg.norm(measured[name]-exact) <= matrix_error, "Phase outside simultaneous interval")
+        sampled[name] = decode(counts/SHOTS)
+        require(np.linalg.norm(sampled[name]-exact) <= matrix_error, "Sampler outside simultaneous interval")
         if "/" not in name:
             controls[name] = [round(float(panel[2,k,:,1].sum()), 12) for k in range(2)]
     limit = 3*matrix_error + matrix_error**2
     # Every dual drive is held out of the one-ended calibration.
-    misses = [np.linalg.norm(measured[f"both/{a}/{b}"] - measured[f"home/{a}"]@measured[f"peer/{b}"], ord=2)
-              for a,b in product(range(12), repeat=2)]
-    altered = np.linalg.norm(measured["dual_drive_half_turn"]-measured["home/0"]@measured["peer/0"], ord=2)
+    def composition_error(readings, setting, a, b):
+        prediction = readings[f"home/{a}"] @ readings[f"peer/{b}"]
+        return np.linalg.norm(readings[setting] - prediction, ord=2)
+
+    settings = [(f"both/{a}/{b}", a, b) for a, b in product(range(12), repeat=2)]
+    require(all(composition_error(inferred, *setting) < 1e-12 for setting in settings)
+            and abs(composition_error(inferred, "dual_drive_half_turn", 0, 0) - 2) < 1e-12,
+            "Calculated joint probabilities fail the one-site composition or its half-turn control")
+    misses = [composition_error(sampled, *setting) for setting in settings]
+    altered = composition_error(sampled, "dual_drive_half_turn", 0, 0)
     require(max(misses) <= limit < altered, "One-end calibrations failed to discriminate the held programs")
     out = {"source_home_peer_partner": list(addresses), "staged_source_sha256": STAGED_HASH,
            "reference_ports_positive_pi_over_6": word,
            "joint_indices": ["X/Y/Z", "idle/peer_quarter", "minus/outside/plus", "nonblank/blank"],
            "menus": len(menus), "shots_per_axis_and_reference": SHOTS, "pcg64_seed": SEED,
-           "total_fresh_replica_trials": len(menus)*6*SHOTS, "all_joint_counts_u32le_sha256": digest.hexdigest(),
+           "seeded_draws_from_calculated_probabilities": len(menus)*6*SHOTS,
+           "all_joint_counts_u32le_sha256": digest.hexdigest(),
+           "calculated_joint_half_turn_distance": 2,
            "held_dual_settings": len(misses), "maximum_held_operator_discrepancy": round(float(max(misses)), 8),
            "joint_half_turn_discrepancy": round(float(altered), 8), "family_error": 0.01,
            "held_operator_error_bound": round(float(limit), 8),

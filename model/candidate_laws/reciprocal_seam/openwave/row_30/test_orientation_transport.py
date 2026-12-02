@@ -5,7 +5,7 @@ import numpy as np
 import sympy as sp
 
 from model.candidate_laws.reciprocal_seam.openwave.row_30.orientation_transport import (
-    charged_write, native_blocks, ring, selected_cycle, signed_service,
+    charged_write, native_blocks, readout, ring, selected_cycle, signed_service,
 )
 from model.candidate_laws.reciprocal_seam.openwave.row_26.source_readout import sweep
 
@@ -63,6 +63,32 @@ class TransportTest(unittest.TestCase):
                 p = np.array(exposure[name])
                 self.assertEqual(p.shape, (8, 8))
                 np.testing.assert_allclose(p.sum(axis=1), 1, atol=1e-10)
+
+    def test_all_labelled_detections_against_local_path_sums(self):
+        experiment = readout(full=True)
+        homes = [1, 18, 28, 31, 30, 69, 49, 46, 64, 67, 66, 25]
+        self.assertEqual(experiment["level1_enrolled_cycle"], homes)
+        idle = (1, 0)
+        sixth = (np.sqrt(3)/2, .5)
+        third = (.5, np.sqrt(3)/2)
+        for law, steps in (("ordinary", (idle, idle)), ("uniform_drive", (sixth, sixth)),
+                           ("dimerized_drive", (sixth, third))):
+            for start, source in enumerate(homes):
+                amplitudes = {home: complex(home == source) for home in homes}
+                copied = {home: float(home == source) for home in homes}
+                for period, record in enumerate(experiment["rings"][law]["every_start_and_receiver"]):
+                    self.assertEqual(record["periods"], period)
+                    np.testing.assert_allclose(record["coherent"][start],
+                                               [abs(amplitudes[h])**2 for h in homes], rtol=0, atol=6e-13)
+                    np.testing.assert_allclose(record["site_copied_after_each_matching"][start],
+                                               [copied[h] for h in homes], rtol=0, atol=6e-13)
+                    for parity, (stay, hop) in enumerate(steps):
+                        for i in range(parity, len(homes), 2):
+                            left, right = homes[i], homes[(i+1) % len(homes)]
+                            x, y = amplitudes[left], amplitudes[right]
+                            amplitudes[left], amplitudes[right] = stay*x - 1j*hop*y, stay*y - 1j*hop*x
+                            p, q = copied[left], copied[right]
+                            copied[left], copied[right] = stay**2*p + hop**2*q, stay**2*q + hop**2*p
 
 
 if __name__ == "__main__":

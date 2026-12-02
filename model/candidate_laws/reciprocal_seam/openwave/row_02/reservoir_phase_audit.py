@@ -41,6 +41,22 @@ class PhaseAudit(unittest.TestCase):
         np.testing.assert_allclose(meter.decode(one), phase, atol=1e-14)
         np.testing.assert_allclose(meter.decode(other), phase.conj(), atol=1e-14)
 
+    def test_every_joint_drive_against_a_two_stock_singlet(self):
+        singlet = np.array([0, 1, -1, 0]) / np.sqrt(2)
+        turns = meter.calibrated_turns()[0][::2]
+        for u in turns:
+            for v in turns:
+                joint = self.panels(u, v)
+                for setting, phase in enumerate((1, -1j)):
+                    for blank, relative_sign in enumerate((-1, 1)):
+                        branch = (np.kron((u + relative_sign*phase*v)/2, meter.EYE) @ singlet).reshape(2, 2)
+                        for axis, pauli in enumerate(meter.PAULI):
+                            for sign, index in ((-1, 0), (1, 2)):
+                                projector = (meter.EYE + sign*pauli)/2
+                                probability = np.linalg.norm(branch @ projector.T)**2
+                                self.assertAlmostEqual(joint[axis, setting, index, blank], probability, delta=1e-13)
+                            self.assertEqual(joint[axis, setting, 1, blank], 0)
+
     def test_complete_record_quotient(self):
         # Noncommuting gates test both side and order of the invisible common action.
         x, y, z = meter.PAULI
