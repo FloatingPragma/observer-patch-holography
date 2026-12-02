@@ -97,7 +97,72 @@ Report counting and calibration intervals jointly, including the common blank. I
 
 The ratio of the blank-subtracted two-copy and one-copy readings uses the same energy unit. An absolute second and a photon flight time are unnecessary for this comparison. On Level 202, include the full causal support of both preparations, all reference loads and the controls within the certified patch, or prove the transfer from a smaller construction. Journal versions label deliveries. Increasing their count alone supplies no rest-energy reading. [Level 202 coverage](../../v3/runs/level202-r3000/level202-central.json) · [Clock calibration](../../v3/clocks/UNITS.md)
 
+## Weighing the interaction with two compensators
+
+The four complete v3 spheres retain 302 strict formations. On a replica of
+each recorded pre-contact cut, a vacancy and a double serve as the two charge
+references. Their native write gives the two weak stocks. The local Z readers
+have two joint outcomes of probability one half each. One gives charge
+changes `(-1,+1)` in units of the calibrated charge and the other gives
+`(0,0)`. The positive change takes the double's charge from −1 to zero. A
+positive increment relative to that reservoir supplies no positive charge
+relative to the vacuum. [Source and complete joint outcomes](reservoir-balance.json)
+
+The stock permutation interchanges vacancy with double and weak-up with
+weak-down, fixing the three colour stocks. On a written collar of signed
+contrast `d`, reverse the contrast, toggle the coin for odd `d` and multiply
+the amplitude by −1 for `|d|=2`. This intertwines all 49 blank-input
+columns of the seven-stock write, hence their coherent combinations. Omitting
+the strict sign gives an orthogonal output on an equal coherent combination
+of the vacancy/double and weak-up/weak-down input words. Electrical charge
+reflected about a constant on the complete stock would require equal
+multiplicities at its two spectral endpoints. The calibrated seven-stock
+reader gives two at −1 and three at +1/3. Its charge-reflection identity
+`Q(Cs) = −1 − Q(s)` applies on the vacancy, weak and double subspace.
+
+The work test places one unit-load compensator next to either end of the
+forming seam. All four stations are distinct and only the forming seam crosses
+between the two switch pairs. Each local switch exchanges the stock with its
+compensator and couples to its own weight, initially at two half-units on the
+existing nine-level ladder. Both directions use the same enrolled graph and
+outside loads at the native dependency rank. These are added probes on copies
+of the recorded cut. The archive supplies the enrolled contacts, order and
+local loads. On a stock basis word, the probe swaps the entire two labels if
+the new weight fits and otherwise leaves both labels and the weight in place.
+This defines an involution, including the exchange of different labels at
+equal load. Its linear extension preserves coherent inputs and any spectator.
+The replay checks its sharp-load projection for all 49 stock pairs, nine
+weight levels, 81 exterior load patterns and both work meters.
+[Work apparatus](../../v3/thermal_probes/work/work_probe.py)
+
+Denote the combined weight gain by `W`. The two independent switches define
+`W(both) − W(left) − W(right) + W(neither)`. All one-site terms and all bonds
+touching at most one switch cancel. The sole crossing bond reads
+complementary loads initially and ordinary loads after either switch.
+Its contribution to the mixed **weight gain** is −1 half-unit. The site
+probe gives zero. At the registered reserve all 536 qualifying fixtures
+at 247 births give these values. The remaining 404 neighbor pairs fail the
+unit-load requirement. Running both orders reaches identical final stocks,
+with one half-unit assigned to different local weights in the bond model.
+Reversing the strokes restores both weights and all four loads. The receipt
+includes the lower and upper weight-boundary controls and their refusals.
+
+Reflecting all source and surrounding loads preserves both work readings.
+Reflecting the two incoming loads alone changes the bond reading at 160 of
+302 formations. A common shift of the energy by `μ × total load` cancels
+from every closed work reading, including the interaction contrast. In the
+site probe the endpoint energy changes are `(−1,−1)` in half-units. Adding
+`2 × load` gives `(+1,−3)` with the same pair release of two half-units.
+The measurements distinguish a term shared by the two endpoints from a
+sum of one-site energies under a specified probe. Selecting the physical
+energy law and fixing a one-source rest-energy reference remain open.
+[Replay and controls](reservoir_balance.py)
+
 ## Reproduction
+
+```bash
+python -O -m model.candidate_laws.reciprocal_seam.openwave.row_02.reservoir_balance --verify
+```
 
 Use Python 3.11 or later with the repository's scientific Python dependencies and a C++ compiler for the work-probe replay. The Atlas download overlays the row directory on the [RER source checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/b7e996d17a773a14f948ca9ab3319b39a42fd64b). From the checkout root run the commands below. The herald calculation reads the supplied core receipt. To verify its native inputs, supply the Level 202 material directory containing `rows.u8`, `neighbors.u32`, `core-mask.u8` and `keys.u64`. The work probe builds its calibration table or accepts its hash-verified binary with `--tables PATH`. [Level 202 data](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3-level202)
 
@@ -117,3 +182,16 @@ python -B -m "$row.staged_motion" /path/to/level202-r3000/material --verify
 ```
 
 The Atlas archive also includes the [regional split-charge experiment](../row_01/README.md) on these formations. To check the recoil inference with the repository’s Lean toolchain, run `lake build ObserverPatchHolography.EinsteinBranch.RecordMass` in `Lean/`, then `lake env lean ../model/candidate_laws/reciprocal_seam/openwave/row_02/RecoilReadout.lean` there.
+## Relative phase during the native weak–vacancy contact
+
+The Level 202 service from **1597149965** to the vacant **1597149962** supplies two coherent alternatives during its write. On replicas, apply a weak port turn $U$ at the source and $V$ at the peer while the collar is written. Both turns fix a vacancy. The inverse write returns the collar to blank with amplitude $(U+V)/2$ on the tagged weak stock. The complementary amplitude is $(U-V)/2$. Contracting the written state against all 49 possible blank inputs and the complementary coin subspace accounts for both outcomes. The original higher-address partner at **1597149967** supplies an X, Y or Z sign. [Archived contact](staged-motion.json) · [Native projection and joint measurement](reservoir_phase.py)
+
+Score blank as +1 and nonblank as −1. With the singlet partner read along axis $i$, the mean score gives the real scalar coefficient of $C=U^\dagger V$ in the Pauli basis. The negative mean of score times partner sign gives the real coefficient of $\sigma_i$. Three pairs of positive π/6 pulses on antipodal ports 0 and 3 multiply the peer's weak stock by −i. Repeating the measurements with that reference gives the imaginary coefficients. Thus two unitary programs give identical joint records exactly when their relative matrices agree. Equivalently, the two site operations can acquire the same extra left multiplication. Applying the quarter turn at the source, at the peer and at both gives respective referenced blank probabilities 1, 0 and ½.
+
+Single-site readings on all twelve ports predicted all **144** two-site readings. The largest observed operator discrepancy was **0.03891** within a simultaneous 99% bound of **0.24090**. An extra relative half turn active only under the joint drive missed the prediction by **2.00776**. Copying the route coin to an unread record gave blank probability ½ for both references. Parking the stock at the source instead gave 1 for both. The 175 settings used **68,812,800** fresh simulated replicas, retaining both collar outcomes and all partner outcomes. The pulses, quarter-turn reference and final collar reader are supplied apparatus. A free energy contrast would require a phase accumulated under undriven dynamics over an independently read interval. A spatially uniform weak-stock phase cancels from this experiment. [Counts and controls](reservoir_phase.json) · [Hostile checks](reservoir_phase_audit.py)
+
+```sh
+row=model.candidate_laws.reciprocal_seam.openwave.row_02
+python -B -O -m "$row.reservoir_phase" --verify
+python -B -O -m "$row.reservoir_phase_audit"
+```

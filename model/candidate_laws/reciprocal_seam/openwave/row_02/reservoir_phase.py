@@ -18,6 +18,7 @@ from model.experiments.joined_seam.current_epoch import oriented_cell_frames
 from model.experiments.joined_seam.replay import DOUBLE, LOADS, VACANT, WEAK_DOWN, WEAK_UP, charged_write
 from ..row_01.regional_moments import PAULI, calibrated_turns
 from ..row_04.exact_release import verify as verify_release
+from ..row_04.free_meter import effects
 from .common_port import strict_components
 from .herald import HERE, require
 
@@ -42,13 +43,16 @@ def source():
     require(site["formation_rank"] == pair["formation_rank"] < site["service_rank"]
             and site["native_operands_high_ballot_then_low"] == [home, peer]
             and site["sharp_input_candidate_then_receiver"] == [1, 0], "Not the named weak/vacancy write")
+    require(any(contact["peer_offset"] == peer and contact["rank"] == site["service_rank"]
+                and (contact["own_load"], contact["peer_load"], contact["decision"]) == (1, 0, "quiet")
+                for contact in pair["later_contacts_by_endpoint"][0]), "Formation has no such quiet service")
     components = strict_components(*(DOUBLE if q == 2 else VACANT for q in pair["formation_loads"]))
     rho = np.array(sum((v * v.H for v in components.values()), sp.zeros(4)), dtype=complex)
     prepared = []
-    for axis in PAULI:
+    for axis, meter in zip(PAULI, effects(), strict=True):
         states = []
-        for sign in LABELS:
-            tag = (EYE + sign*axis)/2 if sign else 0*EYE
+        for sign, effect in zip(LABELS, meter, strict=True):
+            tag = effect[np.ix_(WEAK, WEAK)]
             joint = np.kron(EYE, tag) @ rho
             substate = np.trace(joint.reshape(2, 2, 2, 2), axis1=1, axis2=3)
             target = (EYE - sign*axis)/4 if sign else 0*EYE

@@ -1,0 +1,62 @@
+{
+  "source_home_peer_partner": [
+    1597149965,
+    1597149962,
+    1597149967
+  ],
+  "staged_source_sha256": "5af5bdddec69a775663aff3e461263326f771ec0392ecb940d13fa6989dc4fbb",
+  "reference_ports_positive_pi_over_6": [
+    0,
+    3,
+    0,
+    3,
+    0,
+    3
+  ],
+  "joint_indices": [
+    "X/Y/Z",
+    "idle/peer_quarter",
+    "minus/outside/plus",
+    "nonblank/blank"
+  ],
+  "menus": 175,
+  "shots_per_axis_and_reference": 65536,
+  "pcg64_seed": 2026120217,
+  "total_fresh_replica_trials": 68812800,
+  "all_joint_counts_u32le_sha256": "f846dcf25e7f568a4a00da512a5781b208e3820f0332719799a07862ff3432ac",
+  "held_dual_settings": 144,
+  "maximum_held_operator_discrepancy": 0.03890455,
+  "joint_half_turn_discrepancy": 2.00775556,
+  "family_error": 0.01,
+  "held_operator_error_bound": 0.24089782,
+  "control_unconditional_blank_idle_then_peer_reference": {
+    "idle": [
+      1.0,
+      0.5
+    ],
+    "home_quarter": [
+      0.5,
+      1.0
+    ],
+    "peer_quarter": [
+      0.5,
+      0.0
+    ],
+    "common_quarter": [
+      1.0,
+      0.5
+    ],
+    "copied_idle": [
+      0.5,
+      0.5
+    ],
+    "parked_idle": [
+      1.0,
+      1.0
+    ],
+    "dual_drive_half_turn": [
+      0.0,
+      0.5
+    ]
+  }
+}

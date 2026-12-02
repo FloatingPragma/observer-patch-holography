@@ -1,0 +1,741 @@
+{
+  "stock_readings": {
+    "columns": 49,
+    "wrong_coin_columns": 20,
+    "wrong_strict_phase_columns": 2,
+    "coherent_control_overlap": "0",
+    "charge_in_thirds": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      -3,
+      -3
+    ],
+    "z_joint_minus_outside_plus": [
+      [
+        "0",
+        "0",
+        "1/2"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/2",
+        "0",
+        "0"
+      ]
+    ],
+    "relative_increments_in_thirds": [
+      [
+        -3,
+        3,
+        "1/2"
+      ],
+      [
+        0,
+        0,
+        "1/2"
+      ]
+    ]
+  },
+  "weighted_stock_switch_basis_checks": 71442,
+  "levels": [
+    {
+      "level": 1,
+      "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "strict_births": 3,
+      "direct_refused_across_all_reserves": {
+        "bond": 4,
+        "site": 6
+      },
+      "bond_gain_global_and_local_reflection": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "births_with_fixture": 1,
+      "fixture_selection": {
+        "eligible": 1,
+        "nonunit_compensator": 9
+      },
+      "four_arm_outputs_model_reserve_mixed_gain_refused_strokes_count": [
+        [
+          "bond",
+          0,
+          -1,
+          0,
+          1
+        ],
+        [
+          "bond",
+          2,
+          -1,
+          0,
+          1
+        ],
+        [
+          "bond",
+          8,
+          0,
+          6,
+          1
+        ],
+        [
+          "site",
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          "site",
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          "site",
+          8,
+          0,
+          0,
+          1
+        ]
+      ],
+      "first_fixture": {
+        "rank": 8,
+        "nodes": [
+          66,
+          67,
+          25,
+          27
+        ],
+        "final_weights": {
+          "site": {
+            "sham": [
+              2,
+              2
+            ],
+            "0": [
+              2,
+              2
+            ],
+            "1": [
+              2,
+              2
+            ],
+            "0/1": [
+              2,
+              2
+            ],
+            "1/0": [
+              2,
+              2
+            ]
+          },
+          "bond": {
+            "sham": [
+              2,
+              2
+            ],
+            "0": [
+              3,
+              2
+            ],
+            "1": [
+              2,
+              3
+            ],
+            "0/1": [
+              3,
+              2
+            ],
+            "1/0": [
+              2,
+              3
+            ]
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "strict_births": 20,
+      "direct_refused_across_all_reserves": {
+        "bond": 28,
+        "site": 40
+      },
+      "bond_gain_global_and_local_reflection": [
+        [
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "births_with_fixture": 15,
+      "fixture_selection": {
+        "eligible": 29,
+        "nonunit_compensator": 34
+      },
+      "four_arm_outputs_model_reserve_mixed_gain_refused_strokes_count": [
+        [
+          "bond",
+          0,
+          -1,
+          0,
+          25
+        ],
+        [
+          "bond",
+          0,
+          -1,
+          1,
+          2
+        ],
+        [
+          "bond",
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          "bond",
+          2,
+          -1,
+          0,
+          29
+        ],
+        [
+          "bond",
+          8,
+          0,
+          2,
+          4
+        ],
+        [
+          "bond",
+          8,
+          0,
+          6,
+          25
+        ],
+        [
+          "site",
+          0,
+          0,
+          0,
+          29
+        ],
+        [
+          "site",
+          2,
+          0,
+          0,
+          29
+        ],
+        [
+          "site",
+          8,
+          0,
+          0,
+          29
+        ]
+      ],
+      "first_fixture": {
+        "rank": 2,
+        "nodes": [
+          28,
+          22,
+          17,
+          2
+        ],
+        "final_weights": {
+          "site": {
+            "sham": [
+              2,
+              2
+            ],
+            "0": [
+              2,
+              2
+            ],
+            "1": [
+              2,
+              2
+            ],
+            "0/1": [
+              2,
+              2
+            ],
+            "1/0": [
+              2,
+              2
+            ]
+          },
+          "bond": {
+            "sham": [
+              2,
+              2
+            ],
+            "0": [
+              3,
+              2
+            ],
+            "1": [
+              2,
+              3
+            ],
+            "0/1": [
+              3,
+              2
+            ],
+            "1/0": [
+              2,
+              3
+            ]
+          }
+        }
+      }
+    },
+    {
+      "level": 3,
+      "archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "strict_births": 61,
+      "direct_refused_across_all_reserves": {
+        "bond": 82,
+        "site": 122
+      },
+      "bond_gain_global_and_local_reflection": [
+        [
+          1,
+          1,
+          21
+        ],
+        [
+          1,
+          2,
+          21
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          7
+        ],
+        [
+          2,
+          2,
+          7
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "births_with_fixture": 49,
+      "fixture_selection": {
+        "eligible": 96,
+        "nonunit_compensator": 85
+      },
+      "four_arm_outputs_model_reserve_mixed_gain_refused_strokes_count": [
+        [
+          "bond",
+          0,
+          -1,
+          0,
+          71
+        ],
+        [
+          "bond",
+          0,
+          -1,
+          1,
+          7
+        ],
+        [
+          "bond",
+          0,
+          0,
+          1,
+          16
+        ],
+        [
+          "bond",
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          "bond",
+          2,
+          -1,
+          0,
+          96
+        ],
+        [
+          "bond",
+          8,
+          -1,
+          0,
+          2
+        ],
+        [
+          "bond",
+          8,
+          0,
+          2,
+          21
+        ],
+        [
+          "bond",
+          8,
+          0,
+          3,
+          2
+        ],
+        [
+          "bond",
+          8,
+          0,
+          6,
+          71
+        ],
+        [
+          "site",
+          0,
+          0,
+          0,
+          96
+        ],
+        [
+          "site",
+          2,
+          0,
+          0,
+          96
+        ],
+        [
+          "site",
+          8,
+          0,
+          0,
+          96
+        ]
+      ],
+      "first_fixture": {
+        "rank": 1,
+        "nodes": [
+          204,
+          198,
+          193,
+          130
+        ],
+        "final_weights": {
+          "site": {
+            "sham": [
+              2,
+              2
+            ],
+            "0": [
+              2,
+              2
+            ],
+            "1": [
+              2,
+              2
+            ],
+            "0/1": [
+              2,
+              2
+            ],
+            "1/0": [
+              2,
+              2
+            ]
+          },
+          "bond": {
+            "sham": [
+              2,
+              2
+            ],
+            "0": [
+              3,
+              2
+            ],
+            "1": [
+              2,
+              4
+            ],
+            "0/1": [
+              3,
+              3
+            ],
+            "1/0": [
+              2,
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "level": 4,
+      "archive_sha256": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+      "strict_births": 218,
+      "direct_refused_across_all_reserves": {
+        "bond": 277,
+        "site": 436
+      },
+      "bond_gain_global_and_local_reflection": [
+        [
+          1,
+          1,
+          87
+        ],
+        [
+          1,
+          2,
+          62
+        ],
+        [
+          1,
+          3,
+          16
+        ],
+        [
+          2,
+          1,
+          29
+        ],
+        [
+          2,
+          2,
+          16
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          6
+        ]
+      ],
+      "births_with_fixture": 182,
+      "fixture_selection": {
+        "eligible": 410,
+        "nonunit_compensator": 276
+      },
+      "four_arm_outputs_model_reserve_mixed_gain_refused_strokes_count": [
+        [
+          "bond",
+          0,
+          -1,
+          0,
+          278
+        ],
+        [
+          "bond",
+          0,
+          -1,
+          1,
+          63
+        ],
+        [
+          "bond",
+          0,
+          0,
+          1,
+          45
+        ],
+        [
+          "bond",
+          0,
+          0,
+          2,
+          20
+        ],
+        [
+          "bond",
+          0,
+          0,
+          3,
+          4
+        ],
+        [
+          "bond",
+          2,
+          -1,
+          0,
+          410
+        ],
+        [
+          "bond",
+          8,
+          -1,
+          0,
+          20
+        ],
+        [
+          "bond",
+          8,
+          0,
+          2,
+          103
+        ],
+        [
+          "bond",
+          8,
+          0,
+          3,
+          9
+        ],
+        [
+          "bond",
+          8,
+          0,
+          6,
+          278
+        ],
+        [
+          "site",
+          0,
+          0,
+          0,
+          410
+        ],
+        [
+          "site",
+          2,
+          0,
+          0,
+          410
+        ],
+        [
+          "site",
+          8,
+          0,
+          0,
+          410
+        ]
+      ],
+      "first_fixture": {
+        "rank": 1,
+        "nodes": [
+          613,
+          615,
+          634,
+          637
+        ],
+        "final_weights": {
+          "site": {
+            "sham": [
+              2,
+              2
+            ],
+            "0": [
+              2,
+              2
+            ],
+            "1": [
+              2,
+              2
+            ],
+            "0/1": [
+              2,
+              2
+            ],
+            "1/0": [
+              2,
+              2
+            ]
+          },
+          "bond": {
+            "sham": [
+              2,
+              2
+            ],
+            "0": [
+              3,
+              2
+            ],
+            "1": [
+              2,
+              3
+            ],
+            "0/1": [
+              3,
+              2
+            ],
+            "1/0": [
+              2,
+              3
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
