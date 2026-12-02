@@ -16,6 +16,7 @@ from model.experiments.joined_seam.replay import (
     DOUBLE, LOADS, VACANT, WEAK_DOWN, WEAK_UP, charged_write,
 )
 from ..row_04.exact_release import verify as verify_native_columns
+from .clock_draws import multinomial
 from ..row_30.cross_level import level202_rows
 from ...v3.thermal_probes.work.work_probe import observed
 
@@ -158,7 +159,7 @@ def compare(level, witness, weights):
     ends, birth, loads, later = witness
     require(set(loads) == {0, 2}, "The seed needs a genuine strict birth")
     loads = tuple(loads)
-    rng = np.random.default_rng(np.random.SeedSequence([SEED, level]))
+    rng = np.random.Generator(np.random.PCG64(np.random.SeedSequence([SEED, level])))
     records = []
 
     def panel(stage, depth, site, other, peer_load, q, turns):
@@ -181,7 +182,7 @@ def compare(level, witness, weights):
                     else:
                         probabilities[[0, 2], 1] = float(1-q)/2
                 require(np.all(probabilities >= 0) and probabilities.sum() == 1, "Incomplete readout")
-                histograms.append(rng.multinomial(SHOTS, probabilities.ravel()).reshape(3, 3).tolist())
+                histograms.append(multinomial(rng, SHOTS, probabilities.ravel()).reshape(3, 3).tolist())
             arms[label] = {"correlation_tensor_given_both_weak_XYZ": matrix,
                            "two_quadratures_including_outside": [str(-q * matrix[i][0]) for i in (0, 1)],
                            "XX_YX_signed_histograms": histograms}

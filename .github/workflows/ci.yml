@@ -84,6 +84,18 @@ jobs:
             model/requirements.txt
             model/requirements-tests.txt
       - run: python -m pip install -r model/requirements-tests.txt
+      - name: Reciprocal Seam charged-stock energy and exterior source tests
+        if: matrix.suite == 'replays'
+        run: |
+          rows=model.candidate_laws.reciprocal_seam.openwave
+          python -B -O -W error -m "$rows.row_01.crossing_charge.probe" --verify
+          python -B -O -W error -m "$rows.row_01.crossing_charge.second_moment" --verify
+          python -B -O -W error -m "$rows.row_01.crossing_charge.stored_counts"
+          python -B -O -W error -m "$rows.row_02.balance_laws" --verify
+          python -B -O -W error -m "$rows.row_02.pair_interaction" --verify
+          python -B -O -W error -m "$rows.row_02.stock_flight" --verify
+          python -B -O -W error -m "$rows.row_03.release_clock" --verify
+          python -B -O -W error -m "$rows.row_26.closed_surfaces" --verify
       - name: Fixed carrier, candidate laws and their evaluation
         if: matrix.suite == 'replays'
         run: |

@@ -1,4 +1,10 @@
-"""Distinguish a duty-averaged unit charge from a sharp half response at the peer."""
+"""Distinguish a duty-averaged unit charge from a sharp half response at the peer.
+
+The staged source, signed exposures, seed and six-panel test are fixed in DESIGN.md.
+The predicted moments are known from the charged-write and calibration identities.
+This simulation draws fresh pointers on that source without using the pointer counts
+of the one-turn crossing experiment.
+"""
 
 import argparse
 import json
@@ -6,16 +12,24 @@ from hashlib import sha256
 from math import log, sqrt
 
 import numpy as np
+from ... import receipts
 
-from .probe import HERE, STAGED, TRIALS, calibrated_turns, require
+from model.experiments.joined_seam.replay import charged_write
+from .probe import HERE, STAGED, TRIALS, calibrated_turns, exact_reduction, require
 
 SEED = 202612020143
 
 
 def run():
-    crossing = json.loads((HERE / "results.json").read_text())
-    require(crossing["earlier_staged_receipt_sha256"] == sha256(STAGED.read_bytes()).hexdigest(),
-            "Crossing or signal source differs")
+    raw = STAGED.read_bytes()
+    digest = sha256(raw).hexdigest()
+    require(digest == "5af5bdddec69a775663aff3e461263326f771ec0392ecb940d13fa6989dc4fbb",
+            "The Level 202 staged vacancy source differs")
+    source = json.loads(raw)
+    sites = [source[k] for k in ("original_held_partner", "candidate", "vacant_receiver")]
+    # For every weak input this evaluates W* U W on the blank collar, giving
+    # (I+U)/2 for any peer turn U, including a product of two turns on one path.
+    checked = exact_reduction(charged_write, parked=False)
     turns, weights, _ = calibrated_turns()
     # At the stage half the amplitude weight has arrived at the peer.
     # The other half of the weight still has a vacuum at that peer.
@@ -35,7 +49,7 @@ def run():
             double = (1 + ordered[:, :, code, code].real) / 2
         targets = ((-0.5, 0.5), (0, 0), (-0.5, 0.25))[arm]
         measured = {}
-        rng = np.random.default_rng(np.random.SeedSequence([SEED, arm]))
+        rng = np.random.Generator(np.random.PCG64(np.random.SeedSequence([SEED, arm])))
         for label, scores, coeff, target in zip(("mean", "square"), (single, double),
                                                (weights, coeffs), targets, strict=True):
             require(abs(np.sum(scores*coeff) - target) <= 1e-12,
@@ -51,7 +65,9 @@ def run():
             measured[label] = {"computed":target, "sampled":estimate, "halfwidth":radius,
                                "plus_counts_in_port_sign_order":plus.tolist()}
         conditions.append({"arm": name, "measured": measured})
-    return {"seed": SEED, "draws_per_word": TRIALS, "sites_herald_source_peer": crossing["sites_herald_source_peer"],
+    return {"seed": SEED, "sampler": "PCG64 SeedSequence([seed, arm]), binomial per signed word",
+            "draws_per_word": TRIALS, "sites_herald_source_peer": sites,
+            "staged_motion_sha256": digest, "verified_native_blank_matrix_entries": checked,
             "pulse_order":"ports 0 through 11, positive then negative pi/6; both turns in one X path",
             "counts":"minus count equals 4096 minus plus count for every setting",
             "conditions":conditions}
@@ -63,7 +79,7 @@ if __name__ == "__main__":
     args = cli.parse_args()
     result = run()
     if args.verify:
-        require(result == json.loads((HERE / "squared-charge.json").read_text()), "Second-moment receipt differs")
+        require(receipts.matches(HERE / "squared-charge.json", result), "Second-moment receipt differs")
         print("Verified native and reference first and second charge moments.")
     else:
         print(json.dumps(result, indent=2))
