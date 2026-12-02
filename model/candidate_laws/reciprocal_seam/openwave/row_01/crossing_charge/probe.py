@@ -2,6 +2,7 @@
 
 import argparse
 from collections import defaultdict
+from fractions import Fraction
 from hashlib import sha256
 from itertools import product
 import json
@@ -14,7 +15,9 @@ import sympy as sp
 from model.experiments.joined_seam.replay import (
     LOADS, VACANT, WEAK_DOWN, WEAK_UP, charged_write,
 )
+from tools.strict_json import load
 from ...row_02.herald import require
+from ...row_03.clock_draws import ordered_counts
 from ..regional_moments import calibrated_turns
 
 HERE = Path(__file__).resolve().parent
@@ -71,7 +74,20 @@ def exact_reduction(write, parked):
     return checked
 
 
-def run():
+def squared_norm(vector):
+    """Binary64 real and imaginary dot products with one rounding per multiply-add."""
+    def squares(parts):
+        total = 0.
+        for component in parts:
+            # Emulate fused multiply-add exactly, including on Python 3.12.
+            total = float(Fraction(float(component))**2 + Fraction(total))
+        return total
+    return squares(vector.real) + squares(vector.imag)
+
+
+def run(*, native_arithmetic=False):
+    norm = (lambda v: np.vdot(v, v).real) if native_arithmetic else squared_norm
+    draw = np.random.Generator.multinomial if native_arithmetic else ordered_counts
     # The staged receipt was obtained from authenticated native archives.
     earlier = json.loads(STAGED.read_text())
     require(earlier["sharp_input_candidate_then_receiver"] == [1, 0]
@@ -103,7 +119,7 @@ def run():
             failures = observations = 0
             for k, u in enumerate(turns):
                 clean = (s + u @ s)/2 if cut == "native_stage" else s
-                failure = 1 - np.vdot(clean, clean).real
+                failure = 1 - norm(clean)
                 overlap = np.vdot(s, clean)
                 # Only the arm with a turn can leave the original blank sector.
                 require(abs(failure/2 - (1-overlap.real)/2) < 1e-12,
@@ -113,10 +129,10 @@ def run():
                     prob = []
                     for sign in (1, -1):
                         v = (s + sign * factor * clean)/2
-                        prob.extend([np.vdot(v, v).real, failure/4])
+                        prob.extend([norm(v), failure/4])
                     require(min(prob) > -1e-13 and abs(sum(prob)-1) < 1e-12,
                             "Incomplete pointer law")
-                    counts = rng.multinomial(TRIALS, np.maximum(0, prob)).tolist()
+                    counts = draw(rng, TRIALS, np.maximum(0, prob)).tolist()
                     entry[axis] = counts
                     failures += counts[1] + counts[3]
                     observations += TRIALS
@@ -135,13 +151,37 @@ def run():
     return result
 
 
+def verify(archived, calculated):
+    """Compare every count exactly and allow roundoff only in weighted summaries."""
+    def checked_float(stored, computed):
+        # 24 terms, each bounded by |weight| <= 1/3 and |pointer mean| <= 1.
+        # 256 eps bounds even a sequential binary64 reduction at this scale.
+        require(type(stored) is float and abs(stored - computed) <= 256*np.finfo(float).eps,
+                "Derived charge summary differs")
+        return stored
+
+    compared = dict(calculated)
+    compared["conditions"] = [
+        dict(panel, charge_observed=checked_float(stored["charge_observed"], panel["charge_observed"]))
+        for stored, panel in zip(archived["conditions"], calculated["conditions"], strict=True)]
+    require(json.dumps(archived, sort_keys=True, allow_nan=False)
+            == json.dumps(compared, sort_keys=True, allow_nan=False),
+            "Crossing-charge receipt differs")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true")
+    parser.add_argument("--native-arithmetic", action="store_true",
+                        help="Use this installation's original NumPy vdot and multinomial")
     args = parser.parse_args()
-    data = run()
+    data = run(native_arithmetic=args.native_arithmetic)
     if args.verify:
-        require(data == json.loads((HERE / "results.json").read_text()), "Crossing-charge receipt differs")
-        print("Verified the stage and release charge readings and all return outcomes.")
+        archived = load(HERE / "results.json")
+        if args.native_arithmetic:
+            require(archived == data, "Original NumPy acquisition differs from the stored receipt")
+        else:
+            verify(archived, data)
+        print("Verified all 288 signed charge histograms and their weighted summaries.")
     else:
         print(json.dumps(data, indent=2))
