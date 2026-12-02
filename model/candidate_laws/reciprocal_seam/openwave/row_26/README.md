@@ -25,6 +25,22 @@ One assignment uses the flat geometry for every word. A second fixed assignment 
 
 The ambiguity also holds for a **round proper ball**. The 32 radial echoes sample optical radii 1, 2, 3, 4 and 5. Grant all those ranges and all the stationary reflector clocks. Select the ball with optical boundary at \(r=7/2\). In \(3<r<4\), set \(y=r-3\) and use \(h=C y^4(1-y)^4(y-m)\), zero elsewhere. With \(m=196099/514152\), rational integration gives \(\int_0^{7/2}r^2 h(r)\,dr=0\). Choose \(C\) so \(h(7/2)=1\). All sampled clocks keep their rates, and all light paths retain their times. Spherical symmetry makes this centered region a round geodesic ball on the static slice. Its proper volume remains exactly matched. Its proper boundary area changes by the factors **1.041244** and **0.957887** for \(\epsilon=\pm1/16\). This extends the identification test to round geometry; the experiment grants the common optical fit within the selected region. It makes no global embedding claim for the full set of timed routes. [Round-ball integral and boundary clock prediction](regional-ranges.json)
 
+## What if the holographic guide already measures proper radial distance?
+
+On the 80-observer sphere, the added nine-site guide measured two source positions at each endpoint and predicted a third signed detector amplitude on independent samples. We reconstructed all four positions directly from the recorded amplitudes. Grant the guide its strongest radial interpretation for this comparison. Its length measures proper distance along a radius, its clock gives proper time, and its one-dimensional exchange and detector gains are held fixed. What proper boundary area does this determine? [Recorded range measurements](../../v3/spacetime/radial-acquisition.json) · [Independent reconstruction and area comparison](radial-area-test.json)
+
+Use the same central proper time and radial proper coordinate in three static comparison geometries. For a chosen proper radius \(R>0\) and \(y=r/R\), set
+
+\[
+ds^2=-c^2dt^2+dr^2+r^2[1+\epsilon h(y)]d\Omega^2,\qquad
+\epsilon\in\{-1/16,0,1/16\},\qquad
+y^2h(y)=\frac{d}{dy}\frac{8y^5(y^2-1)}{(1+y^2)^4}.
+\]
+
+The primitive vanishes at zero and one, and \(h(1)=1\). The replay checks the derivative and global positivity with integer polynomial coefficients. All stationary clocks and radial null travel times agree. A radial segment has proper length \(\Delta r\) in each geometry, so even perfect radial ranging and every mode of the isolated one-dimensional guide give the same comparison. Every path from the centre to a point at coordinate \(r\) has length at least \(r\), attained by the radial path. The coordinate sphere is therefore the boundary of the same-radius proper ball in each example. Its volume is exactly \(4\pi R^3/3\), since the perturbation integrates to zero. Its area is \(4\pi R^2(1+\epsilon)\).
+
+The example with the smaller sphere area gives \(C/(2\pi R)=0.968246\) around a great circle. The flat example gives 1 and the larger-area example gives 1.030776. An identified great-circle survey independent of the radial guide could distinguish these predictions, even before choosing metres. On a verified round shell, \(A=C^2/\pi\). A proper-volume survey across several nearby radii could instead estimate \(A(R)=V'(R)\). The examples share the volume at the chosen radius; their volume profiles differ. These are kinematic alternatives for the isolated radial instrument and fixed-volume condition. Applying the Einstein tower also requires the law's own stress and stationarity measurements on those regions. [Standard-library replay](radial_area_test.py)
+
 ## The smallest distinguishing readout
 
 A calibrated stationary clock at the centroid of one face compared by frequency transfer to a vertex would distinguish the tetrahedral alternatives. They predict local proper-time rate ratios **1.027040** and **0.971413** in the two word classes, whereas the flat assignment predicts one. For the round-ball alternatives the boundary-to-center clock ratios are **1.020414** and **0.978717**. The same hand requires independent calibration on each preparation. A calibrated material-area measurement on the boundary can also distinguish them. To apply G4 on a physical ball, survey its proper boundary and match its proper volume on the repair-selected regional reference. On the finite word route, the observed equilibrium weights must agree with the exterior completion counts and those counts must satisfy the paper's independently calibrated area–volume identity. Identifying a Newtonian source also needs the independently measured stress and its ordinary coupling. [Stationarity theorem and regional identification](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
@@ -33,4 +49,9 @@ Run from the RER root with Python, NumPy and SciPy.
 
 ```sh
 PYTHONPATH=. python3 -B model/candidate_laws/reciprocal_seam/openwave/row_26/regional_ranging.py
+python3 -S -B model/candidate_laws/reciprocal_seam/openwave/row_26/radial_area_test.py --verify
 ```
+
+## Source-switched exterior measurements
+
+All 80 sources on the complete sphere were switched individually, with a second cohort preserving total inventory. Reciprocal transfer receipts verify local inventory continuity at every observer. The single-source changes reached two enrolled hops. The same records exclude this finite material current as a nonzero shell-independent gravitational flux. [Experiment, shell contrasts and result replay](EXTERIOR_SOURCE.md)

@@ -22,7 +22,7 @@ Each entry names the v3 measurement that would distinguish the earlier proposal 
 
 | Row | Available v3 observer evidence | Missing comparison for this route |
 |---|---|---|
-| 2 · Electron rest energy | A calibrated charged component and a booked hand. A common rest-energy phase cancels. | Identify a released localized branch, anchor one measurement and predict independent recoil or a matter-to-vacuum frequency. |
+| 2 · Electron rest energy | An added inverse repair can empty a tagged charged component into a receiving double. An added launch moves the stock two gateways. Its subsequent quiet primary contacts leave it at the commanded stop. | Independently determine the reservoir cost or measure momentum exchange and kinetic work on the same released excitation. [Recoil experiments and rest-energy criterion](row_02/README.md#recoil-on-the-tagged-level-202-stock) |
 | 5 · Magnetic moment | Reversing or introducing a port pulse changes an internal weak response. | Rotate a physically identified spin in a calibrated magnetic field, read the splitting or Larmor frequency, and normalize by charge and mass. |
 | 13 · Three-quark binding | The prepared code resolves fractional colour-sector electric response. The native formation readout identifies a weak pair. | Read three charged colour constituents on one released bound object and compare breakup with separated fragments. |
 | 14 · Baryon profiles and masses | Signed face walks and charge components are measurable. | On identified proton and neutron candidates, compare rest energies and charge density at independently measured radii. |

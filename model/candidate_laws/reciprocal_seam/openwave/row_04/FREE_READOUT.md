@@ -36,6 +36,23 @@ On the complete 320-observer sphere, the reader searched all 51,040 unordered pa
 
 The X panel located 20 pairs. All 20 passed on Y and Z and matched the 20 recorded formations, including all three that had undergone two further ordinary contacts per endpoint. The product preparation retained the same individual outcome probabilities and yielded zero identified pairs. This establishes that observers can locate the surviving two-site correlation from repeated local measurements, without a partner lookup. A particle interpretation in an individual observer’s effective field history remains open. [Blind search and exact addresses](blind_localization.py)
 
+## Changing the quiet service
+
+The [primary-contact comparison](README.md#primary-contacts) traced how exchanging two single stocks changes their final addresses. Its sharp-load readings agree in both arms. Here observer 0 repeats the Level 2 added-meter protocol on the same sharp preparation. At each of 226 quiet 1,1 services the comparison law exchanges the complete stocks, including their correlations. The same strict write, schedule, local analyzers and classical collection apply. The receiver searches all 50,086 pairs of reachable addresses, with 13 preparations on each of X, Y and Z from the [named-observer experiment](NAMED_OBSERVER.md). The search sees the forwarded signs. Opening the formation receipts afterward identifies which hits coincide with the original edges.
+
+| Read at primary release | Quiet restoration | Quiet exchange |
+|---|---:|---:|
+| Original formation edges found | 20 / 20 | 5 / 20 |
+| Original edges found after further services at both ends | 9 / 9 | 0 / 9 |
+| Original edges found after two further services at each end | 3 / 3 | 0 / 3 |
+| Formed correlations located anywhere in the receiver's component | 20 / 20 | 20 / 20 |
+
+Exchanging the stocks leaves fifteen of the pairs on nonadjacent sites. For instance, the correlation born between 166 and 167 is detected at 164 and 166. Thus persistence of the *local* pair on this window depends on what the quiet service does, even though observer 0 still identifies every correlation somewhere. Removing pair correlation while retaining the two local marginals gives zero identifications anywhere. [All measured addresses](quiet-swap-meter.json) · [Matched replay](quiet_swap_meter.py)
+
+The comparison uses the published simulated meter draws. Its two arms share randomness by stock. With the same effect at every station, a sequence of full exchanges permutes the joint Born distribution exactly. For stock permutation $U_\pi$ and outcome word $s$, $\operatorname{Tr}[(\bigotimes_i E_{s_i})U_\pi\rho U_\pi^*] = \operatorname{Tr}[(U_\pi^*(\bigotimes_i E_{s_i})U_\pi)\rho]$. The replay applies the permutation before routing each signed reading. It checks every sharp service and both copies of every enrolled receipt. The previously known stock trajectories and the published detector data make this a retrospective comparison.
+
+The [compact data](quiet-swap-readings.tsv) give one row per station. Each analyzer column holds thirteen simulated readings in copy order. A dot means the stock fell outside the weak sector. To check an address pair, compare its two sign strings on each axis. Every position must contain one plus and one minus. The three contact columns contain the neighbour, hexadecimal receipt byte and booking depth from the original sharp-material archive. Bits 0–1 encode the station's load, bits 2–3 the peer's load and the high nibble the service decision. Depth zero denotes a refusal. The [standalone check](check_quiet_swap.py) finds the pairs first, then opens those contact columns to score their addresses and later contacts. It reads only the TSV and uses Python's standard library. Regenerating the compact data uses the registered acquisition and meter code.
+
 ## Reproduction
 
 With the pinned RER checkout and NumPy and SymPy, run from the RER root:
@@ -43,6 +60,8 @@ With the pinned RER checkout and NumPy and SymPy, run from the RER root:
 ```sh
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_04.free_meter --verify
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_04.blind_localization
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_04.quiet_swap_meter --verify
+python3 -B model/candidate_laws/reciprocal_seam/openwave/row_04/check_quiet_swap.py
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_04.core_meter LEVEL202_MATERIAL --verify
 python3 -B model/candidate_laws/reciprocal_seam/openwave/row_04/outside_readers.py LEVEL10_MATERIAL LEVEL202_MATERIAL --verify
 ```

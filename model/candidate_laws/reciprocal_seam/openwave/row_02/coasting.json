@@ -1,0 +1,1552 @@
+{
+  "release": "20261201-versioned-v3",
+  "seed": 2026120202,
+  "input_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+  },
+  "selected_sources_receipt_sha256": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+  "native_address_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "protocol": "After the named rank, herald on the original higher endpoint. Insert zero, one or two full local stock SWAPs on enrolled singles before the next original primary rank. Park the mover and complete the remaining original services. Read the local weak Z aperture on validation copies at primary release.",
+  "path_selection": "Lexicographically first two-step route that avoids the herald, has distinct single-load sites at the cut and gives each possible stop a later native contact outside the entire path and herald.",
+  "quiet_identity_basis_columns": 47,
+  "swap_matrix_units_verified": 49,
+  "weight_check": "Both site and enrolled-bond weights were propagated on every single-code basis input and every one of the nine weight rungs at each commanded edge. A SWAP exchanges equal sharp loads.",
+  "detector_order": "Each site's rows condition on lower then upper birth-partner Z. Their columns count lower, outside, upper release readings. The signed contrast is P(lower | upper herald) minus P(lower | lower herald).",
+  "sampling": {
+    "shots_per_station_and_herald": 256,
+    "seed": 2026120227,
+    "generator": "PCG64"
+  },
+  "sources": [
+    {
+      "candidate": 1597149965,
+      "herald": 1597149967,
+      "cut_after_dependency_rank": 1,
+      "route": [
+        1597149965,
+        1597149957,
+        1597149959
+      ],
+      "eligible_two_step_routes": 2,
+      "matched_native_later_contacts": {
+        "1597149965": [
+          {
+            "peer": 1597149962,
+            "rank": 2,
+            "own_load": 1,
+            "peer_load": 0
+          },
+          {
+            "peer": 1597149957,
+            "rank": 3,
+            "own_load": 1,
+            "peer_load": 1
+          }
+        ],
+        "1597149957": [
+          {
+            "peer": 1597149965,
+            "rank": 3,
+            "own_load": 1,
+            "peer_load": 1
+          },
+          {
+            "peer": 1597149959,
+            "rank": 33,
+            "own_load": 1,
+            "peer_load": 1
+          },
+          {
+            "peer": 1597150002,
+            "rank": 36,
+            "own_load": 1,
+            "peer_load": 1
+          }
+        ],
+        "1597149959": [
+          {
+            "peer": 1597149956,
+            "rank": 29,
+            "own_load": 1,
+            "peer_load": 1
+          },
+          {
+            "peer": 1597149958,
+            "rank": 32,
+            "own_load": 1,
+            "peer_load": 2
+          },
+          {
+            "peer": 1597149957,
+            "rank": 33,
+            "own_load": 1,
+            "peer_load": 1
+          }
+        ]
+      },
+      "trials": [
+        {
+          "commanded_swaps": 0,
+          "destination": 1597149965,
+          "later_quiet_contacts_to_fresh_peers": [
+            1597149962
+          ],
+          "site_weight_gain_half_units": 0,
+          "bond_weight_gain_half_units": 0,
+          "nonzero_lower_probability_changes": {
+            "1597149965": 1.0,
+            "1597149967": -1.0
+          },
+          "release_measurements": [
+            {
+              "site": 1597149956,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  47,
+                  153,
+                  56
+                ],
+                [
+                  48,
+                  159,
+                  49
+                ]
+              ]
+            },
+            {
+              "site": 1597149957,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  51,
+                  151,
+                  54
+                ],
+                [
+                  67,
+                  133,
+                  56
+                ]
+              ]
+            },
+            {
+              "site": 1597149958,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149959,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  49,
+                  174,
+                  33
+                ],
+                [
+                  54,
+                  151,
+                  51
+                ]
+              ]
+            },
+            {
+              "site": 1597149962,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149965,
+              "probabilities": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  0,
+                  256
+                ],
+                [
+                  256,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149967,
+              "probabilities": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  256,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  256
+                ]
+              ]
+            },
+            {
+              "site": 1597150002,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  57,
+                  146,
+                  53
+                ],
+                [
+                  60,
+                  151,
+                  45
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "commanded_swaps": 1,
+          "destination": 1597149957,
+          "later_quiet_contacts_to_fresh_peers": [
+            1597150002
+          ],
+          "site_weight_gain_half_units": 0,
+          "bond_weight_gain_half_units": 0,
+          "nonzero_lower_probability_changes": {
+            "1597149957": 1.0,
+            "1597149967": -1.0
+          },
+          "release_measurements": [
+            {
+              "site": 1597149956,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  50,
+                  152,
+                  54
+                ],
+                [
+                  60,
+                  147,
+                  49
+                ]
+              ]
+            },
+            {
+              "site": 1597149957,
+              "probabilities": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  0,
+                  256
+                ],
+                [
+                  256,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149958,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149959,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  42,
+                  161,
+                  53
+                ],
+                [
+                  45,
+                  151,
+                  60
+                ]
+              ]
+            },
+            {
+              "site": 1597149962,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149965,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  49,
+                  153,
+                  54
+                ],
+                [
+                  51,
+                  157,
+                  48
+                ]
+              ]
+            },
+            {
+              "site": 1597149967,
+              "probabilities": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  256,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  256
+                ]
+              ]
+            },
+            {
+              "site": 1597150002,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  51,
+                  153,
+                  52
+                ],
+                [
+                  47,
+                  158,
+                  51
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "commanded_swaps": 2,
+          "destination": 1597149959,
+          "later_quiet_contacts_to_fresh_peers": [
+            1597149956,
+            1597149958
+          ],
+          "site_weight_gain_half_units": 0,
+          "bond_weight_gain_half_units": 0,
+          "nonzero_lower_probability_changes": {
+            "1597149959": 1.0,
+            "1597149967": -1.0
+          },
+          "release_measurements": [
+            {
+              "site": 1597149956,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  49,
+                  144,
+                  63
+                ],
+                [
+                  52,
+                  159,
+                  45
+                ]
+              ]
+            },
+            {
+              "site": 1597149957,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  55,
+                  156,
+                  45
+                ],
+                [
+                  41,
+                  156,
+                  59
+                ]
+              ]
+            },
+            {
+              "site": 1597149958,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149959,
+              "probabilities": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  0,
+                  256
+                ],
+                [
+                  256,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149962,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597149965,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  46,
+                  158,
+                  52
+                ],
+                [
+                  60,
+                  149,
+                  47
+                ]
+              ]
+            },
+            {
+              "site": 1597149967,
+              "probabilities": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  256,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  256
+                ]
+              ]
+            },
+            {
+              "site": 1597150002,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  45,
+                  157,
+                  54
+                ],
+                [
+                  52,
+                  152,
+                  52
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": 1597173462,
+      "herald": 1597173463,
+      "cut_after_dependency_rank": 10,
+      "route": [
+        1597173462,
+        1597173468,
+        1597173471
+      ],
+      "eligible_two_step_routes": 1,
+      "matched_native_later_contacts": {
+        "1597173462": [
+          {
+            "peer": 1597173417,
+            "rank": 29,
+            "own_load": 1,
+            "peer_load": 1
+          },
+          {
+            "peer": 1597173468,
+            "rank": 30,
+            "own_load": 1,
+            "peer_load": 1
+          }
+        ],
+        "1597173468": [
+          {
+            "peer": 1597173471,
+            "rank": 23,
+            "own_load": 1,
+            "peer_load": 1
+          },
+          {
+            "peer": 1597173462,
+            "rank": 30,
+            "own_load": 1,
+            "peer_load": 1
+          },
+          {
+            "peer": 1597173457,
+            "rank": 31,
+            "own_load": 1,
+            "peer_load": 0
+          }
+        ],
+        "1597173471": [
+          {
+            "peer": 1597173469,
+            "rank": 17,
+            "own_load": 1,
+            "peer_load": 1
+          },
+          {
+            "peer": 1597173470,
+            "rank": 19,
+            "own_load": 1,
+            "peer_load": 1
+          },
+          {
+            "peer": 1597173468,
+            "rank": 23,
+            "own_load": 1,
+            "peer_load": 1
+          }
+        ]
+      },
+      "trials": [
+        {
+          "commanded_swaps": 0,
+          "destination": 1597173462,
+          "later_quiet_contacts_to_fresh_peers": [
+            1597173417
+          ],
+          "site_weight_gain_half_units": 0,
+          "bond_weight_gain_half_units": 0,
+          "nonzero_lower_probability_changes": {
+            "1597173462": 1.0,
+            "1597173463": -1.0
+          },
+          "release_measurements": [
+            {
+              "site": 1597173417,
+              "probabilities": [
+                [
+                  0.5,
+                  0.0,
+                  0.5
+                ],
+                [
+                  0.5,
+                  0.0,
+                  0.5
+                ]
+              ],
+              "sample_counts": [
+                [
+                  121,
+                  0,
+                  135
+                ],
+                [
+                  126,
+                  0,
+                  130
+                ]
+              ]
+            },
+            {
+              "site": 1597173457,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597173462,
+              "probabilities": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  0,
+                  256
+                ],
+                [
+                  256,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597173463,
+              "probabilities": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  256,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  256
+                ]
+              ]
+            },
+            {
+              "site": 1597173468,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  52,
+                  159,
+                  45
+                ],
+                [
+                  46,
+                  156,
+                  54
+                ]
+              ]
+            },
+            {
+              "site": 1597173469,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  62,
+                  146,
+                  48
+                ],
+                [
+                  59,
+                  148,
+                  49
+                ]
+              ]
+            },
+            {
+              "site": 1597173470,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  55,
+                  153,
+                  48
+                ],
+                [
+                  59,
+                  145,
+                  52
+                ]
+              ]
+            },
+            {
+              "site": 1597173471,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  45,
+                  172,
+                  39
+                ],
+                [
+                  48,
+                  167,
+                  41
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "commanded_swaps": 1,
+          "destination": 1597173468,
+          "later_quiet_contacts_to_fresh_peers": [
+            1597173457
+          ],
+          "site_weight_gain_half_units": 0,
+          "bond_weight_gain_half_units": 0,
+          "nonzero_lower_probability_changes": {
+            "1597173463": -1.0,
+            "1597173468": 1.0
+          },
+          "release_measurements": [
+            {
+              "site": 1597173417,
+              "probabilities": [
+                [
+                  0.5,
+                  0.0,
+                  0.5
+                ],
+                [
+                  0.5,
+                  0.0,
+                  0.5
+                ]
+              ],
+              "sample_counts": [
+                [
+                  120,
+                  0,
+                  136
+                ],
+                [
+                  130,
+                  0,
+                  126
+                ]
+              ]
+            },
+            {
+              "site": 1597173457,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597173462,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  55,
+                  144,
+                  57
+                ],
+                [
+                  51,
+                  147,
+                  58
+                ]
+              ]
+            },
+            {
+              "site": 1597173463,
+              "probabilities": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  256,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  256
+                ]
+              ]
+            },
+            {
+              "site": 1597173468,
+              "probabilities": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  0,
+                  256
+                ],
+                [
+                  256,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597173469,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  53,
+                  155,
+                  48
+                ],
+                [
+                  36,
+                  171,
+                  49
+                ]
+              ]
+            },
+            {
+              "site": 1597173470,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  43,
+                  156,
+                  57
+                ],
+                [
+                  45,
+                  168,
+                  43
+                ]
+              ]
+            },
+            {
+              "site": 1597173471,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  45,
+                  160,
+                  51
+                ],
+                [
+                  55,
+                  156,
+                  45
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "commanded_swaps": 2,
+          "destination": 1597173471,
+          "later_quiet_contacts_to_fresh_peers": [
+            1597173469,
+            1597173470
+          ],
+          "site_weight_gain_half_units": 0,
+          "bond_weight_gain_half_units": 0,
+          "nonzero_lower_probability_changes": {
+            "1597173463": -1.0,
+            "1597173471": 1.0
+          },
+          "release_measurements": [
+            {
+              "site": 1597173417,
+              "probabilities": [
+                [
+                  0.5,
+                  0.0,
+                  0.5
+                ],
+                [
+                  0.5,
+                  0.0,
+                  0.5
+                ]
+              ],
+              "sample_counts": [
+                [
+                  129,
+                  0,
+                  127
+                ],
+                [
+                  138,
+                  0,
+                  118
+                ]
+              ]
+            },
+            {
+              "site": 1597173457,
+              "probabilities": [
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  256,
+                  0
+                ],
+                [
+                  0,
+                  256,
+                  0
+                ]
+              ]
+            },
+            {
+              "site": 1597173462,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  52,
+                  143,
+                  61
+                ],
+                [
+                  49,
+                  151,
+                  56
+                ]
+              ]
+            },
+            {
+              "site": 1597173463,
+              "probabilities": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  256,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  256
+                ]
+              ]
+            },
+            {
+              "site": 1597173468,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  52,
+                  151,
+                  53
+                ],
+                [
+                  49,
+                  156,
+                  51
+                ]
+              ]
+            },
+            {
+              "site": 1597173469,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  50,
+                  149,
+                  57
+                ],
+                [
+                  67,
+                  141,
+                  48
+                ]
+              ]
+            },
+            {
+              "site": 1597173470,
+              "probabilities": [
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.2,
+                  0.6,
+                  0.2
+                ]
+              ],
+              "sample_counts": [
+                [
+                  45,
+                  157,
+                  54
+                ],
+                [
+                  50,
+                  154,
+                  52
+                ]
+              ]
+            },
+            {
+              "site": 1597173471,
+              "probabilities": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "sample_counts": [
+                [
+                  0,
+                  0,
+                  256
+                ],
+                [
+                  256,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Native primary contact receipts certify the sharp history. The mover and weak meters are additions on simulated replicas. Gate count and dependency rank do not calibrate distance, time, work of the controller or impulse."
+}

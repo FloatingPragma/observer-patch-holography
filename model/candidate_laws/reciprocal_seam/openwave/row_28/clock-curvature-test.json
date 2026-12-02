@@ -1,0 +1,82 @@
+{
+  "central_observer_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "archived_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "level202_material_rows_sha256": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+  "last_central_journal_version": 16,
+  "archived_sharp_readings": 344,
+  "causal_events": 1951,
+  "conditional_direct_returns": 84,
+  "conditional_ordered_transverse_returns": 46,
+  "booked_clock": {
+    "level202_native_bookings": 2438364,
+    "held_out_clock_counts": 32,
+    "level202_to_level10_rate_interval_joint_99": [
+      0.9997525462991054,
+      1.0001856252832553
+    ],
+    "registered_booked_hand_turns_per_pulse": 0.11516563054371162,
+    "detector_model": "At fixed booked exposure e the two probabilities are 1/6 + (cos,sin)(e*pi*rate/6)/(4*sqrt(3)). The candidate metric does not enter either observable.",
+    "count_controls": [
+      {
+        "rate_multiplier": 1.0,
+        "clock_counts_outside_bound": 0
+      },
+      {
+        "rate_multiplier": 0.999,
+        "clock_counts_outside_bound": 13
+      },
+      {
+        "rate_multiplier": 1.001,
+        "clock_counts_outside_bound": 9
+      }
+    ],
+    "sampling_scope": "Count and frequency bounds have simultaneous 99% coverage under the registered source and target detector sampling model and on the registered frequency branch."
+  },
+  "preselected_beacon_offset": 1597151106,
+  "preselected_beacon_7_mark_measured_phase_ratio": 0.99997528,
+  "preselected_beacon_7_mark_ratio_joint_99": [
+    0.99910304,
+    1.00084828
+  ],
+  "beacon_attachment_assumptions": "Reading the separate seven-crest phase ratio as the static lapse would require a stationary beacon, the same freely propagating crests, and both local phase hands independently related to proper time with their relative clock duties known. The all-bookings frequency transfer does not test these local attachments.",
+  "independently_measured_proper_shell_area": null,
+  "hypotheses": [
+    {
+      "geometry": "Minkowski",
+      "hypothetical_horizon_radius_in_c_times_assigned_central_appointment_units": null,
+      "hypothetical_lambda_in_inverse_squared_central_length_units": 0,
+      "maximum_link_flight_in_central_appointment_units": 0.248589584,
+      "snapshot_available_by_next_comparison": true,
+      "direct_and_transverse_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+      "held_out_booked_counts_outside_bound": 0,
+      "static_lapse": 1.0,
+      "static_lapse_within_preselected_beacon_interval_if_hands_are_proper": true,
+      "hypothetical_waist_area_ratio_A4_over_A2": 4.0
+    },
+    {
+      "geometry": "static de Sitter",
+      "hypothetical_horizon_radius_in_c_times_assigned_central_appointment_units": 2,
+      "hypothetical_lambda_in_inverse_squared_central_length_units": 0.75,
+      "maximum_link_flight_in_central_appointment_units": 0.124335504,
+      "snapshot_available_by_next_comparison": true,
+      "direct_and_transverse_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+      "held_out_booked_counts_outside_bound": 0,
+      "static_lapse": 0.999511599,
+      "static_lapse_within_preselected_beacon_interval_if_hands_are_proper": true,
+      "hypothetical_waist_area_ratio_A4_over_A2": 2.716082889
+    },
+    {
+      "geometry": "static de Sitter",
+      "hypothetical_horizon_radius_in_c_times_assigned_central_appointment_units": 4,
+      "hypothetical_lambda_in_inverse_squared_central_length_units": 0.1875,
+      "maximum_link_flight_in_central_appointment_units": 0.248671008,
+      "snapshot_available_by_next_comparison": true,
+      "direct_and_transverse_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+      "held_out_booked_counts_outside_bound": 0,
+      "static_lapse": 0.999511599,
+      "static_lapse_within_preselected_beacon_interval_if_hands_are_proper": true,
+      "hypothetical_waist_area_ratio_A4_over_A2": 3.560085501
+    }
+  ],
+  "scope": "Finite journal and conditional scheduled tags through version 16, booked source clocks at fixed local exposure, and a separate added beacon clock panel. Both 99% enclosures retain their own sampling scopes. No physical proper time, null connection, free-fall distance or horizon was assumed for the data. The example geometries test compatibility of these records, not manifold reconstruction of the whole v3 history."
+}

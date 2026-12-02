@@ -49,7 +49,39 @@ We recovered the frequency independently for two measured stock classes, two clo
 
 This frequency arises in the detector's hand on both the prepared reference and an original weak pair. A rest-energy gap would require a comparison of the excitation with vacuum or a calibrated energy–momentum measurement. These records identify which clock timed the comparison and supply no such rest-energy observable. [Same-stock mass ambiguity and electron search](../observer_tests/matter/ELECTRON_SEARCH.md)
 
+### Transferring a clock reading into seconds
+
+The 3,528,248 outbound reference bookings on Level 10 gave 0.11516563 hand revolutions per booked pulse of π/6, with a joint 99% count enclosure of [0.11515102, 0.11518082] on the registered frequency branch. We used that one calibration to predict all 32 clock-quadrature counts for the Level 202 slice, spanning two stocks and both arms at 2,438,364 appointments. Every count agreed within the simultaneous predictive bound. A 0.1% slower target clock exceeded the bounds on 13 counts and a 0.1% faster target clock exceeded them on nine. Inverting the target counts gives a common Level 202 to Level 10 hand-frequency ratio within [0.99975254, 1.00018563] at joint 99% coverage under the registered counting model. The measurements transfer a booked exposure unit across these two preparations. [Input counts](stock-spectroscopy.json) · [Transfer receipt](frequency-transfer.json) · [Test code](frequency_transfer.py)
+
+Assigning one nominal Planck time per booked pulse gives the instrument hand a conditional frequency of \(2.1361594\times10^{42}\) Hz. Its 99% count enclosure is \([2.135888,2.136442]\times10^{42}\) Hz at the nominal Planck time. CODATA gives a separate standard uncertainty of \(6.0\times10^{-49}\) s on \(t_P\). These bookings measure phases at the material source and carry no independent determination of seconds per pulse. Inferring proper seconds between individual receiver repairs requires a clock reading at each endpoint and a physical duration standard. [Transfer receipt](frequency-transfer.json) · [CODATA Planck time](https://physics.nist.gov/cuu/pdf/all.pdf)
+
+Suppose a booked hand advances by \(d\) revolutions per pulse. Across the same two events, observers count \(M\) revolutions of that hand and \(N\) periods of an independently identified standard of frequency \(F\) hertz. The hand frequency is \(MF/N\) hertz and a pulse lasts \(dN/(MF)\) seconds. The SI second assigns exactly 9,192,631,770 Hz to the unperturbed caesium-133 ground-state hyperfine transition. Using this standard requires identifying the transition and comparing both readings over the same interval. The booked stock records contain a single two-mode hand. [SI second](https://www.bipm.org/en/si-base-units/second) · [OPH physical calibration import](../../../../../Lean/Thermodynamics/PhysicalCalibrationImport.lean)
+
+If the joint measurement encloses \(d\) in \([d_-,d_+]\) and the positive hand frequency in \([f_-,f_+]\) hertz, the pulse duration lies in \([d_-/f_+,d_+/f_-]\) seconds. An observer with that clock calibrated to proper time can assign radar range \(c\Delta t/2\) to a stationary reflector from a return of independently identified light, with turnaround delay removed. Applying this to the native guide requires the release and return to appear on that same clock. [SI metre](https://www.bipm.org/en/si-base-units/metre)
+
+Reproduce the clock transfer from the RER root.
+
+```sh
+python3 -B -m model.candidate_laws.reciprocal_seam.v3.clocks.frequency_transfer
+```
+
 ## What speed observers can determine without choosing a second
+
+### Which clock records accompany the radial guide?
+
+In the 80-observer preparation, receivers 7 and 64 each distinguished two positions on the added wave guide. Dividing each receiver's farther measured range by its nearer one gives 6.900 and 7.256 respectively. Dividing the far lower bound by the near upper bound, and the far upper bound by the near lower bound, gives joint 99% enclosures of [5.768, 8.739] and [6.087, 9.101]. Both cover the independent seven-to-one path ratio. A uniform change of the length unit cancels from this observable. [Guide acquisitions and their scope](../spacetime/RADIAL_FIELD_EXPERIMENT.md) · [Fractional range and uncertainty proof](../../../../../Lean/Geometry/RadialModeReadout.lean)
+
+We decoded the native terminal records and the two source arrivals at these exact four addresses, using the same 80-observer archive digest as the guide experiment. Sources 5 and 67 each recorded port-zero clock comparisons at raw and corrected exposures of 98 and 182 units of π/6. Each receiver held its nearby source’s detector comparison copy. Neither receiving row contained a local terminal clock acquisition. The near and far sharp reports first appeared at journal versions 1 and 7 for each receiver. The guide sampled phase at a supplied common dwell. These data yield four fitted ranges and no receiver-clock measurement of the associated flight times. [Native receiver record format](../../coupled/row_schema.json) · [Endpoint readout and conditional SI values](radial-clock-comparison.json) · [Reproduction](radial_clock_comparison.py)
+
+For a numerical illustration, suppose an independently identified null signal traverses one guide seam per pulse and assign one Planck time to each pulse. The fitted source-5 ranges would then be \(1.642\times10^{-35}\) m at receiver 7 and \(1.135\times10^{-34}\) m at receiver 64. Conditional on that conversion, their respective 99% detector intervals are \([1.328,1.920]\times10^{-35}\) m and \([1.107,1.168]\times10^{-34}\) m. These bounds treat the adopted nominal Planck time as fixed and describe the guide's measurement error. Assigning two Planck times per pulse doubles every length and elapsed time while preserving all measured amplitudes, their ratios, and the assumed null speed. The missing absolute scale is measurable through an independently identified duration or frequency standard. [BIPM defining constants](https://www.bipm.org/en/measurement-units/si-defining-constants) · [CODATA Planck time and standard uncertainty](https://physics.nist.gov/cuu/Constants/Table/allascii.txt)
+
+Reproduce the endpoint comparison from the RER root.
+
+```sh
+python3 -B -m model.candidate_laws.reciprocal_seam.v3.clocks.radial_clock_comparison
+```
+
+### A two-way speed ratio
 
 On the Lorentz branch the invariant local cone supplies a reference speed. A speed ratio can be measured before absolute time calibration. At one rest receiver, timestamp the launch and return of a candidate echo over two reproducible paths. Repeat with an independently identified null reference on the same paths and local clock. Match or subtract turnaround delays. In a locally inertial region with stationary reflectors and a common, constant two-way propagation speed for each signal, the ratio of the two differences in elapsed times is
 

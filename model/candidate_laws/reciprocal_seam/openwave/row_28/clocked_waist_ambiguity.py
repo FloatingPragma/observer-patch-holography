@@ -8,13 +8,10 @@ import json
 from math import acosh, asinh, atanh, cos, isclose, pi, sin, sinh, sqrt, tanh
 from pathlib import Path
 
-import numpy as np
-
-from model.candidate_laws.reciprocal_seam.openwave.row_30.cross_level import (
-    RUNS, central_reads, enrolled_graph, level202_rows, require,
-)
+from model.candidate_laws.reciprocal_seam.openwave.row_28.read_beacon_evidence import require
 
 HERE = Path(__file__).resolve().parent
+RUNS = HERE.parents[1] / "v3/runs"
 STOP = 16
 DURATIONS = (2, 4, 8)
 SHELL_FRACTION = 1 / 32
@@ -169,6 +166,9 @@ def waist_predictions(radius):
 
 
 def audit(material):
+    import numpy as np
+    from model.candidate_laws.reciprocal_seam.openwave.row_30.cross_level import central_reads, enrolled_graph, level202_rows
+
     folder = RUNS / "level202-r3000"
     receipt = json.loads((folder / "level202-central.json").read_text())
     home = int(receipt["observer_native_address"]) - int(receipt["key_offset_base"])

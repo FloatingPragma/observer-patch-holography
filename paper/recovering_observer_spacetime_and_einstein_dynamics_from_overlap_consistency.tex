@@ -734,9 +734,21 @@ journals depend on the schedule: observer~0's first comparison holds 4 or
 clauses of Theorem~C.1 of the observers paper~\cite{ophobservers}; its
 registry, naturality and affine-clock clauses require further records.
 
-\paragraph{The journal cone is a screen ball.}
-Version $r$ reads the observer's own version $r-1$ and its enrolled
-neighbours' versions $r-1$. This is the layered read law of
+\paragraph{First-receipt shells around an observer.}
+Let $C_O(k)$ consist of the origins whose agreed readings occur in observer
+$O$'s journal through local version $k$. Proposition~\ref{prop:rs-journal}
+gives, for $k\geq1$ and enrolled hop distance $d_G$ within $O$'s component,
+\[
+ C_O(k)\setminus C_O(k-1)=\{x:d_G(O,x)=k\}.
+\]
+Thus one settled history contains every earlier shell as well as the newest.
+On a complete 80-observer sphere, the shell counts at versions $0,1,2$ were
+$1,3,6$ around observer~7 and $1,2,4$ around observer~64. Each can recover
+its own shells from the first occurrence of each origin.\footnote{%
+The Lean module \nolinkurl{Geometry.ObserverReceiptShells} proves
+\nolinkurl{holds_iff_graph_ball} and \nolinkurl{new_receipt_iff_graph_shell}.}
+Version $k$ reads the observer's own version $k-1$ and its enrolled
+neighbours' versions $k-1$. This is the layered read law of
 Proposition~\ref{prop:source-net-causal-path} on the enrolled gateway graph,
 with one gateway as read radius and the observer's own version as the
 waiting read. Away from its twelve pentagonal faces the gateway graph is a
@@ -838,6 +850,16 @@ noncommuting two-mode algebra of the cell clock and a faithful reference
 $\rho$ with $\log\rho=\lambda H+cI$ for the clock generator $H$.
 
 \paragraph{Distances and expansion.}
+What would a shell mean in an effective spacetime? In flat $3+1$
+spacetime, place an inertial receiver at the spatial origin. For prompt
+light received at its proper time $\tau$, emissions at a common inertial
+time $t_{\rm e}<\tau$ lie on the sphere $r=c(\tau-t_{\rm e})$. Earlier
+emission times select larger radii on that \emph{same} past cone.
+Advancing the receiver's clock selects another cone. A range and two
+bearings locate an emission event in this description. The first-receipt
+identity by itself supplies only hop distance on the enrolled graph,
+whose edges can stay fixed while the catalogue grows.
+
 A transverse echo between journal stations returned after six central pulses
 along one route and eight along its reverse, so it supplies no reciprocal
 distance ruler at this precision. The central records leave the expansion
@@ -863,6 +885,40 @@ two hops out in
 so it fails this uniform nearest-neighbour wave equation on the level-202
 slice and on the complete level-13 sphere, while a supplied massive wave on
 the same stencils passes.
+
+\paragraph{A radial coordinate from two measured amplitudes.}
+Consider one calibrated angular channel on the Dirichlet interval of
+Appendix~\ref{app:smooth-effective-descriptions}. For a single localized
+source of unknown brightness $B>0$ at $0<r<L$, suppose that a common phase
+reference and measured detector gains give signed amplitudes
+$b_n=B\sin(n\pi r/L)$. The double- and triple-angle identities give
+\[
+ \frac rL=\frac1\pi\arccos\!\left(\frac{b_2}{2b_1}\right),\qquad
+ b_3^{\rm pred}=\frac{b_2^2}{b_1}-b_1 .
+\]
+The first two readings fix the fractional range. A fresh third acquisition
+tests that inference. In the opposite endpoint's inward frame the same
+source has fractional range $1-r/L$ and the second amplitude reverses sign.\footnote{%
+See \nolinkurl{radius_from_first_two} and \nolinkurl{PointReadout.held_third}
+in the Lean module \nolinkurl{Geometry.RadialModeReadout}.}
+
+On the 80-observer sphere, sources~5 and~67 lay one and seven enrolled
+hops from receiver~7, respectively, and seven and one from receiver~64.
+In unchanged v3 the opposite native pulses altered the near receivers'
+click probabilities by $0.24506$ and $0.19003$ (simultaneous 99\%
+halfwidth $0.00239$). The tagged journal reports reached the far receivers,
+whose material records were identical for the two pulses.
+With an added, isolated coherent path and phase-sensitive detectors, the
+two receivers inferred ranges $(1.016,7.025)$ and $(7.008,0.968)$ in seam
+units for the same two sources, after accounting for the one-site offset
+between each receiver and its interval boundary. All four third readings agreed
+with their predictions at joint 99\% precision. On the level-202 slice,
+projecting each of 163 sharp first receipts onto three sine modes also
+satisfied the identity, yet shifting the analysis epoch by one version
+shifted every inferred $r/L$ by $1/18$. Thus the added guide measures a
+range along one path. A native three-dimensional reconstruction
+requires independent radial field readings and calibrated bearings on the
+same observer's history.
 
 \begin{proposition}[First detection cannot read a gap]
 \label{prop:first-arrival-gap}

@@ -1,0 +1,151 @@
+{
+  "law": "Reciprocal Seam v3",
+  "level": 2,
+  "seed": 2026120113,
+  "stations": 320,
+  "input_sha256_relative_to_v3": {
+    "runs/level2-seed2026120113.npz": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+    "thermal_probes/birth/results.json": "89ddc1577b4198b264e4ae57decb13a8a54166062017572b7c45c68a10742310"
+  },
+  "mutually_enrolled_edges": 411,
+  "original_formed_bookings_including_reunited": 6,
+  "original_formed_bookings_to_third_stations": 3,
+  "selection": "Among disjoint triples in a common enrolled component, maximize the shortest enrolled path between any two stations in opposite triples. Break ties by ascending source address pair.",
+  "appointments": [
+    {
+      "source": 17,
+      "held": 28,
+      "receiver": 19,
+      "formation_rank": 2,
+      "later_contact_peers_source_then_held": [
+        [
+          2,
+          19
+        ],
+        [
+          31
+        ]
+      ],
+      "matched_later_contact_count": 3,
+      "original_detector_axes_active_then_held": [
+        0,
+        0
+      ],
+      "original_raw_corrected_joint_words": [
+        3,
+        0
+      ],
+      "replica_balanced_switch_receiver_and_held_code_charges": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 36,
+      "held": 148,
+      "receiver": 39,
+      "formation_rank": 8,
+      "later_contact_peers_source_then_held": [
+        [
+          39,
+          24
+        ],
+        [
+          151
+        ]
+      ],
+      "matched_later_contact_count": 3,
+      "original_detector_axes_active_then_held": [
+        1,
+        2
+      ],
+      "original_raw_corrected_joint_words": [
+        2,
+        2
+      ],
+      "replica_balanced_switch_receiver_and_held_code_charges": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 122,
+      "held": 125,
+      "receiver": 123,
+      "formation_rank": 16,
+      "later_contact_peers_source_then_held": [
+        [
+          123,
+          277
+        ],
+        []
+      ],
+      "matched_later_contact_count": 2,
+      "original_detector_axes_active_then_held": [
+        1,
+        1
+      ],
+      "original_raw_corrected_joint_words": [
+        3,
+        1
+      ],
+      "replica_balanced_switch_receiver_and_held_code_charges": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    }
+  ],
+  "candidate_pairs": [
+    {
+      "sources": [
+        17,
+        36
+      ],
+      "nearest_enrolled_hops": 5,
+      "receiver_enrolled_hops": 7
+    },
+    {
+      "sources": [
+        17,
+        122
+      ],
+      "nearest_enrolled_hops": 15,
+      "receiver_enrolled_hops": 16
+    },
+    {
+      "sources": [
+        36,
+        122
+      ],
+      "nearest_enrolled_hops": 17,
+      "receiver_enrolled_hops": 19
+    }
+  ],
+  "selected_pair": {
+    "sources": [
+      36,
+      122
+    ],
+    "nearest_enrolled_hops": 17,
+    "receiver_enrolled_hops": 19
+  },
+  "scope": "Each balanced switch was measured separately on a replica with both analyzers along Z. The joint four-preparation work experiment is prospective. Enrolled hops measure connectivity on this board."
+}

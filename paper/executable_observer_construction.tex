@@ -1573,6 +1573,107 @@ entropy with respect to the agreement probability is $-\ln3$ while the
 arrival-based area stays fixed. The proper boundary of such a region needs an
 independent survey \cite{atlasforces}.
 
+\subsection{Observer-centred shells and a test of radial distance}
+\label{sec:radial-readout}
+
+Which readings tell an observer that one source is farther away than
+another in the same direction? The journal already answers a related
+question exactly. Let $C_O(k)$ be the set of origin-labelled sharp readings
+retained by observer $O$ at version $k$. By Theorem~\ref{thm:closure}, the
+new readings $C_O(k)\setminus C_O(k-1)$ come from origins at exactly $k$
+enrolled hops, for $k\geq1$. All earlier shells remain accessible. On the
+complete 80-observer sphere, the numbers of first receipts at versions
+$0,1,2$ were $1,3,6$ for observer 7 and $1,2,4$ for observer 64. The
+two catalogues therefore grow outward from different centres. Their shell
+index counts comparisons. To read a proper radius from a clocked light
+signal would additionally require a propagation law and a clock calibration.
+At one reception time, a past light cone can include many emission times
+and ranges along the same bearing.
+
+\paragraph{A radial measurement with a prediction.}
+Consider a single angular channel with a common phase reference. For a
+localized source of unknown brightness $B>0$ at distance $0<r<L$ from
+one Dirichlet wall, suppose the detector with independently calibrated
+gains $g_n\ne0$ reads signed mode coefficients
+$b_n=y_n/g_n=B\sin(n\pi r/L)$. The double- and triple-angle identities
+then give
+\[
+ \frac rL=\frac1\pi\arccos\!\left(\frac{b_2}{2b_1}\right),
+ \qquad \widehat b_3=\frac{b_2^2}{b_1}-b_1 .
+\]
+The first two readings determine the range, and the third can test it on
+fresh detector data. The opposite endpoint infers the complementary
+fraction $1-r/L$ in its inward frame. Two distinct positive sources in
+the same launch phase exceed the single-source prediction by
+$ab(u-v)^2/(a+b)>0$, where $a,b$ are their first coefficients and $u,v$
+their second-to-first ratios. In a blinded control on a 24-interval wave
+guide, eight single sources passed the held third reading at both ends,
+and both two-source preparations failed it at both ends. The largest
+single-source range error from the left was $0.004564L$.
+
+\paragraph{Measurements on the complete sphere.}
+Before measuring a pulse, the first receipts and their suppliers selected
+the eight-seam path $7,5,2,24,27,25,66,67,64$ on level 1. At fixed
+grants, each of sources 5 and 67 ran opposite native port-6 pulses
+(words 13 and 14) with analyzer 2. With $524{,}288$ matched terminal
+draws per word, the one-hop receivers 7 and 64 recorded respective
+corrected-click probability contrasts $0.24506$ and $0.19003$
+(simultaneous 99\% error bound $0.00239$). Each sharp source reading
+reached the seven-hop receiver. Reversing the pulse left that receiver's
+entire material record and the complete sphere's sharp journal unchanged
+in both preparations, as expected for the journal from
+Proposition~\ref{prop:invariance}.
+
+We then supplied a coherent guide on the nine recorded sites. One stock
+advanced with $H=3I-A_{\rm path}$ at a common dwell $\pi/6$ with a signed
+reference detector at each end. Local endpoint launches measured the gains.
+At each of 384 sampling times the detector used $524{,}288$ copies per
+reference phase. The times congruent to 0 or 1 modulo 4 supplied the first
+two coefficients. The other times supplied the independent third reading.
+Each end lies one site inside its Dirichlet wall, so the estimate in seam
+units is $10r/L-1$. Only after inference did we compare it to the recorded
+path length. The two independently inferred ranges sum to $8.041$ for
+source 5 and $7.977$ for source 67 on the eight-seam baseline
+(Table~\ref{tab:radial-guide}).
+
+\begin{table}[!htb]
+\centering
+\small
+\caption{Endpoint measurements with the added coherent guide. The interval
+is a simultaneous 99\% range bound in seams. Predicted and held values
+give the third signed detector amplitude $y_3$ on its measured gain scale.}
+\label{tab:radial-guide}
+\begin{tabular}{@{}rrrrlrr@{}}
+\toprule
+Source & Receiver & Seams & Range & 99\% interval & Predicted & Held \\
+\midrule
+5  & 7  & 1 & 1.016 & $[0.822,1.188]$ & 0.09462 & 0.09551 \\
+5  & 64 & 7 & 7.025 & $[6.849,7.225]$ & 0.09661 & 0.09554 \\
+67 & 7  & 7 & 7.008 & $[6.853,7.180]$ & 0.12213 & 0.12143 \\
+67 & 64 & 1 & 0.968 & $[0.794,1.125]$ & 0.12345 & 0.12154 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Cutting the middle seam gave a distant signal consistent with zero.
+Off-path observer 1 recorded a maximum absolute contrast of $0.00353$
+with the guide isolated (simultaneous null allowance $0.00477$), rising
+to $0.13417$ when the enrolled side seams were opened. A further control
+used the unchanged level-202 slice. Observer 0 first received 163 positive
+loads through ingress slot 0 in versions 1--16. Three sine projections of
+each single arrival obeyed the third-mode identity to rounding precision,
+yet shifting the analysis epoch by one version moved every inferred
+fraction by $1/18$ with all recorded arrivals fixed. An independent field
+reading is what makes the third-mode prediction discriminating.
+
+The journal comparison therefore establishes observer-centred shells across
+the native enrolled graph. The coherent guide establishes range within one
+calibrated channel on that graph. Inferring a three-dimensional field from
+an unchanged v3 history would require native phase-sensitive readings at
+multiple ranges together with calibrated angular bearings and agreement
+between observers on shared events. The guide's supplied propagation,
+dwell and phase reference delimit the present measurement.
+
 \subsection{Thermal history}
 \label{sec:thermal}
 
@@ -2032,6 +2133,21 @@ experiment atlas describes every setup and links its data
 floating values are compared within declared tolerances, and sampled readings
 use fixed seeds. The proofs of Section~\ref{sec:theorems} are given in full
 in the text and do not depend on the computations.
+
+For Section~\ref{sec:radial-readout}, the experiment record
+\path{model/candidate_laws/reciprocal_seam/v3/spacetime/RADIAL_FIELD_EXPERIMENT.md}
+links the sphere archive, calibrated readings, control acquisitions and
+their uncertainties. From the repository root the following commands check
+the Lean implications and reproduce the three numerical comparisons.
+\begin{small}
+\begin{verbatim}
+(cd Lean && lake build Geometry.ObserverReceiptShells Geometry.RadialModeReadout)
+p=model.candidate_laws.reciprocal_seam.v3.spacetime
+python3 -B -m "$p.radial_wave_experiment" --verify
+python3 -B -m "$p.radial_acquisition" --verify
+python3 -B -m "$p.radial_timing_alias" --verify
+\end{verbatim}
+\end{small}
 
 \input{tex_fragments/PRIOR_WORK_EXECUTABLE_OBSERVER_CONSTRUCTION.tex}
 

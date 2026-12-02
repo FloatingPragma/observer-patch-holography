@@ -18,4 +18,6 @@ For a field reconstruction, specify what the detector would record if the propos
 
 [Row 1, charge quantization](row_01/README.md), compares code charges with directly enclosing contours on the same transfers and states the hypotheses for extending integer charge to an independently separated excitation.
 
+[Row 2, electron rest energy](row_02/README.md), uses one partner's reading to select a localized charged component and tests which probes can distinguish it. A four-preparation work comparison specifies how one rest-energy calibration could predict the energy of two separated copies.
+
 Interval Echo is the [OpenWave pin](../../interval_echo/openwave/README.md). Evidence from another law applies here only through a proved mapping on the row's record domain. [Submission guidelines](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md)
