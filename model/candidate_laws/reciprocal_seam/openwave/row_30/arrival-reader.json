@@ -1,0 +1,118 @@
+{
+  "level13": {
+    "release": "20261201-versioned-v3",
+    "level": 13,
+    "journal_sha256": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
+    "local_versions": [
+      0,
+      24
+    ],
+    "observed_origins": 672,
+    "origins_after_version_two": 663,
+    "spatial_coefficient": "1/4",
+    "finite_threshold_relative_to_unit_launch": "1/256",
+    "interpretation": "Comparison fields driven by a unit impulse on the enrolled graph. The measured targets are source identity and first receipt version. The fields' signed amplitudes and mass coefficients are control inputs.",
+    "response": [
+      {
+        "mass_squared_coefficient": "0",
+        "ideal_first_detection_matches": 672,
+        "ideal_extra_origins": 0,
+        "ideal_matches_after_version_two": 663,
+        "finite_threshold_first_detection_matches": 22,
+        "amplitude_at_center_numerator_and_denominator_versions_0_1_2": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            12,
+            16
+          ]
+        ]
+      },
+      {
+        "mass_squared_coefficient": "1/4",
+        "ideal_first_detection_matches": 672,
+        "ideal_extra_origins": 0,
+        "ideal_matches_after_version_two": 663,
+        "finite_threshold_first_detection_matches": 22,
+        "amplitude_at_center_numerator_and_denominator_versions_0_1_2": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            16
+          ]
+        ]
+      }
+    ]
+  },
+  "level202": {
+    "release": "20261201-versioned-v3",
+    "level": 202,
+    "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "local_versions": [
+      0,
+      24
+    ],
+    "observed_origins": 786,
+    "origins_after_version_two": 777,
+    "spatial_coefficient": "1/4",
+    "finite_threshold_relative_to_unit_launch": "1/256",
+    "interpretation": "Comparison fields driven by a unit impulse on the enrolled graph. The measured targets are source identity and first receipt version. The fields' signed amplitudes and mass coefficients are control inputs.",
+    "response": [
+      {
+        "mass_squared_coefficient": "0",
+        "ideal_first_detection_matches": 786,
+        "ideal_extra_origins": 0,
+        "ideal_matches_after_version_two": 777,
+        "finite_threshold_first_detection_matches": 20,
+        "amplitude_at_center_numerator_and_denominator_versions_0_1_2": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            12,
+            16
+          ]
+        ]
+      },
+      {
+        "mass_squared_coefficient": "1/4",
+        "ideal_first_detection_matches": 786,
+        "ideal_extra_origins": 0,
+        "ideal_matches_after_version_two": 777,
+        "finite_threshold_first_detection_matches": 20,
+        "amplitude_at_center_numerator_and_denominator_versions_0_1_2": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            16
+          ]
+        ]
+      }
+    ]
+  }
+}

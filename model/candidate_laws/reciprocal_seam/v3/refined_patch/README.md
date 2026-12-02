@@ -21,3 +21,13 @@ Run these from the RER root. Supply the full Level 10 geometry and rows to regen
 python3 -B -m model.candidate_laws.reciprocal_seam.v3.refined_patch.run 10 --full-level10 /tmp/rs-level10
 python3 -B -m model.candidate_laws.reciprocal_seam.v3.refined_patch.run 15
 ```
+
+## Comparing the Level 202 centre with its Level 201 parent
+
+The centre of the radius-3,000 Level 202 slice is corner child 2 of a Level 201 triangle on root face 1. A radius-eight disk at either centre contains 109 observers and 144 internal seams. Matching the disks by physical gateway label preserves their distances, cyclic orders and all 327 gateway incidences, including the mouth at the other end of each seam. The native slot triples at the centres are `(3, 1, 10)` and `(10, 3, 1)` in level order. Across the disk 18 local slot orders agree directly and 91 require a cyclic shift. The published Level 202 core reproduces every neighbour and reciprocal slot, including both recorded mouth labels at each of the 19 terminal bookings. [Wiring comparison](level201-202-wiring.json)
+
+The parent-to-child refinement covers the same triangular region with four cells and replaces each parent seam by two seams. Holding the disk radius fixed in hops therefore tests a different area on the unit sphere. For each of the three central neighbour chords, the ratio of its Level 201 length to its Level 202 length lies within 10⁻⁴⁸ of two. The comparison establishes local wiring. Reproducing an observer measurement across levels also requires corresponding preparations, repair and detector settings, and all the dependencies of the recording.
+
+The central journal gives an example of this limitation. Its native rule chooses the lowest slot index among simultaneous first arrivals. Replaying every enrolled route through version eight recovers the load, version and chosen ingress for all 85 nonlocal origins. In a control that keeps those Level 202 routes and replaces just the receiver's slot priority by the matched Level 201 order, 16 of the 85 records select a different physical gateway. The origin and its first-arrival depth agree in every case. A material simulation of a different Level 201 preparation could also change the enrollments themselves.
+
+From the RER root run `python3 -B -m model.candidate_laws.reciprocal_seam.v3.refined_patch.level201_202_wiring --verify`. Add `--material DIR` to check the five native material arrays listed in the [Level 202 slice receipt](../runs/level202-r3000/level202-central.json).

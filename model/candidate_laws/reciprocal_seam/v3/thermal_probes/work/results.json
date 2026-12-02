@@ -1,0 +1,484 @@
+{
+  "weight_unit": "half of early reference gap",
+  "level13": {
+    "radius": 64,
+    "owners": 5249,
+    "native_direct_seams": 6782,
+    "terminal_native_direct_contrasts": 0,
+    "early_native_strict_repairs": 223,
+    "early_bond_work_gap_units_if_instrumented": {
+      "0.5": 173,
+      "1.0": 47,
+      "1.5": 3
+    },
+    "early_trials": {
+      "held_out": {
+        "local_dependency_rank": 1,
+        "vacancy_double": [
+          613,
+          634
+        ],
+        "site": {
+          "weight_half_units": [
+            2,
+            4
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 2
+        },
+        "bond": {
+          "weight_half_units": [
+            2,
+            3
+          ],
+          "net_gap_units": 0.5,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 3
+        }
+      },
+      "reference": {
+        "local_dependency_rank": 33,
+        "vacancy_double": [
+          11,
+          10
+        ],
+        "site": {
+          "weight_half_units": [
+            2,
+            4
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 2
+        },
+        "bond": {
+          "weight_half_units": [
+            2,
+            4
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 2
+        }
+      }
+    },
+    "calibration_identity": {
+      "coordinates": [
+        "vacancies_and_doubles_removed",
+        "complementary_enrolled_bonds_removed"
+      ],
+      "reference": [
+        2,
+        2
+      ],
+      "held_out_direct_repair": [
+        2,
+        1
+      ],
+      "terminal_routed_repair": [
+        2,
+        0
+      ],
+      "identity": "terminal = 2 * held_out_direct_repair - reference"
+    },
+    "terminal_witness_vacancy_middle_double": [
+      13,
+      10,
+      57
+    ],
+    "middle_observer_accepted_contacts_rank_peer_own_peer_strict": [
+      [
+        33,
+        11,
+        2,
+        0,
+        1
+      ],
+      [
+        34,
+        57,
+        1,
+        2,
+        0
+      ],
+      [
+        35,
+        13,
+        1,
+        0,
+        0
+      ]
+    ],
+    "terminal_trials": {
+      "site": {
+        "weight_half_units": [
+          2,
+          2,
+          4,
+          4
+        ],
+        "net_gap_units": 1.0,
+        "final_loads": [
+          1,
+          1,
+          1
+        ],
+        "secondary_load_excited": 1,
+        "weight_after_secondary_half_units": 2
+      },
+      "bond": {
+        "weight_half_units": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "net_gap_units": 0.0,
+        "final_loads": [
+          1,
+          1,
+          1
+        ],
+        "secondary_load_excited": 0,
+        "weight_after_secondary_half_units": 2
+      }
+    },
+    "sham_no_strokes": {
+      "site": {
+        "weight_half_units": [
+          2
+        ],
+        "net_gap_units": 0.0,
+        "final_loads": [
+          0,
+          1,
+          2
+        ],
+        "secondary_load_excited": 0,
+        "weight_after_secondary_half_units": 2
+      },
+      "bond": {
+        "weight_half_units": [
+          2
+        ],
+        "net_gap_units": 0.0,
+        "final_loads": [
+          0,
+          1,
+          2
+        ],
+        "secondary_load_excited": 0,
+        "weight_after_secondary_half_units": 2
+      }
+    },
+    "terminal_without_preloaded_weight": {
+      "site": {
+        "weight_half_units": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "net_gap_units": 1.0,
+        "final_loads": [
+          1,
+          1,
+          1
+        ],
+        "secondary_load_excited": 1,
+        "weight_after_secondary_half_units": 0
+      },
+      "bond": {
+        "weight_half_units": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "net_gap_units": 0.0,
+        "final_loads": [
+          0,
+          1,
+          2
+        ],
+        "secondary_load_excited": 0,
+        "weight_after_secondary_half_units": 0
+      }
+    },
+    "individual_terminal_paths": 237,
+    "terminal_gain_histograms": {
+      "site": {
+        "1.0": 237
+      },
+      "bond": {
+        "0.0": 237
+      }
+    },
+    "max_simultaneous_disjoint_recorded_triples": 166,
+    "elementary_involution_energy_and_load_checks": 1134
+  },
+  "level202": {
+    "radius": 64,
+    "owners": 6241,
+    "native_direct_seams": 8067,
+    "terminal_native_direct_contrasts": 0,
+    "early_native_strict_repairs": 249,
+    "early_bond_work_gap_units_if_instrumented": {
+      "0.5": 189,
+      "1.0": 53,
+      "1.5": 7
+    },
+    "early_trials": {
+      "reference": {
+        "local_dependency_rank": 1,
+        "vacancy_double": [
+          1597149967,
+          1597149965
+        ],
+        "site": {
+          "weight_half_units": [
+            2,
+            4
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 2
+        },
+        "bond": {
+          "weight_half_units": [
+            2,
+            4
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 2
+        }
+      },
+      "held_out": {
+        "local_dependency_rank": 1,
+        "vacancy_double": [
+          1597150456,
+          1597150408
+        ],
+        "site": {
+          "weight_half_units": [
+            2,
+            4
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 2
+        },
+        "bond": {
+          "weight_half_units": [
+            2,
+            3
+          ],
+          "net_gap_units": 0.5,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 3
+        }
+      }
+    },
+    "calibration_identity": {
+      "coordinates": [
+        "vacancies_and_doubles_removed",
+        "complementary_enrolled_bonds_removed"
+      ],
+      "reference": [
+        2,
+        2
+      ],
+      "held_out_direct_repair": [
+        2,
+        1
+      ],
+      "terminal_routed_repair": [
+        2,
+        0
+      ],
+      "identity": "terminal = 2 * held_out_direct_repair - reference"
+    },
+    "terminal_witness_vacancy_middle_double": [
+      1597149488,
+      1597149464,
+      1597152292
+    ],
+    "middle_observer_accepted_contacts_rank_peer_own_peer_strict": [
+      [
+        38,
+        1597149467,
+        1,
+        2,
+        0
+      ],
+      [
+        39,
+        1597149488,
+        1,
+        0,
+        0
+      ],
+      [
+        40,
+        1597152292,
+        1,
+        2,
+        0
+      ]
+    ],
+    "terminal_trials": {
+      "site": {
+        "weight_half_units": [
+          2,
+          2,
+          4,
+          4
+        ],
+        "net_gap_units": 1.0,
+        "final_loads": [
+          1,
+          1,
+          1
+        ],
+        "secondary_load_excited": 1,
+        "weight_after_secondary_half_units": 2
+      },
+      "bond": {
+        "weight_half_units": [
+          2,
+          0,
+          2,
+          2
+        ],
+        "net_gap_units": 0.0,
+        "final_loads": [
+          1,
+          1,
+          1
+        ],
+        "secondary_load_excited": 0,
+        "weight_after_secondary_half_units": 2
+      }
+    },
+    "sham_no_strokes": {
+      "site": {
+        "weight_half_units": [
+          2
+        ],
+        "net_gap_units": 0.0,
+        "final_loads": [
+          0,
+          1,
+          2
+        ],
+        "secondary_load_excited": 0,
+        "weight_after_secondary_half_units": 2
+      },
+      "bond": {
+        "weight_half_units": [
+          2
+        ],
+        "net_gap_units": 0.0,
+        "final_loads": [
+          0,
+          1,
+          2
+        ],
+        "secondary_load_excited": 0,
+        "weight_after_secondary_half_units": 2
+      }
+    },
+    "terminal_without_preloaded_weight": {
+      "site": {
+        "weight_half_units": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "net_gap_units": 1.0,
+        "final_loads": [
+          1,
+          1,
+          1
+        ],
+        "secondary_load_excited": 1,
+        "weight_after_secondary_half_units": 0
+      },
+      "bond": {
+        "weight_half_units": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "net_gap_units": 0.0,
+        "final_loads": [
+          0,
+          1,
+          2
+        ],
+        "secondary_load_excited": 0,
+        "weight_after_secondary_half_units": 0
+      }
+    },
+    "individual_terminal_paths": 277,
+    "terminal_gain_histograms": {
+      "site": {
+        "1.0": 277
+      },
+      "bond": {
+        "0.0": 277
+      }
+    },
+    "max_simultaneous_disjoint_recorded_triples": 198,
+    "elementary_involution_energy_and_load_checks": 1134
+  },
+  "level13_shard_sha256": {
+    "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+    "00256.jlh": "f8b6856efd283bd3a48fd2465d6781a50c440b18c90f58435801fa7d88cb02a9",
+    "00064.jlh": "2095e160e00014f8c98512c322d7cda1fdf1ddb31853023ec5846bcfe194ddb5",
+    "00192.jlh": "31bf0b3d07bcf9c3915c7d16ed3c7b0640659d29e0639d84a293b4d616e9e33c",
+    "00128.jlh": "5aa930aa79c8148596a853de7dd276baddd1893c490dbbc893617570feb4edea"
+  },
+  "level202_material_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997"
+  }
+}

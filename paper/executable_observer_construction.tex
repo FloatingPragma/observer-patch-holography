@@ -5322,6 +5322,78 @@ controlled refinement gives the Einstein equation at the stated
 coupling. The depth comparison tests one proposed field readout on
 the route to those premises.
 
+\subsection{Particle searches at different sphere levels}
+\label{sec:thermal-particle-search}
+
+On Reciprocal Seam v3, one observer on the complete level-13 sphere
+received every reachable initial reading and sealed its journal at
+version $49{,}152$. The central observer of the radius-$3{,}000$ slice
+of level 202 received $8{,}754$ distinct initial readings at version
+$3{,}000$, the last version covered by the slice. Each productive
+version records a batch of first arrivals. Assigning either interval a place
+in a cosmological cooling history requires temperatures measured along
+the observer's clock and evidence of expansion from shared signals.%
+\footnote{\href{https://floatingpragma.ai/experiments/lss202-data.html\#reciprocal-seam-v3}{Reciprocal Seam v3 observer journals, windows and coverage}.}
+
+One local control holds the preparation fixed as the sphere size changes.
+On levels 10 and 13, a radius-256 disk about native address \(1{,}048{,}575\)
+has the same \(98{,}689\) addresses, the same three ordered neighbours at
+every address and the same preparation seed. All 48 bytes of every native
+material record agree across the two disks. In each disk a third observer
+received an original weak half on \(547\) occasions. Among the \(194\)
+chart-corrected measurements on the weak \(Z\) axis, \(105\) recorded its
+lower component. An equal-radius disk on level 202 with a different
+preparation seed gave \(569\) such receipts and \(93\) lower components
+in \(186\) axis measurements. Each count requires source, partner and
+third observer inside the disk. The singlet preparation assigns probability
+\(1/2\) to either component of one half after any admitted local unitary,
+since its reduced density matrix is \(I_2/2\). These counts test that
+readout. Inferring lepton species abundances requires a mass or flavour
+measurement on the recorded branch. The source and disk comparison are
+in the \path{v3/observer_tests/geometry} directory of the Reciprocal Seam
+model (\path{matched_material_disk.py}).
+
+\begin{table}[htbp]
+\centering\small
+\caption{Standard Model search targets conditional on a measured local
+temperature, approximate thermal equilibrium and small chemical potentials.
+The energy scale in the first column is $k_{\rm B}T$.}
+\label{tab:thermal-particle-search}
+\begin{tabular}{@{}L{0.30\linewidth}L{0.65\linewidth}@{}}
+\toprule
+Thermal regime & What receiving observers could measure \\
+\midrule
+Well above the electroweak crossover ($160$ GeV)
+ & Correlations of weak and hypercharge currents, fluctuations of the Higgs
+ scalar density, and quark and lepton responses in the plasma
+ \cite{dOnofrioEW}. \\[2pt]
+Below the electroweak crossover and well above the QCD crossover ($156$ MeV)
+ & Photon propagation, lepton scattering, and quark--gluon plasma
+ correlations. Thermal production of a massive species falls as the
+ temperature drops below its rest-energy scale \cite{hotQCDcrossover,pdgBigBang}. \\[2pt]
+Below the QCD crossover, above the MeV era
+ & Colour-singlet hadron correlations, including pion signals when the
+ temperature supports an appreciable pion population \cite{hotQCDcrossover,pdgBigBang}. \\[2pt]
+Around $1$ MeV
+ & Photons, electron--positron pairs and weak scattering by neutrinos.
+ As an expanding plasma cools, neutrinos decouple and most thermal
+ electron--positron pairs annihilate \cite{pdgBigBang}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A short window can contain a scattering or correlated decay products
+even if the receiving observer never detects the parent directly.
+A particle abundance requires the exposure and the probability that the
+chosen detector records that species. An operational temperature test uses
+two independently calibrated, nondegenerate probe gaps. With matched
+couplings to an equilibrium bath, the ratio of excitation and relaxation
+rates at each gap obeys
+$\log(\Gamma_\downarrow/\Gamma_\uparrow)=\Delta E/(k_{\rm B}T)$.
+Agreement at both gaps tests the temperature used in
+Table~\ref{tab:thermal-particle-search}. A size comparison at matched
+temperature, preparation, resolution and exposure can then test whether the
+measured particle responses themselves depend on the sphere level.
 
 \section{Resources and the scope of the computations}
 \label{sec:resources}
@@ -5709,6 +5781,21 @@ schemes.'' \emph{SIAM Journal on Numerical Analysis} \textbf{5}(3), 506--517.
 F.~Takahashi et al. (Particle Data Group), \emph{Int. J. Mod. Phys. A}
 \textbf{41}, 2630011 (2026), lepton summary, pp.~1--2.
 \url{https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf}
+
+\bibitem{dOnofrioEW}
+M.~D'Onofrio and K.~Rummukainen, The Standard Model cross-over on the
+lattice, \emph{Phys.\ Rev.\ D} \textbf{93}, 025003 (2016).
+\url{https://doi.org/10.1103/PhysRevD.93.025003}
+
+\bibitem{hotQCDcrossover}
+A.~Bazavov et al. (HotQCD Collaboration), Chiral crossover in QCD at zero
+and non-zero chemical potentials, \emph{Phys.\ Lett.\ B} \textbf{795},
+15--21 (2019). \url{https://arxiv.org/abs/1812.08235}
+
+\bibitem{pdgBigBang}
+K.~A. Olive and J.~A. Peacock, Big-Bang cosmology, in S.~Navas et al.
+(Particle Data Group), \emph{Phys.\ Rev.\ D} \textbf{110}, 030001 (2024),
+Sec.~22.3. \url{https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-cosmology.pdf}
 
 \bibitem{codata2022ratio}
 P.~J. Mohr et al., \emph{Rev. Mod. Phys.} \textbf{97}, 025002 (2025),

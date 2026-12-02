@@ -1,0 +1,118 @@
+{
+  "13": {
+    "center_offset": 0,
+    "native_geometry_radius": 64,
+    "owners": 5249,
+    "initial_counts_0_1_2": [
+      767,
+      3730,
+      752
+    ],
+    "terminal_counts_0_1_2": [
+      543,
+      4181,
+      525
+    ],
+    "owners_with_measured_change": 451,
+    "strict_internal_seams": 223,
+    "internal_seams_by_terminal_load_pair": {
+      "enrolled": {
+        "0-0": 96,
+        "0-1": 1181,
+        "1-1": 4246,
+        "1-2": 1166,
+        "2-2": 93
+      },
+      "declined": {
+        "0-0": 11,
+        "0-1": 198,
+        "0-2": 18,
+        "1-1": 579,
+        "1-2": 162,
+        "2-2": 10
+      }
+    },
+    "unit_owners_with_both_extremes_on_enrolled_contacts": 208,
+    "enrolled_zero_unit_two_paths": 237,
+    "native_key_offset_witnesses": {
+      "two_enrolled_contacts": [
+        13,
+        10,
+        57
+      ],
+      "opposite_declined": [
+        73,
+        268435590
+      ]
+    }
+  },
+  "202": {
+    "center_offset": 1597151118,
+    "native_geometry_radius": 64,
+    "owners": 6241,
+    "initial_counts_0_1_2": [
+      854,
+      4509,
+      878
+    ],
+    "terminal_counts_0_1_2": [
+      604,
+      5013,
+      624
+    ],
+    "owners_with_measured_change": 504,
+    "strict_internal_seams": 249,
+    "internal_seams_by_terminal_load_pair": {
+      "enrolled": {
+        "0-0": 88,
+        "0-1": 1367,
+        "1-1": 5115,
+        "1-2": 1400,
+        "2-2": 97
+      },
+      "declined": {
+        "0-0": 8,
+        "0-1": 188,
+        "0-2": 33,
+        "1-1": 719,
+        "1-2": 185,
+        "2-2": 16
+      }
+    },
+    "unit_owners_with_both_extremes_on_enrolled_contacts": 246,
+    "enrolled_zero_unit_two_paths": 277,
+    "native_key_offset_witnesses": {
+      "opposite_declined": [
+        1597149450,
+        1597149451
+      ],
+      "two_enrolled_contacts": [
+        1597149488,
+        1597149464,
+        1597152292
+      ]
+    }
+  },
+  "verified_level13_material_shard_sha256": {
+    "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+    "00256.jlh": "f8b6856efd283bd3a48fd2465d6781a50c440b18c90f58435801fa7d88cb02a9",
+    "00064.jlh": "2095e160e00014f8c98512c322d7cda1fdf1ddb31853023ec5846bcfe194ddb5",
+    "00192.jlh": "31bf0b3d07bcf9c3915c7d16ed3c7b0640659d29e0639d84a293b4d616e9e33c",
+    "00128.jlh": "5aa930aa79c8148596a853de7dd276baddd1893c490dbbc893617570feb4edea"
+  },
+  "verified_level202_material_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "whole_level13": {
+    "verified_material_summary_sha256": "ce8318a1828efc577de1235a3357e44f34d81ce2092e2114f62fb9113de701fa",
+    "owners": 1342177280,
+    "strict_seams": 57481380,
+    "terminal_nonunit_owners": 268517021,
+    "initial_nonunit_owners_inferred_from_strict_consumption": 383479781,
+    "initial_nonunit_readings_received_by_observer0": 382467550,
+    "observer0_component_terminal_nonunit_lower_bound": 267504790
+  }
+}

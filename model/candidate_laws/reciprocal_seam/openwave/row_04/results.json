@@ -1,0 +1,133 @@
+{
+  "law": "20261201-versioned-v3",
+  "comparisons": [
+    {
+      "level": 1,
+      "seed": 2026120113,
+      "owners": 80,
+      "enrolled_primary_contacts": 105,
+      "native_formations": 3,
+      "formations_with_later_reads_at_both_ends": 0,
+      "direct_later_unit_reads_on_formed_ends": 2,
+      "direct_later_other_load_reads_on_formed_ends": 0,
+      "maximum_later_contacts_at_one_forming_endpoint": 1,
+      "formations_by_total_later_endpoint_reads": {
+        "0": 1,
+        "1": 2
+      },
+      "control_displaced_from_original_pair_of_sites": 0,
+      "control_separated_at_primary_close": 0,
+      "control_separated_with_both_endpoints_reread": 0,
+      "first_control_separation_with_both_ends_reread": null,
+      "primary_rows_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952"
+    },
+    {
+      "level": 2,
+      "seed": 2026120113,
+      "owners": 320,
+      "enrolled_primary_contacts": 411,
+      "native_formations": 20,
+      "formations_with_later_reads_at_both_ends": 9,
+      "direct_later_unit_reads_on_formed_ends": 39,
+      "direct_later_other_load_reads_on_formed_ends": 0,
+      "maximum_later_contacts_at_one_forming_endpoint": 2,
+      "formations_by_total_later_endpoint_reads": {
+        "0": 3,
+        "1": 6,
+        "2": 3,
+        "3": 5,
+        "4": 3
+      },
+      "control_displaced_from_original_pair_of_sites": 15,
+      "control_separated_at_primary_close": 15,
+      "control_separated_with_both_endpoints_reread": 9,
+      "first_control_separation_with_both_ends_reread": {
+        "forming_endpoints": [
+          166,
+          167
+        ],
+        "later_contacts": [
+          2,
+          2
+        ],
+        "control_final_locations": [
+          166,
+          164
+        ]
+      },
+      "primary_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c"
+    },
+    {
+      "level": 3,
+      "seed": 2026120113,
+      "owners": 1280,
+      "enrolled_primary_contacts": 1671,
+      "native_formations": 61,
+      "formations_with_later_reads_at_both_ends": 26,
+      "direct_later_unit_reads_on_formed_ends": 118,
+      "direct_later_other_load_reads_on_formed_ends": 0,
+      "maximum_later_contacts_at_one_forming_endpoint": 2,
+      "formations_by_total_later_endpoint_reads": {
+        "0": 9,
+        "1": 12,
+        "2": 20,
+        "3": 14,
+        "4": 6
+      },
+      "control_displaced_from_original_pair_of_sites": 44,
+      "control_separated_at_primary_close": 44,
+      "control_separated_with_both_endpoints_reread": 25,
+      "first_control_separation_with_both_ends_reread": {
+        "forming_endpoints": [
+          193,
+          204
+        ],
+        "later_contacts": [
+          2,
+          2
+        ],
+        "control_final_locations": [
+          130,
+          196
+        ]
+      },
+      "primary_rows_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74"
+    },
+    {
+      "level": 4,
+      "seed": 2026120113,
+      "owners": 5120,
+      "enrolled_primary_contacts": 6789,
+      "native_formations": 218,
+      "formations_with_later_reads_at_both_ends": 84,
+      "direct_later_unit_reads_on_formed_ends": 396,
+      "direct_later_other_load_reads_on_formed_ends": 0,
+      "maximum_later_contacts_at_one_forming_endpoint": 2,
+      "formations_by_total_later_endpoint_reads": {
+        "0": 22,
+        "1": 61,
+        "2": 84,
+        "3": 37,
+        "4": 14
+      },
+      "control_displaced_from_original_pair_of_sites": 169,
+      "control_separated_at_primary_close": 168,
+      "control_separated_with_both_endpoints_reread": 80,
+      "first_control_separation_with_both_ends_reread": {
+        "forming_endpoints": [
+          193,
+          204
+        ],
+        "later_contacts": [
+          2,
+          2
+        ],
+        "control_final_locations": [
+          193,
+          104
+        ]
+      },
+      "primary_rows_sha256": "0880edda9ca60fc220f60056b1cdf614082302c74c6e440333b5ce4daf46470f"
+    }
+  ]
+}

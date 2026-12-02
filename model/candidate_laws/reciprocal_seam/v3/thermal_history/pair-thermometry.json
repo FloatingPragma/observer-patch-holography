@@ -1,0 +1,210 @@
+{
+  "level13": {
+    "counts_by_receiver_partner_axis": {
+      "idle": {
+        "equal": [
+          [
+            0,
+            5868,
+            5631
+          ],
+          [
+            5819,
+            0,
+            5806
+          ],
+          [
+            5750,
+            5780,
+            0
+          ]
+        ],
+        "trials": [
+          [
+            11501,
+            11691,
+            11348
+          ],
+          [
+            11569,
+            11463,
+            11633
+          ],
+          [
+            11649,
+            11600,
+            11552
+          ]
+        ]
+      },
+      "single_port": {
+        "equal": [
+          [
+            12418,
+            139517,
+            139297
+          ],
+          [
+            138306,
+            12411,
+            139182
+          ],
+          [
+            139003,
+            138788,
+            12355
+          ]
+        ],
+        "trials": [
+          [
+            279468,
+            279119,
+            278245
+          ],
+          [
+            277480,
+            277843,
+            278522
+          ],
+          [
+            278390,
+            278094,
+            278588
+          ]
+        ]
+      }
+    },
+    "input_sha256": {
+      "detector-counts.npz": "990c087eb90a0706ed7cf50ff00f4d5ea93e9b8578eb0a4399d8f3c8f1e41c0b",
+      "manifest.json": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+    },
+    "readout": {
+      "idle": {
+        "equal": 0,
+        "matched_trials": 34516,
+        "inferred_triplet_fraction": 0.0,
+        "simultaneous_99_bounds": [
+          0,
+          0.014761
+        ],
+        "gibbs_pair_beta_times_positive_gap_lower_99": 9.474783,
+        "gibbs_pair_triplet_fraction_upper_99": 0.00023
+      },
+      "single_port": {
+        "equal": 37184,
+        "matched_trials": 835899,
+        "inferred_triplet_fraction": 0.066726,
+        "simultaneous_99_bounds": [
+          0.063727,
+          0.069726
+        ]
+      },
+      "native_single_port_triplet_prediction_on_exact_singlet": 0.066987
+    }
+  },
+  "level202": {
+    "counts_by_receiver_partner_axis": {
+      "idle": {
+        "equal": [
+          [
+            0,
+            62,
+            52
+          ],
+          [
+            48,
+            0,
+            54
+          ],
+          [
+            55,
+            62,
+            0
+          ]
+        ],
+        "trials": [
+          [
+            98,
+            122,
+            110
+          ],
+          [
+            91,
+            124,
+            110
+          ],
+          [
+            108,
+            107,
+            119
+          ]
+        ]
+      },
+      "single_port": {
+        "equal": [
+          [
+            125,
+            1461,
+            1421
+          ],
+          [
+            1394,
+            113,
+            1423
+          ],
+          [
+            1431,
+            1354,
+            113
+          ]
+        ],
+        "trials": [
+          [
+            2782,
+            2895,
+            2822
+          ],
+          [
+            2791,
+            2831,
+            2811
+          ],
+          [
+            2833,
+            2754,
+            2813
+          ]
+        ]
+      }
+    },
+    "input_sha256": {
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+    },
+    "readout": {
+      "idle": {
+        "equal": 0,
+        "matched_trials": 341,
+        "inferred_triplet_fraction": 0.0,
+        "simultaneous_99_bounds": [
+          0,
+          0.149287
+        ],
+        "gibbs_pair_beta_times_positive_gap_lower_99": 4.842001,
+        "gibbs_pair_triplet_fraction_upper_99": 0.023126
+      },
+      "single_port": {
+        "equal": 351,
+        "matched_trials": 8426,
+        "inferred_triplet_fraction": 0.062509,
+        "simultaneous_99_bounds": [
+          0.032633,
+          0.092384
+        ]
+      },
+      "native_single_port_triplet_prediction_on_exact_singlet": 0.066987
+    }
+  }
+}
