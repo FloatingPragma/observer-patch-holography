@@ -158,7 +158,7 @@ def test_several_loads_under_exclusion_are_fermionic_modes_of_the_one_load_gener
 
 def test_the_stored_receipt_is_reproduced_and_the_candidate_is_registered():
     assert candidate.run(['--check']) == 0
-    assert laws.load(candidate.NAME).ROLE == 'experimental' and laws.main_candidate() == echo.NAME
+    assert laws.load(candidate.NAME).ROLE == 'experimental' and laws.main_candidate() == 'reciprocal_seam'
     fillings = RECEIPT['matter']['fillings']
     assert [fillings[key]['fillings_that_also_obey_the_brackets'] for key in fillings] == [5, 11]
     assert RECEIPT['registers']['seam_register_states'] == 11 * 7 * 7

@@ -95,7 +95,7 @@ The circuit is programmed and the native sphere is unchanged by passing a stock 
 
 ## Matter hypothesis
 
-RER deriving_the_particle_zoo_from_observer_consistency.tex, Hypothesis 1.1 near line 114, asks for a localized continuing source with an invariant under admitted dynamics, creation/transport/interactions/detection on that same source, and a common energy and clock dictionary. An invariant need not be topological, unstable species can be internal excitations, and massless radiation need not carry any defect invariant. The conserved material load and retained partner address are testable finite properties of the admitted one-batch operations. Neither identifies an electron by itself.
+RER deriving_the_particle_zoo_from_observer_consistency.tex, Hypothesis 1.1 near line 100, asks for a localized continuing source with an invariant under admitted dynamics, creation/transport/interactions/detection on that same source, and a common energy and clock dictionary. An invariant need not be topological, unstable species can be internal excitations, and massless radiation need not carry any defect invariant. The conserved material load and retained partner address are testable finite properties of the admitted one-batch operations. Neither identifies an electron by itself.
 
 ## Smallest discriminating experiment
 

@@ -1,13 +1,13 @@
 # OPH Claim Registry
 
-The main candidate law of the executable model is [Interval Echo](../model/candidate_laws/interval_echo/README.md).
-It runs the contrast-memory law of the reference candidate
+The main candidate law of the executable model is [Reciprocal Seam](../model/candidate_laws/reciprocal_seam/README.md) v3.
+The experimental candidate [Interval Echo](../model/candidate_laws/interval_echo/README.md) runs the contrast-memory law of the reference candidate
 [A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md) and gives each
 observer patch a clock that travels with it; the
 [scalar channel](../model/candidate_laws/scalar_channel/README.md) on the same carrier is a further candidate.
 Claims about the model are owned by the
 [executable-model paper](../paper/executable_observer_construction.tex), and
-`python -m model` recomputes their evidence. Other claims keep their stated
+`python -m model run --law NAME` recomputes their evidence. Other claims keep their stated
 source, preparation, reference, clock and observation domains; a common name
 supplies no transfer.
 

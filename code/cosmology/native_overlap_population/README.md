@@ -1,6 +1,6 @@
 # Predicting overlap records from their formation history
 
-An observer's ordinary load histories can predict where a native write leaves a retained record. Two native preparations have identical initial and final ordinary words, while their retained records occur beside the source or 64 measured adjacency hops away. A separate forward experiment predicts the complete joint coin/reversal reading of the gravity source from independent preparation and arrival records. Keeping only head counts or one-head marginals loses its modular contrast. [Protocol](DESIGN.md) · [Finite proofs](../../../Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapPopulation.lean) · [Paper derivation](../../../cosmology/tex_fragments/NATIVE_OVERLAP_POPULATION.tex)
+An observer's ordinary load histories can predict where a native write leaves a retained record. Two native preparations have identical initial and final ordinary words, while their retained records occur beside the source or 64 measured adjacency hops away. A separate forward experiment predicts the complete joint coin/reversal reading of the gravity source from independent preparation and arrival records. Keeping only head counts or one-head marginals loses its modular contrast. [Protocol](DESIGN.md) · [Finite proofs](../../../Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapPopulation.lean)
 
 ## The same modular source
 

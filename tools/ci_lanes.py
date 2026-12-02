@@ -154,7 +154,7 @@ LANES: tuple[Lane, ...] = (
     *einstein_lanes(),
 
     # Push tier, model requirements (model/requirements.txt): programs of the
-    # main candidate law and the theory certificates that use the same pins.
+    # candidate laws and the theory certificates that use the same pins.
     lane("support_refinement", "push", "model", 2,
          "python -m pytest -q -W error code/support_refinement",
          "python -m support_refinement --check code/support_refinement/results.json", env={**CODE, **BLAS1}),

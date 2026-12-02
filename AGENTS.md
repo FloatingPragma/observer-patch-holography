@@ -73,11 +73,11 @@ orthogonal classical record, not an arbitrary quantum state.
 The executable model in [model/](model/README.md) has a fixed carrier,
 [model/executable_model](model/executable_model/README.md), and candidate laws in
 [model/candidate_laws](model/candidate_laws/CANDIDATE.md). The main candidate is
-[Interval Echo](model/candidate_laws/interval_echo/README.md), specified in its [patch-clock specification](model/candidate_laws/interval_echo/SPEC.md). The contrast-memory seam is the reference candidate and the scalar channel is a separate candidate. The shared [scorecard template](model/evaluation/SCORECARD.md) specifies A1–A3, the finite theorem premises on one process, the observer experiments, the 31 OpenWave phenomena and the Standard Model particle inventory. Every calibration has declared provenance. A candidate gets a folder with a `candidate.py`. Run `python -m model evaluate --write`
+[Reciprocal Seam](model/candidate_laws/reciprocal_seam/README.md) v3, specified in its [specification](model/candidate_laws/reciprocal_seam/SPEC.md). Interval Echo is an experimental candidate and the OpenWave pin. The contrast-memory seam is the reference candidate and the scalar channel is a separate candidate. The shared [scorecard template](model/evaluation/SCORECARD.md) specifies A1–A3, the finite theorem premises on one process, the observer experiments, the 31 OpenWave phenomena and the Standard Model particle inventory. Every calibration has declared provenance. A candidate gets a folder with a `candidate.py`. Run `python -m model evaluate --write`
 to generate the template, each candidate's scorecard and its evaluation receipt. Use a candidate's law, carrier, emitter and reader for model claims. Independent
 component proofs retain their own hypotheses and require an explicit source map.
 
-Use the [main candidate specification](model/candidate_laws/interval_echo/SPEC.md)
+Use the [main candidate specification](model/candidate_laws/reciprocal_seam/SPEC.md)
 and [executable-model hypothesis](docs/OPH_EXECUTABLE_HYPOTHESIS.md).
 The carrier, code, repair law, scheduler, preparation and observer apparatus
 may be declared design choices. Do not make proof that these choices are
@@ -117,11 +117,13 @@ chosen using comparison data are calibration inputs;
 agreement with those inputs is not an independent prediction. Changes to the
 construction or interpretation must preserve that input ancestry.
 
-For the cosmological benchmark, treat level 202 as an observation-selected
-carrier input. Cite the distance and clock records that select the integer.
-Carry the cell-area, physical horizon capacity and comoving clock premises
-through the finite postdictions. The archived size-selection proposals are
-historical comparisons. [Executable cosmology benchmark](model/README.md#cosmological-carrier-and-calibrated-postdictions)
+Level 202 is part of the pinned OPH architecture. Its values (the
+cosmological constant, the vacuum rate, the horizon capacity and, with the
+measured matter fraction, the present expansion rate and age) are fixed
+predictions of the design. State where they are in tension with current fits.
+State once that the band from BAO distances and stellar ages admits only level
+202 on the integer grid. Carry the cell-area, physical horizon capacity and
+comoving clock premises through the predictions. [Executable cosmology benchmark](model/README.md#cosmological-carrier-and-calibrated-postdictions)
 
 ## Progress tracking
 
@@ -138,8 +140,8 @@ Progress is tracked in two places, described in
 
 Read both before choosing research work. The ledger shows which observables
 are Conditional on premises the executable model has not shown. The status page
-lists how many observables each premise supports. The Interval Echo scorecard shows
-which criteria the main candidate leaves partial or open. [Interval Echo scorecard](model/candidate_laws/interval_echo/SCORECARD.md)
+lists how many observables each premise supports. The Reciprocal Seam scorecard shows
+which criteria the main candidate leaves partial or open. [Reciprocal Seam scorecard](model/candidate_laws/reciprocal_seam/SCORECARD.md)
 
 When a result changes the standing of an observable or a premise, update its
 row in the same change and run `python tools/check_observables.py`. Keep `what`

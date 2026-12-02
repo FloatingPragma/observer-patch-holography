@@ -59,9 +59,9 @@ implementations; noisy repair stays near it under a certificate; records of
 who read whose write order the events. Fields, clocks and gravity need
 further premises. In the executable model of the theory, agreed records and
 local events meet the record and local-operation premises. Under its main
-candidate law, Interval Echo, overlapping observers agree on every shared
-reading, and a prepared local priority settles a fork between two competing
-repairs.
+candidate law, the reciprocal seam law, every accepted schedule gives each
+observer the same complete journal of agreed readings, and shared ballots give
+competing material repairs one outcome in every admissible order.
 \end{abstract}
 
 
@@ -76,104 +76,45 @@ The closure hypothesis proposes that observers recover and realize the
 specification of their world; selecting a particular source, state and
 physical interpretation requires additional premises \cite{ophsynthesis}.
 
-The executable model of the programme~\cite{ophmodel} places loads $0$,
-$1$ or $2$ on the ports of federations of twelve-port icosahedral cells and
-a private memory on every seam. One cell is one native observer and its
-twelve ports are its interfaces; larger observers are finite, possibly
-overlapping patches of cells. The reference candidate law,
-A-contrast-memory-spherical-v1 or the contrast-memory law, is the exchange
-of loads across seams plus an agreement energy that lowers the energy of a
-seam whose two ports both hold a load; a seam record is admitted only when
-the copies at both ends agree. On its agreed records the model reproduces
-particle stability, by a theorem that holds for every number of cells. The
-main candidate law, Interval Echo, uses this seam interaction at
-$\kappa=8$ and lets a finite observer patch carry its own clock. Under the
-second candidate law on the same carrier, the scalar channel, an object on
-four seams is kept for every interval and carries a prepared clock that an
-observer reads in units of its own reference. The laws are candidates, and
-their couplings are supplied. The state of that simulation
-is no spacetime, and its carrier is hardware of the computation. A test of
-the model compares distributions of admissible observer records with what
-observers in our world record. Observers who inhabit the computation can
-describe their experience as a relativistic continuum spacetime with three
-dimensions of space and one of time, by the proposition on smooth effective
-field descriptions of the flagship paper and the reconstruction of the
-spacetime paper, under their stated premises~\cite{ophsynthesis,ophEinstein};
-those results consume readouts and limits that the model does not produce in
-the required form. Three results of this paper apply to the
-model~\cite{ophmodel}. Its agreed seam records are orthogonal projectors
-with complete outcome sets, so Theorem~\ref{thm:crdt} gives them Born
-weights, L\"uders conditioning and certain rereads. A seam event or a seam
-reading is a complete operation on the registers of one seam, so by
-Proposition~\ref{prop:bipartite-marginal-invariance} it leaves the record
-law of every observer on other registers unchanged. The free evolution of
-the contrast-memory seam, which Interval Echo uses, and that of the scalar
-channel are continuous one-parameter unitary flows on finite registers, so
-the Hamiltonian rigidity of Section~\ref{sec:finite-observable-nets} fixes
-each by its flow up to an energy offset. Applying this paper's quotient
-theorem requires a specified mismatch, protected boundary, strict descent
-and complete consistent-state presentation. The free evolutions are unitary
-and conserve their loads and objects, so for them the settling and
-normal-form theorems apply to the classical seam rule, whose write the
-contrast-memory law performs with the coin in superposition, follows with a
-phase and then reverses; they make no statement about the free evolutions
-themselves.
+The executable model of the programme~\cite{ophmodel} runs the reciprocal
+seam law on the fixed spherical federation of level \(L\): \(20\cdot4^L\)
+triangular cells, one native observer per cell, twelve ports and three
+gateways to neighbouring cells; level 202 is the pinned design. Every
+observer starts with a sharp load of \(0\), \(1\) or \(2\). On a gateway
+that both ends enroll, a coarse guard asks whether the absolute contrast is
+two; the strict write then turns a double and a vacancy into two single loads
+that share a weak singlet pair and an oriented collar, and the quiet branch
+keeps the loads. Total load is conserved, the sum of squared loads falls by
+two, and shared ballots order competing services. Each observer keeps a
+journal: version \(r\) appends every reading an enrolled neighbour held at
+version \(r-1\) and the observer lacked, with origin, value, supplier and
+supplier version, and the journal seals at the first comparison that adds
+nothing. A separate cell clock reads the relative phase of two spatial modes
+of the cell. The state of that
+simulation is no spacetime, and its carrier is hardware of the computation.
+A test of the model compares distributions of admissible observer records
+with what observers in our world record. Observers who inhabit the
+computation can describe their experience as a relativistic continuum
+spacetime with three dimensions of space and one of time, by the
+proposition on smooth effective field descriptions of the flagship paper
+and the reconstruction of the spacetime paper, under their stated
+premises~\cite{ophsynthesis,ophEinstein}; those results consume readouts
+and limits that the model does not produce in the required form.
 
-Overlapping observers of Interval Echo agree on what they
-share~\cite{ophmodel}: on the federation of $320$ cells, $320$ single-cell
-observers and $960$ overlapping three-cell observers read signed repair
-records and track conserved mobile doubles through $2{,}399$ transfers, and
-every shared checkpoint reading agrees. In a repair experiment of Interval
-Echo on one cell, an attempt applies the echo and accepts the write when a
-sharp reading finds both ends of the seam holding one load, and each
-accepted write lowers the sum of the squared loads. Two such repairs
-competing for one doubled load leave distinguishable records, so without
-arbitration one fork has two distinct terminal states, an outcome that the
-local-diamond premise of Theorem~\ref{thm:quotient-repair-normal-form}
-excludes. A prepared local priority, read without being moved, makes both
-request orders end in one common terminal state in all six combinations of
-sharp preparation and priority.
-
-A fixed priority also permits an exact test of interleaving repair with
-free propagation. Start with one doubled load and blank collars on the
-20-cell sphere. An immediate sweep commits a permanent mark at seam
-\((0,1)\) from port zero. Insert one unit of native free flight before
-the same sweep. The probability of a different permanent address lies
-between 0.72496213 and 0.72496215. Moving that interval to after the
-sweep leaves the original mark intact. Each committed configuration has
-only binary loads and one occupied address, which later free flights
-and strict attempts preserve. A single addressed exchange pulse in
-place of the free interval gives disjoint marked outcomes in the two
-orders. Thus the unrestricted addressed relation fails joining with
-identical stored priorities. For a protected sweep on this sector,
-prepending a unitary \(U\) preserves every address law precisely when
-\(U\) commutes with the corresponding winner-fiber projectors.
-There is also a positive termination result. If one of the \(M\) seams
-is independently offered uniformly at every attempt, the winner
-projectors sum to the identity, giving conditional commit probability
-\(1/M\) for every surviving state. Even with intervening native flight
-the exact probability of waiting past \(n\) attempts is
-\((1-1/M)^n\).
-
-Which record survives if the sweep can come before or after free flight?
-On the 20-, 80- and 320-cell screens, let \(E\) be a fixed terminal
-measurement effect pulled back through the public sweep to the blank
-one-double sector. It is block diagonal in the winning seam, even when
-the observer can analyze the two signs coherently within a seam.
-For both schedules to give the same probability on every input and
-every sufficiently small flight interval \(t\), \(e^{itH}Ee^{-itH}\)
-must also be block diagonal: once the winning seam has been recorded,
-later flight cannot recover a relative phase between different public
-outcomes. Each two-port block has a singleton neighbor coupled to just
-one of its ports. The first commutator with \(H\) then forces \(E\) to
-be diagonal and constant within each cell. The second commutator forces
-the constants on adjacent cells to agree. Thus \(E\) is scalar on the
-one-double sector. A nonconstant record survives at the same total load
-when the preparation also permits two singly occupied ports. Free
-exchange preserves the occupation multiset. A complete priority sweep
-writes one mark from a double and leaves the two singles unmarked.
-The observer can therefore distinguish these two preparations by asking
-whether the sweep wrote any mark, in either order.
+Several results of this paper apply to the model. Its journals meet every
+premise of the quotient normal-form theorem
+(Section~\ref{sec:observer-journal}), so every maximal accepted schedule
+gives each observer one complete public history, suppliers and versions
+included, and one sealed batch of material repairs gives the same receipts
+in every admissible order. The agreed records are orthogonal labels with
+complete outcome sets, so Theorem~\ref{thm:crdt} gives them Born weights,
+L\"uders conditioning and certain rereads. A strict write or a booked reading
+is a complete operation on declared registers, so by
+Proposition~\ref{prop:bipartite-marginal-invariance} it leaves the record law
+of every observer on other registers unchanged. The port generators and the
+cell clock are continuous unitary flows on finite registers, fixed by their
+flows up to an energy offset (Section~\ref{sec:finite-observable-nets}); the
+settling theorems make no statement about these flows.
 
 The construction uses Newman's confluence lemma \cite{newman42}.
 Termination differs from a continuing legitimate regime in
@@ -201,12 +142,20 @@ consistent structure of records. Its records include local changes and clock
 readings. An observer reconstructs its history from the agreed records it can
 access within that structure. On the finite branch below, this readout factors
 through the terminal quotient (Definition~\ref{def:oph-simulation}). A clock
-calibration gives duration along the recovered history. On the
-observation-selected level-202 cosmological carrier the cell graph has hop
-diameter \(6\cdot2^{202}-1\) and Laplacian gap \(0.725\cdot4^{-202}\), so a
+calibration gives duration along the recovered history. On the level-202
+carrier of the pinned design the cell graph has hop diameter
+\(6\cdot2^{202}-1\) and Laplacian gap \(0.725\cdot4^{-202}\), so a
 whole-screen repaired normal form is a property of the complete history and
 is not reached as a present-epoch record. Present agreement is local, within
-the dependency region of the observers.
+the dependency region of the observers. The observer journals measure that
+region. The last productive version of observer 0 is \(6\cdot2^L-1\) on the
+complete spheres of levels 8, 10 and 13 (\(1{,}535\), \(6{,}143\) and
+\(49{,}151\)); on level 13, with \(1{,}342{,}177{,}280\) observers, it holds
+\(1{,}338{,}637{,}098\) origins and seals at version \(49{,}152\), the value
+registered before the run. The centre of the level-202 slice, a
+radius-\(3{,}000\) core of \(13{,}504{,}501\) reporting observers, holds
+\(13{,}113{,}716\) origins at version \(3{,}000\), and \(8{,}754\) of them
+arrive at that version~\cite{rsatlas}.
 
 
 \section{Patch Nets, Overlaps, and Global Consistency}
@@ -496,41 +445,20 @@ let \(\to^*\) be its reflexive-transitive closure. A state is a \textbf{normal f
 aggregate transaction is enabled.
 \end{definition}
 
-In a finite implementation on the Interval Echo board, each of two
-triangles stores three bits and a protected boundary bit. Each mismatched
-pair proposes to copy its boundary to both endpoints. The two or three
-enabled proposals agree on their common endpoints. Their union is staged
-in a second bank. A different owner rereads the complete active word and
-its versions, checks the staged data, and exchanges one selector to
-publish all three bits with one writer label. On a launch from $000$ with
-boundary one, a third owner reads $000$ between the staged writes and
-$111$ after publication. Exchanging the selector after the first write
-exposes $100$. A boundary change followed by restoration of its value
-blocks publication when its measured version has changed.
-
-A subsequent seal reads the data writer as its event parent. The two data
-publications and two seals have four distinct labels, each used once. For
-all 196 enrolled inputs and both orders in each batch, the second
-prepared component survives the first commit. The 784 schedules give one
-terminal register file for each boundary pair, including the active
-writer labels. The calculation uses isolated read and commit appointments
-on sharp binary records
-(\path{model/experiments/interval_echo_consensus/transaction_component/}).
-
-A second triangle experiment allows each pair to repair separately.
-For a triangle starting at $000$ with protected bit one, the remote
-reader sees $110$ when positions zero and one are repaired first, and
-$011$ when positions one and two are repaired first. Completing the
-other pair gives $111$ in both orders. If $U$ denotes the unresolved
-positions and $S$ the offered pair or full triangle, the measured action
-is $U\mapsto U\setminus S$. Every accepted change strictly lowers
-$|U|$, and every pair of offers joins by removing their union.
-The full two-triangle graph has 256 states and 384 overlapping forks
-whose two branches each require a further write. The two boundary bits
-distinguish its four normal records. Reading only their disagreement
-returns zero for both $00$ and $11$, although the terminal data are all
-zero in the former case and all one in the latter
-(\path{model/experiments/interval_echo_consensus/transaction_component/confluence/}).
+\paragraph{A sealed batch of material repairs.}
+The reciprocal seam law serves its material repairs in one sealed
+batch~\cite{ophmodel}: holds, grants and declared read and write supports are
+sealed before any service, the two endpoint ballots order every pair of
+conflicting services, and incomparable services have disjoint supports.
+Composing the services of one conflict component in ballot order gives its
+canonical aggregate transaction \(\tau_K\). Every admissible order is a
+linear extension of the ballot precedence, and any two linear extensions are
+joined by interchanging adjacent incomparable services, which commute, so
+every admissible order gives the same primary receipts. The 320-observer
+preparation was served in 65 admissible orders, and each reproduced all
+\(15{,}360\) bytes of its records. Detector outcomes of the booked terminal
+instrument agree under coupled draws and agree in distribution otherwise.
+Appointments added after the batch are outside this statement.
 
 \subsection{The quotient repair operator}
 
@@ -709,6 +637,104 @@ canonical iteration defining \(\operatorname{Rep}_\lambda\) is one accepted repa
 reaches that unique terminal normal form.  Therefore every other maximal accepted repair execution
 from \(x\) reaches the same value.
 \end{proof}
+
+\subsection{The observer journal of the reciprocal seam law}
+\label{sec:observer-journal}
+
+Theorem~\ref{thm:quotient-repair-normal-form} has a realized instance in the
+executable model~\cite{ophmodel}. Fix one completed material preparation of
+the reciprocal seam law on a finite federation: its enrolled gateways, the
+original sharp reading of every observer, the identities and the native port
+order. Observer \(i\) keeps a journal whose version \(0\) holds its own
+reading. Version \(r\) compares version \(r-1\) with version \(r-1\) of
+every enrolled neighbour, a sealed neighbour supplying its final version, and
+appends each origin it lacked, once, with sharp value, supplier and supplier
+version; equal arrivals go by native slot order. The first comparison that
+adds nothing seals the journal, and a request for an existing version
+rereads the immutable record. Write \(e_i\) for the greatest enrolled
+distance from \(i\) to an observer of its component.
+
+\begin{proposition}[Journal closure and confluence]\label{prop:journal-confluence}
+At version \(r\) the journal of observer \(i\) holds exactly the origins
+within \(r\) enrolled gateways of \(i\), so observer \(i\) makes exactly
+\(e_i\) productive updates and seals at version \(e_i+1\). Let \(Q\) be the
+reachable tuples of public journals of the fixed preparation, \(B\) its
+original readings, identities, port order and enrollment, \(\mu\) the number
+\(\sum_i(e_i+1)\) minus the productive entries and seals committed, \(C_Q\)
+the tuples in which every journal has sealed, and let the accepted
+transactions be the one-owner, one-version appends and seals, ordered by
+owner and version. This is an OPH-admissible finite quotient repair
+presentation, and every maximal accepted schedule ends in the same tuple of
+complete public journals, including every intermediate version, supplier
+and supplier version.
+\end{proposition}
+
+\begin{proof}
+Version \(r\) is the union of version \(r-1\) with the neighbours' versions
+\(r-1\), so induction gives the origins within \(r\) gateways. A shortest
+path to an origin at distance \(d\) passes an observer at every smaller
+distance, so no empty comparison precedes an arrival, and the first empty
+comparison is version \(e_i+1\). A commit writes one fresh entry or one seal
+and changes no protected datum, which is \((H_B)\). Every commit lowers
+\(\mu\) by one, which is \((H_\downarrow)\). Two different enabled commits
+have different owners, one version is enabled per owner, and each commit
+reads immutable earlier versions and writes a fresh slot of its owner;
+applying one leaves the other's inputs, supplier choice and values
+unchanged, and both orders append identical entries, which is
+\((H_\diamond)\). If a journal is unsealed, an unsealed owner with the least
+next version finds every required version or seal of its neighbours, so a
+commit is enabled; once every journal has sealed, the distance identity
+gives complete component agreement and no commit is enabled, which is
+\((H_{\mathrm{comp}})\). Theorem~\ref{thm:quotient-repair-normal-form}
+gives the conclusion.
+\end{proof}
+
+No observer needs \(e_i\) or the size of the sphere, and a scheduler that
+spends attempts on empty polls reaches the sealed tuple under the weak
+fairness of Corollary~\ref{cor:adaptive-canonical-public-endpoint}. A
+distributed implementation keeps the conclusion when version checks and the
+one-time seal survive retries. Journal versions count enrolled gateway
+distance; elapsed time comes from the cell clock.
+
+Journals of every observer were computed on the complete spheres of levels
+1 to 4 (80, 320, \(1{,}280\) and \(5{,}120\) observers, with \(898\),
+\(7{,}540\), \(58{,}518\) and \(458{,}034\) productive updates), each
+arrival checked independently. Eight dispatch orders on the 320-observer
+sphere returned one identical tuple of journals with \(7{,}540\) productive
+updates and 320 seals. On a
+seven-owner continuation of a native preparation, exhaustive enumeration
+visited \(1{,}419\) reachable prefixes: all \(6{,}964\) competing update
+pairs gave identical values, suppliers and versions in either order, and all
+\(122{,}060{,}266{,}651{,}867{,}408\) complete actor orders ended in one
+journal. On 59 of those prefixes every reading had arrived while a seal was
+pending, so completeness of the visible journal includes the seals. The
+journals of observer 0 on the complete spheres of levels 8, 10 and 13 and the
+prefix of the level-202 slice follow from the distance identity of
+Proposition~\ref{prop:journal-confluence}, and two literal dispatch orders
+reproduced their opening versions and the route of the farthest
+reading~\cite{ophmodel,rsatlas}.
+
+The previous-version clause carries the local diamond. In a control that
+compared each observer against whatever version a neighbour held at the
+request, with the same sphere, enrollment, readings and slot convention, two
+admissible dispatch orders gave identical terminal catalogues and different
+journals: observer 0's first comparison held 4 readings under ascending
+dispatch priority and 317 under descending priority. A quotient that
+contains histories therefore needs the clause
+(Remark~\ref{rem:termination-not-confluence}).
+
+A fork with two necessary inputs is recorded on the 320-observer sphere.
+Observer 66's reading reached observer 0 along the disjoint routes
+\(66\to67\to64\) and \(66\to1\to3\). At version two observer 64 also held
+the reading of observer 51, and observer 3 that of observer 12; neither arm
+held the other's. At version three observer 0 held both and compared their
+sum. Rerunning the material repair with one sealed home load changed and
+ballots, enrollment and priorities fixed, a change of observer 66's load
+changed both arm records, and a change of observer 51's or 12's load changed
+the sum at observer 0 from 3 to 4 or to 1. These statements concern the
+classical journals of one fixed material preparation.
+
+\subsection{Descent, completeness and the local diamond}
 
 \begin{proposition}[Validation support for local mismatch measures]\label{prop:validation-support}
 Suppose the exact repair measure has finite local supports,
@@ -947,26 +973,19 @@ payload before the component can commit.
 
 \paragraph{Which coherent transports can a strictly descending repair
 quotient forget?}
-On the protected Interval Echo fiber with a vacancy fixed at its returning
-port and one excess among \(m\) remaining positions, the native closed
-vacancy paths generate every permutation of those positions. On a triangle
-one turn exchanges the other two labels. Adding an open ear extends the
-generated group by transpositions from each new label to an old one, which
-supplies the result on a two-connected port graph containing a triangle.
-For the cell and three sphere federations \(m=11,239,959,3839\).
-If a path takes a quotient state to a distinguishable state, declaring both
-the path and its inverse to be accepted strict repairs produces a
-two-step cycle, contradicting Proposition~\ref{prop:lyapunov-descent}.
-For linear observation effects on this fiber the maximal algebra forgetting
-all those paths is explicit. Commutation with every permutation forces
-all diagonal entries equal and all off-diagonal entries equal. The algebra
-is \(\mathbb C P_u\oplus\mathbb C(I-P_u)\), where \(P_u\) projects onto the
-uniform excess amplitude. A terminal folded-tree read of this amplitude is
-implemented by protected native contacts. This identifies a precise
-quotient for the transport subgrammar. Completeness of all irreversible
-repairs and joinability of their forks remain separate hypotheses.
-The native proof and terminal records are in
-\path{model/experiments/interval_echo_gauge/loop_transport/HOLONOMY.md}.
+If a reversible closed transport takes a quotient state to a
+distinguishable state, declaring both the transport and its inverse to be
+accepted strict repairs produces a two-step cycle, contradicting
+Proposition~\ref{prop:lyapunov-descent}; reversible transports are
+therefore forgotten by the quotient. Let one excess occupy one of \(m\)
+positions and let the closed transports generate every permutation of those
+positions, as closed paths do on a two-connected graph containing a
+triangle. Commutation with every permutation forces all diagonal entries
+equal and all off-diagonal entries equal, so the largest linear observation
+algebra forgetting all those transports is
+\(\mathbb C P_u\oplus\mathbb C(I-P_u)\), where \(P_u\) projects onto the
+uniform excess amplitude. Completeness of the irreversible repairs and
+joinability of their forks are separate hypotheses.
 
 \begin{proposition}[Termination from the OPH Lyapunov functional]\label{prop:lyapunov-termination}
 Under Proposition~\ref{prop:lyapunov-descent}, every repair sequence is finite; equivalently, the
@@ -1313,196 +1332,50 @@ wall-clock horizon, rate, energy, bandwidth, fee, hardware resource, noise
 stability, encoding-overhead bound or physical device realization, and no
 identity with the width-five engine~\cite{ophrepo}.
 
-\paragraph{Native contacts implement the fixed Boolean nodes.}
-A protected Interval Echo register stores each bit on complementary loads
-$(0,2)$ or $(2,0)$. For two extremal rails $x,y$, a bright balanced-pair
-pointer gives the middle bin. After a dark read the inputs agree, so a
-second query of the first operand against load two distinguishes zero from
-two. Inverting each echo restores the operands. The resulting bin equals
-$(x+y)/2$ with certainty. A NAND node sets a scratch bit for readings zero
-and one. A copy or constant, paired with a reference rail of load two,
-sets the bit on reading two. A second probe compares the scratch with
-the old output. Its middle bin clocks the exchange of the output rails
-and the scratch is restored. Every read is local to the offered node.
-Routing exchanges return all transit loads to their initial ports.
-
-Thus on every sharp input the transaction equals the computation library's
-canonical write, for every node emitted by its input-independent compiler.
-With a supplied cyclic address calendar of $L$ nodes, each persistent
-failure receives an offer within $L$ requests. From any inconsistent
-state a genuine change occurs within that window. In emission order
-the first sweep computes the formula and the next quiet sweep verifies
-completion. On the 20-owner board all 32 input and stale-register
-combinations completed in both scan orders. All 24 tested combinations on
-80 owners also completed in both orders. Reading the opposite output rail
-gave zero correct full-register endpoints on either board. These counts
-concern formula evaluation under the specified calendar and protected
-routing. The implementation and ordered detector records accompany
-\texttt{Computation.NativeBooleanNodes} in the repository~\cite{ophrepo}.
-
-\paragraph{State and transition selection share a finite reference.}
-An eight-port path carries four sharp units; four ports are visible.
-A fixed calendar of partial exchanges and local reads shuffles every
-initial word to counting measure on all 70 words. The probability of a
-particular visible word $x$ is therefore
-$R(x)=\binom{4}{4-|x|}/70$, positive on its full visible alphabet.
-Let $F$ be the parity of the first two visible bits and let $s$ be the
-observer's prepared probability of odd parity. The repair preserves $F$
-and shuffles within each of its two fibres. For even parity a scheduled
-fair choice between the occupied pattern and its binary complement connects
-the two otherwise separated sectors. There are 40 odd and 30 even words.
-Consequently every input with the specified $s$ gives the unique relative
-entropy projection $P_s(x)\propto R(x)\exp(-\beta F(x))$ with
-$\beta=\log[4(1-s)/(3s)]$ for $0<s<1$. A second transaction refreshes
-one visible bath port while holding the complete three-bit word $u$ on
-the others. Its unit probability $(4-|u|)/5$ is the conditional of this
-same $R$ throughout the family. All 70 sharp inputs were checked, and
-seven selector exposures were sampled on each of three boards.
-These are fixed-duration terminal instruments with internal read and
-control histories. The multiplier is dimensionless. On this collar the
-common-reference premise has a material realization; physical temperature
-and cooling rates require further calibration and dynamics.
-
-Two further readings test the thermodynamic consequences. For each
-finite sequence of addressed conditional repairs, the ratio of a visible
-history probability to the reversed history probability is
-$\exp(\Sigma)$, where $\Sigma$ uses the separately measured initial,
-terminal and reference distributions. A two-address experiment tested
-all 64 feasible paths. Of 65,536 forward histories, 16,271 had negative
-$\Sigma$; the exact probability is $1/4$. The measured mean of
-$\exp(-\Sigma)$ was $0.99622$, against the prediction one.
-Changing the order of the reverse operations produced 46,164 histories
-outside the predicted support.
-
-On a guarded board open one native dimer per owner and launch one mobile
-double on the whole register. The two energy levels per address are 32
-and 33 in exchange units. Each has multiplicity $K=20\cdot4^l$ at
-subdivision level $l$. Four children project to their parent without
-changing the energy label. The excited Gibbs fraction
-$p=1/(1+\exp\beta)$ and the canonical entropy excess
-$S-\log K=\log(1+\exp(-\beta))+\beta p$ therefore have a single
-cooling threshold at every level. Six energy-selective half-contacts on
-320 owners returned 327,634 ground and 5,044 excited energy reads in
-655,360 original launches. Parking the filter returned 327,217 upper
-labels. The theorem applies to this protected one-mobile sector with
-an address read. On the same energy-and-address record, one appointment
-prepares a reference with ground-to-excited odds two. Refreshing the sign
-at fixed address by a fair proposal and this same native filter gives
-those odds from either old energy label. A failed proposal returns its
-double to the data rail before retrying. With four attempts, 301 of
-81,920 original starts timed out. This attaches the state selection,
-conditional repair and cofinal energy record to one specified surface
-in native units. The all-open spectrum has a different ground degeneracy
-and admits no such uniform whole-sector bound.
-
-\paragraph{Thermal equilibrium defines a common temperature.}
-Group the guarded dimers into two nonempty bodies. A state-independent
-contact sometimes idles, sometimes applies a free half-period to one
-dimer and sometimes exchanges a dimer from each body. Every local phase
-and cross-body swap has positive probability. Each completed transaction
-preserves the sum of the native energies. Equality in the squared
-Hilbert--Schmidt norm of this mixture requires a stationary state to be
-invariant under every offered unitary. The independent phases make it
-diagonal in the energy signs. For a faithful product of the two bodies,
-cross-swap invariance equates the odds of an upper sign at any site of one
-body, given its other signs, with the corresponding odds at every site
-of the other body for every conditioning word. All those odds equal a
-single $r$. Conversely two Gibbs states with this same ratio are jointly
-stationary. The common native inverse temperature is $-\log r$ for the
-unit gap. Two bodies independently in equilibrium with a third are
-therefore in equilibrium with one another.
-
-Independent one-, two- and three-dimer thermometers read upper fractions
-$0.33219$, $0.33444$ and $0.33317$. Contact with a hotter or colder
-third body gave mean influx $+0.06268$ or $-0.08550$ into the first.
-With matched marginal populations but a correlated two-dimer preparation
-the joint upper probability fell by $0.02730$ despite negligible mean
-heat flow. At twice the energy gap the predicted upper fraction is
-$1/5$ when the single-gap fraction is $1/3$. A held two-gap read
-gave $0.20073$ among 162,449 accepted pairs from 524,288 launches.
-These statements concern the specified finite material contact and
-native energy units.
-
-\paragraph{Equilibrium fluctuations predict a heat current.}
-Place four guarded energy registers between two independently prepared
-sources. Each appointment offers one of the five bonds with probability
-$1/8$ per bond and otherwise idles. An interior offer exchanges the
-registers. An end offer first prepares a fresh dimer from its source.
-A refusal counts as an idle appointment. At equal temperatures the upper
-fraction is $p=1/3$ and either end admits three quarters of its offers.
-An observer reads the signed energy $j$ lost by the left source from its
-incoming and outgoing signs. Individual transfers fluctuate at equilibrium.
-Opening a temperature difference in a separate set of runs turns those
-fluctuations into a testable prediction of the steady current.
-
-Write $c_i$ for the completed contact probabilities along the chain and
-$m_i$ for the mean excitation fractions. The mean current across bond $i$
-is $c_i(m_i-m_{i+1})$, even when the interior signs are correlated. In
-the steady state this gives $J=(p_L-p_R)/\sum_i c_i^{-1}$. At equilibrium
-write $v=p(1-p)$ and $M$ for the one-step matrix on interior mean
-deviations with the source means fixed. The left-current correlations are
-$C_0=2c_0v$ and $C_k=-c_0^2v(M^{k-1})_{11}$ for $k\ge1$: an influx
-raises the first site's energy and reduces the expected next influx.
-Solving the finite path with left population one and right population
-zero gives $c_0-c_0^2[(I-M)^{-1}]_{11}=1/\sum_i c_i^{-1}$.
-Since $dp/d\beta=-v$, half the zero-lag fluctuation plus the sum at
-positive lags is exactly $dJ/d(\beta_R-\beta_L)$ at equilibrium.
-
-The four-register prediction is $1/204$ in unit-gap and appointment
-units. The measured sum through lag 64 was $0.0055760$, with an exact
-remaining term of $-0.0006749$. Reversing the small measured temperature
-bias in independent runs gave a slope of $0.0049051$. Cutting the
-right contact preserved short-time noise and gave zero predicted steady
-conductance. In a separate closed four-register ring the measured
-eight-appointment mean-square displacement of one upper sign gave a
-diffusion coefficient of $0.125037$ squared bond spacings per appointment,
-against $1/8$ from the individual exchange records. These two transport
-coefficients describe the scheduled material contacts.
-
-\paragraph{An observer can forecast the requests to a normal endpoint.}
-On a registered Interval Echo federation with $N$ ports, reserve a blank
-tree for routing and enough blank off-tree seams to receive all writes.
-A timed native exchange routes two chosen material ports to the next
-writable seam. Its strict echo turns $(0,2)$ or $(2,0)$ into $(1,1)$
-and publishes one mark. Undo the route after either outcome. Write $v,d,m$
-for the vacancy, double and occupied-collar counts. Native free flight
-preserves these counts. A successful request changes them to
-$(v-1,d-1,m+1)$. The two public quantities $(v+m,d+m)$ are invariant.
-At fixed total load, excess quadratic load above its minimum equals
-$2\min(v,d)$. An inconsistency thus has an independent material test
-and at least one admissible repairing pair. Every accepted step
-strictly reduces this excess, and every pair of competing accepted
-steps has the same successor on the census. The unique normal census
-contains $m+\min(v,d)$ marks. Observers can distinguish the initial
-and final censuses from addressed measurements. The quotient forgets
-the order, locations and signs of the writes. Those records can
-distinguish two executions.
-
-In a protected scan each of $C=\binom{N}{2}$ address pairs is offered
-once. Surviving extreme loads retain their addresses, so a vacancy and a
-double cannot both survive. A different service permits an arbitrary
-free flight before each fresh uniform request. The sum of the pair
-click effects is $vd$ times the identity on the entire inventory
-sector, also in the presence of a quantum reference. With $i$ writes
-left and $a=|v-d|$, the conditional success probability is
-$i(i+a)/C$. Hence the time $T$ to completion is a sum of independent
-geometric waiting times. For $s=\min(v,d)\ge1$ and $q=(1+a)/C<1$,
+\paragraph{The census of a strict write.}
+A strict write that turns a double and a vacancy into two singles and marks
+the seam changes the vacancy, double and mark counts \((v,d,m)\) to
+\((v-1,d-1,m+1)\). The quantities \(v+m\) and \(d+m\) are invariant, and at
+fixed total load the quadratic load above its minimum is \(2\min(v,d)\). If
+every vacancy can be offered to every double, each accepted step lowers this
+excess, competing steps have the same successor on the census, and the
+unique normal census holds \(m+\min(v,d)\) marks. With uniform requests
+among the \(C=\binom{N}{2}\) port pairs, \(i\) writes left and
+\(a=|v-d|\), a request succeeds with probability \(i(i+a)/C\), so the time
+\(T\) to completion is a sum of independent geometric waits; for
+\(s=\min(v,d)\ge1\) and \(q=(1+a)/C<1\),
 \[
  \mathbb{E}T=C\sum_{i=1}^{s}\frac{1}{i(i+a)}<N(N-1),
  \qquad
  \Pr(T>t)\le \frac{s(a+2)}{s+a+1}(1-q)^t .
 \]
-The expectation bound follows by telescoping $1/[i(i-1)]$ for $i\ge2$.
-Conditioning on all but the last geometric wait bounds the tail by
-$(1-q)^t$ times the product of $i(i+a)/[(i-1)(i+a+1)]$ over $2\le i\le s$.
-This product gives the stated coefficient. On four physical ports, the
-independent native instrument with a coherent preparation recorded
-$1{,}032$, $139{,}252$ and $121{,}860$ starts with zero, one and two
-writes after five requests. A symmetric weakening of the write gave
-$47{,}699$ completions, and repeatedly offering one pair on parked
-material gave zero. The polynomial counts apply to requests for this
-repair relation and census. Transport, preparation and detector
-costs depend on the apparatus.
+The reciprocal seam law serves each enrolled gateway once in its sealed
+batch, so its terminal census is local. On the complete level-13 sphere,
+\(383{,}479{,}781\) of the \(1{,}342{,}177{,}280\) home loads were extreme,
+and \(57{,}481{,}380\) strict writes left \(268{,}517{,}021\) extremes,
+\(20.0061\%\) of the homes~\cite{rsatlas}; no served enrolled gateway keeps
+a vacancy facing a double.
+
+\paragraph{Transport capacity of a journal comparison.}
+Reproducing the recorded first arrivals and ingress gateways on the complete
+spheres of levels 1 to 4 requires 13, 28, 56 and 106 addressed entries per
+directed gateway per comparison, also when every equally early route is
+admitted; Hall's marriage theorem makes the largest ratio of arriving origins
+to eligible slots sufficient~\cite{ophmodel}. With one entry per directed
+gateway per comparison, a local first-in first-out service delivers every
+reachable reading with its original load and delays first arrivals:
+\(5{,}980\) of \(6{,}400\) first readings on level 1 and \(98{,}854\) of
+\(100{,}498\) on level 2 arrive later, and none arrives earlier, is lost, is
+spurious or carries a changed load. The eventual readings, a quotient
+observable in the sense of Corollary~\ref{cor:objective}, agree; the arrival
+histories differ. A receiver can certify its own completion without a global
+quiet signal: if each owner reports its load and the address or closed mark
+of each of its three gateways, a receiver that holds every report of every
+owner it has heard of holds its whole component and seals. All 80 and all
+320 readers sealed with exactly their components and acquired nothing
+afterwards, and withholding one slot report blocked every seal in its
+component. These counts assume an uncompressed addressed encoding and
+faithful neighbour reports.
 
 \subsection{Finite support propagation and algebraic no-signalling}
 
@@ -1556,6 +1429,20 @@ from the source.  Neither theorem supplies a converse, minimal cone, physical
 graph metric, propagation speed, or claim that influence reaches the cone
 boundary.
 
+The observer journal attains the converse on its own records: by
+Proposition~\ref{prop:journal-confluence} the dependency cone of version
+\(r\) is the ball of radius \(r\) in the enrolled graph, and every origin in
+that ball reaches it. The bound certifies sliced runs. The level-202 slice
+surrounds a radius-\(3{,}000\) core of \(13{,}504{,}501\) reporting
+observers, a honeycomb ball with \(13{,}504{,}501=1+3\cdot3000\cdot3001/2\),
+with 96 halo rings; its central journal is exact through version \(3{,}000\),
+and version \(3{,}001\) is the first that could depend on the halo. The
+radius-\(2{,}582\) prefix of the same preparation agreed with it on all
+\(9{,}710{,}871\) origins in address, value, version and supplying slot. On
+the 320-observer sphere, changing one origin's initial reading at a time
+changed the journal at all \(100{,}498\) source--receiver pairs that share
+an enrolled component and at none of the other \(1{,}902\)~\cite{rsatlas}.
+
 \begin{proposition}[Bipartite marginal invariance]
 \label{prop:bipartite-marginal-invariance}
 Let \(A,B\) be finite sets.
@@ -1592,6 +1479,10 @@ premises when the classical arrays are read as probabilities.  No physical
 spacelike separation, observer-region factorization, density-state
 realization, or laboratory operation follows.  A local observable-net
 construction must attach disjoint observer regions to the declared factors.
+On the reciprocal seam law a detector outcome never enters a journal: a
+changed booked pulse at station 52 changed the outcome that stations 52 and
+55 agreed on and left observer 13's record and journal
+identical~\cite{ophObservers}.
 
 \section{Why Local Agreement Is Not Enough: Cycle Holonomy and Frustration}
 
@@ -1699,13 +1590,24 @@ not an excitation energy above its own ground state. Localization,
 reference subtraction, transport and a common physical energy and clock
 map are additional requirements.
 
-The contrasts of the contrast-memory seam, the differences of the two loads
-of a seam that the reference candidate and Interval Echo both
-write~\cite{ophmodel}, are exact port gradients and have zero cycle
-holonomy, so the obstruction leaves the model no residual mismatch. The seam
-graph has a cycle space, but the filled icosahedral face
-complex has vanishing first homology: face-curl-free offsets have zero
-holonomy on every cycle.
+Observers of the reciprocal seam law can sum the agreed signed collar
+increments of strict writes around each face of the cell graph, with zero on
+quiet and unenrolled gateways~\cite{ophmodel,rsatlas}. The filled face
+complex of the sphere has vanishing first homology, so these increments are
+the differences of a vertex labelling exactly when every face sum vanishes.
+The records carry nonzero holonomy: on the \(10{,}003{,}960\)-observer
+level-202 archive \(799{,}641\) of \(4{,}996{,}170\) faces have a nonzero
+sum, and on equal 256-hop disks \(15.44\%\) of the complete faces of a
+level-13 patch and \(15.79\%\) of those of the level-202 slice do, so by
+Corollary~\ref{cor:defects} every labelling leaves a mismatch around them.
+Every isolated strict mark has opposite unit sums on its two faces and zero
+on their common exterior contour, on any orientable refinement, so it is a
+local dipole; the \(568{,}153\) signed footprints of a level-13 patch and the
+level-202 slice are dipoles, balanced paths, paths with an interior mark and
+branches, with no unbranched loop. The face sums do not travel with the weak
+half of a formed pair: on level 10, \(2{,}909\) of \(115{,}523\) arrivals
+have three zero receiving face sums, and the level-202 slice has \(1{,}720\)
+such deliveries.
 
 The localized-defect interpretation requires actual transition data and an
 invariant preserved by all admitted operations, together with finite
@@ -2888,23 +2790,11 @@ on one uniform coherent state per block, is equivalent to the L\"uders map on
 every block, and certified approximate probabilities give a uniform error for
 arbitrary untouched references~\cite{eventalgebraLean}.
 
-A finite calibration also determines an unknown terminal effect on a
-two-head source with two four-dimensional parity blocks. On each
-head select a $Z+$, $Z-$, $X+$ or $Y+$ rail preparation. For each of
-the sixteen product projectors $P$, the two native inputs $(P,0)$ and
-$(P/2,P/2)$ are obtained by keeping the heads and by an unread
-left-sign measurement, respectively. Comparing the two sets of
-probabilities determines $\operatorname{Tr}(E_eP)$ and
-$\operatorname{Tr}(E_oP)$ separately. The products span both
-Hermitian blocks. Agreement on these 32 tests therefore decides
-whether two terminal events have the same probability on every
-normalized source state in this algebra. With an appended constant
-column, the rational preparation matrix in parity and two-coin
-Pauli coordinates has determinant $-2^{-30}$. Two independently
-calibrated material-force meters reproduce all their coefficients
-in this test. The construction uses the affine instrument law. It
-does not identify selective post-measurement states from terminal
-probabilities alone.
+The reciprocal seam law supplies the first of these: counts from its
+declared preparation law fix a unique diagonal density on its journal and
+receipt labels, while its five-level code is read through a supplied
+quantum operation, so additivity on the effects of that code is a
+premise~\cite{ophObservers}.
 
 The theorem gives a fixed-cutoff observation surface. It does not show
 that richer branches keep physically relevant pointer surfaces close to one
@@ -3043,37 +2933,23 @@ committed chain witness world, a two-commit log generates the declared
 adapter order in full, so the declaration there is a verifier rather than
 a choice.
 
-Two observers tested the support certificate on a twenty-owner Interval Echo
-dispatcher. They independently read acceptance, the addressed bank, its
-delivered bit and the chosen continuation. Across every six-bit input and
-three preparation histories, permit alone determined each of the 96
-refusals. In each of the 96 deliveries, fixing permit, bank, the selected
-payload and onward forced the complete public outcome under all remaining
-input changes. Changing any one of the four separately changed an observed
-result. The continuation station reread the composite dispatch and returned
-its own tagged response. In 32 comparisons, writing the same payload again
-left both outputs intact and changed which writer qualified as their
-ancestor. When a second continuation circuit also used the spare bit, the
-same audit exposed its omission on all 32 accepted inputs. The least-support
-proof and both observers' raw readings are deposited with the dispatcher
-experiment. These certificates describe dependence for this observation menu.
-
-A finite truth table can also be compiled into native contacts before
-preparation. The mean of two extremal material rails is a double load
-exactly when both selected literals are true. A comparison with a zero
-standard then opens the target exchange. A ladder of these controlled
-exchanges tests a row of the table and reverses its temporary writes.
-In a three-input majority program two stations first read a cached copy,
-then reread a version sealed after a local intervention. Replacing that
-version by the cached copy in the final parity calculation gave the same
-answer on all eight unedited inputs and the wrong answer on all eight
-edited inputs. Two disjoint three-cell lanes ran on one contact calendar.
-Their words occupied 2,147 slots together and 4,234 in series on the
-twenty-cell carrier. On the eighty-cell carrier the corresponding counts
-were 2,447 and 4,614, with identical logical records. These apparatus
-slot counts include probes, inverse contacts and shutter decisions.
-Attaching a common physical duration to them across refinements requires
-an independent clock calibration.
+The reciprocal seam law records its provenance in this form~\cite{ophmodel}:
+a journal entry names the origin, sharp value, supplying observer and
+supplier version it consumed, and a primary comparison names the two agreed
+loads and the strict write, if any, that supplied a changed load. Every
+chain of primary comparisons has the form preparation, strict write, later
+comparison, because a single never becomes extreme again under primary
+services and a quiet comparison changes no load. The source height of the
+primary order is therefore at most two at every sphere level, the
+\(10{,}003{,}960\)-observer level-202 archive attains two, and a sphere of \(N=20\cdot4^L\) observers records between
+\(3N\) and \(7N\) comparable primary event pairs: the relations grow with the
+area while the depth stays fixed. Long chains come from recurrent records,
+since each journal version consumes the previous versions of its observer and
+its neighbours. A vacancy-continuation rule added to the level-202 wiring
+produced \(3{,}072\) consecutive transfers across \(1{,}537\) observers;
+that chain belongs to the added instrument. The fork of
+Section~\ref{sec:observer-journal} realizes the branching interval described
+below, with interventions on both exclusive inputs.
 
 An overlap's mismatch score reads only the committed values on its
 support, so the score is writer-blind: two snapshots with identical
@@ -3137,6 +3013,11 @@ geometry \cite{hawkingkingmccarthy1976,malament1977}; the volume datum fixes
 the conformal factor. The standard Lorentz-invariant continuum approximation
 uses Poisson sprinkling \cite{bombellihensonsorkin2009}; the OPH commit log is
 not a Poisson sprinkling, and its cardinality is not a spacetime volume.
+The journal order of the reciprocal seam law gives a finite example: the
+interval of the level-4 journals up to version 32 holds \(2{,}602\) events
+with ordering fraction \(0.26218\), and the level-3 interval gives
+\(0.26531\)~\cite{rslaw}. Reading such counts as Minkowski intervals
+requires the placement and count--volume premises of the spacetime layer.
 Neither continuum existence nor the causal-set Hauptvermutung follows from a
 finite order. In distributed computing the generated relation is an
 authenticated read-from dependence suborder and analogue of
@@ -3197,42 +3078,20 @@ the subalgebra is a finite direct sum of full matrix blocks; and a
 pointwise-continuous automorphism group fixes every block and acts by one
 Hamiltonian per block, with block fixing derived and the block swap
 realized on the square two-block algebra. The parameter is a real number,
-and no physical clock or source-selected Hamiltonian is claimed. The free
-evolutions of the executable model lie inside the reversibility
-hypothesis~\cite{ophmodel}: the contrast-memory seam, which the reference
-candidate and the main candidate law Interval Echo share, and the scalar
-channel each give a continuous one-parameter unitary flow on finite
-registers, so each is fixed by its flow up to an energy offset, and its
-parameter is no observer's clock; the clock of Interval Echo is a register
-that an observer patch carries. On each seam the local term of the
-contrast-memory law is a self-adjoint generator conjugated by a Hermitian
-unitary contrast write, acting on the two loads and the private seam memory.
+and no physical clock or source-selected Hamiltonian is claimed. The
+declared flows of the reciprocal seam law lie inside this
+hypothesis~\cite{ophmodel}: each port generator \(H_p=P_p-Q_p\), a
+difference of rank-one projectors on the three-level and two-level parts of
+the five-level code, and the cell clock, two spatial modes with gap
+\((5-\sqrt5)/2\) in native reciprocal-time units, are fixed by their flows
+up to an energy offset, and the flow parameter is no observer's clock.
+Observers read the cell clock from detector clicks, at frequencies that
+contain \((5-\sqrt5)/2=1.381966\) on levels 10 and 13~\cite{ophObservers}.
 
 \input{tex_fragments/QFT_STRUCTURAL_INHERITANCE_STATUS.tex}
 \input{tex_fragments/SOURCE_RESTRICTION_NATURALITY.tex}
 
 \paragraph{Joint carriers of retained observer pairs.}
-A protected encoding on 320 cells realizes two finite observer-pair
-algebras on the same material. Three registers carry 13, 14 and 13
-labels. Addressed native copies write the corresponding record at sites
-where each observer votes. The first two voting supports overlap at 25
-sites. Holding the shared sites fixed leaves a strict private majority
-for each observer. Reading either pair selects the Cartesian product
-of its two label alphabets; coherent label permutations and sharp
-projections implement all matrix units on either factor. The intersection
-of the two side algebras consists of scalars, and together they generate
-the full algebra on a joint Hilbert space of dimension 182 or 169.
-
-An unread measurement at one slot followed by an independently uniform
-cyclic shift realizes the normalized partial-trace expectation on that
-slot. In the thirteen-by-thirteen experiment, independent erasure on
-both sides left 4,930 equal labels among 65,536 pairs, consistent with
-$1/13$. Reusing a common shift left 33,003 equal pairs, consistent with
-the input's equal-label fraction of one half. The protected record
-algebras are operationally independent even for the overlapping supports
-in the first pair. Identifying a pair of these observers as spacelike
-requires a causal measurement.
-
 Two regional diamonds carry source-counted correlation data of retained
 observer pairs from one bounded companion run: a two-slot
 conditional-expectation net for the pair 86/88 on a joint carrier of
@@ -4310,44 +4169,25 @@ central-record error, detector noise and coarse-graining defect. The
 theorem does not follow from the exact finite repair theorem alone, which
 supplies only the target \(\mathcal N\).
 
-In a finite simulated instrument, two triangles each have three data bits,
-a protected boundary bit, and a bank address independently reporting the
-number of disagreements. On each offer a material dimer crosses with
-probability \(1/4\). A second draw after a crossing distinguishes a hold
-from a wrong write. Reading a fresh fault word at each appointment gives
-correction, hold, and corruption probabilities \(12/16,3/16,1/16\).
-Every block visits the three pairs and the triple of each triangle once,
-in any of the \(8!\) orders selected before its first draw. Each position
-is touched three times. A touched mismatch probability \(p\) becomes
-\((1+3p)/16\), so the total mismatch count read at the receiving station satisfies
+A declared fault model gives a worked certificate. On two triangles of
+three data bits with a protected boundary bit, let each touched position be
+corrected, held or corrupted with probabilities \(12/16\), \(3/16\) and
+\(1/16\) from a fresh fault word. If every block visits the three pairs and
+the triple of each triangle once, in an order fixed before its first draw,
+a mismatch probability \(p\) becomes \((1+3p)/16\) and the total mismatch
+count \(D\) satisfies
 \[
 \mathbb E[D'\mid\mathcal F_{\rm start}]
-  = \frac{27}{4096}D+\frac{939}{2048}.
+  = \frac{27}{4096}D+\frac{939}{2048},
 \]
-The expected count at a strictly intermediate appointment is at most
-\(D+465/1024\). Starting at zero, the reverse order attains that upper
-bound at its seventh offer. The block-end mean tends to \(6/13\).
-Sharing a fault across the positions in one offer correlates their
-outcomes, so different orders can give different probabilities of exact
-agreement at the same mean distance. Retaining one material fault word
-for all eight offers also preserves the isolated one-offer probabilities.
-Starting with six mismatches, it gives an expected terminal count of
-\(3/2\) compared with \(255/512\) for fresh draws.
-
-A second instrument chooses the order as it runs. Two receiving heads
-read a material mask of outstanding offers and the parity of the current
-mismatch word. Three control dimers record parity and steer a scan to the
-first remaining label from either end. Parking the parity swaps changes the
-first selected label from seven to zero on the same mismatch word. The last
-retirement starts a new block. From one initial word,
-6,561 noise branches visit twenty distinct permutations. For a site with
-error flag $b$ and $r$ remaining exposures, the conditional expectation of
-$(3/16)^r(b-1/13)$ stays fixed under each fresh draw. Consequently every
-nonanticipating choice of the remaining label has the same block-end mean
-as above, even when the current mismatches influence the order. Before a
-block ends at most sixteen site exposures have occurred, each increasing
-expected error by at most $1/16$. This gives a prefix allowance of one.
-The hardware requires continued service and fresh fault preparations.
+with block-end mean tending to \(6/13\); the expected count at a strictly
+intermediate appointment is at most \(D+465/1024\). A fault word shared
+across one offer correlates the positions it touches, so different orders
+can give different probabilities of exact agreement at the same mean. For a
+site with error flag \(b\) and \(r\) remaining exposures,
+\((3/16)^r(b-1/13)\) keeps its conditional expectation under each fresh
+draw, so every nonanticipating choice of the remaining label, including one
+that reads the current mismatches, has the same block-end mean.
 
 \section{Interfaces to the higher layers}
 \label{sec:interfaces}
@@ -4643,9 +4483,22 @@ Available at \url{https://github.com/FloatingPragma/observer-patch-holography}.
 
 \bibitem{ophmodel}
 B.~M\"uller, M.~Poneder, J.~Kim, and D.~A.~Friedman,
-\emph{An Executable Observer for Observer Patch Holography: Specification, Memory and Agreed Records},
+\emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure},
 2026.\\
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2074/paper/executable_observer_construction.pdf}.
+
+\bibitem{rsatlas}
+Pragma Research,
+\emph{Observer Patch Holography Simulation: Reciprocal Seam Law},
+2026, with the pages \texttt{-history} and \texttt{-defects} and the data
+register \url{https://floatingpragma.ai/experiments/lss202-data.html}.\\
+Available at \url{https://floatingpragma.ai/experiments/reciprocal-seam.html}.
+
+\bibitem{rslaw}
+Pragma Research,
+\emph{The reciprocal seam law: specification, runs and receipts},
+2026.\\
+Available at \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
 
 \bibitem{ophsynthesis}
 B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, B.~Cassie, P.~Nguyen, J.~Kim, D.~Matscheko, D.~A.~Friedman, J.~Hill, W.~T.~Glynn, M.~A.~Visser, K.~A.~Anirudha, and B.~de La Fourni\`ere,

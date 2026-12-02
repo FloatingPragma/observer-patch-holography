@@ -48,7 +48,7 @@ Two for three. Nothing in the glass consults the column. The mercury stands wher
 
 That is a useful failure, because it shows which of the three is load-bearing. Take away the boundary and you get a duplicate. Take away the writing and nothing is retained. But take away the reading and you are left with something that looks entirely functional, sits on the wall for decades, correlates with the world to a fraction of a degree, and observes nothing whatsoever.
 
-The thermostat passes. So does a person, who has bounded access, retained state and feedback along with a great deal more organization. Passing the same test makes both of them observers and says nothing about whether either one feels anything; chapter forty takes that question up on its own.
+The thermostat passes. So does a person, who has bounded access, retained state and feedback along with a great deal more organization. Passing the same test makes both of them observers and says nothing about whether either one feels anything; chapter thirty-nine takes that question up on its own.
 
 A sensor, a number you set and a switch meet all three in full. That is the whole of what anything needs to be an observer, thermostats and people included.
 
@@ -90,7 +90,7 @@ There is a second misreading, subtler than the first and more persistent, and th
 
 Putting observers at the bottom sounds like putting *us* at the bottom. That sounds like a demotion of the universe in favour of the people looking at it. It sounds like the world is shaped by our attention.
 
-That is the opposite of what is being said. An observer in this book does not get what it wants. It gets what it can consistently record. The second is far more restrictive than the first. The thermostat cannot decide the room is warm. It can hold a number, and the number can be wrong, and being wrong has consequences it does not choose. Everything in the next thirty chapters comes from what a bounded record-keeper is *forbidden* to do: it cannot see everything, it cannot write without limit, it cannot compare what it has no access to, and it cannot disagree with its neighbors indefinitely without something giving way.
+That is the opposite of what is being said. An observer in this book does not get what it wants. It gets what it can consistently record. The second is far more restrictive than the first. The thermostat cannot decide the room is warm. It can hold a number, and the number can be wrong, and being wrong has consequences it does not choose. Everything in the next twenty-nine chapters comes from what a bounded record-keeper is *forbidden* to do: it cannot see everything, it cannot write without limit, it cannot compare what it has no access to, and it cannot disagree with its neighbors indefinitely without something giving way.
 
 There is a cheap way to feel the asymmetry. Set the thermostat to twenty-five degrees in January and switch the boiler off at the wall. The device will hold the number twenty-five for as long as you care to leave it, and the room will be freezing, and nothing anywhere in the arrangement will bend. A record-keeper may write whatever it likes. What it cannot do is make the comparison come out in its favour. That gap, between what a thing may write and what it finds when it checks, is where every result in this book comes from.
 

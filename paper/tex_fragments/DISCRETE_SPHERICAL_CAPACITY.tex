@@ -1,11 +1,10 @@
-\paragraph{The observation-selected level-202 carrier.}
-The cosmological simulator fixes \(L=202\). Its carrier belongs to the
+\paragraph{The pinned level-202 carrier.}
+The architecture pins \(L=202\). Its carrier belongs to the
 family obtained by replacing each of twenty icosahedral faces by four
 triangles at every refinement and assigning one echosahedron to each
 triangle. The exact number of cells is \(C_L=20\,4^L\). A chain along an
-original edge has \(2^L\) refined links. On the archived level-13 sphere,
-observers count 8,192 reciprocal links.
-On the cosmological branch, a separate comparison uses two radial
+original edge has \(2^L\) refined links, 8,192 at level 13.
+The integer was pinned by a comparison that uses two radial
 BAO distances in the same ruler units and stellar differential-age
 records. At fixed cell area and under the flat dust-plus-vacuum
 and tracer assumptions, the 99 percent interval for the vacuum rate is
@@ -16,10 +15,10 @@ that branch. The Planck-2018 benchmark also selects 202.%
 \footnote{\href{https://arxiv.org/abs/1807.06209}{Planck 2018 parameters};
 \href{https://arxiv.org/abs/2503.14738}{DESI DR2 radial and transverse distances};
 \href{https://arxiv.org/abs/2511.02730}{DESI galaxy chronometers}.
-The comparison and its interval contract are recorded in
-\nolinkurl{model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/}.}
+The executable calculation \texttt{python -m model cosmology} reproduces the
+interval and the level values.}
 
-\paragraph{Horizon and clock postdictions.}
+\paragraph{Horizon and clock predictions.}
 The calibrated pixel \(P_\star\ell_P^2\) assigns the complete carrier area
 \(A_{202}=C_{202}P_\star\ell_P^2\). On identifying this screen with the
 observer's horizon in a four-dimensional de Sitter branch, geometry gives
@@ -46,10 +45,12 @@ vacuum horizon time \(1/H_\Lambda\simeq17.6920\,\mathrm{Gyr}\).
 The equivalent horizon entropy is \(4.860806086\times10^{122}\) bits.
 The vacuum density is \(5.15650\times10^{-10}\,\mathrm{J\,m}^{-3}\).
 The de Sitter temperature is \(2.17737\times10^{-30}\,\mathrm K\).
-These are calculational postdictions on one physical calibration.
-The published flat BAO+CMB fit lies \(4.284\) posterior standard deviations
-above the assigned vacuum amplitude under the standard redshift and
-clock interpretation.
+Freely falling comoving observers on the vacuum branch read the relative
+acceleration \(\ddot a/a=c^2\Lambda_{202}/3\simeq3.20803\times10^{-36}\,\mathrm s^{-2}\)
+on their proper clocks. These values are fixed predictions of the pinned
+design on one physical calibration. The published flat DESI BAO+CMB fit lies
+\(4.28\) posterior standard deviations above the predicted vacuum amplitude
+under the standard redshift and clock interpretation.
 
 For a spatially flat dust-plus-vacuum history, let \(\mu\) be the
 measured matter-to-vacuum ratio at \(a=1\). The rate
@@ -61,8 +62,11 @@ comoving observer since the \(a=0\) limit. Integrating \(da/(aH)\) with
            \!\left(\frac{a^{3/2}}{\sqrt{\mu}}\right).
 \]
 Using the separate Planck benchmark matter fraction \(0.3153\) gives
-\(H_0\simeq66.7912\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\) and a present
-comoving age \(t(1)\simeq13.9183\,\mathrm{Gyr}\) on this radiation-free
-branch. The age uses matter and clock identifications as well as the
+\(H_0\simeq66.7912\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\), a present
+comoving age \(t(1)\simeq13.9183\,\mathrm{Gyr}\) and the onset of
+acceleration at redshift \(0.632\), where \(a^3=\mu/2\), on this radiation-free
+branch. This \(H_0\) lies 1.2 standard deviations below the Planck 2018
+value \(67.4\pm0.5\) and 6.0 below the Cepheid and supernova distance
+ladder value \(73.04\pm1.04\). The age uses matter and clock identifications as well as the
 carrier. The displayed digits are rounded evaluations with the stated
 inputs. The executable calculation is \texttt{python -m model cosmology}.
