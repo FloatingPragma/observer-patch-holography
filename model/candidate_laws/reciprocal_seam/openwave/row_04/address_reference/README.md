@@ -24,7 +24,7 @@ At their mutual booking depth 17, stations 101 and 266 recorded loads 2 and 0. T
 
 Before primary release, 101 had two further quiet contacts with 109 and 103; 266 had two with 269 and 267. On separate matched copies, read aligned X, Y or Z at the birth sites and at exterior stations 110 and 269. The external pair was selected from the known exchange-control trajectory. In each case the meters offer minus, outside the weak block and plus. The scalar in the table is the total variation distance between the nine-outcome distributions with and without the Z measurement. Zero means no decision on these two reports can detect the switch. [Observed contacts and complete nine-outcome tables](results.json) · [Earlier named-observer experiment](../NAMED_OBSERVER.md)
 
-| Sites measured after primary release | Native change in X / Y / Z | Quiet-exchange change in X / Y / Z |
+| Station pair after primary release | Total variation on X / Y / Z under v3 | Total variation on X / Y / Z under quiet exchange |
 | --- | --- | --- |
 | 101 and 266, the birth sites | ½ / ½ / 0 | 0 / 0 / 0 |
 | 110 and 269, outside the forming pair | 0 / 0 / 0 | ½ / ½ / 0 |
