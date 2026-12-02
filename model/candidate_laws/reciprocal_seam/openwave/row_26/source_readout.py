@@ -173,9 +173,10 @@ def run(archive, middle, details=False):
     require(np.array_equal(initial, expected), "A hidden source or reference home was changed")
     for s, stock in enumerate(primary[:,0]):
         require(np.array_equal(data[s, int(stock)], primary), "The matching arm failed the untreated control")
+    graph, reverse = archive["neighbors"], archive["reverse"]
     for triplet in data:
         for arm in triplet:
-            native_inputs(archive["neighbors"], archive["reverse"], arm)
+            native_inputs(graph, reverse, arm)
     reports = archive["histories"][0]
     reference = archive["first_receipts"]
     require(np.all(reference != 65535) and np.all(reports & 0xfff3 == reference & 0xfff3)
@@ -184,7 +185,7 @@ def run(archive, middle, details=False):
     announced = (reports[:, 0] & 12) != (reports[:, 1] & 12)
     require(np.all(announced.sum(axis=-1) == 1)
             and np.all(announced.argmax(axis=-1) == np.arange(n)[:, None]), "Announced source is ambiguous")
-    services = contacts(archive["neighbors"], archive["reverse"], primary, data)
+    services = contacts(graph, reverse, primary, data)
     edges = np.array([[a,b] for _,a,b,_,_ in services])
     results = {}
     for law in ("native", "parked", "exchange"):

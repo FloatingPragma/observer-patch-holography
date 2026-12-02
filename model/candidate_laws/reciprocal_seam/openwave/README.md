@@ -18,6 +18,8 @@ For a field reconstruction, specify what the detector would record if the propos
 
 [Row 1, charge quantization](row_01/README.md), compares code charges with directly enclosing contours on the same transfers and states the hypotheses for extending integer charge to an independently separated excitation.
 
-[Row 2, electron rest energy](row_02/README.md), uses one partner's reading to select a localized charged component and tests which probes can distinguish it. A four-preparation work comparison specifies how one rest-energy calibration could predict the energy of two separated copies.
+[Row 2, electron rest energy](row_02/README.md), uses a partner's reading to select a charged component. Swapping the two forming stocks against local reservoirs distinguishes one-site from shared-bond work. Recombining a quiet contact measures the relative phase of two site operations. Both measurements leave a common energy reference undetermined.
+
+On the same primary law a single extra load changes exactly one final stock. [Row 26](row_26/README.md#can-outside-observers-locate-an-unannounced-material-source) measures how often exterior observers can locate that change with its announcement withheld. [Row 30](row_30/README.md#can-an-ordinary-primary-repair-carry-a-released-stock) distinguishes the restoration of an isolated charged stock from a coherent hop driven through its signed seam memory.
 
 Interval Echo is the [OpenWave pin](../../interval_echo/openwave/README.md). Evidence from another law applies here only through a proved mapping on the row's record domain. [Submission guidelines](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md)

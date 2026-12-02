@@ -232,7 +232,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     result = readout(args.outcomes)
     if args.verify:
-        require(result == json.loads(RECEIPT.read_bytes()), "Transport receipt differs")
+        require(json.dumps(result, indent=2, allow_nan=False) + "\n" == RECEIPT.read_text(encoding="utf-8"),
+                "Transport receipt differs")
         print("Verified native write, enrolled cycle, both bands and detector controls.")
     else:
         print(json.dumps(result, indent=2))
