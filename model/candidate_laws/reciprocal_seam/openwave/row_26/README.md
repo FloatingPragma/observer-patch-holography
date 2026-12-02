@@ -82,3 +82,21 @@ From the repository root, `--verify` checks the deposits and every panel. Add `-
 python3 -B -O -m model.candidate_laws.reciprocal_seam.openwave.row_26.source_readout --verify
 python3 -B -m unittest model.candidate_laws.reciprocal_seam.openwave.row_26.test_source_readout
 ```
+
+## A source and a separately prepared probe
+
+Across 75,360 primary preparations, a second home starts as a vacancy,
+single or double. Raising a single source can suppress or redirect the
+double's split. Moving the same two units between distant homes can also
+enable a previously absent split. At fixed total inventory the double changes
+its contact outcome in 44 placements more than one enrolled hop from both
+prepared source sites. These records resolve local transfers and their
+order. A free-fall acceleration needs an independently timed displacement.
+[Native preparations and both-arm readouts](free_probe/README.md)
+
+The original single retains an arbitrary internal state through the native
+quiet services. With a supplied singlet reference, six pairs of
+preparations suffice to test whether a stationary weak unitary at any
+gateway depends on the incident peer load. A comparison that adds
+load-dependent quarter turns changes the joint sign readings in 268 of
+6,320 placements. [Probe and reference tomography](free_probe/phase_probe.md)

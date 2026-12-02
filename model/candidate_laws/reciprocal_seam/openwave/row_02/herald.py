@@ -29,7 +29,7 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def quiet_return():
+def quiet_operator():
     """Evaluate the unwrite following the quiet contrast guard on all 49 columns."""
     inputs = list(product(range(len(LOADS)), repeat=2))
     columns = [charged_write(left, right) for left, right in inputs]
@@ -42,10 +42,15 @@ def quiet_return():
     retained = write.extract(quiet, list(range(len(inputs))))
     perfect_return = sp.diag(*(int(abs(LOADS[l] - LOADS[r]) < 2) for l, r in inputs))
     require(write.H * write == sp.eye(len(inputs)), "Blank write fails isometry")
-    require(retained.H * retained == perfect_return, "Quiet return acts on the code")
+    restoration = retained.H * retained
+    require(restoration == perfect_return, "Quiet return acts on the code")
     # A linear identity on the entire quiet subspace tensored with any
     # spectator identity leaves each matrix unit (and its coherences) intact.
-    return int(perfect_return.trace())
+    return restoration
+
+
+def quiet_return():
+    return int(quiet_operator().trace())
 
 
 def single_pair_laws(order):

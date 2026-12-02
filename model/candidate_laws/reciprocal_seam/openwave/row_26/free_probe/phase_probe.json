@@ -1,0 +1,124 @@
+{
+  "seed": 2026120113,
+  "source_body_pairs": 6320,
+  "preparation": "supplied weak singlet between a sharp single probe and an isolated reference",
+  "readout": "primary release, XYZ at probe and reference, signs minus/outside/plus",
+  "probability_stream": "uint8 four times joint Born probability, source/body/source arm/axis pair/sign pair",
+  "body_panels_array_sha256": "c71c67c94714e449dde6e629bed33f10e85718687ad0cad75e41b6652ddbe385",
+  "native_joint_quarters_sha256": "0d899357476ab4569fa9698a77ef31a4e3f73878893d8802314c3dec0b6c7d0c",
+  "native_pairs_with_changed_weak_readout": 0,
+  "gateway_quarter_turns_joint_quarters_sha256": "cf9a9e873cb5ca16e10a222ce6463f516ccbb734fe59cd6a0ba2c4926dbe860f",
+  "gateway_quarter_turns_pair_counts_at_twice_maximum_TV": {
+    "0": 6052,
+    "1": 93,
+    "2": 175
+  },
+  "gateway_quarter_turns_changed_pairs_by_probe_journal_lag": {
+    "1": 209,
+    "2": 50,
+    "3": 5,
+    "4": 4
+  },
+  "single_substitution_counts_by_source_parity": [
+    {
+      "0:0-1": 10,
+      "0:0-2": 29,
+      "0:1-2": 10,
+      "1:0-1": 2,
+      "1:0-2": 11,
+      "1:1-2": 5,
+      "2:0-1": 10,
+      "2:0-2": 46,
+      "2:1-2": 7
+    },
+    {
+      "0:0-1": 8,
+      "0:0-2": 34,
+      "0:1-2": 12,
+      "1:0-1": 12,
+      "1:0-2": 38,
+      "1:1-2": 3,
+      "2:0-1": 8,
+      "2:0-2": 17,
+      "2:1-2": 6
+    }
+  ],
+  "first_single_substitution_source_body_by_parity": [
+    {
+      "1:0-1": [
+        0,
+        1
+      ],
+      "2:0-2": [
+        0,
+        3
+      ],
+      "0:0-2": [
+        0,
+        4
+      ],
+      "2:0-1": [
+        4,
+        3
+      ],
+      "0:0-1": [
+        4,
+        8
+      ],
+      "1:0-2": [
+        6,
+        7
+      ],
+      "2:1-2": [
+        8,
+        13
+      ],
+      "1:1-2": [
+        10,
+        11
+      ],
+      "0:1-2": [
+        14,
+        32
+      ]
+    },
+    {
+      "0:0-2": [
+        1,
+        3
+      ],
+      "2:0-2": [
+        1,
+        25
+      ],
+      "1:0-2": [
+        3,
+        0
+      ],
+      "1:0-1": [
+        3,
+        1
+      ],
+      "2:1-2": [
+        9,
+        13
+      ],
+      "0:0-1": [
+        9,
+        15
+      ],
+      "2:0-1": [
+        9,
+        33
+      ],
+      "0:1-2": [
+        17,
+        14
+      ],
+      "1:1-2": [
+        27,
+        24
+      ]
+    }
+  ]
+}

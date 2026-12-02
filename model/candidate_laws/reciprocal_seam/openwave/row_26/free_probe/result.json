@@ -1,0 +1,639 @@
+{
+  "body_load_order": [
+    0,
+    1,
+    2
+  ],
+  "body_panels_array_sha256": "c71c67c94714e449dde6e629bed33f10e85718687ad0cad75e41b6652ddbe385",
+  "changed_strict_edge_count_per_source_switch": {
+    "0": 8198,
+    "1": 6704,
+    "2": 2888,
+    "3": 1154,
+    "4": 15,
+    "5": 1
+  },
+  "complete_native_preparations": 37920,
+  "derived_reversed_priority_control": {
+    "0": {
+      "changed_single_arm_fates": 1479,
+      "source_response_native_only": 74,
+      "source_response_reversed_only": 48
+    },
+    "1": {
+      "changed_single_arm_fates": 0,
+      "source_response_native_only": 0,
+      "source_response_reversed_only": 0
+    },
+    "2": {
+      "changed_single_arm_fates": 1186,
+      "source_response_native_only": 78,
+      "source_response_reversed_only": 59
+    }
+  },
+  "exterior_control_sha256": "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d",
+  "fates": {
+    "0": {
+      "both_silent": 4132,
+      "different_fates_by_initial_separation": {
+        "1": 176,
+        "2": 22,
+        "3": 3
+      },
+      "different_fates_without_a_shared_gateway": 25,
+      "different_strict_partners": 25,
+      "pairs_by_initial_separation": {
+        "1": 210,
+        "10": 456,
+        "11": 158,
+        "12": 22,
+        "13": 4,
+        "2": 366,
+        "3": 494,
+        "4": 654,
+        "5": 766,
+        "6": 828,
+        "7": 842,
+        "8": 806,
+        "9": 714
+      },
+      "same_strict_partner": 1987,
+      "source_2_minus_source_0_partner_distance_on_different_fates": {
+        "-1": 175,
+        "-2": 25,
+        "0": 1
+      },
+      "source_is_strict_partner_in_either_arm": 176,
+      "strict_only_with_source_0": 0,
+      "strict_only_with_source_2": 176
+    },
+    "1": {
+      "both_silent": 6320,
+      "different_fates_by_initial_separation": {},
+      "different_fates_without_a_shared_gateway": 0,
+      "different_strict_partners": 0,
+      "pairs_by_initial_separation": {
+        "1": 210,
+        "10": 456,
+        "11": 158,
+        "12": 22,
+        "13": 4,
+        "2": 366,
+        "3": 494,
+        "4": 654,
+        "5": 766,
+        "6": 828,
+        "7": 842,
+        "8": 806,
+        "9": 714
+      },
+      "same_strict_partner": 0,
+      "source_2_minus_source_0_partner_distance_on_different_fates": {},
+      "source_is_strict_partner_in_either_arm": 0,
+      "strict_only_with_source_0": 0,
+      "strict_only_with_source_2": 0
+    },
+    "2": {
+      "both_silent": 3910,
+      "different_fates_by_initial_separation": {
+        "1": 176,
+        "2": 23,
+        "3": 2,
+        "4": 4
+      },
+      "different_fates_without_a_shared_gateway": 29,
+      "different_strict_partners": 35,
+      "pairs_by_initial_separation": {
+        "1": 210,
+        "10": 456,
+        "11": 158,
+        "12": 22,
+        "13": 4,
+        "2": 366,
+        "3": 494,
+        "4": 654,
+        "5": 766,
+        "6": 828,
+        "7": 842,
+        "8": 806,
+        "9": 714
+      },
+      "same_strict_partner": 2205,
+      "source_2_minus_source_0_partner_distance_on_different_fates": {
+        "1": 170,
+        "2": 35
+      },
+      "source_is_strict_partner_in_either_arm": 176,
+      "strict_only_with_source_0": 170,
+      "strict_only_with_source_2": 0
+    }
+  },
+  "fixed_total_redistribution": {
+    "body_load_order": [
+      0,
+      1,
+      2
+    ],
+    "body_panels_array_sha256": "4df47f984299c0c4533ceaa391285676f95cf3d611de869d8b490e57e589a879",
+    "changed_strict_edge_count_per_source_switch": {
+      "0": 3900,
+      "1": 6516,
+      "2": 4972,
+      "3": 2568,
+      "4": 97,
+      "5": 657,
+      "6": 10
+    },
+    "complete_native_preparations": 37440,
+    "derived_reversed_priority_control": {
+      "0": {
+        "changed_single_arm_fates": 1496,
+        "source_response_native_only": 132,
+        "source_response_reversed_only": 86
+      },
+      "1": {
+        "changed_single_arm_fates": 0,
+        "source_response_native_only": 0,
+        "source_response_reversed_only": 0
+      },
+      "2": {
+        "changed_single_arm_fates": 1251,
+        "source_response_native_only": 148,
+        "source_response_reversed_only": 103
+      }
+    },
+    "exterior_control_sha256": "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d",
+    "fates": {
+      "0": {
+        "both_silent": 3969,
+        "different_fates_beyond_one_enrolled_hop_from_both_ends": 51,
+        "different_fates_by_initial_separation": {
+          "1": 176,
+          "10": 132,
+          "11": 30,
+          "12": 6,
+          "13": 1,
+          "2": 22,
+          "3": 3,
+          "8": 1,
+          "9": 16
+        },
+        "different_fates_by_nearest_prepared_end": {
+          "1": 336,
+          "2": 46,
+          "3": 5
+        },
+        "different_fates_without_a_shared_gateway": 211,
+        "different_strict_partners": 44,
+        "distance_changes_to_source_and_counter_on_different_fates": [
+          {
+            "counter": -1,
+            "pairs": 1,
+            "source": -2
+          },
+          {
+            "counter": 0,
+            "pairs": 5,
+            "source": -2
+          },
+          {
+            "counter": 1,
+            "pairs": 5,
+            "source": -2
+          },
+          {
+            "counter": 2,
+            "pairs": 30,
+            "source": -2
+          },
+          {
+            "counter": -1,
+            "pairs": 12,
+            "source": -1
+          },
+          {
+            "counter": 0,
+            "pairs": 18,
+            "source": -1
+          },
+          {
+            "counter": 1,
+            "pairs": 292,
+            "source": -1
+          },
+          {
+            "counter": 2,
+            "pairs": 3,
+            "source": -1
+          },
+          {
+            "counter": 0,
+            "pairs": 2,
+            "source": 0
+          },
+          {
+            "counter": 1,
+            "pairs": 16,
+            "source": 0
+          },
+          {
+            "counter": 1,
+            "pairs": 3,
+            "source": 1
+          }
+        ],
+        "distance_changes_to_source_and_counter_on_different_remote_fates": [
+          {
+            "counter": 2,
+            "pairs": 1,
+            "source": -2
+          },
+          {
+            "counter": -1,
+            "pairs": 4,
+            "source": -1
+          },
+          {
+            "counter": 0,
+            "pairs": 3,
+            "source": -1
+          },
+          {
+            "counter": 1,
+            "pairs": 35,
+            "source": -1
+          },
+          {
+            "counter": 0,
+            "pairs": 2,
+            "source": 0
+          },
+          {
+            "counter": 1,
+            "pairs": 3,
+            "source": 0
+          },
+          {
+            "counter": 1,
+            "pairs": 3,
+            "source": 1
+          }
+        ],
+        "pairs_beyond_one_enrolled_hop_from_both_ends": 5848,
+        "pairs_by_initial_separation": {
+          "1": 210,
+          "10": 456,
+          "11": 93,
+          "12": 10,
+          "13": 1,
+          "2": 366,
+          "3": 494,
+          "4": 654,
+          "5": 766,
+          "6": 828,
+          "7": 842,
+          "8": 806,
+          "9": 714
+        },
+        "same_strict_partner": 1884,
+        "source_2_minus_source_0_partner_distance_on_different_fates": {
+          "-1": 325,
+          "-2": 41,
+          "0": 18,
+          "1": 3
+        },
+        "source_is_strict_partner_in_either_arm": 176,
+        "strict_only_with_source_0": 167,
+        "strict_only_with_source_2": 176
+      },
+      "1": {
+        "both_silent": 6240,
+        "different_fates_beyond_one_enrolled_hop_from_both_ends": 0,
+        "different_fates_by_initial_separation": {},
+        "different_fates_by_nearest_prepared_end": {},
+        "different_fates_without_a_shared_gateway": 0,
+        "different_strict_partners": 0,
+        "distance_changes_to_source_and_counter_on_different_fates": [],
+        "distance_changes_to_source_and_counter_on_different_remote_fates": [],
+        "pairs_beyond_one_enrolled_hop_from_both_ends": 5848,
+        "pairs_by_initial_separation": {
+          "1": 210,
+          "10": 456,
+          "11": 93,
+          "12": 10,
+          "13": 1,
+          "2": 366,
+          "3": 494,
+          "4": 654,
+          "5": 766,
+          "6": 828,
+          "7": 842,
+          "8": 806,
+          "9": 714
+        },
+        "same_strict_partner": 0,
+        "source_2_minus_source_0_partner_distance_on_different_fates": {},
+        "source_is_strict_partner_in_either_arm": 0,
+        "strict_only_with_source_0": 0,
+        "strict_only_with_source_2": 0
+      },
+      "2": {
+        "both_silent": 3746,
+        "different_fates_beyond_one_enrolled_hop_from_both_ends": 44,
+        "different_fates_by_initial_separation": {
+          "1": 176,
+          "10": 125,
+          "11": 26,
+          "12": 5,
+          "13": 1,
+          "2": 23,
+          "3": 2,
+          "4": 4,
+          "7": 1,
+          "8": 3,
+          "9": 8
+        },
+        "different_fates_by_nearest_prepared_end": {
+          "1": 330,
+          "2": 32,
+          "3": 4,
+          "4": 8
+        },
+        "different_fates_without_a_shared_gateway": 198,
+        "different_strict_partners": 76,
+        "distance_changes_to_source_and_counter_on_different_fates": [
+          {
+            "counter": -1,
+            "pairs": 1,
+            "source": -1
+          },
+          {
+            "counter": -1,
+            "pairs": 10,
+            "source": 0
+          },
+          {
+            "counter": -2,
+            "pairs": 10,
+            "source": 1
+          },
+          {
+            "counter": -1,
+            "pairs": 251,
+            "source": 1
+          },
+          {
+            "counter": 0,
+            "pairs": 23,
+            "source": 1
+          },
+          {
+            "counter": 1,
+            "pairs": 13,
+            "source": 1
+          },
+          {
+            "counter": -2,
+            "pairs": 55,
+            "source": 2
+          },
+          {
+            "counter": -1,
+            "pairs": 7,
+            "source": 2
+          },
+          {
+            "counter": 0,
+            "pairs": 3,
+            "source": 2
+          },
+          {
+            "counter": 1,
+            "pairs": 1,
+            "source": 2
+          }
+        ],
+        "distance_changes_to_source_and_counter_on_different_remote_fates": [
+          {
+            "counter": -1,
+            "pairs": 1,
+            "source": -1
+          },
+          {
+            "counter": -1,
+            "pairs": 4,
+            "source": 0
+          },
+          {
+            "counter": -2,
+            "pairs": 1,
+            "source": 1
+          },
+          {
+            "counter": -1,
+            "pairs": 25,
+            "source": 1
+          },
+          {
+            "counter": 0,
+            "pairs": 6,
+            "source": 1
+          },
+          {
+            "counter": 1,
+            "pairs": 3,
+            "source": 1
+          },
+          {
+            "counter": -2,
+            "pairs": 2,
+            "source": 2
+          },
+          {
+            "counter": -1,
+            "pairs": 1,
+            "source": 2
+          },
+          {
+            "counter": 0,
+            "pairs": 1,
+            "source": 2
+          }
+        ],
+        "pairs_beyond_one_enrolled_hop_from_both_ends": 5848,
+        "pairs_by_initial_separation": {
+          "1": 210,
+          "10": 456,
+          "11": 93,
+          "12": 10,
+          "13": 1,
+          "2": 366,
+          "3": 494,
+          "4": 654,
+          "5": 766,
+          "6": 828,
+          "7": 842,
+          "8": 806,
+          "9": 714
+        },
+        "same_strict_partner": 2120,
+        "source_2_minus_source_0_partner_distance_on_different_fates": {
+          "-1": 1,
+          "0": 10,
+          "1": 297,
+          "2": 66
+        },
+        "source_is_strict_partner_in_either_arm": 176,
+        "strict_only_with_source_0": 170,
+        "strict_only_with_source_2": 128
+      }
+    },
+    "full_native_record_stream_sha256": "70cbd47c7dfdbbfe817e64130730b718a44dd0f9bbfa42691ed5e592321b6e4a",
+    "full_native_sharp_record_stream_sha256": "74ac55fb6c843eb0567aa0aeb0326813733f6f61457bafb9d75302135ca003f4",
+    "level": 1,
+    "native_kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "ordered_source_body_pairs": 6240,
+    "probability_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "published_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+    "records_per_panel": 4,
+    "seed": 2026120113,
+    "source_load_order": [
+      0,
+      2
+    ],
+    "terminal": {
+      "0": {
+        "booked_in_both": 222,
+        "booked_in_one_arm_only": 49,
+        "matched_exposure_or_hand_changes": 0,
+        "terminal_status_source_0": {
+          "1": 245,
+          "2": 4145,
+          "3": 1366,
+          "4": 77,
+          "7": 406,
+          "8": 1
+        },
+        "terminal_status_source_2": {
+          "1": 248,
+          "2": 4136,
+          "3": 1353,
+          "4": 81,
+          "7": 418,
+          "8": 4
+        }
+      },
+      "1": {
+        "booked_in_both": 1390,
+        "booked_in_one_arm_only": 32,
+        "matched_exposure_or_hand_changes": 0,
+        "terminal_status_source_0": {
+          "1": 1406,
+          "4": 1001,
+          "7": 3673,
+          "8": 160
+        },
+        "terminal_status_source_2": {
+          "1": 1406,
+          "4": 1001,
+          "7": 3673,
+          "8": 160
+        }
+      },
+      "2": {
+        "booked_in_both": 447,
+        "booked_in_one_arm_only": 52,
+        "matched_exposure_or_hand_changes": 0,
+        "terminal_status_source_0": {
+          "1": 478,
+          "2": 3874,
+          "3": 1449,
+          "4": 84,
+          "7": 353,
+          "8": 2
+        },
+        "terminal_status_source_2": {
+          "1": 468,
+          "2": 3916,
+          "3": 1433,
+          "4": 79,
+          "7": 342,
+          "8": 2
+        }
+      }
+    }
+  },
+  "full_native_record_stream_sha256": "f79bcacd6411f1623163600e51675f36c9e8dfe56bef05bdd0c13e2384604427",
+  "full_native_sharp_record_stream_sha256": "266ddfbc6159714b9f2412cf1ae8fadad6562b033efdbdbadf5e16cb05145969",
+  "level": 1,
+  "native_kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "ordered_source_body_pairs": 6320,
+  "probability_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "published_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+  "records_per_panel": 4,
+  "seed": 2026120113,
+  "source_load_order": [
+    0,
+    2
+  ],
+  "terminal": {
+    "0": {
+      "booked_in_both": 231,
+      "booked_in_one_arm_only": 27,
+      "matched_exposure_or_hand_changes": 0,
+      "terminal_status_source_0": {
+        "1": 232,
+        "2": 4308,
+        "3": 1320,
+        "4": 78,
+        "7": 382
+      },
+      "terminal_status_source_2": {
+        "1": 257,
+        "2": 4132,
+        "3": 1406,
+        "4": 85,
+        "7": 436,
+        "8": 4
+      }
+    },
+    "1": {
+      "booked_in_both": 1410,
+      "booked_in_one_arm_only": 18,
+      "matched_exposure_or_hand_changes": 0,
+      "terminal_status_source_0": {
+        "1": 1421,
+        "4": 1027,
+        "7": 3713,
+        "8": 159
+      },
+      "terminal_status_source_2": {
+        "1": 1417,
+        "4": 1027,
+        "7": 3713,
+        "8": 163
+      }
+    },
+    "2": {
+      "booked_in_both": 460,
+      "booked_in_one_arm_only": 32,
+      "matched_exposure_or_hand_changes": 0,
+      "terminal_status_source_0": {
+        "1": 489,
+        "2": 3910,
+        "3": 1472,
+        "4": 87,
+        "7": 360,
+        "8": 2
+      },
+      "terminal_status_source_2": {
+        "1": 463,
+        "2": 4080,
+        "3": 1388,
+        "4": 77,
+        "7": 311,
+        "8": 1
+      }
+    }
+  }
+}
