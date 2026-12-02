@@ -1,6 +1,6 @@
 # How many different messages can the receiver actually distinguish?
 
-The horizon entropy route in the OPH cosmology paper requires a physical encoder, a receiver and a specified domain of permitted continuations. We tested a simpler question directly. Can a named observer recover information chosen by preparers on reachable seams, even if the total initial load is the same in every experiment? [Physical capacity premise](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L409)
+The horizon entropy route in the OPH cosmology paper requires a physical encoder, a receiver and a specified domain of permitted continuations. We tested a simpler question directly. Can a named observer recover information chosen by preparers on reachable seams, even if the total initial load is the same in every experiment? [Physical capacity premise](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L273)
 
 On five disjoint, mutually enrolled seams, each pair of preparers selected (0,2), (1,1) or (2,0). The selection of stations used the baseline enrolled contacts and receiver coverage before inspecting any encoded value. We kept their order, enrollment, other preparations and detector randomness fixed. The five pairs always carried ten loads. There are 243 possible messages. The receiver decodes one trit from the addressed readings of each pair. A reader retaining only the five pair sums gives the identical record (2,2,2,2,2) on all messages.
 
