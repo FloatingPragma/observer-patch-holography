@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+from tools import strict_json
 
 from .exterior_source_probe import OBSERVATIONS, transfers
 
@@ -159,7 +160,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     result = run()
     if args.verify:
-        require(result == json.loads(RECEIPT.read_bytes()), "Closed-surface receipt differs")
+        require(strict_json.matches(RECEIPT, result), "Closed-surface receipt differs")
         print("Verified the source relocations, independent surface readouts and Gauss controls.")
     else:
         print(json.dumps(result, indent=2))
