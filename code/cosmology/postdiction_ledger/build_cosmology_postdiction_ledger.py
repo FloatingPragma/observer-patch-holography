@@ -57,7 +57,6 @@ PINNED_CODE = (
 ALLOWED_CLASSES = (
     "conditional_theorem_postdiction",
     "shared_baseline",
-    "closure_candidate_display",
     "fitted_comparison_value",
     "not_evaluable",
 )
@@ -79,9 +78,6 @@ VERDICT_RULE = {
     ),
     "rows_without_comparison_contract": "not_evaluable",
 }
-# The frozen FZ-01 capacity band (claims/frozen_prediction_register.json, FZ-01
-# decision policy); a registered target, rendered beside the display candidates.
-FZ01_CAPACITY_BAND = (3.30836e122, 3.31137e122)
 SIGMA_SIGN_CONVENTION = (
     "theory minus measurement, divided by the quoted one-sigma uncertainty"
 )
@@ -94,7 +90,6 @@ CLASS_DESCRIPTIONS = {
         "identical to the standard LambdaCDM or single-field expectation, so "
         "agreement supports nothing"
     ),
-    "closure_candidate_display": "target-informed declared map",
     "fitted_comparison_value": "fitted comparison value with no source value",
     "not_evaluable": "no comparison contract",
 }
@@ -276,7 +271,6 @@ def derive_constants(
     h0_si = h0 * 1000.0 / mpc
     lambda_planck = 3.0 * omega_lambda * (h0_si / c) ** 2
     lambda_lp2_planck = lambda_planck * lp**2
-    n_planck = 3.0 * math.pi / lambda_lp2_planck
     a_ds = c**2 * math.sqrt(lambda_planck / 3.0)
     c_h0 = c * h0_si
     flagship_lambda = typed["flagship_lambda_planck_central_display"]
@@ -309,7 +303,6 @@ def derive_constants(
     ]["combined"]
     desi_lambda_lp2_mean = float(desi_display["Lambda_lP2"]["weighted_mean"])
     desi_lambda_lp2_std = float(desi_display["Lambda_lP2"]["weighted_std"])
-    n_desi = 3.0 * math.pi / desi_lambda_lp2_mean
 
     return {
         "speed_of_light_m_s": c,
@@ -320,7 +313,6 @@ def derive_constants(
         "planck2018_H0_s_minus_1": h0_si,
         "Lambda_planck_central_m_minus_2": lambda_planck,
         "Lambda_lP2_planck_central": lambda_lp2_planck,
-        "capacity_coordinate_planck_central": n_planck,
         "a_dS_m_s2": a_ds,
         "c_H0_m_s2": c_h0,
         "P_C": float(p_c),
@@ -333,7 +325,6 @@ def derive_constants(
         "ns_clock_branch_P_C": ns_clock,
         "Lambda_lP2_desi_dr2_display_mean": desi_lambda_lp2_mean,
         "Lambda_lP2_desi_dr2_display_std": desi_lambda_lp2_std,
-        "capacity_coordinate_desi_dr2_display": n_desi,
         "_exact": {"P_C": p_c, "P_fwd": p_fwd, "ns_P_C": ns_p_c, "ns_P_fwd": ns_p_fwd},
     }
 
@@ -765,133 +756,6 @@ def dark_energy_rows(parents: dict[str, Any]) -> list[dict[str, Any]]:
     return rows
 
 
-def capacity_rows(
-    items: dict[str, Any], typed: dict[str, Any], parents: dict[str, Any], consts: dict[str, Any]
-) -> list[dict[str, Any]]:
-    rows = []
-    lp = consts["planck_length_m"]
-    lambda_planck = consts["Lambda_planck_central_m_minus_2"]
-    n_planck = consts["capacity_coordinate_planck_central"]
-    desi_mean = consts["Lambda_lP2_desi_dr2_display_mean"]
-    desi_std = consts["Lambda_lP2_desi_dr2_display_std"]
-    n_desi = consts["capacity_coordinate_desi_dr2_display"]
-    desi_display = parents["official_desi_dr2_fz13_retrospective"]["base_lcdm_capacity_display"]
-    quantiles = {
-        key: float(value)
-        for key, value in desi_display["combined"]["Lambda_lP2"]["weighted_step_cdf_quantiles"].items()
-    }
-    desi_h0 = float(desi_display["combined"]["H0_km_s_Mpc"]["weighted_mean"])
-    desi_omega_lambda = float(desi_display["combined"]["OmegaLambda"]["weighted_mean"])
-    percent_display = [float(v) for v in typed["capacity_lambda_percent_display"]["values"]]
-    premises = [
-        "capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2)",
-        "candidate N from the closure hypothesis (declared, target-informed map)",
-        "calibration import of hbar, G, and c through l_P",
-    ]
-    note = (
-        "Target-informed declared map: the capacity coordinate N = 3 pi/(Lambda "
-        "l_P^2) is read from the data and both candidates were exposed after it, "
-        "so the residual carries no predictive weight. Large N explains the small "
-        "dimensional constant, not the closeness of the residual: a relative "
-        "capacity residual delta gives a relative constant residual -delta/(1+delta). "
-        "The DESI display is a base-LambdaCDM posterior display whose centrals "
-        f"(H0 = {desi_h0:.2f}, Omega_Lambda = {desi_omega_lambda:.4f}) differ from the "
-        "Planck 2018 centrals; that shift moves the coordinate by about four "
-        "percent, larger than the candidate spread. Seen data."
-    )
-    for index, candidate_id in enumerate(("capacity_candidate_a", "capacity_candidate_b")):
-        n_candidate = float(typed[candidate_id]["value"])
-        lambda_candidate = 3.0 * math.pi / (n_candidate * lp**2)
-        lambda_lp2_candidate = 3.0 * math.pi / n_candidate
-        pct_lambda_planck = 100.0 * (lambda_candidate - lambda_planck) / lambda_planck
-        pct_capacity_planck = 100.0 * (n_candidate - n_planck) / n_planck
-        require(
-            round(pct_lambda_planck, 2) == percent_display[index],
-            f"{candidate_id}: percent residual disagrees with the paper display",
-        )
-        rows.append(
-            make_row(
-                row_id=f"lambda_{candidate_id}_planck2018_central",
-                section="capacity_lambda",
-                quantity=f"Lambda from N = {n_candidate:.4e} (candidate {'a' if index == 0 else 'b'})",
-                **{"class": "closure_candidate_display"},
-                oph_value=lambda_candidate,
-                oph_value_display=f"{lambda_candidate:.4e} m^-2",
-                oph_value_exact_rational=None,
-                oph_premises=premises,
-                measurement={
-                    "kind": "central_value_display",
-                    "value": lambda_planck,
-                    "sigma": None,
-                    "unit": "m^-2",
-                    "inputs": {
-                        "H0_km_s_Mpc": consts["planck2018_H0_km_s_Mpc"],
-                        "Omega_Lambda": consts["planck2018_Omega_Lambda"],
-                    },
-                    "capacity_coordinate": n_planck,
-                },
-                measurement_display=f"{lambda_planck:.4e} m^-2 (central; no uncertainty attached)",
-                dataset="Planck 2018 TT,TE,EE+lowE+lensing base-LambdaCDM centrals",
-                citation=items["planck2018_vi_h0"]["citation"],
-                public_input_ids=["planck2018_vi_h0", "planck2018_vi_omega_lambda", "codata2022_planck_length", "si_speed_of_light", "iau2015_megaparsec"],
-                corpus_source_ids=[candidate_id, "capacity_lambda_dictionary", "flagship_lambda_planck_central_display", "capacity_lambda_percent_display"],
-                sigma_distance=None,
-                sigma_distance_kind="none_central_value_display",
-                verdict="not_evaluable",
-                discriminates_from_baseline=False,
-                prospective_data="DESI DR3; Euclid (background posterior displays only)",
-                epistemic_note=note + " Central-value display without an uncertainty; percent residuals only.",
-                extras={
-                    "percent_residual_in_lambda": pct_lambda_planck,
-                    "percent_residual_in_capacity": pct_capacity_planck,
-                    "planck_chain_capacity_coordinate_display": float(
-                        typed["planck_chain_capacity_coordinate_display"]["value"]
-                    ),
-                },
-            )
-        )
-        sigma = (lambda_lp2_candidate - desi_mean) / desi_std
-        rows.append(
-            make_row(
-                row_id=f"lambda_lp2_{candidate_id}_desi_dr2_display",
-                section="capacity_lambda",
-                quantity=f"Lambda l_P^2 = 3 pi/N, N = {n_candidate:.4e} (candidate {'a' if index == 0 else 'b'})",
-                **{"class": "closure_candidate_display"},
-                oph_value=lambda_lp2_candidate,
-                oph_value_display=f"{lambda_lp2_candidate:.5e}",
-                oph_value_exact_rational=None,
-                oph_premises=premises,
-                measurement={
-                    "kind": "gaussian",
-                    "value": desi_mean,
-                    "sigma": desi_std,
-                    "unit": None,
-                    "weighted_step_cdf_quantiles": quantiles,
-                    "capacity_coordinate": n_desi,
-                },
-                measurement_display=f"{desi_mean:.5e} +/- {desi_std:.5e} (weighted mean and std)",
-                dataset="DESI DR2 BAO + CMB flat base-LambdaCDM chains, sample-level Lambda l_P^2 display",
-                citation=DESI_CITATION,
-                public_input_ids=[],
-                corpus_source_ids=[candidate_id, "capacity_lambda_dictionary", "official_desi_dr2_fz13_retrospective"],
-                sigma_distance=None,
-                sigma_distance_kind="none_not_evaluable",
-                verdict="not_evaluable",
-                discriminates_from_baseline=False,
-                prospective_data="DESI DR3; Euclid (background posterior displays only)",
-                epistemic_note=note
-                + " A target-informed display carries no verdict; the standardized"
-                " distance is display information only.",
-                extras={
-                    "percent_residual_in_lambda": 100.0 * (lambda_lp2_candidate - desi_mean) / desi_mean,
-                    "percent_residual_in_capacity": 100.0 * (n_candidate - n_desi) / n_desi,
-                    "standardized_distance_display": sigma,
-                },
-            )
-        )
-    return rows
-
-
 def a0_row(
     *,
     row_id: str,
@@ -1268,11 +1132,6 @@ def build_receipt(public_bytes: bytes, corpus_bytes: bytes, root: Path = ROOT) -
             "title": "Background and dark energy",
             "rows": dark_energy_rows(parents),
         },
-        {
-            "id": "capacity_lambda",
-            "title": "Capacity and the cosmological constant",
-            "rows": capacity_rows(items, typed, parents, consts),
-        },
         {"id": "dark_sector", "title": "Dark sector", "rows": dark_sector_rows(items, typed, parents, consts)},
         {"id": "not_evaluable", "title": "Not evaluable", "rows": not_evaluable_rows(items)},
     ]
@@ -1350,8 +1209,7 @@ def render_markdown(receipt: dict[str, Any], receipt_sha256: str) -> str:
         f"rows digest `{receipt['rows_sha256']}`).",
         "",
         "The [level-202 cosmological benchmark](../../../model/README.md#cosmological-carrier-and-calibrated-postdictions) "
-        "reports the exact carrier inventory and the calibrated horizon, vacuum and clock postdictions. "
-        "The reserve-based capacity comparisons below are retained as historical results of this ledger's original contract.",
+        "reports the exact carrier inventory and the calibrated horizon, vacuum and clock postdictions.",
         "",
         "This ledger promotes nothing. Every comparison is on seen data; no row is a "
         "frozen prediction, a score, or evidence for or against OPH. Every number is "
@@ -1469,32 +1327,6 @@ def section_notes(section: dict[str, Any]) -> list[str]:
                 f"mass with w0 > -1: {extras['posterior_mass_w0_gt_minus_one']:.4f}; "
                 f"mass with wa >= 0: {extras['posterior_mass_wa_nonnegative']:.2e}."
             )
-    elif section["id"] == "capacity_lambda":
-        notes.append("Percent residuals, candidate minus comparison over comparison:")
-        notes.append("")
-        for row in section["rows"]:
-            extras = row["extras"]
-            line = (
-                f"- {row['quantity']} against {row['dataset']}: "
-                f"{extras['percent_residual_in_lambda']:+.2f} percent in the constant, "
-                f"{extras['percent_residual_in_capacity']:+.2f} percent in the capacity coordinate"
-            )
-            if "standardized_distance_display" in extras:
-                line += (
-                    f"; standardized display distance {extras['standardized_distance_display']:+.2f}"
-                    " (no verdict)"
-                )
-            notes.append(line + ".")
-        low, high = FZ01_CAPACITY_BAND
-        notes.append("")
-        notes.append(
-            f"The frozen FZ-01 capacity band is N in [{low:.5e}, {high:.5e}], the"
-            " registered target; the display candidates above are not that target."
-            " Its registered policy scores ln N against the band edges on the frozen"
-            " Planck 2018 posterior and issues no verdict until sigma_lnN <= 0.01, so"
-            " no FZ-01 verdict exists at today's precision"
-            " ([ladder](../../../docs/FROZEN_PREDICTION_LADDER.md#fz-01))."
-        )
     elif section["id"] == "dark_sector":
         notes.append(
             "Dimensionless ratios with a_dS = c^2 sqrt(Lambda/3) at the Planck-central "

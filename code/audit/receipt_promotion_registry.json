@@ -213,32 +213,6 @@
       ]
     },
     {
-      "receipt_id": "planck-posterior-capacity-comparison",
-      "role": "planck_comparison",
-      "receipt_class": "comparison",
-      "artifact": "code/capacity_readback/planck_posterior/planck_lambda_to_N_propagation.json",
-      "json_pointer": "",
-      "promoted": false,
-      "literal_check": "planck_separation",
-      "planck_input_pointer": "/inputs",
-      "planck_output_pointer": "/combos",
-      "antecedent_artifacts": [
-        "Planck_2018_VI_base_LCDM_marginals",
-        "CODATA_2022_G"
-      ],
-      "target_artifacts": [
-        "code/capacity_readback/planck_posterior/planck_lambda_to_N_propagation.json#/combos"
-      ],
-      "open_gates": [
-        "frozen full-chain Planck likelihood input",
-        "CP-1 through CP-3 and source readback map F"
-      ],
-      "mutation_controls": [
-        "input_output_pointer_overlap_is_rejected",
-        "derived_gap_perturbation_fails_recomputation"
-      ]
-    },
-    {
       "receipt_id": "a5-coefficient-algebra",
       "role": "coefficient_algebra",
       "receipt_class": "recomputation",

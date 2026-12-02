@@ -49,7 +49,6 @@ CLASSIFICATION = (
 CLASSES = {
     "conditional_theorem_postdiction",
     "shared_baseline",
-    "closure_candidate_display",
     "fitted_comparison_value",
     "not_evaluable",
 }
@@ -219,7 +218,6 @@ class Expected:
         self.constants()
         self.primordial()
         self.dark_energy()
-        self.capacity()
         self.dark_sector()
         self.not_evaluable()
 
@@ -255,7 +253,6 @@ class Expected:
             "planck2018_H0_s_minus_1": h0_si,
             "Lambda_planck_central_m_minus_2": lambda_planck,
             "Lambda_lP2_planck_central": lambda_lp2_planck,
-            "capacity_coordinate_planck_central": 3.0 * math.pi / lambda_lp2_planck,
             "a_dS_m_s2": c**2 * math.sqrt(lambda_planck / 3.0),
             "c_H0_m_s2": c * h0_si,
             "P_C": float(p_c),
@@ -268,7 +265,6 @@ class Expected:
             "ns_clock_branch_P_C": 1.0 - math.e * (float(p_c) - phi),
             "Lambda_lP2_desi_dr2_display_mean": desi_mean,
             "Lambda_lP2_desi_dr2_display_std": desi_std,
-            "capacity_coordinate_desi_dr2_display": 3.0 * math.pi / desi_mean,
         }
         display = typed["flagship_lambda_planck_central_display"]
         rounded = float("%.*e" % (int(display["significant_digits"]) - 1, lambda_planck))
@@ -458,65 +454,6 @@ class Expected:
                     "posterior_mass_w_ge_minus_one_for_0_le_z_le_2": fl(combined["posterior_mass_w_ge_minus_one_for_0_le_z_le_2"]),
                     "posterior_mass_w0_gt_minus_one": fl(combined["posterior_mass_w0_gt_minus_one"]),
                     "posterior_mass_wa_nonnegative": fl(combined["posterior_mass_wa_nonnegative"]),
-                },
-            })
-
-    def capacity(self) -> None:
-        d = self.derived
-        lp = d["planck_length_m"]
-        percent_display = [fl(v) for v in self.typed["capacity_lambda_percent_display"]["values"]]
-        for index, candidate_id in enumerate(("capacity_candidate_a", "capacity_candidate_b")):
-            n = fl(self.typed[candidate_id]["value"])
-            lambda_candidate = 3.0 * math.pi / (n * lp**2)
-            lambda_lp2_candidate = 3.0 * math.pi / n
-            pct_lambda = 100.0 * (lambda_candidate - d["Lambda_planck_central_m_minus_2"]) / d["Lambda_planck_central_m_minus_2"]
-            require(round(pct_lambda, 2) == percent_display[index], f"{candidate_id}: percent display")
-            self.add("capacity_lambda", {
-                "row_id": f"lambda_{candidate_id}_planck2018_central",
-                "class": "closure_candidate_display",
-                "oph_value": lambda_candidate,
-                "oph_value_exact_rational": None,
-                "measurement": {
-                    "kind": "central_value_display",
-                    "value": d["Lambda_planck_central_m_minus_2"],
-                    "sigma": None,
-                    "capacity_coordinate": d["capacity_coordinate_planck_central"],
-                },
-                "public_input_ids": ["planck2018_vi_h0", "planck2018_vi_omega_lambda", "codata2022_planck_length", "si_speed_of_light", "iau2015_megaparsec"],
-                "sigma_distance": None,
-                "sigma_distance_kind": "none_central_value_display",
-                "verdict": "not_evaluable",
-                "discriminates_from_baseline": False,
-                "prospective_data": "DESI DR3; Euclid (background posterior displays only)",
-                "extras": {
-                    "percent_residual_in_lambda": pct_lambda,
-                    "percent_residual_in_capacity": 100.0 * (n - d["capacity_coordinate_planck_central"]) / d["capacity_coordinate_planck_central"],
-                    "planck_chain_capacity_coordinate_display": fl(self.typed["planck_chain_capacity_coordinate_display"]["value"]),
-                },
-            })
-            mean, std = d["Lambda_lP2_desi_dr2_display_mean"], d["Lambda_lP2_desi_dr2_display_std"]
-            sigma = (lambda_lp2_candidate - mean) / std
-            self.add("capacity_lambda", {
-                "row_id": f"lambda_lp2_{candidate_id}_desi_dr2_display",
-                "class": "closure_candidate_display",
-                "oph_value": lambda_lp2_candidate,
-                "oph_value_exact_rational": None,
-                "measurement": {
-                    "kind": "gaussian",
-                    "value": mean,
-                    "sigma": std,
-                    "capacity_coordinate": d["capacity_coordinate_desi_dr2_display"],
-                },
-                "public_input_ids": [],
-                "sigma_distance": None,
-                "sigma_distance_kind": "none_not_evaluable",
-                "verdict": "not_evaluable",
-                "discriminates_from_baseline": False,
-                "prospective_data": "DESI DR3; Euclid (background posterior displays only)",
-                "extras": {
-                    "percent_residual_in_lambda": 100.0 * (lambda_lp2_candidate - mean) / mean,
-                    "percent_residual_in_capacity": 100.0 * (n - d["capacity_coordinate_desi_dr2_display"]) / d["capacity_coordinate_desi_dr2_display"],
-                    "standardized_distance_display": sigma,
                 },
             })
 
@@ -787,7 +724,7 @@ def verify(receipt_path: Path = RECEIPT_PATH, markdown_path: Path = MARKDOWN_PAT
         same_float(receipt["derived_constants"][key], value, f"derived constant {key}")
 
     sections = receipt["sections"]
-    require([s["id"] for s in sections] == ["primordial", "background_dark_energy", "capacity_lambda", "dark_sector", "not_evaluable"], "section order")
+    require([s["id"] for s in sections] == ["primordial", "background_dark_energy", "dark_sector", "not_evaluable"], "section order")
     actual_order = [(s["id"], r["row_id"]) for s in sections for r in s["rows"]]
     require(actual_order == expected.order, "row order or row set")
     for section in sections:

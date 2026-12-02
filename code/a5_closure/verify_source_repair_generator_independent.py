@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 MANIFEST=ROOT/"code/a5_closure/manifests/echosahedral_federation_reference.json"
 RECEIPTS={"a3":ROOT/"code/a5_closure/manifests/a3_scheduler_kernel_reference.json","directed":ROOT/"code/a5_closure/manifests/directed_seam_repair_reference.json","repair":ROOT/"code/a5_closure/manifests/record_counting_mechanism_reference.json"}
-PINNED={"a3":"sha256:4afffa0760ff59649d1f2548d8f755f1efe4c5be14594bbde80f22d7ed3d536a","directed":"sha256:29d77ed315cba2e98a1f1bece56191edf8759a472e59799200716ee70163e4b8","repair":"sha256:efad022da8fdb52b58e6e8356ef945227832467c162cb512d0261812f286a655"}
+PINNED={"a3":"sha256:4afffa0760ff59649d1f2548d8f755f1efe4c5be14594bbde80f22d7ed3d536a","directed":"sha256:3bb7a09a12caf905dbbb965534cab4a7895709df107aaf8ebcd2fb5356e5f1dc","repair":"sha256:b05db5db535dd89d36664676a82b0d48ae7ebd6fee8b8212f01e3c00d2645f8d"}
 
 def ck(f):
  a,b,c=f;return min((a,b,c),(b,c,a),(c,a,b))

@@ -1,8 +1,8 @@
 # Cosmology postdiction ledger
 
-Generated deterministically by `code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py`; the JSON artifact is `code/cosmology/postdiction_ledger/runtime/cosmology_postdiction_ledger.json` (sha256 `f8fc29906592536c29dbfe98431101c4919f3365d21210a376c65939cfaaeadb`, rows digest `c056d9650c242d035369ac048fbf518c38741956f9939c8a48d06589c88ee76a`).
+Generated deterministically by `code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py`; the JSON artifact is `code/cosmology/postdiction_ledger/runtime/cosmology_postdiction_ledger.json` (sha256 `0f10ea47cd8be4e1bfde0905217b0681ee1fe79dca08a97823e511321c8dcb45`, rows digest `29922de4af5ea439010e37ddc0d586f32b6237f7a36fef540cfd70dc344816d0`).
 
-The [level-202 cosmological benchmark](../../../model/README.md#cosmological-carrier-and-calibrated-postdictions) reports the exact carrier inventory and the calibrated horizon, vacuum and clock postdictions. The reserve-based capacity comparisons below are retained as historical results of this ledger's original contract.
+The [level-202 cosmological benchmark](../../../model/README.md#cosmological-carrier-and-calibrated-postdictions) reports the exact carrier inventory and the calibrated horizon, vacuum and clock postdictions.
 
 This ledger promotes nothing. Every comparison is on seen data; no row is a frozen prediction, a score, or evidence for or against OPH. Every number is read mechanically from `public_inputs.json`, `corpus_inputs.json`, or a pinned parent receipt. Sigma distances are signed as theory minus measurement over the quoted one-sigma uncertainty. The fixed verdict rule is: |sigma| < 2 consistent; 2 <= |sigma| < 3 tension; |sigma| >= 3 exceeds_three_sigma_diagnostic; an upper-bound row is consistent exactly when the theory value lies below the bound; rows without a comparison contract are not_evaluable. The (w0, wa) rows use the two-sided normal equivalent of a two-degree-of-freedom Gaussian Mahalanobis distance.
 
@@ -10,7 +10,6 @@ Row classes:
 
 - `conditional_theorem_postdiction`: value follows from a corpus theorem under named premises and was exposed after the data
 - `shared_baseline`: identical to the standard LambdaCDM or single-field expectation, so agreement supports nothing
-- `closure_candidate_display`: target-informed declared map
 - `fitted_comparison_value`: fitted comparison value with no source value
 - `not_evaluable`: no comparison contract
 
@@ -75,24 +74,6 @@ Chain diagnostics read from the parent DESI receipt:
 - DESI_DR2_BAO+CMB+PantheonPlus: Mahalanobis squared 9.322; component sigma w0 -2.95, wa +2.99; posterior mass with w(a) >= -1 on 0 <= z <= 2: 1.13e-03; mass with w0 > -1: 0.9988; mass with wa >= 0: 6.29e-04.
 - DESI_DR2_BAO+CMB+Union3: Mahalanobis squared 14.468; component sigma w0 -3.77, wa +3.70; posterior mass with w(a) >= -1 on 0 <= z <= 2: 1.21e-04; mass with w0 > -1: 0.9999; mass with wa >= 0: 3.26e-06.
 - DESI_DR2_BAO+CMB+DESY5: Mahalanobis squared 18.706; component sigma w0 -4.32, wa +3.88; posterior mass with w(a) >= -1 on 0 <= z <= 2: 2.05e-04; mass with w0 > -1: 1.0000; mass with wa >= 0: 0.00e+00.
-
-## Capacity and the cosmological constant
-
-| quantity | OPH value | premises | measurement (dataset) | sigma | verdict | discriminates | prospective data |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Lambda from N = 3.2921e+122 (candidate a) | 1.0959e-52 m^-2 | capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2); candidate N from the closure hypothesis (declared, target-informed map); calibration import of hbar, G, and c through l_P | 1.0891e-52 m^-2 (central; no uncertainty attached) (Planck 2018 TT,TE,EE+lowE+lensing base-LambdaCDM centrals) | n/a | not_evaluable | no | DESI DR3; Euclid (background posterior displays only) |
-| Lambda l_P^2 = 3 pi/N, N = 3.2921e+122 (candidate a) | 2.86285e-122 | capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2); candidate N from the closure hypothesis (declared, target-informed map); calibration import of hbar, G, and c through l_P | 2.96770e-122 +/- 3.97766e-124 (weighted mean and std) (DESI DR2 BAO + CMB flat base-LambdaCDM chains, sample-level Lambda l_P^2 display) | n/a | not_evaluable | no | DESI DR3; Euclid (background posterior displays only) |
-| Lambda from N = 3.3001e+122 (candidate b) | 1.0933e-52 m^-2 | capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2); candidate N from the closure hypothesis (declared, target-informed map); calibration import of hbar, G, and c through l_P | 1.0891e-52 m^-2 (central; no uncertainty attached) (Planck 2018 TT,TE,EE+lowE+lensing base-LambdaCDM centrals) | n/a | not_evaluable | no | DESI DR3; Euclid (background posterior displays only) |
-| Lambda l_P^2 = 3 pi/N, N = 3.3001e+122 (candidate b) | 2.85591e-122 | capacity read as de Sitter horizon entropy in nats: Lambda = 3 pi/(N l_P^2); candidate N from the closure hypothesis (declared, target-informed map); calibration import of hbar, G, and c through l_P | 2.96770e-122 +/- 3.97766e-124 (weighted mean and std) (DESI DR2 BAO + CMB flat base-LambdaCDM chains, sample-level Lambda l_P^2 display) | n/a | not_evaluable | no | DESI DR3; Euclid (background posterior displays only) |
-
-Percent residuals, candidate minus comparison over comparison:
-
-- Lambda from N = 3.2921e+122 (candidate a) against Planck 2018 TT,TE,EE+lowE+lensing base-LambdaCDM centrals: +0.62 percent in the constant, -0.62 percent in the capacity coordinate.
-- Lambda l_P^2 = 3 pi/N, N = 3.2921e+122 (candidate a) against DESI DR2 BAO + CMB flat base-LambdaCDM chains, sample-level Lambda l_P^2 display: -3.53 percent in the constant, +3.66 percent in the capacity coordinate; standardized display distance -2.64 (no verdict).
-- Lambda from N = 3.3001e+122 (candidate b) against Planck 2018 TT,TE,EE+lowE+lensing base-LambdaCDM centrals: +0.38 percent in the constant, -0.38 percent in the capacity coordinate.
-- Lambda l_P^2 = 3 pi/N, N = 3.3001e+122 (candidate b) against DESI DR2 BAO + CMB flat base-LambdaCDM chains, sample-level Lambda l_P^2 display: -3.77 percent in the constant, +3.91 percent in the capacity coordinate; standardized display distance -2.81 (no verdict).
-
-The frozen FZ-01 capacity band is N in [3.30836e+122, 3.31137e+122], the registered target; the display candidates above are not that target. Its registered policy scores ln N against the band edges on the frozen Planck 2018 posterior and issues no verdict until sigma_lnN <= 0.01, so no FZ-01 verdict exists at today's precision ([ladder](../../../docs/FROZEN_PREDICTION_LADDER.md#fz-01)).
 
 ## Dark sector
 

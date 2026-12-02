@@ -117,12 +117,14 @@ chosen using comparison data are calibration inputs;
 agreement with those inputs is not an independent prediction. Changes to the
 construction or interpretation must preserve that input ancestry.
 
-Level 202 is part of the pinned OPH architecture. Its values (the
-cosmological constant, the vacuum rate, the horizon capacity and, with the
-measured matter fraction, the present expansion rate and age) are fixed
-predictions of the design. State where they are in tension with current fits.
+Level 202 is part of the pinned OPH architecture: our Universe runs on the
+level-202 sphere, and its size belongs to premise A1. Its values (the screen
+area, the horizon radius, the cosmological constant, the vacuum rate and,
+with the measured matter fraction, the present expansion rate and age) are
+fixed predictions of the design. They follow from the cell count and the
+calibrated cell area; no separate capacity enters. State where they are in tension with current fits.
 State once that the band from BAO distances and stellar ages admits only level
-202 on the integer grid. Carry the cell-area, physical horizon capacity and
+202 on the integer grid. Carry the cell-area, horizon-identification and
 comoving clock premises through the predictions. [Executable cosmology benchmark](model/README.md#cosmological-carrier-and-calibrated-postdictions)
 
 ## Progress tracking

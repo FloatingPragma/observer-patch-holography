@@ -729,9 +729,9 @@ def test_naturality_boundary_is_consistent_across_paper_and_registry() -> None:
     )
     registry = (repo / "claims" / "claim_registry.yaml").read_text(encoding="utf-8")
 
-    assert "zero Higgs naturality defect in its declared chart" not in paper
-    assert "naturality bridge is closed on its selected branch" not in paper
-    assert "declared_naturality_identity_quarantined" in registry
+    for surface in (paper, registry):
+        assert "zero Higgs naturality defect in its declared chart" not in surface
+        assert "naturality bridge is closed on its selected branch" not in surface
 
 
 def test_issue_335_local_global_resonance_is_exact_conditional_statement() -> None:

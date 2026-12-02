@@ -42,7 +42,7 @@ The assumption is that empty space carries an energy density, that the density s
 
 Gravity's local probes are light rays. The vacuum's stress is the same everywhere and looks identical to every observer however fast they are moving, which forces it to be a number times the metric, and the metric evaluated twice on a light-ray direction is the interval of a light ray with itself, which is zero. A light ray is blind to any vacuum energy density whatever, however enormous, by the definition of the probe rather than through a cancellation. Chapter twenty-five got Einstein's equation out of settled small balls read along light rays, and the one term those rays cannot see is the one multiplying the metric. The vacuum's energy never enters the local balance at all, so there is nothing for the zero-point sum to be compared against there.
 
-The horizon supplies the term when its record capacity is measured. Chapter twenty-nine pins the carrier at level 202, the one level that the distances and stellar ages observers compare will admit. The calibrated screen has about 3.36925 times ten to the hundred and twenty-second natural units of area entropy. On the physical horizon identification, the cosmological constant in Planck units is three pi divided by that entropy.
+The horizon supplies the term. Our Universe runs on the level-202 screen of chapter twenty-nine, the one level that the distances and stellar ages observers compare will admit. Its cells and their calibrated area give the screen an area of about 3.52 times ten to the fifty-third square meters. On the physical horizon identification, the cosmological constant is twelve pi divided by that area.
 
 ## An ensemble of one
 
@@ -118,7 +118,7 @@ Chapter one read three centuries of physics as a crash log: what was assumed, wh
 |-|-|-|
 | Measurement | A world stocked with definite values, disturbed by an encounter | A commit into the commuting part of an algebra, with the odds forced by additivity |
 | The arrow of time | Direction-blind dynamics plus a special first arrangement | An irreversible write, forward and reverse weights apart by the exponential of the entropy produced |
-| The cosmological constant | A vacuum energy sitting in a spacetime that was there first | The pinned level-202 screen fixes the term when its calibrated entropy is the horizon record capacity |
+| The cosmological constant | A vacuum energy sitting in a spacetime that was there first | The level-202 screen fixes the term through its calibrated area when the screen is the horizon |
 | Fine-tuning | An ensemble of worlds for this one to be improbable among | Two readings of one cell must agree, and the equation they give has one root |
 | The hierarchy | A fundamental scale entered by hand for a measured one to be compared against | A grain with nothing beneath it, joined to the reference's stiffness by an exponent |
 | Grand unification | A symmetry imposed on the world from outside it | Every relabeling performed by the patch itself, one central dial, and no simple group with room for it |

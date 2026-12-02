@@ -5,9 +5,9 @@ The experimental candidate [Interval Echo](../model/candidate_laws/interval_echo
 [A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md) and gives each
 observer patch a clock that travels with it; the
 [scalar channel](../model/candidate_laws/scalar_channel/README.md) on the same carrier is a further candidate.
-Claims about the model are owned by the
-[executable-model paper](../paper/executable_observer_construction.tex), and
-`python -m model run --law NAME` recomputes their evidence. Other claims keep their stated
+The [executable-model paper](../paper/executable_observer_construction.tex)
+states the main candidate's law and theorems, and
+`python -m model run --law NAME` recomputes the evidence of a candidate. Other claims keep their stated
 source, preparation, reference, clock and observation domains; a common name
 supplies no transfer.
 
@@ -43,7 +43,7 @@ its source.
 | Papers | `paper/content_inventory.yml` and the paper list in `tools/build_tex_papers.py` | `paper/paper_release_manifest.json`, `docs/PAPER_SET.md` |
 
 The executable model uses the existing claim identities and premises through
-its [specification](../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md) and the
+its [specification](../model/candidate_laws/reciprocal_seam/SPEC.md) and the
 premise rows of the [observables register](../docs/registers/OBSERVABLES.json). Candidate
 hypotheses and issue closure do not change a registered claim's scientific
 status. Change this registry when the established claim or its evidence
@@ -98,16 +98,12 @@ registry/check surface. That rule keeps the registry from becoming a stale snaps
 
 ## Executable model
 
-The executable-model paper owns the claims about
-[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md): the exact reduction of the
-private seam memory to an exchange plus an agreement energy, on every state
-of the memory; the [binding theorem](../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md) on every
-federation of complete cells; particle stability on the observers' agreed
-records, with the controls that lose it; the bound objects of one cell; the
-port response; and the unrecovered collar. Their supplied parts are listed in
-the [specification](../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md). The model reproduces
-particle stability; its other observables are work in progress, and no
-registered claim promotes them.
+The executable-model paper states the [reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md)
+and proves journal closure, one public history under every schedule, the
+two-link depth bound, transport capacity and the exact current on the
+five-level code. The registry's `official_executable_model` entry names the
+law, its [specification](../model/candidate_laws/reciprocal_seam/SPEC.md) and
+its runtime. No registered claim is owned by the executable-model paper.
 
 Every test of the model compares distributions of admissible observer records
 with what observers in our world record. The state of the simulation is no

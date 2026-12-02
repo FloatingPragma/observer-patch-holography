@@ -112,7 +112,7 @@ name parts of the basis above.
 
 | Library label | Registry name | Part of the basis |
 | --- | --- | --- |
-| A1 | `observer_screen_architecture` | The declared screen/carrier and complete-response hypotheses of the theorem; their source-specific realization requires a checked map |
+| A1 | `observer_screen_architecture` | The declared screen/carrier and complete-response hypotheses of the theorem, with the screen of our Universe fixed as the level-202 sphere of 20 × 4²⁰² cells; their source-specific realization requires a checked map |
 | A2 | `observer_meaning_agreement` | The agreement condition, together with the adopted response-endogeneity principle |
 | A3 | `conditional_maximum_randomness` | The adopted state-selection principle on its declared reference and constraint space |
 
