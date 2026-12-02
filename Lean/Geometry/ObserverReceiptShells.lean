@@ -66,7 +66,7 @@ theorem holds_iff_graph_ball (k : ℕ) (receiver origin : V) :
     obtain ⟨p, hp⟩ := h.exists_walk_length_eq_dist
     exact ⟨p, hp ▸ hd⟩
 
-/-- At positive version the newly acquired origins form precisely one hop shell. -/
+/-- A receiver first holds an origin at version k+1 exactly when their distance is k+1. -/
 theorem new_receipt_iff_graph_shell (k : ℕ) (receiver origin : V) :
     (Holds G (k + 1) receiver origin ∧ ¬ Holds G k receiver origin) ↔
       G.Reachable receiver origin ∧ G.dist receiver origin = k + 1 := by
