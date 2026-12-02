@@ -1,0 +1,118 @@
+{
+  "schema": "reciprocal-seam-v3.mouth-rank-attachment.v1",
+  "observer_offset": 1597151118,
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "material_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "native_mouth_table_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+  "tag_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+  "central_ingress_mouth_ids": [
+    10,
+    3,
+    1
+  ],
+  "native_slow_rank": 3,
+  "normalized_three_mouth_gram": "diagonal 1; off-diagonal -1/sqrt(5)",
+  "rank_on_zero_sum_three_mouth_words": 2,
+  "signed_component_along_sum_of_mouth_rays": "sqrt((1-2/sqrt(5))/3) times the sum of the three coefficients",
+  "coefficient": 0.187592474,
+  "source_primary_write_survey": {
+    "remote_origins": 343,
+    "strict_change_norm_and_counts": {
+      "0": 306,
+      "1": 37
+    },
+    "central_arrival_versions_by_source_norm": {
+      "0": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "1": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "home_signed_primary_write_by_mouth": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "same_quiet_source_word_single_load_slot_zero_example": [
+      {
+        "source_offset": 1597151106,
+        "central_arrival_version": 1
+      },
+      {
+        "source_offset": 1597150357,
+        "central_arrival_version": 16
+      }
+    ],
+    "booked_source_and_receiver_mouth_pairs_crosschecked": 58
+  },
+  "nearest_landmark_test": {
+    "landmarks_by_native_slot": [
+      1597151106,
+      1597151119,
+      1597151113
+    ],
+    "native_between_mouth_angle_degrees": 116.565051,
+    "observed_direct_pulses_lower_estimate_upper": [
+      1.83618,
+      1.95376,
+      2.0629
+    ],
+    "predicted_transverse_over_direct": 1.850650808,
+    "predicted_transverse_pulses_lower_estimate_upper": [
+      3.39813,
+      3.61574,
+      3.81772
+    ],
+    "held_transverse_pulses_lower_estimate_upper": [
+      3.85041,
+      3.96423,
+      4.0733
+    ],
+    "held_directions_disjoint_from_predicted_interval": 6,
+    "distinct_held_clock_timestamps": 1,
+    "conditional_simultaneous_clock_coverage": 0.99
+  },
+  "scope": "Sharp primary stock changes, slot identities and first-origin versions are native records. The slow Gram is the independently specified cell response metric. Treating its mouth rays as sky bearings and the added tag tours as prompt optical ranges on stationary locally Euclidean paths fails on these nearest landmarks. This does not exclude a different effective-frame observable, service delays, or additional propagation dynamics. No physical distance is inferred from the source-write census."
+}

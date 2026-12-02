@@ -74,10 +74,10 @@ classical bound $2$. Companion proofs give complete positivity and trace
 preservation of Kraus maps with arbitrary ancillas, and a countermodel shows
 that a matrix logarithm set to zero at zero cannot define support-aware
 relative entropy.
-In the executable model of Observer Patch Holography, the reading of whether
-a pair of loads sits on some seam meets the certain-state condition on its
-ideal circuit and so is the projective instrument of that event, and its
-agreed records form such an algebra with certain rereads.
+Under the reciprocal seam law of the executable model of Observer Patch
+Holography, each observer's journal of immutable versions forms a commutative
+record algebra of this kind, and every reread of a sealed version returns its
+record.
 \end{abstract}
 
 \noindent\textbf{Keywords:} formal verification, Lean~4, projective measurement,
@@ -1046,14 +1046,15 @@ repeatability clause (the normalized output is certain of its effect) is
 strictly weaker and does not select
 (\texttt{InstrumentSelectionByCertainStates}). For the phase contexts,
 certain-state invariance is a declared operational hypothesis with no source
-implementation. The executable model of Observer Patch Holography meets it
-for one event. Its reading of whether a pair of loads sits on some seam has
-a projective effect and leaves every state supported on one answer block
-unchanged, on its ideal circuit and up to a known diagonal phase of the read
-window, so by this theorem it is the L\"uders instrument of that event. Its
-readers copy orthogonal record labels, so the agreed records of that model
-form a commutative record algebra with Born weights, L\"uders conditioning
-and certain rereads. The module itself
+implementation. The executable model of Observer Patch Holography meets the
+record clause on its journals. Under the reciprocal seam law an observer
+appends classical entries to immutable versions, and a request for an
+existing version returns that record, so its agreed records form a
+commutative record algebra with Born weights, L\"uders conditioning and
+certain rereads~\cite{ophSeamLaw}. The law's coarse guard asks whether a
+seam's absolute contrast is two, and on a positive answer the strict write
+changes the loads, so the guard with its write is not the L\"uders
+instrument of that event. The module itself
 supplies a declared instrument representation for the phase contexts; a source-implemented
 instrument, readback bound to a recorded public outcome, a source-produced
 preparation, and cross-context additivity are not supplied. The module is a
@@ -1158,25 +1159,21 @@ preparations, trusted readback and probability semantics are hypotheses.
 The algebraic examples are not source-authenticated calibration records,
 and the result does not identify native repair as a L\"uders instrument.
 
-For the calibrated rank-two pairs of Interval Echo, the two complementary
-basis tests give a sharper estimate. On the normalized Choi matrix $J$,
-the commuting matching projectors $Z,X$ intersect on the ideal Bell ray.
-The nonnegative weight of $(1-Z)(1-X)$ gives
+For the weak singlet pairs of the reciprocal seam law, let $Z$ and $X$
+project onto opposite outcomes of the two partners on the respective axis.
+These projectors commute and intersect on the singlet ray, and the
+nonnegative weight of $(1-Z)(1-X)$ gives
 \[
- \Pr_J(ZX)\ \geq\ \Pr_J(Z)+\Pr_J(X)-1 .
+ \Pr(ZX)\ \geq\ \Pr(Z)+\Pr(X)-1 .
 \]
 The module \texttt{ComplementaryReturnBound} proves this inequality for
-arbitrary commuting finite events. The identification with complementary
-basis returns is the fidelity criterion of
-\href{https://doi.org/10.1103/PhysRevLett.94.160504}{Hofmann (2005)}.
-The companion experiment checks the projectors explicitly and compares
-two successive sets of four local pointer bits. All four probe settings
-on each pair returned correctly in $8{,}192$ independent simulated
-launches per setting. With exact first effects and output confinement,
-the resulting simultaneous $99\%$ bound on the difference in any later
-public event probability is $0.0910$ on the enrolled code. The
-trace-distance estimate for an arbitrary reference and the sampling
-inference are analytic.
+arbitrary commuting finite events. On the complete level-13 sphere the
+original partners read opposite in all $34{,}516$ corrected equal-axis
+comparisons, and the sum $\Sigma$ of the three Pauli correlations has a
+one-sided $95\%$ upper bound of $-2.99787$, against $-1$ for any separable
+pair~\cite{ophSeamLaw}. With trusted Pauli readers the singlet weight
+$(1-\Sigma)/4$ therefore exceeds $0.9994$; the reader calibration is a
+hypothesis of this inference.
 
 The companion module \texttt{SourcePhaseSelection} asks what phase-sensitive
 effect candidates can be built from source-attached algebraic fields. Its

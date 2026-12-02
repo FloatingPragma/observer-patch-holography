@@ -9,13 +9,14 @@ then have their own theorem, certificate, or experimental acceptance rule.
 
 The [executable model](model/README.md) has a fixed carrier, the spherical echosahedral federation in
 `model/executable_model`, and candidate laws in `model/candidate_laws`. The main candidate is
-[Interval Echo](model/candidate_laws/interval_echo/README.md). Its [specification](model/candidate_laws/interval_echo/SPEC.md) defines the material clock and the prepared service protocol. From the repository root run
+[Reciprocal Seam](model/candidate_laws/reciprocal_seam/README.md) v3. Its [specification](model/candidate_laws/reciprocal_seam/SPEC.md) defines the material repair, the booked instruments, the material clock and the observer journals. From the repository root run
 
 ```sh
 python -m pip install -r model/requirements-tests.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-python -m model                              # 20-cell material clock and paired reunion cohorts
-python -m model --full                       # all three sizes, stationary records, repair forks and port currents
+python -m model                              # Reciprocal Seam v3 on 320 observers, checked against the stored run
+python -m model --full                       # recompute the stored complete spheres of levels 1 to 4
+python -m model run --law interval_echo --full  # Interval Echo: three sizes, stationary records, repair forks and port currents
 python -m model run --law contrast_memory_spherical_v1   # reference binding and reader replay
 python -m model run --law scalar_channel
 python -m model evaluate --check

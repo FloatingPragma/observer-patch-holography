@@ -1,0 +1,184 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 202,
+  "seed": 2026120202,
+  "reporting_owners": 13504501,
+  "observer_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "inputs_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "geometry.json": "5f512b4d197127669271746f5c74f458588433e4cfdba8af4623b736096a376f"
+  },
+  "central_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "material_readers": {
+    "core_source_bookings": 2438364,
+    "source_and_receiver_in_core": 2437546,
+    "receivers_with_an_emission_in_core": 0,
+    "held_reference_bookings": 2273398,
+    "formed_pair_bookings": 164966,
+    "idle_equal_axis_original_pair_reads": 150,
+    "idle_opposite_signs": 150,
+    "one_port_pulse_equal_axis_original_pair_reads": 3801,
+    "one_port_pulse_opposite_signs": 3646
+  },
+  "central_journal": {
+    "origin_count": 13113716,
+    "last_certified_version": 3000,
+    "first_reachable_halo_version": 3001,
+    "central_owner_booked_material_clock": false,
+    "version_0_1_2_shell_sizes": [
+      1,
+      3,
+      5
+    ],
+    "fields": {
+      "retained": {
+        "unrestricted_fit_coefficients": {
+          "a": "1/2",
+          "b": "0"
+        },
+        "fitting_rows": [
+          {
+            "origin_offset": 1597151118,
+            "first_version": 0,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              1,
+              1,
+              1
+            ],
+            "laplacian_at_1": 0,
+            "second_difference_at_1": 0
+          },
+          {
+            "origin_offset": 1597151106,
+            "first_version": 1,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              0,
+              1,
+              1
+            ],
+            "laplacian_at_1": -2,
+            "second_difference_at_1": -1
+          }
+        ],
+        "degree_three_rows": 6,
+        "contradictory_rows": [
+          {
+            "origin_offset": 1597150785,
+            "first_version": 2,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "laplacian_at_1": 1,
+            "second_difference_at_1": 1
+          },
+          {
+            "origin_offset": 1597151107,
+            "first_version": 2,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "laplacian_at_1": 1,
+            "second_difference_at_1": 1
+          },
+          {
+            "origin_offset": 1597151115,
+            "first_version": 2,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "laplacian_at_1": 1,
+            "second_difference_at_1": 1
+          }
+        ],
+        "uniform_coefficients_exist": false
+      },
+      "newly_arrived": {
+        "unrestricted_fit_coefficients": {
+          "a": "1/3",
+          "b": "1"
+        },
+        "fitting_rows": [
+          {
+            "origin_offset": 1597151118,
+            "first_version": 0,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              1,
+              0,
+              0
+            ],
+            "laplacian_at_1": 3,
+            "second_difference_at_1": 1
+          },
+          {
+            "origin_offset": 1597151106,
+            "first_version": 1,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              0,
+              1,
+              0
+            ],
+            "laplacian_at_1": -3,
+            "second_difference_at_1": -2
+          }
+        ],
+        "degree_three_rows": 6,
+        "contradictory_rows": [
+          {
+            "origin_offset": 1597150785,
+            "first_version": 2,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "laplacian_at_1": 1,
+            "second_difference_at_1": 1
+          },
+          {
+            "origin_offset": 1597151107,
+            "first_version": 2,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "laplacian_at_1": 1,
+            "second_difference_at_1": 1
+          },
+          {
+            "origin_offset": 1597151115,
+            "first_version": 2,
+            "enrolled_degree": 3,
+            "reads_at_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "laplacian_at_1": 1,
+            "second_difference_at_1": 1
+          }
+        ],
+        "uniform_coefficients_exist": false
+      }
+    }
+  }
+}

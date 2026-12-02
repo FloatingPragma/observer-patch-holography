@@ -1,0 +1,71 @@
+{
+  "candidate": "Reciprocal Seam v3",
+  "level": 202,
+  "seed": 2026120202,
+  "input_hashes": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+  },
+  "domain": "All terminal formed-stock bookings with source, partner and receiver in the certified core. Distance is enrolled gateway hops between partner and active detector, not physical radar distance.",
+  "baseline_results": {
+    "reunited": {
+      "verified_formed_pair_comparisons": 90788,
+      "Z_Z_idle_opposite_then_total": [
+        66,
+        66
+      ],
+      "Z_Z_one_pulse_opposite_then_total": [
+        1483,
+        1543
+      ],
+      "observed_chart_pulse_settings": 157,
+      "destination_with_a_further_booked_emission": 0,
+      "named_idle_Z_Z_example": {
+        "source_partner_receiver": [
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381893542",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381893543",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381893543"
+        ],
+        "original_partner_code_charge": -1,
+        "receiving_code_charge": 0,
+        "outbound_return_exposure_units": [
+          96,
+          180
+        ]
+      }
+    },
+    "separated_two_links": {
+      "verified_formed_pair_comparisons": 74107,
+      "Z_Z_idle_opposite_then_total": [
+        53,
+        53
+      ],
+      "Z_Z_one_pulse_opposite_then_total": [
+        1217,
+        1270
+      ],
+      "observed_chart_pulse_settings": 157,
+      "destination_with_a_further_booked_emission": 0,
+      "named_idle_Z_Z_example": {
+        "source_partner_receiver": [
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382675762",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382675774",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382675763"
+        ],
+        "original_partner_code_charge": -1,
+        "receiving_code_charge": 0,
+        "outbound_return_exposure_units": [
+          96,
+          180
+        ]
+      }
+    }
+  },
+  "cross_baseline": {
+    "both_baselines_observed_at_same_chart_and_pulse": 157,
+    "common_settings_with_different_recorded_exposures": 0
+  }
+}

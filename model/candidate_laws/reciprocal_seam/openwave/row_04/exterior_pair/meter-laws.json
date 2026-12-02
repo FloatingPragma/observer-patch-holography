@@ -1,0 +1,899 @@
+{
+  "release": "20261201-versioned-v3",
+  "shots_per_axis_and_arm": 4096,
+  "PCG64_seed": 2026120243,
+  "stock_order": [
+    4,
+    5
+  ],
+  "meters": {
+    "X": {
+      "native_pair": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "1",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            547
+          ],
+          "minus/clean/minus/clean": [
+            "0",
+            0
+          ],
+          "minus/clean/minus/failed": [
+            "0",
+            0
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            134
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            121
+          ],
+          "minus/clean/plus/clean": [
+            "1/32",
+            127
+          ],
+          "minus/clean/plus/failed": [
+            "1/32",
+            140
+          ],
+          "outside/failed": [
+            "1/4",
+            987
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            137
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            109
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            263
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            266
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            134
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            122
+          ],
+          "plus/failed": [
+            "1/8",
+            514
+          ],
+          "plus/clean/minus/clean": [
+            "1/32",
+            141
+          ],
+          "plus/clean/minus/failed": [
+            "1/32",
+            118
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            115
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            121
+          ],
+          "plus/clean/plus/clean": [
+            "0",
+            0
+          ],
+          "plus/clean/plus/failed": [
+            "0",
+            0
+          ]
+        }
+      },
+      "phase_flip": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "0",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            512
+          ],
+          "minus/clean/minus/clean": [
+            "1/32",
+            119
+          ],
+          "minus/clean/minus/failed": [
+            "1/32",
+            125
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            123
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            113
+          ],
+          "minus/clean/plus/clean": [
+            "0",
+            0
+          ],
+          "minus/clean/plus/failed": [
+            "0",
+            0
+          ],
+          "outside/failed": [
+            "1/4",
+            1064
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            131
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            130
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            261
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            227
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            137
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            143
+          ],
+          "plus/failed": [
+            "1/8",
+            492
+          ],
+          "plus/clean/minus/clean": [
+            "0",
+            0
+          ],
+          "plus/clean/minus/failed": [
+            "0",
+            0
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            136
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            139
+          ],
+          "plus/clean/plus/clean": [
+            "1/32",
+            129
+          ],
+          "plus/clean/plus/failed": [
+            "1/32",
+            115
+          ]
+        }
+      },
+      "independent_marginals": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "1/2",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            497
+          ],
+          "minus/clean/minus/clean": [
+            "1/64",
+            57
+          ],
+          "minus/clean/minus/failed": [
+            "1/64",
+            63
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            128
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            120
+          ],
+          "minus/clean/plus/clean": [
+            "1/64",
+            44
+          ],
+          "minus/clean/plus/failed": [
+            "1/64",
+            70
+          ],
+          "outside/failed": [
+            "1/4",
+            1069
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            142
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            130
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            230
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            272
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            134
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            148
+          ],
+          "plus/failed": [
+            "1/8",
+            473
+          ],
+          "plus/clean/minus/clean": [
+            "1/64",
+            61
+          ],
+          "plus/clean/minus/failed": [
+            "1/64",
+            56
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            131
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            150
+          ],
+          "plus/clean/plus/clean": [
+            "1/64",
+            63
+          ],
+          "plus/clean/plus/failed": [
+            "1/64",
+            58
+          ]
+        }
+      }
+    },
+    "Y": {
+      "native_pair": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "1",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            543
+          ],
+          "minus/clean/minus/clean": [
+            "0",
+            0
+          ],
+          "minus/clean/minus/failed": [
+            "0",
+            0
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            137
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            122
+          ],
+          "minus/clean/plus/clean": [
+            "1/32",
+            111
+          ],
+          "minus/clean/plus/failed": [
+            "1/32",
+            114
+          ],
+          "outside/failed": [
+            "1/4",
+            1060
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            120
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            151
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            271
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            241
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            126
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            117
+          ],
+          "plus/failed": [
+            "1/8",
+            515
+          ],
+          "plus/clean/minus/clean": [
+            "1/32",
+            108
+          ],
+          "plus/clean/minus/failed": [
+            "1/32",
+            119
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            119
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            122
+          ],
+          "plus/clean/plus/clean": [
+            "0",
+            0
+          ],
+          "plus/clean/plus/failed": [
+            "0",
+            0
+          ]
+        }
+      },
+      "phase_flip": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "0",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            521
+          ],
+          "minus/clean/minus/clean": [
+            "1/32",
+            138
+          ],
+          "minus/clean/minus/failed": [
+            "1/32",
+            106
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            121
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            130
+          ],
+          "minus/clean/plus/clean": [
+            "0",
+            0
+          ],
+          "minus/clean/plus/failed": [
+            "0",
+            0
+          ],
+          "outside/failed": [
+            "1/4",
+            971
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            143
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            111
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            270
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            235
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            137
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            125
+          ],
+          "plus/failed": [
+            "1/8",
+            522
+          ],
+          "plus/clean/minus/clean": [
+            "0",
+            0
+          ],
+          "plus/clean/minus/failed": [
+            "0",
+            0
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            148
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            159
+          ],
+          "plus/clean/plus/clean": [
+            "1/32",
+            133
+          ],
+          "plus/clean/plus/failed": [
+            "1/32",
+            126
+          ]
+        }
+      },
+      "independent_marginals": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "1/2",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            521
+          ],
+          "minus/clean/minus/clean": [
+            "1/64",
+            60
+          ],
+          "minus/clean/minus/failed": [
+            "1/64",
+            65
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            125
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            119
+          ],
+          "minus/clean/plus/clean": [
+            "1/64",
+            65
+          ],
+          "minus/clean/plus/failed": [
+            "1/64",
+            61
+          ],
+          "outside/failed": [
+            "1/4",
+            995
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            155
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            131
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            288
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            254
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            137
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            119
+          ],
+          "plus/failed": [
+            "1/8",
+            508
+          ],
+          "plus/clean/minus/clean": [
+            "1/64",
+            54
+          ],
+          "plus/clean/minus/failed": [
+            "1/64",
+            58
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            148
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            116
+          ],
+          "plus/clean/plus/clean": [
+            "1/64",
+            56
+          ],
+          "plus/clean/plus/failed": [
+            "1/64",
+            61
+          ]
+        }
+      }
+    },
+    "Z": {
+      "native_pair": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "1",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            494
+          ],
+          "minus/clean/minus/clean": [
+            "0",
+            0
+          ],
+          "minus/clean/minus/failed": [
+            "0",
+            0
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            148
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            144
+          ],
+          "minus/clean/plus/clean": [
+            "1/32",
+            142
+          ],
+          "minus/clean/plus/failed": [
+            "1/32",
+            118
+          ],
+          "outside/failed": [
+            "1/4",
+            1036
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            140
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            134
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            272
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            254
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            112
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            118
+          ],
+          "plus/failed": [
+            "1/8",
+            481
+          ],
+          "plus/clean/minus/clean": [
+            "1/32",
+            128
+          ],
+          "plus/clean/minus/failed": [
+            "1/32",
+            116
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            134
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            125
+          ],
+          "plus/clean/plus/clean": [
+            "0",
+            0
+          ],
+          "plus/clean/plus/failed": [
+            "0",
+            0
+          ]
+        }
+      },
+      "phase_flip": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "1",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            511
+          ],
+          "minus/clean/minus/clean": [
+            "0",
+            0
+          ],
+          "minus/clean/minus/failed": [
+            "0",
+            0
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            125
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            124
+          ],
+          "minus/clean/plus/clean": [
+            "1/32",
+            119
+          ],
+          "minus/clean/plus/failed": [
+            "1/32",
+            117
+          ],
+          "outside/failed": [
+            "1/4",
+            988
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            121
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            120
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            276
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            259
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            118
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            148
+          ],
+          "plus/failed": [
+            "1/8",
+            529
+          ],
+          "plus/clean/minus/clean": [
+            "1/32",
+            141
+          ],
+          "plus/clean/minus/failed": [
+            "1/32",
+            130
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            141
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            129
+          ],
+          "plus/clean/plus/clean": [
+            "0",
+            0
+          ],
+          "plus/clean/plus/failed": [
+            "0",
+            0
+          ]
+        }
+      },
+      "independent_marginals": {
+        "both_clean_and_signed": "1/16",
+        "opposite_given_both_clean_and_signed": "1/2",
+        "probability_and_simulated_count": {
+          "minus/failed": [
+            "1/8",
+            480
+          ],
+          "minus/clean/minus/clean": [
+            "1/64",
+            62
+          ],
+          "minus/clean/minus/failed": [
+            "1/64",
+            60
+          ],
+          "minus/clean/outside/clean": [
+            "1/32",
+            135
+          ],
+          "minus/clean/outside/failed": [
+            "1/32",
+            143
+          ],
+          "minus/clean/plus/clean": [
+            "1/64",
+            70
+          ],
+          "minus/clean/plus/failed": [
+            "1/64",
+            64
+          ],
+          "outside/failed": [
+            "1/4",
+            1021
+          ],
+          "outside/clean/minus/clean": [
+            "1/32",
+            142
+          ],
+          "outside/clean/minus/failed": [
+            "1/32",
+            129
+          ],
+          "outside/clean/outside/clean": [
+            "1/16",
+            257
+          ],
+          "outside/clean/outside/failed": [
+            "1/16",
+            252
+          ],
+          "outside/clean/plus/clean": [
+            "1/32",
+            127
+          ],
+          "outside/clean/plus/failed": [
+            "1/32",
+            131
+          ],
+          "plus/failed": [
+            "1/8",
+            501
+          ],
+          "plus/clean/minus/clean": [
+            "1/64",
+            69
+          ],
+          "plus/clean/minus/failed": [
+            "1/64",
+            54
+          ],
+          "plus/clean/outside/clean": [
+            "1/32",
+            143
+          ],
+          "plus/clean/outside/failed": [
+            "1/32",
+            137
+          ],
+          "plus/clean/plus/clean": [
+            "1/64",
+            60
+          ],
+          "plus/clean/plus/failed": [
+            "1/64",
+            59
+          ]
+        }
+      }
+    }
+  },
+  "exterior_controls_nonzero_outcomes": {
+    "after_untapped_return": {
+      "X": {
+        "native_pair": {
+          "outside/outside": "1"
+        },
+        "phase_flip": {
+          "outside/outside": "1"
+        },
+        "independent_marginals": {
+          "outside/outside": "1"
+        }
+      },
+      "Y": {
+        "native_pair": {
+          "outside/outside": "1"
+        },
+        "phase_flip": {
+          "outside/outside": "1"
+        },
+        "independent_marginals": {
+          "outside/outside": "1"
+        }
+      },
+      "Z": {
+        "native_pair": {
+          "outside/outside": "1"
+        },
+        "phase_flip": {
+          "outside/outside": "1"
+        },
+        "independent_marginals": {
+          "outside/outside": "1"
+        }
+      }
+    },
+    "quiet_bypass": {
+      "X": {
+        "native_pair": {
+          "outside/outside": "1"
+        },
+        "phase_flip": {
+          "outside/outside": "1"
+        },
+        "independent_marginals": {
+          "outside/outside": "1"
+        }
+      },
+      "Y": {
+        "native_pair": {
+          "outside/outside": "1"
+        },
+        "phase_flip": {
+          "outside/outside": "1"
+        },
+        "independent_marginals": {
+          "outside/outside": "1"
+        }
+      },
+      "Z": {
+        "native_pair": {
+          "outside/outside": "1"
+        },
+        "phase_flip": {
+          "outside/outside": "1"
+        },
+        "independent_marginals": {
+          "outside/outside": "1"
+        }
+      }
+    }
+  }
+}

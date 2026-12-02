@@ -1,0 +1,137 @@
+{
+  "law": "Reciprocal Seam v3",
+  "last_local_version": 160,
+  "spatial_units": "Equal seam length in the receivers' planar chart",
+  "time_units": "Local journal comparisons",
+  "level202": {
+    "seed": 2026120202,
+    "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "exact_chart_sites": 38641,
+    "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "origins": 36811,
+    "first_downward_crossings_by_load_and_wavelength": {
+      "all": {
+        "48": [
+          24.991837,
+          86.630708,
+          148.224801
+        ],
+        "96": [
+          48.848483
+        ],
+        "160": [
+          80.389454
+        ],
+        "224": [
+          111.781636
+        ]
+      },
+      "vacant": {
+        "48": [
+          24.763256,
+          86.850134,
+          148.05049
+        ],
+        "96": [
+          48.639167
+        ],
+        "160": [
+          80.419105
+        ],
+        "224": [
+          112.025126
+        ]
+      },
+      "double": {
+        "48": [
+          25.279418,
+          86.877526,
+          148.631527
+        ],
+        "96": [
+          48.827169
+        ],
+        "160": [
+          80.15037
+        ],
+        "224": [
+          112.151917
+        ]
+      }
+    },
+    "radius_version_correlation": 0.997088,
+    "within_load_random_reassignment_correlation": -0.003339,
+    "two_scale_affine_forecast_at_224": 111.930425,
+    "fractional_forecast_error_at_224": 0.001331
+  },
+  "level13": {
+    "seed": 2026120113,
+    "receiver": 1048575,
+    "exact_chart_sites": 38641,
+    "material_shard_sha256": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+    "origins": 36502,
+    "first_downward_crossings_by_load_and_wavelength": {
+      "all": {
+        "48": [
+          25.238243,
+          86.754995,
+          148.723129
+        ],
+        "96": [
+          49.00368
+        ],
+        "160": [
+          80.53004
+        ],
+        "224": [
+          112.135338
+        ]
+      },
+      "vacant": {
+        "48": [
+          24.906126,
+          87.286629,
+          148.61745
+        ],
+        "96": [
+          49.119215
+        ],
+        "160": [
+          80.513737
+        ],
+        "224": [
+          111.941725
+        ]
+      },
+      "double": {
+        "48": [
+          26.223933,
+          87.23112,
+          148.988273
+        ],
+        "96": [
+          49.202626
+        ],
+        "160": [
+          79.854666
+        ],
+        "224": [
+          111.982162
+        ]
+      }
+    },
+    "radius_version_correlation": 0.997737,
+    "within_load_random_reassignment_correlation": 0.006995,
+    "two_scale_affine_forecast_at_224": 112.0564,
+    "fractional_forecast_error_at_224": 0.000704
+  },
+  "clock_control": {
+    "fit_on_level202_held_reference_bookings": 2273398,
+    "fit_frequency_per_native_exposure": 1.382059,
+    "level13_formed_pair_bookings_in_shard_zero": 12831,
+    "level13_distinct_outbound_exposures": 4,
+    "level13_quadratures_outside_simultaneous_99pct_count_allowance": 0,
+    "level13_log_score_gain_over_separately_fitted_flat_quadratures": 47.9194
+  },
+  "level202_forecast_minus_level13_observed_at_224": -0.204913
+}

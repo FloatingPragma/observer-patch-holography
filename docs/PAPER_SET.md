@@ -1,27 +1,26 @@
 # The OPH paper set
 
-The main candidate law of the executable model is [Interval Echo](../model/candidate_laws/interval_echo/README.md).
-It runs the contrast-memory law of the reference candidate
-[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md), which reproduces
-particle stability on its observers' agreed records, and gives each observer patch a travelling clock whose closing filter implements the special-relativistic reunion rate on the calibrated relay. A further candidate law on the same carrier, the
-scalar channel, holds an object that carries a prepared clock. The executable-model paper lists the finite
-theorems whose premises the outputs of the model supply. The
-papers state the theory around it, the law, what its observers read, the
-applicable mathematical theorems and the physical identification conditions.
-A theorem transfers between constructions only through its actual hypotheses.
+The main candidate law of the executable model is the
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md). Each cell of the fixed spherical federation
+hosts one observer. A strict repair turns a double and a vacancy on an enrolled gateway into two single loads that
+share a weak singlet, and each observer renews a journal from its neighbours' previous versions until a comparison
+adds nothing. Level 202 is the pinned cosmological design. The executable-model paper specifies the law and lists the
+finite theorems whose premises its records supply. The papers state the theory around it, the law, what its observers
+read, the applicable mathematical theorems and the physical identification conditions. A theorem transfers between
+constructions only through its actual hypotheses.
 
 ## Main papers
 
 | Paper | Role and scope |
 | --- | --- |
-| [Flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.tex) | Closure, the executable model, what its observers read, and the effective 3+1D description of their agreed records. |
-| [Executable observer construction](../paper/executable_observer_construction.tex) | "An Executable Observer for Observer Patch Holography: Specification, Memory and Agreed Records": the A-contrast-memory-spherical-v1 specification, the contrast-memory law, the binding theorem, particle stability on agreed records, bound objects, port response, the unrecovered collar, what a reading leaves, the scalar channel with its cage, the finite theorems that the outputs of the model meet, and its predictions on records. |
-| [Particles and interactions](../paper/deriving_the_particle_zoo_from_observer_consistency.tex) | Native matter representations, common currents, charged and neutral transport and weak channels. The written-field electron candidate is tested through flux, distant probes, orbital transport, exchange and formation energy. |
-| [Spacetime and Einstein dynamics](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) | Observer geometry and quantitative matched-regional tensor bounds; source, metric, stress, state, clock and refinement hypotheses define their application. |
-| [Observers and records](../paper/observers_are_all_you_need.tex) | Complete instruments, retained references, capacity, entropy and compatible record algebras. |
-| [Consensus protocol](../paper/reality_as_consensus_protocol.tex) | Local agreement, protected observables and conditional normal-form and repair results. |
-| [Gauge structure](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex) | Complete-response representation constraints and their explicit mathematical premises; the executable electromagnetic branch has its own source contract. |
-| [Screen microphysics](../paper/screen_microphysics_and_observer_synchronization.tex) | Internal screen and seam constructions with their source domains; their geometry is not identified with a supplied spatial chart without a checked map. |
+| [Flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.tex) | Closure, the executable model and its law, what its observers read, and the effective 3+1D description of their agreed records. |
+| [Executable observer construction](../paper/executable_observer_construction.tex) | "An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure": the specification of the law, the theorems proved about it, the complete spheres and the level-202 slice, what observers measure, and where the records meet the finite theorems. |
+| [Particles and interactions](../paper/deriving_the_particle_zoo_from_observer_consistency.tex) | Defect classes, statistics and the matter module; the excitations of the reciprocal seam law: the weak singlet pair, its charges and stability, the defect census, and the photon, Higgs and electron searches. |
+| [Spacetime and Einstein dynamics](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) | Observer geometry and quantitative matched-regional tensor bounds with their premises; clocks, causal order and geometry on the law's records. |
+| [Observers and records](../paper/observers_are_all_you_need.tex) | Complete instruments, retained references, capacity, entropy and compatible record algebras; the law's journals, clocks and spin readers. |
+| [Consensus protocol](../paper/reality_as_consensus_protocol.tex) | Local agreement, protected observables and normal-form theorems; the law's journals realize the normal-form theorem. |
+| [Gauge structure](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex) | Complete-response representation constraints and their premises; the law's exact current algebra and the measurement that selects the global form. |
+| [Screen microphysics](../paper/screen_microphysics_and_observer_synchronization.tex) | The twelve-port carrier, the fair seam rule and the record laws, the law's strict repair, bands, frames and the defect cohomology. |
 
 ## Specialist results
 
@@ -33,7 +32,8 @@ cosmology, a pure Yang–Mills gap or a physical coupling for the executable
 model merely by sharing terminology.
 
 The results of the executable model are reproduced in
-[model/candidate_laws/contrast_memory_spherical_v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md). Its tests compare
+[model/candidate_laws/reciprocal_seam](../model/candidate_laws/reciprocal_seam/README.md) and published in the
+[experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html). Its tests compare
 distributions of admissible observer records; the carrier is hardware of the
 computation and no physical space, and its field theorem approximates admissible readouts on a supplied radial interval with a supplied hyperbolic evolution.
 

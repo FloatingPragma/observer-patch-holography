@@ -1,0 +1,86 @@
+{
+  "instrument": "Native clock's raw and chart-corrected returns at one booked sibling link in matched preparations.",
+  "clock_combination": "2 * raw exposure - corrected exposure - applied trial pulse count",
+  "level202_core": {
+    "input_sha256": {
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+    },
+    "booked_sources": 2438364,
+    "sources_with_both_cohort_exposures": 2438364,
+    "distinct_disjoint_booked_links": 2438364,
+    "triangles_with_three_booked_sides": 0,
+    "same_link_with_different_exposures": 2438364,
+    "registered_chart_indices": 2,
+    "registered_trial_indices": 157,
+    "raw_exposure_settings": [
+      96,
+      97,
+      98,
+      107
+    ],
+    "measured_clock_click_patterns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "residuals_in_units_of_pi_over_six": [
+      12
+    ],
+    "residuals_different_from_two_swap_budget": 0
+  },
+  "level13_first_shard": {
+    "material_sha256": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+    "source_rows": 1048576,
+    "booked_sources": 189952,
+    "sources_with_both_cohort_exposures": 189952,
+    "distinct_disjoint_booked_links": 189952,
+    "triangles_with_three_booked_sides": 0,
+    "same_link_with_different_exposures": 189952,
+    "registered_chart_indices": 2,
+    "registered_trial_indices": 157,
+    "raw_exposure_settings": [
+      96,
+      97,
+      98,
+      107
+    ],
+    "measured_clock_click_patterns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "residuals_in_units_of_pi_over_six": [
+      12
+    ],
+    "residuals_different_from_two_swap_budget": 0
+  }
+}

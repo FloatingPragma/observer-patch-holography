@@ -1,0 +1,110 @@
+{
+  "observable": "For each proper rest-frame ball x=R/L with a faithful reference tau_R, read k_x = (candidate minus blank expectation of -log tau_R, after measured central and boundary terms)/pi.",
+  "units": "x and s=r/L use the same independent proper ruler. e_i = (integrated rest-frame excess energy in cell i) * L/(hbar*c). The finite normalized kernel is k_x = sum((x*x-s_i*s_i)*e_i/x for s_i <= x). Dimensional energy equals (hbar*c/L) times the inferred dimensionless sum.",
+  "assumptions": "Same reference construction, common clock rest slice, concentric balls, fixed localized stock, matching support and complete signed stress including fields. The local normalized stress kernel must describe the independently measured cap observable, exactly or with controlled finite, geometric, collar and refinement errors. A first-law entropy derivative at a faithful reference applies only to linear response. A finite entropy difference alone is not its modular-energy change.",
+  "calibration_scope": "Synthetic finite kernel fixture with rational signed source energies. The third direct reading is evaluated from the fixture. It is not an observer count or an independently measured candidate energy.",
+  "calibration": {
+    "signed_excess_by_radius": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "3"
+      ],
+      [
+        "3/2",
+        "-1"
+      ]
+    ],
+    "proper_radii_in_L": [
+      "2",
+      "3",
+      "5"
+    ],
+    "first_two_cap_readings": [
+      "45/8",
+      "35/4"
+    ],
+    "inferred_energy_in_hbar_c_over_L": "3",
+    "inferred_second_moment": "3/4",
+    "third_predicted": "297/20",
+    "third_direct_kernel_reading": "297/20",
+    "third_for_point_source_of_same_total_energy": "15",
+    "exterior_shell_at_four_L_with_energy_two": {
+      "first_two_readings": [
+        "45/8",
+        "35/4"
+      ],
+      "third": "369/20",
+      "third_minus_prediction": "18/5"
+    },
+    "linear_boundary_term_k_extra_R_over_two": {
+      "inferred_energy": "7/2",
+      "passes_third_radius": true
+    },
+    "double_all_measured_lengths_at_fixed_cap_readings": {
+      "inferred_energy": "3/2"
+    },
+    "absolute_meter_error_at_fixed_radii": {
+      "each_cap_reading": "1/100",
+      "inferred_energy_bound": "1/100",
+      "third_prediction_bound_from_first_two": "19/500",
+      "bound_including_third_reading": "6/125"
+    }
+  },
+  "level202_receipts": {
+    "source_sha256": {
+      "openwave/row_02/core-bookings.json": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+      "v3/spacetime/range-native.json": "a94da645dff7047457a4581860d1307c7bd6dd785b0cc83962403174ceb5be09",
+      "v3/clocks/frequency-transfer.json": "2b960388ad064c20fe572a441a540d07eb4ac7ba8c7271d993066bbc2c5dcc65",
+      "v3/spacetime/rank-attachment.json": "4096f872749db3a8908d73077ad7bfdb0cc09d27ad8268e829ec7e26b8d40e78"
+    },
+    "tagged_pair_offsets": [
+      [
+        1597149965,
+        1597149967
+      ],
+      [
+        1597173462,
+        1597173463
+      ]
+    ],
+    "central_receiver_offset": 1597151118,
+    "central_range_record_has_own_hand": false,
+    "booked_hand_turns_per_pulse_level10_reference": 0.11516563054371162,
+    "level202_tested_clock_quadratures": 32,
+    "independent_hand_frequency_Hz": null,
+    "source_rest_frame_proper_ball_radii": null,
+    "source_minus_blank_modular_readings": null,
+    "source_rest_energy": null,
+    "scope": "The named receipts locate two births, compare native routes and test a booked clock. They do not give regional modular readings or a common set of physically ranged rest-frame balls around either tagged endpoint."
+  },
+  "local_reference_resolution_control": {
+    "herald_receipt_sha256": "e2391653c096c37f157e7fdc1edb71e457b1215f76833cc5a5b87a32df8e9f57",
+    "panels": {
+      "sharp_load": {
+        "reference_probabilities": {
+          "vacancy": "1/7",
+          "single": "5/7",
+          "double": "1/7"
+        },
+        "exp_of_lower_minus_vacancy_score": "1/5",
+        "exp_of_lower_minus_upper_score": "1"
+      },
+      "load_and_weak_aperture": {
+        "reference_probabilities": {
+          "vacancy": "1/7",
+          "colour": "3/7",
+          "upper": "1/7",
+          "lower": "1/7",
+          "double": "1/7"
+        },
+        "exp_of_lower_minus_vacancy_score": "1",
+        "exp_of_lower_minus_upper_score": "1"
+      }
+    },
+    "scope": "Exact local scores for the tagged release outcomes and a prepared vacant stock, using the unconditioned native site preparation as the common calibration ensemble. The comparison changes only which readings observers group together. This reference ensemble is not an independently identified physical vacuum on an enclosing ball."
+  }
+}

@@ -14,6 +14,7 @@ from ...observer_atlas.smart_batch.records import counts, digest, radius
 from ..closed_return_cycle import __main__ as cycle
 from ..native_cut_calorimetry import __main__ as cut
 from ..singleton_removal import measure as removal
+from .shelf_drive import EXCHANGE, PULSE, forward_pulse
 
 HERE = Path(__file__).parent
 RECEIPT = HERE / "records.json.gz"
@@ -21,8 +22,6 @@ SEEDS = (531227, 531229)
 SHOTS = 2**20
 TOL = cycle.split.TOL
 DWELL = 1.25
-PULSE = 2.0
-EXCHANGE = np.pi / (2 * PULSE)
 EDGE = (0, 1)
 IDENTITY = np.eye(6)
 MARKED = np.arange(6) >= 3
@@ -209,8 +208,7 @@ def work_meter(rng, source_detuning, gap_clear, gap_mark, clocks):
         ("upper_clear", 2 * gap_clear - gap_mark, 2),
     ):
         mismatch = work_gap - source_detuning
-        h = np.array([[0, EXCHANGE], [EXCHANGE, mismatch]])
-        forward = expm(-1j * PULSE * h)
+        forward = forward_pulse(mismatch)
         reverse = forward.conj().T
         np.testing.assert_allclose(reverse @ forward, np.eye(2), atol=TOL, rtol=0)
         values = {}

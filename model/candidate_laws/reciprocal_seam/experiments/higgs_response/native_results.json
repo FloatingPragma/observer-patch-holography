@@ -1,0 +1,210 @@
+{
+  "release": "20261201-coupled-v2",
+  "preparation": "Original formed weak singlet halves after a booked crossing and return. Chart 30 is the common, dominant signed chart on the two archives. The three axes use distinct calibrated matched preparations.",
+  "readout": "Estimate the simultaneous-rotation-invariant singlet projector from the three corrected equal-axis comparison frequencies. This is a pooled conditional tomography result, not a direct projective measurement on each returned pair. Counts exclude declined and nonmatching measurements.",
+  "uncertainty": "Weighted Hoeffding with Bonferroni correction over seven panels on each of two boards. Bounds condition on settings, chart, admissions and independent simulated detector draws. Clipped to the physical [0,1] range.",
+  "one_stock_operator_test": {
+    "native_weak_traceless_axes_rank": 3,
+    "complex_commutant_dimension": 1,
+    "basis": "I_2",
+    "formed_half_reduced_density": "I_2/2 before and after every local booked weak rotation",
+    "held_code_weak_weight": "The held five-level reference has reduced state I_5/5 and weak weight 2/5. Every registered one-stock unitary preserves that weight. Coherent held-code comparisons still detect rotations and relative block phases.",
+    "fixed_reference_requirement": "A genuine radial variation could change the weak amplitude relative to a separately fixed reference, or act on a collective scalar. Neither comparing vacancy with a prepared stock nor rescaling the whole ket implements that paired source.",
+    "implication": "A rotation-invariant single-half observable has constant expectation on this doublet. Rescaling the entire normalized ket is not an admitted physical preparation. This proof concerns one irreducible stock. Collective pair observables can vary."
+  },
+  "boards": {
+    "level13": {
+      "reporting_observers": 1342177280,
+      "manifest": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json",
+      "manifest_sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0",
+      "detector_counts_sha256": "990c087eb90a0706ed7cf50ff00f4d5ea93e9b8578eb0a4399d8f3c8f1e41c0b",
+      "two_pulse_scheduled_hand_ticks_raw_corrected": [
+        98,
+        182
+      ],
+      "panels": {
+        "idle": {
+          "admitted_trial_settings": 1,
+          "aligned_comparisons": 34513,
+          "equal_records": 0,
+          "singlet_return_from_measured_counts": 1.0,
+          "simultaneous_95_interval": [
+            0.9856378917891191,
+            1.0
+          ],
+          "predicted_singlet_return_exact": "1",
+          "predicted_singlet_return": 1.0
+        },
+        "single_positive": {
+          "admitted_trial_settings": 12,
+          "aligned_comparisons": 417822,
+          "equal_records": 18579,
+          "singlet_return_from_measured_counts": 0.9333033001713893,
+          "simultaneous_95_interval": [
+            0.9291753638736584,
+            0.9374312364691202
+          ],
+          "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+          "predicted_singlet_return": 0.9330127018922193
+        },
+        "single_negative": {
+          "admitted_trial_settings": 12,
+          "aligned_comparisons": 417971,
+          "equal_records": 18603,
+          "singlet_return_from_measured_counts": 0.933124212956193,
+          "simultaneous_95_interval": [
+            0.9289970116189489,
+            0.9372514142934371
+          ],
+          "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+          "predicted_singlet_return": 0.9330127018922193
+        },
+        "single_both_signs": {
+          "admitted_trial_settings": 24,
+          "aligned_comparisons": 835793,
+          "equal_records": 37182,
+          "singlet_return_from_measured_counts": 0.9332137565637911,
+          "simultaneous_95_interval": [
+            0.9302951246515644,
+            0.9361323884760179
+          ],
+          "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+          "predicted_singlet_return": 0.9330127018922193
+        },
+        "two_pulses_axis_cosine_-1": {
+          "admitted_trial_settings": 12,
+          "aligned_comparisons": 417332,
+          "equal_records": 0,
+          "singlet_return_from_measured_counts": 1.0,
+          "simultaneous_95_interval": [
+            0.9958696300929704,
+            1.0
+          ],
+          "predicted_singlet_return_exact": "1",
+          "predicted_singlet_return": 1.0
+        },
+        "two_pulses_axis_cosine_-sqrt(5)/5": {
+          "admitted_trial_settings": 60,
+          "aligned_comparisons": 2087244,
+          "equal_records": 101017,
+          "singlet_return_from_measured_counts": 0.9273349431250697,
+          "simultaneous_95_interval": [
+            0.9254880610476701,
+            0.9291818252024693
+          ],
+          "predicted_singlet_return_exact": "sqrt(5)/40 + sqrt(3)/5 + 21/40",
+          "predicted_singlet_return": 0.9273118609512702
+        },
+        "two_pulses_axis_cosine_sqrt(5)/5": {
+          "admitted_trial_settings": 60,
+          "aligned_comparisons": 2088355,
+          "equal_records": 256702,
+          "singlet_return_from_measured_counts": 0.8157338857969282,
+          "simultaneous_95_interval": [
+            0.8138875004143803,
+            0.8175802711794761
+          ],
+          "predicted_singlet_return_exact": "-sqrt(5)/40 + sqrt(3)/5 + 21/40",
+          "predicted_singlet_return": 0.8155084620762807
+        }
+      }
+    },
+    "level202": {
+      "reporting_observers": 10003960,
+      "manifest": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/manifest.json",
+      "manifest_sha256": "90b5418f0ba3b1da046d8363733dd4ebf91371cbf9040b54a0f233976bcd60e4",
+      "detector_counts_sha256": "cadffe071171e450e028341240564033e154e2b3243e682990cc9b9ac3f0582e",
+      "two_pulse_scheduled_hand_ticks_raw_corrected": [
+        98,
+        182
+      ],
+      "panels": {
+        "idle": {
+          "admitted_trial_settings": 1,
+          "aligned_comparisons": 252,
+          "equal_records": 0,
+          "singlet_return_from_measured_counts": 1.0,
+          "simultaneous_95_interval": [
+            0.8304801761776135,
+            1.0
+          ],
+          "predicted_singlet_return_exact": "1",
+          "predicted_singlet_return": 1.0
+        },
+        "single_positive": {
+          "admitted_trial_settings": 12,
+          "aligned_comparisons": 3097,
+          "equal_records": 116,
+          "singlet_return_from_measured_counts": 0.9432570963332086,
+          "simultaneous_95_interval": [
+            0.8950014159637689,
+            0.9915127767026484
+          ],
+          "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+          "predicted_singlet_return": 0.9330127018922193
+        },
+        "single_negative": {
+          "admitted_trial_settings": 12,
+          "aligned_comparisons": 3194,
+          "equal_records": 127,
+          "singlet_return_from_measured_counts": 0.9403506731969333,
+          "simultaneous_95_interval": [
+            0.8928376156338917,
+            0.9878637307599749
+          ],
+          "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+          "predicted_singlet_return": 0.9330127018922193
+        },
+        "single_both_signs": {
+          "admitted_trial_settings": 24,
+          "aligned_comparisons": 6291,
+          "equal_records": 243,
+          "singlet_return_from_measured_counts": 0.9418038847650709,
+          "simultaneous_95_interval": [
+            0.9079435047948667,
+            0.9756642647352751
+          ],
+          "predicted_singlet_return_exact": "sqrt(3)/4 + 1/2",
+          "predicted_singlet_return": 0.9330127018922193
+        },
+        "two_pulses_axis_cosine_-1": {
+          "admitted_trial_settings": 12,
+          "aligned_comparisons": 3065,
+          "equal_records": 0,
+          "singlet_return_from_measured_counts": 1.0,
+          "simultaneous_95_interval": [
+            0.9515828116188029,
+            1.0
+          ],
+          "predicted_singlet_return_exact": "1",
+          "predicted_singlet_return": 1.0
+        },
+        "two_pulses_axis_cosine_-sqrt(5)/5": {
+          "admitted_trial_settings": 60,
+          "aligned_comparisons": 15427,
+          "equal_records": 738,
+          "singlet_return_from_measured_counts": 0.9281551244128992,
+          "simultaneous_95_interval": [
+            0.9065660994124217,
+            0.9497441494133766
+          ],
+          "predicted_singlet_return_exact": "sqrt(5)/40 + sqrt(3)/5 + 21/40",
+          "predicted_singlet_return": 0.9273118609512702
+        },
+        "two_pulses_axis_cosine_sqrt(5)/5": {
+          "admitted_trial_settings": 60,
+          "aligned_comparisons": 15798,
+          "equal_records": 1950,
+          "singlet_return_from_measured_counts": 0.8155444633127654,
+          "simultaneous_95_interval": [
+            0.7941872389521937,
+            0.8369016876733372
+          ],
+          "predicted_singlet_return_exact": "-sqrt(5)/40 + sqrt(3)/5 + 21/40",
+          "predicted_singlet_return": 0.8155084620762807
+        }
+      }
+    }
+  },
+  "physical_scope": "The varying scalar comparison is singlet fidelity under a relative rotation of two weak stocks. The tested operations preserve the single-stock weak norm. The paired cosine groups share the same scheduled hand interval. The hand is set by the cell spectral gap and has no independently read W or Z rest-energy channel in these records. This experiment does not determine a neutral radial resonance, symmetry-breaking vacuum, physical spin or production of gauge-boson masses. It does not exclude other sources or multi-stock scalar modes."
+}

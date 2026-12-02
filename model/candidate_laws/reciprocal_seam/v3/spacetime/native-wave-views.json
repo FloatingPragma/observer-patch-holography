@@ -1,0 +1,435 @@
+{
+  "schema": "reciprocal-seam-v3.native-wave-views.v1",
+  "receiver_offsets_centre_then_slot_0_1_2": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "receiver_replay_cutoff": 16,
+  "central_range_interval_inclusive": [
+    2,
+    15
+  ],
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "material_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "archived_central_first_receipts_checked": 344,
+  "common_nonlocal_original_reports": 295,
+  "four_station_readings_sha256": "e73f131e185a10eee402719462d2d432b532cd645bd814d372019cd90ba4d7f9",
+  "range_population": {
+    "2": 5,
+    "3": 6,
+    "4": 5,
+    "5": 9,
+    "6": 15,
+    "7": 19,
+    "8": 23,
+    "9": 24,
+    "10": 24,
+    "11": 28,
+    "12": 32,
+    "13": 33,
+    "14": 34,
+    "15": 38
+  },
+  "held_central_ingress_predictions_from_lowest_earliest_peer_slot": 295,
+  "reports_with_tied_earliest_peers": 154,
+  "peer_arrival_minus_centre_and_origin_count": [
+    [
+      -1,
+      -1,
+      -1,
+      13
+    ],
+    [
+      -1,
+      1,
+      -1,
+      62
+    ],
+    [
+      -1,
+      1,
+      1,
+      94
+    ],
+    [
+      1,
+      -1,
+      -1,
+      79
+    ],
+    [
+      1,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      46
+    ]
+  ],
+  "ordinal_wavefront_curvature": {
+    "definition": "K is the sum of three peer arrival versions minus three times the central arrival version. Every measured difference is either -1 or +1, so K equals 3-2m when m peers share the earliest arrival. K carries exactly the same information as m on this menu.",
+    "range_and_counts_at_K_minus3_minus1_plus1": [
+      [
+        2,
+        0,
+        0,
+        5
+      ],
+      [
+        3,
+        0,
+        2,
+        4
+      ],
+      [
+        4,
+        0,
+        2,
+        3
+      ],
+      [
+        5,
+        0,
+        4,
+        5
+      ],
+      [
+        6,
+        0,
+        7,
+        8
+      ],
+      [
+        7,
+        0,
+        10,
+        9
+      ],
+      [
+        8,
+        0,
+        12,
+        11
+      ],
+      [
+        9,
+        1,
+        11,
+        12
+      ],
+      [
+        10,
+        1,
+        12,
+        11
+      ],
+      [
+        11,
+        1,
+        13,
+        14
+      ],
+      [
+        12,
+        2,
+        16,
+        14
+      ],
+      [
+        13,
+        2,
+        17,
+        14
+      ],
+      [
+        14,
+        3,
+        17,
+        14
+      ],
+      [
+        15,
+        3,
+        18,
+        17
+      ]
+    ],
+    "K_and_minimum_maximum_native_range": [
+      [
+        -3,
+        9,
+        15
+      ],
+      [
+        -1,
+        3,
+        15
+      ],
+      [
+        1,
+        2,
+        15
+      ]
+    ],
+    "spearman_rank_correlation_with_native_range": -0.1285398,
+    "leave_one_origin_out_conditional_mean_range_rmse_hops": 3.3674548,
+    "leave_one_origin_out_unconditional_mean_range_rmse_hops": 3.402221,
+    "scope": "An ordinal contrast of first arrivals at four named stations. A geometrical normal component or physical wavefront Laplacian requires calibrated baselines, chart orientations and a clocked material signal. No signed twelve-port load vector is measured by this contrast."
+  },
+  "range_tests": {
+    "no_features": {
+      "distinct_profiles": 1,
+      "profiles_spanning_multiple_ranges": 1,
+      "origins_with_nonunique_range": 295,
+      "maximum_exact_in_sample_predictions_for_any_profile_only_rule": 38,
+      "leave_one_origin_out_exact_modal_predictions": 38,
+      "held_origins_without_a_matching_training_profile": 0,
+      "maximum_range_difference_with_identical_profile": 13,
+      "example_of_maximum_alias": {
+        "profile": [],
+        "near": {
+          "origin": 1597150785,
+          "versions": [
+            2,
+            1,
+            3,
+            3
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 2
+        },
+        "far": {
+          "origin": 1597172543,
+          "versions": [
+            15,
+            14,
+            16,
+            16
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 1
+        }
+      }
+    },
+    "ordinal_curvature_sum": {
+      "distinct_profiles": 3,
+      "profiles_spanning_multiple_ranges": 3,
+      "origins_with_nonunique_range": 295,
+      "maximum_exact_in_sample_predictions_for_any_profile_only_rule": 38,
+      "leave_one_origin_out_exact_modal_predictions": 17,
+      "held_origins_without_a_matching_training_profile": 0,
+      "maximum_range_difference_with_identical_profile": 13,
+      "example_of_maximum_alias": {
+        "profile": [
+          1
+        ],
+        "near": {
+          "origin": 1597150785,
+          "versions": [
+            2,
+            1,
+            3,
+            3
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 2
+        },
+        "far": {
+          "origin": 1597172543,
+          "versions": [
+            15,
+            14,
+            16,
+            16
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 1
+        }
+      }
+    },
+    "three_peer_relative_arrivals": {
+      "distinct_profiles": 6,
+      "profiles_spanning_multiple_ranges": 5,
+      "origins_with_nonunique_range": 294,
+      "maximum_exact_in_sample_predictions_for_any_profile_only_rule": 41,
+      "leave_one_origin_out_exact_modal_predictions": 13,
+      "held_origins_without_a_matching_training_profile": 1,
+      "maximum_range_difference_with_identical_profile": 13,
+      "example_of_maximum_alias": {
+        "profile": [
+          0,
+          2,
+          2
+        ],
+        "near": {
+          "origin": 1597150785,
+          "versions": [
+            2,
+            1,
+            3,
+            3
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 2
+        },
+        "far": {
+          "origin": 1597172543,
+          "versions": [
+            15,
+            14,
+            16,
+            16
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 1
+        }
+      }
+    },
+    "four_relative_arrivals": {
+      "distinct_profiles": 6,
+      "profiles_spanning_multiple_ranges": 5,
+      "origins_with_nonunique_range": 294,
+      "maximum_exact_in_sample_predictions_for_any_profile_only_rule": 41,
+      "leave_one_origin_out_exact_modal_predictions": 13,
+      "held_origins_without_a_matching_training_profile": 1,
+      "maximum_range_difference_with_identical_profile": 13,
+      "example_of_maximum_alias": {
+        "profile": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "near": {
+          "origin": 1597150785,
+          "versions": [
+            2,
+            1,
+            3,
+            3
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 2
+        },
+        "far": {
+          "origin": 1597172543,
+          "versions": [
+            15,
+            14,
+            16,
+            16
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 1
+        }
+      }
+    },
+    "four_relative_arrivals_four_ingress_slots_and_common_load": {
+      "distinct_profiles": 30,
+      "profiles_spanning_multiple_ranges": 24,
+      "origins_with_nonunique_range": 289,
+      "maximum_exact_in_sample_predictions_for_any_profile_only_rule": 62,
+      "leave_one_origin_out_exact_modal_predictions": 15,
+      "held_origins_without_a_matching_training_profile": 6,
+      "maximum_range_difference_with_identical_profile": 13,
+      "example_of_maximum_alias": {
+        "profile": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "near": {
+          "origin": 1597150785,
+          "versions": [
+            2,
+            1,
+            3,
+            3
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 2
+        },
+        "far": {
+          "origin": 1597172536,
+          "versions": [
+            15,
+            14,
+            16,
+            16
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "load": 2
+        }
+      }
+    }
+  },
+  "prediction_rule": "Join station readings by origin; omit identity and absolute arrival version from the predictor. For each held source use the modal central range of other sources with its profile. For a previously unseen profile use the overall training mode. Resolve ties by lowest range.",
+  "scope": "These are arrivals of named original sharp loads in productive journal versions. Central readings are checked against the released archive and peer readings reconstructed from the same reciprocal records. Enrolled hop count is the range target. No added tag, proper clock, sky-bearing calibration or freely propagating material crest enters these comparisons."
+}

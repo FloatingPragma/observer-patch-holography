@@ -1,0 +1,132 @@
+{
+  "schema": "reciprocal-seam-v3.radial-spectrum.v1",
+  "level202_clocked_tags": {
+    "central_offset": 1597151118,
+    "central_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "tag_transcript_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+    "same_ingress_slot": 0,
+    "same_sharp_load": 1,
+    "distinct_held_clock_timestamps": 4,
+    "clocked_tag_panels": [
+      {
+        "first_read_version": 1,
+        "held_tag_return_version": 2,
+        "origins": [
+          1597151106
+        ],
+        "held_clock_clicks_cos_sin": [
+          12277,
+          20528
+        ],
+        "phase_prediction_error_radians": 0.03409839
+      },
+      {
+        "first_read_version": 3,
+        "held_tag_return_version": 6,
+        "origins": [
+          1597150787,
+          1597151104,
+          1597151105
+        ],
+        "held_clock_clicks_cos_sin": [
+          7418,
+          2154
+        ],
+        "phase_prediction_error_radians": 0.01222014
+      },
+      {
+        "first_read_version": 5,
+        "held_tag_return_version": 10,
+        "origins": [
+          1597150339,
+          1597150350,
+          1597150797,
+          1597172096
+        ],
+        "held_clock_clicks_cos_sin": [
+          16350,
+          18553
+        ],
+        "phase_prediction_error_radians": 0.02212422
+      },
+      {
+        "first_read_version": 7,
+        "held_tag_return_version": 14,
+        "origins": [
+          1597150348,
+          1597150795,
+          1597150841,
+          1597171776,
+          1597171778,
+          1597172097,
+          1597172098,
+          1597172102,
+          1597172483
+        ],
+        "held_clock_clicks_cos_sin": [
+          3649,
+          4739
+        ],
+        "phase_prediction_error_radians": 0.03620889
+      }
+    ],
+    "matched_clock_preparations_per_axis": 65536,
+    "simultaneous_99_phase_residual_allowance_radians": 0.31008654,
+    "scope": "The central sharp journal supplies one initial load per named origin. The added tag service returns on the same repair dependencies, and the added hand receives one local pulse per productive commit. The doubled first-arrival phase relative to launch predicts the held return phase. Sources at the same return version share one clock reading. This clock response identifies service delay; the frequencies of radiation from different sources remain unmeasured."
+  },
+  "central_native_terminal_material_outcomes": 0,
+  "calibrated_radial_field_control": {
+    "model": "One constant angular channel of the OPH radial Dirichlet product. A three-mode bandpass and a calibrated signed field detector share a launch/phase reference. These gains can be realized by measuring the boundary normal derivative with a known band response (the derivative of mode n at zero is n*pi/L). One projected point excitation is launched per preparation; each can have an unknown positive brightness. Frequencies 1, 2, 3 in fundamental units occur at either source range. Amplitude ratios after gain correction determine fractional position relative to the supplied interval endpoint. Identifying that endpoint with a v3 observer requires a separate calibration.",
+    "detector_mode_gains": [
+      0.55,
+      0.4,
+      0.35
+    ],
+    "times_per_control": 64,
+    "preparations_per_time": 524288,
+    "simultaneous_99_amplitude_error": 0.00130016,
+    "controls": [
+      {
+        "supplied_radius_over_L": 0.28,
+        "supplied_brightness": 0.15,
+        "signed_first_two_from_even_times": [
+          0.06377459,
+          0.05949924
+        ],
+        "inferred_radius_over_L": 0.27834933,
+        "simultaneous_99_range_interval": [
+          0.26669389,
+          0.28921244
+        ],
+        "predicted_signed_third": 0.02620224,
+        "predicted_99_third_interval": [
+          0.02121132,
+          0.03143157
+        ],
+        "held_signed_third_from_odd_times": 0.02533013,
+        "detector_counts_sha256": "b580933a08620a861e74bdb70b0cd8acc1161a116fde90d39170abfa7e0d9416"
+      },
+      {
+        "supplied_radius_over_L": 0.63,
+        "supplied_brightness": 0.21,
+        "signed_first_two_from_even_times": [
+          0.1065792,
+          -0.06119538
+        ],
+        "inferred_radius_over_L": 0.62916778,
+        "simultaneous_99_range_interval": [
+          0.62466258,
+          0.63381286
+        ],
+        "predicted_signed_third": -0.0255489,
+        "predicted_99_third_interval": [
+          -0.02864158,
+          -0.02236165
+        ],
+        "held_signed_third_from_odd_times": -0.02558595,
+        "detector_counts_sha256": "b6d800fb11803495a31b9f8e3d469fb3cb0a1f7ce15052a5f9dab34814360d63"
+      }
+    ],
+    "rule": "For x=pi*r/L the corrected ratio q=b2/b1=2*cos(x) fixes r/L. The held ratio b3/b1=q^2-1 then has no free source parameter. The interpretation needs known wave dynamics, detector gains, a coherent localized preparation and a common angular channel. Distinct radial frequencies by themselves do not locate a source."
+  }
+}

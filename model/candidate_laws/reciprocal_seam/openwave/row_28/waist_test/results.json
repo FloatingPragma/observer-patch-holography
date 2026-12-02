@@ -1,0 +1,849 @@
+{
+  "source": "Reciprocal Seam v3, original productive first-receipt dependencies.",
+  "instrument": "Fresh causal tags attached to actual snapshot comparisons, immediate acknowledgment at designated stations and one hand pulse per productive central commit. No tag produces or delays an underlying commit.",
+  "durations_in_central_pulses": [
+    2,
+    4,
+    8
+  ],
+  "small_complete_spheres": [
+    {
+      "level": 1,
+      "center": "0",
+      "last_tested_version": 11,
+      "center_original_reports_through_tested_version": 80,
+      "checked_owner_histories": 80,
+      "original_events_in_final_tip_past": 396,
+      "input_digest": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "reply_duration_histogram": {
+        "2": 3,
+        "4": 3,
+        "6": 5,
+        "8": 8,
+        "10": 9
+      },
+      "same_duration_challenges": {
+        "2": {
+          "reflectors": 3,
+          "pairs": 3,
+          "counts": {
+            "censored": 2,
+            "two_orders_observed": 1
+          },
+          "witnesses": {}
+        },
+        "4": {
+          "reflectors": 3,
+          "pairs": 3,
+          "counts": {
+            "two_distinct_measured_antipodes": 1,
+            "two_orders_observed": 3
+          },
+          "witnesses": {
+            "two_distinct_measured_antipodes": {
+              "station_addresses": [
+                "1",
+                "7",
+                "8"
+              ],
+              "central_clock_pulses": [
+                4,
+                8,
+                8,
+                6
+              ]
+            }
+          }
+        },
+        "8": {
+          "reflectors": 8,
+          "pairs": 28,
+          "counts": {
+            "censored": 20,
+            "two_orders_observed": 8
+          },
+          "witnesses": {}
+        }
+      },
+      "added_local_clock_readout": {
+        "preparations_per_axis": 65536,
+        "click_counts_by_version": [
+          [
+            20509,
+            10958
+          ],
+          [
+            17899,
+            17240
+          ],
+          [
+            11978,
+            20191
+          ],
+          [
+            5587,
+            18704
+          ],
+          [
+            1730,
+            13212
+          ],
+          [
+            2526,
+            6563
+          ],
+          [
+            7538,
+            2149
+          ],
+          [
+            14225,
+            2057
+          ],
+          [
+            19230,
+            6300
+          ],
+          [
+            19965,
+            12976
+          ],
+          [
+            16236,
+            18676
+          ],
+          [
+            9945,
+            20300
+          ]
+        ],
+        "nominal_gap_per_native_exposure": 1.381966011250105,
+        "measured_pulse_equivalents": [
+          0.0,
+          1.01186,
+          2.00904,
+          2.99639,
+          3.99924,
+          4.99838,
+          5.99854,
+          7.00013,
+          7.97643,
+          8.98678,
+          10.01872,
+          10.99257
+        ],
+        "maximum_absolute_pulse_error": 0.02357
+      }
+    },
+    {
+      "level": 2,
+      "center": "0",
+      "last_tested_version": 16,
+      "center_original_reports_through_tested_version": 216,
+      "checked_owner_histories": 216,
+      "original_events_in_final_tip_past": 1257,
+      "input_digest": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "reply_duration_histogram": {
+        "2": 3,
+        "4": 3,
+        "6": 5,
+        "8": 6,
+        "10": 7,
+        "12": 8,
+        "14": 9,
+        "16": 14
+      },
+      "same_duration_challenges": {
+        "2": {
+          "reflectors": 3,
+          "pairs": 3,
+          "counts": {
+            "censored": 2,
+            "order_asymmetry": 1,
+            "outside_radial_triangle_bound": 1,
+            "two_orders_observed": 1
+          },
+          "witnesses": {
+            "order_asymmetry": {
+              "station_addresses": [
+                "16",
+                "64"
+              ],
+              "central_clock_pulses": [
+                2,
+                5,
+                4
+              ]
+            },
+            "outside_radial_triangle_bound": {
+              "station_addresses": [
+                "16",
+                "64"
+              ],
+              "central_clock_pulses": [
+                2,
+                5,
+                4
+              ]
+            }
+          }
+        },
+        "4": {
+          "reflectors": 3,
+          "pairs": 3,
+          "counts": {
+            "two_orders_observed": 3
+          },
+          "witnesses": {}
+        },
+        "8": {
+          "reflectors": 6,
+          "pairs": 15,
+          "counts": {
+            "two_orders_observed": 15
+          },
+          "witnesses": {}
+        }
+      },
+      "added_local_clock_readout": {
+        "preparations_per_axis": 65536,
+        "click_counts_by_version": [
+          [
+            20342,
+            11013
+          ],
+          [
+            18105,
+            17153
+          ],
+          [
+            12010,
+            20310
+          ],
+          [
+            5665,
+            18578
+          ],
+          [
+            1730,
+            13394
+          ],
+          [
+            2467,
+            6522
+          ],
+          [
+            7511,
+            2082
+          ],
+          [
+            14382,
+            2098
+          ],
+          [
+            19120,
+            6588
+          ],
+          [
+            20080,
+            13064
+          ],
+          [
+            16450,
+            18676
+          ],
+          [
+            9845,
+            20404
+          ],
+          [
+            3899,
+            17262
+          ],
+          [
+            1459,
+            11141
+          ],
+          [
+            3646,
+            4828
+          ],
+          [
+            9537,
+            1552
+          ],
+          [
+            16008,
+            2954
+          ]
+        ],
+        "nominal_gap_per_native_exposure": 1.381966011250105,
+        "measured_pulse_equivalents": [
+          0.0,
+          0.97423,
+          1.9982,
+          2.98926,
+          3.96544,
+          4.99156,
+          5.99023,
+          7.01551,
+          7.99781,
+          8.98749,
+          9.98494,
+          10.99726,
+          11.99697,
+          12.97979,
+          13.97523,
+          14.9796,
+          15.96747
+        ],
+        "maximum_absolute_pulse_error": 0.03456
+      }
+    },
+    {
+      "level": 3,
+      "center": "0",
+      "last_tested_version": 16,
+      "center_original_reports_through_tested_version": 280,
+      "checked_owner_histories": 280,
+      "original_events_in_final_tip_past": 1563,
+      "input_digest": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "reply_duration_histogram": {
+        "2": 3,
+        "4": 4,
+        "6": 3,
+        "8": 6,
+        "10": 10,
+        "12": 10,
+        "14": 14,
+        "16": 16
+      },
+      "same_duration_challenges": {
+        "2": {
+          "reflectors": 3,
+          "pairs": 3,
+          "counts": {
+            "two_distinct_measured_antipodes": 3,
+            "two_orders_observed": 3
+          },
+          "witnesses": {
+            "two_distinct_measured_antipodes": {
+              "station_addresses": [
+                "3",
+                "64",
+                "256"
+              ],
+              "central_clock_pulses": [
+                2,
+                4,
+                4,
+                4
+              ]
+            }
+          }
+        },
+        "4": {
+          "reflectors": 4,
+          "pairs": 6,
+          "counts": {
+            "censored": 3,
+            "two_orders_observed": 3
+          },
+          "witnesses": {}
+        },
+        "8": {
+          "reflectors": 6,
+          "pairs": 15,
+          "counts": {
+            "two_orders_observed": 15
+          },
+          "witnesses": {}
+        }
+      },
+      "added_local_clock_readout": {
+        "preparations_per_axis": 65536,
+        "click_counts_by_version": [
+          [
+            20226,
+            10697
+          ],
+          [
+            17931,
+            17138
+          ],
+          [
+            12076,
+            20376
+          ],
+          [
+            5548,
+            18749
+          ],
+          [
+            1705,
+            13046
+          ],
+          [
+            2508,
+            6586
+          ],
+          [
+            7548,
+            2132
+          ],
+          [
+            14394,
+            2033
+          ],
+          [
+            19211,
+            6374
+          ],
+          [
+            20355,
+            13144
+          ],
+          [
+            16455,
+            18645
+          ],
+          [
+            10020,
+            20339
+          ],
+          [
+            3924,
+            17205
+          ],
+          [
+            1424,
+            11053
+          ],
+          [
+            3741,
+            4853
+          ],
+          [
+            9645,
+            1600
+          ],
+          [
+            16225,
+            2950
+          ]
+        ],
+        "nominal_gap_per_native_exposure": 1.381966011250105,
+        "measured_pulse_equivalents": [
+          0.0,
+          1.03615,
+          2.03656,
+          3.03598,
+          4.06227,
+          5.0328,
+          6.03942,
+          7.06047,
+          8.02314,
+          9.03643,
+          10.0285,
+          11.01969,
+          12.0475,
+          13.03948,
+          14.02815,
+          15.04103,
+          16.04034
+        ],
+        "maximum_absolute_pulse_error": 0.06227
+      }
+    },
+    {
+      "level": 4,
+      "center": "0",
+      "last_tested_version": 16,
+      "center_original_reports_through_tested_version": 272,
+      "checked_owner_histories": 272,
+      "original_events_in_final_tip_past": 1458,
+      "input_digest": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+      "reply_duration_histogram": {
+        "2": 3,
+        "4": 3,
+        "6": 5,
+        "8": 4,
+        "10": 6,
+        "12": 8,
+        "14": 11,
+        "16": 16
+      },
+      "same_duration_challenges": {
+        "2": {
+          "reflectors": 3,
+          "pairs": 3,
+          "counts": {
+            "censored": 2,
+            "order_asymmetry": 1,
+            "outside_radial_triangle_bound": 1,
+            "two_orders_observed": 1
+          },
+          "witnesses": {
+            "order_asymmetry": {
+              "station_addresses": [
+                "256",
+                "1024"
+              ],
+              "central_clock_pulses": [
+                2,
+                5,
+                4
+              ]
+            },
+            "outside_radial_triangle_bound": {
+              "station_addresses": [
+                "256",
+                "1024"
+              ],
+              "central_clock_pulses": [
+                2,
+                5,
+                4
+              ]
+            }
+          }
+        },
+        "4": {
+          "reflectors": 3,
+          "pairs": 3,
+          "counts": {
+            "two_orders_observed": 3
+          },
+          "witnesses": {}
+        },
+        "8": {
+          "reflectors": 4,
+          "pairs": 6,
+          "counts": {
+            "two_orders_observed": 6
+          },
+          "witnesses": {}
+        }
+      },
+      "added_local_clock_readout": {
+        "preparations_per_axis": 65536,
+        "click_counts_by_version": [
+          [
+            20398,
+            10813
+          ],
+          [
+            17825,
+            16964
+          ],
+          [
+            12095,
+            20337
+          ],
+          [
+            5616,
+            18853
+          ],
+          [
+            1746,
+            13188
+          ],
+          [
+            2467,
+            6547
+          ],
+          [
+            7510,
+            2065
+          ],
+          [
+            14345,
+            2069
+          ],
+          [
+            19269,
+            6425
+          ],
+          [
+            20243,
+            13182
+          ],
+          [
+            16477,
+            18515
+          ],
+          [
+            9710,
+            20360
+          ],
+          [
+            3962,
+            17117
+          ],
+          [
+            1463,
+            11121
+          ],
+          [
+            3675,
+            4894
+          ],
+          [
+            9609,
+            1641
+          ],
+          [
+            15951,
+            3028
+          ]
+        ],
+        "nominal_gap_per_native_exposure": 1.381966011250105,
+        "measured_pulse_equivalents": [
+          0.0,
+          1.00961,
+          2.0156,
+          3.00181,
+          4.02317,
+          5.01758,
+          6.02023,
+          7.03821,
+          8.01621,
+          9.02794,
+          9.99723,
+          11.04671,
+          12.03592,
+          13.01195,
+          13.99979,
+          15.01743,
+          15.9955
+        ],
+        "maximum_absolute_pulse_error": 0.04671
+      }
+    }
+  ],
+  "level202_certified_window": {
+    "level": 202,
+    "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "last_tested_version": 16,
+    "center_original_reports_through_tested_version": 344,
+    "checked_owner_histories": 344,
+    "original_events_in_final_tip_past": 1951,
+    "input_digest": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "reply_duration_histogram": {
+      "2": 3,
+      "4": 5,
+      "6": 6,
+      "8": 5,
+      "10": 9,
+      "12": 15,
+      "14": 19,
+      "16": 22
+    },
+    "same_duration_challenges": {
+      "2": {
+        "reflectors": 3,
+        "pairs": 3,
+        "counts": {
+          "two_distinct_measured_antipodes": 3,
+          "two_orders_observed": 3
+        },
+        "witnesses": {
+          "two_distinct_measured_antipodes": {
+            "station_addresses": [
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623753",
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623759"
+            ],
+            "central_clock_pulses": [
+              2,
+              4,
+              4,
+              4
+            ]
+          }
+        }
+      },
+      "4": {
+        "reflectors": 5,
+        "pairs": 10,
+        "counts": {
+          "order_asymmetry": 1,
+          "two_distinct_measured_antipodes": 7,
+          "two_orders_observed": 10
+        },
+        "witnesses": {
+          "order_asymmetry": {
+            "station_addresses": [
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623755",
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623757"
+            ],
+            "central_clock_pulses": [
+              4,
+              6,
+              8
+            ]
+          },
+          "two_distinct_measured_antipodes": {
+            "station_addresses": [
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623755",
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623425",
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623747"
+            ],
+            "central_clock_pulses": [
+              4,
+              8,
+              8,
+              6
+            ]
+          }
+        }
+      },
+      "8": {
+        "reflectors": 5,
+        "pairs": 10,
+        "counts": {
+          "two_distinct_measured_antipodes": 4,
+          "two_orders_observed": 10
+        },
+        "witnesses": {
+          "two_distinct_measured_antipodes": {
+            "station_addresses": [
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548622978",
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623428",
+              "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623801"
+            ],
+            "central_clock_pulses": [
+              8,
+              16,
+              16,
+              12
+            ]
+          }
+        }
+      }
+    },
+    "added_local_clock_readout": {
+      "preparations_per_axis": 65536,
+      "click_counts_by_version": [
+        [
+          20302,
+          11082
+        ],
+        [
+          18107,
+          17058
+        ],
+        [
+          12277,
+          20528
+        ],
+        [
+          5555,
+          18808
+        ],
+        [
+          1695,
+          13339
+        ],
+        [
+          2582,
+          6647
+        ],
+        [
+          7418,
+          2154
+        ],
+        [
+          14098,
+          2022
+        ],
+        [
+          19180,
+          6472
+        ],
+        [
+          20156,
+          12893
+        ],
+        [
+          16350,
+          18553
+        ],
+        [
+          9890,
+          20499
+        ],
+        [
+          3872,
+          17397
+        ],
+        [
+          1456,
+          11168
+        ],
+        [
+          3649,
+          4739
+        ],
+        [
+          9620,
+          1519
+        ],
+        [
+          16118,
+          3021
+        ]
+      ],
+      "nominal_gap_per_native_exposure": 1.381966011250105,
+      "measured_pulse_equivalents": [
+        0.0,
+        0.95332,
+        1.95376,
+        2.97331,
+        3.96423,
+        4.97281,
+        5.96351,
+        6.96256,
+        7.97661,
+        8.95036,
+        9.9762,
+        10.97908,
+        11.97489,
+        12.96564,
+        13.97517,
+        14.98204,
+        15.97607
+      ],
+      "maximum_absolute_pulse_error": 0.04964
+    }
+  },
+  "transverse_positive_control": {
+    "comparison": "Known static de Sitter optical geometry with four tetrahedral directions. No v3 sample.",
+    "supplied_radius": 2.5,
+    "radius_from_first_radial_and_transverse_clock": 2.5,
+    "direct_return_times": [
+      2,
+      4,
+      8
+    ],
+    "three_leg_return_times": [
+      3.64694586,
+      7.36568393,
+      15.08156285
+    ],
+    "predicted_three_leg_times_at_other_durations": [
+      7.36568393,
+      15.08156285
+    ],
+    "flat_space_three_leg_return_times": [
+      3.63299316,
+      7.26598632,
+      14.53197265
+    ],
+    "proper_waist_areas_on_control": [
+      11.33810323,
+      34.63172614,
+      66.71744745
+    ]
+  }
+}

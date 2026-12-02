@@ -1,6 +1,6 @@
 """Addressed energy-exchange and coherent readout paths on the native board."""
 
-from itertools import combinations, product
+from itertools import product
 from pathlib import Path
 import sys
 
@@ -10,12 +10,6 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 from guarded_release import route
 from guarded_transfer import ROOT, dimer, federation
-
-sys.path.insert(0, str(ROOT / "code/capacity_readback"))
-from correctable_public_record_capacity import (
-    compound_confusability_graph,
-    maximum_independent_set,
-)
 
 
 def local_layout(site, blocked, paths):
@@ -116,40 +110,3 @@ def apparatus(level):
 def rotate(word, n=1):
     shift = n % len(word)
     return word[-shift:] + word[:-shift] if shift else word
-
-
-def public_capacity(protocol):
-    words = ["".join(w) for w in product("01", repeat=3)]
-    family = protocol["publicness"]["family"]
-    assert family == [[0, 1, 2]]
-
-    def evaluate(groups, hidden=False):
-        channels = []
-        for group in groups:
-            rows = [
-                {w: {"".join(rotate(w, n)[i] for i in group): 1} for w in words}
-                for n in range(3)
-            ]
-            if hidden:
-                from fractions import Fraction
-
-                rows = [
-                    {
-                        w: {
-                            y: sum(row[w].get(y, 0) for row in rows) * Fraction(1, 3)
-                            for y in {out for row in rows for out in row[w]}
-                        }
-                        for w in words
-                    }
-                ]
-            channels.extend(dict(rows=row) for row in rows)
-        graph = compound_confusability_graph(words, channels)
-        code = maximum_independent_set(graph)
-        return dict(M0=len(code), code=code)
-
-    return dict(
-        collective=evaluate(family),
-        one=evaluate([[i] for i in range(3)]),
-        any_two=evaluate(list(combinations(range(3), 2))),
-        count_hidden=evaluate(family, True),
-    )

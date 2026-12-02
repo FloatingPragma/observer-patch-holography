@@ -8,7 +8,6 @@
     "raw_input_rule": "Absent raw payloads are recorded as absent. A citation, edition, or manually transcribed value is never represented as a raw-file hash.",
     "determinism_rule": "Loader classifications distinguish deterministic local generators, live-network refreshers, and hash-verifying scorers whose external inputs are not vendored.",
     "allowed_loader_classifications": [
-      "deterministic_hand_transcribed_gaussian_approximation",
       "deterministic_transcribed_constants_generator",
       "legacy_optional_live_api_refresh",
       "live_api_refresh_snapshot"
@@ -178,45 +177,6 @@
         "declared_variable_metadata_json_pointers": [
           "/data_release/retrieved_utc"
         ],
-        "requirements": [
-          "Python standard library"
-        ]
-      }
-    },
-    {
-      "dataset_id": "planck2018-table2-lambda-to-N-gaussian-approximation",
-      "artifact_path": "code/capacity_readback/planck_posterior/planck_lambda_to_N_propagation.json",
-      "artifact_sha256": "70357bb5100974d14b8c3291ccfcc2385f165a5181143c5c62acd27f812eb00f",
-      "artifact_bytes": 5281,
-      "artifact_role": "compare_only_measurement_side_gaussian_approximation",
-      "provenance_status": "local_artifact_hash_pinned_transcription_gap_declared",
-      "source": {
-        "publisher": "Planck Collaboration and NIST CODATA",
-        "version": "Planck 2018 results VI, Table 2; CODATA 2022 G; repository Gaussian/correlation-sweep approximation v1",
-        "citation": "Planck Collaboration VI, Cosmological Parameters, Table 2, with the 2022 CODATA Newtonian gravitational constant uncertainty",
-        "urls": [
-          "https://arxiv.org/abs/1807.06209",
-          "https://physics.nist.gov/cgi-bin/cuu/Value?bg"
-        ]
-      },
-      "license": {
-        "expression": "NOASSERTION",
-        "note": "The repository transcribes published Planck marginals and a CODATA constant and does not vendor the Planck Legacy Archive chains. No upstream data-redistribution license is asserted here."
-      },
-      "raw_inputs": {
-        "classification": "hand_transcribed_published_constants_no_raw_payload",
-        "raw_payloads_vendored": false,
-        "upstream_files": [],
-        "provenance_gap": "The Planck table marginals and CODATA G uncertainty are hand-transcribed and the full PLA chains are explicitly absent; this artifact is a deterministic Gaussian approximation, not a replay of a frozen posterior chain."
-      },
-      "loader": {
-        "path": "code/capacity_readback/planck_posterior/propagate.py",
-        "sha256": "ec5314294ad1e6b07b9c36f1642e20407acf9a8c81442fbefd19b6f2b54d3cff",
-        "bytes": 5173,
-        "classification": "deterministic_hand_transcribed_gaussian_approximation",
-        "network_required": false,
-        "deterministic_from_declared_inputs": true,
-        "declared_variable_metadata_json_pointers": [],
         "requirements": [
           "Python standard library"
         ]

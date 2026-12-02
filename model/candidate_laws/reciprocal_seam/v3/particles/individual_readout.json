@@ -1,0 +1,334 @@
+{
+  "level": 2,
+  "owners": 320,
+  "seed": 2026120113,
+  "observer_13_native_peers": [
+    10,
+    15,
+    5
+  ],
+  "observer_13_common_material_cuts_in_detector_tests": [
+    {
+      "cut": 0,
+      "prepared_home_load": 0,
+      "sealed_gateway_offers": [
+        true,
+        true,
+        true
+      ],
+      "owner_ballot": "1112808674151044140"
+    },
+    {
+      "cut": 1,
+      "prepared_home_load": 0,
+      "sealed_gateway_offers": [
+        true,
+        true,
+        true
+      ],
+      "owner_ballot": "1112808674151044140",
+      "final_home_load": 0,
+      "payload": "vacant_or_double",
+      "formed_partner_slot": null,
+      "book_receipts": [
+        {
+          "slot": 0,
+          "self_prepared_or_carried_load": 0,
+          "peer_prepared_or_carried_load": 1,
+          "status": "quiet",
+          "book_dependency_depth": 34
+        },
+        {
+          "slot": 1,
+          "self_prepared_or_carried_load": 0,
+          "peer_prepared_or_carried_load": 1,
+          "status": "quiet",
+          "book_dependency_depth": 47
+        },
+        {
+          "slot": 2,
+          "self_prepared_or_carried_load": 0,
+          "peer_prepared_or_carried_load": 1,
+          "status": "quiet",
+          "book_dependency_depth": 3
+        }
+      ]
+    },
+    {
+      "cut": 2,
+      "prepared_home_load": 0,
+      "sealed_gateway_offers": [
+        true,
+        true,
+        true
+      ],
+      "owner_ballot": "1112808674151044140",
+      "final_home_load": 0,
+      "payload": "vacant_or_double",
+      "formed_partner_slot": null,
+      "book_receipts": [
+        {
+          "slot": 0,
+          "self_prepared_or_carried_load": 0,
+          "peer_prepared_or_carried_load": 1,
+          "status": "quiet",
+          "book_dependency_depth": 34
+        },
+        {
+          "slot": 1,
+          "self_prepared_or_carried_load": 0,
+          "peer_prepared_or_carried_load": 1,
+          "status": "quiet",
+          "book_dependency_depth": 47
+        },
+        {
+          "slot": 2,
+          "self_prepared_or_carried_load": 0,
+          "peer_prepared_or_carried_load": 1,
+          "status": "quiet",
+          "book_dependency_depth": 3
+        }
+      ],
+      "terminal": {
+        "status": "no_single_stock",
+        "route_slot": 1,
+        "dependency_certificate": true,
+        "receiver_comparison_copies": []
+      }
+    }
+  ],
+  "source_17_collar": {
+    "receiving_observer": 13,
+    "native_material_row_sha256": [
+      "6a123eaa90e33926517f82abf9e99259dcca503f083b44a607b07e79c6874fc6",
+      "6a123eaa90e33926517f82abf9e99259dcca503f083b44a607b07e79c6874fc6"
+    ],
+    "changed_material_rows": [
+      17
+    ],
+    "changed_journals": 0,
+    "local_journal_sha256": [
+      "9cd6c1344eb8bc407b7da72e22fc70f51d9d24ca019f83a04448fc4aeae91b7b",
+      "9cd6c1344eb8bc407b7da72e22fc70f51d9d24ca019f83a04448fc4aeae91b7b"
+    ],
+    "complete_journal_counts": [
+      {
+        "origin_count": 317,
+        "productive_repairs": 22,
+        "seal": 23
+      },
+      {
+        "origin_count": 317,
+        "productive_repairs": 22,
+        "seal": 23
+      }
+    ],
+    "remote_origin_arrivals": [
+      [
+        {
+          "origin": 17,
+          "value": 2,
+          "version": 4,
+          "slot": 1,
+          "supplier": 15,
+          "supplier_version": 3
+        }
+      ],
+      [
+        {
+          "origin": 17,
+          "value": 2,
+          "version": 4,
+          "slot": 1,
+          "supplier": 15,
+          "supplier_version": 3
+        }
+      ]
+    ],
+    "source_17_collar": [
+      {
+        "initial_phase": "+i",
+        "copy_orientation": false,
+        "positive_reunion": true
+      },
+      {
+        "initial_phase": "-i",
+        "copy_orientation": false,
+        "positive_reunion": false
+      }
+    ]
+  },
+  "source_52_shared_detector": {
+    "receiving_observer": 13,
+    "native_material_row_sha256": [
+      "6a123eaa90e33926517f82abf9e99259dcca503f083b44a607b07e79c6874fc6",
+      "6a123eaa90e33926517f82abf9e99259dcca503f083b44a607b07e79c6874fc6"
+    ],
+    "changed_material_rows": [
+      52,
+      55
+    ],
+    "changed_journals": 0,
+    "local_journal_sha256": [
+      "9cd6c1344eb8bc407b7da72e22fc70f51d9d24ca019f83a04448fc4aeae91b7b",
+      "9cd6c1344eb8bc407b7da72e22fc70f51d9d24ca019f83a04448fc4aeae91b7b"
+    ],
+    "complete_journal_counts": [
+      {
+        "origin_count": 317,
+        "productive_repairs": 22,
+        "seal": 23
+      },
+      {
+        "origin_count": 317,
+        "productive_repairs": 22,
+        "seal": 23
+      }
+    ],
+    "remote_origin_arrivals": [
+      [
+        {
+          "origin": 52,
+          "value": 1,
+          "version": 15,
+          "slot": 2,
+          "supplier": 5,
+          "supplier_version": 14
+        },
+        {
+          "origin": 55,
+          "value": 1,
+          "version": 14,
+          "slot": 2,
+          "supplier": 5,
+          "supplier_version": 13
+        }
+      ],
+      [
+        {
+          "origin": 52,
+          "value": 1,
+          "version": 15,
+          "slot": 2,
+          "supplier": 5,
+          "supplier_version": 14
+        },
+        {
+          "origin": 55,
+          "value": 1,
+          "version": 14,
+          "slot": 2,
+          "supplier": 5,
+          "supplier_version": 13
+        }
+      ]
+    ],
+    "trial_indices": [
+      0,
+      26
+    ],
+    "source_52_and_its_peer_55": [
+      {
+        "analyzer": 23,
+        "source_raw_and_corrected": [
+          1,
+          1
+        ],
+        "receiving_slot": 2,
+        "receiving_copy_raw_and_corrected": [
+          1,
+          1
+        ]
+      },
+      {
+        "analyzer": 23,
+        "source_raw_and_corrected": [
+          1,
+          0
+        ],
+        "receiving_slot": 2,
+        "receiving_copy_raw_and_corrected": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "sharp_signal_positive_control": {
+    "receiving_observer": 13,
+    "native_material_row_sha256": [
+      "7bda53636b21d8ab3cda63904a7a06119ecd13cc576eb20afba141d66861ab6b",
+      "6a123eaa90e33926517f82abf9e99259dcca503f083b44a607b07e79c6874fc6"
+    ],
+    "changed_material_rows": [
+      8,
+      10,
+      11,
+      13,
+      15,
+      20,
+      23,
+      84,
+      96
+    ],
+    "changed_journals": 317,
+    "local_journal_sha256": [
+      "de10b828379f86a2084ff45b4cb6304cb60ca6b25918b233b4708471a9d2ecdf",
+      "9cd6c1344eb8bc407b7da72e22fc70f51d9d24ca019f83a04448fc4aeae91b7b"
+    ],
+    "complete_journal_counts": [
+      {
+        "origin_count": 317,
+        "productive_repairs": 22,
+        "seal": 23
+      },
+      {
+        "origin_count": 317,
+        "productive_repairs": 22,
+        "seal": 23
+      }
+    ],
+    "remote_origin_arrivals": [
+      [
+        {
+          "origin": 8,
+          "value": 2,
+          "version": 3,
+          "slot": 0,
+          "supplier": 10,
+          "supplier_version": 2
+        },
+        {
+          "origin": 20,
+          "value": 0,
+          "version": 4,
+          "slot": 0,
+          "supplier": 10,
+          "supplier_version": 3
+        }
+      ],
+      [
+        {
+          "origin": 8,
+          "value": 0,
+          "version": 3,
+          "slot": 0,
+          "supplier": 10,
+          "supplier_version": 2
+        },
+        {
+          "origin": 20,
+          "value": 2,
+          "version": 4,
+          "slot": 0,
+          "supplier": 10,
+          "supplier_version": 3
+        }
+      ]
+    ],
+    "observer_13_material_payload": [
+      "formed_weak_singlet_half",
+      "vacant_or_double"
+    ]
+  }
+}

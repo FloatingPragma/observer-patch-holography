@@ -1,0 +1,121 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 202,
+  "seed": 2026120202,
+  "run_receipt_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+  "input_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+  },
+  "native_address_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "center_offset": 1597151118,
+  "source_radius_all_gateways": 64,
+  "stations_in_source_ball": 6241,
+  "internal_strict_formations": 249,
+  "four_quiet_contact_formations": 21,
+  "selection": "Take the lexicographically first and last ascending endpoint pairs among all enclosed strict formations with two subsequent quiet services at each endpoint. Only geometry and primary contact records enter.",
+  "candidate_and_herald": "In each pair the lower offset is the proposed weighed endpoint, the higher offset the herald station.",
+  "selected_pairs": [
+    {
+      "endpoints": [
+        1597149965,
+        1597149967
+      ],
+      "formation_rank": 1,
+      "formation_loads": [
+        2,
+        0
+      ],
+      "later_contacts_by_endpoint": [
+        [
+          {
+            "peer_offset": 1597149962,
+            "rank": 2,
+            "own_load": 1,
+            "peer_load": 0,
+            "decision": "quiet"
+          },
+          {
+            "peer_offset": 1597149957,
+            "rank": 3,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          }
+        ],
+        [
+          {
+            "peer_offset": 1597149964,
+            "rank": 4,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          },
+          {
+            "peer_offset": 1597149966,
+            "rank": 14,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          }
+        ]
+      ]
+    },
+    {
+      "endpoints": [
+        1597173462,
+        1597173463
+      ],
+      "formation_rank": 10,
+      "formation_loads": [
+        0,
+        2
+      ],
+      "later_contacts_by_endpoint": [
+        [
+          {
+            "peer_offset": 1597173417,
+            "rank": 29,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          },
+          {
+            "peer_offset": 1597173468,
+            "rank": 30,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          }
+        ],
+        [
+          {
+            "peer_offset": 1597173460,
+            "rank": 11,
+            "own_load": 1,
+            "peer_load": 1,
+            "decision": "quiet"
+          },
+          {
+            "peer_offset": 1597173461,
+            "rank": 12,
+            "own_load": 1,
+            "peer_load": 0,
+            "decision": "quiet"
+          }
+        ]
+      ]
+    }
+  ],
+  "shortest_all_gateway_distance_between_pairs": 49,
+  "local_assay_radius_all_gateways": 8,
+  "stations_in_assay_supports": [
+    122,
+    122
+  ],
+  "stations_in_both_supports": 0,
+  "gateways_between_supports": 0,
+  "scope": "Counts and separation apply to the certified archive geometry. Physical support of a work readout, proper distance and rest energy require measurements."
+}

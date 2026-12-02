@@ -1,5 +1,5 @@
 \subsection{Finite capacity of shared observer records}
-\label{sec:n-closure}
+\label{sec:public-capacity}
 
 Fix the declared finite carrier dimension \(D\) for an observer instrument.
 Write \(M_0(q)\) for the largest number of messages observers can correctly
@@ -7,10 +7,9 @@ recover from public records after every admitted continuation of \(q\).
 Its logarithm is the record capacity in nats.
 
 The carrier type is frozen in the branch contract. Boundary, total,
-edge-center, and other Hilbert spaces are not interchangeable. The census
-fixes the carrier and with it \(D\); on the cosmological branch the carrier is
-the observation-selected level-202 icosahedral carrier with
-\(C=20\cdot4^{202}\) cells. Let \(\widetilde\Omega_{r,D}\) be the terminal
+edge-center, and other Hilbert spaces are not interchangeable. Premise A1
+fixes the carrier and with it \(D\); for our Universe the carrier is the
+level-202 sphere with \(C=20\cdot4^{202}\) cells. Let \(\widetilde\Omega_{r,D}\) be the terminal
 physical quotient fiber of source-derived histories on this carrier at
 regulator \(r\). Its members are repair-normal and pass the declared local,
 obstruction, and provenance gates.
@@ -182,7 +181,7 @@ Every correctable public code \(C\) satisfies
 \[
 |C|\le D,
 \qquad
-\log M_\varepsilon(q)\le\log D=N.
+\log M_\varepsilon(q)\le\log D.
 \]
 If \(M_0(q)=D\), the code projections are rank one and sum to the identity.
 \end{theorem}
@@ -193,7 +192,7 @@ most \(D\). Equality with \(D\) codewords forces every rank to be one and
 the sum to have full rank.
 \end{proof}
 
-With the census fixed, \(D\) is an input and the readback checks it. The
+With the carrier fixed, \(D\) is an input and the readback checks it. The
 finite readout
 \[
 \mathfrak F_{r,\varepsilon}(D)=
@@ -282,30 +281,12 @@ sewn instrument. Its fixed-\(D=24\) example realizes the complete terminal
 fiber and the relevant atom, publicness, checkpoint, carrier, extension and
 refinement conditions.
 
-Let each carrier cell have area \(P_\star\ell_P^2\), where
-\(P_\star\simeq1.6309682414\) is the fixed point of the pixel-ratio closure
-of Section~\ref{sec:p-closure}. At fixed \(C\) the identification of the
-horizon area entropy with public record capacity reduces to three
-statements. First, under a frozen menu of
-admitted continuations the correctable public \(\varepsilon\)-capacity per
-carrier cell equals \(P_\star/4\simeq0.4077\) nats (\(0.588\) bits). Second,
-the capacity is extensive,
-\[
-\log M_\varepsilon=\tfrac{P_\star}{4}\,C+o(C).
-\]
-Third, the carrier screen is the observer's de~Sitter horizon. The first two statements
-concern finite carriers and can be tested there by joint readback of public
-records, without cosmological data. The rate is an \(\varepsilon\)-capacity:
-by Theorem~\ref{thm:capacity-stability}, any full-support noise on each cell
-collapses the zero-error capacity of the whole screen to one message. Given
-the third statement, de~Sitter geometry gives \(\Lambda\ell_P^2=3\pi/N\)
-with \(N=\log M_\varepsilon\). At this \(C\) the flat \(\Lambda\)CDM fit to
-DESI DR2 BAO and CMB data then corresponds to \(0.3843\pm0.0052\) nats per
-cell, and the Planck 2018 value to \(0.4009\).
-
-The rate \(P_\star/4\) is not the logarithm of the dimension of an
-autonomous cell factor. Since \(e^{P_\star/4}\simeq1.503\) is not an
-integer, identical independent cells that each store a message from an
-integer alphabet cannot give it, and the public records must be codes
-spread across cells.
-
+On the reciprocal seam law the journals carry messages written by free load
+preparers: preparers on 36 and 142 disjoint enrolled seams of the 80- and
+320-observer spheres each write \((0,2)\), \((1,1)\) or \((2,0)\) at fixed
+total load, and observer 13 recovers every message from its journal, a
+guaranteed \(39.55\) and \(156.00\) nats~\cite{rslaw}. By
+Theorem~\ref{thm:capacity-stability}, any full-support noise on each cell
+collapses the zero-error capacity of the whole screen to one message, so a
+physical capacity statement is an \(\varepsilon\)-capacity at a declared
+tolerance.

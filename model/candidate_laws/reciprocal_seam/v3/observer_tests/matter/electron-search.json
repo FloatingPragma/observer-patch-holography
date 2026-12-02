@@ -1,0 +1,187 @@
+{
+  "release": "20261201-versioned-v3",
+  "boards": [
+    {
+      "level": 10,
+      "reporting_receivers": 20971520,
+      "material_inputs_sha256": {
+        "rows.u8": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+        "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+        "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466"
+      },
+      "receiving_copies_held_then_formed": [
+        3528248,
+        256892
+      ],
+      "formed_stock_and_reference_readout": {
+        "held_reference_and_formed_joint_bits_on_same_source": 0,
+        "formed_source_with_populated_blade_setting": 256892,
+        "formed_source_without_independent_returned_code_bits": 256892
+      },
+      "corrected_lower_weak_component_all_reporting_owners_by_role": {
+        "active_local_Z_down": 42593,
+        "passive_local_Z_down": 42901,
+        "received_copy_Z_down_with_source_setting": 42593,
+        "distinct_reporting_owners_union": 127515
+      },
+      "third_receiver_arrivals": 115523,
+      "third_corrected_active_Z": 38368,
+      "third_corrected_active_Z_down": 19027,
+      "third_corrected_active_Z_up": 19341,
+      "Z_down_receipts_with_forming_face_mark_and_three_zero_receiving_curls": 453,
+      "third_idle_ZZ_matched_partner_control": {
+        "genuine_pairs": 89,
+        "genuine_opposite": 89,
+        "cyclically_reassigned_within_chart": 89,
+        "reassigned_opposite": 43,
+        "excluded_singleton_panels": 0
+      },
+      "third_idle_ZZ_active_by_source_initial_load": {
+        "0": {
+          "down": 21,
+          "up": 24
+        },
+        "2": {
+          "down": 22,
+          "up": 22
+        }
+      },
+      "named_witnesses": {
+        "idle_ZZ_lower_weak_component": {
+          "active_source": "573049",
+          "original_partner": "573054",
+          "receiving_observer": "573051",
+          "chart": 30,
+          "source_initial_load": 2,
+          "corrected_active_plus": 0,
+          "corrected_partner_plus": 1,
+          "receiver_slot": 0
+        },
+        "idle_ZZ_upper_weak_component": {
+          "active_source": "42929",
+          "original_partner": "42940",
+          "receiving_observer": "42931",
+          "chart": 30,
+          "source_initial_load": 2,
+          "corrected_active_plus": 1,
+          "corrected_partner_plus": 0,
+          "receiver_slot": 0
+        },
+        "lower_component_with_lost_settled_face_mark": {
+          "active_source": "69392",
+          "original_partner": "69568",
+          "receiving_observer": "69395",
+          "source_face_sums": [
+            1,
+            0
+          ],
+          "receiver_face_sums": [
+            0,
+            0,
+            0
+          ],
+          "chart": 30,
+          "pulse_trial": 74,
+          "corrected_active_plus": 0
+        }
+      }
+    },
+    {
+      "level": 202,
+      "reporting_receivers": 13504501,
+      "material_inputs_sha256": {
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+      },
+      "receiving_copies_held_then_formed": [
+        2273157,
+        164944
+      ],
+      "formed_stock_and_reference_readout": {
+        "held_reference_and_formed_joint_bits_on_same_source": 0,
+        "formed_source_with_populated_blade_setting": 164944,
+        "formed_source_without_independent_returned_code_bits": 164944
+      },
+      "corrected_lower_weak_component_all_reporting_owners_by_role": {
+        "active_local_Z_down": 27169,
+        "passive_local_Z_down": 27608,
+        "received_copy_Z_down_with_source_setting": 27166,
+        "distinct_reporting_owners_union": 81590
+      },
+      "third_receiver_arrivals": 74138,
+      "third_corrected_active_Z": 24730,
+      "third_corrected_active_Z_down": 12325,
+      "third_corrected_active_Z_up": 12405,
+      "Z_down_receipts_with_forming_face_mark_and_three_zero_receiving_curls": 269,
+      "third_idle_ZZ_matched_partner_control": {
+        "genuine_pairs": 53,
+        "genuine_opposite": 53,
+        "cyclically_reassigned_within_chart": 53,
+        "reassigned_opposite": 31,
+        "excluded_singleton_panels": 0
+      },
+      "third_idle_ZZ_active_by_source_initial_load": {
+        "0": {
+          "down": 10,
+          "up": 18
+        },
+        "2": {
+          "down": 14,
+          "up": 11
+        }
+      },
+      "named_witnesses": {
+        "idle_ZZ_lower_weak_component": {
+          "active_source": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357415301145",
+          "original_partner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357415481382",
+          "receiving_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357415301147",
+          "chart": 30,
+          "source_initial_load": 0,
+          "corrected_active_plus": 0,
+          "corrected_partner_plus": 1,
+          "receiver_slot": 0
+        },
+        "idle_ZZ_upper_weak_component": {
+          "active_source": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382675762",
+          "original_partner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382675774",
+          "receiving_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357382675763",
+          "chart": 30,
+          "source_initial_load": 0,
+          "corrected_active_plus": 1,
+          "corrected_partner_plus": 0,
+          "receiver_slot": 1
+        },
+        "lower_component_with_lost_settled_face_mark": {
+          "active_source": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381753225",
+          "original_partner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381753606",
+          "receiving_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381753227",
+          "source_face_sums": [
+            0,
+            -1
+          ],
+          "receiver_face_sums": [
+            0,
+            0,
+            0
+          ],
+          "chart": 30,
+          "pulse_trial": 3,
+          "corrected_active_plus": 0
+        }
+      }
+    }
+  ],
+  "level13_precursor_population": {
+    "source_release": "20261201-coupled-v2",
+    "manifest_sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0",
+    "detector_counts_sha256": "990c087eb90a0706ed7cf50ff00f4d5ea93e9b8578eb0a4399d8f3c8f1e41c0b",
+    "formed_bookings": 16390532,
+    "active_Z_bookings": 5462839,
+    "both_Z_idle_bookings": 11552,
+    "both_Z_idle_corrected_equal": 0,
+    "scope": "Whole-sphere material counts. Association with v3 is subject to a separate verified material-identity certificate. The table retains equality, with no active-bit or receiving-address split."
+  }
+}

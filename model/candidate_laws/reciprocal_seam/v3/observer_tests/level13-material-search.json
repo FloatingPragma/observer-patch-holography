@@ -1,0 +1,38 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 13,
+  "seed": 2026120113,
+  "reporting_observers": 1342177280,
+  "material_sha256": "0d6b0ad78ad8f891f595cf7beb054cdd8e8834140cc9cd2355ead98c0a6bfa07",
+  "geometry_sha256": {
+    "neighbors.u32": "7212d273e0e9c09e9b4382935d6e48018825c93b40c1d9ea9e4c9a86dc119ccd",
+    "reverse.u8": "8594d65093ae9a89d1355fc7bafa9f6fd7feb610aad4edcaa5af29bb01667f9e",
+    "ports.u8": "08df1b31053319f37dcc21f8b8bd23346eb0767a9bae5e3af4c53169a8ac082d"
+  },
+  "measured": {
+    "material_appointments": 242209227,
+    "incoming_detector_copies": 242209227,
+    "receivers_also_emitting": 0,
+    "reference_stock_appointments": 225818695,
+    "formed_pair_appointments": 16390532,
+    "formed_with_independent_held_code_bits": 0,
+    "original_halves_at_third_observers": 7381469,
+    "third_corrected_active_Z": 2459943,
+    "third_corrected_active_Z_lower": 1230456,
+    "third_idle_ZZ": 5190,
+    "third_idle_ZZ_opposite": 5190,
+    "third_idle_ZZ_lower": 2621,
+    "all_idle_ZZ": 11552,
+    "all_idle_ZZ_opposite": 11552
+  },
+  "first_idle_lower_third_receiver_in_source_order": {
+    "source": 573049,
+    "receiving_observer": 573051,
+    "original_partner": 573054,
+    "slot": 0,
+    "actual_incoming_byte": 18,
+    "raw_joint_bits": 3,
+    "corrected_joint_bits": 2
+  },
+  "coverage": "Every native reporting observer. A formed-stock Z outcome is a weak-component measurement. The copied bit, correlated original partner and chart are checked on the same preparation."
+}

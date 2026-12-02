@@ -3,9 +3,9 @@
 For a theorem-backed prediction, specify which measured outcome would refute its experimentally accessible premise. Once that premise and every other hypothesis are established, the theorem proves the consequence within their scope. A separate observation of the consequence can test the model against nature. [Premise closure](../AGENTS.md#closing-a-physical-premise)
 
 The [executable-model hypothesis](OPH_EXECUTABLE_HYPOTHESIS.md) states the
-target: the agreed records of the observers of
-[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md), whose contrast-memory law
-is a candidate native repair law, reproduce the observable physics of our
+target: the agreed records of the observers of the
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md), the
+main candidate native repair law, reproduce the observable physics of our
 Universe. Its tests compare distributions of admissible observer records with
 what observers in our world record; a difference between microscopic state
 encodings is no failure of the model. The broad obstruction search #1078 is
@@ -37,12 +37,12 @@ The eligible sources are:
   [Standard Model gauge paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf);
 - the exact gauge, charge, color, generation, and declared-action carrier
   claims in
-  [*Particles from Observer Consistency: Defect Classes, Statistics and the Bound Objects of an Executable Observer*](../paper/deriving_the_particle_zoo_from_observer_consistency.pdf);
+  [*Particles from Observer Consistency: Defect Classes, Statistics and the Excitations of the Reciprocal Seam Law*](../paper/deriving_the_particle_zoo_from_observer_consistency.pdf);
 - the finite carrier and screen-sieve theorems in
   [*Twelve-Port Icosahedral Carriers and Native Seam Repair*](../paper/screen_microphysics_and_observer_synchronization.pdf);
-- the binding theorem of the executable model in
-  [*An Executable Observer for Observer Patch Holography: Specification, Memory and Agreed Records*](../paper/executable_observer_construction.pdf),
-  with its proof in [model/candidate_laws/contrast_memory_spherical_v1/PROOF.md](../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md);
+- the journal and current theorems of the executable model in
+  [*An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure*](../paper/executable_observer_construction.pdf),
+  with the law in [model/candidate_laws/reciprocal_seam/](../model/candidate_laws/reciprocal_seam/README.md);
 - the substrate-neutral
   [normal-form](../extra/observable_normal_forms.pdf) and
   [finite-event-algebra](../extra/machine_checked_finite_event_algebras.pdf)
@@ -66,8 +66,8 @@ measurement convention can absorb the result.
 | Twelve-port Standard Model Lie type | A faithful compact commutator-closed twelve-dimensional response tangent with the stated endogenous inner \(A_5\) action and one fixed line has a Lie type other than \(\mathfrak u(1)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(3)\). | The A1/A2 compact classification theorem falls. Constructing that tangent from released source histories is a separate open gate. |
 | Conditional Standard Model matter image | The displayed maximal faithful matter image, hypercharge assignments, anomaly cancellations, shared center, or color count is mathematically inconsistent inside the declared matrix-current and exterior-response fixture. | The conditional matter theorem falls in the affected part. Source selection of the matter action and physical global form has separate gates. |
 | Classical carrier modes | The declared Maxwell, perturbative pure Yang--Mills, or pure Einstein--Hilbert quadratic action satisfies its stated vacuum and gauge hypotheses but lacks the published classical transverse mode count. | The corresponding classical carrier theorem falls. No quantum-particle claim follows from this row. |
-| Binding theorem of the executable model | A federation of complete twelve-port cells joined by a matching of external seams, with `kappa > 3`, on which a state that starts in the span of pairs on seams is read with no pair on a seam with probability above `40/(2 kappa - 6)^2` at some value of the evolution parameter. | The binding theorem falls. The observable claim that the model reproduces particle stability falls with it at that coupling. |
-| A cage of the scalar channel | Four ports with five seams each that form a ring, on a carrier where the law of one object restricted to the profile of the ring and its wedge image is not `[[m, sqrt(10) c], [sqrt(10) c, -m]]`; or counts of the clock experiment on a cage whose seam record holds a line other than the level difference `2 sqrt(m^2 + 10 c^2)` of the pair. | The theorem on cages falls, and with it the prepared clock and the second object of particle stability. |
+| Journal closure and one public history | On a finite mutually enrolled gateway graph with a completed primary record, an observer's catalogue at version \(r\) differs from the origins within \(r\) enrolled gateways, an observer seals at a version other than its greatest enrolled distance plus one, or two maximal accepted schedules of journal appends and seals give different public histories. | The journal theorems fall, and with them the executable model's discharge of the consensus premises on its records. |
+| Exact current on the five-level code | The twelve generators \(H_p\) of the reciprocal seam law on the five-level code are not traceless and Hermitian, a bracket leaves their real span, or the group generated by their turns differs from \(S(U(3)\times U(2))\). | The exact-current theorem falls, and with it the executable model's supply of the Standard Model Lie algebra on its code. |
 | Finite screen and $A_5$ coefficient sieve | A finite carrier satisfying the screen-sieve premises violates the stated port, reserve, phase, or quotient conclusion; or the declared twelve-port \(A_5\) module, conditional matrix-current fixture, or six-axis lattice calculation is algebraically inconsistent under its stated premises. | The affected finite screen or coefficient theorem falls. Source-current and physical global-form selection remain separate receipt questions. |
 
 ## Mature Physical Branch Falsifiers

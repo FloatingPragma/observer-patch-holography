@@ -1,0 +1,27 @@
+{
+  "release": "20261201-coupled-v2",
+  "level": 202,
+  "seed": 2026120202,
+  "source_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "baseline_rows_sha256": "83965676b8958bf9deec4bf25e10e0f74b59e8c2f5d9e1e3e5420aeda701d5c7",
+  "tables_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "reporting_owners": 10003960,
+  "strict_formations_including_buffer_before": 460538,
+  "strict_formations_including_buffer_after": 0,
+  "acquired_before": 1806422,
+  "acquired_after": 2496638,
+  "paired_record_counts": {
+    "common": 1806422,
+    "held_in_both": 1684160,
+    "formed_to_held": 122262,
+    "clock_outcome_changed": 0,
+    "exposure_changed": 0,
+    "held_comparison_changed": 0,
+    "held_near_removed_formation": 365612,
+    "held_nearby_comparison_changed": 0,
+    "held_nearby_clock_changed": 0
+  },
+  "local_selection": "A held source and its receiver are admitted under both preparations. At least one endpoint or immediate neighbour carried a strict-formed half in the original run.",
+  "paired_readouts": "The four hand click bits, two exposure fields, and two matched held-code outcomes are compared at fixed address and common detector draws. Terminal cohorts that changed stock type enter the clock test only.",
+  "scope": "Removing all strict formations changes the booked population. This tests sensitivity of the existing gauge comparisons and hand to that preparation. It neither varies the magnitude of a scalar vacuum nor measures a propagating weak-vector rest gap."
+}

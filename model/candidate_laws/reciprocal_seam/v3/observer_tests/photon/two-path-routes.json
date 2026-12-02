@@ -1,0 +1,92 @@
+{
+  "observer_key_offset": 1597151118,
+  "version_limit": 16,
+  "original_central_readings_checked": 344,
+  "productive_causal_past_events": 1951,
+  "original_central_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "input_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "joint_replay_sha256": "7b84b8a4ec85860f4b8d361d3e0f69e6ea71713c6aba8e4775daf8e194f9cdac",
+  "paths": [
+    {
+      "reflector_key_offset": 1597151106,
+      "enrolled_one_way_hops": 1,
+      "original_central_read_version_slot_load": [
+        1,
+        0,
+        1
+      ],
+      "tag_outward_owner_offset_and_local_version": [
+        [
+          1597151118,
+          0
+        ],
+        [
+          1597151106,
+          1
+        ]
+      ],
+      "tag_return_owner_offset_and_local_version": [
+        [
+          1597151106,
+          1
+        ],
+        [
+          1597151118,
+          2
+        ]
+      ],
+      "roundtrip_trail_sha256": "c9851b3218875fca7bcf6c926afc12d57624f7e2721e80448e467d3fcd542d32",
+      "elapsed_central_pulse_ordinals": 2,
+      "elapsed_measured_central_hand_pulses": 1.95376
+    },
+    {
+      "reflector_key_offset": 1597151115,
+      "enrolled_one_way_hops": 2,
+      "original_central_read_version_slot_load": [
+        2,
+        2,
+        1
+      ],
+      "tag_outward_owner_offset_and_local_version": [
+        [
+          1597151118,
+          0
+        ],
+        [
+          1597151113,
+          1
+        ],
+        [
+          1597151115,
+          2
+        ]
+      ],
+      "tag_return_owner_offset_and_local_version": [
+        [
+          1597151115,
+          2
+        ],
+        [
+          1597151113,
+          3
+        ],
+        [
+          1597151118,
+          4
+        ]
+      ],
+      "roundtrip_trail_sha256": "cf5caa7a2ad512058bcf085911aac1bba42d4715cfad5e3b1f489b5fc6c014b7",
+      "elapsed_central_pulse_ordinals": 4,
+      "elapsed_measured_central_hand_pulses": 3.96423
+    }
+  ],
+  "tag_far_minus_near_in_pulse_ordinals": 2,
+  "tag_far_minus_near_in_measured_pulses": 2.01047,
+  "simultaneous_99pct_counting_error_per_measured_difference": 0.2419341675654296,
+  "reference_scope": "The added immediate tag reply saturates the native enrolled-hop bound. The clock pulses once per productive central appointment. An independently established physical null reference is absent from these trails."
+}

@@ -1,0 +1,90 @@
+{
+  "release": "20261201-versioned-v3",
+  "level": 10,
+  "seed": 2026120113,
+  "owners": 20971520,
+  "inputs_sha256": {
+    "rows.u8": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+    "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+    "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466"
+  },
+  "idle_equal_axis_third_receipts": 272,
+  "with_later_primary_services_at_both_ends": 165,
+  "opposite_partner_and_receiver_corrected_bits": 165,
+  "cyclically_reassigned_partner_comparisons": 165,
+  "opposite_after_partner_reassignment": 87,
+  "by_total_later_primary_services": {
+    "2": 36,
+    "3": 85,
+    "4": 44
+  },
+  "quiet_swap_control_origin_cohorts": {
+    "one_initial_stock_one_formed_half": 52,
+    "original_pair": 2,
+    "two_initial_stocks": 111
+  },
+  "observed_opposite_by_control_cohort": {
+    "one_initial_stock_one_formed_half": 52,
+    "original_pair": 2,
+    "two_initial_stocks": 111
+  },
+  "first_witness_per_control_cohort": {
+    "one_initial_stock_one_formed_half": {
+      "source": 28993,
+      "actual_partner": 29004,
+      "receiver": 28995,
+      "later_primary_contacts": [
+        2,
+        1
+      ],
+      "axis": 0,
+      "active_corrected_bit": 1,
+      "partner_corrected_bit": 0,
+      "control_formation_origins": [
+        null,
+        [
+          28993,
+          29004
+        ]
+      ]
+    },
+    "two_initial_stocks": {
+      "source": 42929,
+      "actual_partner": 42940,
+      "receiver": 42931,
+      "later_primary_contacts": [
+        2,
+        1
+      ],
+      "axis": 2,
+      "active_corrected_bit": 1,
+      "partner_corrected_bit": 0,
+      "control_formation_origins": [
+        null,
+        null
+      ]
+    },
+    "original_pair": {
+      "source": 6827429,
+      "actual_partner": 6827450,
+      "receiver": 6827431,
+      "later_primary_contacts": [
+        1,
+        1
+      ],
+      "axis": 2,
+      "active_corrected_bit": 1,
+      "partner_corrected_bit": 0,
+      "control_formation_origins": [
+        [
+          6827429,
+          6827450
+        ],
+        [
+          6827429,
+          6827450
+        ]
+      ]
+    }
+  }
+}

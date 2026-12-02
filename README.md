@@ -36,111 +36,108 @@ and built that process is a mathematically guaranteed fixed point of the
 history, and it exists in our subjective future just as our past exists. The
 [basis](docs/BASIS.md) states this closure hypothesis in full.
 
-## Research focus
+## The model
 
-The hardware of the model is fixed: a sphere of echosahedral cells, where each
-cell is one observer and its twelve ports are its interfaces. The open piece is
-the repair law, the one local rule an observer follows when its records
-disagree with a neighbour's. Our research is a series of experiments that put
-candidate repair laws to the test. Each one prepares something on the sphere,
-lets the law run, and asks what the simulated observers read from their own
-detectors and whether they agree.
+The hardware is fixed. Take the twenty triangles of an icosahedron and split
+each one into four smaller triangles, again and again. Every triangle holds one
+observer: a small cell with twelve ports, three of which face its neighbours.
+Our Universe is the sphere split 202 times, with 20 × 4²⁰² ≈ 8.3 × 10¹²²
+observers. This fixed size is one of the premises.
 
-Our primary focus is to find the correct repair law, the one under which the
-simulated spacetime behaves exactly like ours. Two laws are under test on the
-same carrier: [Interval Echo](model/candidate_laws/interval_echo/README.md),
-the main candidate, and the [Mamenas-Visser law](model/candidate_laws/mamenas_visser/README.md),
-found by Piotr Mamenas and Maarten Visser. The public experiments and
-simulation data are at [floatingpragma.ai/experiments](https://floatingpragma.ai/experiments/).
-The goal is to pass verification of the 31 criteria on
-[OpenWave](https://github.com/openwave-labs/openwave), an open platform that
-runs candidate models side by side.
+The software is the repair law, the one local rule by which neighbouring
+observers settle their disagreements. The main candidate is the
+[reciprocal seam law](model/candidate_laws/reciprocal_seam/README.md). Each
+observer holds zero, one or two units of material. Where a full cell meets an
+empty neighbour, the repair leaves one unit on each side, and the two units keep
+a shared quantum record that later readers find opposite. Each observer also
+keeps a journal: it copies what its neighbours knew one round earlier and closes
+the journal when a round brings nothing new. In whatever order the repairs and
+comparisons happen, every observer ends up with the same history.
 
-## What the observers find
+## Highlights from the simulations
 
-The observers in the model live inside a computation. Its ports, seams and
-cells are hardware, and they are no space. Space, time, fields and particles
-are how the observers describe the records they agree on, and that
-description turns out to look a lot like our world.
+- **A screen of a precise size.** Give each cell its calibrated area of 1.63
+  Planck areas and let the whole level-202 screen be one cosmic horizon. That
+  fixes the cosmological constant at 1.0708 × 10⁻⁵² m⁻², 1.7% below Planck's
+  value, together with the expansion rate of empty space, the horizon's entropy
+  and its temperature. Add the measured amount of matter and the screen gives
+  today's expansion rate, 66.79 km/s/Mpc against 67.4 ± 0.5 from the Planck
+  satellite, an age of 13.92 billion years and the start of cosmic acceleration
+  at redshift 0.63. Two fits pull the other way: the DESI BAO+CMB vacuum
+  amplitude lies 4.3 standard deviations above ours, and the distance ladder's
+  73.0 ± 1.0 lies far above our rate.
+  [Constants and comparisons](https://floatingpragma.ai/experiments/reciprocal-seam-history.html#constants)
+- **A whole small universe, and a slice of ours.** On a complete sphere of
+  1,342,177,280 observers the law ran to the end. Every possible repair
+  happened, and observer 0 heard from 1,338,637,097 others before closing its
+  journal at version 49,152, the value predicted before the run. On the
+  level-202 sphere a patch of 13.5 million observers runs around one centre,
+  which collects 13.1 million readings in its first 3,000 rounds, exactly what
+  it would collect on the full sphere.
+  [Observer histories](https://floatingpragma.ai/experiments/reciprocal-seam-history.html)
+- **Particles that hold together.** A detector at both ends of a repaired pair,
+  read after every later contact, finds opposite signs in 45,696 of 45,696
+  comparisons on complete spheres and 42,240 of 42,240 in the level-202 slice.
+  Remove the shared record and agreement drops to one half.
+- **Lepton, Higgs and photon candidates.** A third observer that receives one
+  half of a pair reads it in the lower or upper slot of a weak doublet, with
+  measured charges of −1.004 and −0.005 and no colour, the charges of the
+  electron and its neutrino. A distant observer tells a formed pair from two
+  loose units from two reports alone, the kind of scalar signal a Higgs search
+  starts from. Every cell carries an electromagnetic direction its observers
+  measure, and a pulse changes what the neighbouring observer records. Spin,
+  mass and a photon that reaches a second distance are the next measurements.
+  [Particle catalogue](https://floatingpragma.ai/experiments/reciprocal-seam-particles.html)
+- **The Standard Model's forces in every cell.** The twelve ports give twelve
+  currents that close on exactly su(3) ⊕ su(2) ⊕ u(1), the algebra of the strong,
+  weak and electromagnetic forces. Observers on the 1.3-billion sphere resolve
+  all twelve in 34.5 million detector readings, and the three colour levels
+  carry one third of the weak unit of charge.
+  [Forces](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html)
+- **A clock in every cell.** Two modes of each cell turn at a rate its geometry
+  fixes, (5 − √5)/2 = 1.381966. Observers on a sphere of 21 million read 1.38200
+  from their own detector clicks.
 
-- **A 3+1D continuum.** Observers reconstruct three directions of space from
-  the clocks and detectors of stations they cannot tell apart by name.
-  Refining how their signals are routed gives a flat continuum of three space
-  dimensions and one time in which free waves travel, and the theorem library
-  shows that the observers' readouts have a relativistic 3+1D description.
-  [Chart and continuum theorem](model/experiments/seam_program/CLOCKED_FIELD.md)
-- **Particles that hold together.** A pair of loads written on one seam stays a
-  pair, with a probability that a theorem bounds on spheres of any size, and
-  it travels from seam to seam. The same law without the agreement energy
-  loses it. OpenWave's maintainers gave the main candidate partial credit for
-  particle stability.
-- **A photon candidate.** A charge parked on one cell changes what a probe
-  several cells away records, and the opposite charge reverses the response.
-  Cut the field in between and the effect is gone. The probes find a single
-  oscillating component at the lowest frequency, and energy released at the
-  source reaches distant receivers that stay silent without it.
-  [Photon search](model/candidate_laws/interval_echo/openwave/photon_identity/README.md)
-- **Electrons and their heavier cousins.** Send one unit of charge with its
-  spin around an interacting ring, and two receivers on the far side read both
-  the sign of the charge and the spin, entangled with a reference the sender
-  kept. In the field construction for the charged leptons, observers whose
-  frames are calibrated differently agree that one preparation holds three
-  distinct charged lines, one per family.
-  [Electron on a ring](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md)
-  · [Three charged families](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md)
-- **Waves you can predict.** A change in the orientation of loaded port pairs
-  travels from cell to cell. Two local coupling measurements predict its
-  frequencies, and on three reserved boards every measured spatial profile
-  passed its test.
-  [Experiment](model/candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md)
-- **Operating the Standard Model's forces.** On a prepared five-level system,
-  changing the order of two port operations changes what the receivers see,
-  and the measured frequencies follow the gauge calculation.
-  [Detector records and proof](model/experiments/interval_echo_gauge/port_phases/README.md)
-- **Heat from fluctuations.** Energy jiggling between four small registers at
-  equal temperature predicts how much heat flows once one end is warmed.
-  Reversing the temperature difference gives the predicted response.
-  [Measurements](model/experiments/interval_echo_consensus/refinement_cooling/dimer_band/heat_transport/README.md)
-- **Gravity.** With Einstein gravity built into a simulation, observers
-  calibrate on one quantum field and predict what radar and an area meter read
-  for a second. Tidal arms tell the two polarizations of a gravitational wave
-  apart. [Radar experiment](code/matched_einstein_limit/quantum_scalar_radar/README.md)
-  · [Graviton search](model/candidate_laws/interval_echo/openwave/graviton_identity/README.md)
+## The theorem stack
 
-The [evidence ledger](model/evaluation/EVIDENCE.md#full-premise-register)
-records which premises of the finite theorems each candidate fulfils.
+Under stated premises, the finite theorems give:
 
-## What comes out
-
-Under stated premises, the theorem library and the finite constructions give:
-
-- **Spacetime and fields as effective descriptions.** The field approximation assumes a radial interval, a hyperbolic evolution and an admissible readout menu. Identifying such a menu in Interval Echo is open.
-- **Agreement and stable records.** Under explicit termination and consistency
-  conditions, local repairs reach one shared public result whatever their order.
-  In an Interval Echo run with 240 ports, two opposite orders each made 74
-  repairs and reached the same minimum imbalance. The two runs could write
-  different seams. [Observer counts](model/experiments/interval_echo_consensus/routed_counts/)
-  · [Consensus paper](paper/reality_as_consensus_protocol.pdf).
+- **Agreement.** Local repairs reach one shared public result whatever their
+  order. The law's journals meet every condition, and eight different orders on
+  320 observers give byte-identical histories.
+  [Consensus paper](paper/reality_as_consensus_protocol.pdf)
+- **Spacetime as a description.** Every finite set of the observers' readouts
+  has a description as a relativistic continuum with three space dimensions and
+  one time. [Spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **The rules of quantum measurement.** Completed records obey the Born rule,
-  repeatable measurement and the Tsirelson bound on Bell correlations, with a
-  state that attains it.
-  [Finite quantum event algebras](extra/machine_checked_finite_event_algebras.pdf).
-- **The Standard Model's forces.** Under stated premises on complete reversible
-  response and observer transport, the twelve-port response algebra has the
-  Standard Model gauge Lie type, and port phases realize the global group.
-  [Gauge derivation](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf).
-- **Quarks and leptons.** The defects that repair leaves behind carry exactly
-  the six centre classes of the Standard Model particles, and each generation
-  comes out with the observed charges: three colours of up and down quarks, the
-  electron and its neutrino. A specified matter representation gives an
-  anomaly-free generation.
-- **Thermodynamics.** Finite repair theorems give a Clausius inequality,
-  fluctuation relations and an information Landauer inequality. Fair-coin seam
-  repair is exact conditional resampling, so entropy never falls on binary
-  populations while the complete tape keeps every bit.
-  [Thermodynamics account](paper/observers_are_all_you_need.pdf).
-- **Gravity.** A realized balance of records gives the Einstein equation.
-  [Spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf).
+  repeatable measurement and the Tsirelson bound on Bell correlations.
+  [Finite quantum event algebras](extra/machine_checked_finite_event_algebras.pdf)
+- **The Standard Model's forces.** A complete reversible twelve-port response
+  has the Standard Model gauge Lie type, and port phases select the global group.
+  [Gauge derivation](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)
+- **Quarks and leptons.** Defects carry exactly the six centre classes of the
+  Standard Model particles, with the observed charges in each generation and an
+  anomaly-free matter content. [Particle paper](paper/deriving_the_particle_zoo_from_observer_consistency.pdf)
+- **Thermodynamics.** A Clausius inequality, fluctuation relations and a
+  Landauer inequality for information. [Observers paper](paper/observers_are_all_you_need.pdf)
+- **Gravity from entropy.** The records live on a two-dimensional screen, and
+  the observers' exchanges fit a 2+1D continuum on it. A region of the 3D
+  description that gains entropy must therefore enclose the same volume with
+  less boundary area, which is curvature. Ten observers turn that into the
+  Einstein equation, and extra correlation between records adds attraction at
+  the ordinary coupling. [Gravity from records](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html#einstein-tower)
+
+## Research status
+
+The model runs with one fixed law and passes its agreement and gauge tests
+exactly. The particle candidates need their spin, mass and free travel measured
+on the same excitation, the photon a released signal caught at two distances,
+and gravity a survey of areas and volumes made by the observers themselves.
+Every run is public with checksums in the
+[experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html),
+and the law is tested against the 31 criteria of
+[OpenWave](https://github.com/openwave-labs/openwave), an open platform that runs
+candidate models side by side.
 
 ## How it works
 
@@ -152,11 +149,10 @@ spacetime and a common time are effective descriptions that observers agree to
 use. The state of the program and its time parameter calculate those readouts.
 They are no second universe beside them.**
 
-A fixed law acts on the registers of neighbouring ports. Under the
-contrast-memory law it moves loads between them and lowers the energy of a
-seam whose two observers agree. Readers keep every outcome, the outcome
-"no pair" included. Each observer counts its own events, and no common clock
-is used. The creator supplies the law and the preparation; simulated
+A fixed law acts on neighbouring observers. Under the reciprocal seam law it
+repairs a full cell beside an empty one, booked detectors read what the
+observers carry, and journals pass every reading on with its source. Readers
+keep every outcome, refusals included, and no common clock is used. The creator supplies the law and the preparation; simulated
 observers need not install their own interactions. The [executable hypothesis](docs/OPH_EXECUTABLE_HYPOTHESIS.md)
 states the physical test: a fully specified construction must reproduce
 what observers measure.
@@ -181,7 +177,7 @@ From the repository root, with Python 3.11 or newer:
 
 ```sh
 python3 -m model                          # the main candidate against its stored results
-python3 -m model run --law scalar_channel # another candidate on the same carrier
+python3 -m model --full                   # recompute the stored complete spheres
 python3 -m model evaluate                 # every candidate against the requirements
 ```
 
@@ -194,8 +190,8 @@ candidate laws, their evaluation and the experiments that observers run.
   is the main paper. Cite its released version, the
   [PhilPapers record](https://philpapers.org/rec/MUEFOC).
 - **[An Executable Observer](paper/executable_observer_construction.pdf)**
-  specifies A-contrast-memory-spherical-v1, proves its binding theorem and reports the
-  records its observers agree on.
+  specifies the reciprocal seam law, proves that every observer reaches the same
+  history, and reports what its observers measure.
 - **The theorem library** holds the long proofs:
   [consensus](paper/reality_as_consensus_protocol.pdf),
   [observers and records](paper/observers_are_all_you_need.pdf),
@@ -236,9 +232,10 @@ the gentlest introductions.
 
 ## Contributing
 
-The most valuable contribution is a candidate law that fulfils more premises
-of the finite theorems on the fixed carrier, or a failure of a candidate shown
-on its observers' records. The
+The most valuable contribution is an experiment that measures a missing
+property on the law's own records, a law that fulfils more premises of the
+finite theorems on the fixed carrier, or a failure shown on the observers'
+records. The
 [research issues](https://github.com/FloatingPragma/observer-patch-holography/issues?q=is%3Aissue+is%3Aopen+label%3Aprogram%3Aphysics)
 set out the work.
 Main-branch PDFs are source previews; deposited releases

@@ -1,5 +1,4 @@
 import Mathlib
-import ObserverPatchHolography.CapacityClosurePrinciple
 
 /-!
 # Source-only closure preflight lemmas
@@ -85,8 +84,8 @@ theorem sameCodomain_noncommuting_witness :
   have contradiction := commutes Unit.unit
   norm_num [outerUnitRead, innerUnitRead] at contradiction
 
-/-- In particular, the concrete shared-codomain readouts above cannot be
-    packaged as an `EquivalentReadback` with the identity state map. -/
+/-- In particular, the concrete shared-codomain readouts above do not satisfy
+    the commuting readback square under the identity state map. -/
 theorem unitReadouts_fail_sameQuantity :
     ¬ ∀ outer,
       innerUnitRead ((Equiv.refl Unit) outer) = outerUnitRead outer := by

@@ -3,15 +3,13 @@
 The machine-checked inventory selects every current claim whose assumptions
 directly contain the golden population/read/clock/count law, the complete M1
 routing interface, the metric-kernel scalar action or the dense independent-
-record experiment. There are eight such claims in the bound claim registry. The receipt
-binds the complete original claim rows.
+record experiment. The receipt binds all five direct consumers in the claim registry.
 Adding or omitting a consumer requires an explicit inventory update, not a
 silently shortened list. The dispositions concern the named results below;
 several registry rows collect much broader mixed-scope conclusions.
 
-The audit also closes the registered dependency graph forward from these
-eight claims: 156 downstream rows, including the eight direct consumers, are
-enumerated in `downstream.json`. The receipt retains each row's exact
+Following these dependencies forward gives the 99 claims enumerated in
+`downstream.json`, including the five direct consumers. The receipt retains each row's exact
 assumptions, original full-row hash and every internal dependency edge with
 its stated role. A missing row or newly reachable claim fails verification.
 Reachability includes contextual and boundary edges; it does not by itself
@@ -37,9 +35,6 @@ claim-by-claim requirements retained in the receipt:
 | `OPH-COSMO-FLRW-RECORD-DENSITY` | A comoving event set/order, positive profile, weights and physical-density dictionary | The finite fourth-power mass identity and its extrema bounds do not use a complete-neighbor menu. The sparse interval limits admit the same bounded continuous weighting. Profile selection, physical redshift, a Friedmann equation and curved spatial sections remain unproved. |
 | `OPH-BH-CROSSING-READ-AREA-LAW` | Complete metric-neighbor pairs for the historical finite count; an isotropic displacement flux and one nat per unordered pair for the leading planar value | S and A change the observable: X_S/X_B tends to zero and A retains sqrt(2) directional bias. The explicit T family restores the original pi*q^4/(4L^2) leading coefficient in every regular planar orientation with the same one-nat rule. A fixed-radius sub-stencil retaining three coordinate-cut leading counts must keep asymptotically almost every original vector. T's larger vanishing radius supplies its constructive escape. |
 | `OPH-GOLDEN-SOURCE-QUADRATURE` | Fibonacci arithmetic and golden assignments for the finite statements; vanishing cells and causal indicator convergence for the limits | Explicit grid cells prove analogous named limits. Golden positions, Fibonacci identities, exact finite quadrature values and their historical receipts remain specific to the original family. |
-| `OPH-SOURCE-FULL-FAMILY-READ-ROUTING` | Every named preceding-layer input, exact protected writer/version values and a supplied native compiler | Not transferred. Removing a one-layer parent changes the finite order and a lossless tuple function. Lower logical degree is not execution of the old full function with fewer reads. |
-| `OPH-SOURCE-ROUTING-STORAGE-AND-RAW-COUNT` | Exact routed operations, auxiliary storage, lifetimes, precision and refinement schedule | Not transferred. The new bounds count logical incidences only. No native event, bit, precision or energy savings follow without a new native compiler and resource audit. |
-| `OPH-FEDERATION-LOG-GLUING-NONIDENTIFICATION` | A specific retained operation log and candidate architecture class | Not transferred. The new graph families do not identify the hidden architecture of an old routing log or defeat that finite nonidentification theorem. |
 | `OPH-RG-INFORMATION-RESOURCE-BOUND` | Lossless decoding of independently intervenable records with fixed caches; separately the exact dense metric-neighbor menu for its q^5 incidence and q^2 incoming-bandwidth bounds | The general injective-transcript capacity bound is retained. Dense menu counts remain about the original regulator; sparse incidence counts do not execute its full tuple function or establish native resource savings. |
 
 ## Material qualifications

@@ -1,0 +1,65 @@
+\section{Conserved completions of a regional modular observable}
+\label{app:native-overlap-stress}
+
+The Einstein implication consumes the regional stress of the same material
+whose records determine the bulk entropy. Conservation of an arbitrarily
+extended modular observable alone does not identify that stress. On a
+faithful reference $X$ the full first-law observable is $K=-\log X$. A collar
+logarithm $\log(X_L\otimes X_R)-\log X$ has the same response on
+marginal-preserving collar variations and a different ordinary response, so
+an ordinary calibration uses the full first-law operator.
+
+\paragraph{A finite waiting average tests a definite completion.}
+Freeze $K$ and choose an exposure interval uniformly from $[0,T]$ before
+reading it. The observable is
+\[
+ A_T=\frac1T\int_0^T e^{itH}K e^{-itH}\,dt,\qquad
+ i[H,A_T]=\frac{e^{iTH}K e^{-iTH}-K}{T}.
+\]
+Thus $\|i[H,A_T]\|\le\operatorname{osc}(K)/T$.
+The bound is independent of spectral degeneracy. The exposure clock is the
+calibration of this instrument; identifying it as proper time is a separate
+physical statement. The finite records retain the randomized wait and every
+outcome.
+
+In a supplied exact spectral basis of $H$, the infinite waiting average
+keeps precisely the matrix entries with equal energies. For every conserved
+observable $C$, the squared Hilbert--Schmidt distances obey
+\[
+ \|K-C\|_F^2=\|K-A_\infty\|_F^2+
+                  \|A_\infty-C\|_F^2.
+\]
+This characterizes a unique least-change conserved completion. The Lean
+module proves conservation, the identity, minimization and uniqueness.
+This criterion selects one completion; it is additional to the generator
+$H$. Spectral pinching of $K$ is distinct from taking minus the
+logarithm of a pinched density, and averaging a reading is distinct from
+taking the entropy of averaged records.
+
+For a finite comparison of an ordinary and a collar intervention with
+entropy derivatives $s_o,s_c$, let $q_o,q_c$ be the two source derivatives
+of $A_T$. A common ordinary gain requires
+\[
+ s_o q_c-s_c q_o=0.
+\]
+\begin{proposition}[A finite necessary test of one ordinary gain]
+\label{prop:native-common-gain-test}
+If $|gq_o-s_o|\le e_o$ and $|gq_c-s_c|\le e_c$, then
+\[
+ |s_o q_c-s_c q_o|\le |q_c|e_o+|q_o|e_c.
+\]
+An interval separated from this error budget excludes every such common
+gain. Satisfaction of the inequality alone does not identify a stress.
+\end{proposition}
+\begin{proof}
+Write the cross expression as
+$q_o(gq_c-s_c)-q_c(gq_o-s_o)$ and apply the triangle inequality.
+\nolinkurl{NativeOverlapStress.common_gain_cross_bound} checks this error
+propagation without dividing by a small source response.
+\end{proof}
+
+A regional charge exchanges flux with its surroundings through the modular
+current $i[H,K]$. An independent translation, locality or action
+principle is needed to identify which extended observable is the stress used
+by the geometry. No proper-frame stress, geodesic regional kernel or
+gravitational coupling is identified by conservation alone.

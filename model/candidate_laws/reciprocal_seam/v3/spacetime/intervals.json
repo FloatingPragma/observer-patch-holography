@@ -1,0 +1,953 @@
+{
+  "release": "20261201-versioned-v3",
+  "event": "One originating preparation or one productive local journal commit",
+  "relation": "Reflexive transitive closure of own previous version and the authenticated previous versions supplying new readings",
+  "selection": "Observer 0 at version zero and versions 4, 8, 16, 32 when productive, on each complete all-owner archive.",
+  "local_chain_control": "For every tested span k, deleting supplier reads gives k+1 events and zero incomparable pairs.",
+  "shortest_interval_control": "Per run, explicit sets of past events and all unordered pairs verified the bitset count at span four.",
+  "runs": [
+    {
+      "level": 1,
+      "owners": 80,
+      "observer_0_productive_depth": 11,
+      "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "checked_remote_tags_in_visited_owner_rows": 3871,
+      "intervals": [
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            4
+          ],
+          "closed_interval_size": 15,
+          "interior_events": 13,
+          "distinct_owners": 7,
+          "events_per_version": [
+            1,
+            4,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 60,
+          "incomparable_pairs": 45,
+          "ordering_fraction": 0.5714285714285714,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            8
+          ],
+          "closed_interval_size": 62,
+          "interior_events": 60,
+          "distinct_owners": 20,
+          "events_per_version": [
+            1,
+            4,
+            6,
+            11,
+            19,
+            11,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 799,
+          "incomparable_pairs": 1092,
+          "ordering_fraction": 0.4225277630883131,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "owners": 320,
+      "observer_0_productive_depth": 24,
+      "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "checked_remote_tags_in_visited_owner_rows": 59408,
+      "intervals": [
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            4
+          ],
+          "closed_interval_size": 16,
+          "interior_events": 14,
+          "distinct_owners": 7,
+          "events_per_version": [
+            1,
+            4,
+            7,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 62,
+          "incomparable_pairs": 58,
+          "ordering_fraction": 0.5166666666666667,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            8
+          ],
+          "closed_interval_size": 60,
+          "interior_events": 58,
+          "distinct_owners": 18,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            11,
+            16,
+            10,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 809,
+          "incomparable_pairs": 961,
+          "ordering_fraction": 0.45706214689265534,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            16
+          ],
+          "closed_interval_size": 318,
+          "interior_events": 316,
+          "distinct_owners": 56,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            11,
+            16,
+            23,
+            32,
+            41,
+            52,
+            40,
+            31,
+            23,
+            16,
+            10,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 19042,
+          "incomparable_pairs": 31361,
+          "ordering_fraction": 0.3777949725214769,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "four_version_example": {
+        "events_owner_version": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            64,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            32,
+            2
+          ],
+          [
+            48,
+            2
+          ],
+          [
+            64,
+            2
+          ],
+          [
+            67,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            64,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "covers_parent_child": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              64,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              64,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              16,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              16,
+              1
+            ],
+            [
+              16,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              16,
+              2
+            ]
+          ],
+          [
+            [
+              16,
+              1
+            ],
+            [
+              32,
+              2
+            ]
+          ],
+          [
+            [
+              64,
+              1
+            ],
+            [
+              48,
+              2
+            ]
+          ],
+          [
+            [
+              64,
+              1
+            ],
+            [
+              64,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              64,
+              2
+            ]
+          ],
+          [
+            [
+              64,
+              1
+            ],
+            [
+              67,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              64,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              16,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              16,
+              3
+            ]
+          ],
+          [
+            [
+              32,
+              2
+            ],
+            [
+              16,
+              3
+            ]
+          ],
+          [
+            [
+              64,
+              2
+            ],
+            [
+              64,
+              3
+            ]
+          ],
+          [
+            [
+              48,
+              2
+            ],
+            [
+              64,
+              3
+            ]
+          ],
+          [
+            [
+              67,
+              2
+            ],
+            [
+              64,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              64,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              16,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "level": 3,
+      "owners": 1280,
+      "observer_0_productive_depth": 48,
+      "archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "checked_remote_tags_in_visited_owner_rows": 1091835,
+      "intervals": [
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            4
+          ],
+          "closed_interval_size": 18,
+          "interior_events": 16,
+          "distinct_owners": 8,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            4,
+            1
+          ],
+          "strict_comparable_pairs": 77,
+          "incomparable_pairs": 76,
+          "ordering_fraction": 0.5032679738562091,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            8
+          ],
+          "closed_interval_size": 57,
+          "interior_events": 55,
+          "distinct_owners": 17,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            10,
+            15,
+            9,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 789,
+          "incomparable_pairs": 807,
+          "ordering_fraction": 0.4943609022556391,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            16
+          ],
+          "closed_interval_size": 343,
+          "interior_events": 341,
+          "distinct_owners": 67,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            11,
+            16,
+            24,
+            35,
+            47,
+            62,
+            45,
+            33,
+            23,
+            15,
+            9,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 19183,
+          "incomparable_pairs": 39470,
+          "ordering_fraction": 0.32705914445978895,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            32
+          ],
+          "closed_interval_size": 2801,
+          "interior_events": 2799,
+          "distinct_owners": 263,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            11,
+            16,
+            24,
+            35,
+            47,
+            63,
+            82,
+            103,
+            124,
+            149,
+            177,
+            205,
+            233,
+            259,
+            232,
+            203,
+            175,
+            147,
+            122,
+            102,
+            82,
+            62,
+            45,
+            33,
+            23,
+            15,
+            9,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 1040399,
+          "incomparable_pairs": 2881001,
+          "ordering_fraction": 0.265313153465599,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "owners": 5120,
+      "observer_0_productive_depth": 95,
+      "archive_sha256": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+      "checked_remote_tags_in_visited_owner_rows": 5112000,
+      "intervals": [
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            4
+          ],
+          "closed_interval_size": 16,
+          "interior_events": 14,
+          "distinct_owners": 7,
+          "events_per_version": [
+            1,
+            4,
+            7,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 62,
+          "incomparable_pairs": 58,
+          "ordering_fraction": 0.5166666666666667,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            8
+          ],
+          "closed_interval_size": 58,
+          "interior_events": 56,
+          "distinct_owners": 16,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            11,
+            14,
+            10,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 797,
+          "incomparable_pairs": 856,
+          "ordering_fraction": 0.4821536600120992,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            16
+          ],
+          "closed_interval_size": 301,
+          "interior_events": 299,
+          "distinct_owners": 57,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            11,
+            14,
+            20,
+            28,
+            39,
+            55,
+            39,
+            28,
+            20,
+            14,
+            10,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 16004,
+          "incomparable_pairs": 29146,
+          "ordering_fraction": 0.35446290143964565,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "lower_owner_version": [
+            0,
+            0
+          ],
+          "upper_owner_version": [
+            0,
+            32
+          ],
+          "closed_interval_size": 2602,
+          "interior_events": 2600,
+          "distinct_owners": 255,
+          "events_per_version": [
+            1,
+            4,
+            8,
+            11,
+            14,
+            20,
+            28,
+            40,
+            57,
+            75,
+            97,
+            116,
+            138,
+            166,
+            194,
+            225,
+            246,
+            213,
+            187,
+            164,
+            138,
+            116,
+            95,
+            73,
+            55,
+            39,
+            28,
+            20,
+            14,
+            10,
+            6,
+            3,
+            1
+          ],
+          "strict_comparable_pairs": 887190,
+          "incomparable_pairs": 2496711,
+          "ordering_fraction": 0.26217965596511245,
+          "incomparable_same_version_witness": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

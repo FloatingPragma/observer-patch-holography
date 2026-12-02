@@ -1,0 +1,221 @@
+{
+  "schema": "reciprocal-seam-v3.same-route-radial-lag.v1",
+  "observer": 1597151118,
+  "source_count": 90,
+  "source_central_versions": [
+    7,
+    10
+  ],
+  "inner_readers_including_home": [
+    1597151118,
+    1597151106,
+    1597151113,
+    1597151119,
+    1597150785,
+    1597150790,
+    1597151107,
+    1597151115,
+    1597151117,
+    1597150787,
+    1597150796,
+    1597151104,
+    1597151105,
+    1597151112,
+    1597151114
+  ],
+  "withheld_readers": [
+    1597150338,
+    1597150784,
+    1597150788,
+    1597150799,
+    1597151161,
+    1597150339,
+    1597150350,
+    1597150791,
+    1597150797,
+    1597150798,
+    1597150832,
+    1597151163,
+    1597151166,
+    1597172096,
+    1597150336,
+    1597150337,
+    1597150345,
+    1597150786,
+    1597150789,
+    1597150793,
+    1597150794,
+    1597150808,
+    1597150835,
+    1597151154,
+    1597151160,
+    1597151162,
+    1597151167,
+    1597172099,
+    1597172480
+  ],
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "array_readings_sha256": "f5c17d0e9f51c1274e7b9c95129e4cc66d4673c0179ffd2c8705ca8497fa0aad",
+  "panels": {
+    "same_central_ingress_and_load": {
+      "source_pairs": 673,
+      "withheld_receipts": 19517,
+      "exact_shift_predictions": 7291
+    },
+    "also_same_shape_at_four_readers": {
+      "source_pairs": 272,
+      "withheld_receipts": 7888,
+      "exact_shift_predictions": 4968
+    },
+    "also_same_shape_at_fifteen_readers": {
+      "source_pairs": 87,
+      "withheld_receipts": 2523,
+      "exact_shift_predictions": 2306
+    },
+    "also_near_on_far_report_central_route": {
+      "source_pairs": 57,
+      "withheld_receipts": 1653,
+      "exact_shift_predictions": 1550
+    }
+  },
+  "within_selected_pairs": {
+    "withheld_arrivals_predicted_by_omitting_lag": 35,
+    "withheld_far_report_paths_via_near_source": 1410,
+    "pairs_with_exact_shift_at_every_held_receiver": 33,
+    "pairs_with_same_normalized_timing_and_ingress_at_every_held_receiver": 31,
+    "held_observed_minus_forecast_versions_and_counts": [
+      [
+        -6,
+        1
+      ],
+      [
+        -4,
+        14
+      ],
+      [
+        -2,
+        88
+      ],
+      [
+        0,
+        1550
+      ]
+    ],
+    "source_pairs_and_outcomes_sha256": "e1a0062ff7e561f28127829957ee5b20c46eda6bc6fb3bfa53451fcb14811212"
+  },
+  "examples": {
+    "held_arrival_differs": {
+      "near_far_offsets": [
+        1597150833,
+        1597150839
+      ],
+      "central_versions": [
+        7,
+        10
+      ],
+      "central_ingress_and_load": [
+        2,
+        1
+      ],
+      "measured_source_to_source_lag_versions": 3,
+      "central_far_report_suppliers_from_home": [
+        1597151118,
+        1597151113,
+        1597151115,
+        1597151112,
+        1597150788,
+        1597150832,
+        1597150835,
+        1597150833,
+        1597150844,
+        1597150838,
+        1597150839
+      ],
+      "held_exact_predictions": 28,
+      "held_receivers": 29,
+      "one_held_receiver": 1597150793,
+      "near_far_receipts_version_ingress_load": [
+        [
+          11,
+          0,
+          1
+        ],
+        [
+          12,
+          1,
+          1
+        ]
+      ],
+      "predicted_far_version": 14,
+      "chosen_far_report_route_at_held_receiver": [
+        1597150793,
+        1597150795,
+        1597150792,
+        1597150840,
+        1597150820,
+        1597150823,
+        1597150821,
+        1597150829,
+        1597150826,
+        1597150827,
+        1597150824,
+        1597150836,
+        1597150839
+      ]
+    },
+    "all_held_arrivals_agree": {
+      "near_far_offsets": [
+        1597150346,
+        1597150398
+      ],
+      "central_versions": [
+        8,
+        10
+      ],
+      "central_ingress_and_load": [
+        0,
+        1
+      ],
+      "measured_source_to_source_lag_versions": 2,
+      "central_far_report_suppliers_from_home": [
+        1597151118,
+        1597151106,
+        1597151107,
+        1597151105,
+        1597150338,
+        1597150350,
+        1597150345,
+        1597150347,
+        1597150346,
+        1597150393,
+        1597150398
+      ],
+      "held_exact_predictions": 29,
+      "held_receivers": 29,
+      "one_held_receiver": 1597150338,
+      "near_far_receipts_version_ingress_load": [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          6,
+          2,
+          1
+        ]
+      ],
+      "predicted_far_version": 6,
+      "chosen_far_report_route_at_held_receiver": [
+        1597150338,
+        1597150350,
+        1597150345,
+        1597150347,
+        1597150346,
+        1597150393,
+        1597150398
+      ]
+    }
+  },
+  "scope": "The predictor adds the far report's first reception version at the nearer source to the nearer report's first version at a held receiver. Calibration uses the central route and the version differences and supplying slots on the inner array. All sources start at journal version zero. Held results count pair\u2013receiver comparisons; observations share reports and are not independent trials. The version lag is measured for sharp reports on enrolled seams. A supplied path is traced from authenticated records. A physical sky direction, radius, worldline, emission-time synchronization and independently sampled field phase are absent from this test. An external analyst joins the named receivers' readings; the central archive stores its own receipts."
+}

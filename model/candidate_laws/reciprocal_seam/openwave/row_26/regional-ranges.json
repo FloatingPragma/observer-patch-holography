@@ -1,0 +1,297 @@
+{
+  "law": "Reciprocal Seam v3",
+  "level": 1,
+  "observer": 13,
+  "archive": "level1-seed2026120113.npz",
+  "sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+  "named_supplier_contacts": 2138,
+  "comparison": "Fresh challenge relayed on certified snapshot reads; each designated station acknowledges on first receipt. Separate central clock hand pulsed per productive version.",
+  "clock": {
+    "preparations_per_axis": 65536,
+    "click_counts_by_version": [
+      [
+        20224,
+        10886
+      ],
+      [
+        18016,
+        17091
+      ],
+      [
+        12328,
+        20123
+      ],
+      [
+        5542,
+        18503
+      ],
+      [
+        1812,
+        13181
+      ],
+      [
+        2522,
+        6549
+      ],
+      [
+        7466,
+        2161
+      ],
+      [
+        14232,
+        2067
+      ],
+      [
+        19343,
+        6551
+      ],
+      [
+        20118,
+        13169
+      ],
+      [
+        16579,
+        18656
+      ],
+      [
+        9821,
+        20371
+      ]
+    ],
+    "nominal_gap_per_native_exposure": 1.381966011250105,
+    "measured_pulse_equivalents": [
+      0.0,
+      0.99462,
+      1.96679,
+      3.02935,
+      4.01129,
+      5.01047,
+      5.99859,
+      7.01215,
+      8.02693,
+      9.01985,
+      9.98682,
+      11.01996
+    ],
+    "maximum_absolute_pulse_error": 0.03321
+  },
+  "range_survey": {
+    "completed_radial_echoes": 32,
+    "two_reflector_routes": {
+      "equal_orders": 208,
+      "censored": 288
+    },
+    "direct_return_pulse_counts": {
+      "2": 3,
+      "4": 5,
+      "6": 7,
+      "8": 9,
+      "10": 8
+    },
+    "three_reflector_routes": {
+      "held_panels_with_a_return": 16,
+      "complete_held_panel": 0,
+      "complete_held_panel_matches": 0,
+      "six_ranges_obtained": 709,
+      "nondegenerate_optical_fit": 22,
+      "held_itineraries_recorded": 36,
+      "held_itineraries_disagree": 0
+    },
+    "first_positive_tetrahedron": {
+      "addresses": [
+        13,
+        4,
+        9,
+        36
+      ],
+      "radii": [
+        4.0,
+        3.0,
+        2.0
+      ],
+      "transverse_ranges_in_pair_order": [
+        3.0,
+        4.0,
+        3.0
+      ],
+      "optical_area": 15.645682381,
+      "optical_volume": 2.8087165911,
+      "held_four_leg_routes": [
+        {
+          "order": [
+            4,
+            9,
+            36
+          ],
+          "predicted_pulses": 12.0,
+          "read_pulses": null
+        },
+        {
+          "order": [
+            4,
+            36,
+            9
+          ],
+          "predicted_pulses": 14.0,
+          "read_pulses": null
+        },
+        {
+          "order": [
+            9,
+            4,
+            36
+          ],
+          "predicted_pulses": 12.0,
+          "read_pulses": null
+        },
+        {
+          "order": [
+            9,
+            36,
+            4
+          ],
+          "predicted_pulses": 14.0,
+          "read_pulses": null
+        },
+        {
+          "order": [
+            36,
+            4,
+            9
+          ],
+          "predicted_pulses": 12.0,
+          "read_pulses": null
+        },
+        {
+          "order": [
+            36,
+            9,
+            4
+          ],
+          "predicted_pulses": 12.0,
+          "read_pulses": null
+        }
+      ]
+    },
+    "tetrahedron_with_most_held_returns": {
+      "addresses": [
+        13,
+        11,
+        39,
+        74
+      ],
+      "radii": [
+        2.0,
+        3.0,
+        2.0
+      ],
+      "transverse_ranges_in_pair_order": [
+        3.0,
+        3.0,
+        2.0
+      ],
+      "optical_area": 9.6254812161,
+      "optical_volume": 0.9965217286,
+      "held_four_leg_routes": [
+        {
+          "order": [
+            11,
+            39,
+            74
+          ],
+          "predicted_pulses": 9.0,
+          "read_pulses": 9
+        },
+        {
+          "order": [
+            11,
+            74,
+            39
+          ],
+          "predicted_pulses": 10.0,
+          "read_pulses": 10
+        },
+        {
+          "order": [
+            39,
+            11,
+            74
+          ],
+          "predicted_pulses": 11.0,
+          "read_pulses": 11
+        },
+        {
+          "order": [
+            39,
+            74,
+            11
+          ],
+          "predicted_pulses": 10.0,
+          "read_pulses": 10
+        },
+        {
+          "order": [
+            74,
+            11,
+            39
+          ],
+          "predicted_pulses": 11.0,
+          "read_pulses": null
+        },
+        {
+          "order": [
+            74,
+            39,
+            11
+          ],
+          "predicted_pulses": 9.0,
+          "read_pulses": 9
+        }
+      ]
+    }
+  },
+  "matched_proper_volume_countermodel": {
+    "volume_mean_h": "0",
+    "volume_ratio_both_word_classes": 1,
+    "vertex_clock_rate_ratio": 1,
+    "null_travel_time_ratio": 1,
+    "fractional_area_derivative_at_zero": "1/6",
+    "amplitudes_for_agree_and_disagree_words": [
+      0.25,
+      -0.25
+    ],
+    "proper_area_over_optical_area": [
+      1.041217379221,
+      0.957855512989
+    ],
+    "fractional_expected_area_slope_per_unit_agreement": 0.083361866232,
+    "face_centroid_clock_rates_relative_to_vertex": [
+      1.027040024625,
+      0.971412780542
+    ]
+  },
+  "round_proper_ball_control": {
+    "common_optical_ball_radius": 3.5,
+    "sampled_optical_radii": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "centering_mean": "196099/514152",
+    "integrated_volume_change_exact": "0",
+    "proper_area_factors_for_agree_and_disagree": [
+      1.041244273188,
+      0.957886790492
+    ],
+    "new_boundary_clock_rates_relative_to_center": [
+      1.020413775479,
+      0.978716910292
+    ]
+  },
+  "entropy_derivatives_at_agreement_one_half_and_three_quarters": [
+    0,
+    -1.0986122886681098
+  ]
+}

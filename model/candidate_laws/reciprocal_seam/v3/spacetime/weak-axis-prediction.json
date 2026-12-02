@@ -1,0 +1,44 @@
+{
+  "source": "Reciprocal Seam v3 Level-202 radius-3000 certified core",
+  "scope": "Native comparison of the internal weak analyzer on matched bookings. Each owner pair contributes one setting per arm. Physical spatial positions and a common proper-clock coordinate are absent from the prediction.",
+  "selection": "Every certified reporting owner with a granted source booking and its original formed partner",
+  "formed_pair_bookings": 164966,
+  "signed_chart": 30,
+  "pulse_settings": 157,
+  "formula": "C_ij is the mean of the active sign times its enrolled partner sign. The specified rotated singlet has C=-R with R proper orthogonal. After measuring the active X and Y rows, predict C_Z=-C_X cross C_Y independently at every pulse setting.",
+  "outward": {
+    "training_pairs": 110315,
+    "held_active_z_pairs": 54651,
+    "comparison_cells": 471,
+    "pairs_per_setting_min_max": [
+      75,
+      165
+    ],
+    "count_weighted_rms_signed_correlation_error": {
+      "negative_cross_product": 0.11270877348740148,
+      "positive_cross_product": 1.1651564695042191,
+      "uncorrelated": 0.5860854834186818,
+      "best_point_in_measured_x_y_plane_using_held_readings": 0.577285464523525
+    }
+  },
+  "chart_corrected": {
+    "training_pairs": 110315,
+    "held_active_z_pairs": 54651,
+    "comparison_cells": 471,
+    "pairs_per_setting_min_max": [
+      75,
+      165
+    ],
+    "count_weighted_rms_signed_correlation_error": {
+      "negative_cross_product": 0.11476412535908465,
+      "positive_cross_product": 1.1692969828225488,
+      "uncorrelated": 0.5848265136249067,
+      "best_point_in_measured_x_y_plane_using_held_readings": 0.5753729029838318
+    }
+  },
+  "input_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "scope": "Fixed native Level 1 sphere, original common random draws and all four supported source inputs. The compared outputs are the receiver's entire 48-byte primary record and its complete origin journal.",
+  "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "source": 5,
+  "near_receiver": 7,
+  "far_receiver": 64,
+  "registered_route_near_to_far": [
+    7,
+    5,
+    2,
+    24,
+    27,
+    25,
+    66,
+    67,
+    64
+  ],
+  "settings": 22608,
+  "nonparked_comparisons": 22464,
+  "load_panels": [
+    {
+      "sharp_preparation": 0,
+      "source_stock_code": 0,
+      "source_terminal_status": 2,
+      "executed_nonparked_preparations": 0,
+      "near_sharp_fact": {
+        "value": 0,
+        "arrival_version": 1,
+        "ingress_slot": 0
+      },
+      "far_sharp_fact": {
+        "value": 0,
+        "arrival_version": 7,
+        "ingress_slot": 1
+      },
+      "receivers_of_source_fact": 80,
+      "journal_sha256": "ce830fbd354494a89bb2aa0eac9c95b2204614053f9503eed8d5fa9fc2e79dec",
+      "productive_journal_updates": 898,
+      "owners_with_material_changes_versus_matched_parked": [],
+      "near_material_changes_versus_matched_parked": 0,
+      "near_corrected_copy_changes_versus_matched_parked": 0,
+      "far_material_changes_versus_matched_parked": 0,
+      "best_far_parked_vs_active_accuracy_equal_priors": null,
+      "first_near_corrected_copy_change": null
+    },
+    {
+      "sharp_preparation": 1,
+      "source_stock_code": 1,
+      "source_terminal_status": 1,
+      "executed_nonparked_preparations": 7488,
+      "near_sharp_fact": {
+        "value": 1,
+        "arrival_version": 1,
+        "ingress_slot": 0
+      },
+      "far_sharp_fact": {
+        "value": 1,
+        "arrival_version": 7,
+        "ingress_slot": 1
+      },
+      "receivers_of_source_fact": 80,
+      "journal_sha256": "ac5f9b3e42a3cc638a52abb08b284c8a2548169104d6293176cbc65d55298eb3",
+      "productive_journal_updates": 898,
+      "owners_with_material_changes_versus_matched_parked": [
+        5
+      ],
+      "near_material_changes_versus_matched_parked": 0,
+      "near_corrected_copy_changes_versus_matched_parked": 0,
+      "far_material_changes_versus_matched_parked": 0,
+      "best_far_parked_vs_active_accuracy_equal_priors": 0.5,
+      "first_near_corrected_copy_change": null
+    },
+    {
+      "sharp_preparation": 2,
+      "source_stock_code": 0,
+      "source_terminal_status": 2,
+      "executed_nonparked_preparations": 0,
+      "near_sharp_fact": {
+        "value": 2,
+        "arrival_version": 1,
+        "ingress_slot": 0
+      },
+      "far_sharp_fact": {
+        "value": 2,
+        "arrival_version": 7,
+        "ingress_slot": 1
+      },
+      "receivers_of_source_fact": 80,
+      "journal_sha256": "fa2e0f0f2992d3e694e07a114602723eb09f2d2e0fdd19c7d63f902536991800",
+      "productive_journal_updates": 898,
+      "owners_with_material_changes_versus_matched_parked": [],
+      "near_material_changes_versus_matched_parked": 0,
+      "near_corrected_copy_changes_versus_matched_parked": 0,
+      "far_material_changes_versus_matched_parked": 0,
+      "best_far_parked_vs_active_accuracy_equal_priors": null,
+      "first_near_corrected_copy_change": null
+    }
+  ],
+  "distinct_complete_far_material_rows": 1,
+  "distinct_complete_far_journals": 3,
+  "distinct_joint_far_readouts": 3,
+  "positive_controls": {
+    "original_source_population": {
+      "source": 5,
+      "near_receiver": 7,
+      "far_receiver": 64,
+      "settings": {
+        "load": 1,
+        "trials": [
+          0,
+          13
+        ],
+        "analyzer": 2,
+        "collar_sign": 0
+      },
+      "archived_corrected_bits": [
+        1,
+        1
+      ],
+      "matched_draws": 65536,
+      "sampling_seed": 2026120217,
+      "parked_active_corrected_counts": [
+        32880,
+        40752
+      ],
+      "paired_contrast": 0.1201171875,
+      "paired_99pct_hoeffding_half_width": 0.006357904807495036,
+      "scope": "Repeated samples of the native corrected booked-copy probability with fresh common detector draws. Their readout changes only the source and its booked receiving slot."
+    },
+    "independent_archived_sensitivity_witness": {
+      "selection": "Held source selected for a changed corrected bit on the original draws. Observer 64 retained as the far control.",
+      "source": 34,
+      "near_receiver": 35,
+      "far_receiver": 64,
+      "settings": {
+        "load": 1,
+        "trials": [
+          0,
+          1
+        ],
+        "analyzer": 3,
+        "collar_sign": 0
+      },
+      "near_parked_active_copy_bytes": [
+        11,
+        10
+      ],
+      "observers_with_changed_primary_rows": [
+        34,
+        35
+      ],
+      "whole_far_primary_row_identical": true,
+      "all_journals_identical": true,
+      "sharp_arrivals_near_far": [
+        {
+          "value": 1,
+          "arrival_version": 1,
+          "ingress_slot": 1
+        },
+        {
+          "value": 1,
+          "arrival_version": 6,
+          "ingress_slot": 0
+        }
+      ]
+    }
+  },
+  "timestamp_fields": {
+    "sharp_fact": "The receiving observer records a first-arrival version and ingress.",
+    "booked_copy": "The receiving peer's booked-copy byte contains the stock class and two detector bits. It has no emission ID or reception clock phase. Source clock exposures refer to its own booked comparison."
+  },
+  "far_terminal_arrival_version": null,
+  "candidate_speed_over_c": null
+}

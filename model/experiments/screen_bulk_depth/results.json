@@ -1,0 +1,173 @@
+{
+  "scope": "One stock on the blank carrier, a fixed held phase reference, and normalized local gateway/interior profiles",
+  "interval_echo_wait": "Registered one-load free generator L/2 + 48 I, including degree correction",
+  "reciprocal_seam_wait": "Continuous sum of established native isolated blank contacts, H = L/2 + 8 diag(degree)",
+  "law_match": "Every compared cross-owner curvature block is identical because the two generators differ only at the interior ports in the diagonal",
+  "levels": [
+    {
+      "level": 0,
+      "native_observers": 20,
+      "directed_gateways_checked": 60,
+      "receiving_interior_neighbour_histogram": {
+        "4": 16,
+        "5": 44
+      },
+      "first_gateway_observer_pair": [
+        0,
+        6
+      ],
+      "signed_curvature_exact_numerator_over_4sqrt27": 4,
+      "signed_curvature": 0.19245008972987526,
+      "separable_product_prediction": 0,
+      "frame_invariance_witness": {
+        "gateway_ports": [
+          1,
+          82
+        ],
+        "interior_neighbour_counts": [
+          5,
+          4
+        ],
+        "scaled_curvature_numerators": [
+          [
+            -15,
+            5
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "reference_independent_singular_value_gap_lower_bound": 0.048112522432468816
+      },
+      "measured_detector_distributions": {
+        "Interval Echo": {
+          "elapsed_clock_units": 0.015625,
+          "plus": 0.24998826977402838,
+          "minus": 0.25001173050184927,
+          "quiet": 0.4999999997241224,
+          "quadratic_coefficient_estimate": 0.19219028230872937,
+          "taylor_error_bound": 0.048848470052083336
+        },
+        "Reciprocal Seam": {
+          "elapsed_clock_units": 0.015625,
+          "plus": 0.24998826308476874,
+          "minus": 0.2500117371907649,
+          "quiet": 0.49999999972446635,
+          "quadratic_coefficient_estimate": 0.19229987632070333,
+          "taylor_error_bound": 0.048848470052083336
+        }
+      }
+    },
+    {
+      "level": 1,
+      "native_observers": 80,
+      "directed_gateways_checked": 240,
+      "receiving_interior_neighbour_histogram": {
+        "5": 192,
+        "4": 48
+      },
+      "first_gateway_observer_pair": [
+        0,
+        3
+      ],
+      "signed_curvature_exact_numerator_over_4sqrt27": 5,
+      "signed_curvature": 0.24056261216234406,
+      "separable_product_prediction": 0,
+      "frame_invariance_witness": {
+        "gateway_ports": [
+          13,
+          302
+        ],
+        "interior_neighbour_counts": [
+          5,
+          4
+        ],
+        "scaled_curvature_numerators": [
+          [
+            -15,
+            5
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "reference_independent_singular_value_gap_lower_bound": 0.048112522432468816
+      },
+      "measured_detector_distributions": {
+        "Interval Echo": {
+          "elapsed_clock_units": 0.015625,
+          "plus": 0.24998533885047197,
+          "minus": 0.25001466158058444,
+          "quiet": 0.49999999956894353,
+          "quadratic_coefficient_estimate": 0.2402118050813442,
+          "taylor_error_bound": 0.048848470052083336
+        },
+        "Reciprocal Seam": {
+          "elapsed_clock_units": 0.015625,
+          "plus": 0.24998532977242294,
+          "minus": 0.250014670658063,
+          "quiet": 0.4999999995695141,
+          "quadratic_coefficient_estimate": 0.24036053516329048,
+          "taylor_error_bound": 0.048848470052083336
+        }
+      }
+    },
+    {
+      "level": 2,
+      "native_observers": 320,
+      "directed_gateways_checked": 960,
+      "receiving_interior_neighbour_histogram": {
+        "5": 752,
+        "4": 208
+      },
+      "first_gateway_observer_pair": [
+        0,
+        3
+      ],
+      "signed_curvature_exact_numerator_over_4sqrt27": 5,
+      "signed_curvature": 0.24056261216234406,
+      "separable_product_prediction": 0,
+      "frame_invariance_witness": {
+        "gateway_ports": [
+          49,
+          1202
+        ],
+        "interior_neighbour_counts": [
+          5,
+          4
+        ],
+        "scaled_curvature_numerators": [
+          [
+            -15,
+            5
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "reference_independent_singular_value_gap_lower_bound": 0.048112522432468816
+      },
+      "measured_detector_distributions": {
+        "Interval Echo": {
+          "elapsed_clock_units": 0.015625,
+          "plus": 0.24998533885047197,
+          "minus": 0.25001466158058444,
+          "quiet": 0.49999999956894353,
+          "quadratic_coefficient_estimate": 0.2402118050813442,
+          "taylor_error_bound": 0.048848470052083336
+        },
+        "Reciprocal Seam": {
+          "elapsed_clock_units": 0.015625,
+          "plus": 0.24998532977242294,
+          "minus": 0.250014670658063,
+          "quiet": 0.4999999995695141,
+          "quadratic_coefficient_estimate": 0.24036053516329048,
+          "taylor_error_bound": 0.048848470052083336
+        }
+      }
+    }
+  ]
+}

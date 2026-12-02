@@ -1,0 +1,391 @@
+{
+  "release": "20261201-versioned-v3",
+  "material_base": "20261201-coupled-v2",
+  "sphere_owners": 320,
+  "named_source": 17,
+  "actual_held_partner": 28,
+  "booked_receiver": 19,
+  "signed_chart": 112,
+  "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+  "material_kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "tables_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "seeded_preparations": 65536,
+  "first_seed": 20261202000000,
+  "eligible_preparations_per_arm": 14962,
+  "rejected_by_stock_and_status": {
+    "0,2": 7869,
+    "2,4": 6826,
+    "2,7": 35879
+  },
+  "verified_original_partner_and_receiver_copies": 59848,
+  "journal_control": {
+    "seed": 20261202000000,
+    "station": 17,
+    "productive_commits": 22,
+    "seal_version": 23,
+    "exact_journal_inputs_identical_in_all_four_arms": true
+  },
+  "panels": {
+    "idle calibration": {
+      "trial": 0,
+      "port_word": [],
+      "exposure_pi_over_six": [
+        96,
+        180
+      ],
+      "counts": [
+        [
+          1670,
+          1593,
+          1634
+        ],
+        [
+          1765,
+          1718,
+          1668
+        ],
+        [
+          1630,
+          1652,
+          1632
+        ]
+      ],
+      "equal_sign_counts": [
+        [
+          0,
+          794,
+          856
+        ],
+        [
+          880,
+          0,
+          864
+        ],
+        [
+          814,
+          823,
+          0
+        ]
+      ],
+      "observed": [
+        [
+          -1.0,
+          -0.003138731952291307,
+          0.047735618115055
+        ],
+        [
+          -0.0028328611898017497,
+          -1.0,
+          0.03597122302158273
+        ],
+        [
+          -0.0012269938650306678,
+          -0.003631961259079941,
+          -1.0
+        ]
+      ],
+      "predicted": [
+        [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -1.0
+        ]
+      ],
+      "all_nine_in_simultaneous_95_bounds": true,
+      "invariant_singlet_return": 1.0,
+      "singlet_return_halfwidth": 0.04093263324208555,
+      "predicted_singlet_return": 1.0,
+      "invariant_pair_strength": 0.9999935105633462,
+      "pair_strength_halfwidth": 0.1897159579966225,
+      "predicted_pair_strength": 1.0
+    },
+    "opposite-axis calibration": {
+      "trial": 27,
+      "port_word": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "exposure_pi_over_six": [
+        98,
+        182
+      ],
+      "counts": [
+        [
+          1670,
+          1593,
+          1634
+        ],
+        [
+          1765,
+          1718,
+          1668
+        ],
+        [
+          1630,
+          1652,
+          1632
+        ]
+      ],
+      "equal_sign_counts": [
+        [
+          0,
+          794,
+          856
+        ],
+        [
+          880,
+          0,
+          864
+        ],
+        [
+          814,
+          823,
+          0
+        ]
+      ],
+      "observed": [
+        [
+          -1.0,
+          -0.003138731952291307,
+          0.047735618115055
+        ],
+        [
+          -0.0028328611898017497,
+          -1.0,
+          0.03597122302158273
+        ],
+        [
+          -0.0012269938650306678,
+          -0.003631961259079941,
+          -1.0
+        ]
+      ],
+      "predicted": [
+        [
+          -1.0,
+          1.1476564783388348e-17,
+          -8.945683070283508e-18
+        ],
+        [
+          1.1476564783388348e-17,
+          -1.0,
+          2.4279386760202252e-17
+        ],
+        [
+          -0.0,
+          2.0816681711721685e-17,
+          -0.9999999999999999
+        ]
+      ],
+      "all_nine_in_simultaneous_95_bounds": true,
+      "invariant_singlet_return": 1.0,
+      "singlet_return_halfwidth": 0.04093263324208555,
+      "predicted_singlet_return": 1.0,
+      "invariant_pair_strength": 0.9999935105633462,
+      "pair_strength_halfwidth": 0.1897159579966225,
+      "predicted_pair_strength": 1.0
+    },
+    "held-out obtuse angle": {
+      "trial": 25,
+      "port_word": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "exposure_pi_over_six": [
+        98,
+        182
+      ],
+      "counts": [
+        [
+          1670,
+          1593,
+          1634
+        ],
+        [
+          1765,
+          1718,
+          1668
+        ],
+        [
+          1630,
+          1652,
+          1632
+        ]
+      ],
+      "equal_sign_counts": [
+        [
+          25,
+          617,
+          993
+        ],
+        [
+          962,
+          121,
+          472
+        ],
+        [
+          582,
+          1179,
+          117
+        ]
+      ],
+      "observed": [
+        [
+          -0.9700598802395209,
+          -0.22536095417451352,
+          0.21542227662178703
+        ],
+        [
+          0.09008498583569402,
+          -0.8591385331781141,
+          -0.43405275779376495
+        ],
+        [
+          -0.28588957055214725,
+          0.42736077481840185,
+          -0.8566176470588236
+        ]
+      ],
+      "predicted": [
+        [
+          -0.9615098281325647,
+          -0.21118477156413382,
+          0.1757835107849728
+        ],
+        [
+          0.10836851206808096,
+          -0.8793490664529584,
+          -0.46368252600293314
+        ],
+        [
+          -0.25249775443879935,
+          0.42678590837528274,
+          -0.8683885492195579
+        ]
+      ],
+      "all_nine_in_simultaneous_95_bounds": true,
+      "invariant_singlet_return": 0.9214540151191146,
+      "singlet_return_halfwidth": 0.04093263324208555,
+      "predicted_singlet_return": 0.9273118609512703,
+      "invariant_pair_strength": 0.9891237613389859,
+      "pair_strength_halfwidth": 0.1897159579966225,
+      "predicted_pair_strength": 1.0
+    },
+    "held-out acute angle": {
+      "trial": 26,
+      "port_word": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "exposure_pi_over_six": [
+        98,
+        182
+      ],
+      "counts": [
+        [
+          1670,
+          1593,
+          1634
+        ],
+        [
+          1765,
+          1718,
+          1668
+        ],
+        [
+          1630,
+          1652,
+          1632
+        ]
+      ],
+      "equal_sign_counts": [
+        [
+          216,
+          650,
+          1355
+        ],
+        [
+          1296,
+          176,
+          1116
+        ],
+        [
+          418,
+          374,
+          274
+        ]
+      ],
+      "observed": [
+        [
+          -0.7413173652694611,
+          -0.1839296924042687,
+          0.6585067319461444
+        ],
+        [
+          0.4685552407932012,
+          -0.7951105937136205,
+          0.3381294964028776
+        ],
+        [
+          -0.4871165644171779,
+          -0.5472154963680387,
+          -0.6642156862745099
+        ]
+      ],
+      "predicted": [
+        [
+          -0.7379030303825858,
+          -0.17968545482919548,
+          0.6505476578045777
+        ],
+        [
+          0.4701719109430703,
+          -0.8283821013534298,
+          0.3045020005146396
+        ],
+        [
+          -0.484187455343835,
+          -0.5305621843668291,
+          -0.6957487165691076
+        ]
+      ],
+      "all_nine_in_simultaneous_95_bounds": true,
+      "invariant_singlet_return": 0.8001609113143979,
+      "singlet_return_halfwidth": 0.04093263324208555,
+      "predicted_singlet_return": 0.8155084620762808,
+      "invariant_pair_strength": 0.9857840762153368,
+      "pair_strength_halfwidth": 0.1897159579966225,
+      "predicted_pair_strength": 0.9999999999999999
+    }
+  },
+  "estimates": "All outcomes are measured at address 17 on separately prepared native spheres. Seed, stock, partner, route, chart, axes and random draws match across each word contrast. Bounds condition on independently sampled native seed streams and axis/admission counts. Bonferroni over 44 correlations and invariant estimates.",
+  "scope": "Hardware readback of a booked weak-pair instrument. The two held-out words are selected from geometry before acquiring records. No post-release field oscillation, radial amplitude drive or gauge-boson mass readout is implemented by these settings."
+}
