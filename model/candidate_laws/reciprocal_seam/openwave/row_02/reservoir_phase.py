@@ -229,4 +229,3 @@ if __name__ == "__main__":
         print("Verified all dual-port readouts and the complete signed count record.")
     else:
         print(material, end="")
-
