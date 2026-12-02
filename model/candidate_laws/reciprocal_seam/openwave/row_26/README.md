@@ -95,8 +95,9 @@ order. A free-fall acceleration needs an independently timed displacement.
 [Native preparations and both-arm readouts](free_probe/README.md)
 
 The original single retains an arbitrary internal state through the native
-quiet services. With a supplied singlet reference, six pairs of
-preparations suffice to test whether a stationary weak unitary at any
-gateway depends on the incident peer load. A comparison that adds
+quiet services. Suppose every site uses the same weak unitary for a given
+local port number and incident peer load. With a supplied singlet reference,
+six pairs of preparations suffice to detect load dependence in any of
+the three port channels from their exact joint probabilities. A comparison that adds
 load-dependent quarter turns changes the joint sign readings in 268 of
 6,320 placements. [Probe and reference tomography](free_probe/phase_probe.md)

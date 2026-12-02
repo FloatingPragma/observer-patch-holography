@@ -25,9 +25,10 @@ separately for even and odd source addresses on the released enumeration.
 This split checks coverage within one sphere. It supplies no independent
 physical volume or clock.
 
-For any comparison with a fixed weak unitary per gateway and peer load,
-a single substitution puts the two gates between identical earlier and
-later unitaries. Full two-site tomography on the supplied singlet
+Suppose all body sites and both source arms use the same weak unitary
+for a given local port number and incoming peer load. This gives nine
+gates across the sphere. A single substitution puts the two gates
+between identical earlier and later unitaries. Full two-site tomography on the supplied singlet
 therefore distinguishes the gates precisely when their channels differ.
 If the witness graph is connected for every gateway, equal tomography
 on all source arms requires independence from the peer load at each
@@ -42,8 +43,15 @@ each gateway from the receipt, then run all nine joint settings on each arm.
 The identifiability statement allows noncommuting gates. It assumes
 stationary local unitaries, a shared analyzer frame and the supplied
 isolated reference. It concerns exact outcome probabilities and unitary
-channels up to global phase. Gates with memory, leakage or dependence on a wider
-environment require different controls.
+channels up to global phase.
+
+Individual physical gateways can have incomplete coverage. At body 0,
+port 1 faces home 3. Across the 79 source placements its two arms see
+incoming loads (0, 0) in 78 cases and (0, 2) once. A gate that turns
+the weak stock only at that port on load one gives the native joint
+probabilities throughout this survey. Testing such a site-specific gate
+requires a preparation that presents load one there. Gates with memory
+or leakage also require different controls.
 
 In the native law, every original single has a quiet service whenever
 enrolled. The verified 49-column write obeys $W^\dagger W=I$, including

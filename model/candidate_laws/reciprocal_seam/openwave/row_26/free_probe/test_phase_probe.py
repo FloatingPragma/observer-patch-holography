@@ -43,23 +43,28 @@ class WeakProbeTests(unittest.TestCase):
                     direct = np.einsum("i,...ij,j->...", state.conj(), joint, state)
                     np.testing.assert_allclose(4 * direct, joint_quarters(rotation(word)), atol=1e-13)
 
-    def test_every_local_gate_comparison_has_a_single_substitution_in_each_half(self):
+    def test_shared_port_coverage_and_unobserved_site_specific_gate(self):
         base = references()
         with np.load(PANELS, allow_pickle=False) as archive:
             rows = archive["rows"]
         expected = set(product(range(3), ((0, 1), (0, 2), (1, 2))))
         seen = [set(), set()]
+        site_loads = []
         for s in range(len(rows)):
             for p in range(len(rows)):
                 if s == p:
                     continue
                 words = [service_word(body_panel(rows, s, p, a, 1), base["reverse"][p],
                                       base["primary_rows"][p]) for a in (0, 2)]
+                if p == 0:
+                    site_loads.append(tuple(dict(word)[1] for word in words))
                 substitution = single_change(*words)
                 if substitution:
                     k, a, b = substitution
                     seen[s % 2].add((k, (a, b)))
         self.assertEqual(seen, [expected, expected])
+        self.assertEqual(base["neighbors"][0, 1], 3)
+        self.assertCountEqual(site_loads, [(0, 0)] * 78 + [(0, 2)])
 
     def test_resists_missing_service_and_transposed_readout(self):
         base = references()

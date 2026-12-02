@@ -10,6 +10,7 @@ from unittest.mock import patch
 
 import numpy as np
 
+from model.candidate_laws.reciprocal_seam.openwave.row_02 import herald
 from model.candidate_laws.reciprocal_seam.openwave.row_02.finite_work_reference import measure as m
 from model.experiments.joined_seam.current_epoch import oriented_cell_frames
 
@@ -37,10 +38,29 @@ class FiniteWorkReference(unittest.TestCase):
                         m.main()
 
     def test_nonintegral_gap_is_decided_before_rung_arithmetic(self):
+        for gap in (1.0, Fraction(2)):
+            np.testing.assert_array_equal(m.sine_weight(gap), m.sine_weight(int(gap)))
         for gap in (Fraction("1e-400"), Fraction("1.000000000000000000001"), 1e-20, -1e-20):
+            np.testing.assert_array_equal(m.sine_weight(gap), np.eye(m.LEVELS)[m.INITIAL_WEIGHT])
             np.testing.assert_array_equal(m.resonant_gate(gap), np.eye(2 * m.LEVELS))
             self.assertEqual(m.ceiling(gap), 0)
             self.assertAlmostEqual(m.panel(gap)["coherent"][1], 0)
+
+    def test_upstream_herald_rejects_ambiguous_receipts(self):
+        expected = herald.run()
+        original = json.dumps(expected)
+        changed = json.loads(original)
+        changed["arms"]["formed"]["outside_in_any_record"] = False
+        variants = [(json.dumps(changed), "Herald receipt differs"),
+                    ('{"law":"other",' + original[1:], "duplicate JSON key")]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            for contents, error in variants:
+                (path / "herald.json").write_text(contents, encoding="utf-8")
+                with patch.object(herald, "HERE", path), patch.object(herald, "run", return_value=expected), \
+                        patch.object(sys, "argv", ["herald", "--verify"]):
+                    with self.assertRaisesRegex(ValueError, error):
+                        herald.main()
 
     def test_all_resonant_sectors_and_spectral_bound(self):
         n = m.LEVELS

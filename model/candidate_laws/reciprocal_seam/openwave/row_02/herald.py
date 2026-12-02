@@ -14,6 +14,8 @@ import numpy as np
 import sympy as sp
 
 from model.experiments.joined_seam.replay import DOUBLE, LOADS, VACANT, charged_write
+from tools.strict_json import load
+from ..receipts import matches
 from .common_port import strict_components
 
 
@@ -129,7 +131,7 @@ def probabilities_and_draws(first, second, arm):
 def run():
     quiet_columns = quiet_return()
     core_path = HERE / "core-bookings.json"
-    core = json.loads(core_path.read_text())
+    core = load(core_path)
     require((core["level"], core["source_radius_all_gateways"], core["four_quiet_contact_formations"])
             == (202, 64, 21), "Unexpected source population")
     pairs = core["selected_pairs"]
@@ -164,13 +166,17 @@ def run():
     }
 
 
-if __name__ == "__main__":
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     result = run()
     if args.verify:
-        require(result == json.loads((HERE / "herald.json").read_text()), "Herald receipt differs")
+        require(matches(HERE / "herald.json", result), "Herald receipt differs")
         print("Herald receipt verified")
     else:
         print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

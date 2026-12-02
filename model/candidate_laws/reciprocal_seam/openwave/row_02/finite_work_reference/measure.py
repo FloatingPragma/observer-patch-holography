@@ -12,6 +12,7 @@ import numpy as np
 import sympy as sp
 
 from model.experiments.joined_seam.replay import DOUBLE, VACANT, WEAK_DOWN, WEAK_UP
+from tools.strict_json import load
 from ....v3.thermal_probes.work.work_probe import INITIAL_WEIGHT, MAX_WEIGHT
 from ...receipts import matches
 from ...row_01.regional_moments import PAULI, calibrated_turns
@@ -31,9 +32,9 @@ SEED = 202612020206
 def release():
     """Reconstruct both native strict columns and their post-formation services."""
     core_path = HERE.parent / "core-bookings.json"
-    core = json.loads(core_path.read_text())
+    core = load(core_path)
     digest = hashlib.sha256(core_path.read_bytes()).hexdigest()
-    require(digest == json.loads((HERE.parent / "herald.json").read_text())["input_receipt_sha256"],
+    require(digest == load(HERE.parent / "herald.json")["input_receipt_sha256"],
             "Source booking receipt differs")
     require(core["level"] == 202 and core["four_quiet_contact_formations"] == 21,
             "Unexpected native preparation")
@@ -85,7 +86,10 @@ def ceiling(gap):
 
 
 def sine_weight(gap):
-    chain = np.arange(0, LEVELS, min(abs(gap), LEVELS)) if gap else np.array([INITIAL_WEIGHT])
+    """Prepare an attaining weight. Use the registered sharp rung when no shift is needed or available."""
+    if gap == 0 or abs(gap) > MAX_WEIGHT or gap != int(gap):
+        return np.eye(LEVELS)[INITIAL_WEIGHT]
+    chain = np.arange(0, LEVELS, abs(int(gap)))
     state = np.zeros(LEVELS)
     state[chain] = np.sin(np.arange(1, len(chain) + 1) * pi / (len(chain) + 1))
     return state / np.linalg.norm(state)
@@ -135,10 +139,7 @@ def rounded(value):
 def panel(gap):
     """Emit every X/Y/Z pair, both three-outcome signs and the measured final rung."""
     gate = resonant_gate(gap)
-    if abs(gap) <= MAX_WEIGHT and gap == int(gap):
-        weight = sine_weight(int(gap))
-    else:
-        weight = np.eye(LEVELS)[INITIAL_WEIGHT]
+    weight = sine_weight(gap)
     arms = {"coherent": np.outer(weight, weight), "dephased": np.diag(weight**2)}
     for rung in range(LEVELS):
         ket = np.eye(LEVELS)[rung]
