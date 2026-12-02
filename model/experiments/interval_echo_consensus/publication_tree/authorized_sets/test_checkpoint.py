@@ -7,18 +7,18 @@ from .measure import (
     HELD,
     HERE,
     IDENTITY,
-    PACKET,
     SLOTS,
     access,
     bits,
     bits_word,
     certify,
+    read_reference,
 )
 
 
 def test_complete_deposited_tables_and_erasure_codes():
     archive = json.loads((HERE / "records.json").read_text())
-    packet = json.loads(PACKET.read_text())
+    packet = read_reference()
     assert archive["authorized_sets"] == packet["publicness_policy"]
     for bank in archive["boards"]:
         assert len(set(bank["owners"])) == 12
