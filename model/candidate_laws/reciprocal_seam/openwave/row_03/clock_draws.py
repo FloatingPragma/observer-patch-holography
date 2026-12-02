@@ -85,6 +85,18 @@ def multinomial(rng, shots, probabilities):
             or not np.array_equal(8 * probabilities, np.floor(8 * probabilities))
             or probabilities.sum() != 1):
         raise ValueError("Expected nine normalized clock probabilities in eighths")
+    return ordered_counts(rng, shots, probabilities)
+
+
+def ordered_counts(rng, shots, probabilities):
+    """Successive binary64 conditional binomials for a finite pointer panel."""
+    shots = index(shots)
+    probabilities = np.asarray(probabilities, dtype=float)
+    if (not 0 <= shots <= 4096 or probabilities.shape not in ((4,), (9,))
+            or not np.isfinite(probabilities).all() or np.any(probabilities < 0)
+            or np.any(probabilities > 1)
+            or abs(sum(map(float, probabilities)) - 1) > 8*np.finfo(float).eps):
+        raise ValueError("Invalid pointer count or incomplete probability vector")
     counts = np.zeros(len(probabilities), dtype=np.int64)
     remaining = 1.0
     for j, probability in enumerate(probabilities[:-1]):
