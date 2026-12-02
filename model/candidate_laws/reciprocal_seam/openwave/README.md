@@ -18,7 +18,9 @@ For a field reconstruction, specify what the detector would record if the propos
 
 [Row 1, charge quantization](row_01/README.md), compares code charges with directly enclosing contours on the same transfers and states the hypotheses for extending integer charge to an independently separated excitation.
 
-[Row 2, electron rest energy](row_02/README.md), uses one partner's reading to select a localized charged component and tests which probes can distinguish it. A four-preparation work comparison specifies how one rest-energy calibration could predict the energy of two separated copies.
+[Row 2, electron rest energy](row_02/README.md), uses a partner's reading to select a charged component. Swapping the two forming stocks against local reservoirs distinguishes one-site from shared-bond work. Recombining a quiet contact measures the relative phase of two site operations. Both measurements leave a common energy reference undetermined.
+
+On the same primary law a single extra load changes exactly one final stock. [Row 26](row_26/README.md#can-outside-observers-locate-an-unannounced-material-source) measures how often exterior observers can locate that change with its announcement withheld. [Row 30](row_30/README.md#can-an-ordinary-primary-repair-carry-a-released-stock) distinguishes the restoration of an isolated charged stock from a coherent hop driven through its signed seam memory.
 
 The [complete two-stock balance](row_02/README.md#which-energies-can-balance-a-complete-primary-repair) predicts eight written-seam costs from two independently metered costs. A common energy per unit of load cancels from closed work comparisons. Two separated pairs also admit a [release-phase test](row_02/README.md#testing-both-sources-with-one-phase-comparison) for a joint interaction. The [closed boundary survey](row_26/EXTERIOR_SOURCE.md) asks whether independent exterior readings could weigh an enclosed excess of two load units. Its fixed-total switches use the Level 1 sphere; the two-pair phase calculation uses Level 202 formations with their own recorded contacts.
 

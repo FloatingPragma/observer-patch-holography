@@ -1,0 +1,213 @@
+{
+  "seven_stock_columns": {
+    "strict": 2,
+    "equal": 27,
+    "unit_contrast": 20
+  },
+  "stage_sha256": "5af5bdddec69a775663aff3e461263326f771ec0392ecb940d13fa6989dc4fbb",
+  "level1_source_sha256": "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d",
+  "level1_enrolled_cycle": [
+    1,
+    18,
+    28,
+    31,
+    30,
+    69,
+    49,
+    46,
+    64,
+    67,
+    66,
+    25
+  ],
+  "staged_contact": {
+    "start_home_and_peer": [
+      1597149965,
+      1597149962
+    ],
+    "ordinary_blank_home_peer": [
+      "1",
+      "0"
+    ],
+    "one_drive_blank_home_peer": [
+      "3/4",
+      "1/4"
+    ],
+    "two_drives_blank_home_peer": [
+      "1/4",
+      "3/4"
+    ],
+    "undo_blank_home_peer": [
+      "1",
+      "0"
+    ],
+    "copy_sign_then_undo_home_peer": [
+      "5/8",
+      "3/8"
+    ],
+    "copy_sign_then_repeat_home_peer": [
+      "5/8",
+      "3/8"
+    ],
+    "opposite_coin_blank_home_peer": [
+      "3/4",
+      "0"
+    ],
+    "opposite_coin_dark_home_peer": [
+      "0",
+      "1/4"
+    ]
+  },
+  "rings": {
+    "ordinary": {
+      "every_detector_q36_u64le_sha256": "d9765d3b0579c9ebb7b6d9074e8c948daaf09963c29bb9ce414d06214936aae4",
+      "eigenphases_per_period": [
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0
+        ]
+      ],
+      "alternating_preparation_odd_probability": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_localized_total_variation_after_copy": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_copied_reverse_return": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "uniform_drive": {
+      "every_detector_q36_u64le_sha256": "19ec0b60a2d2def033df777b5477038c96915ce63f4391633fded6a53c7c3ebc",
+      "eigenphases_per_period": [
+        [
+          -1.0471975512,
+          1.0471975512
+        ],
+        [
+          -0.8956647939,
+          0.8956647939
+        ],
+        [
+          -0.5053605103,
+          0.5053605103
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          -0.5053605103,
+          0.5053605103
+        ],
+        [
+          -0.8956647939,
+          0.8956647939
+        ]
+      ],
+      "alternating_preparation_odd_probability": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_localized_total_variation_after_copy": [
+        0.0,
+        0.0,
+        0.3515625,
+        0.5141601563,
+        0.523223877
+      ],
+      "min_copied_reverse_return": [
+        1.0,
+        0.390625,
+        0.2613525391,
+        0.2091174126,
+        0.1791905034
+      ]
+    },
+    "dimerized_drive": {
+      "every_detector_q36_u64le_sha256": "31c7854bdb7cca0ae9522b627b53cf10f547160b40279653da6476796c33e9bb",
+      "eigenphases_per_period": [
+        [
+          -1.5707963268,
+          1.5707963268
+        ],
+        [
+          -1.3525618124,
+          1.3525618124
+        ],
+        [
+          -0.8638445989,
+          0.8638445989
+        ],
+        [
+          -0.5235987756,
+          0.5235987756
+        ],
+        [
+          -0.8638445989,
+          0.8638445989
+        ],
+        [
+          -1.3525618124,
+          1.3525618124
+        ]
+      ],
+      "alternating_preparation_odd_probability": [
+        0.0,
+        0.25,
+        0.75,
+        1.0,
+        0.75
+      ],
+      "max_localized_total_variation_after_copy": [
+        0.0,
+        0.0,
+        0.28125,
+        0.521484375,
+        0.549407959
+      ],
+      "min_copied_reverse_return": [
+        1.0,
+        0.390625,
+        0.2174072266,
+        0.1670260429,
+        0.1384806056
+      ]
+    }
+  }
+}
