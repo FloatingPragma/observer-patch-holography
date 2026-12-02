@@ -1,0 +1,1007 @@
+{
+  "level": 1,
+  "source": 25,
+  "destination": 27,
+  "neutral_then_charged_copied_words": [
+    17,
+    18
+  ],
+  "owners": 80,
+  "source_to_recipient_hops": [
+    0,
+    11
+  ],
+  "semantic_taps_including_version_zero_and_seal": 1058,
+  "shots_per_axis_per_arm_per_tap": 131072,
+  "shot_seed": 2026120217,
+  "source_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+  "switched_inputs_array_sha256": {
+    "neutral": "25a59347791c92a2b0c7a1f988f5aa249b7901e925b059a2a07741225bf1db0a",
+    "charged": "020816368bbd7aa22780aace62c2c825650524ec6a1287b010493120435baac5",
+    "sharp_swap_receipts": "42a9ba6f45a79bcb7c916bc69fc3823af1abad990a9bb3fa9646a7704e33c16a",
+    "sharp_swap_rows": "31deaa7516ebce0e7feb9457217a7fe189780b3b788d7e2d85086389f1088d5e"
+  },
+  "simultaneous_99_readout_halfwidth": 0.007603,
+  "maximum_observed_probability_error": 0.004694,
+  "maximum_preshift_two_arm_difference": 0.005997,
+  "maximum_error_in_inferred_elapsed_clock_pulses_at_tag": 0.033845,
+  "gap_per_programmed_pulse_radians": 0.723595711,
+  "resolved_first_response_counts": {
+    "direct_charge_once": 1,
+    "direct_charge_retained": 1,
+    "sharp_mark_once": 80,
+    "sharp_mark_retained": 80
+  },
+  "smallest_resolved_first_response_quadrature_contrast": {
+    "direct_charge_once": 0.093452,
+    "direct_charge_retained": 0.096535,
+    "sharp_mark_once": 0.073608,
+    "sharp_mark_retained": 0.074936
+  },
+  "shells": {
+    "0": {
+      "receivers": 1,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 1
+    },
+    "1": {
+      "receivers": 3,
+      "seen_direct_weak_facts": 1,
+      "positive_clocked_direct_read": 1,
+      "positive_clocked_sharp_read": 3
+    },
+    "2": {
+      "receivers": 5,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 5
+    },
+    "3": {
+      "receivers": 6,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 6
+    },
+    "4": {
+      "receivers": 9,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 9
+    },
+    "5": {
+      "receivers": 10,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 10
+    },
+    "6": {
+      "receivers": 11,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 11
+    },
+    "7": {
+      "receivers": 11,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 11
+    },
+    "8": {
+      "receivers": 11,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 11
+    },
+    "9": {
+      "receivers": 7,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 7
+    },
+    "10": {
+      "receivers": 5,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 5
+    },
+    "11": {
+      "receivers": 1,
+      "seen_direct_weak_facts": 0,
+      "positive_clocked_direct_read": 0,
+      "positive_clocked_sharp_read": 1
+    }
+  },
+  "named_receivers": {
+    "27": {
+      "origin_tag_distance": 1,
+      "seal": 12,
+      "elapsed_reference_pulses_inferred_at_tag": 1.017984,
+      "protocols": {
+        "direct_charge_once": {
+          "first_resolved_local_tap": 0,
+          "records": [
+            {
+              "tap": 0,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                40475,
+                21785
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                40842,
+                21966
+              ],
+              "charged_or_marked_sensor_clicks": [
+                36025,
+                34215
+              ]
+            },
+            {
+              "tap": 1,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                35927,
+                34533
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                36238,
+                34265
+              ],
+              "charged_or_marked_sensor_clicks": [
+                24039,
+                40487
+              ]
+            },
+            {
+              "tap": 2,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                24401,
+                40762
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                24208,
+                40654
+              ],
+              "charged_or_marked_sensor_clicks": [
+                11321,
+                37477
+              ]
+            },
+            {
+              "tap": 12,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                7989,
+                34752
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                7741,
+                34551
+              ],
+              "charged_or_marked_sensor_clicks": [
+                2975,
+                22050
+              ]
+            }
+          ]
+        },
+        "direct_charge_retained": {
+          "first_resolved_local_tap": 0,
+          "records": [
+            {
+              "tap": 0,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                40475,
+                21785
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                40630,
+                21920
+              ],
+              "charged_or_marked_sensor_clicks": [
+                35706,
+                34573
+              ]
+            },
+            {
+              "tap": 1,
+              "conditional_sensor_pulses": 2,
+              "reference_hand_clicks": [
+                35927,
+                34533
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                36230,
+                34231
+              ],
+              "charged_or_marked_sensor_clicks": [
+                11254,
+                37350
+              ]
+            },
+            {
+              "tap": 2,
+              "conditional_sensor_pulses": 3,
+              "reference_hand_clicks": [
+                24401,
+                40762
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                24388,
+                40431
+              ],
+              "charged_or_marked_sensor_clicks": [
+                5043,
+                13204
+              ]
+            },
+            {
+              "tap": 12,
+              "conditional_sensor_pulses": 13,
+              "reference_hand_clicks": [
+                7989,
+                34752
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                7892,
+                34561
+              ],
+              "charged_or_marked_sensor_clicks": [
+                35342,
+                8615
+              ]
+            }
+          ]
+        },
+        "sharp_mark_once": {
+          "first_resolved_local_tap": 1,
+          "records": [
+            {
+              "tap": 0,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                40475,
+                21785
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                40667,
+                21757
+              ],
+              "charged_or_marked_sensor_clicks": [
+                40836,
+                21823
+              ]
+            },
+            {
+              "tap": 1,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                35927,
+                34533
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                35898,
+                34438
+              ],
+              "charged_or_marked_sensor_clicks": [
+                24358,
+                40421
+              ]
+            },
+            {
+              "tap": 2,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                24401,
+                40762
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                24121,
+                40796
+              ],
+              "charged_or_marked_sensor_clicks": [
+                11234,
+                37186
+              ]
+            },
+            {
+              "tap": 12,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                7989,
+                34752
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                8058,
+                34611
+              ],
+              "charged_or_marked_sensor_clicks": [
+                2836,
+                22214
+              ]
+            }
+          ]
+        },
+        "sharp_mark_retained": {
+          "first_resolved_local_tap": 1,
+          "records": [
+            {
+              "tap": 0,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                40475,
+                21785
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                40436,
+                21768
+              ],
+              "charged_or_marked_sensor_clicks": [
+                40537,
+                21990
+              ]
+            },
+            {
+              "tap": 1,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                35927,
+                34533
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                36218,
+                34122
+              ],
+              "charged_or_marked_sensor_clicks": [
+                24059,
+                40665
+              ]
+            },
+            {
+              "tap": 2,
+              "conditional_sensor_pulses": 2,
+              "reference_hand_clicks": [
+                24401,
+                40762
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                24056,
+                40991
+              ],
+              "charged_or_marked_sensor_clicks": [
+                3531,
+                26298
+              ]
+            },
+            {
+              "tap": 12,
+              "conditional_sensor_pulses": 12,
+              "reference_hand_clicks": [
+                7989,
+                34752
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                7911,
+                34602
+              ],
+              "charged_or_marked_sensor_clicks": [
+                23563,
+                2953
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "72": {
+      "origin_tag_distance": 11,
+      "seal": 12,
+      "elapsed_reference_pulses_inferred_at_tag": 10.966488,
+      "protocols": {
+        "direct_charge_once": {
+          "first_resolved_local_tap": null,
+          "records": [
+            {
+              "tap": 0,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                40890,
+                22169
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                40940,
+                21841
+              ],
+              "charged_or_marked_sensor_clicks": [
+                40723,
+                21840
+              ]
+            },
+            {
+              "tap": 1,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                35879,
+                34495
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                36068,
+                34318
+              ],
+              "charged_or_marked_sensor_clicks": [
+                36123,
+                34472
+              ]
+            },
+            {
+              "tap": 2,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                24530,
+                40667
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                24212,
+                40809
+              ],
+              "charged_or_marked_sensor_clicks": [
+                24044,
+                40525
+              ]
+            },
+            {
+              "tap": 10,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                32826,
+                37331
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                32897,
+                37482
+              ],
+              "charged_or_marked_sensor_clicks": [
+                32851,
+                37341
+              ]
+            },
+            {
+              "tap": 11,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                19988,
+                40676
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                19578,
+                40582
+              ],
+              "charged_or_marked_sensor_clicks": [
+                19812,
+                40955
+              ]
+            },
+            {
+              "tap": 12,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                7870,
+                35012
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                7934,
+                34743
+              ],
+              "charged_or_marked_sensor_clicks": [
+                7962,
+                34760
+              ]
+            }
+          ]
+        },
+        "direct_charge_retained": {
+          "first_resolved_local_tap": null,
+          "records": [
+            {
+              "tap": 0,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                40890,
+                22169
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                40456,
+                21882
+              ],
+              "charged_or_marked_sensor_clicks": [
+                40901,
+                21889
+              ]
+            },
+            {
+              "tap": 1,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                35879,
+                34495
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                35813,
+                34250
+              ],
+              "charged_or_marked_sensor_clicks": [
+                36019,
+                34210
+              ]
+            },
+            {
+              "tap": 2,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                24530,
+                40667
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                24324,
+                40420
+              ],
+              "charged_or_marked_sensor_clicks": [
+                24184,
+                40402
+              ]
+            },
+            {
+              "tap": 10,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                32826,
+                37331
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                32815,
+                37209
+              ],
+              "charged_or_marked_sensor_clicks": [
+                32710,
+                37196
+              ]
+            },
+            {
+              "tap": 11,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                19988,
+                40676
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                20005,
+                40722
+              ],
+              "charged_or_marked_sensor_clicks": [
+                20247,
+                40337
+              ]
+            },
+            {
+              "tap": 12,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                7870,
+                35012
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                7941,
+                34459
+              ],
+              "charged_or_marked_sensor_clicks": [
+                7904,
+                34269
+              ]
+            }
+          ]
+        },
+        "sharp_mark_once": {
+          "first_resolved_local_tap": 11,
+          "records": [
+            {
+              "tap": 0,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                40890,
+                22169
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                40780,
+                21718
+              ],
+              "charged_or_marked_sensor_clicks": [
+                40685,
+                21730
+              ]
+            },
+            {
+              "tap": 1,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                35879,
+                34495
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                36268,
+                34345
+              ],
+              "charged_or_marked_sensor_clicks": [
+                36081,
+                34364
+              ]
+            },
+            {
+              "tap": 2,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                24530,
+                40667
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                24405,
+                40910
+              ],
+              "charged_or_marked_sensor_clicks": [
+                24167,
+                40451
+              ]
+            },
+            {
+              "tap": 10,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                32826,
+                37331
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                32746,
+                37023
+              ],
+              "charged_or_marked_sensor_clicks": [
+                32839,
+                37474
+              ]
+            },
+            {
+              "tap": 11,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                19988,
+                40676
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                19735,
+                40696
+              ],
+              "charged_or_marked_sensor_clicks": [
+                7905,
+                34701
+              ]
+            },
+            {
+              "tap": 12,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                7870,
+                35012
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                7916,
+                34380
+              ],
+              "charged_or_marked_sensor_clicks": [
+                2887,
+                22038
+              ]
+            }
+          ]
+        },
+        "sharp_mark_retained": {
+          "first_resolved_local_tap": 11,
+          "records": [
+            {
+              "tap": 0,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                40890,
+                22169
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                40609,
+                21768
+              ],
+              "charged_or_marked_sensor_clicks": [
+                40859,
+                21853
+              ]
+            },
+            {
+              "tap": 1,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                35879,
+                34495
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                36173,
+                34406
+              ],
+              "charged_or_marked_sensor_clicks": [
+                36181,
+                34465
+              ]
+            },
+            {
+              "tap": 2,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                24530,
+                40667
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                24049,
+                40368
+              ],
+              "charged_or_marked_sensor_clicks": [
+                24220,
+                40802
+              ]
+            },
+            {
+              "tap": 10,
+              "conditional_sensor_pulses": 0,
+              "reference_hand_clicks": [
+                32826,
+                37331
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                32741,
+                37251
+              ],
+              "charged_or_marked_sensor_clicks": [
+                32868,
+                37448
+              ]
+            },
+            {
+              "tap": 11,
+              "conditional_sensor_pulses": 1,
+              "reference_hand_clicks": [
+                19988,
+                40676
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                20013,
+                40770
+              ],
+              "charged_or_marked_sensor_clicks": [
+                7927,
+                34520
+              ]
+            },
+            {
+              "tap": 12,
+              "conditional_sensor_pulses": 2,
+              "reference_hand_clicks": [
+                7870,
+                35012
+              ],
+              "neutral_or_unmarked_sensor_clicks": [
+                7953,
+                34256
+              ],
+              "charged_or_marked_sensor_clicks": [
+                7379,
+                9650
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "source_blind_comparisons": {
+    "excluded_origins_or_contact_endpoints": [
+      25,
+      66
+    ],
+    "fresh_mutual_contact_perspectives": 200,
+    "changed_contacts_in_charge_switch": 0,
+    "changed_contacts_in_sharp_swap": 8,
+    "changed_sharp_swap_witnesses": [
+      {
+        "observer": 1,
+        "peer": 18,
+        "accepted_local_contact": 2,
+        "enrolled_hops_to_nearest_seed": 1,
+        "original_home_peer_decision": [
+          2,
+          1,
+          0
+        ],
+        "sharp_swap_home_peer_decision": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "observer": 1,
+        "peer": 3,
+        "accepted_local_contact": 3,
+        "enrolled_hops_to_nearest_seed": 1,
+        "original_home_peer_decision": [
+          2,
+          0,
+          1
+        ],
+        "sharp_swap_home_peer_decision": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "observer": 3,
+        "peer": 1,
+        "accepted_local_contact": 2,
+        "enrolled_hops_to_nearest_seed": 2,
+        "original_home_peer_decision": [
+          0,
+          2,
+          1
+        ],
+        "sharp_swap_home_peer_decision": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "observer": 18,
+        "peer": 28,
+        "accepted_local_contact": 1,
+        "enrolled_hops_to_nearest_seed": 2,
+        "original_home_peer_decision": [
+          1,
+          0,
+          0
+        ],
+        "sharp_swap_home_peer_decision": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "observer": 18,
+        "peer": 1,
+        "accepted_local_contact": 2,
+        "enrolled_hops_to_nearest_seed": 2,
+        "original_home_peer_decision": [
+          1,
+          2,
+          0
+        ],
+        "sharp_swap_home_peer_decision": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "observer": 28,
+        "peer": 18,
+        "accepted_local_contact": 2,
+        "enrolled_hops_to_nearest_seed": 1,
+        "original_home_peer_decision": [
+          0,
+          1,
+          0
+        ],
+        "sharp_swap_home_peer_decision": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "observer": 28,
+        "peer": 31,
+        "accepted_local_contact": 3,
+        "enrolled_hops_to_nearest_seed": 1,
+        "original_home_peer_decision": [
+          0,
+          1,
+          0
+        ],
+        "sharp_swap_home_peer_decision": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "observer": 31,
+        "peer": 28,
+        "accepted_local_contact": 1,
+        "enrolled_hops_to_nearest_seed": 2,
+        "original_home_peer_decision": [
+          1,
+          0,
+          0
+        ],
+        "sharp_swap_home_peer_decision": [
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "by_enrolled_hops_to_nearest_seed": {
+      "3": {
+        "mutual_contacts": 18,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 0
+      },
+      "1": {
+        "mutual_contacts": 7,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 4
+      },
+      "2": {
+        "mutual_contacts": 15,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 4
+      },
+      "4": {
+        "mutual_contacts": 27,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 0
+      },
+      "6": {
+        "mutual_contacts": 30,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 0
+      },
+      "5": {
+        "mutual_contacts": 27,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 0
+      },
+      "7": {
+        "mutual_contacts": 31,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 0
+      },
+      "8": {
+        "mutual_contacts": 24,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 0
+      },
+      "10": {
+        "mutual_contacts": 7,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 0
+      },
+      "9": {
+        "mutual_contacts": 14,
+        "charge_arm_changes": 0,
+        "sharp_arm_changes": 0
+      }
+    },
+    "late_journal": {
+      "nonseed_origin_receipts": 6240,
+      "receiver_versions_with_new_nonseed_origins": 975,
+      "changed_nonseed_origin_receipts_in_sharp_swap": 0
+    }
+  }
+}

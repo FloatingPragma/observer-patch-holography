@@ -1,0 +1,235 @@
+{
+  "readout": "A pooling of chart-corrected active weak-Z outcomes on distinct original bookings, indexed by the receiving station.",
+  "shuffles_per_scale": 999,
+  "familywise_5_percent_Bonferroni_threshold": 0.00625,
+  "level202_certified_core": {
+    "level": 202,
+    "reporting_sites_in_this_test": 13504501,
+    "eligible_receivers": 24723,
+    "negative_code_charge": 12322,
+    "neutral_code_charge": 12401,
+    "local_detector_draw_mismatches": {
+      "raw": 0,
+      "chart_corrected": 0
+    },
+    "idle_ZZ_paired_opposite": 53,
+    "idle_ZZ_paired_count": 53,
+    "patch_comparisons": [
+      {
+        "native_observers_per_patch": 64,
+        "complete_patches": 209814,
+        "occupied_patches": 23264,
+        "compared_bookings": 24587,
+        "structural_fluctuation_ratio": 1.000171,
+        "null_95_percent_interval": [
+          0.994484,
+          1.005519
+        ],
+        "two_sided_randomization_p": 0.946,
+        "balanced_sign_control_ratio": 0.89635,
+        "balanced_control_below_every_shuffle": true
+      },
+      {
+        "native_observers_per_patch": 256,
+        "complete_patches": 51894,
+        "occupied_patches": 19499,
+        "compared_bookings": 24331,
+        "structural_fluctuation_ratio": 0.999901,
+        "null_95_percent_interval": [
+          0.988288,
+          1.011977
+        ],
+        "two_sided_randomization_p": 0.994,
+        "balanced_sign_control_ratio": 0.652295,
+        "balanced_control_below_every_shuffle": true
+      },
+      {
+        "native_observers_per_patch": 1024,
+        "complete_patches": 12880,
+        "occupied_patches": 10955,
+        "compared_bookings": 24136,
+        "structural_fluctuation_ratio": 0.962329,
+        "null_95_percent_interval": [
+          0.976834,
+          1.023638
+        ],
+        "two_sided_randomization_p": 0.004,
+        "balanced_sign_control_ratio": 0.257488,
+        "balanced_control_below_every_shuffle": true
+      },
+      {
+        "native_observers_per_patch": 4096,
+        "complete_patches": 3174,
+        "occupied_patches": 3173,
+        "compared_bookings": 23813,
+        "structural_fluctuation_ratio": 0.941805,
+        "null_95_percent_interval": [
+          0.951226,
+          1.048334
+        ],
+        "two_sided_randomization_p": 0.02,
+        "balanced_sign_control_ratio": 0.066479,
+        "balanced_control_below_every_shuffle": true
+      }
+    ],
+    "post_hoc_1024_patch_diagnostics": {
+      "lower_addresses": {
+        "native_observers_per_patch": 1024,
+        "complete_patches": 6431,
+        "occupied_patches": 5471,
+        "compared_bookings": 12092,
+        "structural_fluctuation_ratio": 0.941824,
+        "null_95_percent_interval": [
+          0.965816,
+          1.033376
+        ],
+        "two_sided_randomization_p": 0.001,
+        "balanced_sign_control_ratio": 0.249755,
+        "balanced_control_below_every_shuffle": true
+      },
+      "upper_addresses": {
+        "native_observers_per_patch": 1024,
+        "complete_patches": 6449,
+        "occupied_patches": 5484,
+        "compared_bookings": 12044,
+        "structural_fluctuation_ratio": 0.98257,
+        "null_95_percent_interval": [
+          0.966096,
+          1.034688
+        ],
+        "two_sided_randomization_p": 0.3186,
+        "balanced_sign_control_ratio": 0.260624,
+        "balanced_control_below_every_shuffle": true
+      },
+      "raw_comparator_same_bookings": {
+        "native_observers_per_patch": 1024,
+        "complete_patches": 12880,
+        "occupied_patches": 10955,
+        "compared_bookings": 24136,
+        "structural_fluctuation_ratio": 0.99422,
+        "null_95_percent_interval": [
+          0.976531,
+          1.024429
+        ],
+        "two_sided_randomization_p": 0.6236,
+        "balanced_sign_control_ratio": 0.258573,
+        "balanced_control_below_every_shuffle": true
+      },
+      "full_corrected_9999_shuffles": {
+        "native_observers_per_patch": 1024,
+        "complete_patches": 12880,
+        "occupied_patches": 10955,
+        "compared_bookings": 24136,
+        "structural_fluctuation_ratio": 0.962329,
+        "null_95_percent_interval": [
+          0.976192,
+          1.024661
+        ],
+        "two_sided_randomization_p": 0.002,
+        "balanced_sign_control_ratio": 0.257488,
+        "balanced_control_below_every_shuffle": true
+      }
+    },
+    "native_input_sha256": {
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+    },
+    "individual_central_observer": {
+      "native_key_offset": 1597151118,
+      "material_row_index": 11084127,
+      "material_payload_byte_2": 0,
+      "terminal_status_byte_22": 2,
+      "pair_axes_raw_and_corrected_bytes_34_36": [
+        255,
+        255,
+        255
+      ],
+      "three_incoming_terminal_copies_bytes_37_39": [
+        255,
+        255,
+        255
+      ],
+      "passive_partner_axis_and_outcomes_bytes_45_46": [
+        255,
+        255
+      ],
+      "acquired_sharp_origins_through_version_3000": 13113716
+    }
+  },
+  "level13_shard_zero": {
+    "level": 13,
+    "reporting_sites_in_this_test": 1048576,
+    "eligible_receivers": 1929,
+    "negative_code_charge": 919,
+    "neutral_code_charge": 1010,
+    "local_detector_draw_mismatches": {
+      "raw": 0,
+      "chart_corrected": 0
+    },
+    "idle_ZZ_paired_opposite": 5,
+    "idle_ZZ_paired_count": 5,
+    "patch_comparisons": [
+      {
+        "native_observers_per_patch": 64,
+        "complete_patches": 16384,
+        "occupied_patches": 1828,
+        "compared_bookings": 1929,
+        "structural_fluctuation_ratio": 1.008506,
+        "null_95_percent_interval": [
+          0.979193,
+          1.020986
+        ],
+        "two_sided_randomization_p": 0.432,
+        "balanced_sign_control_ratio": 0.896275,
+        "balanced_control_below_every_shuffle": true
+      },
+      {
+        "native_observers_per_patch": 256,
+        "complete_patches": 4096,
+        "occupied_patches": 1559,
+        "compared_bookings": 1929,
+        "structural_fluctuation_ratio": 1.015081,
+        "null_95_percent_interval": [
+          0.956092,
+          1.042968
+        ],
+        "two_sided_randomization_p": 0.568,
+        "balanced_sign_control_ratio": 0.656563,
+        "balanced_control_below_every_shuffle": true
+      },
+      {
+        "native_observers_per_patch": 1024,
+        "complete_patches": 1024,
+        "occupied_patches": 861,
+        "compared_bookings": 1929,
+        "structural_fluctuation_ratio": 1.02142,
+        "null_95_percent_interval": [
+          0.915,
+          1.088186
+        ],
+        "two_sided_randomization_p": 0.636,
+        "balanced_sign_control_ratio": 0.223925,
+        "balanced_control_below_every_shuffle": true
+      },
+      {
+        "native_observers_per_patch": 4096,
+        "complete_patches": 256,
+        "occupied_patches": 256,
+        "compared_bookings": 1929,
+        "structural_fluctuation_ratio": 0.867895,
+        "null_95_percent_interval": [
+          0.826138,
+          1.183245
+        ],
+        "two_sided_randomization_p": 0.138,
+        "balanced_sign_control_ratio": 0.047258,
+        "balanced_control_below_every_shuffle": true
+      }
+    ],
+    "post_hoc_1024_patch_diagnostics": {},
+    "material_first_shard_sha256": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d"
+  }
+}

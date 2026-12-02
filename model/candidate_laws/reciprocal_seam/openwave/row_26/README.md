@@ -1,0 +1,36 @@
+# Fixed-volume gravity test at observer 13
+
+On the complete 80-observer v3 sphere, observer 13's clocked agreements support **22 nondegenerate optical tetrahedra**. Their six fitted ranges predicted every four-leg itinerary that returned, **36 out of 36**. A fixed-proper-volume counterexample below shows that these timings leave the proper boundary-area response undetermined. This tests the regional ruler needed for Einstein premises G1 and G4. [Range and clock receipt](regional-ranges.json) · [G1–G6 and the finite gravity implication](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
+
+## What the observer measured
+
+Observer 13 is the receiver in the two-seam entropy experiment. In each of four native preparations it decoded both sharp seam orientations. A portfolio with fair independent orientations yielded joint counts 4, 4, 4, 4. A portfolio with three-quarters agreement yielded 6, 2, 2, 6 at identical single-seam frequencies. The joint entropy fell by 0.130812 nats. All 6,400 receiver–origin arrival versions and ingress slots on the small sphere were identical across preparations. The preparation frequencies were controlled. [Four native source replays and word counts](https://floatingpragma.ai/experiments/data/rs3-fixed-route-entropy.json)
+
+We added a fresh tag to the registered snapshot reads. A named reflector acknowledged at its first reception. A read could forward the tag only when the supplier's preceding version certified the delivered origin and value. A separate two-quadrature hand at 13 received one exposure pulse per productive commit. Across 65,536 preparations per quadrature it resolved all twelve taps from launch through version 11, with maximum error 0.03321 pulse units. This pulse setting belongs to the added instrument. Because its tag and reference hand read only the verified snapshot dependencies and local versions, its itinerary timings are identical in all four entropy preparations. [Executable and instrument](regional_ranging.py)
+
+Of 32 responding reflectors, 208 pairs returned both orderings with equal durations and 288 pairs had censored orders. The static optical fit assigns half the central echo duration to each radial range and subtracts the two radial legs from each reciprocal transverse tour. Of 709 four-station sets with six ranges, 22 gave positive three-dimensional Gram matrices. Sixteen sets returned at least one held-out tour. None returned all six orderings by the last productive update. On stations 13, 11, 39 and 74, the fitted radial ranges were 2, 3, 2 and the transverse ranges 3, 3, 2. Five tours came back at their predicted 9–11 pulses. The sixth was censored. The fitted boundary area and volume on that tetrahedron are 9.62548 squared and 0.99652 cubed optical range units. [Held itineraries and input digest](regional-ranges.json)
+
+## Two proper-area assignments for the same readings
+
+Grant the most favorable interpretation of a positive fit. The four stations are at rest in a Euclidean tetrahedron and their optical ranges are exact light travels with unit causal speed. In spacetime set \(g_\epsilon=\Omega^2(-dt^2+d\mathbf{x}^2)\). In barycentric coordinates \(b_0,\ldots,b_3\) of that tetrahedron choose
+
+\[
+\Omega^3=1+\epsilon h,\qquad
+h=\sum_{i<j}b_i b_j-252 b_0 b_1 b_2 b_3 .
+\]
+
+The positive conformal rescaling preserves every optical path and coordinate light-travel time. At each vertex \(h=0\), so the four station clocks and their frequency ratios also agree exactly. The polynomial can be extended smoothly into a collar and cut off outside it while keeping the metric positive. The tetrahedron is anchored in the common optical coordinates. The sum of the six pair products averages to \(3/10\) in its interior and the fourfold product averages to \(1/840\). Hence the integral of \(h\) vanishes. The proper volume, obtained by integrating \(\Omega^3\), is exactly the same for every tested \(\epsilon\). Proper surface area integrates \(\Omega^2\). Its fractional derivative at zero is \(1/6\).
+
+One assignment uses the flat geometry for every word. A second fixed assignment uses \(\epsilon=+1/4\) for the two agreement words and \(-1/4\) for the two disagreement words. Both give the same vertex readings and the same proper volume on every word. The second gives proper areas **1.041217** and **0.957856** times the fitted optical area. At fair agreement the measured entropy derivative is zero in both assignments. The expected proper-area derivative per unit agreement is zero in the first and **0.083362** times the optical area in the second. Thus a positive ordinary area calibration gives different stationarity verdicts from identical data on this register. The measured reference probabilities were supplied by the preparer. [Exact volume moments and integrated areas](regional-ranges.json)
+
+The ambiguity also holds for a **round proper ball**. The 32 radial echoes sample optical radii 1, 2, 3, 4 and 5. Grant all those ranges and all the stationary reflector clocks. Select the ball with optical boundary at \(r=7/2\). In \(3<r<4\), set \(y=r-3\) and use \(h=C y^4(1-y)^4(y-m)\), zero elsewhere. With \(m=196099/514152\), rational integration gives \(\int_0^{7/2}r^2 h(r)\,dr=0\). Choose \(C\) so \(h(7/2)=1\). All sampled clocks keep their rates, and all light paths retain their times. Spherical symmetry makes this centered region a round geodesic ball on the static slice. Its proper volume remains exactly matched. Its proper boundary area changes by the factors **1.041244** and **0.957887** for \(\epsilon=\pm1/16\). This extends the identification test to round geometry; the experiment grants the common optical fit within the selected region. It makes no global embedding claim for the full set of timed routes. [Round-ball integral and boundary clock prediction](regional-ranges.json)
+
+## The smallest distinguishing readout
+
+A calibrated stationary clock at the centroid of one face compared by frequency transfer to a vertex would distinguish the tetrahedral alternatives. They predict local proper-time rate ratios **1.027040** and **0.971413** in the two word classes, whereas the flat assignment predicts one. For the round-ball alternatives the boundary-to-center clock ratios are **1.020414** and **0.978717**. The same hand requires independent calibration on each preparation. A calibrated material-area measurement on the boundary can also distinguish them. To apply G4 on a physical ball, survey its proper boundary and match its proper volume on the repair-selected regional reference. On the finite word route, the observed equilibrium weights must agree with the exterior completion counts and those counts must satisfy the paper's independently calibrated area–volume identity. Identifying a Newtonian source also needs the independently measured stress and its ordinary coupling. [Stationarity theorem and regional identification](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
+
+Run from the RER root with Python, NumPy and SciPy.
+
+```sh
+PYTHONPATH=. python3 -B model/candidate_laws/reciprocal_seam/openwave/row_26/regional_ranging.py
+```

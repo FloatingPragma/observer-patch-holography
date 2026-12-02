@@ -1,0 +1,81 @@
+{
+  "measurements": [
+    {
+      "level": 10,
+      "release": "20261201-versioned-v3",
+      "seed": 2026120113,
+      "population": 20971520,
+      "inputs_sha256": {
+        "rows.u8": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+        "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+        "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466"
+      },
+      "formed_pairs": 75088,
+      "quiet_initial_units": 936269,
+      "distinct_formed_patterns": 70624,
+      "distinct_quiet_patterns": 723202,
+      "patterns_recorded_on_both_launches": 20206,
+      "formed_pairs_matching_a_quiet_pattern": 24321,
+      "quiet_pairs_matching_a_formed_pattern": 90215,
+      "disjoint_one_to_one_matches": 23988,
+      "example": {
+        "launch_depth": 1,
+        "later_codes": [
+          127,
+          142,
+          67,
+          103
+        ],
+        "formed_pair_row_indices": [
+          2678249,
+          2678251
+        ],
+        "quiet_pair_row_indices": [
+          73109,
+          73111
+        ],
+        "formed_count": 22,
+        "quiet_count": 181
+      }
+    },
+    {
+      "level": 202,
+      "release": "20261201-versioned-v3",
+      "seed": 2026120202,
+      "population": 13504501,
+      "inputs_sha256": {
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+      },
+      "formed_pairs": 48222,
+      "quiet_initial_units": 602119,
+      "distinct_formed_patterns": 46247,
+      "distinct_quiet_patterns": 488870,
+      "patterns_recorded_on_both_launches": 11328,
+      "formed_pairs_matching_a_quiet_pattern": 13104,
+      "quiet_pairs_matching_a_formed_pattern": 44338,
+      "disjoint_one_to_one_matches": 12947,
+      "example": {
+        "launch_depth": 1,
+        "later_codes": [
+          115,
+          154,
+          76,
+          85
+        ],
+        "formed_pair_row_indices": [
+          3280280,
+          3280281
+        ],
+        "quiet_pair_row_indices": [
+          17702,
+          17703
+        ],
+        "formed_count": 13,
+        "quiet_count": 104
+      }
+    }
+  ]
+}

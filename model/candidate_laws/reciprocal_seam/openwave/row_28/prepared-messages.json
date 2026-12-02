@@ -1,0 +1,109 @@
+{
+  "full_spheres": [
+    {
+      "level": 1,
+      "receiver": 13,
+      "owners": 80,
+      "reach_at_seal": 80,
+      "baseline_journal_sha256": "ac5f9b3e42a3cc638a52abb08b284c8a2548169104d6293176cbc65d55298eb3",
+      "five_test_seams": [
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "distinct_messages_decoded": 243,
+      "whole_sphere_total_initial_load_across_the_five_pair_test": 79,
+      "reader_using_only_the_five_pair_sums_distinct_outputs": 1,
+      "disjoint_accessible_preparation_seams": 36,
+      "full_length_patterns_checked": 3,
+      "guaranteed_fixed_load_alphabet_nats": 39.550042,
+      "whole_screen_quarter_area_if_calibration_imposed_nats": 32.619365
+    },
+    {
+      "level": 2,
+      "receiver": 13,
+      "owners": 320,
+      "reach_at_seal": 317,
+      "baseline_journal_sha256": "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b",
+      "five_test_seams": [
+        [
+          0,
+          64
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          4,
+          100
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "distinct_messages_decoded": 243,
+      "whole_sphere_total_initial_load_across_the_five_pair_test": 316,
+      "reader_using_only_the_five_pair_sums_distinct_outputs": 1,
+      "disjoint_accessible_preparation_seams": 142,
+      "full_length_patterns_checked": 3,
+      "guaranteed_fixed_load_alphabet_nats": 156.002945,
+      "whole_screen_quarter_area_if_calibration_imposed_nats": 130.477459
+    }
+  ],
+  "certified_slice": {
+    "level": 202,
+    "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "version_cutoff": 8,
+    "archived_origins_at_cutoff": 86,
+    "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "five_test_seams_native_offsets": [
+      [
+        1597150336,
+        1597171776
+      ],
+      [
+        1597150337,
+        1597150348
+      ],
+      [
+        1597150338,
+        1597151105
+      ],
+      [
+        1597150344,
+        1597150347
+      ],
+      [
+        1597150345,
+        1597150350
+      ]
+    ],
+    "distinct_projected_messages_decoded": 243,
+    "total_encoded_load": 10,
+    "distinct_pair_sum_only_readouts": 1,
+    "acquisition": "Counterfactual sharp-tag relay on authenticated safe-core links through version 8."
+  }
+}

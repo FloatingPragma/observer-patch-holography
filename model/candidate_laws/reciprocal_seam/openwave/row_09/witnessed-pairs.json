@@ -1,0 +1,248 @@
+[
+  {
+    "level": 10,
+    "seed": 2026120113,
+    "hashes": {
+      "rows.u8": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+      "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+      "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466"
+    },
+    "excluded": {
+      "receiver_was_original_partner": 913
+    },
+    "cohorts": {
+      "third_receiver": {
+        "same_axes": {
+          "X": {
+            "opposite": 95,
+            "equal": 0
+          },
+          "Y": {
+            "opposite": 88,
+            "equal": 0
+          },
+          "Z": {
+            "opposite": 89,
+            "equal": 0
+          }
+        },
+        "different_axes": {
+          "equal": 212,
+          "opposite": 233
+        },
+        "sum_of_negative_same_axis_correlations": 3.0,
+        "simultaneous_99_percent_lower_bound": 2.548205,
+        "all_opposite_uniform_axis_separable_probability_bound": 1.2681701799080808e-48,
+        "separable_weak_qubit_upper_bound": 1,
+        "bookings": 717,
+        "zz_receiver_partner_code_charges": {
+          "-1,0": 43,
+          "0,-1": 46
+        }
+      },
+      "both_inputs_witnessed_before_contact": {
+        "same_axes": {
+          "X": {
+            "opposite": 7,
+            "equal": 0
+          },
+          "Y": {
+            "opposite": 14,
+            "equal": 0
+          },
+          "Z": {
+            "opposite": 6,
+            "equal": 0
+          }
+        },
+        "different_axes": {
+          "equal": 26,
+          "opposite": 36
+        },
+        "sum_of_negative_same_axis_correlations": 3.0,
+        "simultaneous_99_percent_lower_bound": -0.454841,
+        "all_opposite_uniform_axis_separable_probability_bound": 1.760094579660715e-05,
+        "separable_weak_qubit_upper_bound": 1,
+        "bookings": 89,
+        "zz_receiver_partner_code_charges": {
+          "-1,0": 2,
+          "0,-1": 4
+        }
+      }
+    },
+    "witnesses": {
+      "0": {
+        "source_partner_receiver": [
+          "407730",
+          "407742",
+          "407731"
+        ],
+        "earlier_witnesses": [
+          "407685",
+          "407743"
+        ],
+        "earlier_contact_orders": [
+          7,
+          3
+        ],
+        "formation_contact_order": 8,
+        "witnessed_incoming_loads": [
+          2,
+          0
+        ],
+        "receiver_partner_code_charges": [
+          0,
+          -1
+        ]
+      },
+      "-1": {
+        "source_partner_receiver": [
+          "1826133",
+          "1826166",
+          "1826135"
+        ],
+        "earlier_witnesses": [
+          "1826141",
+          "1826167"
+        ],
+        "earlier_contact_orders": [
+          14,
+          4
+        ],
+        "formation_contact_order": 16,
+        "witnessed_incoming_loads": [
+          0,
+          2
+        ],
+        "receiver_partner_code_charges": [
+          -1,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "level": 202,
+    "seed": 2026120202,
+    "hashes": {
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+    },
+    "excluded": {
+      "receiver_was_original_partner": 540
+    },
+    "cohorts": {
+      "third_receiver": {
+        "same_axes": {
+          "X": {
+            "opposite": 45,
+            "equal": 0
+          },
+          "Y": {
+            "opposite": 52,
+            "equal": 0
+          },
+          "Z": {
+            "opposite": 53,
+            "equal": 0
+          }
+        },
+        "different_axes": {
+          "equal": 155,
+          "opposite": 144
+        },
+        "sum_of_negative_same_axis_correlations": 3.0,
+        "simultaneous_99_percent_lower_bound": 2.203108,
+        "all_opposite_uniform_axis_separable_probability_bound": 3.857546249231124e-27,
+        "separable_weak_qubit_upper_bound": 1,
+        "bookings": 449,
+        "zz_receiver_partner_code_charges": {
+          "-1,0": 24,
+          "0,-1": 29
+        }
+      },
+      "both_inputs_witnessed_before_contact": {
+        "same_axes": {
+          "X": {
+            "opposite": 4,
+            "equal": 0
+          },
+          "Y": {
+            "opposite": 4,
+            "equal": 0
+          },
+          "Z": {
+            "opposite": 9,
+            "equal": 0
+          }
+        },
+        "different_axes": {
+          "equal": 24,
+          "opposite": 18
+        },
+        "sum_of_negative_same_axis_correlations": 3.0,
+        "simultaneous_99_percent_lower_bound": -1.410681,
+        "all_opposite_uniform_axis_separable_probability_bound": 0.0010149592268982965,
+        "separable_weak_qubit_upper_bound": 1,
+        "bookings": 59,
+        "zz_receiver_partner_code_charges": {
+          "-1,0": 6,
+          "0,-1": 3
+        }
+      }
+    },
+    "witnesses": {
+      "-1": {
+        "source_partner_receiver": [
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357415301145",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357415481382",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357415301147"
+        ],
+        "earlier_witnesses": [
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357415301150",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357415481388"
+        ],
+        "earlier_contact_orders": [
+          17,
+          11
+        ],
+        "formation_contact_order": 18,
+        "witnessed_incoming_loads": [
+          0,
+          2
+        ],
+        "receiver_partner_code_charges": [
+          -1,
+          0
+        ]
+      },
+      "0": {
+        "source_partner_receiver": [
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520867301",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520867322",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520867303"
+        ],
+        "earlier_witnesses": [
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520867309",
+          "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520867323"
+        ],
+        "earlier_contact_orders": [
+          10,
+          7
+        ],
+        "formation_contact_order": 11,
+        "witnessed_incoming_loads": [
+          2,
+          0
+        ],
+        "receiver_partner_code_charges": [
+          0,
+          -1
+        ]
+      }
+    }
+  }
+]

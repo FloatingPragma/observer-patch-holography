@@ -54,7 +54,18 @@ We also executed the first two journal comparisons directly across the whole sph
 
 ![Originating readings learned per productive local version at levels 8 and 10 and on the level 202 slice](runs/selected-histories.png)
 
-Levels 8 and 10 have complete selected journals. The level-202 slice has a certified prefix. Levels 1–4 have complete journals for every observer. The public level-13 archive serves v2 material cuts. The version number for a new origin gives its enrolled gateway distance to the observer. [Public v2 archive](../../../../docs/research/LSS202_DATA.md#joined-law)
+Levels 8, 10 and 13 have complete selected journals. The Level 202 slice has a certified prefix. Levels 1–4 have complete journals for every observer. The first arrival version of a tagged reading measures its enrolled gateway distance to the observer. [Public archive and coverage](../../../../docs/research/LSS202_DATA.md#reciprocal-seam-v3-recordings)
+
+<!-- sphere-v3-receipt -->
+## Level 13 complete sphere
+
+On 1,342,177,280 native observers, observer 0 recorded 1,338,637,097 distinct remote sharp-load readings, in addition to its own. Its last productive comparison was version 49,151. It sealed at 49,152. Its peak was 42,911 fresh readings at version 17,732. The complete measurement matched the preregistered prediction of 49,151 productive updates followed by seal 49,152, at this seed and address. [Closure receipt](runs/level13-observer0.json) · [Prediction and observed result](observer_tests/geometry/level13-result.json) · [Full journal download](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13/level13-observer0-journal.npz) · [Final productive arrival](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level13/journal/49151?limit=1)
+
+The first sphere-wide comparison was productive for 1,339,794,685 observers. At the second, 1,338,947,565 made a productive update. The two direct dispatch orders also reproduced all 49,151 hops of the selected farthest tag. The public release contains a complete component census and one full individual history. Observer 0's journal updates carry the originating sharp value and its supplier. These entries have no simultaneous material-clock phase or detector measurement of a propagating particle. [Whole-sphere prefix](runs/level13-all-observers-prefix.json) · [Verified downloads](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13/manifest.json)
+
+The independent material census followed 16,390,532 formed-stock bookings. At third receivers, 1,230,456 of 2,459,943 corrected weak-axis Z readings were lower-component outcomes. All 5,190 idle Z/Z comparisons at third receivers had opposite partner bits. These measurements constrain the weak representation. Identifying the electron requires charge, physical spin and mass information on the same stock. [Every-receiver census](observer_tests/level13-material-search.json) · [Three particle searches](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/interpretation/particle-search.html)
+
+<!-- /sphere-v3-receipt -->
 
 ## Read and reproduce
 
