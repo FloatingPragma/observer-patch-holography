@@ -1,0 +1,783 @@
+{
+  "preparations": 180,
+  "shots_per_bank": 32768,
+  "exposure_cuts": [
+    0,
+    2,
+    6
+  ],
+  "confidence_family_cap": 19356,
+  "tail_budget": 0.01,
+  "by_length_charge_abs_pulse": {
+    "18/1/1": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.010138,
+          0.010302
+        ],
+        "2": [
+          0.806768,
+          0.818371
+        ],
+        "6": [
+          1.772461,
+          1.784308
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.08717,
+      "dephased_final_readings": [
+        -0.00978,
+        0.009363
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": null,
+      "twelve_plane_work_contrasts": [
+        0.231079,
+        0.237152
+      ],
+      "twelve_packet_work_contrasts": [
+        0.22583,
+        0.233856
+      ],
+      "work_interval_halfwidth_upper": 0.129094,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            0.227065,
+            0.242035
+          ],
+          "packet": [
+            0.219231,
+            0.240591
+          ]
+        },
+        "l202": {
+          "plane": [
+            0.228071,
+            0.238581
+          ],
+          "packet": [
+            0.220883,
+            0.235942
+          ]
+        }
+      }
+    },
+    "18/1/2": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.001939,
+          0.00909
+        ],
+        "2": [
+          1.182325,
+          1.197244
+        ],
+        "6": [
+          1.712818,
+          1.719412
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.08717,
+      "dephased_final_readings": [
+        -0.01567,
+        0.011433
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": null,
+      "twelve_plane_work_contrasts": [
+        0.814301,
+        0.832458
+      ],
+      "twelve_packet_work_contrasts": [
+        0.80484,
+        0.812653
+      ],
+      "work_interval_halfwidth_upper": 0.129094,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            0.811795,
+            0.839678
+          ],
+          "packet": [
+            0.793216,
+            0.827083
+          ]
+        },
+        "l202": {
+          "plane": [
+            0.81423,
+            0.833879
+          ],
+          "packet": [
+            0.795288,
+            0.81919
+          ]
+        }
+      }
+    },
+    "18/2/1": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.005962,
+          0.006502
+        ],
+        "2": [
+          -0.204967,
+          -0.187052
+        ],
+        "6": [
+          -0.99484,
+          -0.978346
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.08717,
+      "dephased_final_readings": [
+        -0.006168,
+        0.011592
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": [
+        0.751587,
+        0.758789
+      ],
+      "twelve_plane_work_contrasts": [
+        -0.011261,
+        0.017548
+      ],
+      "twelve_packet_work_contrasts": [
+        -0.018524,
+        0.007935
+      ],
+      "work_interval_halfwidth_upper": 0.129094,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            -0.039669,
+            0.033838
+          ],
+          "packet": [
+            -0.038581,
+            0.034779
+          ]
+        },
+        "l202": {
+          "plane": [
+            -0.025974,
+            0.025935
+          ],
+          "packet": [
+            -0.030226,
+            0.021757
+          ]
+        }
+      }
+    },
+    "18/2/2": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.009355,
+          0.004504
+        ],
+        "2": [
+          -0.236666,
+          -0.22362
+        ],
+        "6": [
+          -0.937728,
+          -0.922497
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.08717,
+      "dephased_final_readings": [
+        -0.01798,
+        0.019407
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": [
+        0.310516,
+        0.31604
+      ],
+      "twelve_plane_work_contrasts": [
+        -0.013977,
+        0.015686
+      ],
+      "twelve_packet_work_contrasts": [
+        -0.016632,
+        0.007782
+      ],
+      "work_interval_halfwidth_upper": 0.129094,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            -0.035709,
+            0.037859
+          ],
+          "packet": [
+            -0.033902,
+            0.03953
+          ]
+        },
+        "l202": {
+          "plane": [
+            -0.024699,
+            0.027223
+          ],
+          "packet": [
+            -0.031274,
+            0.020698
+          ]
+        }
+      }
+    },
+    "24/1/1": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.011909,
+          0.024407
+        ],
+        "2": [
+          0.639116,
+          0.669784
+        ],
+        "6": [
+          1.752309,
+          1.763773
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.116226,
+      "dephased_final_readings": [
+        -0.021972,
+        0.008044
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": null,
+      "twelve_plane_work_contrasts": [
+        0.130219,
+        0.136139
+      ],
+      "twelve_packet_work_contrasts": [
+        0.129913,
+        0.135803
+      ],
+      "work_interval_halfwidth_upper": 0.149065,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            0.127001,
+            0.138318
+          ],
+          "packet": [
+            0.123596,
+            0.139617
+          ]
+        },
+        "l202": {
+          "plane": [
+            0.129107,
+            0.137074
+          ],
+          "packet": [
+            0.126557,
+            0.137938
+          ]
+        }
+      }
+    },
+    "24/1/2": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.002665,
+          0.0132
+        ],
+        "2": [
+          1.09637,
+          1.119801
+        ],
+        "6": [
+          2.454784,
+          2.470695
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.116226,
+      "dephased_final_readings": [
+        -0.015956,
+        0.012669
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": null,
+      "twelve_plane_work_contrasts": [
+        0.493591,
+        0.505096
+      ],
+      "twelve_packet_work_contrasts": [
+        0.486053,
+        0.504761
+      ],
+      "work_interval_halfwidth_upper": 0.149065,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            0.489525,
+            0.511283
+          ],
+          "packet": [
+            0.48067,
+            0.506816
+          ]
+        },
+        "l202": {
+          "plane": [
+            0.492289,
+            0.507619
+          ],
+          "packet": [
+            0.484749,
+            0.503272
+          ]
+        }
+      }
+    },
+    "24/2/1": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.010318,
+          0.008223
+        ],
+        "2": [
+          -0.169389,
+          -0.153715
+        ],
+        "6": [
+          -0.918925,
+          -0.892287
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.116226,
+      "dephased_final_readings": [
+        -0.018584,
+        0.007711
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": [
+        0.871368,
+        0.877563
+      ],
+      "twelve_plane_work_contrasts": [
+        -0.011749,
+        0.020294
+      ],
+      "twelve_packet_work_contrasts": [
+        -0.011383,
+        0.008667
+      ],
+      "work_interval_halfwidth_upper": 0.149065,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            -0.037765,
+            0.035719
+          ],
+          "packet": [
+            -0.045548,
+            0.027984
+          ]
+        },
+        "l202": {
+          "plane": [
+            -0.020574,
+            0.031284
+          ],
+          "packet": [
+            -0.023061,
+            0.028843
+          ]
+        }
+      }
+    },
+    "24/2/2": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.011428,
+          0.01297
+        ],
+        "2": [
+          -0.25613,
+          -0.242852
+        ],
+        "6": [
+          -1.209072,
+          -1.197616
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.116226,
+      "dephased_final_readings": [
+        -0.020611,
+        -0.004647
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": [
+        0.508209,
+        0.51593
+      ],
+      "twelve_plane_work_contrasts": [
+        -0.00238,
+        0.021881
+      ],
+      "twelve_packet_work_contrasts": [
+        -0.013763,
+        0.010223
+      ],
+      "work_interval_halfwidth_upper": 0.149065,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            -0.034775,
+            0.038756
+          ],
+          "packet": [
+            -0.043534,
+            0.030028
+          ]
+        },
+        "l202": {
+          "plane": [
+            -0.017527,
+            0.034364
+          ],
+          "packet": [
+            -0.022382,
+            0.029529
+          ]
+        }
+      }
+    },
+    "30/1/1": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.021674,
+          0.014726
+        ],
+        "2": [
+          0.508094,
+          0.554872
+        ],
+        "6": [
+          1.531649,
+          1.548685
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.145282,
+      "dephased_final_readings": [
+        -0.002924,
+        0.023349
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": null,
+      "twelve_plane_work_contrasts": [
+        0.08371,
+        0.089203
+      ],
+      "twelve_packet_work_contrasts": [
+        0.083038,
+        0.088196
+      ],
+      "work_interval_halfwidth_upper": 0.16666,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            0.082155,
+            0.091352
+          ],
+          "packet": [
+            0.078849,
+            0.091834
+          ]
+        },
+        "l202": {
+          "plane": [
+            0.083313,
+            0.08976
+          ],
+          "packet": [
+            0.081269,
+            0.090513
+          ]
+        }
+      }
+    },
+    "30/1/2": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.022381,
+          0.023139
+        ],
+        "2": [
+          0.959512,
+          0.99697
+        ],
+        "6": [
+          2.526546,
+          2.544736
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.145282,
+      "dephased_final_readings": [
+        -0.013225,
+        0.024258
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": null,
+      "twelve_plane_work_contrasts": [
+        0.325562,
+        0.335205
+      ],
+      "twelve_packet_work_contrasts": [
+        0.322968,
+        0.33667
+      ],
+      "work_interval_halfwidth_upper": 0.16666,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            0.322447,
+            0.340195
+          ],
+          "packet": [
+            0.318214,
+            0.339575
+          ]
+        },
+        "l202": {
+          "plane": [
+            0.322705,
+            0.335162
+          ],
+          "packet": [
+            0.319921,
+            0.335039
+          ]
+        }
+      }
+    },
+    "30/2/1": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.035114,
+          0.009602
+        ],
+        "2": [
+          -0.144789,
+          -0.108183
+        ],
+        "6": [
+          -0.787532,
+          -0.774831
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.145283,
+      "dephased_final_readings": [
+        -0.030274,
+        0.013395
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": [
+        0.932159,
+        0.935669
+      ],
+      "twelve_plane_work_contrasts": [
+        -0.002441,
+        0.008789
+      ],
+      "twelve_packet_work_contrasts": [
+        -0.006531,
+        0.013519
+      ],
+      "work_interval_halfwidth_upper": 0.16666,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            -0.036924,
+            0.036663
+          ],
+          "packet": [
+            -0.03139,
+            0.04207
+          ]
+        },
+        "l202": {
+          "plane": [
+            -0.020817,
+            0.031048
+          ],
+          "packet": [
+            -0.027844,
+            0.024082
+          ]
+        }
+      }
+    },
+    "30/2/2": {
+      "six_fixture_odd_spatial_readings": {
+        "0": [
+          -0.005518,
+          0.011781
+        ],
+        "2": [
+          -0.243855,
+          -0.213096
+        ],
+        "6": [
+          -1.253687,
+          -1.219828
+        ]
+      },
+      "final_resolved_in_predicted_direction": 6,
+      "spatial_interval_halfwidth_upper": 0.145283,
+      "dephased_final_readings": [
+        -0.007135,
+        0.021101
+      ],
+      "dephased_resolved": 0,
+      "final_adjacent_fraction": [
+        0.655487,
+        0.661072
+      ],
+      "twelve_plane_work_contrasts": [
+        -0.013824,
+        0.011993
+      ],
+      "twelve_packet_work_contrasts": [
+        -0.004456,
+        0.006989
+      ],
+      "work_interval_halfwidth_upper": 0.16666,
+      "pooled_work_intervals": {
+        "l13": {
+          "plane": [
+            -0.036235,
+            0.037363
+          ],
+          "packet": [
+            -0.037326,
+            0.036043
+          ]
+        },
+        "l202": {
+          "plane": [
+            -0.020855,
+            0.031009
+          ],
+          "packet": [
+            -0.024209,
+            0.027756
+          ]
+        }
+      }
+    }
+  },
+  "two_measurement_pair_work": {
+    "18/0": {
+      "lower_energy_probability": 0.0,
+      "unchanged_energy_probability": 1.0,
+      "higher_energy_probability": 0.0,
+      "lower_weighted_work": 0.0,
+      "higher_weighted_work": 0.0,
+      "lowest_band_work": 0.0,
+      "mean_work": 0.0,
+      "work_variance": -0.0
+    },
+    "18/1": {
+      "lower_energy_probability": 0.88302262,
+      "unchanged_energy_probability": 0.0,
+      "higher_energy_probability": 0.11697738,
+      "lower_weighted_work": -0.103294,
+      "higher_weighted_work": 0.103294,
+      "lowest_band_work": -0.11697775,
+      "mean_work": 0.0,
+      "work_variance": 0.11697778
+    },
+    "18/2": {
+      "lower_energy_probability": 0.67588282,
+      "unchanged_energy_probability": 0.0,
+      "higher_energy_probability": 0.32411718,
+      "lower_weighted_work": -0.25640646,
+      "higher_weighted_work": 0.25640646,
+      "lowest_band_work": -0.41288128,
+      "mean_work": 0.0,
+      "work_variance": 0.41317591
+    },
+    "24/0": {
+      "lower_energy_probability": 0.0,
+      "unchanged_energy_probability": 1.0,
+      "higher_energy_probability": 0.0,
+      "lower_weighted_work": 0.0,
+      "higher_weighted_work": 0.0,
+      "lowest_band_work": 0.0,
+      "mean_work": 0.0,
+      "work_variance": -0.0
+    },
+    "24/1": {
+      "lower_energy_probability": 0.9330127,
+      "unchanged_energy_probability": 0.0,
+      "higher_energy_probability": 0.0669873,
+      "lower_weighted_work": -0.0625,
+      "higher_weighted_work": 0.0625,
+      "lowest_band_work": -0.0669873,
+      "mean_work": 0.0,
+      "work_variance": 0.0669873
+    },
+    "24/2": {
+      "lower_energy_probability": 0.74999736,
+      "unchanged_energy_probability": 0.0,
+      "higher_energy_probability": 0.25000264,
+      "lower_weighted_work": -0.18749944,
+      "higher_weighted_work": 0.18749944,
+      "lowest_band_work": -0.25000013,
+      "mean_work": 0.0,
+      "work_variance": 0.25
+    },
+    "30/0": {
+      "lower_energy_probability": 0.0,
+      "unchanged_energy_probability": 1.0,
+      "higher_energy_probability": 0.0,
+      "lower_weighted_work": 0.0,
+      "higher_weighted_work": 0.0,
+      "lowest_band_work": 0.0,
+      "mean_work": 0.0,
+      "work_variance": 0.0
+    },
+    "30/1": {
+      "lower_energy_probability": 0.95677273,
+      "unchanged_energy_probability": 0.0,
+      "higher_energy_probability": 0.04322727,
+      "lower_weighted_work": -0.04135867,
+      "higher_weighted_work": 0.04135867,
+      "lowest_band_work": -0.04322727,
+      "mean_work": 0.0,
+      "work_variance": 0.04322727
+    },
+    "30/2": {
+      "lower_energy_probability": 0.8345653,
+      "unchanged_energy_probability": 0.0,
+      "higher_energy_probability": 0.1654347,
+      "lower_weighted_work": -0.13806606,
+      "higher_weighted_work": 0.13806606,
+      "lowest_band_work": -0.1654347,
+      "mean_work": 0.0,
+      "work_variance": 0.1654347
+    }
+  }
+}
