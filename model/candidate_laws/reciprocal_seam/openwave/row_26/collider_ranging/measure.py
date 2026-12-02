@@ -19,6 +19,7 @@ OBSERVATIONS = HERE / "observations.json.gz"
 RECEIPT = HERE / "result.json"
 PIN = "a08d3f44a9f9a5b7c048dfb73780d8423566e2f6"
 CASES = [(board, v) for board, count in (("l202", 48), ("l13", 16)) for v in range(count)]
+HEADS = {"l202": [1597151117, 1597151114], "l13": [11, 10]}
 DRIVES = ("released", "affine", "quadratic")
 SHOTS = 4 * 65_536
 GUIDE = 10
@@ -176,17 +177,35 @@ def compare_case(case):
     return outcome, held_fifth(boxes, readings), boxes
 
 
-def retiming(frames, boxes, last_arrival):
-    """Keep the original optical inputs fixed, varying only the unrecorded launch intervals."""
-    r = []
-    for frame, box in zip(frames, boxes, strict=True):
-        first, second = frame["inputRanges"]
-        require(first == list(reversed(second)) and abs(sum(first) - GUIDE) < 1e-12,
-                "The two arms do not give complementary swapped ranges")
-        require(box[0] <= min(first)*SCALE <= box[1], "Commanded witness outside the measured interval")
-        r.append(min(first))
-    require(r[2] == GUIDE/2, "Witness requires the commissioned common middle range")
-    r = [r[0], r[1], GUIDE/2, GUIDE-r[3], GUIDE-r[4]]
+def named_track(case, drive, boxes):
+    """Compare every station's commissioned range to its command and measured shell."""
+    variant = math.sin(case["variant"])
+    track = []
+    for k, (frame, near_box) in enumerate(zip(case["frames"], boxes, strict=True)):
+        t = k - 2
+        if drive == "affine":
+            first_range = GUIDE/2 + t*(1.36 + .02*variant)
+        elif drive == "quadratic":
+            first_range = GUIDE/2 - t*t*(.68 + .01*variant)
+        else:
+            near = (2.25, 2.85, 5, 2.85, 2.25)[k] + (.04*variant if t else 0)
+            first_range = near if t <= 0 else GUIDE-near
+        arms = frame["inputRanges"]
+        require(len(arms) == 2 and all(len(arm) == 2 for arm in arms), "Missing named source ranges")
+        for arm, ranges in enumerate(arms):
+            for station, actual in enumerate(ranges):
+                expected = first_range if station == arm else GUIDE-first_range
+                require(type(actual) in (float, int) and 0 <= actual <= GUIDE
+                        and math.isclose(actual, expected, rel_tol=0, abs_tol=1e-12),
+                        "A named source head differs from its commissioned range")
+                lo, hi = near_box if expected <= GUIDE/2 else reflected(near_box)
+                require(lo <= actual*SCALE <= hi, "Commanded witness outside the measured interval")
+        track.append(float(arms[0][0]))
+    return track
+
+
+def retiming(r, last_arrival):
+    """Change only the launch times of the measured first head in the original arm."""
     require(all(b > a for a,b in zip(r, r[1:])), "No increasing passage")
     def clock(power):
         return [1000 * (v**power-r[0]**power) / (r[-1]**power-r[0]**power) for v in r]
@@ -203,7 +222,9 @@ def read(data):
     require(set(data["relabeling"]) == {f"{board}-{v}" for board, v in CASES}
             and all(len(bytes.fromhex(digest)) == 32 for digest in data["relabeling"].values()),
             "Incomplete comparison under exchanging the heads' optical inputs")
-    for book in data["routeBooks"].values():
+    require(data["routeBooks"].keys() == HEADS.keys(), "Different source boards")
+    for board, book in data["routeBooks"].items():
+        require(book["launch"] == HEADS[board], "Different ordered native source stations")
         rows = book["rows"]
         require(len(rows) == len({row["id"] for row in rows}) == 14
                 and max(row["arrival"] for row in rows) == book["end"]
@@ -220,18 +241,13 @@ def read(data):
         for i, case in enumerate(cases):
             require(case["lamp"] == data["trials"]["released"][i]["lamp"], "Changed calibration")
             outcomes, fifth, boxes = compare_case(case)
-            if drive != "released":
-                head = [frame["inputRanges"][0][0] for frame in case["frames"]]
-                second = [c-2*b+a for a,b,c in zip(head, head[1:], head[2:])]
-                require(max(second)-min(second) < 1e-12
-                        and (abs(second[0]) < 1e-12 if drive == "affine" else second[0] < -1),
-                        "A named control head fails its commissioned radial motion")
+            named = named_track(case, drive, boxes)
             for d, (count, gap) in outcomes.items():
                 gaps[d].append(gap)
                 counts[d].append(count)
             held.append(fifth)
             if drive == "released":
-                witness = retiming(case["frames"], boxes, data["routeBooks"][case["board"]]["end"])
+                witness = retiming(named, data["routeBooks"][case["board"]]["end"])
                 waits.append(witness["shortest_wait_between_launches"])
                 if i == 0:
                     example = {k: [round(x, 6) for x in witness[k]] for k in ("r", "free", "attractive")}
@@ -252,6 +268,22 @@ def read(data):
     return output
 
 
+def same_acquisition(saved, replayed, *, range_value=False):
+    """Keep pointers and routes exact. Allow libm rounding only in optical range fields."""
+    if range_value and type(saved) in (float, int) and type(replayed) in (float, int):
+        return math.isclose(saved, replayed, abs_tol=1e-12, rel_tol=0)
+    if type(saved) is not type(replayed):
+        return False
+    if isinstance(saved, dict):
+        return saved.keys() == replayed.keys() and all(
+            same_acquisition(value, replayed[key], range_value=key in {"near", "far", "inputRanges"})
+            for key, value in saved.items())
+    if isinstance(saved, list):
+        return len(saved) == len(replayed) and all(
+            same_acquisition(a, b, range_value=range_value) for a, b in zip(saved, replayed, strict=True))
+    return saved == replayed
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--collider", type=Path, help="reacquire from the pinned Collider checkout with Node")
@@ -263,7 +295,7 @@ def main():
     data = loads(raw.decode("utf-8"))
     if args.collider:
         native = subprocess.check_output(["node", str(HERE / "acquire.mjs"), str(args.collider.resolve())])
-        require(native.rstrip(b"\r\n") == raw.rstrip(b"\r\n"), "Different native pointer observations")
+        require(same_acquisition(data, loads(native.decode("utf-8"))), "Different native pointer observations")
     result = {"observations_sha256": sha256(raw.rstrip(b"\r\n")).hexdigest(), "pin": PIN, "drives": read(data)}
     if args.deposit:
         RECEIPT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")

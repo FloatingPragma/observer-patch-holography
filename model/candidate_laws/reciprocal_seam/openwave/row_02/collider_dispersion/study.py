@@ -33,6 +33,7 @@ class Reading:
     mode: int
     energy: Interval
     speed: Interval  # signed along the orientation of measured momentum
+    clock_hits: tuple[int, ...] = ()
 
     @property
     def p(self) -> float:
@@ -94,7 +95,8 @@ def read(row: list) -> Reading:
     gain = 0.5 if exchange else 0.8
     value = gain * net / NCURRENT * (1 if booking > 0 else -1)
     width = gain * math.sqrt(2 * banks * LOG_TAIL / NCURRENT)
-    return Reading(board, fixture, n, panel, booking, energy, (value - width, value + width))
+    return Reading(board, fixture, n, panel, booking, energy, (value - width, value + width),
+                   tuple(hits[2:6]))
 
 
 def load() -> list[Reading]:
@@ -176,6 +178,54 @@ def rounded(bounds: Interval) -> list:
     return [round(x, 9) if math.isfinite(x) else None for x in bounds]
 
 
+def clock_residual(r: Reading, frequency: float) -> float:
+    """Largest discrepancy against the four signed means, before phase unwrapping."""
+    predicted = [v for time in (0.25, 4.) for v in
+                 (math.cos(time * frequency), -math.sin(time * frequency))]
+    return max(abs(2 * hit / NPHASE - 1 - v) for hit, v in zip(r.clock_hits, predicted, strict=True))
+
+
+def clock_aliases(exchange: list[Reading]) -> dict:
+    # This alternative was chosen against the three witness momenta. Its
+    # raw-clock and independent current comparisons retain both boards and signs.
+    c, rest = 1921.046707, 25.887672
+    modes = (Fraction(2, 15), Fraction(1, 4), Fraction(7, 24))
+    witness = []
+    for mode in modes:
+        rows = [r for r in exchange if Fraction(abs(r.mode), r.n) == mode]
+        p = math.tau * float(mode)
+        total = math.hypot(rest, c*p)
+        kinetic, v = total - rest, c*c*p / total
+        period = 4 * math.tau
+        winding = round(kinetic / period)
+        worst = max(clock_residual(r, kinetic) for r in rows)
+        witness.append({
+            "abs_mode_over_length": str(mode), "settings": len(rows),
+            "short_winding": winding, "frequency": round(kinetic, 9),
+            "principal_representative": round(kinetic - period*winding, 9),
+            "maximum_quadrature_discrepancy": round(worst, 9),
+            "settings_inside_all_four_clock_bounds": sum(
+                clock_residual(r, kinetic) <= PHASE_RADIUS for r in rows),
+            "predicted_speed": round(v, 9),
+            "settings_inside_current_bounds": sum(r.speed[0] <= v <= r.speed[1] for r in rows),
+        })
+    # cos and sin are 1-Lipschitz. A frequency perturbation of delta
+    # perturbs any clock quadrature by at most 4 delta at these exposures.
+    worst = max(clock_residual(r, 1 - math.cos(r.p)) for r in exchange)
+    slack = PHASE_RADIUS - worst
+    if slack <= 0:
+        raise ValueError("No open clock box certified around the cosine law")
+    return {
+        "frequency_period": "8 pi", "signed_mean_radius": round(PHASE_RADIUS, 9),
+        "explicit_alias_speed_parameter": c, "explicit_alias_rest_energy": rest,
+        "explicit_alias_by_momentum": witness,
+        "distinct_momentum_magnitudes": len({Fraction(abs(r.mode), r.n) for r in exchange}),
+        "minimum_raw_clock_slack": round(slack, 9),
+        "guaranteed_open_frequency_halfwidth": math.floor(1e8 * slack / 4) / 1e8,
+        "largest_measured_p_times_upper_speed": math.ceil(1e8 * max(r.p*r.speed[1] for r in exchange)) / 1e8,
+    }
+
+
 def result():
     data = load()
     exchange = [r for r in data if r.panel == "exchange"]
@@ -224,6 +274,7 @@ def result():
         "inverse_curvature_in_ring_units": rounded((1 / full[1], 1 / full[0])),
         "common_period_in_port_steps": math.lcm(*(r.n for r in exchange)),
         "first_band_failures": bands, "calibration_panels": controls,
+        "commensurate_clocks": clock_aliases(exchange),
     }
 
 

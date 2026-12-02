@@ -123,5 +123,50 @@
         1.446792198
       ]
     }
+  },
+  "commensurate_clocks": {
+    "frequency_period": "8 pi",
+    "signed_mean_radius": 0.021116839,
+    "explicit_alias_speed_parameter": 1921.046707,
+    "explicit_alias_rest_energy": 25.887672,
+    "explicit_alias_by_momentum": [
+      {
+        "abs_mode_over_length": "2/15",
+        "settings": 12,
+        "short_winding": 63,
+        "frequency": 1583.692849364,
+        "principal_representative": 0.330151954,
+        "maximum_quadrature_discrepancy": 0.008822088,
+        "settings_inside_all_four_clock_bounds": 12,
+        "predicted_speed": 1920.798224049,
+        "settings_inside_current_bounds": 0
+      },
+      {
+        "abs_mode_over_length": "1/4",
+        "settings": 12,
+        "short_winding": 119,
+        "frequency": 2991.796481707,
+        "principal_representative": 1.000275489,
+        "maximum_quadrature_discrepancy": 0.008999037,
+        "settings_inside_all_four_clock_bounds": 12,
+        "predicted_speed": 1920.976017591,
+        "settings_inside_current_bounds": 0
+      },
+      {
+        "abs_mode_over_length": "7/24",
+        "settings": 12,
+        "short_winding": 139,
+        "frequency": 3494.709470748,
+        "principal_representative": 1.258439956,
+        "maximum_quadrature_discrepancy": 0.009244211,
+        "settings_inside_all_four_clock_bounds": 12,
+        "predicted_speed": 1920.994771164,
+        "settings_inside_current_bounds": 0
+      }
+    ],
+    "distinct_momentum_magnitudes": 29,
+    "minimum_raw_clock_slack": 0.009513327,
+    "guaranteed_open_frequency_halfwidth": 0.00237833,
+    "largest_measured_p_times_upper_speed": 2.00033884
   }
 }

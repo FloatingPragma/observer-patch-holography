@@ -40,6 +40,32 @@ class DispersionControls(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Translation"):
             study.read(["l13", 1719147, 18, "exchange", -1, 65536, 32768, 0, 0, 0, 0, 0])
 
+    def test_commensurate_clocks_alias_the_common_shell(self):
+        exchange = [r for r in study.load() if r.panel == "exchange"]
+        report = study.clock_aliases(exchange)
+        rows = report["explicit_alias_by_momentum"]
+        self.assertEqual([r["short_winding"] for r in rows], [63, 119, 139])
+        self.assertEqual([r["settings_inside_all_four_clock_bounds"] for r in rows], [12, 12, 12])
+        self.assertEqual([r["settings_inside_current_bounds"] for r in rows], [0, 0, 0])
+        self.assertEqual(report["distinct_momentum_magnitudes"], 29)
+        self.assertGreater(report["guaranteed_open_frequency_halfwidth"], 0.002)
+        self.assertLess(report["largest_measured_p_times_upper_speed"], 4*math.pi)
+        for r in exchange:
+            k = 1 - math.cos(r.p)
+            delta = report["guaranteed_open_frequency_halfwidth"]
+            for shifted in (k - delta, k + delta, k + 17 * 8*math.pi):
+                self.assertLess(study.clock_residual(r, shifted), study.PHASE_RADIUS)
+
+    def test_wrapped_long_clock_agrees_on_both_sides_of_the_cut(self):
+        def hits(k, t):
+            return [round(study.NPHASE * (1 + x) / 2)
+                    for x in (math.cos(k*t), -math.sin(k*t))]
+        for k in (math.pi/4 - 0.002, math.pi/4 + 0.002, 2.0):
+            low, high = study.energy_interval(hits(k, 0.25), hits(k, 4))
+            self.assertLess(low, k)
+            self.assertGreater(high, k)
+            self.assertLess(high, k + 8*math.pi)
+
     def test_deposited_counts_and_typed_result(self):
         result = study.result()
         self.assertTrue(study.matches(study.HERE / "result.json", result))
