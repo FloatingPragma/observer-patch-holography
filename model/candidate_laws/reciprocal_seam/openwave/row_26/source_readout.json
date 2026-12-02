@@ -1,0 +1,81 @@
+{
+  "sphere": 80,
+  "seed": 2026120113,
+  "booked_seams": 105,
+  "registered_outer_arm_archive_sha256": "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d",
+  "complete_middle_rows_sha256": "aa12a1551540cf6dd72284d80d595200eb065a6eb8b085f1a6a0306e7ecb099f",
+  "source_announced_correct": 39220,
+  "laws": {
+    "native": {
+      "survey": {
+        "domains": 898,
+        "source_cases": 39220,
+        "singleton_menus": 46,
+        "single_home_cases": 6320,
+        "two_unit_seal_optimal_correct": 2309,
+        "two_unit_seal_uniquely_located": 891,
+        "two_unit_seal_silent": 37065,
+        "ordered_unit_seals_optimal_correct": 2516,
+        "ordered_unit_seals_uniquely_located": 1214,
+        "ordered_unit_seals_silent": 37065,
+        "single_home_optimal_correct": 109,
+        "single_home_uniquely_located": 13,
+        "single_home_silent": 6265,
+        "ordered_seals_and_flows_optimal_correct": 2537,
+        "ordered_seals_and_flows_uniquely_located": 1241,
+        "ordered_seals_and_flows_silent": 37065
+      },
+      "unit_contrasts_with_negative_excess": 0,
+      "unit_route_lengths": {
+        "0": 105,
+        "1": 45,
+        "2": 8,
+        "3": 2
+      },
+      "changed_end_homes": 55,
+      "separate_unit_destinations": 45
+    },
+    "parked": {
+      "survey": {
+        "domains": 898,
+        "source_cases": 39220,
+        "singleton_menus": 46,
+        "single_home_cases": 6320,
+        "two_unit_seal_optimal_correct": 898,
+        "two_unit_seal_uniquely_located": 46,
+        "two_unit_seal_silent": 39220,
+        "ordered_unit_seals_optimal_correct": 898,
+        "ordered_unit_seals_uniquely_located": 46,
+        "ordered_unit_seals_silent": 39220,
+        "single_home_optimal_correct": 80,
+        "single_home_uniquely_located": 0,
+        "single_home_silent": 6320,
+        "ordered_seals_and_flows_optimal_correct": 898,
+        "ordered_seals_and_flows_uniquely_located": 46,
+        "ordered_seals_and_flows_silent": 39220
+      },
+      "unit_contrasts_with_negative_excess": 0
+    },
+    "exchange": {
+      "survey": {
+        "domains": 898,
+        "source_cases": 39220,
+        "singleton_menus": 46,
+        "single_home_cases": 6320,
+        "two_unit_seal_optimal_correct": 2290,
+        "two_unit_seal_uniquely_located": 1014,
+        "two_unit_seal_silent": 37303,
+        "ordered_unit_seals_optimal_correct": 2700,
+        "ordered_unit_seals_uniquely_located": 1463,
+        "ordered_unit_seals_silent": 36932,
+        "single_home_optimal_correct": 112,
+        "single_home_uniquely_located": 16,
+        "single_home_silent": 6267,
+        "ordered_seals_and_flows_optimal_correct": 2743,
+        "ordered_seals_and_flows_uniquely_located": 1535,
+        "ordered_seals_and_flows_silent": 36918
+      },
+      "unit_contrasts_with_negative_excess": 53
+    }
+  }
+}

@@ -55,3 +55,30 @@ python3 -S -B model/candidate_laws/reciprocal_seam/openwave/row_26/radial_area_t
 ## Source-switched exterior measurements
 
 All 80 sources on the complete sphere were switched individually, with a second cohort preserving total inventory. Reciprocal transfer receipts verify local inventory continuity at every observer. The single-source changes reached two enrolled hops. The same records exclude this finite material current as a nonzero shell-independent gravitational flux. [Experiment, shell contrasts and result replay](EXTERIOR_SOURCE.md)
+
+## Can outside observers locate an unannounced material source?
+
+Set one home's prepared load to zero, one and two in separate runs. Hold all other stocks, ballots, the booked service order and the instruments fixed. The same 80 homes take turns as source. The middle arm adds 80 native runs to the two published arms. Independent replay recovers every settled load and every booked pair's two comparison words from the sharp material rule. All 80 matching preparations reproduce the untreated sphere. [Native middle-arm records](source_readout_middle.npz) · [Reader and complete preparation protocol](source_readout.py)
+
+Increasing a single prepared stock by one changes **exactly one** settled stock by one on any finite common schedule. On a booked comparison, a double and vacancy each become single. Enumerating its nine sharp inputs shows that an elementary difference either stays at its endpoint or crosses this seam. Induction gives the result at every prefix. Each home participates in at most one strict service in each run, since a single stock cannot take another strict service. A path of changed transfers therefore has at most two incident changes at each home and at most one at its source, which starts single in one run. Returning to any visited home would exceed one of these bounds. Different preparations can give a home different partners. The path traces this change across the two runs. [Formal single-service and schedule theorem](../../../../../Lean/Geometry/ReciprocalSeamUnitResponse.lean)
+
+Of the 160 unit increases, 105 stayed at home, 45 crossed one seam, eight crossed two and two crossed three. The two successive increments settled at different homes for 45 of the 80 sources. The outer arms alone sum the two increments and lose their ordering.
+
+A receiver's recorded first-arrival versions define an exterior panel. For every integer threshold from one through its largest recorded lag, expose homes with smaller lags and let the hidden source be any remaining home. The panel compares exposed homes' settled loads across the three preparations. A more informative panel also compares signed transfers when **both** endpoints are exposed. These latter records are held by their respective homes. Pooling them grants a joint comparison across matched trials. The native origin journal announces initial stocks but does not bring these remote settled and transfer words to a single receiver. Lag is a journal reading. Inferring proper radius or gravitational acceleration would require a separate instrument.
+
+| Reader | Best possible correct identifications | Sources uniquely identified | Silent |
+|---|---:|---:|---:|
+| Zero-to-two settled change | 2,309 | 891 | 37,065 |
+| Both ordered unit changes | 2,516 | 1,214 | 37,065 |
+| Both changes and exposed signed transfers | 2,537 | 1,241 | 37,065 |
+| Same panel with service parked | 898 | 46 | 39,220 |
+| Same panel with a full double–vacancy swap | 2,743 | 1,535 | 36,918 |
+
+Each of the 39,220 triples of receiver, threshold and admissible source counts once across 898 menus. Each distinct record in a menu permits one correct guess under this uniform weighting. Sources yielding the same record cannot be distinguished by any decoder of that panel. Removing the 46 one-source menus leaves **1,195 uniquely identified sources in 39,174 cases** for the richest native panel. At threshold one each receiver can use its own settled-load readings alone. Among 6,320 comparisons they were silent in 6,265, gave 13 unique identifications and allowed 109 correct guesses in total. Reading the changed source's tagged announcement would trivially identify all 39,220. The full-swap control improves localization while producing negative settled differences in 53 of the 160 single-unit interventions. The native rule produces none. These exact decisions apply to the given finite panels, common ballots and coupled preparations. They measure responses of sharp inventory. A gravitational field and the normalization of a source mass still require independent observer measurements. [All counts and controls](source_readout.json)
+
+From the repository root, `--verify` checks the deposits and every panel. Add `--tables PATH` to rerun all middle preparations with the pinned production table and native kernel. Run `--details` to recover every labelled path and every equivalence class, including the silent ones.
+
+```sh
+python3 -B -O -m model.candidate_laws.reciprocal_seam.openwave.row_26.source_readout --verify
+python3 -B -m unittest model.candidate_laws.reciprocal_seam.openwave.row_26.test_source_readout
+```

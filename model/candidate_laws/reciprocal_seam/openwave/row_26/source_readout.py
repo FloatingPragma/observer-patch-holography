@@ -21,6 +21,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from .exterior_source_probe import OBSERVATIONS
+from ...v3.engine import native_inputs
 
 HERE = Path(__file__).resolve().parent
 MIDDLE = HERE / "source_readout_middle.npz"
@@ -113,7 +114,7 @@ def unit_paths(services, deltas, flows):
 
 
 def partition(words):
-    """Maximum number of uniformly drawn labels any decoder can identify, summed over labels."""
+    """Return all equivalence classes of source labels with identical readings."""
     buckets = {}
     for source, word in words.items():
         buckets.setdefault(word, []).append(source)
@@ -125,10 +126,10 @@ def survey(lags, edges, deltas, flows, details):
     examples = []
     for collector, distances in enumerate(lags):
         for threshold in range(1, int(max(distances)) + 1):
-            outer = distances < threshold
-            candidates = np.flatnonzero(~outer)
-            visible_edges = outer[edges[:, 0]] & outer[edges[:, 1]]
-            seals = deltas[candidates][:, :, outer].astype(np.int8)
+            exposed = distances < threshold
+            candidates = np.flatnonzero(~exposed)
+            visible_edges = exposed[edges[:, 0]] & exposed[edges[:, 1]]
+            seals = deltas[candidates][:, :, exposed].astype(np.int8)
             transfers = flows[candidates][:, :, visible_edges].astype(np.int8)
             panels = {
                 "two_unit_seal": seals.sum(axis=1, dtype=np.int8),
@@ -138,15 +139,26 @@ def survey(lags, edges, deltas, flows, details):
             totals["domains"] += 1
             totals["source_cases"] += len(candidates)
             totals["singleton_menus"] += int(len(candidates) == 1)
-            groups = {}
+            if threshold == 1:
+                require(exposed.sum() == 1, "The single-home reader has multiple reporters")
+                totals["single_home_cases"] += len(candidates)
+            groups, silent_sources = {}, {}
             for name, panel in panels.items():
                 classes = partition({int(s): word.tobytes() for s, word in zip(candidates, panel, strict=True)})
+                silent = np.all(panel.reshape(len(candidates), -1) == 0, axis=1)
                 totals[name+"_optimal_correct"] += len(classes)
                 totals[name+"_uniquely_located"] += sum(len(c) == 1 for c in classes)
-                totals[name+"_silent"] += int(np.sum(np.all(panel.reshape(len(candidates), -1) == 0, axis=1)))
+                totals[name+"_silent"] += int(silent.sum())
+                if threshold == 1 and name == "ordered_unit_seals":
+                    totals["single_home_optimal_correct"] += len(classes)
+                    totals["single_home_uniquely_located"] += sum(len(c) == 1 for c in classes)
+                    totals["single_home_silent"] += int(np.all(seals == 0, axis=(1, 2)).sum())
                 groups[name] = classes
+                if details:
+                    silent_sources[name] = candidates[silent].tolist()
             if details:
-                examples.append({"receiver": collector, "threshold": threshold, "classes": groups})
+                examples.append({"receiver": collector, "threshold": threshold,
+                                 "classes": groups, "silent_sources": silent_sources})
     return dict(totals), examples
 
 
@@ -161,10 +173,17 @@ def run(archive, middle, details=False):
     require(np.array_equal(initial, expected), "A hidden source or reference home was changed")
     for s, stock in enumerate(primary[:,0]):
         require(np.array_equal(data[s, int(stock)], primary), "The matching arm failed the untreated control")
+    for triplet in data:
+        for arm in triplet:
+            native_inputs(archive["neighbors"], archive["reverse"], arm)
     reports = archive["histories"][0]
     reference = archive["first_receipts"]
     require(np.all(reference != 65535) and np.all(reports & 0xfff3 == reference & 0xfff3)
             and np.all(((reports >> 2) & 3) == initial[:, (0,2), None, :]), "Incorrect announced-source control")
+    require(np.array_equal(reference >> 4 == 0, np.eye(n, dtype=bool)), "An observer lacks a unique home")
+    announced = (reports[:, 0] & 12) != (reports[:, 1] & 12)
+    require(np.all(announced.sum(axis=-1) == 1)
+            and np.all(announced.argmax(axis=-1) == np.arange(n)[:, None]), "Announced source is ambiguous")
     services = contacts(archive["neighbors"], archive["reverse"], primary, data)
     edges = np.array([[a,b] for _,a,b,_,_ in services])
     results = {}
