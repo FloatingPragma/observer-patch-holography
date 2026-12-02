@@ -75,7 +75,7 @@
     },
     "receipt_id": "A5-LAYER-SEPARATION-1",
     "registry": "code/audit/receipt_promotion_registry.json",
-    "registry_sha256": "33f8d3cf39f6e2f109e2f95cb0b1baaa2e463df6d311073c304431091b824d10",
+    "registry_sha256": "a40cb0786da228cd5c750d5df0b40db94586ace7067301e8e308b58d13a34c80",
     "separate_downstream_gates": {
       "conditional_subreceipt_enforced_but_physical_source_open": [
         "spin lift",
@@ -2845,7 +2845,7 @@
     },
     "receipt_id": "BFT-LOCK-1"
   },
-  "receipt_sha256": "afe2d71749f63532838d2fb979088cc9b956e0d6e2de5941a176704abd45081a",
+  "receipt_sha256": "9e7dd6fbd17ef4c899e7aface24f81d28a95a80d3f2b54e2e611ec75b75750d4",
   "refinement_moduli": {
     "checks": {
       "arbitrary_depth_telescope_is_exact_on_reference_instances": true,
