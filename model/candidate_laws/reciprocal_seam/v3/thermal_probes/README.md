@@ -2,7 +2,7 @@
 
 We changed an input, kept a matched sham, and asked which individual observers acquired a different record. A sharp material preparation can change later independent readings several seams away. A switched weak charge is readable on the delivered stock. The available work from a recorded load difference depends on how energy is measured. The experiments below use the same v3 repair and specify every additional source or instrument.
 
-| Question | Measured consequence | Scope |
+| Question | Observed consequence | Scope |
 |---|---|---|
 | Does moving the calibrated charge change what a more distant observer reads? | Switching one booked source in the Level 202 interior changed exactly one receiver's incoming record across 13,504,501 reporting stations. The central observer received the source's original double at journal version 84 in both arms. | Added charged or neutral preparation at an existing booking. All 155 eligible regional bookings discriminated the two charge settings on the corrected pointer in the new local trials. [Charge switch](charge/README.md) |
 | Does an earlier, charge-conserving switch affect subsequent repair? | Preparing opposite weak-charge assignments on the two halves of each of 39 pairs at formation switched both calibrated endpoint readings. At 38 births another enrolled encounter followed. All 99 such later encounters gave identical sharp readings in the two arms. There were zero changed independently booked comparisons at distances of two or more seams in 26,352 comparisons. | Complete carriers at Levels 1–4, two balanced preparations per birth. Total pair code charge is −1 in each arm. Observations can recur across source interventions. [Formation-time switch](birth/README.md) |
