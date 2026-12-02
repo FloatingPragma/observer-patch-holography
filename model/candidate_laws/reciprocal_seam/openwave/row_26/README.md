@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+The collider's two-source aperture supplies a separate test of what ranging alone determines. Across all 64 configurations the five optical readings exclude constant radial acceleration at equal acquisition intervals, with all source assignments admitted. Two time assignments reproduce the same range history with uniform outward motion or outward motion decelerating under an attractive inverse-square law. The optical record has arrival times within each acquisition and no measured duration between acquisitions. [Range reconstruction, controls and clock witnesses](collider_ranging/README.md)
+
 On the complete 80-observer v3 sphere, observer 13's clocked agreements support **22 nondegenerate optical tetrahedra**. Their six fitted ranges predicted every four-leg itinerary that returned, **36 out of 36**. A fixed-proper-volume counterexample below shows that these timings leave the proper boundary-area response undetermined. This tests the regional ruler needed for Einstein premises G1 and G4. [Range and clock receipt](regional-ranges.json) · [G1–G6 and the finite gravity implication](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 
 ## What the observer measured

@@ -1,0 +1,278 @@
+{
+  "calibration_board": "l13",
+  "transfer_board": "l202",
+  "one_birth": {
+    "calibration_winner": [
+      0,
+      1
+    ],
+    "controls_and_transfer": [
+      {
+        "coefficients": [
+          0,
+          1
+        ],
+        "calibration": {
+          "correct": 43287,
+          "incorrect": 519,
+          "unseen": 0,
+          "total": 43806
+        },
+        "transfer": {
+          "correct": 571353,
+          "incorrect": 6758,
+          "unseen": 25,
+          "total": 578136
+        }
+      },
+      {
+        "coefficients": [
+          1,
+          0
+        ],
+        "calibration": {
+          "correct": 42244,
+          "incorrect": 1562,
+          "unseen": 0,
+          "total": 43806
+        },
+        "transfer": {
+          "correct": 556977,
+          "incorrect": 21134,
+          "unseen": 25,
+          "total": 578136
+        }
+      },
+      {
+        "coefficients": [
+          1,
+          -1
+        ],
+        "calibration": {
+          "correct": 42443,
+          "incorrect": 1363,
+          "unseen": 0,
+          "total": 43806
+        },
+        "transfer": {
+          "correct": 559956,
+          "incorrect": 18155,
+          "unseen": 25,
+          "total": 578136
+        }
+      },
+      {
+        "coefficients": [
+          2,
+          1
+        ],
+        "calibration": {
+          "correct": 41975,
+          "incorrect": 1831,
+          "unseen": 0,
+          "total": 43806
+        },
+        "transfer": {
+          "correct": 553627,
+          "incorrect": 24484,
+          "unseen": 25,
+          "total": 578136
+        }
+      }
+    ],
+    "winning_score_by_coverage": [
+      {
+        "complete": {
+          "correct": 43073,
+          "incorrect": 467,
+          "unseen": 0,
+          "total": 43540
+        },
+        "supplemental": {
+          "correct": 214,
+          "incorrect": 52,
+          "unseen": 0,
+          "total": 266
+        }
+      },
+      {
+        "complete": {
+          "correct": 570470,
+          "incorrect": 6503,
+          "unseen": 25,
+          "total": 576998
+        },
+        "supplemental": {
+          "correct": 883,
+          "incorrect": 255,
+          "unseen": 0,
+          "total": 1138
+        }
+      }
+    ],
+    "held_board_optimal_coefficients": [
+      0,
+      1
+    ],
+    "held_board_maximum_correct_after_refitting": 571378,
+    "unseen_held_signatures": [
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        2,
+        -1,
+        5
+      ],
+      [
+        2,
+        1,
+        5
+      ],
+      [
+        3,
+        1,
+        4
+      ],
+      [
+        4,
+        -1,
+        4
+      ],
+      [
+        4,
+        1,
+        4
+      ]
+    ]
+  },
+  "four_arm": {
+    "calibration_winner": [
+      2,
+      -1
+    ],
+    "held_board_optimal_coefficients": [
+      2,
+      -1
+    ],
+    "controls_and_transfer": [
+      {
+        "coefficients": [
+          2,
+          -1
+        ],
+        "calibration": {
+          "additive": 994,
+          "nonadditive": 123,
+          "total": 1117
+        },
+        "transfer": {
+          "additive": 13879,
+          "nonadditive": 1592,
+          "total": 15471
+        }
+      },
+      {
+        "coefficients": [
+          1,
+          0
+        ],
+        "calibration": {
+          "additive": 630,
+          "nonadditive": 487,
+          "total": 1117
+        },
+        "transfer": {
+          "additive": 8790,
+          "nonadditive": 6681,
+          "total": 15471
+        }
+      },
+      {
+        "coefficients": [
+          0,
+          1
+        ],
+        "calibration": {
+          "additive": 602,
+          "nonadditive": 515,
+          "total": 1117
+        },
+        "transfer": {
+          "additive": 8404,
+          "nonadditive": 7067,
+          "total": 15471
+        }
+      },
+      {
+        "coefficients": [
+          2,
+          1
+        ],
+        "calibration": {
+          "additive": 598,
+          "nonadditive": 519,
+          "total": 1117
+        },
+        "transfer": {
+          "additive": 8341,
+          "nonadditive": 7130,
+          "total": 15471
+        }
+      }
+    ],
+    "held_out_by_relation": {
+      "different": {
+        "additive": 7000,
+        "nonadditive": 814,
+        "total": 7814
+      },
+      "same": {
+        "additive": 6850,
+        "nonadditive": 775,
+        "total": 7625
+      },
+      "incomplete": {
+        "additive": 29,
+        "nonadditive": 3,
+        "total": 32
+      }
+    },
+    "quiet_joint_service": [
+      {
+        "additive": 588,
+        "nonadditive": 0,
+        "total": 588
+      },
+      {
+        "additive": 8281,
+        "nonadditive": 2,
+        "total": 8283
+      }
+    ]
+  },
+  "one_half_gap_rule": {
+    "l13": {
+      "one_half_gap_births": 33480,
+      "both_work_readings_predicted": 33480,
+      "both_prices_one_encounters_by_footprint": {
+        "different": 190,
+        "same": 201
+      },
+      "larger_price_births": 10060,
+      "larger_price_failures_of_same_prediction": 9593
+    },
+    "l202": {
+      "one_half_gap_births": 443614,
+      "both_work_readings_predicted": 443614,
+      "both_prices_one_encounters_by_footprint": {
+        "different": 2686,
+        "same": 2754
+      },
+      "larger_price_births": 133384,
+      "larger_price_failures_of_same_prediction": 126881
+    }
+  }
+}
