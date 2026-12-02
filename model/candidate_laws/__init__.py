@@ -1,1 +1,1 @@
-"""Candidate native repair laws. Interval Echo is the active candidate."""
+"""Candidate native repair laws. Reciprocal Seam v3 is the main candidate."""

@@ -6,19 +6,19 @@ from scipy import sparse
 from scipy.linalg import expm
 
 from model.candidate_laws.contrast_memory_spherical_v1 import law
-from model.candidate_laws.interval_echo import candidate as main_law
+from model.candidate_laws.interval_echo import candidate as echo
 from model.evaluation import repair_band
 from model.executable_model import cell, federation, laws
 from . import candidate, replay
 
 
 @pytest.mark.parametrize("level", ["cell", 0, 1, 2])
-def test_one_load_is_laplacian_and_differs_only_by_the_main_law_energy_origin(level):
+def test_one_load_is_laplacian_and_differs_only_by_the_interval_echo_energy_origin(level):
     board = cell() if level == "cell" else federation(level)
     hopping = candidate.generator(board)
     assert (hopping - board.laplacian() / 2).nnz == 0
-    difference = main_law.generator(board) - hopping
-    assert (difference - 6 * main_law.KAPPA * sparse.eye(board.n)).nnz == 0
+    difference = echo.generator(board) - hopping
+    assert (difference - 6 * echo.KAPPA * sparse.eye(board.n)).nnz == 0
 
 
 def test_full_seam_restricts_to_exchange_and_cell_carries_the_gram_projector():
@@ -31,7 +31,7 @@ def test_full_seam_restricts_to_exchange_and_cell_carries_the_gram_projector():
     band = repair_band.measure(candidate)
     assert band["one_load_scalar_offset"] == 0
     assert band["lifted_rank"] == 3
-    assert laws.main_candidate() == main_law.NAME
+    assert laws.main_candidate() != candidate.NAME
     assert laws.load(candidate.NAME).ROLE == "control"
 
 

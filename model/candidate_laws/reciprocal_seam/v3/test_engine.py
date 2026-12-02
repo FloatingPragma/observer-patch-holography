@@ -1,5 +1,6 @@
 """Regressions for native abstentions, equal-length routes and archived v3 journals."""
 import json
+from pathlib import Path
 from unittest import TestCase
 
 import numpy as np
@@ -43,3 +44,21 @@ class VersionedJournalTest(TestCase):
         self.assertEqual(direct["reference_journal_sha256"], prior["journal_sha256"])
         self.assertEqual(direct["journal_sha256"], compiled["journal_sha256"])
         self.assertEqual(compiled["productive_updates"], prior["material_preserving_record_updates"])
+
+
+class DefaultRunTest(TestCase):
+    def test_the_main_candidate_is_compared_with_its_stored_complete_sphere(self):
+        from model.executable_model import laws
+        from ..coupled.native import PILOT_SEED
+        from .runner import compare_with_stored, stored_run
+
+        self.assertEqual(laws.main_candidate(), "reciprocal_seam")
+        run = stored_run(2, PILOT_SEED)
+        self.assertEqual(run["archive"], "level2-seed2026120113.npz")
+        self.assertIsNone(stored_run(2, PILOT_SEED + 1))
+        with np.load(Path(__file__).resolve().parent / "runs" / run["archive"], allow_pickle=False) as archive:
+            rows = archive["primary_rows"]
+        self.assertEqual(compare_with_stored(run, rows, run["journal_sha256"]),
+                         {"archive": run["archive"], "primary_rows_match": True, "journal_match": True})
+        self.assertFalse(compare_with_stored(run, rows, "0" * 64)["journal_match"])
+        self.assertFalse(compare_with_stored(run, rows[::-1], run["journal_sha256"])["primary_rows_match"])

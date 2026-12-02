@@ -48,7 +48,7 @@ detectors and whether they agree.
 
 Our primary focus is to find the correct repair law, the one under which the
 simulated spacetime behaves exactly like ours. Two laws are under test on the
-same carrier: [Interval Echo](model/candidate_laws/interval_echo/README.md),
+same carrier: [Reciprocal Seam](model/candidate_laws/reciprocal_seam/README.md),
 the main candidate, and the [Mamenas-Visser law](model/candidate_laws/mamenas_visser/README.md),
 found by Piotr Mamenas and Maarten Visser. The public experiments and
 simulation data are at [floatingpragma.ai/experiments](https://floatingpragma.ai/experiments/).
@@ -72,7 +72,7 @@ description turns out to look a lot like our world.
 - **Particles that hold together.** A pair of loads written on one seam stays a
   pair, with a probability that a theorem bounds on spheres of any size, and
   it travels from seam to seam. The same law without the agreement energy
-  loses it. OpenWave's maintainers gave the main candidate partial credit for
+  loses it. OpenWave's maintainers gave Interval Echo partial credit for
   particle stability.
 - **A photon candidate.** A charge parked on one cell changes what a probe
   several cells away records, and the opposite charge reverses the response.

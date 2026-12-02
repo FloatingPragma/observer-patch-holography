@@ -7,7 +7,7 @@ from .evidence import JOINT, PREMISES
 
 NAME = 'reciprocal_seam'
 TITLE = 'Reciprocal Seam'
-ROLE = 'experimental'
+ROLE = 'main'
 SUMMARY = ('Reciprocal Seam v3 retains the coupled native measurements and lets each observer '
            'complete a versioned history from mutually enrolled neighbors’ prior readings.')
 LABELLING = CELL_SEAMS

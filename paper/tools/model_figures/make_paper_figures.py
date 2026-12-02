@@ -1,7 +1,7 @@
 """Draws the figures of the executable model for the papers: hardware, particle stability, the cage, one run.
 
 The geometry and the drawing primitives come from make_diagram.py and the carrier files of
-model/executable_model/carriers. The probabilities of the stability figure are computed from the main candidate law,
+model/executable_model/carriers. The probabilities of the stability figure are computed from the reference candidate law,
 model/candidate_laws/contrast_memory_spherical_v1, on the federation of 20 cells; the numbers of the cage figure are
 read from model/experiments/cage/results.json.
 

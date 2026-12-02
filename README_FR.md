@@ -67,7 +67,7 @@ détecteurs et s’ils sont d’accord.
 
 Notre priorité est de trouver la bonne loi de réparation, celle sous laquelle
 l’espace-temps simulé se comporte exactement comme le nôtre. Deux lois sont
-testées sur le même support : [Interval Echo](model/candidate_laws/interval_echo/README.md),
+testées sur le même support : [Reciprocal Seam](model/candidate_laws/reciprocal_seam/README.md),
 le candidat principal, et la [loi de Mamenas-Visser](model/candidate_laws/mamenas_visser/README.md),
 trouvée par Piotr Mamenas et Maarten Visser. Les expériences publiques et les
 données de simulation sont sur [floatingpragma.ai/experiments](https://floatingpragma.ai/experiments/).
@@ -94,8 +94,8 @@ description ressemble beaucoup à notre monde.
 - **Des particules qui tiennent.** Une paire de charges écrite sur une couture
   reste une paire, avec une probabilité qu’un théorème borne sur des sphères de
   toute taille, et elle voyage de couture en couture. La même loi sans
-  l’énergie d’accord la perd. Les responsables d’OpenWave ont accordé au
-  candidat principal un crédit partiel pour la stabilité des particules.
+  l’énergie d’accord la perd. Les responsables d’OpenWave ont accordé à
+  Interval Echo un crédit partiel pour la stabilité des particules.
 - **Un candidat pour le photon.** Une charge garée sur une cellule change ce
   qu’enregistre une sonde à plusieurs cellules de distance, et la charge
   opposée inverse la réponse. Si l’on coupe le champ entre les deux, l’effet
