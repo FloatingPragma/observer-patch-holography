@@ -5,10 +5,12 @@ import unittest
 import numpy as np
 
 from model.experiments.joined_seam.replay import DOUBLE, LOADS, WEAK_UP, WEAK_DOWN
-from ...row_02.herald import quiet_operator
-from ...row_04.free_meter import effects
-from .experiment import PANELS, body_panel, references
-from .phase_probe import IDENTITY, joint_quarters, native_rotations, rotation, service_word, single_change
+from model.candidate_laws.reciprocal_seam.openwave.row_02.herald import quiet_operator
+from model.candidate_laws.reciprocal_seam.openwave.row_04.free_meter import effects
+from model.candidate_laws.reciprocal_seam.openwave.row_26.free_probe.experiment import PANELS, body_panel, references
+from model.candidate_laws.reciprocal_seam.openwave.row_26.free_probe.phase_probe import (
+    IDENTITY, joint_quarters, native_rotations, rotation, service_word, single_change,
+)
 
 
 class WeakProbeTests(unittest.TestCase):

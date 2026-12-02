@@ -4,8 +4,10 @@ import unittest
 
 import numpy as np
 
-from . import measure
-from .experiment import BALANCED_PANELS, PANELS, body_panel, counter_sites, references
+from model.candidate_laws.reciprocal_seam.openwave.row_26.free_probe import measure
+from model.candidate_laws.reciprocal_seam.openwave.row_26.free_probe.experiment import (
+    BALANCED_PANELS, PANELS, body_panel, counter_sites, references,
+)
 
 
 class TestBodyMeasurement(unittest.TestCase):
