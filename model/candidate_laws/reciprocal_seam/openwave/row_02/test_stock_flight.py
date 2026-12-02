@@ -28,3 +28,16 @@ def test_flagged_outputs_and_symmetric_boundary():
         p = sp.Rational(d+1, 2*d)
         assert sp.simplify(flight.flight_limit(p, d) - p) == 0
         assert flight.flight_limit(1, d) == sp.Rational(1, d**2)
+
+
+def test_source_route_starts_at_formation(monkeypatch):
+    # The vacancy contact precedes the birth. Only the two later
+    # exchanges transport the stock from that birth to the distant reader.
+    services = [(1, 0, 4, 0, 1), (2, 0, 1, 0, 2),
+                (3, 0, 2, 1, 1), (4, 2, 3, 1, 1)]
+    monkeypatch.setattr(flight, "open_contacts", lambda rows: ({}, services, {(0, 1): [1, 0]}))
+    cases, _ = flight.select(range(5))
+    assert cases == [(0, 1, 3, [[3, 0, 2], [4, 2, 3]], [])]
+    services[0] = (1, 0, 4, 1, 1)
+    with pytest.raises(ValueError, match="sharp load"):
+        flight.select(range(5))

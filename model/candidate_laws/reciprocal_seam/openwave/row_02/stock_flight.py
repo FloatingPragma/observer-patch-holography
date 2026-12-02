@@ -25,16 +25,33 @@ SIGN = {"-": -1, ".": 0, "+": 1}
 def select(rows):
     _, services, births = open_contacts(rows)
     adjacent = {i: set() for i in rows}
-    origins = {i: i for i in rows}
-    paths = {i: [] for i in rows}
+    # A tag begins at the recorded strict formation. Prebirth contacts
+    # contribute to enrolled adjacency but do not transport a future tag.
+    origins = dict.fromkeys(rows)
+    paths = {}
+    settled = {}
     for depth, a, b, na, nb in services:
         adjacent[a].add(b)
         adjacent[b].add(a)
-        if na == nb == 1:
-            paths[origins[a]].append([depth, a, b])
-            paths[origins[b]].append([depth, b, a])
+        strict = abs(na-nb) == 2
+        for site, load in ((a, na), (b, nb)):
+            previous_depth, incoming = settled.get(site, (0, load))
+            check(previous_depth < depth and 0 <= load <= 2 and incoming == load,
+                  "Contact depth or sharp load contradicts the preceding local service")
+            settled[site] = (depth, 1 if strict else load)
+        if strict:
+            check(a not in paths and b not in paths, "A stock address has two strict births")
+            check(origins[a] is None and origins[b] is None, "A birth replaced a tracked single")
+            origins[a], origins[b] = a, b
+            paths[a], paths[b] = [], []
+        elif na == nb == 1:
+            for sender, receiver in ((a, b), (b, a)):
+                tag = origins[sender]
+                if tag is not None:
+                    paths[tag].append([depth, sender, receiver])
             origins[a], origins[b] = origins[b], origins[a]
-    location = {origin: site for site, origin in origins.items()}
+    location = {origin: site for site, origin in origins.items() if origin is not None}
+    check(len(location) == 2*len(births), "A released tag is unaccounted for")
     cases = []
     disposition = Counter()
     for a, b in births:
