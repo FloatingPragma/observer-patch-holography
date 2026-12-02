@@ -24,7 +24,7 @@ The map on the right is the adjacency matrix of disjoint paths of rungs separate
 
 The gate attains equality. Apply $U$ on each resonant pair $\{|\mathrm{upper},n\rangle,|\mathrm{lower},n-d\rangle\}$, fix each unpaired boundary state and prepare the positive normalized sine vector on a longest path. Both ideal-reference amplitudes then add with equal phase at every final rung. The same gate can conserve code charge when the reservoir is assigned $Q(n)=-\mathrm{sign}(d)\lfloor n/|d|\rfloor$ in units where lower has charge −1. A phase-coherent superposition across different charge labels requires a charge reference for that preparation. The upper bound allows arbitrary coherent preparations, including this attaining one. A component gap assigned to the gate and the countercharge labels are calibration inputs.
 
-| Absolute gap in rungs | Maximum reference fidelity |
+| Hypothesized absolute gap in rungs | Maximum entanglement fidelity to the six-pulse turn |
 |---|---:|
 | 0 | 1 |
 | 1 | 0.904508497187 |
