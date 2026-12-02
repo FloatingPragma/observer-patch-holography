@@ -14,4 +14,13 @@ A second control prices every load by the same increment. It tests whether
 all closed work readings, including signed particle and hole comparisons,
 determine how the measured pair cost splits between the two changes. All
 costs are in native weight half-units. No physical energy scale is supplied.
+
+On the same cuts consider every ordered choice of a second enrolled neighbor
+at either end. Require distinct compensators of observed load one and exactly
+one enrolled edge across the two switch pairs, the forming seam. Swap whole
+stocks against the compensators using separate existing weights initially at
+two half-units. Compare neither, either and both switches in both orders. The
+site apparatus predicts zero mixed weight gain and the bond apparatus minus
+one half-unit. Test flipped loads, boundary refusals and return strokes. Count
+every candidate and retain the selection failures and all mixed-gain outcomes.
 """
