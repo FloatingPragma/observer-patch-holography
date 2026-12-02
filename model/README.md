@@ -28,9 +28,9 @@ this integer: levels 201, 202 and 203 give vacuum rates of 110.53, 55.27 and 27.
 km/s/Mpc. The smaller replays retain their declared levels. [Finite census](executable_model/spherical_carrier.py)
 
 Run `python -m model cosmology` for the exact inventory and the
-conditional horizon, vacuum and comoving-clock values. The area and horizon
-identification gives an entropy of **3.369254034 × 10¹²² nats** and
-**Λ ≈ 1.070823 × 10⁻⁵² m⁻²**. The vacuum rate is **55.26745 km/s/Mpc**.
+conditional horizon, vacuum and comoving-clock values. The screen area
+A = 20 × 4²⁰² P⋆ ℓ_P² ≈ **3.52057 × 10⁵³ m²**, identified with one de Sitter
+horizon, gives **Λ = 12π/A ≈ 1.070823 × 10⁻⁵² m⁻²**. The vacuum rate is **55.26745 km/s/Mpc**.
 With the Planck benchmark matter fraction 0.3153, the stated flat
 dust-plus-vacuum history gives **66.7912 km/s/Mpc** at the present epoch
 and a comoving proper age of **13.9183 Gyr**. The vacuum horizon time is
@@ -38,8 +38,8 @@ and a comoving proper age of **13.9183 Gyr**. The vacuum horizon time is
 fit places the predicted amplitude 4.28 posterior standard deviations below its
 mean, and the present rate lies 1.2 standard deviations below Planck's 67.4 ± 0.5
 and 6.0 below the distance ladder's 73.04 ± 1.04.
-The physical claim requires the calibrated area entropy and the measured
-correctable capacity to describe the same horizon records.
+The physical claim requires the calibrated cell area and the identification
+of the whole screen with one de Sitter horizon.
 [Executable postdictions](cosmology.py) ·
 [Horizon implication](../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean)
 

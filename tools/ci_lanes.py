@@ -89,7 +89,6 @@ def einstein_lanes() -> list[Lane]:
 LANES: tuple[Lane, ...] = (
     # ------------------------------------------------------------------
     # Push tier, root requirements: code/ replays and their controls.
-    pytest_lane("capacity_readback", 1, "code/capacity_readback -W error", env={"OPENBLAS_NUM_THREADS": "1"}),
     lane("causal_poset_archive", "push", "root", 2,
          "python evidence/source_net_causal_poset/verify_causal_poset_archive.py", env=BLAS1),
     pytest_lane("collar_gap", 1, "code/yang_mills/test_collar_gap_certificate.py "
@@ -117,6 +116,7 @@ LANES: tuple[Lane, ...] = (
          "python code/angular_sprint/kinetic_form_selection_certificate.py --verify",
          "python code/angular_sprint/verify_kinetic_form_selection_independent.py "
          "--receipt code/angular_sprint/runtime/kinetic_form_selection_receipt.json"),
+    pytest_lane("level202_screen", 0.5, "code/cosmology/level202_screen -W error", env={"OPENBLAS_NUM_THREADS": "1"}),
     pytest_lane("m1_interfaces", 1, "code/m1_interfaces"),
     pytest_lane("m1_necessity", 1.5, "code/m1_necessity"),
     pytest_lane("m1_operational_clocks", 1, "code/m1_operational_clocks"),

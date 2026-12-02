@@ -60,7 +60,7 @@ Le matériel est fixé. On prend les vingt triangles d’un icosaèdre et on div
 chacun en quatre triangles plus petits, encore et encore. Chaque triangle abrite
 un observateur : une petite cellule à douze ports, dont trois font face à ses
 voisins. Notre Univers est la sphère divisée 202 fois, avec
-20 × 4²⁰² ≈ 8,3 × 10¹²² observateurs.
+20 × 4²⁰² ≈ 8,3 × 10¹²² observateurs. Cette taille fixe fait partie des prémisses.
 
 Le logiciel est la loi de réparation, l’unique règle locale par laquelle des
 observateurs voisins règlent leurs désaccords. Le candidat principal est la
@@ -227,9 +227,7 @@ la construction peut échouer.
   et aux [particules](paper/deriving_the_particle_zoo_from_observer_consistency.pdf).
   L’[index des articles](paper/README.md) et l’[ensemble des articles](docs/PAPER_SET.md)
   donnent chaque article et son rôle.
-- **Les articles compagnons** portent des résultats ciblés. Le programme de capacité demande si la capacité
-  publique attribuée à l’Univers s’accorde avec celle reconstruite depuis
-  l’intérieur. Ces calculs de constantes, comme celui de la structure fine,
+- **Les articles compagnons** portent des résultats ciblés. Les calculs de constantes, comme celui de la structure fine,
   ont un statut diagnostique.
 
 ## Où se trouvent les choses

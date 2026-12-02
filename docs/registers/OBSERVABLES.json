@@ -707,9 +707,9 @@
    "kind": "observable",
    "name": "Proper time and time dilation",
    "category": "Spacetime",
-   "status": "Partial",
+   "status": "Conditional",
    "what": "Proper time is the time a clock records along its own path; a clock that travels and returns shows less elapsed time.",
-   "why": "OPH measures time by counting events, so the counts along different paths have to reproduce relativistic time dilation at reunion.",
+   "why": "Count clocks on declared source histories converge to proper-time ratios and accumulate the proper duration of a worldline, so a clock that travels and returns reads less, conditional on the count-volume and physical-spacetime premises.",
    "premises": [
     "PR-15",
     "PR-16",
@@ -732,42 +732,13 @@
     "Lean/Geometry/WorldlineHopTransport.lean",
     "Lean/QFT/SourceRecurrenceClock.lean",
     "Lean/Time/ObserverHistory.lean",
-    "Lean/Time/ClockReadout.lean",
-    "Lean/Time/JointClockReference.lean"
+    "Lean/Time/ClockReadout.lean"
    ],
-   "model": [
-    "model/evaluation/SCORECARD.md",
-    "model/experiments/interval_echo_optics/README.md",
-    "model/experiments/interval_echo_optics/results.json",
-    "model/candidate_laws/interval_echo/RESULTS.json",
-    "model/candidate_laws/interval_echo/reunions.npz",
-    "model/candidate_laws/interval_echo/SPEC.md",
-    "model/experiments/interval_echo_clock/PUBLICATION.md",
-    "model/experiments/interval_echo_clock/publication.json",
-    "model/experiments/interval_echo_clock/reference_exchange/joint_time/README.md",
-    "model/experiments/interval_echo_clock/reference_exchange/joint_time/records.json",
-    "model/experiments/interval_echo_clock/CAPACITY.md",
-    "model/experiments/interval_echo_clock/capacity.json",
-    "model/experiments/interval_echo_clock/results.json",
-    "model/experiments/interval_echo_clock/replication.json",
-    "model/experiments/interval_echo_clock/README.md",
-    "model/experiments/interval_echo_clock/DURATION.md",
-    "model/experiments/interval_echo_clock/duration.json",
-    "model/experiments/interval_echo_consensus/standard_observers.py",
-    "model/experiments/interval_echo_consensus/modular_standard.json",
-    "model/candidate_laws/interval_echo/openwave/row_27_metric/frequency_link/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_27_metric/frequency_link/PROOF.md",
-    "model/candidate_laws/interval_echo/openwave/row_27_metric/frequency_link/native.py",
-    "model/candidate_laws/interval_echo/openwave/row_27_metric/frequency_link/readout.py",
-    "model/candidate_laws/interval_echo/openwave/row_27_metric/frequency_link/measure.py",
-    "model/candidate_laws/interval_echo/openwave/row_27_metric/frequency_link/results.json.gz",
-    "model/candidate_laws/interval_echo/openwave/row_27_metric/frequency_link/test_link.py",
-    "model/candidate_laws/interval_echo/openwave/row_21_boost/moving_clock/README.md"
-   ],
+   "model": [],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
-    "flagship/from_observer_consensus_to_standard_physics.pdf",
-    "paper/executable_observer_construction.pdf"
+    "paper/observers_are_all_you_need.pdf",
+    "flagship/from_observer_consensus_to_standard_physics.pdf"
    ]
   },
   {
@@ -1074,8 +1045,7 @@
     "model/candidate_laws/interval_echo/openwave/row_26_newton/mobile_mediator/thermal_range/README.md"
    ],
    "papers": [
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
-    "cosmology/oph_dark_matter_paper.tex"
+    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
    ]
   },
   {
@@ -1146,8 +1116,7 @@
    ],
    "model": [],
    "papers": [
-    "paper/observers_are_all_you_need.pdf",
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
+    "paper/observers_are_all_you_need.pdf"
    ]
   },
   {
@@ -1540,16 +1509,12 @@
    ],
    "lean": [],
    "model": [
-    "code/capacity_readback/F_READBACK_SPEC.md",
-    "code/capacity_readback/horizon_record_attachment_verdict.py",
-    "code/capacity_readback/runtime/horizon_record_attachment_verdict.json",
     "code/geometry/collar_recoverability_receipts.py",
     "code/geometry/test_collar_recoverability_receipts.py",
     "code/geometry/runs/collar_recoverability_analytic_finite_proxy.json"
    ],
    "papers": [
     "cosmology/oph_black_hole_information_ledger.pdf",
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
     "cosmology/oph_black_hole_information_ledger.tex"
    ]
   },
@@ -2102,7 +2067,6 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/cycle_flux/results.json"
    ],
    "papers": [
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
     "paper/screen_microphysics_and_observer_synchronization.pdf"
    ]
   },
@@ -2315,9 +2279,7 @@
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/README.md",
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/results.json"
    ],
-   "papers": [
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "holonomy",
@@ -2408,7 +2370,6 @@
    ],
    "papers": [
     "paper/observers_are_all_you_need.pdf",
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
     "flagship/from_observer_consensus_to_standard_physics.pdf",
     "paper/reality_as_consensus_protocol.pdf"
    ]
@@ -3907,8 +3868,7 @@
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md"
    ],
    "papers": [
-    "extra/koide_identity_from_positive_c3_face_circulants.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
+    "extra/koide_identity_from_positive_c3_face_circulants.pdf"
    ]
   },
   {
@@ -3951,8 +3911,7 @@
     "claims/frozen_prediction_register.json",
     "extra/koide_identity_from_positive_c3_face_circulants.pdf",
     "evidence/custody/falsification/frozen_targets/fz10_2026-07-28/frozen_target_koide_conditional_tau_2026-07-28.md",
-    "evidence/custody/falsification/frozen_targets/fz10_2026-07-28/koide_balance_comparison_frozen_2026-07-28.json",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
+    "evidence/custody/falsification/frozen_targets/fz10_2026-07-28/koide_balance_comparison_frozen_2026-07-28.json"
    ]
   },
   {
@@ -4027,9 +3986,7 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json"
    ],
    "papers": [
-    "docs/EMPIRICAL_STATUS.md",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
+    "docs/EMPIRICAL_STATUS.md"
    ]
   },
   {
@@ -4076,9 +4033,7 @@
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/periodic_marks/README.md",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/ACTIVE_BACKBONE.md"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
-   ]
+   "papers": []
   },
   {
    "id": "quark-masses",
@@ -4646,7 +4601,7 @@
    "category": "Cosmology",
    "status": "Partial",
    "what": "The cosmological constant Lambda drives the late-time acceleration of cosmic expansion; its value is about 10⁻¹²² in Planck units.",
-   "why": "On the observation-selected level-202 carrier the calibrated screen area gives 2.797289212 times 10⁻¹²² in Planck units, so the integer is a calibration and the amplitude within that level tests the pixel and the horizon identification.",
+   "why": "The level-202 sphere of 20 times 4 to the 202 cells with the calibrated cell area, identified with one de Sitter horizon, gives Lambda = 12 pi / A_202 = 2.797289212 times 10⁻¹²² in Planck units, which tests the cell area and the horizon identification.",
    "premises": [
     "PR-205",
     "PR-17",
@@ -4668,11 +4623,7 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/results.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/README.md",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity.json",
-    "code/capacity_readback/runtime/horizon_record_attachment_verdict.json",
     "code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md",
-    "code/capacity_readback/F_READBACK_SPEC.md",
-    "code/capacity_readback/correctable_public_record_capacity.py",
-    "code/capacity_readback/test_correctable_public_record_capacity.py",
     "code/cosmology/edge_center_clock_certificate.py",
     "code/cosmology/manifests/edge_center_clock_certificate.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/cut_code.py",
@@ -4683,8 +4634,8 @@
     "code/cosmology/screen_coherence/level202_distance_redshift.json",
     "code/cosmology/screen_coherence/level202_vacuum_density.json",
     "code/cosmology/screen_coherence/level202_gravimeter.json",
-    "code/capacity_readback/runtime/level202_chronometers.json",
-    "code/capacity_readback/runtime/level202_chronometer_windows.json",
+    "code/cosmology/level202_screen/runtime/level202_chronometers.json",
+    "code/cosmology/level202_screen/runtime/level202_chronometer_windows.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity_distances.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/sky.json",
@@ -4794,8 +4745,8 @@
     "code/cosmology/screen_coherence/level202_clocks.json",
     "code/cosmology/screen_coherence/level202_distance_redshift.json",
     "code/cosmology/screen_coherence/level202_echo_reach.json",
-    "code/capacity_readback/runtime/level202_chronometers.json",
-    "code/capacity_readback/runtime/level202_chronometer_windows.json"
+    "code/cosmology/level202_screen/runtime/level202_chronometers.json",
+    "code/cosmology/level202_screen/runtime/level202_chronometer_windows.json"
    ],
    "papers": [
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
@@ -4894,8 +4845,8 @@
     "code/cosmology/screen_coherence/distance_redshift.json",
     "code/cosmology/screen_coherence/observer_zero_expansion.json",
     "code/cosmology/screen_coherence/level202_distance_redshift.json",
-    "code/capacity_readback/runtime/level202_chronometers.json",
-    "code/capacity_readback/runtime/level202_chronometer_windows.json"
+    "code/cosmology/level202_screen/runtime/level202_chronometers.json",
+    "code/cosmology/level202_screen/runtime/level202_chronometer_windows.json"
    ],
    "papers": [
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf"
@@ -5956,25 +5907,19 @@
    "category": "Dark Sector",
    "status": "Conditional",
    "what": "The dark-energy equation of state w is pressure over density; a cosmological constant has w = -1 and no evolution.",
-   "why": "With the level-202 census fixed, w + 1 is one third of the epoch drift of ln P, and through the grain relation the optical-clock bound on alpha drift gives w0 + 1 = (3.9 ± 4.3) times 10⁻¹¹.",
+   "why": "A fixed level-202 screen with a fixed cell area gives a cosmological constant, w = -1 at every epoch, so a confirmed evolving w would contradict the screen with its cell-area calibration and horizon identification.",
    "premises": [
-    "PR-104",
-    "PR-139",
-    "PR-205"
+    "PR-205",
+    "PR-17",
+    "PR-207"
    ],
-   "lean": [
-    "Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean"
-   ],
+   "lean": [],
    "model": [
     "model/cosmology.py",
     "model/cosmology_relations.py",
     "code/cosmology/fixed_capacity_wlaw/README.md",
     "code/cosmology/fixed_capacity_wlaw/official_desi_dr2_chain_audit.py",
     "code/cosmology/fixed_capacity_wlaw/runtime/official_desi_dr2_fz13_retrospective.json",
-    "code/cosmology/fixed_capacity_wlaw/capacity_alpha_tangent.py",
-    "code/cosmology/fixed_capacity_wlaw/runtime/capacity_alpha_tangent_retrospective.json",
-    "code/cosmology/fixed_capacity_wlaw/capacity_alpha_interval_certificate.py",
-    "code/cosmology/fixed_capacity_wlaw/verify_capacity_alpha_interval_certificate.py",
     "code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md",
     "code/cosmology/fixed_capacity_wlaw/FZ13_REGISTRATION_PROPOSAL.md"
    ],
@@ -6199,11 +6144,7 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/independent_post_echo_field/records.json.gz",
     "model/candidate_laws/mamenas_visser/openwave/row_02/independent_post_echo_field/__main__.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-    "paper/executable_observer_construction.tex"
-   ]
+   "papers": []
   },
   {
    "id": "ow-03-de-broglie-clock",
@@ -6385,9 +6326,7 @@
     "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_05/handed_relay/results.json"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-06-angular-momentum",
@@ -6636,10 +6575,7 @@
     "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/results.json",
     "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-09-neutrinos",
@@ -6881,8 +6817,6 @@
     "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/local_research/herald.json"
    ],
    "papers": [
-    "paper/executable_observer_construction.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
     "flagship/from_observer_consensus_to_standard_physics.pdf"
    ]
   },
@@ -6922,9 +6856,7 @@
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/charged_partner/readback.py",
     "model/candidate_laws/interval_echo/openwave/row_10_oscillations/theory/charged_tags/counts.json"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-11-lepton-spectrum",
@@ -7070,9 +7002,7 @@
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/released_product/records.json",
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/released_product/test_product.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-14-baryon-ordering-profile",
@@ -7114,10 +7044,7 @@
     "model/candidate_laws/interval_echo/openwave/row_14_profile/recoil_radius/storage.py",
     "model/candidate_laws/interval_echo/openwave/row_14_profile/recoil_radius/test_radius.py"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
-    "paper/executable_observer_construction.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-15-baryon-exact-masses",
@@ -7143,9 +7070,7 @@
     "model/candidate_laws/interval_echo/openwave/row_15_common_unit/momentum.py",
     "model/candidate_laws/interval_echo/openwave/row_15_common_unit/test_ratio.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-16-deuteron",
@@ -7189,10 +7114,7 @@
     "model/candidate_laws/interval_echo/openwave/row_16_binding/signed_pair/test_signed_pair.py",
     "model/candidate_laws/interval_echo/openwave/row_17_nuclei/sign_fragments/collisions.json"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf",
-    "paper/executable_observer_construction.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-17-nuclear-structure",
@@ -7254,9 +7176,7 @@
     "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESULTS.json",
     "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/INITIAL_BANKS.json.gz"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-18-mesons",
@@ -7285,9 +7205,7 @@
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/pair_spectroscopy/records.npz",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/mobile_string/pair_spectroscopy/test_spectroscopy.py"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-19-dark-matter-candidate",
@@ -7429,8 +7347,7 @@
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/PAIRED_GEOMETRY_RESULTS.md"
    ],
    "papers": [
-    "paper/executable_observer_construction.pdf",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
+    "paper/executable_observer_construction.pdf"
    ]
   },
   {
@@ -7716,10 +7633,7 @@
     "model/candidate_laws/mamenas_visser/openwave/row_22/matched_bridge_phase_residual/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_22/matched_bridge_phase_residual/verify.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf",
-    "paper/executable_observer_construction.tex"
-   ]
+   "papers": []
   },
   {
    "id": "ow-23-running-coupling",
@@ -7773,9 +7687,7 @@
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/relaxed_charge/virial.json.gz",
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/relaxed_charge/virial.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "ow-24-muon-decay",
@@ -7872,11 +7784,7 @@
     "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/test_transfer.py"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-    "paper/executable_observer_construction.pdf",
-    "paper/executable_observer_construction.tex"
-   ]
+   "papers": []
   },
   {
    "id": "ow-25-beta-decay",
@@ -8094,7 +8002,7 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "Distant supernovae and the CMB show that cosmic expansion accelerates, consistent with a small positive cosmological constant.",
-   "why": "With an identified physical horizon and the stated length and ruler calibrations, the constant-vacuum branch is compatible with the 13 DESI distances. Identifying the horizon and its capacity from observer records remains open.",
+   "why": "With an identified physical horizon and the stated length and ruler calibrations, the constant-vacuum branch is compatible with the 13 DESI distances; identifying that horizon from observer records is a separate premise.",
    "premises": [],
    "lean": [
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/Distributed.lean",
@@ -8456,9 +8364,7 @@
     "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/RESULTS.json"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ]
+   "papers": []
   },
   {
    "id": "emp-colour-deconf",
@@ -8574,12 +8480,11 @@
    "category": "Cosmology",
    "status": "Partial",
    "what": "The entropy of a de Sitter horizon is one quarter of its proper area in Planck units.",
-   "why": "The level-202 census and the displayed area calibration assign the horizon 3.369254034 times 10¹²² nats, and its identification as a correctable public-record capacity is a separate premise.",
+   "why": "The level-202 screen area identified with one de Sitter horizon fixes its quarter-area entropy, and no count of screen records derives that entropy.",
    "premises": [
     "PR-205",
     "PR-17",
-    "PR-207",
-    "PR-105"
+    "PR-207"
    ],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"
@@ -9015,9 +8920,7 @@
     "model/experiments/interval_echo_gauge/matter_class/ring_current/independent_probe/readback.py",
     "model/experiments/interval_echo_gauge/matter_class/ring_current/independent_probe/counts.npz"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
-   ],
+   "papers": [],
    "statement": "A matter candidate is a pair (S, M): S a stratum of the classified compact locus of the fourteen-parameter equivariant Jacobi variety on the twelve-port carrier, and M a nonempty Z/2-graded complex module of the complexified semisimple bracket at S with zero abelian charges and total dimension at most twelve. The grammar, budget and decision rule are frozen in code/b15_matter_freeze/matter_class_freeze_v1.json.",
    "premise_kind": "declared"
   },
@@ -9686,9 +9589,7 @@
     "model/experiments/interval_echo_consensus/local_interface/modal_slots/shared_vote/measure.py",
     "model/experiments/interval_echo_consensus/local_interface/modal_slots/shared_vote/test_vote.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ],
+   "papers": [],
    "statement": "The joint index space of a two-observer regional construction is the Cartesian product of the two observers' label alphabets, with committed instances Fin 13 x Fin 14 for pair (86, 88) and Fin 13 x Fin 13 for pair (86, 247).",
    "premise_kind": "declared"
   },
@@ -9725,9 +9626,7 @@
     "model/experiments/interval_echo_consensus/local_interface/modal_slots/shared_vote/measure.py",
     "model/experiments/interval_echo_consensus/local_interface/modal_slots/shared_vote/test_vote.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ],
+   "papers": [],
    "statement": "The region system of the committed net is the four-region diamond bot < left, right < top, with the scalars at the bottom, the two slot-factor algebras at the sides and the joint algebra at the top.",
    "premise_kind": "declared"
   },
@@ -9767,9 +9666,7 @@
     "model/experiments/interval_echo_consensus/local_interface/modal_slots/shared_vote/measure.py",
     "model/experiments/interval_echo_consensus/local_interface/modal_slots/shared_vote/test_vote.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ],
+   "papers": [],
    "statement": "Two observers of a pair are read as the two tensor factors of the joint carrier through A -> A (x) 1 and B -> 1 (x) B. For the support-disjoint pair (86, 247) the split rests on a kernel-checked disjointness theorem; the designated pair (86, 88) has overlapping supports.",
    "premise_kind": "declared"
   },
@@ -10135,12 +10032,10 @@
    "category": "Physical premises",
    "status": "Open",
    "what": "The screen-load line and the electroweak scalar order-unit line are one quantity under a refinement-natural readout.",
-   "why": "It relates screen load to the electroweak scale; with the level-202 census the archived capacity bridge built on it gives v = 248.21 GeV, 0.81 percent above the measured value.",
+   "why": "It would identify the screen load with the electroweak scale.",
    "premises": [],
    "lean": [],
-   "model": [
-    "code/capacity_readback/manifests/n_closure_branch_certificate.json"
-   ],
+   "model": [],
    "papers": [
     "claims/physical_identification_registry.json"
    ],
@@ -11294,8 +11189,7 @@
     "model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/two_point/test_two_point.py"
    ],
    "papers": [
-    "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf",
-    "paper/executable_observer_construction.pdf"
+    "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf"
    ],
    "statement": "For a stable asymptotic interpretation, Q1 requires positive-energy quantization on a physical Hilbert space, Q2 a positive-residue isolated one-particle contribution to the spectral measure, and Q3 the scattering or asymptotic hypotheses of the specified phase.",
    "premise_kind": "derivable"
@@ -11694,7 +11588,6 @@
    "model": [
     "model/cosmology.py",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
-    "code/capacity_readback/runtime/horizon_record_attachment_verdict.json",
     "model/candidate_laws/interval_echo/openwave/row_28_acceleration/capacity.json",
     "code/cosmology/screen_coherence/observer_zero_capacity.json",
     "code/cosmology/screen_coherence/observer_zero_reach.json",
@@ -12195,14 +12088,13 @@
    "category": "Physical premises",
    "status": "Partial",
    "what": "Screen cells are independent record carriers, so the total record count of the screen is the product of the per-cell counts.",
-   "why": "The level-202 allocation of P/4 nats per cell is not the logarithm of an integer cell alphabet, so this product reading cannot give the census capacity, which needs a code across cells.",
+   "why": "The product reading combines per-cell record counts into one screen count.",
    "premises": [],
    "lean": [
     "model/experiments/interval_echo_consensus/screen_count/Checkpoint.lean",
     "model/experiments/interval_echo_consensus/screen_count/Product.lean"
    ],
    "model": [
-    "code/capacity_readback/F_CONSTRUCTION_2026-07-14.md",
     "model/experiments/interval_echo_consensus/screen_count/CHECKPOINT.md",
     "model/experiments/interval_echo_consensus/screen_count/CONTINUATIONS.md",
     "model/experiments/interval_echo_consensus/screen_count/PROTOCOL.md",
@@ -12242,13 +12134,12 @@
    "category": "Construction choices",
    "status": "Demonstrated",
    "what": "Which observer groups make a record public is fixed before evaluation and never switched between definitions after results are seen.",
-   "why": "It keeps the public-record capacity count free of post-hoc choices, which the capacity readback needs.",
+   "why": "It keeps the public-record capacity count free of post-hoc choices.",
    "premises": [],
    "lean": [
     "model/experiments/interval_echo_consensus/publication_tree/authorized_sets/Access.lean"
    ],
    "model": [
-    "code/capacity_readback/F_READBACK_SPEC.md",
     "code/cosmology/guarded_slab/energy_exchange/README.md",
     "code/cosmology/guarded_slab/energy_exchange/protocol.json",
     "code/cosmology/guarded_slab/energy_exchange/energy_routes.py",
@@ -12272,15 +12163,13 @@
    "category": "Physical premises",
    "status": "Partial",
    "what": "A specified observer instrument identifies its record capacity from reachable terminal records with full decodability certificates.",
-   "why": "A horizon attachment requires a capacity measured on the same recoverable records and admitted continuations.",
+   "why": "The public capacity theorems read the capacity from the same recoverable records and admitted continuations.",
    "premises": [],
    "lean": [
     "model/experiments/interval_echo_consensus/screen_count/Checkpoint.lean",
     "model/experiments/interval_echo_consensus/screen_count/Product.lean"
    ],
    "model": [
-    "code/capacity_readback/F_READBACK_SPEC.md",
-    "code/capacity_readback/correctable_public_record_capacity.py",
     "model/experiments/interval_echo_consensus/screen_count/CHECKPOINT.md",
     "model/experiments/interval_echo_consensus/screen_count/CONTINUATIONS.md",
     "model/experiments/interval_echo_consensus/screen_count/PROTOCOL.md",
@@ -12328,8 +12217,6 @@
     "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/seam_flags/Loop.lean"
    ],
    "model": [
-    "code/capacity_readback/F_CONSTRUCTION_2026-07-14.md",
-    "code/capacity_readback/capacity_semantics_menu_certificate.py",
     "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/PROTOCOL.md",
     "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/README.md",
     "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/VETO_PROTOCOL.md",
@@ -12863,9 +12750,7 @@
     "model/experiments/interval_echo_gauge/singlet_flight/gateway_meter/measure.py",
     "model/experiments/interval_echo_gauge/singlet_flight/gateway_meter/test_gateway.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ],
+   "papers": [],
    "statement": "The finite data that the gateway and loop-vacuum lemmas take as inputs are those of Interval Echo: the gateway columns of the isolated-cell triplet projector have Gram diagonal 1/4, antipodal entries -1/4 and other entries plus or minus 1/(4 sqrt 5) on the stored 20-, 80- and 320-cell boards, and on the ordered excess-vacancy sector the triangular-exchange read obeys 0 <= A_{r,ab} <= P_r with P_r the vacancy-at-root projector.",
    "premise_kind": "derivable"
   },
@@ -12932,9 +12817,7 @@
     "model/experiments/interval_echo_lepton_register/phase_feedback/README.md",
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md"
    ],
-   "papers": [
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
-   ],
+   "papers": [],
    "statement": "The singlet and centred-plane coefficients of the charged-lepton register carry the branch weights idle 1 - p, agree p/2 and each oriented repair p/4, with equal activity in the two factors.",
    "premise_kind": "derivable"
   },
@@ -13002,9 +12885,7 @@
     "model/candidate_laws/interval_echo/openwave/row_03_clock/emitted_material/measure.py",
     "model/candidate_laws/interval_echo/openwave/row_03_clock/emitted_material/test_emitted_clock.py"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ],
+   "papers": [],
    "statement": "The state of a free body of declared mass carries the plane-wave phase p.x - E t of its four-momentum, and free evolution is translation along a declared frame worldline acting on wave functions by precomposition. The physical reading takes the phase rate along the worldline as the internal clock of the body and the spatial phase gradient as its momentum readout.",
    "premise_kind": "derivable"
   },
@@ -13527,9 +13408,7 @@
     "model/experiments/interval_echo_consensus/publication_rate/wait.py",
     "model/experiments/interval_echo_consensus/publication_rate/waits.json.gz"
    ],
-   "papers": [
-    "paper/executable_observer_construction.pdf"
-   ],
+   "papers": [],
    "statement": "Publicization of records acts on the observer algebra as the conditional-expectation generator L = gamma (E - id), where E is the pinching onto a finite projective record partition and gamma >= 0 a common repair rate, written in GKSL form with the partition projectors as jump operators; several collars act with nonnegative rates.",
    "premise_kind": "derivable"
   },
@@ -13910,7 +13789,7 @@
    "category": "Calibration inputs",
    "status": "Demonstrated",
    "what": "The declared cosmological carrier is the uniform level-202 icosahedral refinement with one echosahedron per refined triangle.",
-   "why": "Compared astronomical distance and clock records select this unique integer on the calibrated branch and fix an exact census of 20 times 4 to the 202 cells.",
+   "why": "The level-202 sphere has an exact census of 20 times 4 to the 202 cells, and its vacuum rate is the only integer-level rate in the band admitted by BAO distances and stellar ages.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean",
@@ -13956,7 +13835,7 @@
    "category": "Physical premises",
    "status": "Open",
    "what": "The calibrated area of the level-202 screen is the area of the de Sitter causal horizon that its observers measure.",
-   "why": "With it the census and the pixel give Lambda times the cell area as 12 pi divided by the cell count, without the record-capacity identification.",
+   "why": "With it the cell count and the calibrated cell area give Lambda = 12 pi / A_202.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean"

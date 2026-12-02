@@ -88,7 +88,7 @@ The requirement constrains a world and its self-description together. A finite o
 
 Nothing outside supplies the description. Asking what switched the universe on assumes an outside to switch it on from. The demand that picks out this object is the demand that there is no outside. Anybody asking has to supply the outside themselves. Every outside anybody has supplied has needed one of its own.
 
-Chapter twenty-nine gives two examples of what observers can do with a self-description. The local grain and fine-structure constant have a return map on a declared branch. The level of the cosmological sphere is inferred from distance and clock records. Once observers have selected that integer, the finite geometry fixes the cell count and an independently verified horizon capacity would fix the vacuum term.
+Chapter twenty-nine gives two examples of what observers can do with a self-description. The local grain and fine-structure constant have a return map on a declared branch. The cosmological sphere is the level-202 screen, the one level that distance and clock records admit, and its cell count and calibrated area fix the vacuum term.
 
 ## Three orders
 

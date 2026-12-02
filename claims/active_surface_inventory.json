@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4266,
+  "surface_count": 4261,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -136,6 +136,11 @@
       "allowlisted": false
     },
     {
+      "path": "paper/tex_fragments/CONSERVED_MODULAR_COMPLETION.tex",
+      "glob": "paper/tex_fragments/*.tex",
+      "allowlisted": false
+    },
+    {
       "path": "paper/tex_fragments/CROSSING_READ_AREA_LAW.tex",
       "glob": "paper/tex_fragments/*.tex",
       "allowlisted": false
@@ -181,12 +186,12 @@
       "allowlisted": false
     },
     {
-      "path": "paper/tex_fragments/INTERPRETATION_CONVENTIONS.tex",
+      "path": "paper/tex_fragments/FINITE_SURVEY_CURVATURE.tex",
       "glob": "paper/tex_fragments/*.tex",
       "allowlisted": false
     },
     {
-      "path": "paper/tex_fragments/INTERVAL_ECHO_REGIONAL_MODULAR_WARD.tex",
+      "path": "paper/tex_fragments/INTERPRETATION_CONVENTIONS.tex",
       "glob": "paper/tex_fragments/*.tex",
       "allowlisted": false
     },
@@ -196,17 +201,7 @@
       "allowlisted": false
     },
     {
-      "path": "paper/tex_fragments/NATIVE_COMMON_GEOMETRY.tex",
-      "glob": "paper/tex_fragments/*.tex",
-      "allowlisted": false
-    },
-    {
       "path": "paper/tex_fragments/NATIVE_GEOMETRIC_SOURCE_IDENTIFIABILITY.tex",
-      "glob": "paper/tex_fragments/*.tex",
-      "allowlisted": false
-    },
-    {
-      "path": "paper/tex_fragments/NATIVE_OVERLAP_STRESS.tex",
       "glob": "paper/tex_fragments/*.tex",
       "allowlisted": false
     },
@@ -261,7 +256,7 @@
       "allowlisted": false
     },
     {
-      "path": "paper/tex_fragments/PARTICLES_CONTRAST_MEMORY_BOUND_OBJECTS.tex",
+      "path": "paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex",
       "glob": "paper/tex_fragments/*.tex",
       "allowlisted": false
     },
@@ -512,6 +507,11 @@
     },
     {
       "path": "paper/tex_fragments/THEORY_CONTRAST_MEMORY_HYPOTHESIS.tex",
+      "glob": "paper/tex_fragments/*.tex",
+      "allowlisted": false
+    },
+    {
+      "path": "paper/tex_fragments/TIMING_RECORD_IMAGES.tex",
       "glob": "paper/tex_fragments/*.tex",
       "allowlisted": false
     },
@@ -801,32 +801,27 @@
       "allowlisted": false
     },
     {
-      "path": "book/42-chapter-41.md",
+      "path": "book/42-epilogue.md",
       "glob": "book/*.md",
       "allowlisted": false
     },
     {
-      "path": "book/43-epilogue.md",
+      "path": "book/43-appendix-a.md",
       "glob": "book/*.md",
       "allowlisted": false
     },
     {
-      "path": "book/44-appendix-a.md",
+      "path": "book/44-appendix-b.md",
       "glob": "book/*.md",
       "allowlisted": false
     },
     {
-      "path": "book/45-appendix-b.md",
+      "path": "book/45-appendix-c.md",
       "glob": "book/*.md",
       "allowlisted": false
     },
     {
-      "path": "book/46-appendix-c.md",
-      "glob": "book/*.md",
-      "allowlisted": false
-    },
-    {
-      "path": "book/47-appendix-d.md",
+      "path": "book/46-appendix-d.md",
       "glob": "book/*.md",
       "allowlisted": false
     },
@@ -897,11 +892,6 @@
     },
     {
       "path": "docs/VIBE_TUTORIAL.md",
-      "glob": "docs/**/*.md",
-      "allowlisted": false
-    },
-    {
-      "path": "docs/archive/global_capacity_selection/README.md",
       "glob": "docs/**/*.md",
       "allowlisted": false
     },
@@ -20306,11 +20296,6 @@
       "allowlisted": false
     },
     {
-      "path": "Lean/ObserverPatchHolography/CapacityClosurePrinciple.lean",
-      "glob": "Lean/ObserverPatchHolography/**/*.lean",
-      "allowlisted": false
-    },
-    {
       "path": "Lean/ObserverPatchHolography/CapacityFixedPoint.lean",
       "glob": "Lean/ObserverPatchHolography/**/*.lean",
       "allowlisted": false
@@ -20811,11 +20796,6 @@
       "allowlisted": false
     },
     {
-      "path": "Lean/ObserverPatchHolography/GlobalCapacityAttachment.lean",
-      "glob": "Lean/ObserverPatchHolography/**/*.lean",
-      "allowlisted": false
-    },
-    {
       "path": "Lean/ObserverPatchHolography/IcosahedralAntibridge.lean",
       "glob": "Lean/ObserverPatchHolography/**/*.lean",
       "allowlisted": false
@@ -21192,11 +21172,6 @@
     },
     {
       "path": "Lean/ObserverPatchHolography/ScalarSeamRepair.lean",
-      "glob": "Lean/ObserverPatchHolography/**/*.lean",
-      "allowlisted": false
-    },
-    {
-      "path": "Lean/ObserverPatchHolography/SeedPi.lean",
       "glob": "Lean/ObserverPatchHolography/**/*.lean",
       "allowlisted": false
     },

@@ -42,7 +42,7 @@ The hardware is fixed. Take the twenty triangles of an icosahedron and split
 each one into four smaller triangles, again and again. Every triangle holds one
 observer: a small cell with twelve ports, three of which face its neighbours.
 Our Universe is the sphere split 202 times, with 20 × 4²⁰² ≈ 8.3 × 10¹²²
-observers.
+observers. This fixed size is one of the premises.
 
 The software is the repair law, the one local rule by which neighbouring
 observers settle their disagreements. The main candidate is the

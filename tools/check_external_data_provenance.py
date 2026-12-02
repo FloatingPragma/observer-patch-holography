@@ -29,8 +29,6 @@ REQUIRED_DATASET_ARTIFACTS = {
     "pdg-legacy-particle-masses-csv": "pdg_data/particle_masses.csv",
     "knt19-pdg2025-hadronic-spectral-shape":
         "code/particles/runs/hadron/empirical_ee_hadronic_spectral_measure.json",
-    "planck2018-table2-lambda-to-N-gaussian-approximation":
-        "code/capacity_readback/planck_posterior/planck_lambda_to_N_propagation.json",
     "codata-2022-inverse-fine-structure-constant":
         "code/P_derivation/codata_2022_alpha_fixture.json",
     "pdg-2026-wz-running-width-target-fixture":
@@ -244,17 +242,6 @@ def _validate_content_boundary(entry: Mapping[str, Any], artifact_path: Path) ->
         _require(
             payload.get("source_compilation", {}).get("id") == "knt19_pinned_piecewise_v1",
             "hadronic artifact source-compilation identity drifted",
-        )
-    elif dataset_id == "planck2018-table2-lambda-to-N-gaussian-approximation":
-        payload = json.loads(artifact_path.read_text(encoding="utf-8"))
-        _require(
-            set(payload) == {"inputs", "combos"},
-            "Planck approximation artifact shape drifted",
-        )
-        _require(
-            set(payload.get("inputs", {}).get("combos", {}))
-            == {"TTTEEE_lowE_lensing", "TTTEEE_lowE_lensing_BAO"},
-            "Planck approximation likelihood-combination boundary drifted",
         )
     elif dataset_id == "codata-2022-inverse-fine-structure-constant":
         payload = json.loads(artifact_path.read_text(encoding="utf-8"))

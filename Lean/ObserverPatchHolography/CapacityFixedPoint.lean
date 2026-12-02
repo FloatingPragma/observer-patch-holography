@@ -3,12 +3,13 @@ import Mathlib
 /-!
 # Coupling-Algebra Part A: Capacity Fixed-Point Schema
 
-The abstract uniqueness schema behind the capacity readback certificates:
+The abstract uniqueness schema behind the electroweak bridge certificate
+(`code/particles/hierarchy/verify_issue_344_exact_capacity.py`):
 
 * `averagingMap_unique_fixedPt`: the averaging map
   `C(x) = (1 − λ)·x + λ·K` with `0 < λ ≤ 1` and constant target `K` has
   exactly one fixed point, namely `K`. This pins the averaging-map argument
-  used by the capacity certificates.
+  used by that certificate.
 * `banach_unique_fixedPt`: a `ContractingWith`-map on a nonempty complete
   metric space has exactly one fixed point. Cited from Mathlib
   (`ContractingWith.fixedPoint` and its uniqueness lemma), not reproved.
@@ -18,10 +19,9 @@ The abstract uniqueness schema behind the capacity readback certificates:
 
 **Scope warning.** This module formalises the ALGEBRAIC layer only: the
 uniqueness schema is stated abstractly, with no floating-point numerics in
-Lean. The numeric interval enclosures (which specific `a`, `b`, `K` the
-capacity map satisfies) stay in the Python certificates
-(`code/capacity_readback/`), and the physical identities I1/I2 are outside
-the formalised set.
+Lean. The numeric witnesses (the contraction constant and the interval the
+map preserves) stay in the Python certificate, and the physical identities
+I1/I2 are outside the formalised set.
 -/
 
 namespace OPH.CapacityFixedPoint

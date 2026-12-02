@@ -144,7 +144,7 @@
     "pathwise_exact_agreement": "even endpoint totals only",
     "terminal_shell": "{(floor((a+b)/2),ceil((a+b)/2)), (ceil((a+b)/2),floor((a+b)/2))}"
   },
-  "manifest_sha256": "sha256:9a93c0380fc48ff8b18b9e84ca5ad4ba030f516fc4ccfeb9a6b35ce8c2b0d680",
+  "manifest_sha256": "sha256:966e37db5d26fe16a7f5abbb9fe4825c252d302a3740a8f02df1bc8d5755b875",
   "schema": "oph.directed_seam_repair_certificate.v1",
   "scope": {
     "arithmetic": "integers and exact rational Fractions only",
@@ -519,7 +519,7 @@
       "schema": "oph.echosahedral_selector_manifest.v1"
     },
     "integer_record_counting_mechanism": {
-      "canonical_json_sha256": "sha256:efad022da8fdb52b58e6e8356ef945227832467c162cb512d0261812f286a655",
+      "canonical_json_sha256": "sha256:b05db5db535dd89d36664676a82b0d48ae7ebd6fee8b8212f01e3c00d2645f8d",
       "path": "manifests/record_counting_mechanism_reference.json",
       "schema": "oph.record_counting_mechanism_certificate.v2"
     },

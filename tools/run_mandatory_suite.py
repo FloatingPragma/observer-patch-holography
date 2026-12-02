@@ -339,110 +339,6 @@ MANDATORY_STEPS: list[tuple[str, list[str]]] = [
         ],
     ),
     (
-        "Execute the source-derived fixed-capacity receipt gates",
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "code/capacity_readback/test_source_derived_public_checkpoint_packet.py",
-        ],
-    ),
-    (
-        "Validate the bounded capacity-indexed counterfamily",
-        [
-            sys.executable,
-            "code/capacity_readback/capacity_indexed_source_family.py",
-            "--verify",
-        ],
-    ),
-    (
-        "Execute the bounded capacity-family mutation gates",
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "code/capacity_readback/test_capacity_indexed_source_family.py",
-        ],
-    ),
-    (
-        "Validate the complete-packet capacity lift receipts",
-        [
-            sys.executable,
-            "code/capacity_readback/complete_packet_capacity_lift.py",
-            "--check",
-        ],
-    ),
-    (
-        "Replay the complete-packet lift with the independent verifier",
-        [
-            sys.executable,
-            "code/capacity_readback/verify_complete_packet_lift_independent.py",
-        ],
-    ),
-    (
-        "Execute the complete-packet lift mutation gates",
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "code/capacity_readback/test_complete_packet_capacity_lift.py",
-        ],
-    ),
-    (
-        "Validate the bounded direct N source verdict",
-        [
-            sys.executable,
-            "code/capacity_readback/direct_n_closure_verdict.py",
-            "--verify",
-        ],
-    ),
-    (
-        "Validate the typed retrospective N-closure branch packet",
-        [
-            sys.executable,
-            "code/capacity_readback/n_closure_branch_certificate.py",
-            "--validate-only",
-        ],
-    ),
-    (
-        "Execute the N-closure branch arithmetic and promotion gates",
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "code/capacity_readback/test_n_closure_branch_certificate.py",
-        ],
-    ),
-    (
-        "Validate the finite-cut to global-capacity attachment verdict",
-        [
-            sys.executable,
-            "code/capacity_readback/global_capacity_attachment.py",
-            "--validate-only",
-        ],
-    ),
-    (
-        "Replay the global-capacity attachment verdict independently",
-        [
-            sys.executable,
-            "code/capacity_readback/verify_global_capacity_attachment_independent.py",
-        ],
-    ),
-    (
-        "Execute the global-capacity attachment mutation gates",
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "code/capacity_readback/test_global_capacity_attachment.py",
-        ],
-    ),
-    (
         "Replay the invariant-metric phase certificate independently",
         [
             sys.executable,
@@ -460,56 +356,6 @@ MANDATORY_STEPS: list[tuple[str, list[str]]] = [
         ],
     ),
     (
-        "Validate the named-law N closure verdict",
-        [
-            sys.executable,
-            "code/capacity_readback/named_law_n_closure_verdict.py",
-            "--verify",
-        ],
-    ),
-    (
-        "Replay the named-law N closure verdict independently",
-        [
-            sys.executable,
-            "code/capacity_readback/verify_named_law_n_closure_verdict_independent.py",
-        ],
-    ),
-    (
-        "Execute the named-law N closure verdict mutation gates",
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "code/capacity_readback/test_named_law_n_closure_verdict.py",
-        ],
-    ),
-    (
-        "Validate the named-law horizon bridge short-circuit verdict",
-        [
-            sys.executable,
-            "code/capacity_readback/named_law_horizon_bridge_verdict.py",
-            "--verify",
-        ],
-    ),
-    (
-        "Execute the named-law horizon bridge mutation gates",
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "code/capacity_readback/test_named_law_horizon_bridge_verdict.py",
-        ],
-    ),
-    (
-        "Replay the named-law horizon bridge verdict independently",
-        [
-            sys.executable,
-            "code/capacity_readback/verify_named_law_horizon_bridge_verdict_independent.py",
-        ],
-    ),
-    (
         "Validate the angular template receipt",
         [
             sys.executable,
@@ -523,24 +369,6 @@ MANDATORY_STEPS: list[tuple[str, list[str]]] = [
             sys.executable,
             "code/angular_sprint/kinetic_ray_certificate.py",
             "--verify",
-        ],
-    ),
-    (
-        "Validate the horizon-record attachment verdict",
-        [
-            sys.executable,
-            "code/capacity_readback/horizon_record_attachment_verdict.py",
-            "--verify",
-        ],
-    ),
-    (
-        "Execute the direct N verdict mutation gates",
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "code/capacity_readback/test_direct_n_closure_verdict.py",
         ],
     ),
     (
@@ -771,9 +599,6 @@ MANDATORY_STEPS: list[tuple[str, list[str]]] = [
             "code/a5_closure/tests/test_equal_state_weights_certificate.py",
             "code/a5_closure/tests/test_routed_seam_grammar_certificate.py",
             "code/a5_closure/tests/test_optimizer_pushforward_certificate.py",
-            "code/capacity_readback/test_capacity_semantics_menu_certificate.py",
-            "code/capacity_readback/test_toy_readback.py",
-            "code/capacity_readback/test_cp2_p4_premise_reduction.py",
             "code/a5_closure/tests/test_load_fiber_readback_certificate.py",
             "code/a5_closure/tests/test_noncentral_seam_reduction_certificate.py",
             "code/a5_closure/tests/test_record_counting_mechanism_certificate.py",

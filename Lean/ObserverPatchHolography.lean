@@ -16,11 +16,8 @@ import ObserverPatchHolography.Rule90
 import ObserverPatchHolography.BoundaryFiber
 import ObserverPatchHolography.BridgeEquivalence
 import ObserverPatchHolography.CapacityFixedPoint
-import ObserverPatchHolography.CapacityClosurePrinciple
 import ObserverPatchHolography.ClosurePreflight
 import ObserverPatchHolography.CapacityNonidentifiability
-import ObserverPatchHolography.GlobalCapacityAttachment
-import ObserverPatchHolography.SeedPi
 import ObserverPatchHolography.ClebschRatio
 import ObserverPatchHolography.KoideCirculant
 import ObserverPatchHolography.W5Stabilizer
@@ -120,13 +117,12 @@ modular recast does not exclude the non-central witness while the
 corrected recast yields the diagonal clause, which coincides with the
 paper's MSA form and is circular as a derivation (T2).
 
-The `BridgeEquivalence`, `CapacityFixedPoint`, `CapacityClosurePrinciple`,
-`ClosurePreflight`, and `SeedPi` modules carry
-the Part-A coupling-algebra layer: the bridge count/tick equivalence, the
-capacity fixed-point uniqueness schema, the typed closure principle, the
-arbitrary-seed normalization control, and the CAP-P seed statement. They
-formalise the algebraic layer only; the source selector, same-quantity
-identity, and physical identities I1/I2 are outside the formalised set.
+The `BridgeEquivalence`, `CapacityFixedPoint` and `ClosurePreflight` modules
+carry the Part-A coupling-algebra layer: the bridge count/tick equivalence,
+the fixed-point uniqueness schema and the arbitrary-seed normalization
+control. They formalise the algebraic layer only; the source selector,
+same-quantity identity, and physical identities I1/I2 are outside the
+formalised set.
 
 The `BridgeBoundaries` module carries the finite anti-bridges used by the
 consensus correction: disjoint writes can fail to compose when a nonlinear

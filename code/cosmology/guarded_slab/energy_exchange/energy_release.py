@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 from scipy.linalg import expm
 
-from energy_routes import HERE, ROOT, apparatus, dimer, public_capacity, rotate
+from energy_routes import HERE, ROOT, apparatus, dimer, rotate
 from guarded_transfer import observations, source
 
 
@@ -355,7 +355,6 @@ def run(out):
         native=native,
         controls=controls,
         unbounded=unbounded(cold, warm, delays),
-        public_capacity=public_capacity(protocol),
         boards=boards,
         counts_sha256=hashlib.sha256(archive.read_bytes()).hexdigest(),
     )

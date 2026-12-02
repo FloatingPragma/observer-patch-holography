@@ -28,7 +28,7 @@ BREAKS = (0.55, 0.78)
 CLIPPED = [2, 3, 8, 14, 15, 16, 18, 21, 22, 24, 31, 32, 33, 36, 37, 42, 55]
 BINS = np.delete(np.arange(70), CLIPPED)
 SUB_Z = 0.305 + BINS / 100
-CODE_ROOT = Path(__file__).resolve().parents[1]
+CODE_ROOT = Path(__file__).resolve().parents[2]
 
 
 def slopes(values):

@@ -219,7 +219,7 @@
     "threshold_checks": 17
   },
   "issue": 628,
-  "manifest_sha256": "sha256:e309f6a11117bfb26b6759dd40e64f5d7828e32df68d3ba5f217be2b13daa56e",
+  "manifest_sha256": "sha256:476ed61fbb282d2dc8f288e05d2f8203e2bddc6504a87044e6f09f64d75cb017",
   "mechanism": {
     "counting_map": "per-port register sums; integer image by atomicity",
     "event_grammar": "append-only atomic signed events with checkpoints",
@@ -402,7 +402,7 @@
       },
       "issue": 625,
       "path": "manifests/load_fiber_readback_reference.json",
-      "sha256": "82c32651269daa7416fec18213f20e4761945e85b8b54880a7994364939c2391"
+      "sha256": "35268b95db3df91a139186cbc03a862aae53e477f2a41eea19519f4a0d93e0fc"
     },
     "carrier": {
       "path": "manifests/echosahedral_federation_reference.json",
