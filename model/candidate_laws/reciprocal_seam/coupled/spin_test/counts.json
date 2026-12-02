@@ -1,0 +1,106 @@
+{
+  "level13": {
+    "acquired_held_code": 177121,
+    "acquired_pairs": 12831,
+    "compressed_bytes": 31188308,
+    "counts_le_i64_sha256": "3bfd04313250bbdb67a7a88076c991b07f821f7148fb6b5b8f8a98aef209a293",
+    "destination_is_original": 7093,
+    "destination_is_third": 5738,
+    "dispositions": {
+      "acquired": 189952,
+      "ambiguous_pointed_frame": 0,
+      "endpoint_declined": 93528,
+      "lost_exclusive_sibling_reservation": 499865,
+      "no_single_stock": 209845,
+      "outside_dependency_certificate": 0,
+      "passive_formed_partner": 44723,
+      "receiver_protects_formed_stock": 10663
+    },
+    "formed_reporting_ends": 89545,
+    "held_copy_outside": 28,
+    "held_copy_verified": 12803,
+    "known_schedule_control": {
+      "corrected": {
+        "events_with_mixed_native_held_signs": 6985,
+        "held_sign_changes_under_active_axis_shift": {
+          "1": 4612,
+          "2": 4638
+        },
+        "scheduled_joint_bytes_exact": 12831
+      },
+      "outward": {
+        "events_with_mixed_native_held_signs": 6839,
+        "held_sign_changes_under_active_axis_shift": {
+          "1": 4517,
+          "2": 4562
+        },
+        "scheduled_joint_bytes_exact": 12831
+      }
+    },
+    "manifest_sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0",
+    "native_parity_coins_verified": 25662,
+    "reassigned_idle": {
+      "original_equal": 0,
+      "pairs": 47,
+      "reassigned_equal": 26,
+      "singleton": 0
+    },
+    "receiver_copy_outside": 0,
+    "receiver_copy_verified": 12831,
+    "reporting_owners": 1048576,
+    "two_endpoint_charts_reconstructed": 12831,
+    "verified_shards": 1
+  },
+  "level202": {
+    "acquired_held_code": 1684160,
+    "acquired_pairs": 122262,
+    "compressed_bytes": 297419399,
+    "counts_le_i64_sha256": "1885c9b0cf80bf548ae58d79516635c043a87d32e92a2a988cd238b40958a570",
+    "destination_is_original": 67410,
+    "destination_is_third": 54852,
+    "dispositions": {
+      "acquired": 1806422,
+      "ambiguous_pointed_frame": 0,
+      "endpoint_declined": 892824,
+      "lost_exclusive_sibling_reservation": 4772403,
+      "no_single_stock": 2001336,
+      "outside_dependency_certificate": 0,
+      "passive_formed_partner": 428172,
+      "receiver_protects_formed_stock": 102803
+    },
+    "formed_reporting_ends": 856317,
+    "held_copy_outside": 53,
+    "held_copy_verified": 122209,
+    "known_schedule_control": {
+      "corrected": {
+        "events_with_mixed_native_held_signs": 65046,
+        "held_sign_changes_under_active_axis_shift": {
+          "1": 43399,
+          "2": 43337
+        },
+        "scheduled_joint_bytes_exact": 122262
+      },
+      "outward": {
+        "events_with_mixed_native_held_signs": 64977,
+        "held_sign_changes_under_active_axis_shift": {
+          "1": 43271,
+          "2": 43310
+        },
+        "scheduled_joint_bytes_exact": 122262
+      }
+    },
+    "manifest_sha256": "90b5418f0ba3b1da046d8363733dd4ebf91371cbf9040b54a0f233976bcd60e4",
+    "native_parity_coins_verified": 244524,
+    "reassigned_idle": {
+      "original_equal": 0,
+      "pairs": 252,
+      "reassigned_equal": 126,
+      "singleton": 0
+    },
+    "receiver_copy_outside": 52,
+    "receiver_copy_verified": 122210,
+    "reporting_owners": 10003960,
+    "two_endpoint_charts_reconstructed": 122210,
+    "verified_shards": 10
+  }
+}

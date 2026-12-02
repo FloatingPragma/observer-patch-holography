@@ -80,7 +80,7 @@ def einstein_lanes() -> list[Lane]:
         # discovers every test in the remaining hierarchy in the ordinary way.
         nested = [p for p in all_paths if any(q in p.parents for q in paths)]
         exclusions = [p for p in nested if not any(q in p.parents for q in nested)]
-        targets = [str(p) for p in paths] + [f"--ignore={p}" for p in exclusions]
+        targets = [p.as_posix() for p in paths] + [f"--ignore={p.as_posix()}" for p in exclusions]
         lanes.append(pytest_lane(f"einstein_{name}", minutes, " ".join(targets),
                                  profile="einstein", flags="-q -W error", env={**CODE, **BLAS1}))
     return lanes
@@ -166,6 +166,8 @@ LANES: tuple[Lane, ...] = (
     lane("selection_certificates", "push", "model", 1,
          "python -m pytest -q -W error code/carrier_selection_reduction code/finite_instrument_calibration",
          env={**CODE, **BLAS1}),
+    lane("reciprocal_seam_v3_transport", "push", "model", 0.5,
+         "python -OB -W error -m model.candidate_laws.reciprocal_seam.v3.transport.replay --full --check", env=BLAS1),
     lane("screen_coherence", "push", "model", 0.5,
          "python -m pytest -q -W error code/cosmology/screen_coherence", env=BLAS1),
 )
