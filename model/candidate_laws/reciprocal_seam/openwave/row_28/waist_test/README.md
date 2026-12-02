@@ -32,10 +32,19 @@ Four equal-radius reflectors with tetrahedral directions in a supplied static de
 
 The central v3 receiver obtains three clocked response sets with the declared instrument. The transverse controls prevent assigning those response sets a static proper waist area by this ruler. Measuring the areas independently, or identifying an effective optical signal that passes the range and reversibility checks, would supply the missing premise for the OPH horizon inference. [Two-duration horizon-area inference](../horizon_readout.md)
 
+## Predicting a withheld route on Level 202
+
+Observer 0 timed 23 pairs of reflectors on the three registered echo shells. For each pair we used the tour through the lower-address station first to predict the reverse tour. A stationary reciprocal optical path with prompt replies predicts the same elapsed time in both directions. The intervals overlap for 22 pairs. At offsets 1597151115 and 1597151117, the first order took 5.964 pulses (joint 99% interval 5.859–6.065) and the reverse took 7.977 (7.855–8.093). [Observer clock and held-out results](heldout-geometry.json)
+
+We also withheld a complete transverse edge. Three stationary landmarks in Euclidean optical geometry have position vectors $x_i$ relative to observer 0. Their three squared pair distances sum to $3\sum_i |x_i|^2-|\sum_i x_i|^2$. Direct returns bound the radii, and two measured tours bound two of those distances from below. The identity then bounds the third distance from above before its tour is read. The implementation also uses the parallelogram identity when it gives a tighter bound. Every triple and each of its three possible withheld pairs was tested. Six of 63 held tours exceeded the bound. The six come from two triples, with each of their edges held out once. For the four-pulse shell, the upper prediction was **7.028 pulses** and the observed lower bound was **7.855**. All twelve held edges and six reversed tours on the known stationary Euclidean control passed. [Test and control](heldout_geometry.py) · [Predictions and central readings](heldout-geometry.json)
+
+The joint 99% intervals cover all 34 cosine and sine click probabilities on the 17 central timestamps by Bonferroni-corrected exact binomial intervals. Angular bounds use the corners of each quadrature rectangle and verify the unwrapped phase branch. Several routes share a timestamp. These comparisons test the prompt geometric interpretation of the tagged service on its instrumented clock. Native proper-time calibration, independently identified null arrivals, and a manifold embedding require separate observations.
+
 ## Replay
 
 From the RER checkout with the research overlay, NumPy and SciPy, run the following command. The complete small-sphere source archives, public central journal and four Level 202 material files are authenticated against their registered digests. [Public run register](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
 
 ~~~sh
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.waist_test.measure /path/to/level202/material --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.waist_test.heldout_geometry /path/to/level202/material --verify
 ~~~

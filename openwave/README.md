@@ -1,5 +1,10 @@
 # OpenWave submission packages
 
-This directory holds exact packages filed with OpenWave, finalized for filing, or explicitly requested for preparation. Each result row has a separate PR. A package records its candidate and source pin, outgoing files and PR text, and replay or evidence links. Use `YYYY-MM-DD-row-NN-under-preparation` while preparing; record the filing date and append the PR number when submitted. Historical multi-row packages retain their original names and scope.
+After the independent scientific audit establishes a full OpenWave row, prepare `<n>/PR.md` and the necessary data here.
+Use the decimal row number, for example `28/PR.md`. Include the exact candidate pin, method, controls, results,
+replay and beginner-friendly Atlas page. For theorem-led conclusions, give the complete informal derivation
+and link each formal step to its Lean proof. After exact-version review, the human owner files one PR per row.
+Record the filing date, PR and maintainer decision with that package. Existing dated packages document earlier
+preparations and filings. [Package contents and audit](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#11-the-packet)
 
 Run `shasum -a 256 -c SHA256SUMS` from a filed package directory to verify the archived files.

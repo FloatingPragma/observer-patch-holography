@@ -2,6 +2,8 @@
 
 Release `20261201-versioned-v3` extends the coupled material repair with renewable classical observer records. Each triangular screen cell hosts one echosahedron with twelve primitive ports and three physical gateways to other owners. Cuts 0, 1 and 2 retain the v2 preparation, primary services and booked terminal comparison. Cut 3 exposes the completed v3 journal. Different terminal detector settings use separately prepared copies with the same primary history.
 
+At this native layer, two observers **overlap** when they are directly connected by a seam. Enrollment and receipts identify which connected neighbours participated in a particular comparison. Once their records support stable effective physics, that physics can describe macroscopic observers, larger patches and federations. A comparison between moving reference frames belongs to that effective description. The native causal bound can be tested directly by following successive seam receipts. [Level 202 observed route](v3/runs/level202-r3000/level202-central.json)
+
 ## Renewal of an observer record
 
 Fix the mutually enrolled gateways and the tagged home readings on the primary cut. Take each observer's own sharp value from the earliest jointly enrolled comparison at that home. Both endpoints can verify it. An isolated observer reads its own preparation seal.

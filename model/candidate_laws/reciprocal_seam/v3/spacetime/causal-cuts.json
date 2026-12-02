@@ -1,0 +1,178 @@
+{
+  "schema": "reciprocal-seam-v3.two-sided-version-cuts.v1",
+  "source_order_uncompressed_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "source_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "selected_central_tip": 16,
+  "receiver_offsets_centre_then_slots": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "last_available_versions_of_selected_chains": [
+    16,
+    15,
+    15,
+    15
+  ],
+  "causal_order_events": 1951,
+  "mutually_exclusive_exclusions": {
+    "events_on_selected_chains": 65,
+    "missing_future_endpoint_in_selected_past": 118,
+    "missing_past_and_future_endpoint_in_selected_past": 391,
+    "missing_past_endpoint_in_selected_past": 843,
+    "other_preparations": 340
+  },
+  "eligible_productive_events": 194,
+  "eligible_distinct_observers": 40,
+  "three_peer_two_sided_version_signatures": 110,
+  "four_station_signatures": 110,
+  "events_sharing_a_three_peer_signature": 142,
+  "classes_with_conflicting_central_endpoints": 0,
+  "central_endpoint_pairs_matched_by_extrema_rule": 194,
+  "nested_station_comparison": {
+    "additional_receiver_offsets": [
+      1597150785,
+      1597150790,
+      1597151107,
+      1597151115,
+      1597151117
+    ],
+    "selection": "Preparations ancestral to central version two but not central version one. Both arrays use only non-array productive events for which all nine stations have both endpoints in the accessible past.",
+    "common_event_count": 54,
+    "distinct_four_station_profiles": 36,
+    "distinct_nine_station_profiles": 45,
+    "events_with_a_nonunique_four_station_profile": 30,
+    "events_with_a_nonunique_nine_station_profile": 18
+  },
+  "central_bracket_span_in_versions_and_event_count": [
+    [
+      4,
+      50
+    ],
+    [
+      6,
+      48
+    ],
+    [
+      8,
+      30
+    ],
+    [
+      10,
+      36
+    ],
+    [
+      12,
+      30
+    ]
+  ],
+  "example_aliased_peer_latest_and_earliest": [
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      4,
+      6,
+      6
+    ]
+  ],
+  "aliased_commits": [
+    {
+      "owner_offset_and_version": [
+        1597150785,
+        3
+      ],
+      "central_latest_and_earliest": [
+        1,
+        5
+      ],
+      "immediate_suppliers": [
+        [
+          1597150785,
+          2
+        ],
+        [
+          1597150787,
+          2
+        ],
+        [
+          1597150796,
+          2
+        ],
+        [
+          1597151106,
+          2
+        ]
+      ],
+      "immediate_receivers_in_central_tip_past": [
+        [
+          1597150785,
+          4
+        ],
+        [
+          1597150787,
+          4
+        ],
+        [
+          1597150796,
+          4
+        ],
+        [
+          1597151106,
+          4
+        ]
+      ]
+    },
+    {
+      "owner_offset_and_version": [
+        1597151107,
+        3
+      ],
+      "central_latest_and_earliest": [
+        1,
+        5
+      ],
+      "immediate_suppliers": [
+        [
+          1597151104,
+          2
+        ],
+        [
+          1597151105,
+          2
+        ],
+        [
+          1597151106,
+          2
+        ],
+        [
+          1597151107,
+          2
+        ]
+      ],
+      "immediate_receivers_in_central_tip_past": [
+        [
+          1597151104,
+          4
+        ],
+        [
+          1597151105,
+          4
+        ],
+        [
+          1597151106,
+          4
+        ],
+        [
+          1597151107,
+          4
+        ]
+      ]
+    }
+  ],
+  "definitions": "For each event on a station outside the array, use the latest chain element below it and the earliest chain element above it under transitive closure of verified productive dependencies. Omit preparations and menus missing an endpoint. Use max(peer latest)-1 and min(peer earliest)+1 to predict the held central endpoints.",
+  "scope": "All events and chains belong to the finite causal past of central version 16. These comparable endpoints are journal ordinals. Missing endpoints express absence in this finite suborder, and distinct native events may share a signature. Physical null propagation, a conformal boundary, local clock rates and metric scale are additional identifications."
+}
