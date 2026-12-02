@@ -11,7 +11,6 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-import networkx as nx
 import sympy as sp
 
 from ..row_04.check_quiet_swap import check, open_contacts
@@ -25,11 +24,15 @@ SIGN = {"-": -1, ".": 0, "+": 1}
 
 def select(rows):
     _, services, births = open_contacts(rows)
-    graph = nx.Graph()
+    adjacent = {i: set() for i in rows}
     origins = {i: i for i in rows}
-    for _, a, b, na, nb in services:
-        graph.add_edge(a, b)
+    paths = {i: [] for i in rows}
+    for depth, a, b, na, nb in services:
+        adjacent[a].add(b)
+        adjacent[b].add(a)
         if na == nb == 1:
+            paths[origins[a]].append([depth, a, b])
+            paths[origins[b]].append([depth, b, a])
             origins[a], origins[b] = origins[b], origins[a]
     location = {origin: site for site, origin in origins.items()}
     cases = []
@@ -37,14 +40,13 @@ def select(rows):
     for a, b in births:
         for source, reference in ((a, b), (b, a)):
             destination = location[source]
-            distance = nx.shortest_path_length(graph, source, destination)
             if location[reference] != reference:
                 disposition["reference moved"] += 1
-            elif distance < 2:
+            elif destination == source or destination in adjacent[source]:
                 disposition["fewer than two enrolled links"] += 1
             else:
                 disposition["eligible"] += 1
-                cases.append((source, reference, destination, distance))
+                cases.append((source, reference, destination, paths[source], paths[reference]))
     return cases, disposition
 
 
@@ -98,7 +100,10 @@ def run():
     check(len(rows) == len(records) == 317, "Missing or duplicate reporting address")
     cases, disposition = select(rows)
     check(sum(disposition.values()) == 40 and len(cases) == 1, "Changed release selection")
-    source, ref, dest, distance = cases[0]
+    source, ref, dest, route, reference_route = cases[0]
+    # Selection excluded both the source and its neighbours. Two actual exchanges
+    # therefore attain the shortest enrolled distance, without a metric assumption.
+    check(not reference_route and len(route) == 2, "Changed two-contact witness or reference")
     panels = {
         arm: {name: signs(rows, arm, ref, target) for name, target in (("home", source), ("away", dest))}
         for arm in ARMS
@@ -113,7 +118,8 @@ def run():
     for d in (2,5):
         c = overlap(d)
         check(flight_limit(1, d) == c**2 and flight_limit(c**2, d) == 1, "Wrong endpoints")
-    return {"source": source, "reference": ref, "remote": dest, "enrolled_distance": distance,
+    return {"source": source, "reference": ref, "remote": dest, "enrolled_distance": len(route),
+            "exchange_route_depth_sender_receiver": route,
             "orientations": dict(disposition), "outcome_order": list(SIGN),
             "panels": panels, "joint_99pct_lower_for_all_opposite": str(cutoff),
             "max_remote_if_perfect_home": {"weak": "1/4", "full_single_stock": "1/25"}}

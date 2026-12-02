@@ -7,6 +7,7 @@ from model.candidate_laws.reciprocal_seam.openwave.row_02 import stock_flight as
 def test_named_receivers_keep_every_outcome():
     result = flight.run()
     assert (result["source"], result["reference"], result["remote"], result["enrolled_distance"]) == (177, 188, 163, 2)
+    assert result["exchange_route_depth_sender_receiver"] == [[31, 177, 162], [32, 162, 163]]
     panels = result["panels"]
     assert [(panels[arm]["home"]["opposite"], panels[arm]["away"]["opposite"])
             for arm in ("restore", "swap", "product")] == [(39, 11), (8, 39), (16, 13)]

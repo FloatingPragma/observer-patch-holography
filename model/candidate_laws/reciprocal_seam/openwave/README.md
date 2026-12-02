@@ -20,4 +20,6 @@ For a field reconstruction, specify what the detector would record if the propos
 
 [Row 2, electron rest energy](row_02/README.md), uses one partner's reading to select a localized charged component and tests which probes can distinguish it. A four-preparation work comparison specifies how one rest-energy calibration could predict the energy of two separated copies.
 
+The [complete two-stock balance](row_02/README.md#which-energies-can-balance-a-complete-primary-repair) predicts eight written-seam costs from two independently metered costs. A common energy per unit of load cancels from closed work comparisons. Two separated pairs also admit a [release-phase test](row_02/README.md#testing-both-sources-with-one-phase-comparison) for a joint interaction. The [closed boundary survey](row_26/EXTERIOR_SOURCE.md) asks whether independent exterior readings could weigh an enclosed excess of two load units. Its fixed-total switches use the Level 1 sphere; the two-pair phase calculation uses Level 202 formations with their own recorded contacts.
+
 Interval Echo is the [OpenWave pin](../../interval_echo/openwave/README.md). Evidence from another law applies here only through a proved mapping on the row's record domain. [Submission guidelines](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md)
