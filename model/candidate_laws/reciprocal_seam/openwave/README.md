@@ -4,6 +4,8 @@ This directory holds OpenWave research and readiness reviews for Reciprocal Seam
 
 The [row programme](ROW_PROGRAM.md) maps each of the 31 criteria to the measured premise and a deciding comparison on Reciprocal Seam, the candidate for the repin effort.
 
+The [law design study](law_design/README.md) gives the local form of a charge-preserving repair, proves the restrictions on producing colour, and compares three ways a receiving observer could see a transported colour. Its [31 acceptance tests](law_design/ROW_TESTS.md) trace the shared design choices to the measurements each row requires.
+
 ## Parallel experiments on mass and gravity
 
 | Track | Reading on Reciprocal Seam | Criterion for success |
