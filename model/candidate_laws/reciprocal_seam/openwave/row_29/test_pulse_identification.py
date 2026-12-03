@@ -39,3 +39,21 @@ class PulseIdentificationTest(unittest.TestCase):
             magnetic = magnetic - Fraction(1, 3) * boundary.T @ electric
             electric = electric + Fraction(1, 3) * boundary @ magnetic
             np.testing.assert_array_equal(predicted, scale * magnetic[[1, 0]])
+
+    def test_tight_ternary_radius_and_tie(self):
+        first = (0b1010, 0b0100)
+        second = (0b0101, 0b1010)
+        library = [first, second]
+        label = study.separation(library, ["a", "b"], 0)
+        self.assertEqual(label["global_minimum_distance"], 4)
+        self.assertEqual(label["guaranteed_correctable_reports"], 1)
+        nearby, indices = study.copy_disagreements(first, second, 1, 4)
+        self.assertEqual(indices, [0])
+        self.assertEqual(study.decode(nearby, library), (1, [0]))
+        midpoint, indices = study.copy_disagreements(first, second, 2, 4)
+        self.assertEqual(indices, [0, 1])
+        self.assertEqual(midpoint[0] & midpoint[1], 0)
+        self.assertEqual(study.decode(midpoint, library), (2, [0, 1]))
+        alias = study.separation([(0, 0), (0, 0)], ["parked", "below floor"], 0)
+        self.assertEqual(alias["global_minimum_distance"], 0)
+        self.assertIsNone(alias["guaranteed_correctable_reports"])

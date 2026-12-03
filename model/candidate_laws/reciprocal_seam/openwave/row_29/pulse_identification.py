@@ -50,9 +50,13 @@ def distance(first, second):
 
 def separation(words, hypotheses, source):
     minimum = [None] * len(words)
+    least = None
+    pair = None
     for i, first in enumerate(words):
         for j in range(i):
             errors = distance(first, words[j])
+            if least is None or errors < least:
+                least, pair = errors, [hypotheses[j], hypotheses[i]]
             if minimum[i] is None or errors < minimum[i]:
                 minimum[i] = errors
             if minimum[j] is None or errors < minimum[j]:
@@ -62,6 +66,9 @@ def separation(words, hypotheses, source):
         "different_records": len(set(words)),
         "uniquely_identified": sum(d > 0 for d in minimum),
         "corrects_one_wrong_report": sum(d >= 3 for d in minimum),
+        "global_minimum_distance": least,
+        "guaranteed_correctable_reports": (least - 1) // 2 if least else None,
+        "pair_at_minimum_distance": pair,
         "compatible_with_blank": sum(d == (0, 0) for d in words),
         "rank49_forward_nearest_rival_distance": minimum[source],
         "rank49_forward_compatible": same,
@@ -81,16 +88,41 @@ def decode(word, library):
     return best, [i for i, d in enumerate(errors) if d == best]
 
 
-def native_checks(camera, edges, faces, launch, ids, expected, library, hypotheses):
-    """Prepare every candidate by booked exchanges, then decode six held native waveforms."""
+def copy_disagreements(first, second, count, width):
+    """Replace the earliest differing ternary symbols with the corresponding rival reports."""
+    remaining = (first[0] ^ second[0]) | (first[1] ^ second[1])
+    require(0 <= count <= remaining.bit_count() and remaining.bit_length() <= width,
+            "Insufficient differing reports or invalid acquisition width")
+    mask = 0
+    indices = []
+    for _ in range(count):
+        length = remaining.bit_length()
+        bit = 1 << (length - 1)
+        remaining ^= bit
+        mask |= bit
+        indices.append(width - length)
+    return tuple((a & ~mask) | (b & mask) for a, b in zip(first, second, strict=True)), indices
+
+
+def native_checks(camera, edges, faces, launch, ids, expected, library, hypotheses, panel):
+    """Decode held native waveforms and a midway record between two closest native releases."""
     choices = (launch, ids[0], ids[-1])
     require(len(set(choices)) == len(choices), "Held circuits coincide")
     seams = [private_seam(faces, i) for i in RECEIVERS]
     held_ticks = max(WAITS)
+    width = held_ticks * len(seams)
+    radius = panel["guaranteed_correctable_reports"]
+    require(radius is not None and 0 < radius < width, "Final library has no positive correction radius")
+    pair = panel["pair_at_minimum_distance"]
+    # Keep the same eight-time corruption schedule on all six preselected trials.
+    faults = [(i + 1) * width // (radius + 1) for i in range(radius)]
+    native_words = {"parked": (0, 0)}
     checks = []
     for sign in (-1, 1):
+        prefix = "+" if sign > 0 else "-"
         references, _, parked, arms = charge_launches(camera, edges, faces, ids, orientation=sign)
-        for sender in choices:
+        closest_faces = [i for i in ids if prefix + str(i) in pair and i not in choices]
+        for sender in (*choices, *closest_faces):
             # The updates are linear in the two field words. On a matched pair the
             # entire difference evolves under the same native step after release.
             difference = {e: arms[sender].read(*e) - parked.read(*e) for e in edges}
@@ -100,23 +132,40 @@ def native_checks(camera, edges, faces, launch, ids, expected, library, hypothes
                 old = [probe.read(*e) for e in seams]
                 probe.step(Fraction(1, 3))
                 read = [3 * (probe.read(*e) - v) for e, v in zip(seams, old, strict=True)]
-                target = [sign * v for v in expected[sender][n]]
-                require(read == target, f"Native receiver differs on circuit {sender} at step {n+1}")
+                if sender in expected:
+                    target = [sign * v for v in expected[sender][n]]
+                    require(read == target, f"Native receiver differs on circuit {sender} at step {n+1}")
                 for v in read:
                     word = add_symbols(word, v.numerator, v.denominator, THRESHOLDS[0])
-            # The decoder receives only the three seam reports. Inject one faulty report
-            # at a fixed acquisition index and compare the inferred source after decoding.
+            label = prefix + str(sender)
+            native_words[label] = word
+            require(library[hypotheses.index(label)] == word, "Native word differs from its forecast")
+            if sender not in choices:
+                continue
             clean_errors, clean = decode(word, library)
-            fault_errors, faulty = decode(change_report(word, len(seams) * held_ticks // 2), library)
-            require(clean_errors == 0 and fault_errors == 1 and clean == faulty and len(clean) == 1,
-                    "Held launch cannot be decoded across one changed report")
-            label = hypotheses[clean[0]]
-            prefix = "+" if sign > 0 else "-"
-            require(label == prefix + str(sender), "Wrong inferred launch orientation or face")
+            fault_errors, faulty = decode(change_report(word, width // 2), library)
+            corrupted = word
+            for index in faults:
+                corrupted = change_report(corrupted, width - 1 - index)
+            worst_errors, recovered = decode(corrupted, library)
+            require((clean_errors, fault_errors, worst_errors) == (0, 1, radius)
+                    and clean == faulty == recovered == [hypotheses.index(label)],
+                    "Held launch cannot be decoded across the injected faults")
             checks.append({"sender": sender, "orientation": sign, "decoded": label,
-                           "errors_without_and_with_fault": [clean_errors, fault_errors]})
+                           "errors_at_clean_single_and_guaranteed_radius": [clean_errors, fault_errors, worst_errors]})
+    first, second = (native_words[label] for label in pair)
+    halfway = radius + 1
+    require(distance(first, second) == 2 * halfway == panel["global_minimum_distance"],
+            "Chosen native pair does not realize the even minimum distance")
+    midpoint, changed = copy_disagreements(first, second, halfway, width)
+    best, ties = decode(midpoint, library)
+    require(best == halfway == distance(midpoint, second) and set(pair) <= {hypotheses[j] for j in ties},
+            "Midway reports do not realize the predicted ambiguity")
     return {"reference_stations": references, "native_signed_launches": 2 * len(ids),
-            "withheld_updates": held_ticks, "decoded_trials": checks}
+            "withheld_updates": held_ticks, "faulty_report_indices_from_zero": faults, "decoded_trials": checks,
+            "midway_ambiguity": {"native_pair": pair, "changed_indices_from_first_from_zero": changed,
+                                 "report_order": "chronological, in the listed receiver order within each wait",
+                                 "distance_to_each": best, "nearest_sources": [hypotheses[j] for j in ties]}}
 
 
 def result():
@@ -141,6 +190,7 @@ def result():
                 panels.append({"updates": tick, "threshold": str(t), **separation(records, hypotheses, source)})
     positive, negative = words[THRESHOLDS[0]]
     library = [(0, 0), *zip(positive, negative, strict=True), *zip(negative, positive, strict=True)]
+    final_panel, = [p for p in panels if p["updates"] == max(WAITS) and p["threshold"] == str(THRESHOLDS[0])]
     return {
         "manifest_sha256": camera["manifest_sha256"], "rank49_face": launch, "faces": list(ids),
         "receivers": [[i, *private_seam(faces, i)] for i in RECEIVERS],
@@ -149,7 +199,7 @@ def result():
                    "Report positive or negative at and beyond threshold, otherwise quiet.",
         "candidate_launches": len(hypotheses), "panels": panels,
         "native_launches_and_held_decoding": native_checks(camera, edges, faces, launch, ids, expected,
-                                                           library, hypotheses),
+                                                           library, hypotheses, final_panel),
     }
 
 

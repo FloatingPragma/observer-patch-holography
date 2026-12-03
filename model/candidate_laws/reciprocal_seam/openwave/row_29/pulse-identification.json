@@ -132,6 +132,12 @@
       "different_records": 37,
       "uniquely_identified": 16,
       "corrects_one_wrong_report": 2,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+5"
+      ],
       "compatible_with_blank": 133,
       "rank49_forward_nearest_rival_distance": 0,
       "rank49_forward_compatible": [
@@ -276,6 +282,12 @@
       "different_records": 29,
       "uniquely_identified": 12,
       "corrects_one_wrong_report": 4,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+5"
+      ],
       "compatible_with_blank": 153,
       "rank49_forward_nearest_rival_distance": 0,
       "rank49_forward_compatible": [
@@ -440,6 +452,12 @@
       "different_records": 17,
       "uniquely_identified": 10,
       "corrects_one_wrong_report": 8,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+5"
+      ],
       "compatible_with_blank": 177,
       "rank49_forward_nearest_rival_distance": 0,
       "rank49_forward_compatible": [
@@ -628,6 +646,12 @@
       "different_records": 139,
       "uniquely_identified": 124,
       "corrects_one_wrong_report": 70,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+10"
+      ],
       "compatible_with_blank": 53,
       "rank49_forward_nearest_rival_distance": 0,
       "rank49_forward_compatible": [
@@ -692,6 +716,12 @@
       "different_records": 113,
       "uniquely_identified": 104,
       "corrects_one_wrong_report": 50,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+8"
+      ],
       "compatible_with_blank": 87,
       "rank49_forward_nearest_rival_distance": 0,
       "rank49_forward_compatible": [
@@ -790,6 +820,12 @@
       "different_records": 79,
       "uniquely_identified": 74,
       "corrects_one_wrong_report": 38,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+5"
+      ],
       "compatible_with_blank": 125,
       "rank49_forward_nearest_rival_distance": 0,
       "rank49_forward_compatible": [
@@ -926,6 +962,12 @@
       "different_records": 207,
       "uniquely_identified": 207,
       "corrects_one_wrong_report": 203,
+      "global_minimum_distance": 2,
+      "guaranteed_correctable_reports": 0,
+      "pair_at_minimum_distance": [
+        "+150",
+        "-146"
+      ],
       "compatible_with_blank": 1,
       "rank49_forward_nearest_rival_distance": 23,
       "rank49_forward_compatible": [
@@ -938,6 +980,12 @@
       "different_records": 187,
       "uniquely_identified": 184,
       "corrects_one_wrong_report": 164,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+53"
+      ],
       "compatible_with_blank": 19,
       "rank49_forward_nearest_rival_distance": 5,
       "rank49_forward_compatible": [
@@ -950,6 +998,12 @@
       "different_records": 131,
       "uniquely_identified": 130,
       "corrects_one_wrong_report": 120,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+5"
+      ],
       "compatible_with_blank": 77,
       "rank49_forward_nearest_rival_distance": 0,
       "rank49_forward_compatible": [
@@ -1038,6 +1092,12 @@
       "different_records": 207,
       "uniquely_identified": 207,
       "corrects_one_wrong_report": 207,
+      "global_minimum_distance": 18,
+      "guaranteed_correctable_reports": 8,
+      "pair_at_minimum_distance": [
+        "+92",
+        "+94"
+      ],
       "compatible_with_blank": 1,
       "rank49_forward_nearest_rival_distance": 116,
       "rank49_forward_compatible": [
@@ -1050,6 +1110,12 @@
       "different_records": 207,
       "uniquely_identified": 207,
       "corrects_one_wrong_report": 204,
+      "global_minimum_distance": 1,
+      "guaranteed_correctable_reports": 0,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+184"
+      ],
       "compatible_with_blank": 1,
       "rank49_forward_nearest_rival_distance": 37,
       "rank49_forward_compatible": [
@@ -1062,6 +1128,12 @@
       "different_records": 149,
       "uniquely_identified": 148,
       "corrects_one_wrong_report": 138,
+      "global_minimum_distance": 0,
+      "guaranteed_correctable_reports": null,
+      "pair_at_minimum_distance": [
+        "parked",
+        "+6"
+      ],
       "compatible_with_blank": 59,
       "rank49_forward_nearest_rival_distance": 7,
       "rank49_forward_compatible": [
@@ -1077,61 +1149,100 @@
     ],
     "native_signed_launches": 206,
     "withheld_updates": 140,
+    "faulty_report_indices_from_zero": [
+      46,
+      93,
+      140,
+      186,
+      233,
+      280,
+      326,
+      373
+    ],
     "decoded_trials": [
       {
         "sender": 67,
         "orientation": -1,
         "decoded": "-67",
-        "errors_without_and_with_fault": [
+        "errors_at_clean_single_and_guaranteed_radius": [
           0,
-          1
+          1,
+          8
         ]
       },
       {
         "sender": 5,
         "orientation": -1,
         "decoded": "-5",
-        "errors_without_and_with_fault": [
+        "errors_at_clean_single_and_guaranteed_radius": [
           0,
-          1
+          1,
+          8
         ]
       },
       {
         "sender": 185,
         "orientation": -1,
         "decoded": "-185",
-        "errors_without_and_with_fault": [
+        "errors_at_clean_single_and_guaranteed_radius": [
           0,
-          1
+          1,
+          8
         ]
       },
       {
         "sender": 67,
         "orientation": 1,
         "decoded": "+67",
-        "errors_without_and_with_fault": [
+        "errors_at_clean_single_and_guaranteed_radius": [
           0,
-          1
+          1,
+          8
         ]
       },
       {
         "sender": 5,
         "orientation": 1,
         "decoded": "+5",
-        "errors_without_and_with_fault": [
+        "errors_at_clean_single_and_guaranteed_radius": [
           0,
-          1
+          1,
+          8
         ]
       },
       {
         "sender": 185,
         "orientation": 1,
         "decoded": "+185",
-        "errors_without_and_with_fault": [
+        "errors_at_clean_single_and_guaranteed_radius": [
           0,
-          1
+          1,
+          8
         ]
       }
-    ]
+    ],
+    "midway_ambiguity": {
+      "native_pair": [
+        "+92",
+        "+94"
+      ],
+      "changed_indices_from_first_from_zero": [
+        53,
+        74,
+        104,
+        113,
+        140,
+        206,
+        227,
+        236,
+        311
+      ],
+      "report_order": "chronological, in the listed receiver order within each wait",
+      "distance_to_each": 9,
+      "nearest_sources": [
+        "+92",
+        "+94"
+      ]
+    }
   }
 }
