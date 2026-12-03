@@ -95,10 +95,38 @@ an internal signal on this pair. **OpenWave Row 3 remains open.**
 [Row 2 energy audit](../../row_02/native_mass_identifiability/README.md) ·
 [Lean rest-phase theorem](../../../../../../Lean/Geometry/InternalClockRestFrequency.lean)
 
+## Can the observer's modular flow supply a weak phase?
+
+Use the released weak observables the two stations can compare. The
+strict-write replay predicts plus and minus with equal probability for
+each local X, Y and Z setting. These six single-station probabilities
+fix the reference to $I/2$ on either accessible weak doublet. For this
+reference the modular action fixes all its weak observables.
+
+A sequential instrument shows how this would appear in recorded signs.
+Read X, wait modular interval $u$, then read X or Y on matched copies.
+With a faithful diagonal reference $(p,1-p)$ the paired sign means
+are $\cos[u\log(p/(1-p))]$ and $\sin[u\log(p/(1-p))]$. The native
+weak reference gives $(1,0)$ at every interval. Supplied bias controls
+produce rates $\log 2$ and $\log 3$ in modular units. The script
+computes these from the sequential projector instrument and verifies
+the predicted signed counts. No archived record supplies the delays
+in that instrument. [Modular readout and compared signs](modular-readout.json) ·
+[Executable](modular_readout.py)
+
+This test concerns the weak doublet as an observable algebra. A larger
+observer algebra may support a nontrivial hand in other observables.
+The booked two-mode material hand already gives a measured phase on that
+different interface. To use the observer's modular parameter as proper time
+for Row 3, an observer needs a calibrated correspondence between that
+parameter and its recorded hand, alongside a recurring signal from
+the excitation. [Observer clock comparisons](../../../v3/CLOCKS.md)
+
 ## Replay
 
 From the RER root use the project Python environment.
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_03.exchange_clock.measure --verify
+python -B -m model.candidate_laws.reciprocal_seam.openwave.row_03.exchange_clock.modular_readout --verify
 ```

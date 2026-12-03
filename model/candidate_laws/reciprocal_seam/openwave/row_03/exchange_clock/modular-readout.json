@@ -1,0 +1,479 @@
+{
+  "scope": "The reference probabilities use the archived strict write. Repeated reads are exact finite modular-model predictions and seeded counts, with a proposed sequential instrument and supplied biased controls. These delays are not archived durations.",
+  "native_birth_reference": {
+    "owners": [
+      166,
+      167
+    ],
+    "strict_service_rank": 1,
+    "native_single_time_plus_probabilities_in_X_Y_Z": {
+      "166": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "167": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ]
+    },
+    "faithful_weak_reference_spectra": [
+      [
+        "1/2",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "joint_singlet_rank": 1
+  },
+  "seed": 2026120318,
+  "shots": 16384,
+  "simultaneous_99pct_signed_mean_count_bound": 0.032927321988368584,
+  "comparisons": {
+    "native_weak_reference": {
+      "reference_weights": [
+        0.5,
+        0.5
+      ],
+      "phase_rate_per_modular_unit": 0.0,
+      "repeated_reads": [
+        {
+          "modular_parameter": 0.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8152,
+                0,
+                0,
+                8232
+              ],
+              "exact_product_mean": 1.0
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                4129,
+                4088,
+                4062,
+                4105
+              ],
+              "exact_product_mean": 0.0
+            }
+          ]
+        },
+        {
+          "modular_parameter": 0.5,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8180,
+                0,
+                0,
+                8204
+              ],
+              "exact_product_mean": 1.0
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                4073,
+                4087,
+                4141,
+                4083
+              ],
+              "exact_product_mean": 0.0
+            }
+          ]
+        },
+        {
+          "modular_parameter": 1.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8188,
+                0,
+                0,
+                8196
+              ],
+              "exact_product_mean": 1.0
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                4097,
+                4086,
+                4076,
+                4125
+              ],
+              "exact_product_mean": 0.0
+            }
+          ]
+        },
+        {
+          "modular_parameter": 2.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8197,
+                0,
+                0,
+                8187
+              ],
+              "exact_product_mean": 1.0
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                4122,
+                4083,
+                4026,
+                4153
+              ],
+              "exact_product_mean": 0.0
+            }
+          ]
+        },
+        {
+          "modular_parameter": 3.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8185,
+                0,
+                0,
+                8199
+              ],
+              "exact_product_mean": 1.0
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                3976,
+                4160,
+                4085,
+                4163
+              ],
+              "exact_product_mean": 0.0
+            }
+          ]
+        },
+        {
+          "modular_parameter": 4.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8141,
+                0,
+                0,
+                8243
+              ],
+              "exact_product_mean": 1.0
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                4081,
+                4086,
+                4146,
+                4071
+              ],
+              "exact_product_mean": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    "prepared_bias_control_2_to_1": {
+      "reference_weights": [
+        0.6666666666666666,
+        0.3333333333333333
+      ],
+      "phase_rate_per_modular_unit": 0.6931471805599454,
+      "repeated_reads": [
+        {
+          "modular_parameter": 0.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8090,
+                0,
+                0,
+                8294
+              ],
+              "exact_product_mean": 1.0
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                4076,
+                4098,
+                4093,
+                4117
+              ],
+              "exact_product_mean": 0.0
+            }
+          ]
+        },
+        {
+          "modular_parameter": 0.5,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                7971,
+                247,
+                231,
+                7935
+              ],
+              "exact_product_mean": 0.940542104683
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                5552,
+                2680,
+                2779,
+                5373
+              ],
+              "exact_product_mean": 0.339677125103
+            }
+          ]
+        },
+        {
+          "modular_parameter": 1.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                7161,
+                937,
+                975,
+                7311
+              ],
+              "exact_product_mean": 0.769238901364
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                6742,
+                1474,
+                1461,
+                6707
+              ],
+              "exact_product_mean": 0.638961276314
+            }
+          ]
+        },
+        {
+          "modular_parameter": 2.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                4807,
+                3410,
+                3300,
+                4867
+              ],
+              "exact_product_mean": 0.183456974743
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8156,
+                54,
+                64,
+                8110
+              ],
+              "exact_product_mean": 0.983027740411
+            }
+          ]
+        },
+        {
+          "modular_parameter": 3.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                2069,
+                6137,
+                6102,
+                2076
+              ],
+              "exact_product_mean": -0.486994417966
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                7716,
+                520,
+                506,
+                7642
+              ],
+              "exact_product_mean": 0.873405081775
+            }
+          ]
+        },
+        {
+          "modular_parameter": 4.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                251,
+                7959,
+                7887,
+                287
+              ],
+              "exact_product_mean": -0.932687076836
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                5510,
+                2661,
+                2576,
+                5637
+              ],
+              "exact_product_mean": 0.360686590689
+            }
+          ]
+        }
+      ]
+    },
+    "prepared_bias_control_3_to_1": {
+      "reference_weights": [
+        0.75,
+        0.25
+      ],
+      "phase_rate_per_modular_unit": 1.0986122886681096,
+      "repeated_reads": [
+        {
+          "modular_parameter": 0.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                8155,
+                0,
+                0,
+                8229
+              ],
+              "exact_product_mean": 1.0
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                4119,
+                3999,
+                4195,
+                4071
+              ],
+              "exact_product_mean": 0.0
+            }
+          ]
+        },
+        {
+          "modular_parameter": 0.5,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                7563,
+                610,
+                572,
+                7639
+              ],
+              "exact_product_mean": 0.852886986308
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                6308,
+                1887,
+                2001,
+                6188
+              ],
+              "exact_product_mean": 0.522095574188
+            }
+          ]
+        },
+        {
+          "modular_parameter": 1.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                6011,
+                2224,
+                2202,
+                5947
+              ],
+              "exact_product_mean": 0.454832422827
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                7706,
+                440,
+                469,
+                7769
+              ],
+              "exact_product_mean": 0.890577041668
+            }
+          ]
+        },
+        {
+          "modular_parameter": 2.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                1762,
+                6402,
+                6499,
+                1721
+              ],
+              "exact_product_mean": -0.586254934291
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                7299,
+                748,
+                814,
+                7523
+              ],
+              "exact_product_mean": 0.810126627151
+            }
+          ]
+        },
+        {
+          "modular_parameter": 3.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                47,
+                8114,
+                8179,
+                44
+              ],
+              "exact_product_mean": -0.988127927142
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                3445,
+                4711,
+                4807,
+                3421
+              ],
+              "exact_product_mean": -0.153633328421
+            }
+          ]
+        },
+        {
+          "modular_parameter": 4.0,
+          "XX_then_XY": [
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                2850,
+                5311,
+                5495,
+                2728
+              ],
+              "exact_product_mean": -0.312610304038
+            },
+            {
+              "paired_sign_counts_mm_mp_pm_pp": [
+                226,
+                8063,
+                7892,
+                203
+              ],
+              "exact_product_mean": -0.949881465136
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
