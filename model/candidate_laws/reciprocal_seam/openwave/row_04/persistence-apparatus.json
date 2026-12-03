@@ -5,6 +5,27 @@
     "negative_double": 7
   },
   "planted_controls": {
+    "free_field_updates": 1,
+    "incoming": {
+      "field_only": {
+        "source_cut_thirds": -3,
+        "external_source_charge_thirds": -3,
+        "receiver_reference_thirds": 0,
+        "booking_seam_thirds": "-2/3"
+      },
+      "unrepaired_double": {
+        "source_cut_thirds": -3,
+        "external_source_charge_thirds": 0,
+        "receiver_reference_thirds": 0,
+        "booking_seam_thirds": "-2/3"
+      },
+      "installed_charged_single": {
+        "source_cut_thirds": -3,
+        "external_source_charge_thirds": 0,
+        "receiver_reference_thirds": 0,
+        "booking_seam_thirds": "-2/3"
+      }
+    },
     "field_only_source_cut_thirds": -3,
     "field_only_receiver_load_charge": [
       0,

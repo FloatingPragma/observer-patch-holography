@@ -69,6 +69,12 @@ def booked_limbs(case, native, circuit):
     return limbs
 
 
+def phase_controls(limbs):
+    flipped = [replace(s, amplitude=-s.amplitude) if s.left_at_birth == WEAK_UP else s for s in limbs]
+    copied = [replace(s, collar=(*s.collar, s.left_at_birth)) for s in limbs]
+    return limbs, flipped, copied
+
+
 def read_at(circuit, limbs, path, links, faces, calibration, tick):
     # Calibrate the translation from the signed launch path and clock, before the pointer read.
     shift = field_word(circuit, calibration)
@@ -79,9 +85,6 @@ def read_at(circuit, limbs, path, links, faces, calibration, tick):
         rho = density_on(circuit, preparation, (path[0], path[-1]), electric, magnetic, translation=shift)
         return opposite_x(rho)
 
-    full = pointer(limbs, opened_links, opened_faces)
-    flipped = [replace(s, amplitude=-s.amplitude) if s.left_at_birth == WEAK_UP else s for s in limbs]
-    copied = [replace(s, collar=(*s.collar, s.left_at_birth)) for s in limbs]
     # Omit a register whose first distinguishing word occurs at this very tick.
     missing_links = [i for i in opened_links if links[circuit.edges[i]] == tick]
     missing_faces = [i for i in opened_faces if faces[i] == tick]
@@ -94,8 +97,8 @@ def read_at(circuit, limbs, path, links, faces, calibration, tick):
         register = min(missing_links)
         omitted = list(circuit.edges[register])
         blocked = pointer(limbs, opened_links - {register}, opened_faces)
-    readings = [full, pointer(flipped, opened_links, opened_faces),
-                pointer(copied, opened_links, opened_faces), blocked]
+    readings = [pointer(arm, opened_links, opened_faces) for arm in phase_controls(limbs)]
+    readings.append(blocked)
     require(readings == [1, 0, Fraction(1, 2), Fraction(1, 2)], "Failed phase/control contrast")
     return {"tick": tick, "omitted_register": omitted,
             "opposite_X_intact_flipped_copied_omitted": list(map(str, readings))}
@@ -105,6 +108,7 @@ def masked_return(circuit, limbs, path, faces, tick):
     """Commission inverse updates on selected faces and return the booked stock to its donor."""
     receiver, donor, held = path
     active_faces = tuple(circuit.faces[i] for i in sorted(faces))
+    reunited = []
     for limb in limbs:
         field = limb.field
         inverse = ElectricField(circuit.edges, {edge: field.read(*edge) for edge in circuit.edges},
@@ -120,14 +124,14 @@ def masked_return(circuit, limbs, path, faces, tick):
         returned._magnetic.update(inverse._magnetic)
         term = swap_term(limb.stocks[receiver], limb.stocks[donor], returned.read(receiver, donor))
         returned.apply_term(receiver, donor, term)
-        limb.stocks[receiver], limb.stocks[donor] = term.left, term.right
-        limb.field = returned
+        stocks = limb.stocks.copy()
+        stocks[receiver], stocks[donor] = term.left, term.right
+        reunited.append(replace(limb, field=returned, stocks=stocks))
     source = tuple(sorted((donor, held)))
     seam = circuit.edges.index(source)
     launch = ElectricField(circuit.edges, {(donor, held): 3}, faces=circuit.faces)
-    rho = density_on(circuit, limbs, (donor, held), {seam}, set(), translation=field_word(circuit, launch))
-    require(opposite_x(rho) == 1, "The selected inverse and return failed the native birth detector")
-    return len(active_faces)
+    rho = density_on(circuit, reunited, (donor, held), {seam}, set(), translation=field_word(circuit, launch))
+    return opposite_x(rho)
 
 
 def report():
@@ -149,9 +153,12 @@ def report():
             for limb in limbs:
                 limb.field.step()
         readout = read_at(circuit, limbs, path, links, faces, calibration, tick)
-        active = masked_return(circuit, limbs, path, faces, tick)
+        returns = [masked_return(circuit, arm, path, faces, tick) for arm in phase_controls(limbs)]
+        require(returns == [1, 0, Fraction(1, 2)], "The selected return lost the prepared phase contrast")
         result.append({"run": case["run"], "tag": case["tag"], "path": list(path),
-                       **readout, "return_faces": active, "opposite_X_after_return": "1"})
+                       **readout, "return_faces": len(faces), "opposite_X_after_return": str(returns[0]),
+                       "opposite_X_after_phase_reversed_return": str(returns[1]),
+                       "opposite_X_after_unread_copy_return": str(returns[2])})
     return {"catalogue_inputs_sha256": catalogue_phase.INPUT_HASH, "replays": result}
 
 
@@ -162,6 +169,6 @@ if __name__ == "__main__":
     result = report()
     if args.verify:
         require(matches(HERE / "recovery-meter.json", result), "Different delayed phase records")
-        print("Recovered the phase on all six matched catalogue deliveries and checked three controls.")
+        print("Verified direct and returned phase controls on all six matched catalogue deliveries.")
     else:
         print(json.dumps(result, indent=2))

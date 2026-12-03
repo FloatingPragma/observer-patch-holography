@@ -1,8 +1,10 @@
+from fractions import Fraction
 from hashlib import sha256
 import json
 import unittest
 
 from model.candidate_laws.reciprocal_seam.electric import ElectricField
+from model.candidate_laws.reciprocal_seam.openwave.row_04 import catalogue_phase, recovery_meter
 from model.candidate_laws.reciprocal_seam.openwave.row_04.catalogue_phase import INPUTS
 from model.candidate_laws.reciprocal_seam.openwave.row_04.local_visibility import camera_records
 from model.candidate_laws.reciprocal_seam.openwave.row_04.phase_domain import HERE
@@ -39,6 +41,32 @@ class ArchiveFirstDifferences(unittest.TestCase):
             self.check_chart(camera_records(halo=chamber["radius"] == 26), chamber["births"])
         for item, camera in zip(receipt["catalogue"], json.loads(INPUTS.read_bytes()), strict=True):
             self.check_chart(camera, [item["ordinary"], item["booked"]])
+
+
+class CatalogueReturn(unittest.TestCase):
+    def test_return_preserves_input_and_loses_contrast_with_one_inverse_step_missing(self):
+        case, = (c for c in json.loads(INPUTS.read_bytes())
+                 if c["run"] == "level202-r7904" and c["tag"] == "upper_z")
+        native = catalogue_phase.specimen(case)
+        a, b, receiver = native["source_partner_receiver"]
+        path = (receiver, a, b)
+        circuit = RegisterChart(case)
+        _, faces = circuit.first_difference(path)
+        limbs = recovery_meter.booked_limbs(case, native, circuit)
+        for _ in range(3):
+            for limb in limbs:
+                limb.field.step()
+
+        def snapshot():
+            return [(s.stocks.copy(), recovery_meter.field_word(circuit, s.field), s.amplitude, s.collar)
+                    for s in limbs]
+
+        before = snapshot()
+        intact, flipped, copied = recovery_meter.phase_controls(limbs)
+        for arm, ticks, expected in ((flipped, 3, 0), (copied, 3, Fraction(1, 2)),
+                                     (intact, 2, Fraction(1, 2)), (intact, 3, 1)):
+            self.assertEqual(recovery_meter.masked_return(circuit, arm, path, faces, ticks), expected)
+            self.assertEqual(snapshot(), before)
 
 
 class RegisterSupport(unittest.TestCase):

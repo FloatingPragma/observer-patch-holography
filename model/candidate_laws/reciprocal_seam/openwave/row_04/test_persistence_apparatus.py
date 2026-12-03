@@ -5,6 +5,16 @@ from model.candidate_laws.reciprocal_seam.openwave.row_04 import persistence_app
 
 
 class DelayedRecoveryTest(unittest.TestCase):
+    def test_control_arms_match_the_raw_source_and_receiver_before_booking(self):
+        controls = experiment.planted_controls()
+        self.assertEqual(controls["free_field_updates"], 1)
+        for name, external in (("field_only", -3), ("unrepaired_double", 0),
+                               ("installed_charged_single", 0)):
+            with self.subTest(preparation=name):
+                self.assertEqual(controls["incoming"][name], {
+                    "source_cut_thirds": -3, "external_source_charge_thirds": external,
+                    "receiver_reference_thirds": 0, "booking_seam_thirds": "-2/3"})
+
     def test_equal_negative_charge_has_two_different_load_readings(self):
         controls = experiment.planted_controls()
         self.assertEqual(controls["unrepaired_double_receiver_load_charge"], [2, -3])

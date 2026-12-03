@@ -90,27 +90,40 @@ def calibration():
 
 
 def planted_controls():
-    """Withhold formation or install a field dipole on a synthetic six-owner ring."""
+    """Keep the incoming electric measurements fixed and change the material at the source."""
     face = tuple(range(6))
     edges = list(zip(face, face[1:] + face[:1], strict=True))
-    # The field-only preparation has external endpoint references. Its
-    # stationary divergence can fool a source-only negative-charge reading.
-    field = ElectricField(edges, {(0, 1): -3}, faces=[face])
-    initial_route = field.read(0, 1)
-    receiver_reference = -field.enclosed([1])
-    field.step()
-    require(field.enclosed([0]) == -3 and field.read(0, 1) != initial_route,
-            "The field-only control needs stationary divergence and active circulation")
-    field_read = appointment(field, 0, 1, VACANT, VACANT, receiver_reference, command=True)
-    blank = ElectricField(edges, faces=[face])
-    withheld = appointment(blank, 0, 1, DOUBLE, VACANT, 0, command=True)
-    fixture = appointment(blank, 0, 1, WEAK_DOWN, VACANT, 0, command=True)
-    require((field_read, withheld, fixture) == ((0, 0), (2, -3), (1, -3)),
+    # Three colour references each send one third towards owner 0. The vacant
+    # source needs a fixed external charge to hold the same incoming cut.
+    initial = {(3, 4): 1, (4, 5): 2, (5, 0): 3}
+    external = {VACANT: -3, DOUBLE: 0, WEAK_DOWN: 0}
+    incoming, results = {}, {}
+    for stock, name in ((VACANT, "field_only"), (DOUBLE, "unrepaired_double"),
+                        (WEAK_DOWN, "installed_charged_single")):
+        field = ElectricField(edges, initial, faces=[face])
+        initial_route = field.read(0, 1)
+        receiver_reference = CHARGE_THIRDS[VACANT] - field.enclosed([1])
+        require(receiver_reference == 0, "Receiver has an external charge offset")
+        # Withhold material service until the booking in all three preparations.
+        field.step()
+        material = (stock, VACANT, VACANT, 1, 2, 3)
+        charges = [CHARGE_THIRDS[label] for label in material]
+        charges[0] += external[stock]
+        require([field.enclosed([p]) for p in face] == charges
+                and field.read(0, 1) != initial_route, "Different incoming field or charge reference")
+        incoming[name] = {"source_cut_thirds": int(field.enclosed([0])),
+                          "external_source_charge_thirds": external[stock],
+                          "receiver_reference_thirds": int(receiver_reference),
+                          "booking_seam_thirds": str(field.read(0, 1))}
+        sham = appointment(field, 0, 1, stock, VACANT, receiver_reference, command=False)
+        require(sham == (0, 0), "Occupied control receiver")
+        results[name] = appointment(field, 0, 1, stock, VACANT, receiver_reference, command=True)
+    require((results["field_only"], results["unrepaired_double"], results["installed_charged_single"])
+            == ((0, 0), (2, -3), (1, -3)),
             "The planted receiver controls lost their distinct readings")
-    return {"field_only_source_cut_thirds": int(field.enclosed([0])),
-            "field_only_receiver_load_charge": list(map(int, field_read)),
-            "unrepaired_double_receiver_load_charge": list(map(int, withheld)),
-            "installed_charged_single_receiver_load_charge": list(map(int, fixture))}
+    return {"free_field_updates": 1, "incoming": incoming,
+            "field_only_source_cut_thirds": incoming["field_only"]["source_cut_thirds"],
+            **{name + "_receiver_load_charge": list(map(int, read)) for name, read in results.items()}}
 
 
 def measure(edges, routes):
