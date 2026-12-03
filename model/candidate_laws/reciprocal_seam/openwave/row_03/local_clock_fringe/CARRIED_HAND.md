@@ -1,4 +1,4 @@
-# Read a hand carried by the original tagged stock
+# Carry the original stock’s orbital phase
 
 The receiver can read a two-mode hand carried by the original stock
 and verify its association with the untouched partner. The hand
@@ -75,15 +75,12 @@ would give the stationary control's opposite phase. The difference
 is a half turn, so ambiguity about complete revolutions cannot
 resolve it.
 
-This is a direct failure of the identification of the station pulse
-count with elapsed time measured by **this carried clock** across
-the controlled transfer. The measured phase starts advancing again
-under exchange at the receiver. A freely carried proper-time
-reader would require a different source mechanism or a clock
-attachment that supplies the corresponding Lorentz interval.
-The experiment also leaves the independent energy above physical
-vacuum open. OW-03 retains its current grade.
-[Proper-time calibration theorem](../../../../../../Lean/Time/ProperTimeCalibration.lean#L43)
+The transfer in this replay preserves the orbital encoding. During
+motion, the pulse sequence supplies the swap Hamiltonian and omits an
+ongoing hand generator. The phase starts advancing again when the
+receiver runs a hold. This is the parked-clock comparison. The
+[corrected running-hand replay](CLOCK_AUDIT.md) uses the already
+defined joined-seam clock lift and compares it with both station clocks.
 
 ## Reproduce
 

@@ -9,7 +9,7 @@ The physical proper-time and rest-energy identification for **OW-03 remains open
 
 A [follow-up on the same Level 202 booking](ATTACHMENTS.md) independently compares the slow and fast local clocks and scans the work battery from 1 to 12 units. Both checks recover the chamber fringe rates. The gateway echo and the vacuum-energy comparison each expose a separate attachment limit.
 
-A [direct comparison with a hand carried by the tagged stock](CARRIED_HAND.md) recovers the holding intervals at both ends. In the five-swap transfer, both station clocks count 30 further pulses while the stock arrives with its prior hand phase. At the same station exposure the held control gives the opposite phase.
+The [clock audit and corrected same-tag replay](CLOCK_AUDIT.md) connect the station readouts to the existing traveling hand. The hand now runs during the five swaps, and the receiving observer reads the same 30 programmed pulses as the station clocks. The [earlier orbital-phase replay](CARRIED_HAND.md) preserves a stored phase through those swaps and provides the parked control.
 
 ## What the observers record
 
