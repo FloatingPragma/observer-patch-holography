@@ -1,5 +1,7 @@
 # Integer charge transfer under completed primary repair
 
+This is the completed-primary comparison. The current closed-cut replay separately follows the electrical records of one booked Level 202 release. [Current enclosing comparison](closed_cut/NATIVE_READOUT.md)
+
 This test separates two claims about open row 1. The calibrated seven-level charge alphabet excludes sharp half-units by its spectrum. It does admit sharp thirds. Do completed primary services move any of those thirds between regions?
 
 The [public criterion](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#simplest-test-per-criterion) asks for topology and indivisibility. The public M10 [pin and consumption rules](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/openwave/xperiments/m10_oph/research/m10_theory_canonical.md) concern Interval Echo. This local test concerns Reciprocal Seam. Its implementation is bound by the registered-write hash in the receipt. The local base is `1bfa1e8363f9a6066860cedea7c6b7b777059691` and the public OPH base consulted is `2d416b49ebfaa6d8cb43bc3e8fff8d90560e40dd`.

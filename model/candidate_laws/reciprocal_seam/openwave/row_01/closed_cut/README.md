@@ -1,11 +1,11 @@
 # Read the same released charge on two closed cuts
 
-**The six-seam and seven-seam observers both read −1 inside and zero after
-the same tagged stock crosses out.** A blank is zero and the same readout
-resolves +⅓. This is a released-configuration measurement on a candidate
-extension of Reciprocal Seam. The present law does not have the added
-link register or its coupling. **OpenWave Row 1 remains on HOLD.**
-[All signed observer receipts, routes and controls](results.json)
+**Archived design comparison.** The six-seam and seven-seam observers both
+read −1 inside and zero after the same tagged stock crosses out. A blank is
+zero and the same readout resolves +⅓. This design comparison preceded the
+adoption of the electric seam operations. **OpenWave Row 1 remains on HOLD.**
+[All signed observer receipts, routes and controls](results.json) ·
+[Current closed-cut replay](NATIVE_READOUT.md)
 
 ## What the observers measured
 
@@ -79,16 +79,12 @@ coupling hold. An independent evaluator checks the divergence after
 every recorded transport step. [Finite proof](ClosedCut.lean) ·
 [Predeclared design](DESIGN.md) · [Replay](read.py)
 
-The test identifies a one-register-per-seam addition that would make the
-missing measurement possible. It does **not** show that the published
-native law implements that addition, that the bare matter pair retains
-its full coherence after tracing out the added field, or that the
-field identifies an indivisible free topological excitation throughout
-the law's physical sector. The apparatus detects a third in its
-prepared colour control. The earlier result excluding fractional
-transfer under native completed primary repair has its separate
-domain. No submission or grade change follows. [Native fragmentation
-and visibility tests](../fragmentation/README.md)
+The test verified the enclosing comparison in the original design, on one
+booked transfer. The apparatus detects a third in its prepared colour
+control. The complementary exclusion of fractional transfer concerns
+completed primary repair. A Row 1 proof requires a law-selected
+indivisible unit on a released dynamical domain with meaningful
+alternatives. [Primary-service fragmentation and visibility tests](../fragmentation/README.md)
 
 ## Reproduce
 

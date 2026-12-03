@@ -2,7 +2,7 @@
 
 [Law overview](README.md) · [Shared template](../../evaluation/SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
-Boundary-certified productive local journal versions at the central observer of the v3 Level 202 slice **2582**. [Data](runs/level202-central.json)
+Boundary-certified productive local journal versions at the central observer of the Level 202 archive **2582**. [Data](runs/level202-central.json)
 
 Select a criterion ID to read its acceptance test and the scope of the evidence. Blank cells await an assessment.
 

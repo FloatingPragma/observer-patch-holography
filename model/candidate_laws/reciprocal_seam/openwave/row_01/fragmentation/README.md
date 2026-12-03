@@ -1,5 +1,7 @@
 # Row 1 · Can one unit leave three separate thirds?
 
+The exterior visibility result below concerns the primary material and journal interface. The separately replayed electric comparisons now distinguish the parked and moved charge on the matched rank-10 geometry. [Current closed-cut comparison](../closed_cut/NATIVE_READOUT.md)
+
 **Native completed primary repair forbids a change of one third in any
 fixed region on the calibrated code.** This is a dynamical restriction on
 transfer. The same stock alphabet, totals and detector can register an

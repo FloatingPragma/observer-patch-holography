@@ -1,6 +1,6 @@
 # Reciprocal Seam simulations
 
-Release `20261201-versioned-v3` starts from the coupled native preparation. At each enrolled gateway an observer can make its previous immutable journal available to its neighbour. Every new entry identifies the originating observer, its sharp reading, the receiving gateway and the supplying observer’s version. [Law specification](SPEC.md) · [Consensus proof and controlled fork experiment](experiments/causal_order/VERSIONED_REPAIR.md)
+The journal archive `20261201-versioned-v3` starts from the coupled native preparation. At each enrolled gateway an observer can make its previous immutable journal available to its neighbour. Every new entry identifies the originating observer, its sharp reading, the receiving gateway and the supplying observer’s version. The current runner also executes the exact primary electric comparison on the registered repair terms. Its flux probabilities are reported relative to the prepared link reference, alongside the checks on the deposited material and journal bytes. [Law specification](SPEC.md) · [Consensus proof and controlled fork experiment](experiments/causal_order/VERSIONED_REPAIR.md)
 
 The local measurements now include calibrated material-clock frequencies, authenticated causal intervals bounded by two events in a single journal, and matched weak-pair and electromagnetic assays at the originating stations. A 320-observer intervention reversed the local collar detector outcome at all 24 responding sources while preserving every completed journal. This identifies which physical results the v3 observer can recover from its propagated record. [Clock theorems and hand controls](CLOCKS.md) · [Spacetime reconstruction and interval diagram](spacetime/README.md) · [Particle measurements and controls](particles/README.md)
 
@@ -73,6 +73,7 @@ Run these commands from the RER root. The first runs the current candidate. The 
 
 ```sh
 python3 -B -m model run --law reciprocal_seam --level 2 --observer 0 --round 3
+python3 -B -m model run --law reciprocal_seam --level 2 --observer 1 --round 1 --electric-shot 0
 python3 -B -m model.candidate_laws.reciprocal_seam.runs.replay read model/candidate_laws/reciprocal_seam/runs/level4-seed2026120113.npz 0 10
 python3 -B -m model.candidate_laws.reciprocal_seam.runs.read_selected model/candidate_laws/reciprocal_seam/runs/level202-central.json --version 2582 --limit 3
 ```

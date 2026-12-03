@@ -1,4 +1,4 @@
-"""Reciprocal Seam v3. Exact asynchronous and distance-compiled observer journals."""
+"""Reciprocal Seam. Exact asynchronous and distance-compiled observer journals."""
 
 from collections import deque
 from hashlib import sha256
@@ -19,7 +19,7 @@ JOURNAL_ENCODING = "reciprocal-seam-v3-journal-v1"
 
 
 def native_inputs(graph, reverse, rows):
-    """Read the first mutually enrolled sharp home value from both v2 endpoints.
+    """Read the first mutually enrolled sharp home value from both endpoints.
 
     Accepted input is a complete native sphere, each table indexed by owner.
     An isolated owner contributes its original preparation seal.

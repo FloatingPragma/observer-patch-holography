@@ -1,16 +1,36 @@
 # Row 4 · Particle stability in free evolution
 
-OpenWave tests whether a prepared particle persists in free evolution. Its partial mark for OPH belongs to Interval Echo. This local Reciprocal Seam experiment asks what the endpoints of a spontaneously formed pair and a later receiving observer can establish about that pair. [Row criterion and pin decision](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4) · [Reciprocal Seam specification](../../SPEC.md)
+OpenWave tests whether a prepared particle persists in free evolution. Its partial mark for OPH belongs to Interval Echo. The Reciprocal Seam experiments here ask what the endpoints of a spontaneously formed pair and a later receiving observer can establish about that pair. [Row criterion and pin decision](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4) · [Reciprocal Seam specification](../../SPEC.md)
 
-**Full-credit review — HOLD.** With unreserved meters, observer 0 locates all 20 Level 2 weak pairs at their formation seams after release. Exchanging the complete stocks at quiet contacts leaves five pairs on their birth seams and fifteen on non-neighbouring sites. The proof establishes persistence of the local correlation under v3. Its identification as a particle and the independent reason for the quiet rule remain open. [Scientific review and formal derivation](REVIEW.md) · [Changed-law readings](FREE_READOUT.md#changing-the-quiet-service) · [Named observer](NAMED_OBSERVER.md)
+**Full-credit review — HOLD.** Observers can distinguish the relative phase of the weak pair at its forming seam with a joint matter and electric-flux comparison. The remaining release test is to recover that phase from the receiving observer's records under the current law and associate the surviving pair with a freely travelling particle. [Scientific review and formal derivation](REVIEW.md)
 
-The Level 202 three-axis release readings identify the specific surviving singlet. For each of the 21 pairs with four later contacts, the accepted singlet probability is at least 97.04% at simultaneous 99% confidence. The persistence proof takes the repair rule as a premise. An idempotent quiet control leaves the sharp loads unchanged and reduces that probability to 25%. OpenWave's separate design-history check asks whether the native rule was chosen to obtain persistence. [Measurement and finite implication](RELEASE_CERTIFICATE.md)
+## Joint phase comparison on the forming seam
 
-## What moved in the Large Defect Collider
+The two terms of a strict birth differ in both endpoint signs and seam flux. The joint sign comparison changes the flux by the same amount as the left matter charge, with the opposite change on the right. Each comparison therefore preserves both endpoint Gauss residuals. Following the native repair, the same exact readings apply to both orientations of the double–vacancy pair. [Electric comparison rule](../../electric.py) · [Joint meter and exact replay](flux_phase.py)
 
-On Level 202 footprint 4293383343 the collider repeated the strict birth on its two original ports, prepared weak-upper stocks on the other ports, and opened homogeneous equal-load exchange. After four free exchange exposures, 1,537 of 16,384 terminal surveys located the weak-down excitation outside both forming cells. Its mean exchange energy was 3.51025 against the finite prediction of 3.5. Recording one endpoint before release preserved the initial port counts and lowered the measured mean to 2.99591. These experiments establish spreading of the formed pair's weak-down component on the commissioned exchange apparatus. A distinct preparation uses one inward stock swap and a local projector to produce a charge that stays in the accepting cell at every free exposure. For a freely travelling v3 particle the remaining premise is a measured association of the travelling reading with the persistent particle on the v3 release law. [Forming-pair and control measurements](https://github.com/muellerberndt/large-defect-collider/blob/0c9ce43a87c16bf4dabc0dceb2ba740bc99a2d0e/science/BIRTH_EXCHANGE.md) · [Stationary charge and its preparation](https://github.com/muellerberndt/large-defect-collider/blob/0c9ce43a87c16bf4dabc0dceb2ba740bc99a2d0e/science/BIRTH_HERALD.md)
+| Compared records | Opposite on X | Opposite on Y | Opposite on Z |
+|---|---:|---:|---:|
+| Matter and flux together | 1 | 1 | 1 |
+| Relative phase reversed | 0 | 0 | 1 |
+| Matter alone, with the flux unread | 1/2 | 1/2 | 1 |
 
-## Primary contacts
+Separate sharp flux readings are equiprobable at 0 and +3 thirds of the electric unit when the double is on the left, and at −3 and 0 thirds when it is on the right. The joint read is phase sensitive across those different flux readings. It requires a measurement at the forming seam with access to both endpoints and the seam flux. Run it from the RER root with Python and SymPy.
+
+```sh
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_04.flux_phase
+```
+
+## Archived primary-law evidence
+
+With unreserved meters, observer 0 located all 20 Level 2 weak pairs at their formation seams after release. Exchanging the complete stocks at quiet contacts left five pairs on their birth seams and fifteen on non-neighbouring sites. This establishes persistence of the local correlation for that run. [Changed-law readings](FREE_READOUT.md#changing-the-quiet-service) · [Named observer](NAMED_OBSERVER.md)
+
+In the archived Level 202 three-axis release experiment, each of the 21 pairs with four later contacts had an accepted singlet probability of at least 97.04% at simultaneous 99% confidence. An idempotent quiet control left the sharp loads unchanged and reduced that probability to 25%. The persistence proof takes the repair rule as a premise. The design history documents quiet restoration as part of reading and revalidating the contrast. [Measurement, finite implication and design rationale](RELEASE_CERTIFICATE.md)
+
+### What moved in the Large Defect Collider
+
+On Level 202 footprint 4293383343 the collider repeated the strict birth on its two original ports, prepared weak-upper stocks on the other ports, and opened homogeneous equal-load exchange. After four free exchange exposures, 1,537 of 16,384 terminal surveys located the weak-down excitation outside both forming cells. Its mean exchange energy was 3.51025 against the finite prediction of 3.5. Recording one endpoint before release preserved the initial port counts and lowered the measured mean to 2.99591. These experiments establish spreading of the formed pair's weak-down component on the commissioned exchange apparatus. A distinct preparation uses one inward stock swap and a local projector to produce a charge that stays in the accepting cell at every free exposure. [Forming-pair and control measurements](https://github.com/muellerberndt/large-defect-collider/blob/0c9ce43a87c16bf4dabc0dceb2ba740bc99a2d0e/science/BIRTH_EXCHANGE.md) · [Stationary charge and its preparation](https://github.com/muellerberndt/large-defect-collider/blob/0c9ce43a87c16bf4dabc0dceb2ba740bc99a2d0e/science/BIRTH_HERALD.md)
+
+### Primary contacts
 
 Include every mutually enrolled double–vacancy repair on the four complete small spheres at seed 2026120113. Such a repair produces two adjacent units. At subsequent primary contacts read the load reported by both observers, in the order established by their shared booking depths. A zero or double at a forming endpoint rejects continued unit occupancy at that read. Each endpoint can participate in at most two further primary services on this preparation. All formations and intervals with no follow-up are counted. Booking depth orders these events and has no calibration in seconds.
 
@@ -23,7 +43,7 @@ Include every mutually enrolled double–vacancy repair on the four complete sma
 
 The native strict guard fires only on zero against two. A one-load stock therefore retains its load through every subsequent primary contact. For the control, change a quiet contact between two unit stocks to exchange the entire stocks. Give each formed half a trajectory label for this calculation. The control preserves the initial preparation, bookings, ordinary ternary readings and decisions of every primary contact. At primary closure, the original halves occupy non-neighbouring cells in 227 of the 302 formations, including 114 of the 119 formations with later reads at both ends. For example, at Level 2 the owners at 166 and 167 each re-read one unit twice. The swap control ends with the two original stocks at 166 and 164. The occupancy reader admits both histories. [Measured counts and control locations](results.json) · [Replay](read_pairs.py)
 
-## Original partner and third receiver
+### Original partner and third receiver
 
 On the complete Level 10 sphere we selected all booked original weak pairs with an idle port word, the same weak axis at both ends, and a receiver distinct from the forming partner. Of 272 such appointments, 165 had at least one further enrolled primary contact at each forming endpoint before readout. Both observers' records agree on unit occupancy at those contacts. At the chart-corrected terminal read, the original partner and the receiver recorded opposite bits in **165 of 165** cases. In 36 cases the two ends had experienced two further contacts in total, in 85 cases three, and in 44 cases four. An equal sign would reject perfect anticorrelation on this cohort.
 
@@ -31,7 +51,7 @@ A control permutes the recorded partners cyclically in native source-address ord
 
 **Scope of the booked instrument.** Unit occupancy survives the undriven primary services. The original partner and a third station recover the expected weak-pair correlation at a booked read after those services. The terminal instrument reserves the original partner and uses the singlet comparison for a stock marked as formed. The [unreserved release experiment](FREE_READOUT.md) tests whether the same weak correlations are detectable across varying numbers of ordinary contacts, including an outcome for stocks outside the weak sector. Journal renewal carries the initial sharp readings. Those later versions supply no further material exposure.
 
-## Reproduction
+### Reproduction
 
 The same selection on the radius-3,000 Level 202 slice gives 150 idle, equal-axis third-station comparisons. In 96 of them both forming endpoints had further primary services. All 96 registered partners gave opposite signs, compared with 52 of 96 after cyclic reassignment within axis and contact count. Every endpoint, receiver, later contact peer and traced control stock in this cohort lay in the certified core. The original partner is reserved on both levels. [Safe-zone receipt](../../../reciprocal_seam_history/openwave/row_04/idle-pairs-202.json)
 

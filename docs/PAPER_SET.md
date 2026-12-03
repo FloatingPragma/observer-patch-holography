@@ -1,13 +1,13 @@
 # The OPH paper set
 
-The main candidate law of the executable model is the
-[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md). Each cell of the fixed spherical federation
-hosts one observer. A strict repair turns a double and a vacancy on an enrolled gateway into two single loads that
-share a weak singlet, and each observer renews a journal from its neighbours' previous versions until a comparison
-adds nothing. Level 202 is the pinned cosmological design. The executable-model paper specifies the law and lists the
+The main candidate law of the executable model is Reciprocal Seam. Each cell of the fixed spherical federation
+hosts one observer. A strict repair turns a double and a vacancy on an enrolled gateway into two single loads and
+shifts the oriented electric flux by the calibrated charge transferred at the same contact. A joint matter and flux
+comparison reads the weak-pair phase. Each observer renews a journal from its neighbours' previous versions until
+a comparison adds nothing. Level 202 is the pinned cosmological design. The executable-model paper specifies the law and lists the
 finite theorems whose premises its records supply. The papers state the theory around it, the law, what its observers
 read, the applicable mathematical theorems and the physical identification conditions. A theorem transfers between
-constructions only through its actual hypotheses.
+constructions only through its actual hypotheses. [Reciprocal Seam specification](../model/candidate_laws/reciprocal_seam/SPEC.md)
 
 ## Main papers
 
