@@ -24,7 +24,7 @@ This supplies a mechanism for the reduction in local repair activity. It occurs 
 
 ## Replay
 
-From the public RER checkout with the experimental overlay and NumPy, supply the published Level 10 material, the Level 13 manifest with records/00000.jlh, and the Level 202 radius-3,000 material. [Public download register](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
+From the public RER checkout with the experimental overlay and NumPy, supply private copies of the original Level 10 material, the v2 Level 13 manifest and records/00000.jlh, and the original Level 202 radius-3,000 material. [Earlier registered input digests](https://github.com/FloatingPragma/observer-patch-holography/tree/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/runs)
 
 ~~~sh
 python3 -B -m model.candidate_laws.reciprocal_seam.thermal_history.scale.material_history LEVEL10_MATERIAL LEVEL13_RELEASE LEVEL202_MATERIAL --verify

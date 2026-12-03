@@ -1,5 +1,6 @@
 """Join observed v3 footprints, source-local energy acquisitions and finite conditional predictions."""
 
+
 import argparse
 from collections import Counter, defaultdict
 import csv
@@ -8,6 +9,11 @@ from hashlib import sha256
 from io import TextIOWrapper
 import json
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data
 from tempfile import TemporaryDirectory
 
 import numpy as np
@@ -16,9 +22,7 @@ HERE = Path(__file__).resolve().parent
 LAW = HERE.parents[0]
 ROW = LAW / "openwave/row_02"
 DEFECTS = ROW / "defect_comparison"
-WORKSPACE = HERE.parents[4]
-LDC = WORKSPACE / "large-defect-collider/docs/LSS/data"
-ATLAS = WORKSPACE / "experiment-atlas/data/reciprocal-seam-v3"
+
 OUT = HERE / "mass-census.csv.gz"
 RECEIPT = HERE / "mass-census.json"
 FIELDS = (
@@ -85,8 +89,8 @@ def targeted():
         )
 
     campaigns = (
-        (read(LDC / "birth-herald.json")["runs"], False),
-        (read(LDC / "birth-herald-strata.json")["cases"], True),
+        (read(archive_data() / "birth-herald.json")["runs"], False),
+        (read(archive_data() / "birth-herald-strata.json")["cases"], True),
     )
     for observations, strata in campaigns:
         for item in observations:
@@ -202,8 +206,8 @@ def group(lo, up, linked):
     return "unsigned" if linked else "no_third_receipt"
 
 
-def generate(destination):
-    catalogue = read(LDC / "catalogue-birth-coverage.json")
+def generate(destination, archived_atlas):
+    catalogue = read(archive_data() / "catalogue-birth-coverage.json")
     targeted_sources, records = targeted()
     stock_table = HERE / "birth-energy-register.csv.gz"
     stock_cert = read(HERE / "birth-energy-register.json")
@@ -228,7 +232,7 @@ def generate(destination):
                 ("l202", "l202-work-entropy.json"),
             ):
                 cert = catalogue["boards"][board]
-                desc = LDC / cert["descriptorDownload"]["file"]
+                desc = archive_data() / cert["descriptorDownload"]["file"]
                 payload = gzip.decompress(desc.read_bytes())
                 assert sha256(payload).hexdigest() == cert["descriptorsSHA256"]
                 a = np.frombuffer(
@@ -299,10 +303,10 @@ def generate(destination):
                 joined_shapes, types = Counter(), Counter()
                 acquired, source_sum = 0, 0
                 work_path = DEFECTS / f"{board}-work-entropy.csv.gz"
-                atlas_path = ATLAS / f"{board}-browse.csv.gz"
+                atlas_path = archived_atlas / f"{board}-browse.csv.gz"
                 info = read(DEFECTS / work_name)
                 assert file_hash(work_path) == info["sha256_of_per_footprint_csv_gz"]
-                assert file_hash(ATLAS / work_path.name) == file_hash(work_path)
+                assert file_hash(archived_atlas / work_path.name) == file_hash(work_path)
                 seen = set()
 
                 def validate_keys(entry, component):
@@ -441,11 +445,12 @@ def generate(destination):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--archived-atlas-data", type=Path, required=True, help="Original private Atlas catalogue directory")
     cli.add_argument("--verify", action="store_true")
     opt = cli.parse_args()
     with TemporaryDirectory() as tmp:
         table = Path(tmp) / OUT.name
-        result = generate(table)
+        result = generate(table, args.archived_atlas_data)
         packed = json.dumps(result, separators=(",", ":"), allow_nan=False)
         if opt.verify:
             if json.loads(packed) != read(RECEIPT) or file_hash(table) != file_hash(

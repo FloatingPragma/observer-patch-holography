@@ -1,5 +1,7 @@
 # What the pair's capture work fixes
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../../coupled/ELECTRIC_READERS.md)
+
 On six booked 18-port rings, two separated sharp-distance preparations have exactly two units of relative exchange energy, two down stocks and zero adjacent occupation. With a blank weight, the full receiver binds the distance-two preparation and pays one gap in **147,456 of 147,456** joint surveys. The distance-three preparation pays in **zero of 147,456**. A charged weight releases the bound preparation and spends one gap in **147,456 of 147,456**. Each total pools three free exposures per fixture and holds the addressed kick idle. The distinction between the two separated inputs survives matching their energy, charge and adjacency. [Collider work protocol](https://github.com/muellerberndt/large-defect-collider/blob/a08d3f44a9f9a5b7c048dfb73780d8423566e2f6/docs/LSS/capture-lab.js) · [Counted preparations](capture.json)
 
 ## What the two observers read

@@ -13,7 +13,7 @@ from scipy.sparse.csgraph import connected_components
 from .catalogue import CATALOGUE_SHA, FAMILIES, catalogue_inputs, fetch_checked, seam_columns, sha256
 from .formation_work import require
 from .level13 import IDENTITY, LARGE, read_shard
-from .level202 import CERTIFICATE, MATERIAL
+from .level202 import original_certificate, MATERIAL
 
 
 HERE = Path(__file__).resolve().parent
@@ -58,7 +58,7 @@ def material(cache, board, hashes):
         hashes.update({path.name: entry["sha256"], manifest.name: sha256(manifest)})
         graph, rows = read_shard(path, entry)
         return graph, rows, np.arange(len(rows), dtype=np.uint64)
-    cert = json.loads(CERTIFICATE.read_bytes())
+    cert = original_certificate()
     n = cert["buffered_owners"]
     arrays = {}
     for name, dtype, shape in (("neighbors.u32", "<u4", (n,3)), ("rows.u8", "u1", (n,48)),

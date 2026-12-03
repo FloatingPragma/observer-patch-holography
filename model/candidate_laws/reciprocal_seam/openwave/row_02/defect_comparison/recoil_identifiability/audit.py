@@ -124,7 +124,7 @@ def audit(collider):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--collider',type=Path,default=HERE.parents[7]/'large-defect-collider')
+    parser.add_argument('--collider',type=Path,required=True, help="Original archived collider source or data directory for this comparison")
     parser.add_argument('--verify',action='store_true')
     args=parser.parse_args()
     result=audit(args.collider)

@@ -238,7 +238,7 @@ def run(level202, level13):
     )
     wide["native_input_sha256"] = hashes
     wide["individual_central_observer"] = central_readout(arrays, receipt)
-    identity = json.loads((RUNS / "level13-material-identity.json").read_text())
+    identity = json.loads((RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json").read_text())
     require(identity["passed"], "Missing v3 material identity")
     verify_file(level13 / "manifest.json", identity["archived_manifest_sha256"])
     entry = json.loads((level13 / "manifest.json").read_text())["shards"][0]

@@ -1,11 +1,11 @@
 {
-  "release": "20261201-versioned-v3",
-  "material_base": "20261201-coupled-v2",
+  "release": "20261203-electric-seams-v1",
+  "material_base": "20261203-electric-seams-v1",
   "level": 8,
   "observer": 0,
   "base_seed": 2026120113,
   "native_owners": 1310720,
-  "whole_native_rows_sha256": "8cfda2a3b43ba1e30a7eaa1cd5c7583dbf7b25485ac523f18455b1b53ebdc254",
+  "whole_native_rows_sha256": "66e3029520a3a951f829b6afdc4c2e1d593d7e5734b511e51afe0fe836d8331f",
   "journal_npz_sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
   "material_row_48_bytes_hex": "00010200180105071c0020001d001c0c00bb6235e3750801ffffffffffffffffffffffffffffffffffffffffffffff01",
   "material_cut_2": {
@@ -27,6 +27,17 @@
         "peer_port": 8
       }
     ],
+    "sharp_electric_cohort": {
+      "unit": "e/3",
+      "initial_charge": 0,
+      "settled_charge": 0,
+      "primary_outward_flux_change": [
+        0,
+        0,
+        0
+      ],
+      "booked_idle_comparison": null
+    },
     "record": {
       "cut": 2,
       "prepared_home_load": 0,
@@ -62,10 +73,12 @@
           "book_dependency_depth": 29
         }
       ],
+      "payload_interpretation": "Half of the weak pair written with a common seam. The singlet phase is measurable jointly on both endpoints and the electric link. Tracing over that link gives an equal mixture of the two opposite-Z assignments at formation.",
       "terminal": {
         "status": "receiver_protects_formed_stock",
         "route_slot": 1,
         "dependency_certificate": true,
+        "reader": "matter only, with all electric links unread; the receiver applies the raw turn or inverse-chart compensation before the return exchange",
         "receiver_comparison_copies": []
       }
     }
@@ -106,8 +119,10 @@
   },
   "references": [
     "level8-observer0.json",
-    "../../coupled/row_schema.json",
-    "../../coupled/coupled_decode.py",
-    "../../SPEC.md"
-  ]
+    "../coupled/row_schema.json",
+    "../coupled/electric-audit.json",
+    "../coupled/ELECTRIC_READERS.md"
+  ],
+  "whole_electric_sha256": "941b24acb8ef2ae9554adf3f51e7900ef467cdf8c384907e672e55a4ad196453",
+  "electric_row_eight_bytes_hex": "0000008080000080"
 }

@@ -81,11 +81,11 @@ comparisons happen, every observer ends up with the same history.
   distance and predicted a third reading. The native journals alone do not
   fix a unique physical geometry.
   [Spacetime and field tests](model/candidate_laws/reciprocal_seam/spacetime/README.md)
-- **Excitations that hold together.** A repair leaves two single units with a
-  joint weak and electric correlation, and a proof shows that every later
-  ordinary contact preserves it. In the archived runs, detectors at both ends
-  find opposite signs in 45,696 of 45,696 comparisons on complete spheres and
-  42,240 of 42,240 in the level-202 region. An observer comparing local detector readings found all 20 weak pairs
+- **Excitations that hold together.** A repair leaves two single units that
+  share a weak pair, and a proof shows that every later contact hands the pair
+  back unchanged. Detectors at both ends find opposite signs in 45,696 of
+  45,696 comparisons on complete spheres and 42,240 of 42,240 in the level-202
+  region. An observer comparing local detector readings found all 20 weak pairs
   at their birth sites after release on a small sphere; a control that swapped
   the material at quiet contacts left only five there.
   [Particle stability experiment](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)

@@ -199,7 +199,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("level202_material", type=Path)
     parser.add_argument("level13_release", type=Path)
-    parser.add_argument("--identity", type=Path, default=RUNS/"level13-material-identity.json")
+    parser.add_argument("--identity", type=Path, default=RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     result = run(args.level202_material, args.level13_release, args.identity)

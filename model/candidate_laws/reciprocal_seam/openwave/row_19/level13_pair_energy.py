@@ -24,7 +24,6 @@ from .level13_displacement import SOURCE, V3
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "level13-pair-energy.json"
 RER = HERE.parents[4]
-COLLIDER = RER.parent / "large-defect-collider"
 
 
 def paths(start, neighbors, max_depth):
@@ -590,7 +589,7 @@ def exchange(cache, collider, pairs, center):
 def run(cache, collider):
     spec = json.loads(SOURCE.read_bytes())
     reader, used = level13_rows(
-        cache, cache / "manifest.json", V3 / "runs/level13-material-identity.json"
+        cache, cache / "manifest.json", V3.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json"
     )
     history = observed(reader)
     pairs, banks, routes, blank, arms = preparation(reader, history, spec)
@@ -633,7 +632,7 @@ def run(cache, collider):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cache", type=Path)
-    parser.add_argument("--collider", type=Path, default=COLLIDER)
+    parser.add_argument("--collider", type=Path, required=True, help="Original archived collider source or data directory for this comparison")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     result = (

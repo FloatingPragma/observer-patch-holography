@@ -1,5 +1,7 @@
 # Local response laws for the two coupled spin readers
 
+This is the sealed pre-electric v2 comparison. In the current law, the material-only idle reader gives opposite signs with probability ½ on each transverse axis. Testing the relative phase at birth uses both endpoints and the shared electric link. [Current terminal measurements](../ELECTRIC_READERS.md)
+
 ## Test specification
 
 Use the coupled v2 release at `dfd616d9440efad2fc979b05ed17c442ece11272`. Test every signed chart, every current trial, both outward and corrected return cohorts, and all nine choices of the active and held Cartesian axes. The compiler supplies the singlet, the weak rotation and the Born probabilities. The question is whether setting-independent local spin instructions can give the same *joint detector readings*. Published idle-axis counts and the source formula are known. A fresh comparison of deposited data is a retrospective source audit. No laboratory quantity sets a coefficient or cut.
@@ -12,7 +14,7 @@ Use the coupled v2 release at `dfd616d9440efad2fc979b05ed17c442ece11272`. Test e
 
 ## What the two observers read
 
-A strict repair prepares the original weak pair. Its two owners retain the partner identity. A successful sibling booking authorizes the terminal read before the axes are drawn. One stock may reach its original partner or a third owner. The active source draws both axes and both outcomes. It sends copies to the original held owner and the receiving owner. Each arm uses a fresh matched detector draw on the same enrollment. The 157 trials are idle, one signed port pulse, or an ordered pair of distinct positive pulses. Outward transport applies current after chart transport. The corrected arm applies inverse chart transport afterwards. The two-qubit singlet, the weak representation of each pulse and the trace rule are supplied. [Native sampler](../coupled_run.cpp) · [Table compiler](../make_tables.py)
+A strict repair prepares the original weak pair. Its two owners retain the partner identity. A successful sibling booking authorizes the terminal read before the axes are drawn. One stock may reach its original partner or a third owner. The active source draws both axes and both outcomes. It sends copies to the original held owner and the receiving owner. Each arm uses a fresh matched detector draw on the same enrollment. The 157 trials are idle, one signed port pulse, or an ordered pair of distinct positive pulses. Outward transport applies current after chart transport. The corrected arm applies inverse chart transport afterwards. The two-qubit singlet, the weak representation of each pulse and the trace rule are supplied. [Archived native sampler](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp) · [Table compiler](../make_tables.py)
 
 For active axis i and held axis j let Cᵢⱼ be the mean product of their ±1 readings. Both margins are fair. The four joint probabilities are (1 + ab Cᵢⱼ)/4 for signs a and b. In the ideal compiler C is the negative of the 3-dimensional rotation induced by the transported weak unitary. A common phase drops out. A change to this detector's physical interpretation requires independent observations of the relevant spatial rotation.
 
@@ -79,14 +81,14 @@ Every native held marginal is fair under fresh independent draws because its key
 
 ## Reproduce
 
-From the repository root, the default command reads the two authenticated compressed count tensors and the measured chart, using 29 KB of binary fixtures. It prints every setting and bit total along with the four panel tests. The full source option checks the measured chart against the original v2 table and classifies all 120 charts. The archive option rereads every reporting shard and verifies the lossless counts. The bundle supplies the deposited C++ kernel and its prebuilt table. Rebuilding the table uses the OPH checkout’s Python dependencies, including the cell symmetry module. The native control run needs a POSIX C++17 compiler and the model test requirements. [Published v2 source bundle](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/source.tar.gz)
+From the repository root, the default command reads the two authenticated compressed count tensors and the measured chart, using 29 KB of binary fixtures. It prints every setting and bit total along with the four panel tests. The full source option checks the measured chart against the original v2 table and classifies all 120 charts. The archive option rereads the specified private v2 shards and verifies their lossless counts. Supply these files from the retired dataset for that optional audit. The bundle supplies the deposited C++ kernel and its prebuilt table. Rebuilding the table uses the OPH checkout’s Python dependencies, including the cell symmetry module. The native control run needs a POSIX C++17 compiler and the model test requirements. [Pinned v2 kernel](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp) · [Pinned table](../tables.bin.gz)
 
 ```sh
 p=model.candidate_laws.reciprocal_seam.coupled.spin_test
 python -OB -m "$p"
 python -m pytest -q -W error model/candidate_laws/reciprocal_seam/coupled/spin_test
 python -OB -m "$p" --source source.tar.gz --lotteries
-python -OB -m "$p.archive" archive-dir --fetch
+python -OB -m "$p.archive" archive-dir
 python -OB -m "$p" --source source.tar.gz --archive archive-dir
 python -OB -m "$p.native" --deposited-source source.tar.gz
 python -OB -m "$p.native" --deposited-source source.tar.gz --intervene-active

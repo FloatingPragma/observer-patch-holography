@@ -11,9 +11,11 @@ from types import SimpleNamespace
 
 import numpy as np
 
-from ...coupled.native import BOUNDARY_HASH, KERNEL_HASH
+from model.candidate_laws.reciprocal_seam_history.source import stage_sources
+
+from ...coupled.native import BOUNDARY_HASH
 from ...experiments.neutral_current.native_preparation import (
-    TABLE_HASH,
+    LEGACY_KERNEL_HASH as KERNEL_HASH, TABLE_HASH,
     build_table,
     replay_source,
 )
@@ -22,7 +24,6 @@ from ...particles.source_intervention import journals
 
 HERE = Path(__file__).resolve().parent
 V3 = HERE.parents[1]
-COUPLED = V3 / "coupled"
 
 
 def require(ok, message):
@@ -40,10 +41,11 @@ class SwitchedSource:
 
     def __init__(self, work, table):
         require(file_hash(table) == TABLE_HASH, "Unexpected detector table")
-        kernel = COUPLED / "coupled_run.cpp"
+        coupled = stage_sources(work)
+        kernel = coupled / "coupled_run.cpp"
         require(
             file_hash(kernel) == KERNEL_HASH
-            and file_hash(COUPLED / "boundary_closure.hpp") == BOUNDARY_HASH,
+            and file_hash(coupled / "boundary_closure.hpp") == BOUNDARY_HASH,
             "Unexpected production kernel",
         )
         source = replay_source(kernel.read_text())
@@ -92,8 +94,7 @@ extern "C" int eval_weak_click(const char* table_path, Key seed,Key key,unsigned
                 "-fPIC",
                 "-shared",
                 "-I",
-                COUPLED,
-                source_path,
+                            source_path,
                 "-o",
                 binary,
             ],

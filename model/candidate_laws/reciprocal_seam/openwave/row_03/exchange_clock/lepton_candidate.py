@@ -15,7 +15,7 @@ from ...row_02.defect_comparison.electron_decision.identity import HERE as CANDI
 from ...row_02.defect_comparison.electron_decision.identity import read_preparations
 from ..local_clock_fringe.attachments import chamber_energy
 from ..local_clock_fringe.carried_hand import TICK, station_bank
-from ..local_clock_fringe.observer_readout import LDC, decode_clock, sample_clock
+from ..local_clock_fringe.observer_readout import decode_clock, sample_clock
 from .interference import H, IDENTITY, SWAP
 from .measure import evolve
 from .separation import single_frequency_obstruction
@@ -193,7 +193,7 @@ def run(ldc, material, cache):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ldc", type=Path, default=LDC)
+    parser.add_argument("--ldc", type=Path, required=True, help="Original archived collider checkout used by the clock assay")
     parser.add_argument("--material", type=Path)
     parser.add_argument("--cache", type=Path)
     parser.add_argument("--write", action="store_true")

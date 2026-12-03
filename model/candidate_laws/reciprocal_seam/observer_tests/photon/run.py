@@ -1,4 +1,8 @@
-"""Test an active receiver's own material detector separately from its journal front."""
+"""Test an active receiver's own material detector separately from its journal front.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import deque
 from hashlib import sha256
@@ -32,12 +36,12 @@ def distances(ports, start):
 
 
 def measure(work, table):
-    native = NativePreparation(work, table)
+    native = NativePreparation(work, table, release="20261201-coupled-v2")
     base = native.untreated
     exe = work/"scheduled"
     subprocess.run(["c++", "-std=c++17", "-O3", RUNS/"scheduled.cpp", "-o", exe], check=True)
     known, _ = journals(native, base, exe, work)
-    with np.load(RUNS/f"level2-seed{native.seed}.npz", allow_pickle=False) as archive:
+    with np.load(archived_run_path(f"level2-seed{native.seed}.npz"), allow_pickle=False) as archive:
         if not np.array_equal(base, archive["primary_rows"]) or not np.array_equal(known, archive["first_receipts"]):
             raise ValueError("Untreated preparation or scheduled journals differ from the registered run")
     ports, _ = native_inputs(native.graph, native.reverse, base)

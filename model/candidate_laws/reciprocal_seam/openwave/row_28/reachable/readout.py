@@ -1,5 +1,9 @@
-"""Test the causal support of registered sharp facts and detector copies."""
+"""Test the causal support of registered sharp facts and detector copies.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import Counter
 from hashlib import file_digest, sha256
@@ -30,7 +34,7 @@ def require(ok, message):
 
 
 def replay_boundary(spec):
-    path = RUNS / spec["archive"]
+    path = archived_run_path(spec["archive"])
     with path.open("rb") as stream:
         require(file_digest(stream, "sha256").hexdigest() == spec["archive_sha256"], "Input digest differs")
     with np.load(path) as archive:
@@ -67,12 +71,12 @@ def replay_boundary(spec):
 
 
 def interventions(work, table, spec):
-    native = NativePreparation(work, table, level=2, seed=spec["seed"])
+    native = NativePreparation(work, table, level=2, seed=spec["seed"], release="20261201-coupled-v2")
     exe = work / "scheduled"
     subprocess.run(["c++", "-O3", "-std=c++17", RUNS/"scheduled.cpp", "-o", exe], check=True)
     base = native.untreated
     baseline, _ = journals(native, base, exe, work)
-    with np.load(RUNS / spec["archive"]) as archive:
+    with np.load(archived_run_path(spec["archive"])) as archive:
         require(np.array_equal(base, archive["primary_rows"])
                 and np.array_equal(baseline, archive["first_receipts"]), "Baseline differs from the original")
 
@@ -176,12 +180,12 @@ def interventions(work, table, spec):
 
 
 def run(table):
-    runs = json.loads((RUNS/"manifest.json").read_text())["runs"]
+    runs = json.loads(archived_run_path("manifest.json").read_text())["runs"]
     closed = [replay_boundary(r) for r in runs]
     with TemporaryDirectory() as directory:
         work = Path(directory)
         controls = interventions(work, table or build_table(work), next(r for r in runs if r["level"] == 2))
-    certificate, _, times, _ = slice_journal(RUNS/"level202-r3000/level202-central.json")
+    certificate, _, times, _ = slice_journal(archived_run_path("level202-r3000/level202-central.json"))
     require(not certificate["closure_certified"] and int(times.max()) + 1 == certificate["first_halo_version"],
             "Unexpected Level 202 boundary")
     return {"release": "20261201-versioned-v3", "completed_spheres": closed,

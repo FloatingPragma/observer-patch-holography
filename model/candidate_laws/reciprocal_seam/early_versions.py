@@ -143,7 +143,7 @@ def generate(folder, destination):
                                "new_readings": [{"origin": origin,"sharp_load": value,"receiving_slot": slot,
                                                  "supplier": int(graph[owner,slot]),"supplier_version": r-1}
                                                 for origin,value,slot in facts]})
-    counts.update({"release":"20261201-versioned-v3", "native_base":base["release"], "level":10,
+    counts.update({"release":base["release"], "native_base":base["release"], "level":10,
                    "seed":base["seed"], "scope":"All native observers on the complete sphere, with two comparisons executed per unsealed observer. A comparison that adds no origin is that observer's one final seal. Other owners may report further versions.",
                    "method":"Each origin's first enrolled native sharp reading is checked at both endpoints. Each first update stores values copied from enrolled neighbors' local origins. Each second update consumes those retained first-version readings from enrolled neighbors, excludes already observed origins and selects the lowest offering native slot. Dispatch reads completed prior versions and introduces no physical clock.",
                    "version_zero_origin_count":n, "observers_remaining_unsealed_after_version_two":second["productive_updates"],

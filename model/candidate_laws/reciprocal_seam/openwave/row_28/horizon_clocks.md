@@ -12,4 +12,4 @@ From the RER root with the replay overlay and NumPy installed, provide the Level
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.horizon_clocks /path/to/level202/material /path/to/level13 --verify
 ~~~
 
-[Replay](horizon_clocks.py) · [Public runs](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
+[Replay](horizon_clocks.py) · [Earlier registered input digests](https://github.com/FloatingPragma/observer-patch-holography/tree/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/runs)

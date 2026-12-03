@@ -10,9 +10,10 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 
 import numpy as np
+
+from model.candidate_laws.reciprocal_seam_history.source import stage_sources
 from ..charge.switch import (
     BOUNDARY_HASH,
-    COUPLED,
     KERNEL_HASH,
     TABLE_HASH,
     V3,
@@ -28,10 +29,11 @@ HERE = Path(__file__).resolve().parent
 
 class BirthInstrument:
     def __init__(self, work, table):
-        kernel = COUPLED / "coupled_run.cpp"
+        coupled = stage_sources(work)
+        kernel = coupled / "coupled_run.cpp"
         require(
             file_hash(kernel) == KERNEL_HASH
-            and file_hash(COUPLED / "boundary_closure.hpp") == BOUNDARY_HASH
+            and file_hash(coupled / "boundary_closure.hpp") == BOUNDARY_HASH
             and file_hash(table) == TABLE_HASH,
             "Unexpected native source or table",
         )
@@ -75,7 +77,7 @@ class BirthInstrument:
                 "-shared",
                 "-fPIC",
                 "-I",
-                str(COUPLED),
+                str(coupled),
                 str(path),
                 "-o",
                 str(binary),

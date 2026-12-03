@@ -1,4 +1,8 @@
-"""Compare observer 13's entire registered record across paired Level 2 preparations."""
+"""Compare observer 13's entire registered record across paired Level 2 preparations.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from hashlib import sha256
 import json
@@ -49,10 +53,10 @@ def compare(native, powers, origins, exe, work):
 
 
 def experiment(work, table):
-    native = NativePreparation(work, table)
+    native = NativePreparation(work, table, release="20261201-coupled-v2")
     exe = work / "scheduled"
     subprocess.run(["c++", "-O3", "-std=c++17", RUNS/"scheduled.cpp", "-o", exe], check=True)
-    with np.load(RUNS/f"level2-seed{native.seed}.npz", allow_pickle=False) as archive:
+    with np.load(archived_run_path(f"level2-seed{native.seed}.npz"), allow_pickle=False) as archive:
         reference, _ = journals(native, native.untreated, exe, work)
         if not (np.array_equal(native.untreated, archive["primary_rows"])
                 and np.array_equal(reference, archive["first_receipts"])

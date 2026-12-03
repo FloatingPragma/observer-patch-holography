@@ -1,4 +1,7 @@
-"""Regional entropy under a tagged insertion and a native source switch."""
+"""Regional entropy under a tagged insertion and a native source switch.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from collections import Counter
 from hashlib import sha256
@@ -61,7 +64,7 @@ def isolated_births():
 def acquire(folder, table):
     selected, _ = isolated_births()
     donor, receiver = selected[0]
-    native = NativePreparation(folder, table or build_table(folder), level=1, seed=SOURCE_SEED)
+    native = NativePreparation(folder, table or build_table(folder), level=1, seed=SOURCE_SEED, release="20261201-coupled-v2")
     with np.load(MATCHED, allow_pickle=False) as data:
         require(np.array_equal(native.untreated, data["primary_rows"]), "Reference replay failed")
     slot = list(native.graph[donor]).index(receiver)

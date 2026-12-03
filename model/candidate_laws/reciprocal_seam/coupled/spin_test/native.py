@@ -14,6 +14,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from ...experiments.neutral_current.native_preparation import build_table
+from ....reciprocal_seam_history.source import stage_sources, verified_blob
 from ..geometry import GEOMETRY_FILES, pilot_geometry, topology
 from ..coupled_decode import STATUS
 from ..native import HERE, PILOT_SEED
@@ -165,7 +166,7 @@ def deposited_table(bundle, regenerated):
         table = archive.extractfile("producer/tables.bin").read()
         for name in ("coupled_run.cpp", "boundary_closure.hpp"):
             released = archive.extractfile("producer/" + name).read()
-            if released.replace(b"\r\n", b"\n") != (HERE / name).read_bytes().replace(b"\r\n", b"\n"):
+            if released.replace(b"\r\n", b"\n") != verified_blob(name).replace(b"\r\n", b"\n"):
                 raise ValueError("Native producer differs from the deposited source")
     expected = json.loads((HERE.parent / "level13_audit.json").read_text())["acquisition_tables_sha256"]
     if sha256(table).hexdigest() != expected or table[:NUMERIC_OFFSET] != regenerated[:NUMERIC_OFFSET]:
@@ -186,7 +187,8 @@ def compile_sampler(path, offset):
     """Compile the released kernel or insert one temporary active-axis intervention."""
     if offset not in (0, 1, 2):
         raise ValueError("Unknown active setting intervention")
-    source = HERE / "coupled_run.cpp"
+    original_dir = stage_sources(path)
+    source = original_dir / "coupled_run.cpp"
     if offset:
         released = source.read_bytes().replace(b"\r\n", b"\n")
         digest = "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1"
@@ -199,7 +201,7 @@ def compile_sampler(path, offset):
         line = f"            own=(own+{offset})%3;\n".encode("ascii")
         source.write_bytes(released.replace(marker, line + marker))
     executable = path / f"run{offset}"
-    subprocess.run(["c++", "-std=c++17", "-O2", "-I", HERE, source, "-o", executable], check=True)
+    subprocess.run(["c++", "-std=c++17", "-O2", "-I", original_dir, source, "-o", executable], check=True)
     return executable
 
 

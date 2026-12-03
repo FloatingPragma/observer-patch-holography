@@ -1,4 +1,7 @@
-"""Compare the joint work reading with the multiplicities of the same source's records."""
+"""Compare the joint work reading with the multiplicities of the same source's records.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from collections import Counter
 from fractions import Fraction
@@ -76,7 +79,7 @@ def weak_control(word):
 def acquire(folder, tables):
     with np.load(ARCHIVE, allow_pickle=False) as saved:
         require(sha256(ARCHIVE.read_bytes()).hexdigest() == EXPECTED_HASH, "Different base release")
-        native = NativePreparation(folder, tables or build_table(folder), level=1, seed=int(saved["seed"]))
+        native = NativePreparation(folder, tables or build_table(folder), level=1, seed=int(saved["seed"]), release="20261201-coupled-v2")
         require(np.array_equal(native.untreated, saved["primary_rows"]), "Different material release")
         survey = saved["first_receipts"]
     with np.load(INPUT, allow_pickle=False) as comparison:

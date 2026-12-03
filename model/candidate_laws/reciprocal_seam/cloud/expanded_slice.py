@@ -14,7 +14,7 @@ def columns(path):
                 np.cumsum(packed["version_delta"], dtype="<i4"), packed["port_and_load"])
 
 
-def run(directory, reference, output):
+def run(directory, reference, output, *, release=None):
     old = json.loads(reference.read_text())
     geo = json.loads((directory / "geometry.json").read_text())
     primary = json.loads((directory / "summary.json").read_text())
@@ -29,7 +29,8 @@ def run(directory, reference, output):
     if file_hash(baseline) != old["journal_file_sha256"]:
         raise ValueError("Registered central journal changed")
     hashes = {f: file_hash(directory / f) for f in HASHES}
-    result = replay(directory, output, input_hashes=hashes)
+    options = {"release": release, "base_release": release} if release else {}
+    result = replay(directory, output, input_hashes=hashes, **options)
     original, extended = columns(baseline), columns(output / result["journal"])
     keep = extended[1] <= old["last_exact_version"]
     if (result["last_exact_version"] <= old["last_exact_version"]

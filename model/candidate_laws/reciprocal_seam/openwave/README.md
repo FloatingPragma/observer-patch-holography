@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+The dated collider campaigns below use their original stock and detector. The current electric release traces over the field in a matter-only terminal comparison. At formation a separate joint matter-and-link meter reads the weak phase. Row 2’s coherent common-port pointer has been recomputed on both electric birth orientations. [Terminal calibration](../coupled/ELECTRIC_READERS.md) · [Current Row 2 pointer](row_02/common-port-electric.json)
+
 This directory holds OpenWave research and readiness reviews for Reciprocal Seam. Use the [candidate specification](../SPEC.md) to identify the exact construction, preparation and observer instrument for each proposed row. Its [local scorecard](../SCORECARD.md) records the current assessments.
 
 The [row programme](ROW_PROGRAM.md) maps each of the 31 criteria to the measured premise and a deciding comparison on Reciprocal Seam, the candidate for the repin effort.

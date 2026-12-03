@@ -1,5 +1,9 @@
-"""Enclose one isolated repair and compare both receivers' booked charge readings."""
+"""Enclose one isolated repair and compare both receivers' booked charge readings.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import Counter
 from hashlib import sha256
@@ -71,8 +75,8 @@ def charge_readings(native, rows):
 
 
 def run(scratch, table):
-    native = NativePreparation(scratch, table, level=1, seed=SEED)
-    with np.load(RUNS / f"level1-seed{SEED}.npz") as archive:
+    native = NativePreparation(scratch, table, level=1, seed=SEED, release="20261201-coupled-v2")
+    with np.load(archived_run_path(f"level1-seed{SEED}.npz")) as archive:
         check(np.array_equal(native.untreated, archive["primary_rows"]), "Unchanged native run differs")
     executable = scratch / "scheduled"
     subprocess.run(["c++", "-std=c++17", "-O3", RUNS / "scheduled.cpp", "-o", executable], check=True)

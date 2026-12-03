@@ -1,5 +1,6 @@
 """Run the enrolled-birth weak-stock guide comparator on every indexed source."""
 
+
 import argparse
 from hashlib import sha256
 import gzip
@@ -7,13 +8,15 @@ import json
 from math import pi
 from pathlib import Path
 
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data
+
 import numpy as np
 from scipy.stats import beta as beta_dist
 
 HERE = Path(__file__).resolve().parent
-DATA = HERE.parents[4] / "large-defect-collider/docs/LSS/data"
-COVERAGE = DATA / "catalogue-birth-coverage.json"
-FRAME = DATA / "compact-exchange-audit.json"
 SUMMARY = HERE / "local-guide-register.json"
 MOMENTA = tuple(range(-4, 6))
 NEAR = (-2, -1, 1, 2)
@@ -229,9 +232,9 @@ def simulate(name, desc, rings, rng):
 
 
 def run(write):
-    raw = COVERAGE.read_bytes()
+    raw = (archive_data() / "catalogue-birth-coverage.json").read_bytes()
     coverage = json.loads(raw)
-    frame_raw = FRAME.read_bytes()
+    frame_raw = (archive_data() / "compact-exchange-audit.json").read_bytes()
     assert digest(frame_raw) == coverage["projectorSHA256"]
     carrier = HERE.parents[3] / "model/executable_model/carrier.py"
     assert digest(carrier.read_bytes()) == coverage["nativeCarrierSHA256"]
@@ -240,7 +243,7 @@ def run(write):
     for num, name in enumerate(("l13", "l202")):
         board = coverage["boards"][name]
         archive = board["descriptorDownload"]
-        compressed = (DATA / archive["file"]).read_bytes()
+        compressed = (archive_data() / archive["file"]).read_bytes()
         assert digest(compressed) == archive["sha256"]
         payload = gzip.decompress(compressed)
         assert digest(payload) == board["descriptorsSHA256"]
@@ -298,9 +301,9 @@ def lookup(board, source):
         raise ValueError("No indexed strict birth at this source")
     row = rows[i : i + 1]
     a, b = masses(row)
-    coverage = json.loads(COVERAGE.read_bytes())
+    coverage = json.loads((archive_data() / "catalogue-birth-coverage.json").read_bytes())
     d = coverage["boards"][board]["descriptorDownload"]
-    packed = (DATA / d["file"]).read_bytes()
+    packed = (archive_data() / d["file"]).read_bytes()
     assert digest(packed) == d["sha256"]
     desc = np.frombuffer(
         gzip.decompress(packed),

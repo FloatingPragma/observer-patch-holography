@@ -1,5 +1,9 @@
-"""Verify the same-address radius-256 material comparison from the two public releases."""
+"""Verify the same-address radius-256 material comparison from the two public releases.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 import hashlib
 import json
@@ -59,7 +63,7 @@ def disk(graph):
 
 
 def compare(small, manifest_path, shard_path, identity_path):
-    small_run = json.loads((V3/"runs/level10-all-observers-prefix.json").read_text())
+    small_run = json.loads(archived_run_path("level10-all-observers-prefix.json").read_text())
     identity = json.loads(identity_path.read_text())
     verify_file(manifest_path, identity["archived_manifest_sha256"])
     manifest = json.loads(manifest_path.read_bytes())
@@ -102,7 +106,7 @@ if __name__ == "__main__":
     for arg in ("level10_dir", "level13_manifest", "level13_shard"):
         parser.add_argument(arg, type=Path)
     parser.add_argument("--level13-identity", type=Path,
-                        default=V3 / "runs/level13-material-identity.json",
+                        default=V3.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json",
                         help="v3 certificate for the public Level 13 material archive")
     args = parser.parse_args()
     receipt = compare(args.level10_dir, args.level13_manifest, args.level13_shard,

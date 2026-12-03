@@ -1,0 +1,5442 @@
+diff --git a/openwave/xperiments/m10_oph/research/data/m10_5/SHA256SUMS b/openwave/xperiments/m10_oph/research/data/m10_5/SHA256SUMS
+new file mode 100644
+index 0000000000000000000000000000000000000000..917274f9c01f4931a97dac348c4b908ff5e34f66
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/data/m10_5/SHA256SUMS
+@@ -0,0 +1,9 @@
++23e8fdfcf11294febfe5e28404d58e48e591859e7598a59940a1653bc550880a  data/m10_5/calibration-and-chart.json
++bca0618e3421bca9cf4e19c123055cd8093d0a016af34c217b33a622360aaf63  data/m10_5/compact-cells.json.gz
++fb9ea46c6f51fb2e41bbafe86af0b1eccd04b71811796033f73c02c79785f575  data/m10_5/electric-endpoint.json
++b78138b2ae11c2b3bef469cc585567e0b1a207f2ad977a186583eb3e9b31aadf  findings/m10_5_atlas.html
++dfd02818cf702b032b5aecd133feaaef6ad559704a737398eb65535a928c5e27  findings/m10_5_method_note.md
++a2ab4b3171b31e189a3647b7b16813925cd8c3e6334e878d8f114f62fd4919c6  findings/m10_5_proofs/StringEndpoint.lean
++f556ad460df459ef83ddf6000dd2834c6cdf55ead56f32dbac288c1c6ce57c7c  scripts/m10_5_assets/electric_endpoint.py
++194b0c693e677c7bdcd3726d76bc3a9208d64c185c8d95a9b74ab649a9dc7546  scripts/m10_5_headline.py
++67acb739ac028eb76249b9fa00bbeae780a650ec02536b15218ec01b39951f28  tasks/m10_5_task_details.md
+diff --git a/openwave/xperiments/m10_oph/research/data/m10_5/calibration-and-chart.json b/openwave/xperiments/m10_oph/research/data/m10_5/calibration-and-chart.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..bea3a4b14691ef7fb1732c727c0807b55124ed19
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/data/m10_5/calibration-and-chart.json
+@@ -0,0 +1,1348 @@
++{
++  "source_sha256": {
++    "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_channels.py": "7803f5fbe4836aea78501f4cabad4f1bd4e56360dd6f5e1f5c0430bcc69e9f6c",
++    "model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json": "b0a5192906a2dada6defbed3bbe17258632b7418158cff99ed804975135d2836",
++    "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
++    "model/candidate_laws/reciprocal_seam/openwave/row_12/electric_endpoint.py": "f556ad460df459ef83ddf6000dd2834c6cdf55ead56f32dbac288c1c6ce57c7c",
++    "model/candidate_laws/reciprocal_seam/openwave/row_12/source-contours.json": "12fcd1bf5a32feea70b2b9402697d72b72dae7640abfe7d50f3190bd6b2c5d70",
++    "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/blind_spectroscopy/phase_access.py": "c3a6052de7090271cfa3d4c0eea81c6691f305cd35c6f3840f6033b3c8a22dd2",
++    "model/candidate_laws/reciprocal_seam/openwave/row_01/closed_cut/read.py": "939950285153401d7f7a65158b68838ed99ad6eb6041a77844fc2cfcc3bcf33f",
++    "model/candidate_laws/reciprocal_seam/openwave/row_01/closed_cut/native.py": "f9d00211bea69a1701aa04b46a6a2f5f494a0ec86330759979b6ce05cf70622c",
++    "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d"
++  },
++  "compact_chart_source": {
++    "path": "large-defect-collider/docs/LSS/data/compact-cells.json",
++    "sha256": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413"
++  },
++  "chart": {
++    "cells": [
++      {
++        "offset": 1431127786,
++        "mouths": [
++          0,
++          2,
++          8
++        ]
++      },
++      {
++        "offset": 1431127787,
++        "mouths": [
++          3,
++          1,
++          10
++        ]
++      },
++      {
++        "offset": 1431127789,
++        "mouths": [
++          10,
++          3,
++          1
++        ]
++      },
++      {
++        "offset": 1431127797,
++        "mouths": [
++          1,
++          10,
++          3
++        ]
++      },
++      {
++        "offset": 1431127781,
++        "mouths": [
++          2,
++          8,
++          0
++        ]
++      },
++      {
++        "offset": 1431127784,
++        "mouths": [
++          2,
++          8,
++          0
++        ]
++      },
++      {
++        "offset": 1431127785,
++        "mouths": [
++          8,
++          0,
++          2
++        ]
++      },
++      {
++        "offset": 1431127791,
++        "mouths": [
++          0,
++          2,
++          8
++        ]
++      },
++      {
++        "offset": 1431127799,
++        "mouths": [
++          8,
++          0,
++          2
++        ]
++      },
++      {
++        "offset": 1431127805,
++        "mouths": [
++          8,
++          0,
++          2
++        ]
++      }
++    ],
++    "internal_edges": [
++      [
++        0,
++        1
++      ],
++      [
++        0,
++        5
++      ],
++      [
++        0,
++        7
++      ],
++      [
++        0,
++        10
++      ],
++      [
++        0,
++        11
++      ],
++      [
++        1,
++        5
++      ],
++      [
++        1,
++        7
++      ],
++      [
++        1,
++        8
++      ],
++      [
++        1,
++        9
++      ],
++      [
++        2,
++        3
++      ],
++      [
++        2,
++        4
++      ],
++      [
++        2,
++        6
++      ],
++      [
++        2,
++        10
++      ],
++      [
++        2,
++        11
++      ],
++      [
++        3,
++        4
++      ],
++      [
++        3,
++        6
++      ],
++      [
++        3,
++        8
++      ],
++      [
++        3,
++        9
++      ],
++      [
++        4,
++        5
++      ],
++      [
++        4,
++        9
++      ],
++      [
++        4,
++        11
++      ],
++      [
++        5,
++        9
++      ],
++      [
++        5,
++        11
++      ],
++      [
++        6,
++        7
++      ],
++      [
++        6,
++        8
++      ],
++      [
++        6,
++        10
++      ],
++      [
++        7,
++        8
++      ],
++      [
++        7,
++        10
++      ],
++      [
++        8,
++        9
++      ],
++      [
++        10,
++        11
++      ]
++    ],
++    "gateways": [
++      [
++        0,
++        0,
++        3,
++        3
++      ],
++      [
++        0,
++        2,
++        1,
++        1
++      ],
++      [
++        0,
++        8,
++        2,
++        10
++      ],
++      [
++        1,
++        3,
++        6,
++        0
++      ],
++      [
++        1,
++        10,
++        5,
++        8
++      ],
++      [
++        2,
++        3,
++        7,
++        0
++      ],
++      [
++        2,
++        1,
++        4,
++        2
++      ],
++      [
++        3,
++        1,
++        9,
++        2
++      ],
++      [
++        3,
++        10,
++        8,
++        8
++      ]
++    ],
++    "eligible_source_ports": [
++      1,
++      3,
++      4,
++      5,
++      6
++    ]
++  },
++  "preparation": {
++    "electric_units_per_third": "1/3",
++    "source_chart_radius": 2,
++    "curl_step": "1/3",
++    "initial_face_register": 0,
++    "source_charge_codes_in_thirds": [
++      0,
++      1,
++      1,
++      1,
++      0,
++      -3,
++      -3
++    ],
++    "booked_exchange_amplitude": 1,
++    "quiet_repair_current": 0,
++    "original_birth": {
++      "component_id": 4293383343,
++      "source_offset": 1431127786,
++      "partner_offset": 1431127797,
++      "receiver_offset": 1431127787,
++      "formation_rank": 1,
++      "bond_work_half_gaps": 1,
++      "disposition": "third_in_core"
++    }
++  },
++  "charge_calibration": {
++    "procedure": "quark_channels.sheet() fits the 12 oriented generators to the five diagonal electric charges. float.hex() preserves each fitted binary64 coefficient and complex generator entry. Sparse entries are [row,column,real_hex,imag_hex].",
++    "target_diagonal": [
++      "1/3",
++      "1/3",
++      "1/3",
++      "0",
++      "-1"
++    ],
++    "sine_of_pulse_angle_hex": "0x1.fffffffffffffp-2",
++    "signed_weights_hex": [
++      "0x1.b7d74b84bfda4p-3",
++      "0x1.5555555555555p-4",
++      "0x1.5555555555555p-4",
++      "-0x1.8a07d8bdaa1a3p-5",
++      "0x1.555555555554fp-4",
++      "-0x1.08ddd609b5930p-3",
++      "0x1.2f1995af8574fp-2",
++      "0x1.5555555555552p-4",
++      "-0x1.8a07d8bdaa1cep-5",
++      "0x1.2f1995af85749p-2",
++      "-0x1.08ddd609b592ep-3",
++      "0x1.b7d74b84bfda4p-3"
++    ],
++    "generators_sparse": [
++      [
++        [
++          0,
++          0,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          0,
++          2,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          1,
++          0,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          1,
++          1,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          2,
++          0,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          1,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          2,
++          2,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.e5a6be4bd59e7p-3",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "0x0.0p+0",
++          "0x1.b38880b4603e5p-2"
++        ],
++        [
++          4,
++          3,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e5p-2"
++        ],
++        [
++          4,
++          4,
++          "-0x1.8696506d0a987p-1",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          0,
++          2,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          1,
++          0,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          1,
++          1,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          0,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          1,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          2,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.0000000000000p-1",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "-0x1.b38880b4603e5p-2",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          4,
++          3,
++          "-0x1.b38880b4603e5p-2",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          4,
++          4,
++          "-0x1.0000000000000p-1",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          0,
++          2,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          1,
++          0,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          1,
++          1,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          0,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          1,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          2,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.0000000000000p-1",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "0x1.b38880b4603e5p-2",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          4,
++          3,
++          "0x1.b38880b4603e5p-2",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          4,
++          4,
++          "-0x1.0000000000000p-1",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          0,
++          2,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          1,
++          0,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          1,
++          1,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          2,
++          0,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          1,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          2,
++          2,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.8696506d0a987p-1",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e5p-2"
++        ],
++        [
++          4,
++          3,
++          "0x0.0p+0",
++          "0x1.b38880b4603e5p-2"
++        ],
++        [
++          4,
++          4,
++          "-0x1.e5a6be4bd59e7p-3",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          2,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          1,
++          0,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          1,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          0,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          1,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          2,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.0000000000000p-1",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "-0x1.b38880b4603e5p-2",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          4,
++          3,
++          "-0x1.b38880b4603e5p-2",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          4,
++          4,
++          "-0x1.0000000000000p-1",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          0,
++          2,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          1,
++          0,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          1,
++          1,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          0,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          2,
++          1,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          2,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.d9c4405a301f3p-1",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "0x1.0d2ca0da1530dp-2",
++          "0x0.0p+0"
++        ],
++        [
++          4,
++          3,
++          "0x1.0d2ca0da1530dp-2",
++          "0x0.0p+0"
++        ],
++        [
++          4,
++          4,
++          "-0x1.31ddfd2e7f070p-4",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          0,
++          2,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          1,
++          0,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          1,
++          1,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          0,
++          "-0x1.c9f25c5bfeddbp-3",
++          "-0x0.0p+0"
++        ],
++        [
++          2,
++          1,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          2,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.31ddfd2e7f070p-4",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "-0x1.0d2ca0da1530dp-2",
++          "-0x0.0p+0"
++        ],
++        [
++          4,
++          3,
++          "-0x1.0d2ca0da1530dp-2",
++          "-0x0.0p+0"
++        ],
++        [
++          4,
++          4,
++          "-0x1.d9c4405a301f3p-1",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          2,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          1,
++          0,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          1,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          0,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          1,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          2,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.0000000000000p-1",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "0x1.b38880b4603e5p-2",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          4,
++          3,
++          "0x1.b38880b4603e5p-2",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          4,
++          4,
++          "-0x1.0000000000000p-1",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          0,
++          2,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          1,
++          0,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          1,
++          1,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          2,
++          0,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          1,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          2,
++          2,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.8696506d0a987p-1",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "0x0.0p+0",
++          "0x1.b38880b4603e5p-2"
++        ],
++        [
++          4,
++          3,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e5p-2"
++        ],
++        [
++          4,
++          4,
++          "-0x1.e5a6be4bd59e7p-3",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          0,
++          2,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          0,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          1,
++          1,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          0,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          2,
++          1,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          2,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.31ddfd2e7f070p-4",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "0x1.0d2ca0da1530dp-2",
++          "0x0.0p+0"
++        ],
++        [
++          4,
++          3,
++          "0x1.0d2ca0da1530dp-2",
++          "0x0.0p+0"
++        ],
++        [
++          4,
++          4,
++          "-0x1.d9c4405a301f3p-1",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          0,
++          2,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          0,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          1,
++          1,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          0,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          2,
++          1,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          2,
++          2,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.d9c4405a301f3p-1",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "-0x1.0d2ca0da1530dp-2",
++          "-0x0.0p+0"
++        ],
++        [
++          4,
++          3,
++          "-0x1.0d2ca0da1530dp-2",
++          "-0x0.0p+0"
++        ],
++        [
++          4,
++          4,
++          "-0x1.31ddfd2e7f070p-4",
++          "-0x0.0p+0"
++        ]
++      ],
++      [
++        [
++          0,
++          0,
++          "0x1.0000000000000p-1",
++          "0x0.0p+0"
++        ],
++        [
++          0,
++          1,
++          "0x0.0p+0",
++          "0x1.b38880b4603e6p-2"
++        ],
++        [
++          0,
++          2,
++          "0x0.0p+0",
++          "0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          1,
++          0,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e6p-2"
++        ],
++        [
++          1,
++          1,
++          "0x1.727c9716ffb76p-2",
++          "0x0.0p+0"
++        ],
++        [
++          1,
++          2,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          2,
++          0,
++          "0x0.0p+0",
++          "-0x1.0d2ca0da1530dp-2"
++        ],
++        [
++          2,
++          1,
++          "0x1.c9f25c5bfeddbp-3",
++          "0x0.0p+0"
++        ],
++        [
++          2,
++          2,
++          "0x1.1b06d1d200912p-3",
++          "0x0.0p+0"
++        ],
++        [
++          3,
++          3,
++          "-0x1.e5a6be4bd59e7p-3",
++          "-0x0.0p+0"
++        ],
++        [
++          3,
++          4,
++          "0x0.0p+0",
++          "-0x1.b38880b4603e5p-2"
++        ],
++        [
++          4,
++          3,
++          "0x0.0p+0",
++          "0x1.b38880b4603e5p-2"
++        ],
++        [
++          4,
++          4,
++          "-0x1.8696506d0a987p-1",
++          "-0x0.0p+0"
++        ]
++      ]
++    ],
++    "colour_centre_compilation_error_hex": "0x1.2c2694ddd2e67p-15",
++    "charge_and_centre_family_size": 196,
++    "family_error": "1/100",
++    "no_wrap_pointer_modulus": 31,
++    "digital_setting_per_field_third": 2
++  },
++  "archived_pair_meter": {
++    "seed": 2026120317,
++    "shots_per_setting": 262144,
++    "readings": {
++      "occupied_labels": [
++        0,
++        1
++      ],
++      "colour_sites": 2,
++      "weak_sites": 0,
++      "native_colour_triality": 2,
++      "charge_expected": 0.666666667,
++      "measured_charge": 0.664527964,
++      "charge_simultaneous_99_radius": 0.020745026,
++      "signed_pointer_plus_by_port": [
++        159803,
++        147541,
++        147544,
++        159263,
++        147534,
++        151933,
++        151843,
++        147407,
++        159166,
++        151659,
++        152178,
++        159101
++      ],
++      "independent_colour_centre_XY": [
++        -0.49962616,
++        -0.865478516
++      ],
++      "colour_centre_plus_XY": [
++        65585,
++        17632
++      ],
++      "centre_simultaneous_99_radius_including_compilation": 0.009054421,
++      "colour_pair_antisymmetric_clicks": [
++        262144
++      ],
++      "measured_C2_from_swaps": 1.333333333,
++      "weak_rep": "singlet"
++    }
++  }
++}
+diff --git a/openwave/xperiments/m10_oph/research/data/m10_5/compact-cells.json.gz b/openwave/xperiments/m10_oph/research/data/m10_5/compact-cells.json.gz
+new file mode 100644
+index 0000000000000000000000000000000000000000..36b4b41aca2e0b540833acc71f10362fa68c34a4
+GIT binary patch
+literal 12904
+zcmV-uGMCLCiwFP!00002|LuLtaw|EK<$k_GrZuk&fa6)Sntj{Mrgvp!*C>g~tL~dp
+zwsbRVYRc;0=Nt!u48}uzB%?}I%}h%rMUfF6fWsfaIqrYGeSi42`FVZ&2fMm`e)+L^
+zds%<K{lg#sXjb-5EBp-lGwDxj>i_r`tADZj7rV;(v*4#&iT?EZGwM(Mo~z#z{fp>d
+zM87BcJ+IgE?X`Y1=r5uE67^0|zY*&dlm3$GFIhiqRk}Z|ZXed~n|D0NUvHluZ~x$3
+z5y>K6R=4-B>o>f0``sCLiw|zTf3F{WeR_J|{J=nXvDT%O<LdU$uW#S+;Xj%?o4rXs
+zNKV0s!FN~YE+r`;n;_AqY>dTQ(S%%_Slq7QDv<p4$NJ@`&C3s7Wrct7&fD|LPq%+C
+ztJ|MnfBo_8UH{_nFn?Q3NRcir#TRquqOsZH11?!_lZ4e5dzXqaG2r47#d(AG%3U@&
+zINXc3EXHoWM7NdS_T-n9<upt_K)Lh-*t;mk6ccTTK1SyvzL5(q=#q;u7YUXRWCXwX
+z?4z|Nr4S&!os=G0g9n(DzFdCz?VZF@Op)v*V#GzJ#LsueCEUVef<myt&5k`s9*b^r
+z?Cs^p9(n++!KfCDYV<327jrNrTYNpZP%IQj?wmMDVuMY_;;sF$cRlH$_p2Gj@e2(7
+zPI@Cg=hc@3;>RK}og;j>{K#8VlFK%TDKS_#ExWtJ-@WrmQVc<gkF(N4_LZB~`itug
+zbX?^vsW@w#4>2Zh-K=c$2C-b+o_sk~xY>cjO&8GF-MsT-admLo4JQ7aX*cHL(z`pW
+z-owBaC0|VNt1te}C#)>E8G&uf0!>bL_;!jB7q=y2{P(1n<7_n~ytKo<%f18{3um*#
+zko!0(eY|s&8bOAK!!W7LOaFnbmW!{syWrphosTXA11A_)cq<z#be_=g;$7g_hXBU|
+zpAR>aU>(mHdzjJ-OYa9>e$q?EyBMMG1rD|NfVnzn<jcj?-reB~Sf43o1XnpAl$;E(
+z;ApHtjAbKKzQ_kd|3QFN;^htEC_<c;-``muadCz+89)44@?TtaAlD$on$n$cS0YTk
+zb(|lAK=BN{&r8^xqgJil;R+sq#yka!A7>1GHfaHa4;vUI1xenQoQt0nKhTGH1LaRK
+zW%#YLRL95y$q~Ic)CS69A*!RS!YCFd-&hkY3^k(j>>xNifwwgJvM0SiDnvB-@@5Bq
+z2r4ZwnmHt&CuK)sgfGUz1%cEk7pjh#6n;Jm6SsiTIcDVTohz>R0s|Ehr`mLe@X;?|
+zagNF?%AJT|@L+w0DRp^PZ|0-4c=;F;rf~NUY@}a>JLpk~8UBfjITox>rW{Znj5^Y4
+zJQ#ccUY{}k>EdQ5GJ@Ze4gNHSb7Wf}kU1)GOLxvehAfF2F44F%OiDJFk0FPPa-lVu
+z-Q~yqn5~Nbip(*^(-&mEycaUZjQa6DXm-@IS;7+b@>NK@KkB$+9w@t$Aog@+&n7Mq
+zyzCrkvJ}2Q?l6UZ=sqzUXIQ{+`Mu?IOuB>^p1CX%ZR3iCdhM^&a8%42%Egx|ybb+~
+zhk?YELMbbx)G;_$4Avyy^E8@R5-w!?4jC{Ta+dHHU#xKuu-nOi*WN|UdI=1SLrKV_
+zW~HAGc;n@_qvg0Q4rsmi0aq-z8m1+kGx%6Z3v7=WT*blp1d}pSQBUh)q2P#tVHXh&
+zxO%=3xR>jZb0lW3`HbO*Nx1y3ZozuO1rnYBQpY$aJ|YLG4ZIfS0WRR2m7APdAavYq
+z@F7~vc1C@0*$|xIMu;Yj@$=%(Z`4Rwz+3Iqhx?9YdiY^`9PE=zSSX0@ojqst<K?sM
+zINYe2-lsu;hIA88LxbeuoaLP1PnXZOQ-7l-A&8vzT66^t=9Q+O^KzE-<?>!@f0wV!
+z4Zg_&kIS$Ep@dK8NPl^^g_S$lshROx4s+uK(}5L$xjD;l7QeuD0sblxRvlqM^pJZh
+zXrS458M%q!5>L468Ka-g0z1U}5l>Fj(hJN|=FkVcnI)bjy<K3J?6|?l;y~mdu@sPs
+znQ+i*;*USAe{BA|{>ys>q40fC)QO{Z>8reIkP<{%tGKGKaD||F5QjI@sv%BRNct3F
+zVppYm#S3IbndFsiSMs<KjHf8xgzv2?00sXK`flWhef@CcC#o=sFMWH7Pe=zw!55=`
+zQH2fqiNa4bxJuzCvVMX$!{ap&jSfVq52a6qUvm9LR?gHv@EKj|UfY$6`f$8G-*2z+
+z8DBr+`8w3sLGR}3MWg;A+h10$4im*(xm;gE>Xn%7Yr_xe7x3AY)Ms;?Ac@^;JXsqo
+zJQp6R4lQ2eL%Dv)@%>WYcYHt9_jwrWO?_YZeyQ(cCRg5euW<w0ZomnXItO^2^+Wmx
+zZVGu{uf+M24vEC6k~US2bLHzK<8|gY>K`~ozQUP=is+?#o%scPh}yb&{dx1_?Ju`~
+z`0MT4>+6rNPwR(`;xlx`eO<pie0zQSoeS@N{r>#^_5Zeohirpq)G!$q2_I(l4%rag
+zrwvweJ!|6fB=RPNn2BR3vc1Y*>Q&%G5il6|6$EJ!k497wT`W=*xH7mf=MyiD#25ZJ
+zN5{-YrTPB)u>St_9Y64(+&RP}A+z@y$I?3>J$(4Ke*5wD=hsJkq_Z1e_08MW?JuwI
+z&p)1DUvQ1rU-*Ilb^reQ{nsCxn}-b%Xzw>~ufM)L-u!sId41X3{QC0z<L2@CZS%k{
+z-QE2Ax99hp&CB=o+fN&Os9yX=FMjju`{w=T$G6SRziocoe7~_d-n^`TJpZ=2!9;A{
+zf4sikJiV=d-rQ_{TYvu*mgezh{o}^^fWJT9*c5IaHxJK0ufOAlKRy3=zav8I*SFu+
+zKYo4NY~}s;cF$k+TfgZ~-t_(Xrx#rD<@JqMsAl-)&o}G0&CT;m{RHp*^ZKWk=ci|U
+zl8^R&ck_Snlsc;QSvUXn>-ziqO>dm_{V(soeB0nsZ|leB=l^-5`lYw7kN)ub`u6yY
+zr^N_7Zr&f>p6@sHo)2%E&CAWh`t9v`^LBUpx7F<vCFE#QZ698L{srTV2^vD>-d}%x
+zd)R!P0>=G<TfS`GzE0t#FjE^0`S_2-vTbku^=<v~pSn`+Utb=-;&J}->$mmyr>{S)
+ze|gvUAD`blRiPGrdwzTT`uy_s;q`69hv-Bgf=^G3s<?cl=0g-?w|@MOHTCN2`{sog
+z`)%{}msjXv^*@iB>S*q;!h8R5HE=r+OA31J5nyLs4a`B12^5<P!_ld?X1+Re&ACt0
+z(G6t6y+*IO((4a?2aEHUx7Yu`LQ#`5afJ{6o4n`e{D$oP!x6Bt_fML5XY{2uen)(9
+zN`|9ua8S&Dei=T)T%4{!$K2~kd5#$K&nv^Bk^9rm&hFV&`M|FF5A5o(_VQT!J8Nv`
+z4DRe0gngUZyGFR$)sxopoQ6(l{9-okpI?U0ITz<zs0njF^^pG{z5n|^C++I`?cp1(
+z=KHrb(k?`}_xJZUhjn@iCOn0wY#txI2^;?q?~x{MTwI4}pQ4q=CmYgJd5p3y#y!f$
+z-9J2Lx#i|hi{VZ7$Y#=UbQj~0f?gi6K2LX<Jk+gHq$SxR;!HB>09%A0jo?oti>UCI
+z2a@h{b#g2shp9U7kU{3@BD3<B7?&lxaD)F4*~M93PURWt;9nlN^JPqS`SLs2E|Z9W
+zs`&oXQ*}NNK3;x*e27RJP&9C*;L~X&hq_4ZlFS@Myc{Iv_>k-X`*)P^C8p2MFPT*n
+z+~sppcdGp;i;`b*!KBL}@{6+xhVeuwbX|gZN%D&&^d=o7zaT4%(Vr!LS(1Z6h`&pR
+zIT(S*o+naBD1N*=9J){5kq{Ud9U|{I#4V>1r>gX_BzcEHmpw$@F*G=5C{BrXS@z2Z
+zF;}1cQZS6+49zK*$D*6#G^bA>@zJMrmh@p!0!j4V^C0s8fuxk2?HP(+QdpLHG>2&E
+zQ;$+9_KcwqDSmne#(bKW(xSv2XM@X!i8~0^(rI|_>Z|OM6oL5&vJaZJKKXPS;JeE1
+zmLwge?2|i8Ix-Gf-sxI{_43K-4fCR39=h10H*hl?V{?e!;5`iXX+Zlbd%iq!ZX&xo
+zfm$>xE9PxcYS#z50Kbn&Qr(d(%f^_^?)sKRTugGhWhu!ofNnLre<0eJ<yG+2)0ZP+
+zp8UxvJ9A1x!pWkvm&zOceYDXJws&Po{(@zmoeuLCtaJH9AZ7JGVM*ePM_wTZi7yd%
+zb0<P@Rd^Sd#6L5Vl|%Sv$0`k8+=<}%>V*7~ydCCA<uGr@8*9(f94Slky=F7)KHm$W
+znLSJGv0|2Gjc{jdf6*eE$z{MAfvLA==zWQ9QPxEcB@TiA(3dn|T?AGjJ4f+(^}jRg
+zLRhq6pLG#)&i<UyPi9fxLP$1-!@Py)a+Gsa|MI6YZea1<Vc<VPiZd)eB86pf|M(Uu
+zK?iaFu&<{Ny+w}r`6(kagU@R(Qe$GrRbxUL_PJ_FGV71+bJcLUc(U11`QxHgO_g7c
+zplXWPaI)9p16)3t>T@+sf(oT0xSAp*`qOzYWJGjq7uywH?Z_~Dyq8r_W`>eh{D1*N
+z{meVwOKH59Evv;3xGu3VV0KKF5%0zA$S$rc!@8xz<Q<KMR0<nMWS6p|!|1bjj21JZ
+zy0{((hK!Oe@5R<X^!Y8ydy&de>2qB?->(#)#(RmAR2M_mOzwCuJ+8}^O;dR<dB=P4
+zQXhiPCUxAD1LGSLMX4^fd)?!kaAtkzI50gPi}WcfeHM)G(`l6LB0IK=gdW?a<JrU>
+z87K94Ho3>M;ao|b6!Lj^w;u1s_P8!hz)FH4A?C_^x$<8A1$i%9%-opwvPH;E@Lsmi
+zsVUye7SuN4y<CYeSK`Z+_;Mw_T!}AN;>(rzawWc8i7!{;%YReii+A4OUzegu>-(~K
+zDlV6M{PVPVu#ZoVBFS%_(&pjOhR6G->>nOY$!jV0N!(-X5nu3@&mq|3h%ZsHL(cbi
+zB)&{;7&bA|<&UJteO{){Df--zlDzi2n5JJ$9qd-=FMldM(I(}~-Z4d{D;zXR!E?IP
+zq$h+hdAGo3XYYKjh_CBrEPlUDjS=rmoMj$OVFGmY{pCxjU%uPO<X&@AegFAc4Ihag
+zKRtD4a-Y1d+<$nlmucbZ!jykFV`O^bt91Vil(YG%_hkXn#o%mKR$ul{XMIj-AHAL7
+zedeM6vqmqN1uAt9+eS>9?ES_O(fD(OFP8^Gje2%WIs3hq9c3Q$KLzxwqPx7nvGRy&
+zGyw<cF^#hEV&;`*K2C89sQjP+s!Yk==Xg1X%blh(YHnl+(EJVq<y{sYX-=)zJ+eqj
+z$@<e2r<%(pkc&MC8e~S4HKp`>94{;GEa~k62l_({*QCAK<4G~SIZf|X`mh8|>Nwr$
+zQ`9_->*+SfFVG9{(xBJ*)XtZ<B<Z5yBK|Px!r7pW$xfF(efo|VAB4BYF4|Xu9TX0*
+z0SYY72T1Ra5({^E%<Jz%)PJylA@-9)>OYX(FWNVyve6C@ix>$HkXna@uVF#?^i8ln
+z%J9mkC+vKX0S5EwNthpK&H}*hv1wnzvRCOB0Cu0)M(P8vnU|>4F~T2C;Xn6VMX++z
+z9QyEs^mKtPDZ@?$hamHK-+oZ=d_F;y1@@vx$kpkQ?*UhlY2<K@^#1ZZonecPLtKkw
+zqMsl6`Rv*+P)K6fpW`6pIpM+l={g_N5;Z)AX!$SufOA-y0pJ|cmotVwrUley$g`MC
+z@AionHs^G@(#OkF>eF$1d3!7uDc+qn^y-N05=@0-HpKQxjmY&*H1#!nj0+SXIZo~O
+zx<ix?+PZuoeO{sf$*?uYwD|qr9Qh+|-3JGcOZ4*Gi60rFPD<bBltxQp<{5+U;{w#W
+z{Y|A=qtjz$#uRcs&FItsa*3Wg`}>h|QBIE$n}YLaNgo#A1@50&&mLL#Sf!Yn7!T>r
+zh~C1+9+lHV28*k&__p#Zuv}u-;e~Bol%qh}L}f1E&#j9J&+;mTffuZeLcB6bLZiAU
+z@5Lyo#VWxi*ViPtIOVih@>}XlA*ZEMS}b2WeJNzO)UGa8=`Fdw=GB~1TCCDrvc4AH
+zyHQ#)$tt$};>cpLmC};QR<VuW;`CFM-jd0Cv5nJ`$zADwQFe?}QcEVm#WseE;isfB
+zTpS55wh~;lO^Z}cizAQ4*4Kvo7O9*T<-N4mj`WsBX|ZIbxb|A<Bf0WhgtQV<Ut49U
+z<VtW6@=6-NMMz_5uPvD?t}<GLe3Qm*vHXmy>=sKxi>rhd;pZFC#gg3ODxbwFCneWk
+zgg0)TT&y-`$(7L}{7~!aVwJ3tE2G8o8C-j<U14%%v{=4&?X@<7$ya*ImEQ8NM{nsN
+z<3{wB9S&|xZ`lE)Cg?3Y<l2bdk{6}7*pK)v@$blQxeN|_pWkxDVPA3BR~+^ghrKio
+zdy3zZKZ#wv@&>QG!7Fd@${YM=<PDDaE%I=mJyOE8+{gI%nB>Vnd21!ex;Sr~dqV2?
+z<np7Hr_IxP<K>YB-JQRW!I-q!Z|vfd<FWH`ja^b$;EZ~n-!fCSkW$!1dy52-l>C9-
+zB1n0qxRX1hQ2MxNXO~FwiXT)FL#Chi$vG)X&BUk0pQ)vkLb*KZwNG#HF*=qX`LL^w
+zwXA>^X2~scb*wP>m)|76JiBG4E@}$PkOT(hqJL+<kq?AlqAA9%^luK{=OG`%8=j}k
+z3OiF=l#8@1O2;tbxgZbFF$e%ir;l_IyC{ih4yV{Bl2~J-J$>BE<q-=q1yk(nNGfoH
+z=jez}OSVbjP?|WXWoaapu+LtwuH@6ZMNq}lqTMb&@I!sx2<~Y<z|eo>NAsdhc4CT-
+zwJWE_zt6xhR&qSK+X&>3dC`6szGT+kJk;+ZAv8?>9Q{dV(S{cqg&k^m;c?+`#^4v{
+zmh2IP&`J+kCUn0~A4!-Edxq*4mzQkx5)1;Yc(Bn6Q6l*q>BTJB;OGPC`|Odx#usO(
+zeOaRW!hZZKhZ-Cqt|@1ke79`9_u8`K_jT-;&-%Ro^vstJgpZ2?>kY!0Xb&UndHj27
+z*ABW`SrnSC(jSJVV-WKhLm&K-tN;R8Bpzl3I81^&wG{@vtX;N`$6U(yyBh>i_9Z}3
+z6B*wg${wMmJ!6I9mY<%QHZQy^%I>m01UDRLLPo4TW1yGl5O`4*-F#vl+>*RB0^s~1
+zUYfTbX~=wH9ptmq(&jC=lSRw7W9@llN{7m~BcnaN?mzucShVGZ=Bd+Z>K+e+sQPqr
+z>3`;_VbP`+x=%2fD(w+?oX_E`;a{NVMW4;!U7YDExkqNee1&*&%MSX`uxQH;R*ITw
+z_p&21@JXXTM|X-_vT!~OW_H8Q1+FAJAg;k@Ie(7s6j`)!L9*7SIr;m23t*)3Im&bS
+zT3&mNBR-ISk41%qJH<1`znHve*AanU1b?XONJhe)${E^UoLRC%*+(11du$%uAm+2=
+zw@bG9;wD*{G5j5;L5O3PaE|V{uw;|3kYuJ8a-U8@;z>AT;g-ucSnKmKaHUcX_4q2D
+zM<nN{&E*3gH{c=pc(Bn?F%r%ZKKdp5@>LSmfxdjmP}1S{WFsC-UdgVxOYOO_>;0k&
+zr8O+s@AHzjeO`R)^CGJ<==jp>?Lx+gZHy7^^CG)GFR|C#rP5G%*k&uGglrLO+ske9
+z7j5m*7&v*?Hm29wh5badWy-d-i>u^~y`C?%wTp~fyQtu<k~g%si*2o1l+EKRd1J4+
+zi;{j^CH=6s4S6tTqS4E?w+m@KuCh^TpO@VAc@c7AOy$00(nhS=_Ia^gpO;>{6w~Xq
+zVtf5nn0$+?U*L>NW!GqD7pW7#mNnY)rSf15xi3<=FNWL~88&>0y>=|x<i(q=$xGIb
+zG>sJF^i!1wlSzZ=I=f`;PqS_F()z;GHZP&y=EYyzyj*!O|Eg_X8iH=B%}c|}O}2Sy
+zK&t6BFAd^0;=#xa55`@D2XlpMU*XzUxb_vUeT8dZw$00xUwAdFSAOA@UwGvge#$;C
+zHd*9^{U$F~COI%6iRok5Y3;PEpGmP4=YpQ2AmuDR;eXDuRxci#C;JvjVsW~68;+#E
+zjE{0DK);M@6(B{W6d-M|$yEs~xA1g(wS*=D(+UiiSjU~c;g-0hpa>iBcoh7%vUkO>
+zoW8*yOceG`_>%8DS^thje+rKtH(yLRmVZIn`?Q@lc%`uO0YPuEw9)g$#)Nx1s{_j6
+z<MA>wZyzw<GNg_mj|!PH69}K9qH$N#W<@yT7DN_7^bCb4R*Ffry6BAP6MM2Mx*v&7
+zY=@VCtA*T#9j?<xlCTI%QOOOI6~9FbbsZ6oFiAvhMeYEaPIB*y$AFh;OIEBa$z6Do
+z>;o<nP8Gage6i^Z0l&fIf;)vKIK~T60|qzeCb`EHJ7~4R3`rh977Ct5V&Tyt!i6F$
+zhpSNO1P@??tG3h_?%b3>q)x>DF@Z<&7*y~u6g(CQiKp<;f=<z?`-Gtu7du6_1@Ad%
+zZG=t?v5F?LXkj57!X$~IN^UZVMcx}ibgJM93p!ycxvvB*N|Tb05esS~#!D1JChM>w
+zUF;+e1-cQSMyx5TlEXk42<BN?G3Fs$!B`XVc`OW~D<m~RSr-ZtrXY?mo$a`LV|Yfb
+z=O|M02?O8f7*+9M9`Oj0sWzRB!;)~ta@R~j+8lUjfcI9Q%lO-nf}zsqBo2~t->nlq
+zW^Q>~P8mYif%rD!KG}s6r0)|HoAj`QF&E3>?WBisPB3Cv3%a#v^)M~4pufw`WIs53
+zP_5y7#mJdc;!af?LP8_#NeKIjLudn(HO$C9tvF$%^0<ML3{o=EM9<M<;9X)f_@*~r
+zs9`Ypu-HS(-j*uF@{Zjin&@;8^ihJ<(p#$$_QHG266W!Em1p6x(PB*mW5G3I;yabk
+zk$2(9Y%P0WaZpSJ?8CsaL*)ey433kKF$im`Q-W>80&rL+-gNqcp%4kgbtPOf<zr#d
+zYG+0Y19idh!a&BY=!QFaa4@j!wuv4p1P%|F)9|ngQvpke0nL^NfmQHKR}`V?LPTmC
+zbLG>)KfuIrg5pV%kKAeE^@?CRFm!FudFY2F2S1ZK$pcpw)|iLil_3itCdLlXnqq{N
+zF8v)+!org5&<bi}6CK``28J8rKI5Lpk^oflvAW<QF<?gF{Zf;>K*eDQJ#?cpF^TIG
+z|FXJf8c|=osL9g-a82@zzyW>$E+Tc3V*x?0SlN|jkF6X_9iilIY#cMo=Rx18@hUk+
+z3paG?JiIi?G5i>AEW-pP7=RbCxDg;gvmvFC&;kKUjA$#7ZM+?GI1mzt5Y4zb$!Esg
+z4I)>IW#h1tu-+M2HOcWPh`$Ifuw4iPdmaNz^I=KkApkI17*c2OPy}d^AEF<mqvCYL
+zupM)WP^aX{wJTyz8FN1lVd&lw4H_8aX3{N1ASEl4x>@a_gFz$smeErg5sg?75=MhK
+z0~=f$bROp;B25-w=?o*B8nMQKget6FcZ%%6jjf9(rm!xvF8socg|mU>RAq;@<c!tq
+z5a7fy<AM<YE<+qHhDX}C!xPa4LT3=LZ-s}gOx)RVM6BhLgdYuj;hf@1h%{{HkUYV(
+z#v?C?O=V!55h^$q=1y*CU|>l3Cj&Q$frT}#vJ+rtc@Yxpw`QGQi{NAU2rtK*^~hB@
+z8h9)ixDn(ArF6Ll;@yaW7A>AyjU!YA(~TtoB^zivgT@?aKN-yB8au-GU~Ca38s9~|
+z2<H=r9v6ej%;iY5YtWuN<Jb{03T;f?>eD;}V`3EE<y!ax%Yqv^qG(`qhSXiy3m9%#
+z6XdzDy#W@-c?Qx<<8%&G?yRY*qZ%O(>FJ6;ke2ehBkO{}h2^zm7k1Vqa&HpR3<BI1
+z^KwMRah1Xbg&_c)-ivE7!$|QwUtK0V5p5;&Aq;ii%8oTbsschCA})`Xo#kpr-pD}9
+zng7yk)iFn;6lumhjeWC>$QO_@;iE8qd5922D59w?GAI^6Rb|1;z&r@9bQ`;9+~&E3
+zKpb*9R#)gnM>%PTtnaL0rwg6jNaPTWz#<si`65mL3H>l^BW4KJp%9Q|9i>)PLCiwT
+ze_`farH0PL!d{q6fiXkn=;4OgaWvdWHkqU_k?&NTxjWOc;+pSgz-Nh7;!eh>gaPy_
+zBVZtCPrZ)HEm-Qz_=Ry?H`<1YE7Ym*1m7Kr|EJtyM=DO$#_F^#Hw9;81=C=n?SgZU
+z@3C-oq_U&|E~x4VLx<v9?Riy_s10bn+s27aNm#&z_CB33+>%CO7Yo~j^@;4W$<2MK
+zLQj}F2ZTJ0bOW|%%VEfBQ5~VwhTBfurKnmG87(B~(*LR@7=Nrws7?wei0#c-OW;`8
+zH!C4JZOV;MkO($mCFdqL3=VXOuH1wn=$r-x0gJM2{MJRfNJxm+oi2nXu5VE^PNeki
+z6xqjtIjIj=FIZQlbNb92J!`Ea{b^2LmtHconb8lkA$p(UnEr{*PRryFIK#y&r8V{a
+z4;H>=wYb^|HpPdr9fzn$7+oxFZIbX#EsqQno8(xz&|GBBc$tUgQMfn}<RDH&(3O1C
+z7v79e85Zc+Tb;NB77bKUPFS5jj(07f92hSMzl~K$Sb>UrIPfmevP?Z$h5#2C7wll~
+z6*yn$3@&7H6P@IAL%^rx*z=v9Q5m;d;mwX!7yA71wkV7*3<i8UbiRp>7#smKRK#{+
+z76}LjBUYF@4<mELC~VL{w;yfMT*&EO2+S%^_qq{hP)JS@mriu~SdgvCJvQVF<Y2{N
+zxJ;My!%@==z~Y)tZbVQy>+W3`#8_6nSRwEo>l`+JmF^-pb0fDA99cTmvPf_`Ef@sG
+zNA_5hC%uXt8*(NODX}I?>P(^|*Eb_wb6pNc{wyp_WYiUh;MzoU9ZGA+nOZtwpgg`h
+z_8hjNV~Jy7GPk7`og%upaYPQCAe59TeiOY2y*}ntI%^J*F#ZUxVL`*t3(*R3gAze}
+zWbmNd73=_kq>t7n?A9m3YWfeyM-7sX7adX7D47U`r34T?XbMveI+4h*EV%ntbjGR7
+zMM4=xSss%|Vm2$~XvcF^7gs!2Kea1&`jW^2#F*3d!DE~x_&CfWZNMscx|17D1k;)s
+zUbn~=mR;-dBWZ@292yp+_eLkf2Il-#%@K<ySn&c=v{M#t)Nw~qsEzUH^+~};>oXAM
+z$V8Jdbdx-Ary_Atme9F=CZr4|33MO&P$`jwyi6m947BcT(U*xjFPodPSUL{mi!=tb
+zmf@r^A7yXEOmZL2@m#MHolSfM!IDqiW(Bf5#~NpZuFHtD#T6W?4aH)w8$^5-2Es@&
+zI%TnJN{jWWnU)iKEO?)O$jbPPi>=qNlGt3WJ0WDB@GODur%H}k(s9t#v!+p19VYQy
+z&djZg_7I_VBb4WEJB(?!(E>kB*UAzjP_2^$A6s);yTC3|+oMefvy5;R=}M5!fifP&
+zTFWlG!PzE>X2OsMCdslfkLmWd2&awO;|V&{NsilKijj{NZg8C>dmbN(29`TSUYSjI
+zI)_{$Yp82%3l^bPj!kQrkD4-67mOrqBA&oGCYzz{RB#K=vELn2!DbkB=g30mcpi|Q
+z9KTFS%^bQT%ODo(lCf7a>6}+#@siYqTu^0X`@+NPlm>}2)R!BChJA>5cG@II92>aY
+z3(p+41}5?FkuF4o%abJcV@DcToCF@*mM-Tf2^;ea2heQ~Y4(mkAX~6*uysyu5Q2v+
+ziMt0TG*yp0sUVA@Y&G4I0GK?FjS#1YlUAvWHbXHYnf!2QiS7I-K1NL{<PbK|VI>jw
+zNoJ-u^rP%|TJ)e64#?OhIf=t;B8Kq4vy7Sw2<<xTOF7NH_%z;tW|-(1qDmK`bBA0l
+zrtLO}5K+P+vbG`yZg@z9p)FQD1ALL=QM8JVMUI7wpgwGO{ozy)y#(&zMdZI9YRibA
+z;#QS<pv_E%R28yP8Ucgf4_j7BYx99Wr`lX&$7I=2RY-WSl^~%66+1yt*-}`Plv4Ya
+zC{?8rF825-d1ZY^O4;#URO~!rr6^gY^+Yj!x{2-4O<bRD!l!X&%R|{xPo&RcVZ#~M
+z`oAbYrL|G%Q&QO2#8om6nKN4&iZ(fMmD;2H6lpveZF1sjgPBTDDLsOUpCPD--4axG
+zL==*Pq~nR$9^*vWD!Ip2NgZ2dz+7pp6lJT#j-k@ym?$fyPgn7MR?3#HVt5Cs43!;Q
+zg|p&A_j*TZ5mm(6-={}bnJ1{25kcj5Ab<AwDR5E<bW3JzhsCD$!RyguQoodt;jNUQ
+zg4G+j@2N<FJ%S2ZE;NvgqjB?MXajh@4KK@z5dle!?gbhXd4%nFUL$&vv&T;Hj7ec|
+z@uy;VhDD^wfSp2W#n(!$nBu1V?@Avb>0<r;=I7_fUtXVIe!MI3q7prx|KH~EhRCWd
+zedV>1J(SGx{P0>Y{@;&EvIU_HcqAR>Y{(($Fi9i+NQbi;aYtsTBXSYyi2DHH>_0#_
+z|4!uc1QPlZ)R7M5ybo-?Qb(@Tkt=oNN*(#TQb#_ptKrHVxiUwt%#kZ|<jNd5jX6>t
+z*Y^)k@{rU0`jHfY$NTIz0TK8*-}`$aHa80GAZS){*d!Ako>+Lm+-GELJLZU1A~=FL
+zB75~*XzN5f5=WzZ%(}_viIug2=)DLFqTzX1-^UvKD8#DUWBaB|9FPiO6hi@=kCAno
+zSRJtnkUbJfWTM<WtpXtFOuA>v;m8vd2EzZ@Iy*TcygL+KG$G}zXQ84b2IG0UQHW2%
+zpHCu=NEx1biHpRqYW-<j0Xh(#_%m``cuv?xk3gxI38F69#u0JE@;HEpB9`YCRd&Iz
+zF<U*1A)KDf5w=z){y+%vJc)qe?U2SGj!ma6vDU60OS1x-C(e@PG;Jq3pU1~ighyl}
+zx=uC<WyqLUky!K)#`A#7lEhF<j9bYgw5)I^d7iE_wY@8Q#h==!3(Ju~+L&~gful}(
+zgo3^Gl$4TZ9wRy;&WWxZwPJ7?(s7U6+iokD;8aT@17XI+_weWhsX>#30A7D&cLs{?
+zM}r=S{9s8hsAd~=F(v6)yJ>@t8Hw!Ejz6)f!ia%UW#^F`3!uBzR(9^G6A^<)8VIjf
+zLRgee5PqaF1p1NA!cCph#yzluLM9|iG3ut$4Y++BxRXCPSEp)=CAQCUr#D3|OTtIE
+zYeYn@<H4@%3D3i*>@qFYu}lEjD~{fjhUZp<Sz^uVHW^|>o=rnR98qO$=z}dpYViOV
+zYjDWFz*>a97{T>motx||2t%YmCJAXPdp44Zgk@s}Ea#&K9+w}PNGv^JAu;7THLYO{
+z@W85)veo!N+y_rZGtaO_lp_ky((BGaGQX;#V<mb1#7a+n(XlQ_?O+d;V@I9k_(v)O
+zH(~;7PW$arB|C!n8_Au*6LH6i<^@)BaQ@X4#?VX={aq@8(Gy|pOG!Nb-&c12i3gi~
+zz|lc{aWa$~riGAKLL^M5FPvixU1ABIHs*LbVk;DDll-upKExs1fvg?6UbXCSc3Bal
+zq?Bx-y7(pdOedR2-Z>gkFMDN-o2v6z9h%~?PCK7&s2n`*5z~CSlE8>KBMBjeAv~JL
+zDx{VetR<MqdUTh`hhxE4Pmb7*^+IwF4Y1?6b~+l{Ek#BalJtZeF(a63-^QJ75?Fzh
+z8`^E1k~gBLU3i)aIsjsXlvv}8aPz3b!?KeE7%<Mx*)1O+kl^U4^9Z8kXlOT{d2HOV
+zTnx9`;psb<3e8}#D36$?8+TS*gJpmMU>%I;09H}{)GKJ79(NU=Frh@a<3f3h#bozu
+zb~w`hDOs|dpfi3P1~LQ_#v8?VwjJso$b*5!NKJMlY9D>c7`8a#1CR!-z;t-D)~6$r
+z2cS4{qg<Z8^spE_k%iF@;pma4R!(>(mI2LCsgqTD&*>l*#+s%y2vgt%xB`U`*&$g9
+zPf45aG6ZViBZ2`8-^wm*DVZ$%MGeekdPz81+abtEWrSzo75CMJ1AGSdQ{q-gQ+Bp#
+zAzm&fIDI#!r#ZS#tau2^kc*-x8Y;_@v)PvZLPg{Yl_5U%B*{k#Lx;o=4<=DMpG1;p
+zAQPSdu{z{1A9Ue_W15jmB1wP*7pzv+n<o$k7a`GCh+^0pcCJ#G7N;EpQ;)tY2jgCA
+z#~~O?_7avAwjmf@kmtIn0i{s_GNJHrjjSg-B&R9d6+&a3B95sPFUI!>g$b?=`(_;<
+z(!lii1)9s$c&i!UVVZAZ7Z!t4-jwZ(i+9XLSV4{j;6}h>!=RG0LRg_L3&Y}da9%Lq
+z7J)|C+LuiHk%<~+5Y=}q2v+vW%{HU%SZ0hs_h36`in-^RK6$mxndVTC0~zwm;Ymg;
+z43(Ybw_&0>jthl%1hJ8Ki6~)D_CP>F2+@ZVWFO^tbS4<m!fezv+2JdKavCxFEf5gm
+zV2E8u{4FDVJ*z~d%y3<?qX=R2%+@%??+`V-1=wTEnJookVUMQlNE!0#AUOO8!Z_0V
+zw}M-;iY+mD+lbe2^&ybK@+xUa3AEfDAQmPQxuLLQ<y*pFAybrOI}i*D?<)a?=F%NM
+z-ZIt|!|0HO6yY11*v$PIcpF<fPsGFx5+JTh1Kg2?)X)qjCM@9)s?=QfkzgO%k^X3V
+zGF}j%MRPPSfQDk6P7@Qy+4QbkpG+o^l;J^KvxlC$6r#MfFeFI}LS2Mxtk?^a%KWP$
+z>pA{pni9UhgVtk_^8_7X0%Uh5NM0s3G1SUI6FN(-!4RAr%Tu<+i6vK*bcT4!h7pjI
+z%rEY#_(=L}l8R6#Z7wMuzxcjg;m!t(O`(B4R#yn79r^tNZ$RiSY;?DIM0Nt{v?Taf
+z(a8|Xq{Dl%DAJHk$3e#;Pt2we=(aH@*$Z)@jd5?tY2O3)6!Ot>TQiDRJPRGeBeGaZ
+zrz?igDUIe@xWX!<<Q-?0LXqLNkq$W42)9*O!(mm&TjMj&yvyy`LSfYdOZ7iN?$LPD
+zwqXsi_H+{)Q5`8OiOaTGaro^(0E#2#e@v0$+6-)bmo*Ar)x}AuH6-W!^cQDRn@_0P
+z(M$$!-DteA{>W%X0PRZC6GsF#OA%1nn<-@Sg$R-JGF+U^h$Dne3`YnFQX3AtuY^~n
+zrR)g~gC$(b$C_}O<)Pf#T97zD!c?2wqJdym$a<HAviK}FIC2<PFQ_Iwv0eb4RwS;f
+z31<ZZrc*_7&xG^ZOhP@p-O)BYkJlxH3yN}PL69c5(drr`1$M5-lg&cZCqk%UCX`r~
+zhMH2WZhqUE32Bo~R=P<<xNfn=2<c!8U?DAAMI4P|lp>?>key5jFE*Tz=6+b^p%%op
+zo%<2GIbtmBkOm07KoUnv3?j9xI8p7HX9!1SKbjyr>?m%-jbX-`P||WV>J@8zye-P&
+z4xZsxa;Zs<goc$=T-kXb8d8$TS$w#R5SRp<b31^j>%e%5vJ;Og+%;#Nm@NX6btHtf
+zhv5<Y31jZZThSy9N1kbvRJxEHZ&=plu$?{h+>U0~#>Av_gsO*wCuE=1mk9W;xu<ir
+zTQniD+p09htNj%=Fi3NwKD}QN?AQfijJ*a)+amySVPLt)mTsz!CB?l!SZLgK?D(yM
+zc{BGY;0U-R34CSz=9xYr2roTdXQ?UO()IZijfr_8LUda31m3YJ4C7Nq;JGr6)t(zA
+zQA1T3oDYlnv$shiPmt$Sb(M0Xj0`tn{r<G0kmxfyhWA*{=>(05BLhPhq@@RJt4Kov
+zEX_GdN7gmRpJ*dl*MPOjd>o?FdAtM*=o$MVEYeLPZr2by?M<KLl}G|+5ez1~{setV
+zql`bZFE!I}+J`1N@t1{3O?GY2q5nMXDzyGXc(<^E4n~soOG>jYMJc0^#D!?L@b1K8
+zr&t@0mE#ATn^hx=Zn%j^;&UY#6RFP)74lbex24E(5ShJj$k#Qa>=S030QAh72Cy&O
+zr(kr<a~g6-#P>}LQxsO7FgYEq<J|Wh@B1_HVuwE0)~AkY43-QD-+~r+8CGUs+Yc5m
+z7&6nyGqW0885+kG+mLgA5|`i^n%kCL;?6LuUSMUi?1G#kdYU+zCEb%My^U_8#$Vd)
+zsSP@h2@w#m>Q)(0q~#8V-g3tiwo#L3-Khv<>T*vexotvG1;>ZDALEN0uPoNsiEztl
+z`K{t(>fFB`nRu6^8*)-BXwUJ-D5E%$CG&YgnQg5(M{1g7>fs8>ovb3zTb-;e!cp*Y
+zJiiN)yYWd2LX=E~>UQg#X(-t$f#z97_pI<xxJ}1Y$M`{H?#Wy$Or|`k#Ze_^u`%bA
+zCuZ%QMdWb>PhyTY<uv`HNRf0X&qFCMU4+ZMRd(HBhk#}f9gC=8>Y?RzA8klXLo}b+
+zBt)5c+>cXo3sfiW>Y{1b0>=r*gb2X&(*47d`%%8nG6e*ME5x`-9$5zvH(}h>?G3>r
+zA&xEFdGVud^T2e1Wu!>`hWY1^v%G>tt<B^5HZhQG%{>Ma(`m#Js(;tc#11JW7JqDP
+zh<)Nn+7d^6M;uv|9fhQFAe1fA+HWX{B<$ECm3a_$T}fh(TB6Jm-<TuYekaNtalLjX
+zm6(usG?UWflaOX%D^a30Gig0bOphMI$0J)}OB=BrpG3$rF<aUQ865Q&A)mzTTABDU
+zpG0{hvEz;KL#5-2P!hBKrPs`4k2qq<E^%9~NbUVWu8VR-I;w~_Jq}6SQbn>-Ld=#Q
+z;<_#;S@|JmOBRuiERyv@rm{tx5>>YSOhWg%M@J#W$2S5?>~~lpTg11HDXHH9g|p=w
+zv!!%hOB#)2#}+YUi%7>JAs^*r;>fwspMB;C+krA4Hpr|i%Nf4OtMAitJfekPVLLsp
+zTOGQwVaOaY3~Ca>rNGl?-q{tF&tcIX^4x29$|k|A(MpnMtuAzBj(i^GNCTk_i6a$r
+zHsXy`G}V|kQW0W9)<~FPjo1@eBktO8<ce;-vPQ0~kt=KD+HmAb8@bX(uC$RWZRDSf
+zHnMpzo2RwE_fOuIjeRPc_5Fi9c?G{dxd&Ee-aN+gaDT5za`#}@=Kf**_!OV+gU`2r
+S`_te4$NvYs^^2Y(F#!N(Q#3~a
+
+literal 0
+HcmV?d00001
+
+diff --git a/openwave/xperiments/m10_oph/research/data/m10_5/electric-endpoint.json b/openwave/xperiments/m10_oph/research/data/m10_5/electric-endpoint.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..6d8f647ef8d1403b231620a4cc53f331df529f4a
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/data/m10_5/electric-endpoint.json
+@@ -0,0 +1,2426 @@
++{
++  "source_offset": 1431127786,
++  "reference_offset": 1431127797,
++  "archived_gateway_receipt": [
++    1431127786,
++    1431127797,
++    18,
++    24,
++    1
++  ],
++  "quark_records_sha256": "b0a5192906a2dada6defbed3bbe17258632b7418158cff99ed804975135d2836",
++  "electrical_rule_sha256": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
++  "port_index": "12 times fixture cell index plus local port",
++  "cell_offsets": [
++    1431127786,
++    1431127787,
++    1431127789,
++    1431127797,
++    1431127781,
++    1431127784,
++    1431127785,
++    1431127791,
++    1431127799,
++    1431127805
++  ],
++  "oriented_archive_polygons": [
++    [
++      1431127786,
++      1431127797,
++      1431127805,
++      1431127802,
++      1431127781,
++      1431127789
++    ],
++    [
++      1431127786,
++      1431127787,
++      1431127784,
++      1431127796,
++      1431127799,
++      1431127797
++    ],
++    [
++      1431127786,
++      1431127789,
++      1431127791,
++      1431127790,
++      1431127785,
++      1431127787
++    ],
++    [
++      1431127697,
++      1431127708,
++      1431127702,
++      1431127785,
++      1431127790,
++      1431127778
++    ],
++    [
++      1431127700,
++      1431127784,
++      1431127787,
++      1431127785,
++      1431127702,
++      1431127703
++    ],
++    [
++      1431127700,
++      1431127732,
++      1431127720,
++      1431127764,
++      1431127796,
++      1431127784
++    ],
++    [
++      1431127764,
++      1431127767,
++      1431127765,
++      1431127798,
++      1431127799,
++      1431127796
++    ],
++    [
++      1431127777,
++      1431127779,
++      1431127778,
++      1431127790,
++      1431127791,
++      1431127788
++    ],
++    [
++      1431127780,
++      1431127783,
++      1431127781,
++      1431127802,
++      1431127803,
++      1431127800
++    ],
++    [
++      1431127781,
++      1431127783,
++      1431127782,
++      1431127788,
++      1431127791,
++      1431127789
++    ],
++    [
++      1431127797,
++      1431127799,
++      1431127798,
++      1431127804,
++      1431127807,
++      1431127805
++    ],
++    [
++      1431127801,
++      1431127803,
++      1431127802,
++      1431127805,
++      1431127807,
++      1431127806
++    ]
++  ],
++  "ordered_owner_rims_columns": [
++    "from_polygon_index",
++    "to_polygon_index",
++    "inner_port",
++    "outer_port"
++  ],
++  "ordered_owner_rims": {
++    "source_owner": [
++      [
++        0,
++        2,
++        8,
++        34
++      ],
++      [
++        2,
++        1,
++        2,
++        13
++      ],
++      [
++        1,
++        0,
++        0,
++        39
++      ]
++    ],
++    "deformed_owner_cut": [
++      [
++        0,
++        2,
++        8,
++        34
++      ],
++      [
++        2,
++        4,
++        15,
++        72
++      ],
++      [
++        4,
++        1,
++        22,
++        68
++      ],
++      [
++        1,
++        0,
++        0,
++        39
++      ]
++    ],
++    "partner_owner": [
++      [
++        0,
++        1,
++        39,
++        0
++      ],
++      [
++        1,
++        10,
++        46,
++        104
++      ],
++      [
++        10,
++        0,
++        37,
++        110
++      ]
++    ],
++    "both_owners": [
++      [
++        0,
++        2,
++        8,
++        34
++      ],
++      [
++        2,
++        1,
++        2,
++        13
++      ],
++      [
++        1,
++        10,
++        46,
++        104
++      ],
++      [
++        10,
++        0,
++        37,
++        110
++      ]
++    ],
++    "bypass": [
++      [
++        0,
++        9,
++        25,
++        50
++      ],
++      [
++        9,
++        2,
++        27,
++        84
++      ],
++      [
++        2,
++        0,
++        34,
++        8
++      ]
++    ]
++  },
++  "archived_held_pair": {
++    "occupied_labels": [
++      0,
++      1
++    ],
++    "measured_charge": 0.664527964,
++    "charge_simultaneous_99_radius": 0.020745026,
++    "independent_colour_centre_XY": [
++      -0.49962616,
++      -0.865478516
++    ],
++    "measured_C2_from_swaps": 1.333333333
++  },
++  "fresh_delivered_pair": {
++    "seed": 2026120312,
++    "shots_per_setting": 262144,
++    "booked_endpoint_label_amplitudes_in_units_of_inverse_sqrt_two": [
++      [
++        [
++          0,
++          1
++        ],
++        1
++      ],
++      [
++        [
++          1,
++          0
++        ],
++        -1
++      ]
++    ],
++    "swap_eigenvalue": -1,
++    "odd_swap_probability_from_delivered_amplitudes": "1",
++    "casimir_from_delivered_amplitudes": "4/3",
++    "compiled_centre_operator_error": 3.5780753e-05,
++    "readings": {
++      "occupied_labels": [
++        0,
++        1
++      ],
++      "colour_sites": 2,
++      "weak_sites": 0,
++      "native_colour_triality": 2,
++      "charge_expected": 0.666666667,
++      "measured_charge": 0.677148742,
++      "charge_simultaneous_99_radius": 0.020745026,
++      "signed_pointer_plus_by_port": [
++        159613,
++        147065,
++        147666,
++        159710,
++        147786,
++        152052,
++        152557,
++        147721,
++        159743,
++        152184,
++        151476,
++        159305
++      ],
++      "independent_colour_centre_XY": [
++        -0.499603271,
++        -0.866516113
++      ],
++      "colour_centre_plus_XY": [
++        65588,
++        17496
++      ],
++      "centre_simultaneous_99_radius_including_compilation": 0.009054421,
++      "colour_pair_antisymmetric_clicks": [
++        262144
++      ],
++      "measured_C2_from_swaps": 1.333333333,
++      "weak_rep": "singlet"
++    }
++  },
++  "symmetric_delivered_pair_control": {
++    "seed": 2026120313,
++    "shots_per_setting": 262144,
++    "booked_endpoint_label_amplitudes_in_units_of_inverse_sqrt_two": [
++      [
++        [
++          0,
++          1
++        ],
++        1
++      ],
++      [
++        [
++          1,
++          0
++        ],
++        1
++      ]
++    ],
++    "field_and_all_cut_records_equal_to_antisymmetric_arm": true,
++    "signed_charge_pointer_probabilities_equal_on_all_twelve_settings": true,
++    "signed_pointer_plus_by_port": [
++      159351,
++      147755,
++      147509,
++      159641,
++      147043,
++      152024,
++      152219,
++      147406,
++      159357,
++      152077,
++      151761,
++      159332
++    ],
++    "measured_charge": 0.669907206,
++    "charge_simultaneous_99_radius": 0.020745026,
++    "colour_centre_plus_XY": [
++      65401,
++      17676
++    ],
++    "independent_colour_centre_XY": [
++      -0.501029968,
++      -0.865142822
++    ],
++    "centre_simultaneous_99_radius_including_compilation": 0.009054421,
++    "odd_swap_probability_from_delivered_amplitudes": "0",
++    "colour_pair_antisymmetric_clicks": [
++      0
++    ],
++    "swap_eigenvalue": 1,
++    "casimir_from_delivered_amplitudes": "10/3"
++  },
++  "neutral_reference_colours": [
++    41,
++    43,
++    47
++  ],
++  "neutral_reference_lower_weak": 36,
++  "target_ports": [
++    1,
++    3
++  ],
++  "booked_routes": [
++    [
++      41,
++      40,
++      39,
++      0,
++      1
++    ],
++    [
++      43,
++      42,
++      39,
++      0,
++      5,
++      4,
++      3
++    ]
++  ],
++  "region_ports": {
++    "colour_ports": [
++      1,
++      3,
++      9
++    ],
++    "enlarged_colour_ports": [
++      1,
++      3,
++      4,
++      9
++    ],
++    "source_owner": [
++      0,
++      1,
++      2,
++      3,
++      4,
++      5,
++      6,
++      7,
++      8,
++      9,
++      10,
++      11
++    ],
++    "deformed_owner_cut": [
++      0,
++      1,
++      2,
++      3,
++      4,
++      5,
++      6,
++      7,
++      8,
++      9,
++      10,
++      11,
++      12,
++      13,
++      14,
++      15,
++      16,
++      17,
++      18,
++      19,
++      20,
++      21,
++      22,
++      23
++    ],
++    "partner_owner": [
++      36,
++      37,
++      38,
++      39,
++      40,
++      41,
++      42,
++      43,
++      44,
++      45,
++      46,
++      47
++    ],
++    "both_owners": [
++      0,
++      1,
++      2,
++      3,
++      4,
++      5,
++      6,
++      7,
++      8,
++      9,
++      10,
++      11,
++      36,
++      37,
++      38,
++      39,
++      40,
++      41,
++      42,
++      43,
++      44,
++      45,
++      46,
++      47
++    ],
++    "bypass": [
++      24,
++      25,
++      26,
++      27,
++      28,
++      29,
++      30,
++      31,
++      32,
++      33,
++      34,
++      35
++    ]
++  },
++  "before_separation": {
++    "colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "enlarged_colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          11,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "source_owner": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "deformed_owner_cut": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          15,
++          72,
++          "0",
++          "0"
++        ],
++        [
++          22,
++          68,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "partner_owner": {
++      "outward_inward_thirds": [
++        [
++          39,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "both_owners": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "bypass": {
++      "outward_inward_thirds": [
++        [
++          25,
++          50,
++          "0",
++          "0"
++        ],
++        [
++          27,
++          84,
++          "0",
++          "0"
++        ],
++        [
++          34,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    }
++  },
++  "after_first_colour": {
++    "colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "1",
++          "-1"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "1/3",
++      "turn_modulo_one": "1/3",
++      "phase_product_XY": [
++        -0.5,
++        0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "enlarged_colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "1",
++          "-1"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          11,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "1/3",
++      "turn_modulo_one": "1/3",
++      "phase_product_XY": [
++        -0.5,
++        0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "source_owner": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "1",
++          "-1"
++        ]
++      ],
++      "signed_turns": "1/3",
++      "turn_modulo_one": "1/3",
++      "phase_product_XY": [
++        -0.5,
++        0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "deformed_owner_cut": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          15,
++          72,
++          "0",
++          "0"
++        ],
++        [
++          22,
++          68,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "1",
++          "-1"
++        ]
++      ],
++      "signed_turns": "1/3",
++      "turn_modulo_one": "1/3",
++      "phase_product_XY": [
++        -0.5,
++        0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "partner_owner": {
++      "outward_inward_thirds": [
++        [
++          39,
++          0,
++          "-1",
++          "1"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "-1/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "both_owners": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "bypass": {
++      "outward_inward_thirds": [
++        [
++          25,
++          50,
++          "0",
++          "0"
++        ],
++        [
++          27,
++          84,
++          "0",
++          "0"
++        ],
++        [
++          34,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    }
++  },
++  "after_antisymmetric_pair": {
++    "colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "1",
++          "-1"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          4,
++          "1",
++          "-1"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "2/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "enlarged_colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "1",
++          "-1"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          5,
++          "1",
++          "-1"
++        ],
++        [
++          4,
++          11,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "2/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "source_owner": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "2",
++          "-2"
++        ]
++      ],
++      "signed_turns": "2/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "deformed_owner_cut": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          15,
++          72,
++          "0",
++          "0"
++        ],
++        [
++          22,
++          68,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "2",
++          "-2"
++        ]
++      ],
++      "signed_turns": "2/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "partner_owner": {
++      "outward_inward_thirds": [
++        [
++          39,
++          0,
++          "-2",
++          "2"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "-2/3",
++      "turn_modulo_one": "1/3",
++      "phase_product_XY": [
++        -0.5,
++        0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "both_owners": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "bypass": {
++      "outward_inward_thirds": [
++        [
++          25,
++          50,
++          "0",
++          "0"
++        ],
++        [
++          27,
++          84,
++          "0",
++          "0"
++        ],
++        [
++          34,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    }
++  },
++  "after_native_curl": {
++    "colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "8/9",
++          "-8/9"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "1/9",
++          "-1/9"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "1/9",
++          "-1/9"
++        ],
++        [
++          3,
++          4,
++          "7/9",
++          "-7/9"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "1/9",
++          "-1/9"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "2/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "exact native flux register"
++    },
++    "enlarged_colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "8/9",
++          "-8/9"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "1/9",
++          "-1/9"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "1/9",
++          "-1/9"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          2,
++          "-1/9",
++          "1/9"
++        ],
++        [
++          4,
++          5,
++          "7/9",
++          "-7/9"
++        ],
++        [
++          4,
++          11,
++          "1/9",
++          "-1/9"
++        ],
++        [
++          9,
++          5,
++          "1/9",
++          "-1/9"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "2/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "exact native flux register"
++    },
++    "source_owner": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "2",
++          "-2"
++        ]
++      ],
++      "signed_turns": "2/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "deformed_owner_cut": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          15,
++          72,
++          "0",
++          "0"
++        ],
++        [
++          22,
++          68,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "2",
++          "-2"
++        ]
++      ],
++      "signed_turns": "2/3",
++      "turn_modulo_one": "2/3",
++      "phase_product_XY": [
++        -0.5,
++        -0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "partner_owner": {
++      "outward_inward_thirds": [
++        [
++          39,
++          0,
++          "-2",
++          "2"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "-2/3",
++      "turn_modulo_one": "1/3",
++      "phase_product_XY": [
++        -0.5,
++        0.866025403784
++      ],
++      "reader": "digital port_record"
++    },
++    "both_owners": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "bypass": {
++      "outward_inward_thirds": [
++        [
++          25,
++          50,
++          "0",
++          "0"
++        ],
++        [
++          27,
++          84,
++          "0",
++          "0"
++        ],
++        [
++          34,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    }
++  },
++  "decoupled_final": {
++    "colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "enlarged_colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          11,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "source_owner": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "deformed_owner_cut": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          15,
++          72,
++          "0",
++          "0"
++        ],
++        [
++          22,
++          68,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "partner_owner": {
++      "outward_inward_thirds": [
++        [
++          39,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "both_owners": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "bypass": {
++      "outward_inward_thirds": [
++        [
++          25,
++          50,
++          "0",
++          "0"
++        ],
++        [
++          27,
++          84,
++          "0",
++          "0"
++        ],
++        [
++          34,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    }
++  },
++  "blank": {
++    "colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          4,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "enlarged_colour_ports": {
++      "outward_inward_thirds": [
++        [
++          1,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          7,
++          "0",
++          "0"
++        ],
++        [
++          1,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          6,
++          "0",
++          "0"
++        ],
++        [
++          3,
++          8,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          2,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          4,
++          11,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          5,
++          "0",
++          "0"
++        ],
++        [
++          9,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "source_owner": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "deformed_owner_cut": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          15,
++          72,
++          "0",
++          "0"
++        ],
++        [
++          22,
++          68,
++          "0",
++          "0"
++        ],
++        [
++          0,
++          39,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "partner_owner": {
++      "outward_inward_thirds": [
++        [
++          39,
++          0,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "both_owners": {
++      "outward_inward_thirds": [
++        [
++          8,
++          34,
++          "0",
++          "0"
++        ],
++        [
++          2,
++          13,
++          "0",
++          "0"
++        ],
++        [
++          46,
++          104,
++          "0",
++          "0"
++        ],
++        [
++          37,
++          110,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    },
++    "bypass": {
++      "outward_inward_thirds": [
++        [
++          25,
++          50,
++          "0",
++          "0"
++        ],
++        [
++          27,
++          84,
++          "0",
++          "0"
++        ],
++        [
++          34,
++          8,
++          "0",
++          "0"
++        ]
++      ],
++      "signed_turns": "0",
++      "turn_modulo_one": "0",
++      "phase_product_XY": [
++        1.0,
++        0.0
++      ],
++      "reader": "digital port_record"
++    }
++  },
++  "equal_flux_on_both_antisymmetric_branches": true,
++  "inverse_exchanges_restore_all_stocks_and_fluxes": true,
++  "scope": "Exact controlled replay on the archived port chart. The starting four-stock reference, interior calibration flux, pair preparation and scheduled full exchanges are supplied. The native exchanges generate all outward flux of the destination. The reported turn is reconstructed from signed electric flux, without an independent coherent colour-loop read."
++}
+diff --git a/openwave/xperiments/m10_oph/research/findings/m10_5_atlas.html b/openwave/xperiments/m10_oph/research/findings/m10_5_atlas.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..d7d09f501661b95889f9b6530e699f5b3b752c8b
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/findings/m10_5_atlas.html
+@@ -0,0 +1,199 @@
++<!doctype html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>How a seam records two thirds of a turn · OpenWave row 12</title>
++  <meta name="description" content="Observers on a Level 202 Reciprocal Seam patch compare the charge of a prepared colour pair with the electric turn around it.">
++  <style>
++    /* The Atlas colours and masthead are included so the packet also works offline. */
++    :root {
++      color-scheme: dark;
++      --ink: #c9fbfb;
++      --muted: #9bbfc1;
++      --accent: #4af1f2;
++      --line: #27434a;
++      --surface: #071115;
++      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
++    }
++    * { box-sizing: border-box; }
++    body { margin: 0; background: #000; color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
++    main { width: min(80rem, calc(100% - 3rem)); margin: auto; padding-bottom: 3rem; }
++    a { color: var(--accent); text-underline-offset: .19em; }
++    a:hover { color: white; }
++    :focus-visible { outline: 2px dashed var(--accent); outline-offset: 4px; }
++    .atlas-masthead, nav, .figure-heading { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.1rem; }
++    .atlas-masthead { justify-content: space-between; padding: .85rem 0; border-bottom: 1px solid var(--line); }
++    .atlas-brand { display: inline-flex; align-items: center; gap: .7rem; font: 500 1rem/1.3 var(--mono); letter-spacing: .065em; color: var(--ink); text-transform: uppercase; text-decoration: none; }
++    .atlas-mark { width: 1.2rem; flex: none; color: var(--accent); }
++    nav, .subtitle, .status, .figure-heading, .numbers { font: .88rem/1.5 var(--mono); }
++    nav a { color: var(--muted); }
++    nav a[aria-current] { color: var(--accent); }
++    h1, h2 { font-family: var(--mono); line-height: 1.18; letter-spacing: -.045em; }
++    h1 { margin: 1.35rem 0 .2rem; font-size: clamp(1.65rem, 4vw, 2.5rem); }
++    h2 { margin: 0 0 .7rem; font-size: clamp(1.4rem, 3vw, 2.12rem); }
++    p { margin: .65rem 0; max-width: 77ch; }
++    .subtitle { margin: .1rem 0 .8rem; color: var(--muted); }
++    .views { border-bottom: 1px solid var(--line); padding: 0 0 .85rem; }
++    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4.5rem); margin: 1.8rem 0 2.3rem; }
++    .lead { font-size: 1.08rem; }
++    .status { color: #ffb547; }
++    section+section { padding: 1.8rem 0 1.2rem; border-top: 1px solid var(--line); }
++    figure, .table-wrap { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; }
++    .figure-heading { justify-content: space-between; padding: .65rem 1rem; border-bottom: 1px solid var(--line); }
++    .figure-heading span, figcaption, .numbers span { color: var(--muted); }
++    .dial-panel { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(.8rem, 3vw, 2rem); padding: 1.4rem; }
++    .dial { --turn: 240deg; position: relative; display: grid; place-items: center; width: clamp(6rem, 11vw, 9rem); aspect-ratio: 1; border-radius: 50%; background: conic-gradient(from 90deg, #213b43 0 calc(360deg - var(--turn)), var(--accent) 0); }
++    .dial::before { content: ''; position: absolute; inset: 8px; border-radius: 50%; background: var(--surface); }
++    .dial strong { position: relative; color: var(--ink); font: 600 clamp(1.3rem, 3.2vw, 2rem)/1 var(--mono); }
++    .dial::after { content: ''; position: absolute; width: 13px; height: 2px; background: #fff; right: -2px; }
++    .numbers { display: grid; gap: .65rem; }
++    .numbers span { display: block; }
++    .numbers strong { color: var(--accent); }
++    .stages { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0 1.1rem 1rem; }
++    [hidden] { display: none; }
++    button { padding: .42rem .65rem; background: #10242c; color: var(--ink); border: 1px solid var(--line); border-radius: .25rem; font: .82rem/1.3 var(--mono); cursor: pointer; }
++    button[aria-pressed="true"] { color: #07252b; background: var(--accent); }
++    figcaption { padding: .65rem 1rem .8rem; border-top: 1px solid var(--line); font-size: .91rem; }
++    .table-wrap { width: min(100%, 50rem); margin: 1rem 0; overflow-x: auto; }
++    table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
++    caption { text-align: left; padding: .65rem .85rem; color: var(--muted); font: .85rem/1.5 var(--mono); }
++    th, td { text-align: right; padding: .55rem .8rem; border-top: 1px solid var(--line); }
++    th:first-child { text-align: left; }
++    thead th { color: var(--muted); font-weight: 600; }
++    tbody th { font-weight: 400; }
++    .sources { font-size: .92rem; }
++    @media(max-width: 53rem) {
++      main { width: calc(100% - 1.5rem); }
++      .hero { grid-template-columns: 1fr; gap: .9rem; }
++      figure { max-width: 43rem; }
++    }
++    @media(max-width: 31rem) {
++      .atlas-brand { font-size: .78rem; }
++      .dial-panel { padding: 1rem; }
++      th, td { padding: .4rem; font-size: .84rem; }
++    }
++  </style>
++</head>
++<body class="atlas-page overview-page">
++<main>
++  <header class="atlas-masthead">
++    <a class="atlas-brand" href="https://floatingpragma.ai/experiments/" data-atlas="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a>
++    <nav aria-label="Atlas pages"><a href="https://floatingpragma.ai/experiments/" data-atlas="index.html">Experiments</a><a href="https://floatingpragma.ai/experiments/lss202-data.html" data-atlas="lss202-data.html">Simulation data</a></nav>
++  </header>
++  <h1>How a seam records two thirds of a turn</h1>
++  <p class="subtitle">Reciprocal Seam Law</p>
++  <nav class="views" aria-label="Reciprocal Seam views">
++    <a data-atlas="index.html" href="https://floatingpragma.ai/experiments/">Overview</a>
++    <a data-atlas="reciprocal-seam-holography.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-holography.html">Holography</a>
++    <a data-atlas="reciprocal-seam-particles.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-particles.html">Particles</a>
++    <a data-atlas="reciprocal-seam-history.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-history.html">Universe history</a>
++    <a data-atlas="reciprocal-seam-forces.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-forces.html">Forces</a>
++    <a data-atlas="reciprocal-seam-experiments.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-experiments.html">Setups</a>
++    <a data-atlas="reciprocal-seam-defects.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-defects.html">Defect census</a>
++    <a data-atlas="reciprocal-seam-openwave.html#row-12" href="https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html#row-12" aria-current="location">OpenWave</a>
++  </nav>
++
++  <section class="hero" aria-labelledby="measured">
++    <div>
++      <p class="status">OpenWave row 12 · Partial on Reciprocal Seam</p>
++      <h2 id="measured">Walk around the colour pair</h2>
++      <p class="lead">One observer asked the neighbours on three sides of its patch for their electric seam readings. Each neighbour agreed on the amount and read the opposite sign. After two colours arrived, the observer’s outward readings, in order, were <strong>0, 0 and +⅔</strong> of a charge unit. All of the outward electric flux crossed the seam shared with the partner that had sent the colours.</p>
++      <p>To read the winding, count one electric charge unit as one complete turn. Walking once around this patch advances the electric angle by <strong>two thirds of a turn</strong>. An independent meter on copies of the delivered pair read <strong>+0.67715 ± 0.02075</strong> charge units, at simultaneous 99% coverage.</p>
++    </div>
++    <figure>
++      <div class="figure-heading"><strong>Turn around the receiving patch</strong><span>Level 202</span></div>
++      <div class="dial-panel" aria-live="polite" aria-atomic="true">
++        <div class="dial" aria-hidden="true"><strong id="dial-number">+⅔</strong></div>
++        <div class="numbers">
++          <div><span>Three outward readings</span><strong id="rim-values">0, 0, +⅔</strong></div>
++          <div><span>Partner’s outward total</span><strong id="partner-value">−⅔</strong></div>
++        </div>
++      </div>
++      <div class="stages" aria-label="Compare separation stages" role="group" hidden>
++        <button type="button" aria-pressed="false">Before</button>
++        <button type="button" aria-pressed="false">One colour across</button>
++        <button type="button" aria-pressed="true">Both colours across</button>
++      </div>
++      <figcaption>The dial adds the three signed readings. Starting at the white mark, the lit arc shows the reconstructed electric turn counterclockwise. The patch and its partner read opposite turns.</figcaption>
++    </figure>
++  </section>
++  <section aria-labelledby="source">
++    <h2 id="source">Where did the two colours come from?</h2>
++    <p>The replay used an address from an earlier Level 202 colour experiment, receiving patch 1,431,127,786. Its neighbour, patch 1,431,127,797, first held an electrically neutral preparation. Red, green and blue each contributed +⅓. A fourth component, the lower weak stock, contributed −1. Three short seams inside the neighbour balanced these charges, and every seam around the receiving patch read zero.</p>
++    <p>The experimenters prepared red and green in an antisymmetric pair. Exchanging the two gives their joint comparison a minus sign, which an exchange detector can recognize. Two scheduled transfers delivered the colours to interior ports 1 and 3 of the receiving patch. The law writes the charge transferred by each exchange onto that same seam. Both orderings of red and green wrote identical flux, preserving the minus sign of the pair.</p>
++    <p>A previous meter had read <strong>+0.66453 ± 0.02075</strong> on a pair prepared and held at this address. The fresh reading of +0.67715 belongs to the pair delivered in the winding experiment. Each measurement’s simultaneous 99% interval contains +⅔.</p>
++  </section>
++  <section aria-labelledby="fences">
++    <h2 id="fences">Would another boundary agree?</h2>
++    <div class="table-wrap">
++      <table>
++        <caption>Signed electric turns measured on five closed perimeters</caption>
++        <thead><tr><th scope="col">What the boundary surrounds</th><th scope="col">Before</th><th scope="col">One across</th><th scope="col">Both across</th></tr></thead>
++        <tbody>
++          <tr><th scope="row">Receiving patch</th><td>0</td><td>+⅓</td><td>+⅔</td></tr>
++          <tr><th scope="row">Receiving patch and a neutral neighbour</th><td>0</td><td>+⅓</td><td>+⅔</td></tr>
++          <tr><th scope="row">Sending partner</th><td>0</td><td>−⅓</td><td>−⅔</td></tr>
++          <tr><th scope="row">Both partners together</th><td>0</td><td>0</td><td>0</td></tr>
++          <tr><th scope="row">An unrelated patch</th><td>0</td><td>0</td><td>0</td></tr>
++        </tbody>
++      </table>
++    </div>
++    <p>When observers combine two patches, their readings on the shared seam cancel. All that remains is the outward sum on the larger boundary. If the added neighbour is neutral, that sum stays the same. The simulator also circulated the field around small faces. Some interior seam readings moved while each enclosing total stayed fixed.</p>
++    <p>There is a finite proof that the two charged ends are connected on this preparation. Start at the receiving patch and follow every seam that carries a nonzero fractional turn. If the reachable patches ended before the partner, their outer boundary would have zero turn. Yet the same boundary would enclose +⅔ and only neutral neighbours. Those readings cannot agree. In this replay a single active seam connects the two owners.</p>
++  </section>
++  <section aria-labelledby="identity">
++    <h2 id="identity">How did observers recognize the pair?</h2>
++    <p>A separate colour probe checked where its phase ended on a circle. The two coordinates it read were (−0.49960, −0.86652), with simultaneous 99% radius 0.00906 per coordinate. The point for a positive two-thirds turn is (−0.50000, −0.86603). The charge meter supplied the sign and magnitude of the electric reading.</p>
++    <p>A symmetric pair sent along the same route produced identical electric seam readings and a matching colour phase. The exchange meter distinguished the pairs. All 262,144 outcomes were odd for the antisymmetric pair, and zero were odd for the symmetric pair. Their colour Casimirs, numbers that identify these two exchange responses, were respectively 4/3 and 10/3.</p>
++    <p>Three occupied colours add up to a whole charge unit in this code. Enclosing only two of them explains the two-thirds reading. Row 1 asks a further question about whether a released unit-charge excitation can split into two half-charged daughters.</p>
++  </section>
++  <section aria-labelledby="test">
++    <h2 id="test">What could change the conclusion?</h2>
++    <p>A nonzero turn around the unrelated patch, disagreement between the two copies of a seam, or a change when the boundary widens over a neutral neighbour would challenge the spatial interpretation. As a direct control, the experimenters moved the same stocks with the electric update switched off. The receiving boundary then read zero. Reversing the ordinary transfers restored the starting readings.</p>
++    <p><strong>Local standing is Partial.</strong> The model generates the localized electric string and its winding from the prepared pair and scheduled exchanges. Full static credit still needs evidence that the law itself selects a localized quark-string configuration. The public M10 result belongs to Interval Echo. The OpenWave maintainers decide any change to the official row.</p>
++    <p class="sources" id="local-evidence"><a href="../data/m10_5/electric-endpoint.json" data-packet="data/electric-endpoint.json">Signed seam records and detector counts</a> · <a href="../tasks/m10_5_task_details.md" data-packet="PR.md">Row 12 task, proof and replay</a></p>
++    <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams">Electric seam rule</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json">Earlier held-pair detector counts</a> · <a href="https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#oph-m10">Official M10 row at the comparison revision</a></p>
++  </section>
++</main>
++<script>
++  // The identical file accompanies the downloadable row packet and the Atlas.
++  const inAtlas = location.pathname.endsWith('/reciprocal-seam-row-12.html');
++  if (inAtlas) {
++    document.querySelectorAll('[data-atlas]').forEach(link => {
++      link.href = link.dataset.atlas;
++    });
++    const localCopy = location.protocol === 'file:' ||
++      ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
++    if (localCopy) {
++      document.querySelectorAll('[data-packet]').forEach(link => {
++        link.href = '../reverse-engineering-reality/openwave/12/' + link.dataset.packet;
++      });
++    } else {
++      // The new evidence currently has a local packet, with no public revision.
++      document.getElementById('local-evidence').hidden = true;
++    }
++  }
++  const stages = [
++    { angle: 0, dial: '0', rim: '0, 0, 0', partner: '0' },
++    { angle: 120, dial: '+⅓', rim: '0, 0, +⅓', partner: '−⅓' },
++    { angle: 240, dial: '+⅔', rim: '0, 0, +⅔', partner: '−⅔' }
++  ];
++  const controls = document.querySelector('.stages');
++  const buttons = controls.querySelectorAll('button');
++  buttons.forEach((button, index) => {
++    button.addEventListener('click', () => {
++      const stage = stages[index];
++      document.querySelector('.dial').style.setProperty('--turn', stage.angle + 'deg');
++      document.getElementById('dial-number').textContent = stage.dial;
++      document.getElementById('rim-values').textContent = stage.rim;
++      document.getElementById('partner-value').textContent = stage.partner;
++      buttons.forEach((item, position) => {
++        item.setAttribute('aria-pressed', String(position === index));
++      });
++    });
++  });
++  controls.hidden = false;
++</script>
++</body>
++</html>
+diff --git a/openwave/xperiments/m10_oph/research/findings/m10_5_method_note.md b/openwave/xperiments/m10_oph/research/findings/m10_5_method_note.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..cf30d74399954ef04c9a646f65866a5e9084cd04
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/findings/m10_5_method_note.md
+@@ -0,0 +1,66 @@
++# M10.5 proposed · Method for the row 12 enclosing comparison
++
++**Scope**: A retrospective simulation on the electric-seam candidate at Level 202. The localized dual-electric winding is established on a prepared antisymmetric pair, with an electrically compensating neighbour and a booked delivery. The scientific conclusion concerns this preparation, the calibrated spatial perimeters and the signed material response. The row's model-selected localized configuration remains open. [Official criterion](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#simplest-test-per-criterion)
++
++## Construction and cuts
++
++The original geometry comes from a strict **weak** repair on the archived chart. The owner is 1,431,127,786 and its neighbour is 1,431,127,797. The stored chart fixes their common gateway, orientations and neighbouring polygons. Every owner on a tested perimeter has all three physical gateways in the compact chart. The coloured stock, balanced starting flux and booked movements are fresh experimental preparations. The earlier held-pair assay pins the address and eligible interior ports. It had no enclosing electric measurement. [Archived perimeter geometry](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/openwave/row_12/source-contours.json) · [Held-pair apparatus](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/particles/standard_model/quark_channels.py#L25)
++
++In units of $e/3$, the seven stock readings for vacuum, three colours, upper weak, lower weak and the double are $(0,1,1,1,0,-3,-3)$. At the neighbour, ports 41 and 43 carry the two orderings of red and green with amplitudes $+1/\sqrt2$ and $-1/\sqrt2$. Port 47 carries blue and 36 carries the lower weak component. A flux of one third from each colour port toward 36 balances all occupied ports. Every tested enclosure initially reads zero edge by edge. The twelve-port numbering and the full graph are supplied with the calibration. [Charge calibration and port chart](../data/m10_5/calibration-and-chart.json)
++
++The two itineraries are $41\to40\to39\to0\to1$ and $43\to42\to39\to0\to5\to4\to3$. Each operation is a native full exchange with a vacancy. The term has amplitude one and writes the actual transferred charge. Both colour orderings give the same entire field history, so the signed pair remains coherent on delivery. The reference owner retains a blue stock of $+e/3$ and a lower weak stock of $-e$. The joint electric charge is zero. [Exchange function](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/electric.py#L30) · [Native replay](../scripts/m10_5_assets/electric_endpoint.py)
++
++## Finite implication and its measured premises
++
++| Premise or conclusion | Attachment on this run | Formal source |
++| --- | --- | --- |
++| A balanced preparation and the same current in both records | Check outward divergence against the calibrated stocks before separation and after each exchange. The signed address pair reads $E_{ab}=-E_{ba}$. | [Native field and exchange](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/electric.py#L68) |
++| Balance persists through charge transfers and face circulation | $D$ sums outward at each port. For a face boundary $C$, $DC=0$ because each traversed port is entered and left. The native source-cell test uses all 20 triangular internal faces at its declared step $h=1/3$. | [`preserves_budget`](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean#L8) |
++| Region charge equals signed perimeter turn | Sum the local balances in the region. Each internal seam appears with opposite signs and cancels. Divide by $e$ to obtain turns. The perimeter character is the exponential of this signed sum. | [`enclosing_turn` and `map_rim`](m10_5_proofs/StringEndpoint.lean#L26) |
++| Neutral deformations and a spatial connection | Coarsen to owner regions. Only the source and the reference have nonzero charge modulo $e$. A component with no nonzero seam leaving it would have zero perimeter, contradicting its enclosed fractional turn. | [`isolated_endpoint` and `endpoints_connected`](m10_5_proofs/StringEndpoint.lean#L53) |
++| Independent colour check fixes the fractional class | Two colour levels contribute two thirds. A lower weak level shifts the signed charge by a whole unit. The commanded traceless colour turn fixes charge modulo one, while the signed electric reading chooses the lift. | [`charge_class` and `two_colour_lifts`](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/openwave/row_12/ColourTurn.lean#L11) |
++
++On each perimeter the reader follows the polygon on the right of a gateway to the polygon on its left. It verifies that the ordered crossings form one closed cycle. For each crossing it compares both calibrated pointer outcomes. The source cycle crosses $8\to34$, $2\to13$ and $0\to39$ in order. The outward readings are $0,0,2$ in charge thirds. The signed lift sums to $2/3$ turns, and the product of the three factors $\exp(2\pi i E_{ab}/e)$ has quadratures $(-1/2,-\sqrt3/2)$. A turn of $-1/3$ has the same character. The signed pointer fixes which branch was realized. The phase is a reconstruction from perimeter readings. The independent phase apparatus applies a colour rotation to the delivered matter. [Ordered crossings, raw readings and reader types](../data/m10_5/electric-endpoint.json) · [Digital seam-pointer calibration](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/openwave/row_01/closed_cut/native.py#L19)
++
++## Material detector and precision
++
++The signed fixture has twelve separately calibrated material exposures. Let $w_p$ be the deposited electric weights, $k_p$ the positive clicks at port setting $p$, $N=262144$ the shots per setting and $\theta=\pi/6$. The detector samples one of the two occupied sites uniformly on each replica. Its normalized pair charge estimator is
++
++$$
++\widehat{Q/e}=\frac{2}{\sin\theta}\sum_p w_p(2k_p/N-1).
++$$
++
++For the documented family size 196 and $\alpha=0.01$, put $b=\sqrt{2\log(2\cdot196/\alpha)/N}$. The simultaneous signed-charge radius is $2b\sqrt{\sum_p w_p^2}/\sin\theta$. Each independent colour quadrature is $2k/N-1$, with radius $b+2\epsilon$, where $\epsilon=0.000035780753$ bounds the compiled single-stock rotation error. The bounds describe the registered conditional detector draws with their stated family allocation. The seam readings and reciprocal comparisons here are exact in the simulated pointer's resolved range. After the circulating-field step the two inner graph cuts use the finer rational field register. All five closed owner perimeters remain on the digital pointer's lattice. [Detector code](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/particles/standard_model/quark_channels.py#L60) · [Packaged weights, generators and count records](../data/m10_5/calibration-and-chart.json)
++
++| Preparation | $Q/e$ and 99% radius | Colour-centre $(X,Y)$ | Odd-exchange clicks / shots | Colour Casimir |
++| --- | ---: | --- | ---: | ---: |
++| Fresh delivered antisymmetric | $+0.67715\pm0.02075$ | $(−0.49960,−0.86652)$ | 262144 / 262144 | $4/3$ |
++| Fresh delivered symmetric control | $+0.66991\pm0.02075$ | $(−0.50103,−0.86514)$ | 0 / 262144 | $10/3$ |
++| Earlier held antisymmetric assay | $+0.66453\pm0.02075$ | $(−0.49963,−0.86548)$ | 262144 / 262144 | $4/3$ |
++
++The delivered relative sign determines the response of the odd-exchange projector $(I-S)/2$. For two colours the Casimir is $7/3+\langle S\rangle$. The symmetric control has identical charge-pointer probabilities and identical seam histories. Only the material exchange test resolves the relevant representation. Selecting either charge or centre alone would admit the symmetric competitor. The endpoint comparison establishes a winding on the prepared electric connection. The electric instrument can also resolve ordinary electric dressing with the same seam readings. Selecting a localized quark-string configuration independently of the prepared pair and schedule is the outstanding static row premise. [Same-route control](../data/m10_5/electric-endpoint.json) · [Official M10 standing](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#oph-m10)
++
++## Reproduction
++
++The offline reviewer route uses Python 3.10 or later and only the standard library. Run `python3 -I -S -B scripts/m10_5_headline.py` and `python3 -I -S -B scripts/m10_5_headline.py --self-test` from this column’s research directory. It reconstructs the graph, both fields, closed crossings, meter calibration, count estimates and controls from the packaged records. Both checks terminate with status zero on the deposited files. Digest, numerical or structural disagreement exits with an error. Runtime here was under one second per command. The source-level run used Python 3.12.6, NumPy 2.3.5, SciPy 1.18.1 and SymPy 1.14.0. [Offline checker](../scripts/m10_5_headline.py) · [Authenticated files](../data/m10_5/SHA256SUMS)
++
++To rerun the native acquisition in a fresh checkout of the proposed law at `161baf823dbdb809627b254cf5c2020964460dc2`, make `packet` the absolute path to this column’s research directory. Run the following from that checkout. The two copies add the new assay and its recorded output. The carrier, field and material detector come from the named revision. Its collider reader also expects a sibling station chart. The packet includes the original compressed chart. Its uncompressed SHA-256 is `5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413`, as bound in the calibration data. We replayed successfully from an isolated set of the revision's original dependencies with those three attachments. [Archived collider chart](../data/m10_5/compact-cells.json.gz) Use the project environment for Python. [Native assay](../scripts/m10_5_assets/electric_endpoint.py) · [Law revision](https://github.com/FloatingPragma/observer-patch-holography/tree/161baf823dbdb809627b254cf5c2020964460dc2)
++
++~~~sh
++row=model/candidate_laws/reciprocal_seam/openwave/row_12
++chart=../large-defect-collider/docs/LSS/data/compact-cells.json
++mkdir -p ../large-defect-collider/docs/LSS/data
++if [ ! -f "$chart" ]; then gzip -dc "$packet/data/m10_5/compact-cells.json.gz" > "$chart"; fi
++printf '%s  %s\n' 5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413 "$chart" | LC_ALL=C shasum -a 256 -c - || exit 1
++cp "$packet/scripts/m10_5_assets/electric_endpoint.py" "$row/electric_endpoint.py"
++cp "$packet/data/m10_5/electric-endpoint.json" "$row/electric-endpoint.json"
++python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_12.electric_endpoint --verify
++~~~
++
++From that checkout's `Lean` directory, use its pinned Lean 4.29.1 and Mathlib environment.
++
++~~~sh
++lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean
++lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_12/ColourTurn.lean
++lake env lean -DwarningAsError=true "$packet/findings/m10_5_proofs/StringEndpoint.lean"
++~~~
+diff --git a/openwave/xperiments/m10_oph/research/findings/m10_5_proofs/StringEndpoint.lean b/openwave/xperiments/m10_oph/research/findings/m10_5_proofs/StringEndpoint.lean
+new file mode 100644
+index 0000000000000000000000000000000000000000..ba8f87c6dd4200d2e1bf1803c078f916e2a549c6
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/findings/m10_5_proofs/StringEndpoint.lean
+@@ -0,0 +1,95 @@
++import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
++import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
++import Mathlib.Logic.Relation
++
++/-! A sufficient observer interface for a fractional winding. Vertices are
++observer patches. An oriented edge carries a signed shared seam reading.
++An additive group accommodates exact lifted electric flux, phase modulo a
++turn, and redistributions by rational face steps. The calibrated matter
++reading at each patch supplies the local balance hypothesis. -/
++
++open scoped BigOperators
++namespace ReciprocalSeam.StringEndpoint
++
++variable {V E A : Type*} [DecidableEq V] [Fintype E] [AddCommGroup A]
++
++/-- The signed turn on the perimeter. Interior seam copies cancel. -/
++def rim (start finish : E → V) (turn : E → A) (region : Finset V) : A :=
++  ∑ e, ((if start e ∈ region then turn e else 0) -
++        (if finish e ∈ region then turn e else 0))
++
++/-- The turn around one patch in the same seam convention. -/
++def localTurn (start finish : E → V) (turn : E → A) (v : V) : A :=
++  ∑ e, ((if start e = v then turn e else 0) -
++        (if finish e = v then turn e else 0))
++
++theorem enclosing_turn (start finish : E → V) (turn : E → A)
++    (charge : V → A) (balance : ∀ v, localTurn start finish turn v = charge v)
++    (region : Finset V) :
++    rim start finish turn region = ∑ v ∈ region, charge v := by
++  symm
++  simp_rw [← balance, localTurn]
++  rw [Finset.sum_comm]
++  unfold rim
++  apply Finset.sum_congr rfl
++  intro e _
++  simp [Finset.sum_sub_distrib, Finset.sum_ite_eq]
++
++/-- Expressing a seam in calibrated turns, or reducing turns modulo one,
++commutes with taking the enclosing reading. -/
++theorem map_rim {B : Type*} [AddCommGroup B] (decode : A →+ B)
++    (start finish : E → V) (turn : E → A) (region : Finset V) :
++    decode (rim start finish turn region) =
++      rim start finish (fun e => decode (turn e)) region := by
++  unfold rim
++  rw [map_sum]
++  apply Finset.sum_congr rfl
++  intro e _
++  rw [map_sub]
++  split_ifs <;> simp
++
++/-- Deformations of an enclosure preserve its reading whenever the source
++stays inside and all its other patches have zero charge. -/
++theorem isolated_endpoint (start finish : E → V) (turn : E → A)
++    (charge : V → A) (balance : ∀ v, localTurn start finish turn v = charge v)
++    (region : Finset V) (source : V) (inside : source ∈ region)
++    (neutral : ∀ v ∈ region, v ≠ source → charge v = 0) :
++    rim start finish turn region = charge source := by
++  rw [enclosing_turn start finish turn charge balance]
++  exact Finset.sum_eq_single source (fun v hv hne => neutral v hv hne)
++    (fun absent => (absent inside).elim)
++
++/-- A nonzero seam can be traversed in either orientation. -/
++def linked (start finish : E → V) (turn : E → A) (u v : V) : Prop :=
++  ∃ e, turn e ≠ 0 ∧ ((start e = u ∧ finish e = v) ∨ (start e = v ∧ finish e = u))
++
++/-- On a closed finite set of patches with two possible endpoints, nonzero
++charge at the source forces a connected route of nonzero comparisons
++to the partner. Face circulation can change the support of the connecting route. -/
++theorem endpoints_connected [Fintype V] (start finish : E → V) (turn : E → A)
++    (charge : V → A) (balance : ∀ v, localTurn start finish turn v = charge v)
++    (source partner : V) (charged : charge source ≠ 0)
++    (no_others : ∀ v, v ≠ source → v ≠ partner → charge v = 0) :
++    Relation.ReflTransGen (linked start finish turn) source partner := by
++  classical
++  let reachable := Relation.ReflTransGen (linked start finish turn) source
++  let component : Finset V := Finset.univ.filter reachable
++  have mem (v : V) : v ∈ component ↔ reachable v := by simp [component]
++  by_contra disconnected
++  have source_mem : source ∈ component := (mem _).mpr Relation.ReflTransGen.refl
++  have enclosed := isolated_endpoint start finish turn charge balance component source
++    source_mem (fun v hv hne => no_others v hne (fun eq => disconnected (eq ▸ (mem v).mp hv)))
++  have closed_rim : rim start finish turn component = 0 := by
++    unfold rim
++    apply Finset.sum_eq_zero
++    intro e _
++    by_cases zero : turn e = 0
++    · simp [zero]
++    have same : start e ∈ component ↔ finish e ∈ component := by
++      rw [mem, mem]
++      exact ⟨fun h => h.tail ⟨e, zero, Or.inl ⟨rfl, rfl⟩⟩,
++             fun h => h.tail ⟨e, zero, Or.inr ⟨rfl, rfl⟩⟩⟩
++    rw [if_congr same rfl rfl, sub_self]
++  exact charged (enclosed.symm.trans closed_rim)
++
++end ReciprocalSeam.StringEndpoint
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+index 245d49d772bcc26a060133013fa2a91a871eee5e..73a2b914508f9ca293ac99292536690e689ba0fb 100644
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 [M10.5](tasks/m10_5_task_details.md) | Prepared colour endpoint | Reproduce signed electric windings and compare the delivered material charge. | Reciprocal Seam pin review |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/scripts/m10_5_assets/electric_endpoint.py b/openwave/xperiments/m10_oph/research/scripts/m10_5_assets/electric_endpoint.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..fa59f99418432a41fa50efba19b4ad335d809d5e
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/scripts/m10_5_assets/electric_endpoint.py
+@@ -0,0 +1,473 @@
++"""Separate a supplied antisymmetric colour pair using booked electric exchanges."""
++
++import argparse
++from collections import deque
++from cmath import exp
++from fractions import Fraction
++from hashlib import sha256
++from itertools import combinations, pairwise
++import json
++from math import prod, sin, tau
++from pathlib import Path
++import numpy as np
++
++from ...electric import CHARGE_THIRDS, ElectricField, repair_terms, swap_term
++from ...particles.standard_model import quark_channels
++from ..row_01.collider_field import fixtures
++from ..row_01.closed_cut.native import port_record
++from ..row_26.level13_material_probe import graph
++
++
++HERE = Path(__file__).resolve().parent
++OUTPUT = HERE / "electric-endpoint.json"
++PORTS = 12
++DETECTOR_SEED = 2026120312
++SYMMETRIC_DETECTOR_SEED = 2026120313
++
++
++def cell_ports(cell):
++    return set(range(PORTS * cell, PORTS * (cell + 1)))
++
++
++def route(adjacency, start, stop, allowed):
++    previous = {start: None}
++    queue = deque([start])
++    while queue:
++        port = queue.popleft()
++        if port == stop:
++            path = [port]
++            while previous[path[-1]] is not None:
++                path.append(previous[path[-1]])
++            return path[::-1]
++        for neighbour in sorted(adjacency[port]):
++            if neighbour in allowed and neighbour not in previous:
++                previous[neighbour] = port
++                queue.append(neighbour)
++    raise ValueError("No eligible route")
++
++
++def ordered_owner_rims(archive, cell_offsets, regions, edges):
++    # The two native polygons incident on a gateway are the endpoints
++    # of the dual edge that crosses it. Follow right polygon to left.
++    polygons = [r["station_offsets"] for r in archive["source_faces"]]
++    polygons.extend(r["added_face_offsets"] for r in archive["one_face_enlargements"])
++    incident = {}
++    for index, face in enumerate(polygons):
++        for a, b in zip(face, face[1:] + face[:1], strict=True):
++            assert (a, b) not in incident
++            incident[a, b] = index
++    rims = {}
++    for name, region in regions.items():
++        if name.endswith("ports"):
++            continue
++        successors = {}
++        for a, b in edges:
++            if (a in region) == (b in region):
++                continue
++            inner, outer = (a, b) if a in region else (b, a)
++            x, y = cell_offsets[inner // PORTS], cell_offsets[outer // PORTS]
++            start, stop = incident[y, x], incident[x, y]
++            assert start not in successors
++            successors[start] = (stop, inner, outer)
++        first = current = min(successors)
++        rim = []
++        for _ in range(len(successors)):
++            stop, inner, outer = successors[current]
++            rim.append([current, stop, inner, outer])
++            current = stop
++        assert current == first and len({r[0] for r in rim}) == len(successors)
++        rims[name] = rim
++    return polygons, rims
++
++
++def read_cuts(field, regions, rims, *, after_curl=False):
++    readings = {}
++    for name, region in regions.items():
++        copies = []
++        cut = {(a, b) for a, b, _ in field.boundary(region)}
++        crossing = (
++            [(a, b) for _, _, a, b in rims[name]] if name in rims else sorted(cut)
++        )
++        assert len(crossing) == len(cut) and set(crossing) == cut
++        # Fractional post-curl values on the two interior port cuts fall
++        # between pointer settings. The outer physical rims still fit.
++        use_pointer = not after_curl or name in rims
++        for a, b in crossing:
++            outward, inward = field.read(a, b), field.read(b, a)
++            if use_pointer:
++                outward, inward = port_record(outward), port_record(inward)
++            if outward != -inward:
++                raise ValueError("Reciprocal copies disagree")
++            copies.append([a, b, str(outward), str(inward)])
++        charge = sum((Fraction(item[2]) for item in copies), Fraction()) / 3
++        if 3 * charge != field.enclosed(region):
++            raise ValueError("Independent seam sum differs from the native cut")
++        phase = prod(exp(1j * tau * float(Fraction(c[2]) / 3)) for c in copies)
++        assert abs(phase - exp(1j * tau * float(charge % 1))) < 1e-12
++        readings[name] = {
++            "outward_inward_thirds": copies,
++            "signed_turns": str(charge),
++            "turn_modulo_one": str(charge % 1),
++            "phase_product_XY": [round(phase.real, 12), round(phase.imag, 12)],
++            "reader": "digital port_record"
++            if use_pointer
++            else "exact native flux register",
++        }
++    return readings
++
++
++def balance(field, stocks):
++    return all(
++        value == CHARGE_THIRDS[stocks.get(port, 0)]
++        for port, value in field.divergence().items()
++    )
++
++
++def exchange_reading(amplitudes):
++    # The delivered coefficients have a common normalization. Applying
++    # (I - Swap)/2 and dividing its squared norm by the input norm cancels it.
++    norm_squared = sum(a * a for a in amplitudes.values())
++    odd_squared = sum(
++        (a - amplitudes[word[::-1]]) ** 2 for word, a in amplitudes.items()
++    )
++    p_odd = Fraction(odd_squared, 4 * norm_squared)
++    mean_swap = 1 - 2 * p_odd
++    c2 = 2 * Fraction(4, 3) + mean_swap - Fraction(1, 3)
++    return p_odd, mean_swap, c2
++
++
++def pair_pointers(amplitudes, gates, central):
++    # The charge meter samples a uniformly chosen occupied site. The
++    # colour-centre meter acts on both ports of a fresh prepared pair.
++    psi = np.zeros((5, 5), dtype=complex)
++    for word, amplitude in amplitudes.items():
++        psi[word] = amplitude
++    norm_squared = np.vdot(psi, psi).real
++    local = (psi @ psi.conj().T + psi.T @ psi.conj()) / (2 * norm_squared)
++    plus_probability = (1 + np.trace(gates @ local, axis1=1, axis2=2).imag) / 2
++    centre = np.vdot(psi, central @ psi @ central.T) / norm_squared
++    return plus_probability, centre
++
++
++def run():
++    panel = json.loads(quark_channels.OUT.read_bytes())
++    (specimen,) = (f for f in panel["fixtures"] if f["board"] == "l202")
++    identity, chart = next(
++        (i, f)
++        for i, f in fixtures()
++        if i["board"] == "l202" and i["birth"] == specimen["birth"]
++    )
++    archived = json.loads((HERE / "source-contours.json").read_bytes())
++    assert archived["footprint_and_archived_booking"] == identity["birth"]
++    assert (
++        archived["held_stock_record_sha256"]
++        == sha256(quark_channels.OUT.read_bytes()).hexdigest()
++    )
++    adjacency = graph(chart, radius=2)
++    edges = [
++        (a, b) for a, neighbours in enumerate(adjacency) for b in neighbours if a < b
++    ]
++    partner = chart["partner_index"]
++    source_ports, partner_ports = cell_ports(0), cell_ports(partner)
++    mouth = chart["source_gateway"]
++    other_mouth = PORTS * partner + chart["partner_gateway"]
++    assert other_mouth in adjacency[mouth]
++    owner, neighbour = (chart["cells"][i]["offset"] for i in (0, partner))
++    (joined,) = (
++        row
++        for row in archived["edge_receipts"]
++        if row[:2] == sorted((owner, neighbour))
++    )
++    assert joined[-1] in (-1, 1)  # Both observers enrolled on the archived gateway.
++
++    # The archive lists labels and eligible ports. The replay puts the two
++    # labels on the first two eligible ports of the same physical aperture.
++    targets = specimen["available_interior_ports"][:2]
++    assert all(
++        p in source_ports and p not in chart["cells"][0]["mouths"] for p in targets
++    )
++    eligible = partner_ports - {
++        PORTS * partner + p for p in chart["cells"][partner]["mouths"]
++    }
++    lower = next(
++        p for p in sorted(eligible) if len(eligible.intersection(adjacency[p])) >= 3
++    )
++    colours = sorted(eligible.intersection(adjacency[lower]))[:3]
++    # A neutral four-stock reference lies entirely at the partner. Each +e/3
++    # is balanced against the shared lower-weak stock on a local partner link.
++    initial_flux = {(p, lower): 1 for p in colours}
++    allowed = source_ports | partner_ports
++    occupied = {lower, *colours}
++    schedules = []
++    for src, dst in zip(colours[:2], targets, strict=True):
++        path = route(adjacency, src, dst, allowed - (occupied - {src}))
++        assert (other_mouth, mouth) in list(pairwise(path))
++        schedules.append(path)
++        occupied.remove(src)
++        occupied.add(dst)
++
++    neighbours = sorted(
++        {b // PORTS for p in source_ports for b in adjacency[p]} - {0, partner}
++    )
++    extra, bypass = neighbours
++    base = set(
++        route(adjacency, *targets, source_ports - set(chart["cells"][0]["mouths"]))
++    )
++    extra_port = min(
++        {b for a in base for b in adjacency[a]}
++        - base
++        - set(chart["cells"][0]["mouths"])
++    )
++    regions = {
++        "colour_ports": base,
++        "enlarged_colour_ports": base | {extra_port},
++        "source_owner": source_ports,
++        "deformed_owner_cut": source_ports | cell_ports(extra),
++        "partner_owner": partner_ports,
++        "both_owners": allowed,
++        "bypass": cell_ports(bypass),
++    }
++    # Every owner on a measured cut has all three exterior gateways in
++    # this chart. The base and enlarged owner regions are respectively one
++    # sphere triangle and two edge-sharing triangles with a closed perimeter.
++    for c in (0, partner, extra, bypass):
++        assert sum(b // PORTS != c for p in cell_ports(c) for b in adjacency[p]) == 3
++    cell_offsets = [c["offset"] for c in chart["cells"] if c["ring"] <= 2]
++    polygons, rims = ordered_owner_rims(archived, cell_offsets, regions, edges)
++    faces = [
++        face
++        for face in combinations(sorted(source_ports), 3)
++        if all(v in adjacency[u] for u, v in combinations(face, 2))
++    ]
++    assert len(faces) == 20
++
++    def arm(first_colours, relative_amplitude, coupled=True):
++        field = ElectricField(edges, initial_flux, faces=faces)
++        material = dict(zip(colours, (*first_colours, 3), strict=True))
++        material[lower] = 5
++        incoming = material.copy()
++        initial_readings = [field.read(*edge) for edge in edges]
++        assert balance(field, material)
++        stages = [read_cuts(field, regions, rims)]
++        for itinerary in schedules:
++            for a, b in pairwise(itinerary):
++                left, right = material.get(a, 0), material.get(b, 0)
++                exchange = swap_term(left, right, field.read(a, b))
++                relative_amplitude *= exchange.amplitude
++                assert exchange.amplitude == 1 and right == 0
++                if coupled:
++                    field.apply_term(a, b, exchange)
++                material[a], material[b] = exchange.left, exchange.right
++                if coupled and not balance(field, material):
++                    raise ValueError("A material transfer broke local Gauss balance")
++            stages.append(read_cuts(field, regions, rims))
++        delivered = tuple(material[p] - 1 for p in targets)
++        assert tuple(material[p] for p in targets) == first_colours
++        # An idle primary repair at the occupied port restores its stock.
++        a = targets[0]
++        b = next(p for p in sorted(adjacency[a]) if not material.get(p, 0))
++        (quiet,) = repair_terms(material[a], 0, field.read(a, b))
++        field.apply_term(a, b, quiet)
++        assert read_cuts(field, regions, rims) == stages[-1]
++        before = [field.read(*edge) for edge in edges]
++        field.step()
++        curl = read_cuts(field, regions, rims, after_curl=True)
++        if coupled:
++            assert balance(field, material)
++            assert (
++                curl["colour_ports"]["outward_inward_thirds"]
++                != stages[-1]["colour_ports"]["outward_inward_thirds"]
++            )
++        assert all(
++            curl[k]["signed_turns"] == stages[-1][k]["signed_turns"] for k in regions
++        )
++        field.step(inverse=True)
++        assert [field.read(*edge) for edge in edges] == before
++        if coupled:
++            for itinerary in reversed(schedules):
++                for a, b in pairwise(reversed(itinerary)):
++                    term = swap_term(material[a], material[b], field.read(a, b))
++                    field.apply_term(a, b, term)
++                    material[a], material[b] = term.left, term.right
++                    assert balance(field, material)
++            assert {p: stock for p, stock in material.items() if stock} == incoming
++            assert [field.read(*edge) for edge in edges] == initial_readings
++            assert read_cuts(field, regions, rims) == stages[0]
++        return stages, curl, before, (delivered, relative_amplitude)
++
++    stages, curl, field_rg, rg = arm((1, 2), +1)
++    stages_gr, curl_gr, field_gr, gr = arm((2, 1), -1)
++    # Both ordered terms of (|red,green> - |green,red>)/sqrt(2)
++    # acquire the identical sharp field, with amplitudes unchanged.
++    assert (stages_gr, curl_gr, field_gr) == (stages, curl, field_rg)
++    amplitudes = dict((rg, gr))
++    assert len(amplitudes) == 2 and all(
++        amplitudes[key[::-1]] == -value for key, value in amplitudes.items()
++    )
++    selected = min(amplitudes)
++    assert selected == tuple(sorted(selected))
++    gates, weights, central, error = quark_channels.sheet()
++    delivered_meter = quark_channels.signals(
++        selected, gates, weights, central, error, np.random.default_rng(DETECTOR_SEED)
++    )
++    assert delivered_meter["colour_pair_antisymmetric_clicks"] == [quark_channels.SHOTS]
++    odd, mean_swap, casimir = exchange_reading(amplitudes)
++    assert odd == 1 and delivered_meter["measured_C2_from_swaps"] == round(
++        float(casimir), 9
++    )
++
++    # Repeat the identical bookings with the relative sign reversed. The
++    # field and cuts are identical even though the swap projector differs.
++    sym_stages, sym_curl, sym_field, gr_even = arm((2, 1), +1)
++    assert (sym_stages, sym_curl, sym_field) == (stages, curl, field_rg)
++    symmetric = dict((rg, gr_even))
++    sym_odd, sym_swap, sym_casimir = exchange_reading(symmetric)
++    assert sym_odd == 0 and sym_casimir == Fraction(10, 3)
++    charge_pointer, _ = pair_pointers(amplitudes, gates, central)
++    sym_charge_pointer, sym_centre = pair_pointers(symmetric, gates, central)
++    assert np.array_equal(charge_pointer, sym_charge_pointer)
++    sym_rng = np.random.default_rng(SYMMETRIC_DETECTOR_SEED)
++    sym_signed = sym_rng.binomial(quark_channels.SHOTS, sym_charge_pointer)
++    sym_charge = float(
++        2
++        * weights
++        @ (2 * sym_signed / quark_channels.SHOTS - 1)
++        / sin(quark_channels.ANGLE)
++    )
++    sym_xy_counts = sym_rng.binomial(
++        quark_channels.SHOTS,
++        np.clip((1 + np.array([sym_centre.real, sym_centre.imag])) / 2, 0, 1),
++    )
++    sym_xy = 2 * sym_xy_counts / quark_channels.SHOTS - 1
++    sym_odd_count = int(sym_rng.binomial(quark_channels.SHOTS, float(sym_odd)))
++    decoupled, _, _, _ = arm((1, 2), +1, coupled=False)
++    blank = read_cuts(ElectricField(edges), regions, rims)
++    for name in regions:
++        assert all(s[name]["signed_turns"] == "0" for s in decoupled)
++        assert blank[name]["signed_turns"] == "0"
++        assert stages[0][name]["signed_turns"] == "0"
++        assert all(
++            Fraction(c[2]) == 0 for c in stages[0][name]["outward_inward_thirds"]
++        )
++    expected = dict.fromkeys(regions, "2/3")
++    expected.update(partner_owner="-2/3", both_owners="0", bypass="0")
++    assert {k: r["signed_turns"] for k, r in stages[-1].items()} == expected
++    assert stages[1]["source_owner"]["signed_turns"] == "1/3"
++    gateway = [
++        c for c in stages[2]["source_owner"]["outward_inward_thirds"] if Fraction(c[2])
++    ]
++    assert gateway == [[mouth, other_mouth, "2", "-2"]]
++    centre = np.array(delivered_meter["independent_colour_centre_XY"])
++    cut_charge = Fraction(stages[2]["source_owner"]["signed_turns"])
++    assert (
++        abs(float(cut_charge) - delivered_meter["measured_charge"])
++        < delivered_meter["charge_simultaneous_99_radius"]
++    )
++    assert (
++        abs(float(cut_charge) - sym_charge)
++        < delivered_meter["charge_simultaneous_99_radius"]
++    )
++    phase = np.array(stages[2]["source_owner"]["phase_product_XY"])
++    assert (
++        max(abs(centre - phase))
++        < delivered_meter["centre_simultaneous_99_radius_including_compilation"]
++    )
++    assert (
++        max(abs(sym_xy - phase))
++        < delivered_meter["centre_simultaneous_99_radius_including_compilation"]
++    )
++
++    (measured,) = (r for r in specimen["fillings"] if r["occupied_labels"] == [0, 1])
++    return {
++        "source_offset": owner,
++        "reference_offset": neighbour,
++        "archived_gateway_receipt": joined,
++        "quark_records_sha256": archived["held_stock_record_sha256"],
++        "electrical_rule_sha256": sha256(
++            (HERE.parents[1] / "electric.py").read_bytes()
++        ).hexdigest(),
++        "port_index": "12 times fixture cell index plus local port",
++        "cell_offsets": cell_offsets,
++        "oriented_archive_polygons": polygons,
++        "ordered_owner_rims_columns": [
++            "from_polygon_index",
++            "to_polygon_index",
++            "inner_port",
++            "outer_port",
++        ],
++        "ordered_owner_rims": rims,
++        "archived_held_pair": {
++            k: measured[k]
++            for k in (
++                "occupied_labels",
++                "measured_charge",
++                "charge_simultaneous_99_radius",
++                "independent_colour_centre_XY",
++                "measured_C2_from_swaps",
++            )
++        },
++        "fresh_delivered_pair": {
++            "seed": DETECTOR_SEED,
++            "shots_per_setting": quark_channels.SHOTS,
++            "booked_endpoint_label_amplitudes_in_units_of_inverse_sqrt_two": [
++                [list(k), v] for k, v in amplitudes.items()
++            ],
++            "swap_eigenvalue": int(mean_swap),
++            "odd_swap_probability_from_delivered_amplitudes": str(odd),
++            "casimir_from_delivered_amplitudes": str(casimir),
++            "compiled_centre_operator_error": round(float(error), 12),
++            "readings": delivered_meter,
++        },
++        "symmetric_delivered_pair_control": {
++            "seed": SYMMETRIC_DETECTOR_SEED,
++            "shots_per_setting": quark_channels.SHOTS,
++            "booked_endpoint_label_amplitudes_in_units_of_inverse_sqrt_two": [
++                [list(k), v] for k, v in symmetric.items()
++            ],
++            "field_and_all_cut_records_equal_to_antisymmetric_arm": True,
++            "signed_charge_pointer_probabilities_equal_on_all_twelve_settings": True,
++            "signed_pointer_plus_by_port": sym_signed.tolist(),
++            "measured_charge": round(sym_charge, 9),
++            "charge_simultaneous_99_radius": delivered_meter[
++                "charge_simultaneous_99_radius"
++            ],
++            "colour_centre_plus_XY": sym_xy_counts.tolist(),
++            "independent_colour_centre_XY": sym_xy.round(9).tolist(),
++            "centre_simultaneous_99_radius_including_compilation": delivered_meter[
++                "centre_simultaneous_99_radius_including_compilation"
++            ],
++            "odd_swap_probability_from_delivered_amplitudes": str(sym_odd),
++            "colour_pair_antisymmetric_clicks": [sym_odd_count],
++            "swap_eigenvalue": int(sym_swap),
++            "casimir_from_delivered_amplitudes": str(sym_casimir),
++        },
++        "neutral_reference_colours": colours,
++        "neutral_reference_lower_weak": lower,
++        "target_ports": targets,
++        "booked_routes": schedules,
++        "region_ports": {k: sorted(v) for k, v in regions.items()},
++        "before_separation": stages[0],
++        "after_first_colour": stages[1],
++        "after_antisymmetric_pair": stages[2],
++        "after_native_curl": curl,
++        "decoupled_final": decoupled[-1],
++        "blank": blank,
++        "equal_flux_on_both_antisymmetric_branches": True,
++        "inverse_exchanges_restore_all_stocks_and_fluxes": True,
++        "scope": "Exact controlled replay on the archived port chart. The starting four-stock reference, interior calibration flux, pair preparation and scheduled full exchanges are supplied. The native exchanges generate all outward flux of the destination. The reported turn is reconstructed from signed electric flux, without an independent coherent colour-loop read.",
++    }
++
++
++if __name__ == "__main__":
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--verify", action="store_true")
++    args = parser.parse_args()
++    result = run()
++    if args.verify:
++        if result != json.loads(OUTPUT.read_bytes()):
++            raise ValueError("Electric endpoint comparison changed")
++        print(
++            "Verified the controlled +2/3 pair, compensating endpoint, reciprocal cuts and flux controls."
++        )
++    else:
++        print(json.dumps(result, indent=2))
+diff --git a/openwave/xperiments/m10_oph/research/scripts/m10_5_headline.py b/openwave/xperiments/m10_oph/research/scripts/m10_5_headline.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..4a4b6c19739d6da7880b39e7fd414c54c9612cd4
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/scripts/m10_5_headline.py
+@@ -0,0 +1,477 @@
++"""Independently reconstruct the Row 12 prepared electric turn from simulated readings."""
++
++import argparse
++from cmath import exp
++from copy import deepcopy
++from fractions import Fraction as F
++from hashlib import sha256
++from itertools import combinations, pairwise
++import json
++from math import fsum, log, prod, sqrt, tau
++from pathlib import Path
++
++
++HERE = Path(__file__).resolve().parent
++DIGESTS = {
++    "electric-endpoint.json": "fb9ea46c6f51fb2e41bbafe86af0b1eccd04b71811796033f73c02c79785f575",
++    "calibration-and-chart.json": "23e8fdfcf11294febfe5e28404d58e48e591859e7598a59940a1653bc550880a",
++}
++
++
++def require(condition, message):
++    if not condition:
++        raise ValueError(message)
++
++
++def read_receipt(directory, name):
++    raw = (directory / name).read_bytes()
++    require(sha256(raw).hexdigest() == DIGESTS[name], f"Digest mismatch for {name}")
++    return json.loads(raw)
++
++
++def edge(a, b):
++    return (a, b) if a < b else (b, a)
++
++
++def signed(field, a, b):
++    return field[edge(a, b)] * (1 if a < b else -1)
++
++
++def add_flux(field, a, b, amount):
++    field[edge(a, b)] += amount * (1 if a < b else -1)
++
++
++def chart(receipt, setup):
++    geometry = setup["chart"]
++    cells = geometry["cells"]
++    offsets = [cell["offset"] for cell in cells]
++    require(offsets == receipt["cell_offsets"], "Owner chart changed")
++    edges = {edge(12 * i + a, 12 * i + b) for i in range(len(cells)) for a, b in geometry["internal_edges"]}
++    for i, a, j, b in geometry["gateways"]:
++        require(a in cells[i]["mouths"] and b in cells[j]["mouths"], "Unenrolled gateway")
++        edges.add(edge(12 * i + a, 12 * j + b))
++    require(len(geometry["internal_edges"]) == 30 and len(edges) == 309, "Incomplete radius-two port chart")
++    source, partner = (offsets.index(receipt[k]) for k in ("source_offset", "reference_offset"))
++    birth = setup["preparation"]["original_birth"]
++    require(
++        [offsets[source], offsets[partner]] == [birth["source_offset"], birth["partner_offset"]],
++        "Source and reference disagree with the original booking",
++    )
++    require(
++        receipt["archived_gateway_receipt"] == [offsets[source], offsets[partner], 18, 24, 1],
++        "Original signed collar receipt changed",
++    )
++    require(receipt["target_ports"] == geometry["eligible_source_ports"][:2], "Target aperture changed")
++    regions = {name: set(ports) for name, ports in receipt["region_ports"].items()}
++
++    def owned(cell):
++        return set(range(12 * cell, 12 * cell + 12))
++
++    require(
++        regions["source_owner"] == owned(source)
++        and regions["partner_owner"] == owned(partner)
++        and regions["both_owners"] == owned(source) | owned(partner),
++        "Wrong enclosure",
++    )
++    require(
++        regions["colour_ports"] < regions["enlarged_colour_ports"] < owned(source)
++        and set(receipt["target_ports"]) <= regions["colour_ports"],
++        "Wrong inner cut",
++    )
++    require(
++        owned(source) < regions["deformed_owner_cut"]
++        and not regions["deformed_owner_cut"] & owned(partner)
++        and not regions["bypass"] & (owned(source) | owned(partner)),
++        "Wrong deformation or bypass",
++    )
++    polygons = receipt["oriented_archive_polygons"]
++    incident = {}
++    for index, face in enumerate(polygons):
++        require(len(set(face)) == len(face) >= 3, "Degenerate archived polygon")
++        for a, b in zip(face, face[1:] + face[:1]):
++            require((a, b) not in incident, "Inconsistent polygon orientation")
++            incident[a, b] = index
++    boundaries = {}
++    for name, region in regions.items():
++        crossing = {(a, b) if a in region else (b, a) for a, b in edges if (a in region) != (b in region)}
++        if name in receipt["ordered_owner_rims"]:
++            walk = receipt["ordered_owner_rims"][name]
++            require(len({row[0] for row in walk}) == len(walk) == len(crossing), "Rim length changed")
++            for (start, end, a, b), (following, *_) in zip(walk, walk[1:] + walk[:1]):
++                x, y = offsets[a // 12], offsets[b // 12]
++                require(
++                    end == following and (incident.get((y, x)), incident.get((x, y))) == (start, end),
++                    "Seam does not cross successive polygons on the closed rim",
++                )
++            ordered = [(a, b) for _, _, a, b in walk]
++        else:
++            ordered = sorted(crossing)
++        require(set(ordered) == crossing, "Ordered rim differs from the chart boundary")
++        boundaries[name] = ordered
++    require(
++        set(receipt["ordered_owner_rims"]) == set(regions) - {"colour_ports", "enlarged_colour_ports"},
++        "Missing owner perimeter",
++    )
++    return edges, regions, boundaries
++
++
++def flux_history(receipt, setup, edges, regions, first_colours=(1, 2)):
++    rules = setup["preparation"]
++    q = rules["source_charge_codes_in_thirds"]
++    require(
++        q == [0, 1, 1, 1, 0, -3, -3]
++        and rules["quiet_repair_current"] == 0
++        and rules["booked_exchange_amplitude"] == 1,
++        "Stock calibration or booked rule differs",
++    )
++    field = dict.fromkeys(edges, F(0))
++    blank = field.copy()
++    colours = receipt["neutral_reference_colours"]
++    lower = receipt["neutral_reference_lower_weak"]
++    stocks = dict(zip(colours, (*first_colours, 3), strict=True))
++    stocks[lower] = 5
++    require(
++        len(stocks) == 4 and set(stocks) <= regions["partner_owner"],
++        "Reference is not a local four-stock bundle",
++    )
++    for p in colours:
++        add_flux(field, p, lower, 1)
++    initial_stocks = stocks.copy()
++
++    def balance():
++        sums = [F(0)] * (12 * len(setup["chart"]["cells"]))
++        for (a, b), value in field.items():
++            sums[a] += value
++            sums[b] -= value
++        require(
++            all(s == q[stocks.get(p, 0)] for p, s in enumerate(sums)),
++            "Local Gauss comparison differs from calibrated material charge",
++        )
++
++    def transfer(path):
++        for a, b in pairwise(path):
++            left, right = stocks.get(a, 0), stocks.get(b, 0)
++            require(edge(a, b) in edges and left in (1, 2) and right == 0, "Invalid booked route")
++            add_flux(field, a, b, q[right] - q[left])
++            stocks[a], stocks[b] = right, left
++            balance()
++
++    balance()
++    history = {"before_separation": field.copy(), "blank": blank, "decoupled_final": field.copy()}
++    paths = receipt["booked_routes"]
++    require(
++        [p[0] for p in paths] == colours[:2] and [p[-1] for p in paths] == receipt["target_ports"],
++        "The scheduled carriers miss the named ports",
++    )
++    for path, stage in zip(paths, ("after_first_colour", "after_antisymmetric_pair"), strict=True):
++        transfer(path)
++        history[stage] = field.copy()
++    require(tuple(stocks[p] for p in receipt["target_ports"]) == first_colours, "Wrong delivered label order")
++    heat = F(rules["curl_step"])
++    require(heat == F(1, 3) and rules["initial_face_register"] == 0, "Wrong face step or reference")
++    faces = [
++        f
++        for f in combinations(sorted(regions["source_owner"]), 3)
++        if all(edge(a, b) in edges for a, b in combinations(f, 2))
++    ]
++    require(len(faces) == 20, "Incomplete source face chart")
++    # The face kicks use the pre-kick field. Add the resulting circulations
++    # on all oriented boundaries to an independent copy of that field.
++    post = field.copy()
++    for a, b, c in faces:
++        cycle = [(a, b), (b, c), (c, a)]
++        increment = -(heat**2) * sum(signed(field, x, y) for x, y in cycle)
++        for x, y in cycle:
++            add_flux(post, x, y, increment)
++    history["after_native_curl"] = post
++    for path in reversed(paths):
++        transfer(path[::-1])
++    require(
++        field == history["before_separation"] and {p: s for p, s in stocks.items() if s} == initial_stocks,
++        "Inverse bookings failed to restore every stock and seam",
++    )
++    return history
++
++
++def read_cuts(receipt, setup, history, boundaries):
++    settings = setup["charge_calibration"]
++    scale = F(setup["preparation"]["electric_units_per_third"])
++    require(scale == F(1, 3), "Wrong electric unit")
++    summaries = {}
++    for stage, field in history.items():
++        report = receipt[stage]
++        require(set(report) == set(boundaries), "Missing measured enclosure")
++        summaries[stage] = {}
++        for name, crossing in boundaries.items():
++            r = report[name]
++            copies = r["outward_inward_thirds"]
++            require([(a, b) for a, b, _, _ in copies] == crossing, "Missing or reordered reciprocal seam")
++            total = F(0)
++            phases = []
++            digital = stage != "after_native_curl" or name in receipt["ordered_owner_rims"]
++            require(
++                r["reader"] == ("digital port_record" if digital else "exact native flux register"),
++                "Unregistered seam instrument",
++            )
++            for a, b, x, y in copies:
++                out, back = F(x), F(y)
++                require(
++                    out == -back == signed(field, a, b),
++                    "Paired readings disagree with the independent flux history",
++                )
++                if digital:
++                    m = out * settings["digital_setting_per_field_third"]
++                    require(
++                        m.denominator == 1 and abs(m) < settings["no_wrap_pointer_modulus"] // 2,
++                        "Seam lies outside the digital pointer calibration",
++                    )
++                total += out * scale
++                phases.append(exp(1j * tau * float(out * scale)))
++            phase = prod(phases)
++            require(
++                F(r["signed_turns"]) == total
++                and F(r["turn_modulo_one"]) == total % 1
++                and abs(phase - complex(*r["phase_product_XY"])) < 2e-12,
++                "Incorrect turn or phase summary",
++            )
++            summaries[stage][name] = str(total)
++    for stage in ("blank", "before_separation", "decoupled_final"):
++        require(
++            set(summaries[stage].values()) == {"0"}, "Blank, reference or disconnected control has a source"
++        )
++    expected = dict.fromkeys(boundaries, "2/3")
++    expected.update(partner_owner="-2/3", both_owners="0", bypass="0")
++    require(
++        summaries["after_first_colour"]["source_owner"] == "1/3"
++        and summaries["after_antisymmetric_pair"] == summaries["after_native_curl"] == expected,
++        "Localized signed charge or neutral controls failed",
++    )
++    require(
++        history["after_native_curl"] != history["after_antisymmetric_pair"],
++        "Circulation did not redistribute flux",
++    )
++    return summaries
++
++
++def calibration(setup):
++    c = setup["charge_calibration"]
++    weights = list(map(float.fromhex, c["signed_weights_hex"]))
++    generators = c["generators_sparse"]
++    require(len(weights) == len(generators) == 12, "Signed pointer needs twelve weights")
++    target = list(map(F, c["target_diagonal"]))
++    require(target == [F(1, 3)] * 3 + [F(0), F(-1)], "Wrong calibrated unit")
++    measured = [[0j] * 5 for _ in range(5)]
++    for w, g in zip(weights, generators):
++        for i, j, x, y in g:
++            measured[i][j] += w * complex(float.fromhex(x), float.fromhex(y))
++    require(
++        all(
++            abs(measured[i][j] - (float(target[i]) if i == j else 0)) < 1e-12
++            for i in range(5)
++            for j in range(5)
++        ),
++        "Signed weights fail the full five-label charge calibration",
++    )
++    return weights, c
++
++
++def compare_meter(record, shots, weights, settings, rim, amplitudes=None):
++    counts = record["signed_pointer_plus_by_port"]
++    xy_counts = record["colour_centre_plus_XY"]
++    (odd,) = record["colour_pair_antisymmetric_clicks"]
++    require(
++        shots == 262144
++        and len(counts) == 12
++        and len(xy_counts) == 2
++        and all(isinstance(v, int) and 0 <= v <= shots for v in [*counts, *xy_counts, odd]),
++        "Invalid shot totals",
++    )
++    sine = float.fromhex(settings["sine_of_pulse_angle_hex"])
++    family = settings["charge_and_centre_family_size"]
++    alpha = F(settings["family_error"])
++    require(
++        family == 196 and alpha == F(1, 100) and abs(sine - 0.5) < 1e-15, "Confidence calibration changed"
++    )
++    threshold = sqrt(2 * log(2 * family / float(alpha)) / shots)
++    charge = 2 * fsum(w * (2 * k / shots - 1) for w, k in zip(weights, counts)) / sine
++    radius = 2 * threshold * sqrt(fsum(w * w for w in weights)) / sine
++    xy = [2 * n / shots - 1 for n in xy_counts]
++    xy_radius = threshold + 2 * float.fromhex(settings["colour_centre_compilation_error_hex"])
++    for key, value in [
++        ("measured_charge", charge),
++        ("charge_simultaneous_99_radius", radius),
++        ("centre_simultaneous_99_radius_including_compilation", xy_radius),
++    ]:
++        require(
++            abs(value - record[key]) <= 5.01e-10,
++            "Published detector summary differs from raw counts or calibration",
++        )
++    require(
++        all(abs(x - y) <= 5.01e-10 for x, y in zip(xy, record["independent_colour_centre_XY"], strict=True)),
++        "Centre differs from its two observed counts",
++    )
++    phase = exp(1j * tau * float(rim))
++    require(
++        abs(float(rim) - charge) <= radius
++        and max(abs(xy[0] - phase.real), abs(xy[1] - phase.imag)) <= xy_radius,
++        "The calibrated meter disagrees with the enclosing turn",
++    )
++    measured_swap = 1 - 2 * F(odd, shots)
++    casimir = F(7, 3) + measured_swap
++    if amplitudes is not None:
++        coeff = {tuple(word): F(a) for word, a in amplitudes}
++        require(set(coeff) == {(0, 1), (1, 0)}, "Unexpected delivered labels")
++        norm = sum(a * a for a in coeff.values())
++        p = sum((a - coeff[k[::-1]]) ** 2 for k, a in coeff.items()) / (4 * norm)
++        require(p in (0, 1) and F(odd, shots) == p, "Clicks disagree with the delivered swap projection")
++    if "measured_C2_from_swaps" in record:
++        require(
++            abs(float(casimir) - record["measured_C2_from_swaps"]) <= 5.01e-10,
++            "Casimir differs from raw swaps",
++        )
++    return {
++        "charge": round(charge, 9),
++        "simultaneous_99_radius": round(radius, 9),
++        "interval": [round(charge - radius, 9), round(charge + radius, 9)],
++        "centre_XY": [round(v, 9) for v in xy],
++        "centre_99_radius": round(xy_radius, 9),
++        "odd_swaps": odd,
++        "shots_per_setting": shots,
++        "casimir": str(casimir),
++    }
++
++
++def reconstruct(receipt, setup):
++    digests = setup["source_sha256"]
++    require(
++        digests["model/candidate_laws/reciprocal_seam/electric.py"] == receipt["electrical_rule_sha256"]
++        and digests["model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json"]
++        == receipt["quark_records_sha256"],
++        "Incompatible electrical history or archival meter",
++    )
++    edges, regions, boundaries = chart(receipt, setup)
++    history = flux_history(receipt, setup, edges, regions)
++    require(
++        history == flux_history(receipt, setup, edges, regions, first_colours=(2, 1)),
++        "Exchanging the colour labels changes the electric field recorded on the routes",
++    )
++    summaries = read_cuts(receipt, setup, history, boundaries)
++    weights, settings = calibration(setup)
++    rim = F(summaries["after_antisymmetric_pair"]["source_owner"])
++    meters = {}
++    for name, row in (
++        ("archived_held_pair", setup["archived_pair_meter"]),
++        ("fresh_delivered_pair", receipt["fresh_delivered_pair"]),
++        ("symmetric_control", receipt["symmetric_delivered_pair_control"]),
++    ):
++        raw = row.get("readings", row)
++        meters[name] = compare_meter(
++            raw,
++            row["shots_per_setting"],
++            weights,
++            settings,
++            rim,
++            row.get("booked_endpoint_label_amplitudes_in_units_of_inverse_sqrt_two"),
++        )
++        if name == "archived_held_pair":
++            for key, value in receipt[name].items():
++                require(raw[key] == value, "Archival source and cited summary disagree")
++        else:
++            require(
++                str(F(meters[name]["odd_swaps"], row["shots_per_setting"]))
++                == row["odd_swap_probability_from_delivered_amplitudes"]
++                and meters[name]["casimir"] == row["casimir_from_delivered_amplitudes"],
++                "Projector certificate differs",
++            )
++    require(
++        meters["fresh_delivered_pair"]["casimir"] == "4/3"
++        and meters["symmetric_control"]["casimir"] == "10/3",
++        "Exchange detector did not distinguish the two fillings",
++    )
++    source = boundaries["source_owner"]
++    final = history["after_antisymmetric_pair"]
++    crossed = [[a, b, str(signed(final, a, b) / 3)] for a, b in source]
++    require([v for _, _, v in crossed] == ["0", "0", "2/3"], "Expected a single active gateway on this chart")
++    phase = prod(exp(1j * tau * float(F(v))) for _, _, v in crossed)
++    return {
++        "source_offset": receipt["source_offset"],
++        "reference_offset": receipt["reference_offset"],
++        "outward_ordered_seam_turns": crossed,
++        "source_phase_XY": [round(phase.real, 12), round(phase.imag, 12)],
++        "cut_charge_in_e": summaries,
++        "meters": meters,
++    }
++
++
++def mutation_test(receipt, setup):
++    def preserve_source_sum(row, _):
++        # Move one third between two seams in both reciprocal copies.
++        # The total, orientation and every quoted phase remain intact.
++        copies = row["after_antisymmetric_pair"]["source_owner"]["outward_inward_thirds"]
++        copies[0][2:] = ["1", "-1"]
++        copies[-1][2:] = ["1", "-1"]
++
++    cases = [
++        (
++            "reciprocal sign",
++            lambda r, s: r["after_antisymmetric_pair"]["source_owner"]["outward_inward_thirds"][
++                -1
++            ].__setitem__(3, "2"),
++        ),
++        (
++            "missing cut seam",
++            lambda r, s: r["after_antisymmetric_pair"]["deformed_owner_cut"]["outward_inward_thirds"].pop(),
++        ),
++        ("flux relocation preserving the reported turn", preserve_source_sum),
++        ("spatial rim orientation", lambda r, s: r["ordered_owner_rims"]["source_owner"][0].reverse()),
++        (
++            "circulation register",
++            lambda r, s: r["after_native_curl"]["colour_ports"]["outward_inward_thirds"][0].__setitem__(
++                2, "1"
++            ),
++        ),
++        (
++            "signed charge count",
++            lambda r, s: r["fresh_delivered_pair"]["readings"]["signed_pointer_plus_by_port"].__setitem__(
++                0, 0
++            ),
++        ),
++        (
++            "symmetric swap count",
++            lambda r, s: r["symmetric_delivered_pair_control"][
++                "colour_pair_antisymmetric_clicks"
++            ].__setitem__(0, 262144),
++        ),
++        (
++            "signed calibration",
++            lambda r, s: s["charge_calibration"]["signed_weights_hex"].__setitem__(0, "0x0p+0"),
++        ),
++    ]
++    rejected = []
++    for name, alter in cases:
++        modified, modified_setup = deepcopy(receipt), deepcopy(setup)
++        alter(modified, modified_setup)
++        try:
++            reconstruct(modified, modified_setup)
++        except ValueError:
++            rejected.append(name)
++        else:
++            raise ValueError(f"Accepted altered evidence: {name}")
++    return rejected
++
++
++if __name__ == "__main__":
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--inputs", type=Path, default=HERE.parent / "data" / "m10_5")
++    parser.add_argument(
++        "--self-test",
++        action="store_true",
++        help="Challenge the reconstruction with altered readings, after authenticating both receipts.",
++    )
++    args = parser.parse_args()
++    recorded = read_receipt(args.inputs, "electric-endpoint.json")
++    setup = read_receipt(args.inputs, "calibration-and-chart.json")
++    answer = reconstruct(recorded, setup)
++    if args.self_test:
++        answer = {"rejected_mutations": mutation_test(recorded, setup)}
++    print(json.dumps(answer, indent=2))
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a995ccc66e7f54d00d7f863fe639f212fa286d71
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,25 @@
++# M10.5 proposed · Reproduce the enclosed turn on a prepared quark-like pair
++
++**Row 12 · Quarks.** Reproduce the signed spatial winding and the material charge of a localized antisymmetric two-colour endpoint under the proposed Reciprocal Seam pin. The deliverable is a bounded retrospective reproduction. M10.5 was the next unused task number at the reviewed OpenWave head. The row depends on adoption of the separately proposed pin. M10.5 is provisional until that pin decision and the next free roadmap number are checked. [Nominated law](https://github.com/FloatingPragma/observer-patch-holography/tree/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam) [Official roadmap at the review revision](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/openwave/xperiments/m10_oph/research/m10_roadmap.md) · [Native law](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams)
++
++## What was known when the choices were made
++
++The official criterion, the code charges in thirds, the earlier held-pair result and its colour-centre character were known. The electric update already belonged to the candidate. The row 12 experiment selected the red–green antisymmetric filling, a neighbouring reference and two full exchanges to deliver that filling. No destination boundary field was planted. Reproduction can check what those operations wrote, the independent material comparison and the finite implication on this domain. The acquisition preceded this task text and had no prospective upstream registration. [Earlier held preparation](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md) · [Method and supplied choices](../findings/m10_5_method_note.md)
++
++## Reproduction gates and observed results
++
++| Observer comparison or control | Reproduction gate | Recorded result |
++| --- | --- | --- |
++| Preparation and geometry | Recover the archived source, mutual gateway, two distinct target ports and closed cycles from the archived polygon incidences. Every starting boundary pointer is zero. | Owner 1,431,127,786, partner 1,431,127,797, target ports 1 and 3. Five physical perimeters close with 3, 4, 3, 4 and 3 crossings. |
++| Local transfer and enclosed charge | Recover the sign at both ends of each seam and the complete history under each ordered colour arm. Require closure of local charge balance on every coupled exchange. | One colour writes $+1/3$, the pair writes $+2/3$ on the destination perimeter. Its enlargement agrees. The partner gives $-2/3$, both and bypass give zero. |
++| Material response on the delivered pair | Recover signed charge from all twelve port counts. Test it against the observed turn with the calibrated radius. Compare the separate colour quadratures and the odd-exchange response. | $+0.67715\pm0.02075$, centre $(−0.49960,−0.86652)$, odd probability one, Casimir $4/3$. |
++| Matched symmetric pair | Preserve the preparation footprint and all exchanges, reverse only the incoming relative sign. Compare the same readers. | Same field, $+0.66991\pm0.02075$, odd probability zero, Casimir $10/3$. |
++| Changed coupling, blank, quiet, inverse and circulation | Disconnected write gives zero with the material delivered. A blank gives zero. Quiet service leaves readings fixed and reversing the exchanges restores the initial records. Circulation changes some interior readings while preserving charge. | All gates reproduced. Only the two interior post-circulation cuts use the finer rational register. |
++
++## Review and disposition
++
++The readout can fail if reciprocal copies disagree, a nominally closed contour is open, the seam update transports the wrong amount, the bypass responds or the independently calibrated material meter disagrees with the electric winding. The reviewer checker exercises these distinctions on deposited records and verifies both relative colour orderings. Reproduce with `python3 -I -S -B scripts/m10_5_headline.py` and `python3 -I -S -B scripts/m10_5_headline.py --self-test` from this column’s research directory. [Checker](../scripts/m10_5_headline.py) · [Readings](../data/m10_5/electric-endpoint.json) · [Method and finite proofs](../findings/m10_5_method_note.md)
++
++Full static credit requires a localized coloured endpoint selected by the model's own process. A confirming experiment toward that claim would bind a row-independent source and its admission rule before the run, retain all admitted preparations and failures, and apply these same enclosing, material and exchange comparisons. Completed undriven primary contacts on all 49 stock inputs preserve regional charge modulo $e$. Starting a region in the integer class and adding only more of those contacts cannot yield the measured fractional class. Any proposed formation route must identify the actual operations by which its coloured material arrives. [Finite primary formation bound](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/openwave/row_01/PRIMARY_CHARGE_TRANSPORT.md#finite-results)
++
++The illustrated Atlas page walks through the three boundary readings on the prepared pair. [Perimeter demonstration](../findings/m10_5_atlas.html)

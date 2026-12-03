@@ -1,5 +1,7 @@
 # Which formation work survives a held appointment?
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../../coupled/ELECTRIC_READERS.md)
+
 An observer who knows that a strict appointment paid exactly one enrolled-bond half-gap can predict what withholding it does to both sharp-load work meters. The site meter loses one gap, the bond meter loses one half-gap, and exactly two homes change their final stock. This held on all 33,480 such Level 13 births and all 443,614 Level 202 births. The same prediction failed on 126,881 of the 133,384 Level 202 births with larger measured bond prices. The initial price and the two alternative energy assignments belong to the work apparatus. The primary material records give the changes of stock and the booked appointments. [Work apparatus](../../../thermal_probes/work/README.md) · [Collider campaign](https://github.com/muellerberndt/large-defect-collider/blob/a08d3f44a9f9a5b7c048dfb73780d8423566e2f6/science/COLLIDER_RUN_LOG.md)
 
 ## Why one half-gap fixes the answer

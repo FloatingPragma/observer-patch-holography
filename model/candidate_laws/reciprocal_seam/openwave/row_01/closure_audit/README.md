@@ -27,13 +27,13 @@ An independent comparison over all 49 primary input columns gives whole-charge s
 
 The executable small-sphere replay checks the native isolating rim and paired local records. The two appointed Level 202 replays use the verified material files for the same build. The LDC contour comparison provides an independent aperture with deliberately added signed writes. Its transported strip is a sensitivity control with a different source. No contact or outcome from that control is included in the charge echo.
 
-Run from the RER checkout, using the project Python environment. Set $MATERIAL to the authenticated Level 202 material directory.
+Run from the RER checkout, using the project Python environment. Set $MATERIAL to the authenticated Level 202 material directory. The final historical collider control also requires its original science checkout at $ARCHIVED_LDC.
 
 ~~~sh
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.closure_audit.measure --verify
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.isolated_pair --verify
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_02.coasting "$MATERIAL" --verify
-python -B ../large-defect-collider/science/contour_endpoint_transport.py "$MATERIAL" --verify
+python -B "$ARCHIVED_LDC/science/contour_endpoint_transport.py" "$MATERIAL" --verify
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.primary_charge_transport --verify
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.crossing_charge.second_moment --verify
 ~~~

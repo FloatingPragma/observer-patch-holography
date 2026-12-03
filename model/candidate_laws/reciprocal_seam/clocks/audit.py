@@ -2,10 +2,11 @@
 
 Run from the RER root with model.candidate_laws.reciprocal_seam.clocks.audit as a Python module. The directory
 argument contains the complete local Level 10 native preparation. The
-instrumented controls use the authenticated Level 1 archive in the candidate's runs directory.
+instrumented controls read the archived Level 1 acquisition at Git revision 161baf823dbdb809627b254cf5c2020964460dc2. The Level 10 input must match the December 1 receiver receipt.
 """
 import argparse
-from hashlib import file_digest
+from io import BytesIO
+from hashlib import file_digest, sha256
 import json
 from math import acos, ceil, floor, log, pi, sqrt
 from pathlib import Path
@@ -15,10 +16,10 @@ from scipy.optimize import minimize_scalar
 
 from model.executable_model.carrier import CELL_SEAMS
 from ..engine import native_inputs, simulate
+from ...reciprocal_seam_history.source import archived_run_bytes
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parent / "runs"
 GAP = (5 - sqrt(5)) / 2
 UNIT = pi / 6
 SWING = 1 / (4 * sqrt(3))
@@ -80,7 +81,7 @@ def matching_frequency(allowed, exposure, axis, measured, halfwidth):
 
 
 def material_returns(directory):
-    receipt = json.loads((RUNS / "level10-observer0.json").read_text())
+    receipt = json.loads(archived_run_bytes("level10-observer0.json"))
     expected = receipt["native_input_provenance"]["rows_sha256"]
     if digest(directory / "rows.u8") != expected:
         raise ValueError("Material input differs from registered Level 10 preparation")
@@ -172,13 +173,13 @@ def recorded_intervals(words, ports, home):
 
 def controlled_hand():
     """One booked observer, three readout arrangements, one immutable journal."""
-    manifest = json.loads((RUNS / "manifest.json").read_text())
+    manifest = json.loads(archived_run_bytes("manifest.json"))
     registration = next(row for row in manifest["runs"] if row["level"] == 1)
-    archive = RUNS / "level1-seed2026120113.npz"
+    archive = archived_run_bytes(registration["archive"])
     archive_hash = registration["archive_sha256"]
-    if digest(archive) != archive_hash:
-        raise ValueError("Level 1 archive changed")
-    with np.load(archive) as data:
+    if sha256(archive).hexdigest() != archive_hash:
+        raise ValueError("Archived Level 1 clock controls differ from their source registration")
+    with np.load(BytesIO(archive)) as data:
         raw = data["primary_rows"]
         ports, loads = native_inputs(data["neighbors"], data["reverse"], raw)
         home = int(np.flatnonzero(raw[:,22]==1)[0])

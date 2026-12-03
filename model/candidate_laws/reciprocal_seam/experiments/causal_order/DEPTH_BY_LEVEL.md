@@ -1,5 +1,7 @@
 # How causal depth grows with sphere level
 
+These depth bounds were measured and audited for the frozen December 1 primary material preparation. They describe the original per-gateway order. The electric run records an additional flux and has its own signed material assays. [Current observations](../../RUNS.md)
+
 In Reciprocal Seam `20261201-coupled-v2`, the longest chain in the primary material and enrollment records has at most **two causal links at every sphere level**. The Level 202 slice contains an interior witness attaining two. The full mathematical sphere has about **8.26 × 10¹²² observers**. Any full realization that preserves the witness attains the same maximum. This conclusion uses the local transition rule and applies without simulating the exterior. [Candidate specification](../../SPEC.md) · [Level 202 census and four-observer witness](level202_primary_results.json) · [Executable scaling model](depth_by_level.py)
 
 ## What counts as one link

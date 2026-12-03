@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 
 def main():
     fig, axes = plt.subplots(3, 1, figsize=(8.6, 8.5), layout="constrained")
-    fig.suptitle("New readings in a single observer’s v3 history", weight="bold")
+    fig.suptitle("New readings in a single observer’s electric-release journal", weight="bold")
     for ax, name, label in zip(axes, ["level8-observer0", "level10-observer0", "level202-central"],
                                 ["Level 8 · observer 0", "Level 10 · observer 0",
                                  "Level 202 slice · central observer"], strict=True):

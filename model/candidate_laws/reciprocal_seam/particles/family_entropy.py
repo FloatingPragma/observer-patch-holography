@@ -16,7 +16,6 @@ from ..openwave.row_04.free_meter import effects
 
 HERE = Path(__file__).resolve().parent
 RER = HERE.parents[3]
-ATLAS = RER.parent / "experiment-atlas/data/reciprocal-seam-v3"
 IE = RER / "model/experiments/interval_echo_lepton_register/results.json"
 OUTPUT = HERE / "family-entropy.json"
 SHAPES = ("dipole", "balanced_path", "interior_mark_path", "branch", "cycle")
@@ -151,7 +150,7 @@ def run(atlas, echo):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--atlas-data", type=Path, default=ATLAS)
+    cli.add_argument("--atlas-data", type=Path, required=True, help="Original private Atlas footprint tables")
     cli.add_argument("--interval-echo", type=Path, default=IE)
     cli.add_argument("--verify", action="store_true")
     args = cli.parse_args()

@@ -1,4 +1,4 @@
-"""Count the same photon, scalar and charged weak-component detector outcomes over a complete native sphere."""
+"""Count observed terminal material outcomes on a complete sphere and retain the input acquisition identity."""
 import argparse
 import hashlib
 import json
@@ -9,6 +9,15 @@ import numpy as np
 
 def scan(folder):
     provenance = json.loads((folder / "base_provenance.json").read_text())
+    producer = provenance["kernel_sha256"]
+    if producer == "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1":
+        release = "20261203-electric-seams-v1"
+        if provenance.get("release") != release:
+            raise ValueError("Electric material production lacks its registered release")
+    elif producer == "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1":
+        release = "20261201-versioned-v3"
+    else:
+        raise ValueError("Unregistered sphere material detector producer")
     count = provenance["owners"]
     if count != 20*4**provenance["level"]:
         raise ValueError("Expected a complete native sphere")
@@ -72,7 +81,7 @@ def scan(folder):
     if (totals["material_appointments"] != totals["incoming_detector_copies"]
             or totals["reference_stock_appointments"] + totals["formed_pair_appointments"] != totals["material_appointments"]):
         raise ValueError("Incomplete material class or reception census")
-    return {"release":"20261201-versioned-v3","level":provenance["level"],"seed":provenance["seed"],
+    return {"release":release,"level":provenance["level"],"seed":provenance["seed"],
             "reporting_observers":count,"material_sha256":provenance["rows_sha256"],
             "geometry_sha256":provenance["geometry_sha256"],"measured":totals,
             "first_idle_lower_third_receiver_in_source_order":first,

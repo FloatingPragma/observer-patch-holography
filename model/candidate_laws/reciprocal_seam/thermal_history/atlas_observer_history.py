@@ -1,8 +1,7 @@
 """Reconstruct the Atlas universe-history figures from nominated receivers' records.
 
-Use the public RER checkout at commit 3318f625489d51c5a17bfb2be1b1d381b24f28f2
-with the reciprocal-seam-v3-thermal-history.zip and reciprocal-seam-v3-thermal-probes.zip
-model overlays from https://floatingpragma.ai/experiments/data/. Supply the
+This is the retired December 1 thermal-history recipe. Use the archived RER checkout
+at 161baf823dbdb809627b254cf5c2020964460dc2 with its original matching temperature and probe inputs. Supply the
 corresponding thermal-history.json, Level 13 raw central journal, manifest and
 shards folder, and the radius-3,000 Level 202 material directory. The Level 13
 central contacts use shards 00000, 00064 and 00256. Small-sphere archives and
@@ -31,6 +30,7 @@ import numpy as np
 
 
 PREFIX = "reciprocal-seam-v3-history-"
+# This is the archival locator embedded in the original report, not a live download endpoint.
 NATIVE_PUBLIC = "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/"
 GIT_RUNS = "https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/model/candidate_laws/reciprocal_seam/v3/runs/"
 
@@ -100,6 +100,8 @@ def reconstruct(args):
     root = args.rer/"model/candidate_laws/reciprocal_seam"
     runs = root/"runs"
     manifest = load(runs/"manifest.json")
+    if manifest.get("release") != "20261201-versioned-v3":
+        raise ValueError("The frozen temperature and clock acquisition requires its pre-electric December 1 material records")
     histories = {}
     for spec in manifest["runs"]:
         level = spec["level"]

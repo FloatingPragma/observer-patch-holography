@@ -1,4 +1,7 @@
-"""Acquire reciprocal held-stock detector words under the joint source, then audit angular coverage."""
+"""Acquire reciprocal held-stock detector words under the joint source, then audit angular coverage.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from collections import Counter
 from contextlib import nullcontext
@@ -51,7 +54,7 @@ def acquire(joint, exterior, table):
     with TemporaryDirectory() as tmp:
         scratch = Path(tmp)
         kernel = NativePreparation(scratch, table or build_table(scratch),
-                                   int(exterior["level"]), int(exterior["seed"]))
+                                   int(exterior["level"]), int(exterior["seed"]), release="20261201-coupled-v2")
         if not np.array_equal(kernel.graph, joint["graph"]) or not np.array_equal(kernel.untreated, exterior["primary_rows"]):
             raise ValueError("Native graph or untreated run disagrees with the registered release")
         for arm, reference in enumerate(joint["rows"]):

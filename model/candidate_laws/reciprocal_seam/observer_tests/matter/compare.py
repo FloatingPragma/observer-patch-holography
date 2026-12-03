@@ -1,4 +1,8 @@
-"""Reverse or remove an isolated strict collar and read the same third observer."""
+"""Reverse or remove an isolated strict collar and read the same third observer.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import Counter
 from hashlib import sha256
@@ -94,10 +98,10 @@ def sample(native, a, s, b, receiver, back, rows, exe, work, schema):
 
 
 def run(work, table):
-    native = NativePreparation(work, table)
+    native = NativePreparation(work, table, release="20261201-coupled-v2")
     n = len(native.graph)
     assert n == 320
-    with np.load(V3/"runs"/f"level2-seed{native.seed}.npz") as archived:
+    with np.load(archived_run_path(f"level2-seed{native.seed}.npz")) as archived:
         assert np.array_equal(native.untreated, archived["primary_rows"])
     quiet_inputs = {i: (1,-1,-1,-1) for i in range(n)}
     quiet = native.run(quiet_inputs)

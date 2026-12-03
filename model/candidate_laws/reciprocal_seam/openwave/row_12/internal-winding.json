@@ -1,0 +1,283 @@
+{
+  "fixture": {
+    "component_id": 4293383343,
+    "source_offset": 1431127786,
+    "partner_offset": 1431127797,
+    "receiver_offset": 1431127787,
+    "formation_rank": 1,
+    "bond_work_half_gaps": 1,
+    "disposition": "third_in_core"
+  },
+  "quark_channels_sha256": "b0a5192906a2dada6defbed3bbe17258632b7418158cff99ed804975135d2836",
+  "shots_per_setting": 262144,
+  "single_stock_charge_diagonal_in_e": [
+    "1/3",
+    "1/3",
+    "1/3",
+    "0",
+    "-1"
+  ],
+  "single_stock_traceless_colour_diagonal": [
+    "1/3",
+    "1/3",
+    "-2/3",
+    "0",
+    "0"
+  ],
+  "loop": "W(theta)=exp(i theta Q/e) exp(-i theta C) on each held exterior filling, for 0 <= theta <= 2 pi.",
+  "scope": "The degrees follow exactly from the ideal calibrated generators. The electric and centre counts come from separately commissioned held preparations on the Level 202 port layout. The path parameter is the setting of the comparison.",
+  "multiplets": [
+    {
+      "occupied_colour_count": 0,
+      "lower_weak_occupancy": 0,
+      "individual_component_degrees": [
+        0
+      ],
+      "determinant_degree": 0,
+      "degree_per_colour_dimension": "0",
+      "level202_component_records_in_winding_order": [
+        {
+          "occupied_labels": [],
+          "charge_reading": -0.0,
+          "charge_simultaneous_99_radius": 0.0,
+          "centre_XY_reading": [
+            1.0,
+            -0.000343323
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.00898286
+        }
+      ]
+    },
+    {
+      "occupied_colour_count": 0,
+      "lower_weak_occupancy": 1,
+      "individual_component_degrees": [
+        -1
+      ],
+      "determinant_degree": -1,
+      "degree_per_colour_dimension": "-1",
+      "level202_component_records_in_winding_order": [
+        {
+          "occupied_labels": [
+            4
+          ],
+          "charge_reading": -0.997748661,
+          "charge_simultaneous_99_radius": 0.010372513,
+          "centre_XY_reading": [
+            1.0,
+            -0.000930786
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009018641
+        }
+      ]
+    },
+    {
+      "occupied_colour_count": 1,
+      "lower_weak_occupancy": 0,
+      "individual_component_degrees": [
+        0,
+        0,
+        1
+      ],
+      "determinant_degree": 1,
+      "degree_per_colour_dimension": "1/3",
+      "level202_component_records_in_winding_order": [
+        {
+          "occupied_labels": [
+            0
+          ],
+          "charge_reading": 0.337440905,
+          "charge_simultaneous_99_radius": 0.010372513,
+          "centre_XY_reading": [
+            -0.500892639,
+            0.867218018
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009018641
+        },
+        {
+          "occupied_labels": [
+            1
+          ],
+          "charge_reading": 0.332766747,
+          "charge_simultaneous_99_radius": 0.010372513,
+          "centre_XY_reading": [
+            -0.498001099,
+            0.866920471
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009018641
+        },
+        {
+          "occupied_labels": [
+            2
+          ],
+          "charge_reading": 0.331490297,
+          "charge_simultaneous_99_radius": 0.010372513,
+          "centre_XY_reading": [
+            -0.49785614,
+            0.863052368
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009018641
+        }
+      ]
+    },
+    {
+      "occupied_colour_count": 1,
+      "lower_weak_occupancy": 1,
+      "individual_component_degrees": [
+        -1,
+        -1,
+        0
+      ],
+      "determinant_degree": -2,
+      "degree_per_colour_dimension": "-2/3",
+      "level202_component_records_in_winding_order": [
+        {
+          "occupied_labels": [
+            0,
+            4
+          ],
+          "charge_reading": -0.662662724,
+          "charge_simultaneous_99_radius": 0.020745026,
+          "centre_XY_reading": [
+            -0.502830505,
+            0.86631012
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009054421
+        },
+        {
+          "occupied_labels": [
+            1,
+            4
+          ],
+          "charge_reading": -0.664677232,
+          "charge_simultaneous_99_radius": 0.020745026,
+          "centre_XY_reading": [
+            -0.499397278,
+            0.867622375
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009054421
+        },
+        {
+          "occupied_labels": [
+            2,
+            4
+          ],
+          "charge_reading": -0.670498523,
+          "charge_simultaneous_99_radius": 0.020745026,
+          "centre_XY_reading": [
+            -0.500335693,
+            0.865005493
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009054421
+        }
+      ]
+    },
+    {
+      "occupied_colour_count": 2,
+      "lower_weak_occupancy": 0,
+      "individual_component_degrees": [
+        0,
+        1,
+        1
+      ],
+      "determinant_degree": 2,
+      "degree_per_colour_dimension": "2/3",
+      "level202_component_records_in_winding_order": [
+        {
+          "occupied_labels": [
+            0,
+            1
+          ],
+          "charge_reading": 0.664527964,
+          "charge_simultaneous_99_radius": 0.020745026,
+          "centre_XY_reading": [
+            -0.49962616,
+            -0.865478516
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009054421
+        },
+        {
+          "occupied_labels": [
+            0,
+            2
+          ],
+          "charge_reading": 0.665259401,
+          "charge_simultaneous_99_radius": 0.020745026,
+          "centre_XY_reading": [
+            -0.498329163,
+            -0.866699219
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009054421
+        },
+        {
+          "occupied_labels": [
+            1,
+            2
+          ],
+          "charge_reading": 0.66605641,
+          "charge_simultaneous_99_radius": 0.020745026,
+          "centre_XY_reading": [
+            -0.498886108,
+            -0.866004944
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009054421
+        }
+      ]
+    },
+    {
+      "occupied_colour_count": 2,
+      "lower_weak_occupancy": 1,
+      "individual_component_degrees": [
+        -1,
+        0,
+        0
+      ],
+      "determinant_degree": -1,
+      "degree_per_colour_dimension": "-1/3",
+      "level202_component_records_in_winding_order": [
+        {
+          "occupied_labels": [
+            0,
+            1,
+            4
+          ],
+          "charge_reading": -0.330257161,
+          "charge_simultaneous_99_radius": 0.03111754,
+          "centre_XY_reading": [
+            -0.501319885,
+            -0.86605835
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009090202
+        },
+        {
+          "occupied_labels": [
+            0,
+            2,
+            4
+          ],
+          "charge_reading": -0.337298553,
+          "charge_simultaneous_99_radius": 0.03111754,
+          "centre_XY_reading": [
+            -0.500694275,
+            -0.866653442
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009090202
+        },
+        {
+          "occupied_labels": [
+            1,
+            2,
+            4
+          ],
+          "charge_reading": -0.334636768,
+          "charge_simultaneous_99_radius": 0.03111754,
+          "centre_XY_reading": [
+            -0.499526978,
+            -0.866668701
+          ],
+          "centre_simultaneous_99_radius_including_compilation": 0.009090202
+        }
+      ]
+    }
+  ]
+}

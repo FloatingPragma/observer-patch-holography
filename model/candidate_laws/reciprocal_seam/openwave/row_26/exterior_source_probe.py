@@ -1,4 +1,8 @@
-"""Source-switched material transfer, probe routing and clocks on the complete v3 sphere."""
+"""Source-switched material transfer, probe routing and clocks on the complete v3 sphere.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import Counter
 from hashlib import sha256
@@ -232,10 +236,10 @@ def acquire(work, table):
     from ...spacetime.radial_acquisition import selected_route
 
     runs = CANDIDATE / "runs"
-    archive = runs / "level1-seed2026120113.npz"
+    archive = archived_run_path("level1-seed2026120113.npz")
     table = table or build_table(work)
     with np.load(archive, allow_pickle=False) as saved:
-        native = NativePreparation(work, table, level=int(saved["level"]), seed=int(saved["seed"]))
+        native = NativePreparation(work, table, level=int(saved["level"]), seed=int(saved["seed"]), release="20261201-coupled-v2")
         reference = saved["first_receipts"]
         for actual, expected in ((native.untreated, saved["primary_rows"]), (native.graph, saved["neighbors"]),
                                  (native.reverse, saved["reverse"])):
@@ -252,7 +256,7 @@ def acquire(work, table):
     # Different native ballots/enrollments, but the same topology and home material.
     control_work = work / "alternate"
     control_work.mkdir()
-    alternate = NativePreparation(control_work, table, level=1, seed=native.seed + 1)
+    alternate = NativePreparation(control_work, table, level=1, seed=native.seed + 1, release="20261201-coupled-v2")
     alternate_rows = alternate.run({r:(int(v),-1,-1,-1) for r,v in enumerate(native.untreated[:,0])})
     alternate_history, _ = journals(alternate, alternate_rows, exe, work)
     n = len(baseline)

@@ -1,5 +1,7 @@
 # Reversible work on an individually heralded compact mode
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../coupled/ELECTRIC_READERS.md)
+
 Observers can detect where the exchange energy of one compact excitation responds to a controlled change. On each of two indexed Level 13 formations, lowering the strengths of the **30 internal seams of its occupied cell** from 1 to 3/4 lowered its exchange energy from 3 to 2¼. Reversing the operation restored ¾ unit. Lowering the strengths of its **three external gateway seams** gave zero work. Independently prepared ordinary stocks at the gateways did respond to that control. [Calibrations, full cycles and shot counts](compact-coupling-work.json)
 
 ## Which excitation was measured

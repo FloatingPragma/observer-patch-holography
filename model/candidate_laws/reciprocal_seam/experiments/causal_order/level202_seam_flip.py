@@ -4,11 +4,15 @@ Pass the buffered replay directory, --tables tables.bin, and --output FILE.
 The component census tests each eligible pair. The maximum-distance example
 also gets two complete native runs, with all end-of-batch and terminal rows.
 Temporary compiled files and raw rows are discarded after verification.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 import argparse
 from hashlib import file_digest
 import json
 from pathlib import Path
+import sys
 import subprocess
 from tempfile import TemporaryDirectory
 
@@ -21,7 +25,9 @@ else:
 
 
 HERE = Path(__file__).resolve().parent
-KERNEL = HERE.parents[1] / "coupled"
+if not __package__:
+    sys.path.insert(0, str(HERE.parents[4]))
+from model.candidate_laws.reciprocal_seam_history.source import stage_sources
 KERNEL_DIGEST = "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1"
 BOUNDARY_DIGEST = "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711"
 TABLE_DIGEST = "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a"
@@ -33,8 +39,8 @@ def digest(path):
         return file_digest(stream, "sha256").hexdigest()
 
 
-def compile_program(source, target):
-    subprocess.run(["c++", "-std=c++17", "-O2", "-I", KERNEL, source, "-o", target], check=True)
+def compile_program(source, target, include):
+    subprocess.run(["c++", "-std=c++17", "-O2", "-I", include, source, "-o", target], check=True)
 
 
 def verify_rows(baseline_file, reversed_file, folder, n, example):
@@ -93,19 +99,19 @@ def verify_rows(baseline_file, reversed_file, folder, n, example):
 
 
 def run(folder, table):
-    source = KERNEL/"coupled_run.cpp"
     files = {folder/k: v for k, v in HASHES.items()}
-    files.update({folder/"ports.u8": PORT_DIGEST, source: KERNEL_DIGEST,
-                  KERNEL/"boundary_closure.hpp": BOUNDARY_DIGEST, table: TABLE_DIGEST})
+    files.update({folder/"ports.u8": PORT_DIGEST, table: TABLE_DIGEST})
     for path, expected in files.items():
         require(digest(path) == expected, f"Wrong input: {path.name}")
     summary = json.loads((folder/"summary.json").read_text())
     n, seed = summary["owners_including_halo"], summary["seed"]
     with TemporaryDirectory(prefix="rs-seam-flip-") as temporary:
         scratch = Path(temporary)
+        original_dir = stage_sources(scratch)
+        source = original_dir / "coupled_run.cpp"
         census_source = HERE/"level202_seam_flip.cpp"
         census = scratch/"census"
-        compile_program(census_source, census)
+        compile_program(census_source, census, original_dir)
         report = json.loads(subprocess.check_output([census, folder, str(n)]))
         require(sum(report["maximum_distance_to_changed_home_histogram"].values()) == report["tested_seams"]
                 and sum(report["maximum_distance_to_changed_shared_decision_histogram"].values()) == report["tested_seams"],
@@ -130,7 +136,7 @@ def run(folder, table):
         digests = {}
         for label, cpp in (("baseline", source), ("reversed", reversed_source)):
             program = scratch/label
-            compile_program(cpp, program)
+            compile_program(cpp, program, original_dir)
             raw[label] = scratch/f"{label}.rows"
             subprocess.run([program, "--owners", str(n), "--seed", str(seed),
                             "--geometry", folder, "--core", folder/"core-mask.u8",

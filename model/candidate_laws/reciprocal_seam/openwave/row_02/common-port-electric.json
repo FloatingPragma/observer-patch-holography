@@ -1,0 +1,77 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "orientations_compared": 2,
+  "instrument": "Extra coherent idle/driven pointer at the forming seam, driving matter alone and leaving the electric link untouched. The drive is an externally supplied instrument.",
+  "common_symbolic_overlap_before": "det(U)",
+  "common_symbolic_overlap_after": "U_00 U_11",
+  "selective_symbolic_overlap_before": "det(U)",
+  "selective_symbolic_overlap_after": "Tr(U)/2",
+  "positive_common_pointer_before": {
+    "X_plus": "sqrt(3)/4 + 1/2",
+    "Y_plus": "1/4"
+  },
+  "positive_double_only_pointer_after": {
+    "X_plus": "sqrt(3)/8 + 3/4",
+    "Y_plus": "3/8"
+  },
+  "idle_common_pointer_before_and_after": {
+    "X_plus": "1",
+    "Y_plus": "1/2"
+  },
+  "native_weak_port_turns": [
+    {
+      "ports": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "charge_basis_projector_cross_weight": "1/8 - sqrt(5)/40",
+      "positive_common_pointer_after": {
+        "X_plus": "-3*sqrt(5)/160 + sqrt(15)/80 + 3*sqrt(3)/16 + 19/32",
+        "Y_plus": "-sqrt(3)/32 - sqrt(5)/80 + sqrt(15)/160 + 5/16"
+      },
+      "positive_common_Y_plus": 0.2546287084585216,
+      "negative_common_pointer_after": {
+        "X_plus": "-3*sqrt(5)/160 + sqrt(15)/80 + 3*sqrt(3)/16 + 19/32",
+        "Y_plus": "-sqrt(15)/160 + sqrt(5)/80 + sqrt(3)/32 + 11/16"
+      }
+    },
+    {
+      "ports": [
+        0,
+        3,
+        8,
+        11
+      ],
+      "charge_basis_projector_cross_weight": "sqrt(5)/40 + 1/8",
+      "positive_common_pointer_after": {
+        "X_plus": "-sqrt(15)/80 + 3*sqrt(5)/160 + 3*sqrt(3)/16 + 19/32",
+        "Y_plus": "-sqrt(3)/32 - sqrt(15)/160 + sqrt(5)/80 + 5/16"
+      },
+      "positive_common_Y_plus": 0.2621181160684236,
+      "negative_common_pointer_after": {
+        "X_plus": "-sqrt(15)/80 + 3*sqrt(5)/160 + 3*sqrt(3)/16 + 19/32",
+        "Y_plus": "-sqrt(5)/80 + sqrt(15)/160 + sqrt(3)/32 + 11/16"
+      }
+    },
+    {
+      "ports": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "charge_basis_projector_cross_weight": "1/4",
+      "positive_common_pointer_after": {
+        "X_plus": "sqrt(3)/8 + 11/16",
+        "Y_plus": "3/8 - sqrt(3)/16"
+      },
+      "positive_common_Y_plus": 0.26674682452694515,
+      "negative_common_pointer_after": {
+        "X_plus": "sqrt(3)/8 + 11/16",
+        "Y_plus": "sqrt(3)/16 + 5/8"
+      }
+    }
+  ]
+}

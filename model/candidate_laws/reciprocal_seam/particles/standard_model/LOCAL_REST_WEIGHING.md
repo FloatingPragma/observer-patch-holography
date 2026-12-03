@@ -1,5 +1,7 @@
 # Weigh a stationary excitation with the observer's own phase hand
 
+The collider figures on this page use the commissioned source at the archived revision. The original compact-cell wiring is deposited in RER. This study supplies its own clock, Ramsey switch and bond meters, so its dated readings can be replayed from that wiring alone. [Authenticated geometry](../../../../../openwave/12/source/compact-cells.json.gz) The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../coupled/ELECTRIC_READERS.md)
+
 A named observer can directly weigh the stationary compact weak excitation in its own cell. On the tested Level 13 and Level 202 fixtures the excess above the declared vacant-cell comparison is **43 exchange-energy units**. The local clock and independent bond meter agree. The stationarity test leaves the exits open. This protocol does not require measuring an outgoing particle's momentum or fitting a dispersion curve. [Raw observer records](local-rest-weighing.json) · [Replay](local_rest_weighing.py)
 
 ## The three observer comparisons
@@ -15,7 +17,7 @@ A named observer can directly weigh the stationary compact weak excitation in it
 | Level 13, station 573049 | 43.0011 [42.9631, 43.0392] | 43.0001 [42.9667, 43.0334] |
 | Level 202, station 1431127786 | 43.0042 [42.9662, 43.0423] | 43.0001 [42.9668, 43.0335] |
 
-Each bank uses 536,870,912 simulated detector draws. Bounds enclose the separately sampled quadratures or bond counts under the declared detector model. The inferred phase rate predicts both held later readouts on both fixtures without refitting. Opening or parking the surrounding gateways gives the same energy. The local native compact mode itself is known from the finite exchange theorem. The new comparison is its direct weighing with separate hand readings and an independently subtracted empty-cell control. [Native compact-mode evidence](../../../../../../large-defect-collider/science/COMPACT_EXCHANGE_AUDIT.md)
+Each bank uses 536,870,912 simulated detector draws. Bounds enclose the separately sampled quadratures or bond counts under the declared detector model. The inferred phase rate predicts both held later readouts on both fixtures without refitting. Opening or parking the surrounding gateways gives the same energy. The local native compact mode itself is known from the finite exchange theorem. The new comparison is its direct weighing with separate hand readings and an independently subtracted empty-cell control. [Native compact-mode evidence](https://github.com/muellerberndt/large-defect-collider/blob/65227738cf94125d9d795f996941efe260d80925/science/COMPACT_EXCHANGE_AUDIT.md)
 
 ## What this establishes
 

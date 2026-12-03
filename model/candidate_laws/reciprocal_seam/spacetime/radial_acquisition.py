@@ -1,5 +1,9 @@
-"""Acquire a native signed booking and test a coherent path instrument on its recorded route."""
+"""Acquire a native signed booking and test a coherent path instrument on its recorded route.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from hashlib import sha256
 from itertools import product
@@ -18,7 +22,6 @@ from ..runs.replay import verify_archive
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parent / "runs"
 SHOTS = 524_288
 TAPS = 384
 STEP = pi / 6
@@ -50,7 +53,7 @@ def selected_route(graph, rows, journal):
 
 def native_arms(work, tables, chain, archive, identity, rng):
     seed = int(archive["seed"])
-    native = NativePreparation(work, tables, level=1, seed=seed)
+    native = NativePreparation(work, tables, level=1, seed=seed, release="20261201-coupled-v2")
     if not np.array_equal(native.untreated, archive["primary_rows"]):
         raise ValueError("Untreated sphere is different from the registered complete run")
     table = np.frombuffer(tables.read_bytes(), dtype="<f8", offset=NUMERIC_OFFSET,
@@ -250,7 +253,7 @@ def path_instrument(chain, ports, rng):
 
 
 def measure(tables):
-    registered = RUNS / "level1-seed2026120113.npz"
+    registered = archived_run_path("level1-seed2026120113.npz")
     identity = verify_archive(registered)
     if not identity["adjacent_manifest_matched"]:
         raise ValueError("Complete sphere failed its release check")

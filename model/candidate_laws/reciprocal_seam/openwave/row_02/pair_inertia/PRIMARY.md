@@ -1,5 +1,7 @@
 # Does an ordinary primary appointment carry the pair packet?
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../../coupled/ELECTRIC_READERS.md)
+
 At the six catalogue formation seams, a quarter exchange raises the probability of finding the negative weak tag at the receiving mouth by 0.0286959741 on the supplied two-mode packet. The ordinary primary appointment gives exactly zero change on the same local quantum preparation. On the collider's alternating bound mode alone, even a full exchange leaves both mouths' marginal readings unchanged. A retained reference identifies a tag arriving at the opposite mouth with probability $1/9$ under the exchange and zero under ordinary service. These are calculated Born probabilities of a specified local instrument. [Addressed records and probabilities](primary.json) · [Local comparison](primary.py)
 
 ## What is prepared at the gateway

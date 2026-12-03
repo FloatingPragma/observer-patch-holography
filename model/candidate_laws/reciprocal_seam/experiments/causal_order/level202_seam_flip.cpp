@@ -1,7 +1,7 @@
 // Exhaustive load-conserving interventions in fully interior components of
 // mutually enrolled extreme homes on the buffered Level 202 preparation.
 #define main registered_kernel_main
-#include "../../coupled/coupled_run.cpp"
+#include "coupled_run.cpp"
 #undef main
 
 struct Offer {

@@ -1,5 +1,9 @@
-"""Compare native receipts for two sharp material launches arriving at one station."""
+"""Compare native receipts for two sharp material launches arriving at one station.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import defaultdict
 from hashlib import sha256
@@ -17,7 +21,6 @@ from model.experiments.joined_seam.replay import LOADS, VACANT, WEAK_DOWN, charg
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "runs"
 
 
 def phase_control():
@@ -68,7 +71,7 @@ def local_histories(rows):
 
 
 def measure(native, spec):
-    path = RUNS / spec["archive"]
+    path = archived_run_path(spec["archive"])
     digest = sha256(path.read_bytes()).hexdigest()
     if digest != spec["archive_sha256"] or native.kernel_hash != spec["native_provenance"]["kernel_sha256"]:
         raise ValueError("Release input or native material kernel changed")
@@ -154,7 +157,7 @@ def measure(native, spec):
 
 
 def run(table):
-    manifest = json.loads((RUNS / "manifest.json").read_text())
+    manifest = json.loads(archived_run_path("manifest.json").read_text())
     surveys = []
     with TemporaryDirectory() as temp:
         work = Path(temp)
@@ -163,7 +166,7 @@ def run(table):
             spec = next(entry for entry in manifest["runs"] if entry["level"] == level)
             directory = work / f"level{level}"
             directory.mkdir()
-            native = NativePreparation(directory, table, level=level, seed=spec["seed"])
+            native = NativePreparation(directory, table, level=level, seed=spec["seed"], release="20261201-coupled-v2")
             surveys.append(measure(native, spec))
     return {"release": manifest["release"], "two_site_control_left_load_for_phases_plus_i_minus_i":
             phase_control(), "surveys": surveys}

@@ -4,6 +4,9 @@ Run with the local buffered replay directory containing rows.u8 and its geometry
 arrays, and --output FILE. Records are read in chunks. Only a strict write can
 replace the initial sharp home load, and a home can undergo at most one such
 write. The two recorded endpoint values therefore identify their suppliers.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 import argparse
 from collections import Counter

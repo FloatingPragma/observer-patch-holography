@@ -10,18 +10,10 @@ twelve ports; a seam joins two ports, and the seams through three of the
 ports, the gateways, join the observer to its three neighbours. Each
 observer starts with a sharp load of \(0\), \(1\) or \(2\) units (a vacancy,
 a single or a double). Two neighbours that both enrol a gateway compare
-their loads there. Every seam also carries an oriented electric flux, which
-its two endpoints read with opposite signs. When a double meets a vacancy,
-the strict write repairs them into two singles, a weak pair, and shifts the
-flux on their seam by the charge that crossed it; the pair's weak and
-electric readings are correlated, and a comparison of the pair together
-with its seam reads the two weak signs opposite on every common axis. Every
-other contact takes the quiet branch and leaves the loads and the flux
-unchanged. Because every repair moves the flux with the charge, on a
-preparation whose fluxes start matched to its charges the observers who
-enclose a region read its charge by summing the outward fluxes of their
-seams.
-A booking is a scheduled detector comparison in which a
+their loads there. When a double meets a vacancy, the strict write repairs
+them into two singles with opposite weak $Z$ labels. A joint reading of
+the pair and its compensating electric seam gives the relative phase; every other contact takes the quiet branch and leaves the
+loads unchanged. A booking is a scheduled detector comparison in which a
 third observer reads one half of such a pair. Each observer also keeps a
 journal. At version \(r\) it holds exactly the initial readings that
 originate within \(r\) enrolled gateways, each with the neighbour that
@@ -40,8 +32,8 @@ whose size belongs to the architecture premise; a simulation of a region of
 that sphere containing 13.5 million observers repeats the measurements
 around one central observer whose journal is complete to version
 \(3{,}000\).\footnote{Run records and replay code:
-\url{https://floatingpragma.ai/experiments/lss202-data.html}; the public
-simulator of the level-202 region: \url{https://ldc.floatingpragma.ai/}.}
+\url{https://floatingpragma.ai/experiments/lss202-data.html}; the electric seam
+simulator and settled-record reader: \url{https://ldc.floatingpragma.ai/}.}
 The cells are hardware of the computation, and a test of the model compares
 what its observers record with what observers in our world record. With a supplied radial interval, hyperbolic evolution and
 preparation, a free scalar field on a smooth static \((1+3)\)-dimensional

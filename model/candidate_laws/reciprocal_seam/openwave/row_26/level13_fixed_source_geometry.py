@@ -13,7 +13,10 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from ...coupled.native import BOUNDARY_HASH, KERNEL_HASH, TABLE_HASH, build_table
+from model.candidate_laws.reciprocal_seam_history.source import stage_sources
+
+from ...coupled.native import BOUNDARY_HASH, TABLE_HASH, build_table
+from ...experiments.neutral_current.native_preparation import LEGACY_KERNEL_HASH as KERNEL_HASH
 from ...coupled.spin_test.archive import shard_frames
 from ...observer_tests.geometry.matched_material_disk import verify_file
 from ...thermal_probes.material.level13_source import replay
@@ -111,7 +114,7 @@ def source_information(candidates, ranges, partitions):
 
 
 def clock_panel(work, table, deposits, names, ix, graph, source, candidates):
-    native = ROOT / "coupled"
+    native = stage_sources(work)
     verify_file(native / "coupled_run.cpp", KERNEL_HASH)
     verify_file(native / "boundary_closure.hpp", BOUNDARY_HASH)
     verify_file(table, TABLE_HASH)
@@ -262,7 +265,7 @@ def conformal_witness(stations):
 
 def run(directory, table):
     source = json.loads(MATERIAL.read_text())
-    identity = json.loads((RUNS / "level13-material-identity.json").read_text())
+    identity = json.loads((RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json").read_text())
     manifest = directory / "manifest.json"
     verify_file(manifest, identity["archived_manifest_sha256"])
     if not identity["passed"] or identity["owners_compared_exhaustively"] != 20 * 4**13:

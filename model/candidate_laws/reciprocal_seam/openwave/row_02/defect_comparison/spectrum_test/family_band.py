@@ -118,8 +118,7 @@ def build(table):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    default = Path(carrier.__file__).resolve().parents[3] / 'large-defect-collider/docs/LSS/data/material-ports.json'
-    parser.add_argument("--mouth-table", type=Path, default=default)
+    parser.add_argument("--mouth-table", type=Path, required=True, help="Original archived material-ports.json for this finite comparison")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     raw = args.mouth_table.read_bytes()

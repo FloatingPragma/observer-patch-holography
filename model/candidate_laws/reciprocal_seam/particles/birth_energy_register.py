@@ -1,5 +1,6 @@
 """Acquire compact stock energy meters at every strict source in the signed LDC birth index."""
 
+
 import argparse
 import csv
 import gzip
@@ -8,12 +9,16 @@ from io import TextIOWrapper
 import json
 from math import log, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data
 import tempfile
 
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-DATA = HERE.parents[3].parent / "large-defect-collider/docs/LSS/data"
 OUT = HERE / "birth-energy-register.csv.gz"
 RESULT = HERE / "birth-energy-register.json"
 ATTEMPTS = 1 << 18
@@ -45,8 +50,8 @@ def matrices(audit):
 
 
 def acquire(path):
-    meta = json.loads((DATA / "catalogue-birth-coverage.json").read_bytes())
-    af = DATA / "compact-exchange-audit.json"
+    meta = json.loads((archive_data() / "catalogue-birth-coverage.json").read_bytes())
+    af = archive_data() / "compact-exchange-audit.json"
     assert sha256(af.read_bytes()).hexdigest() == meta["projectorSHA256"]
     atlas = matrices(json.loads(af.read_bytes()))
     dtype = [tuple(x) for x in meta["descriptorFields"]]
@@ -57,7 +62,7 @@ def acquire(path):
         "seed": 202612036,
         "scope": "Fresh matched stock preparations on each archived strict birth. Remote upper herald, inward swap and receiving compact projection over a vacant collar. Output is the energy of this tagged stock. The measured stock is one constituent prepared from one indexed birth.",
         "coverage_sha256": sha256(
-            (DATA / "catalogue-birth-coverage.json").read_bytes()
+            (archive_data() / "catalogue-birth-coverage.json").read_bytes()
         ).hexdigest(),
         "boards": {},
     }
@@ -95,7 +100,7 @@ def acquire(path):
         )
         for board, spec in meta["boards"].items():
             link = spec["descriptorDownload"]
-            buf = (DATA / link["file"]).read_bytes()
+            buf = (archive_data() / link["file"]).read_bytes()
             assert sha256(buf).hexdigest() == link["sha256"]
             block = gzip.decompress(buf)
             assert sha256(block).hexdigest() == spec["descriptorsSHA256"]

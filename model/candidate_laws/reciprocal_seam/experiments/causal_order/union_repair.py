@@ -2,6 +2,9 @@
 
 Pass --rows PILOT_ROWS for the hash-checked 320-observer v2 pilot. When
 omitted, the untouched pilot records are regenerated through NativePreparation.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 import argparse
 from collections import Counter
@@ -184,7 +187,7 @@ def main():
             rows = np.fromfile(args.rows, dtype="u1").reshape(320,48)
         else:
             work = Path(tmp)
-            rows = NativePreparation(work, build_table(work)).untreated
+            rows = NativePreparation(work, build_table(work), release="20261201-coupled-v2").untreated
     seams, payloads, source_hash = source(rows)
     orders = {"forward":list(range(len(seams))), "reverse":list(reversed(range(len(seams))))}
     for seed in range(3):

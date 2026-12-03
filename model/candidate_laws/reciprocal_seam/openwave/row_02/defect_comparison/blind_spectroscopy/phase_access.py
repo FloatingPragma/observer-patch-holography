@@ -14,7 +14,7 @@ from .....experiments.neutral_current.native_preparation import TABLE_HASH, buil
 from ...common_port import strict_components
 from model.experiments.joined_seam.replay import DOUBLE, VACANT
 from ..catalogue import sha256, fetch_checked
-from ..level202 import CERTIFICATE, MATERIAL
+from ..level202 import CERTIFICATE_SHA, original_certificate, MATERIAL
 
 HERE = Path(__file__).resolve().parent
 RESULT = HERE / "phase-access.json"
@@ -107,8 +107,8 @@ def selection(cache, cert):
 
 
 def run(cache, table):
-    cert = json.loads(CERTIFICATE.read_text())
-    if sha256(CERTIFICATE) != "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac" or sha256(table) != TABLE_HASH:
+    cert = original_certificate()
+    if CERTIFICATE_SHA != "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac" or sha256(table) != TABLE_HASH:
         raise ValueError("Unexpected material or detector release")
     charts_path = HERE.parents[3]/"coupled/gauge/atomic-rechart.json"
     blade, _ = list(probe_blades())[BLADE]

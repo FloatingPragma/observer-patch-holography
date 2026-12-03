@@ -31,6 +31,10 @@ def check_digest(path, digest):
 
 
 def level13_rows(shard_dir, manifest_path, identity_path):
+    # This packed-shard reader consumes the published v2-to-v3 identity.
+    # A caller may supply its own independently pinned historical runs directory.
+    if identity_path.resolve() == (RUNS / "level13-material-identity.json").resolve():
+        identity_path = RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json"
     identity = json.loads(identity_path.read_text())
     require(identity["passed"] and identity["owners_compared_exhaustively"] == 20 * 4**13,
             "Level 13 material is not certified for v3")

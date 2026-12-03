@@ -1,4 +1,7 @@
-"""Survey independent records on the four registered observer-13 entropy preparations."""
+"""Survey independent records on the four registered observer-13 entropy preparations.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 from argparse import ArgumentParser
 from collections import Counter
 from hashlib import sha256
@@ -26,7 +29,7 @@ def new_records(work, tables):
 
     cards = tables or build_table(work)
     with np.load(ARCHIVE, allow_pickle=False) as saved:
-        native = NativePreparation(work, cards, level=int(saved["level"]), seed=int(saved["seed"]))
+        native = NativePreparation(work, cards, level=int(saved["level"]), seed=int(saved["seed"]), release="20261201-coupled-v2")
         if sha256(ARCHIVE.read_bytes()).hexdigest() != EXPECTED_HASH:
             raise ValueError("Registered release changed")
         if not np.array_equal(saved["primary_rows"], native.untreated):

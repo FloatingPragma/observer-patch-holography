@@ -104,12 +104,11 @@ aboutit au même journal. [Spécification de la loi](model/candidate_laws/recipr
   lecture. Les journaux natifs seuls ne fixent pas une géométrie physique
   unique.
   [Tests d’espace-temps et de champs](model/candidate_laws/reciprocal_seam/spacetime/README.md)
-- **Des particules qui tiennent.** Une réparation laisse deux unités simples
-  avec une corrélation faible et électrique conjointe, et une preuve montre que
-  chaque contact ordinaire ultérieur la préserve. Dans les exécutions archivées,
-  des détecteurs aux deux extrémités trouvent des signes opposés dans 45 696
-  comparaisons sur 45 696 sur des sphères complètes et 42 240 sur 42 240 dans la
-  région de niveau 202 ; sans le registre commun,
+- **Des particules qui tiennent.** Une réparation laisse deux unités simples qui
+  partagent une paire faible, et une preuve montre que chaque contact ultérieur
+  rend la paire intacte. Des détecteurs aux deux extrémités trouvent des signes
+  opposés dans 45 696 comparaisons sur 45 696 sur des sphères complètes et
+  42 240 sur 42 240 dans la région de niveau 202 ; sans le registre commun,
   l’accord tombe à la moitié. Un observateur qui ignore où les paires se sont
   formées retrouve les 20 paires d’une petite sphère aux coutures où elles sont
   nées, et deux unités voisines se lient par une unité d’échange d’énergie.

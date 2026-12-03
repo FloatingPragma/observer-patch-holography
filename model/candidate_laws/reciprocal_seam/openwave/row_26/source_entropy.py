@@ -1,4 +1,7 @@
-"""Match regional load entropy, reciprocal echoes and repair work on the 1→3 insertion."""
+"""Match regional load entropy, reciprocal echoes and repair work on the 1→3 insertion.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from collections import Counter
 import json
@@ -59,7 +62,7 @@ def apertures(rows, sites, balls):
 
 
 def read(work, table, paired_readout=None):
-    native = NativePreparation(work, table or build_table(work), seed=REFERENCE_START, level=1)
+    native = NativePreparation(work, table or build_table(work), seed=REFERENCE_START, level=1, release="20261201-coupled-v2")
     exe = work / "scheduled"
     subprocess.run(["c++", "-std=c++17", "-O3",
                     HERE.parents[1]/"runs/scheduled.cpp", "-o", exe], check=True)

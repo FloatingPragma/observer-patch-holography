@@ -1,0 +1,129 @@
+{
+  "schema": "oph.reciprocal-seam.level202.calibrated-cut.v1",
+  "release": "20261203-electric-seams-v1",
+  "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "seed": 2026120202,
+  "core_radius": 7904,
+  "halo_rings": 96,
+  "registered_before_execution": true,
+  "target_scientific_seconds": 3600,
+  "calibration": {
+    "radius": 1152,
+    "owners": 2338129,
+    "reporting_owners": 1992385,
+    "stages": {
+      "geometry_certification": {
+        "wall_seconds": 59.873,
+        "cpu_seconds": 1275.133,
+        "elapsed_core_equivalents": 21.297,
+        "fraction_of_available_cpu": 0.665538788565832,
+        "kernel_max_individual_rss_bytes": 1113317376,
+        "peak_process_tree_pss_bytes_sampled": 4823191552,
+        "pss_sample_seconds": 2
+      },
+      "geometry_materialization": {
+        "wall_seconds": 0.72,
+        "cpu_seconds": 0.72,
+        "elapsed_core_equivalents": 1.0,
+        "fraction_of_available_cpu": 0.031242750617176556,
+        "kernel_max_individual_rss_bytes": 215482368,
+        "peak_process_tree_pss_bytes_sampled": 139264,
+        "pss_sample_seconds": 2
+      },
+      "boundary_closure": {
+        "wall_seconds": 0.475,
+        "cpu_seconds": 0.474,
+        "elapsed_core_equivalents": 1.0,
+        "fraction_of_available_cpu": 0.031236349312847876,
+        "kernel_max_individual_rss_bytes": 143138816,
+        "peak_process_tree_pss_bytes_sampled": 157696,
+        "pss_sample_seconds": 2
+      },
+      "material": {
+        "wall_seconds": 0.957,
+        "cpu_seconds": 0.923,
+        "elapsed_core_equivalents": 0.965,
+        "fraction_of_available_cpu": 0.030146715733690942,
+        "kernel_max_individual_rss_bytes": 230739968,
+        "peak_process_tree_pss_bytes_sampled": 71680,
+        "pss_sample_seconds": 2
+      },
+      "electric": {
+        "wall_seconds": 1.491,
+        "cpu_seconds": 1.486,
+        "elapsed_core_equivalents": 0.996,
+        "fraction_of_available_cpu": 0.031137581303648288,
+        "kernel_max_individual_rss_bytes": 191700992,
+        "peak_process_tree_pss_bytes_sampled": 176128,
+        "pss_sample_seconds": 2
+      },
+      "journal": {
+        "wall_seconds": 2.996,
+        "cpu_seconds": 2.996,
+        "elapsed_core_equivalents": 1.0,
+        "fraction_of_available_cpu": 0.03124954247350684,
+        "kernel_max_individual_rss_bytes": 234446848,
+        "peak_process_tree_pss_bytes_sampled": 206543872,
+        "pss_sample_seconds": 2
+      }
+    },
+    "geometry_certificate": {
+      "owners": 2338129,
+      "edges": 3504384,
+      "workers": 32,
+      "new_certificates": 2338129,
+      "reused_certificates": 0,
+      "graph_seconds": 13.47868501299999,
+      "certification_seconds": 40.841171884000005,
+      "total_seconds": 55.485082401,
+      "uncompressed_array_bytes": {
+        "address_suffixes": 9352516,
+        "distance": 9352516,
+        "neighbors": 28057548,
+        "reverse_slots": 7014387,
+        "ports": 7014387
+      },
+      "minimum_score_gap_lower_binary_exponent": -204,
+      "peak_rss_bytes_self": 1113317376,
+      "peak_rss_bytes_children": 714530816,
+      "digest": "ddd369198db25b6bb54d2b287c5b8f07fd46f88a4c5f8511d0275fc2065e9726",
+      "archived_certificates_compared": 128,
+      "reference_comparison_seconds": 1.1224642230000086,
+      "archive_bytes": 16168616
+    },
+    "geometry_receipt_sha256": "aebce04bb6e8390007217d3158f0406a3f21f5edf834fdc5b224d2adbab83c35",
+    "scientific_wall_seconds": 66.512
+  },
+  "estimated_buffered_owners": 96012001,
+  "estimated_scientific_seconds": 2731.2,
+  "model": "Measured total native geometry, extraction, material, boundary, electric and selected journal wall time per buffered pilot owner; area extrapolation about the same center, rounded down to 32 native hops.",
+  "measured_physical_memory_bytes": 265464352768,
+  "cpu_affinity_count": 32,
+  "reserved_memory_fraction": 0.25,
+  "system": "Linux-6.18.62-127.181.amzn2023.aarch64-aarch64-with-glibc2.34",
+  "instance_type": "r8gd.8xlarge",
+  "source_bundle_sha256": "70a275d858226675a728ec84db94e70840caa9c5f08b3af8bff6e077459c19a2",
+  "base_bundle_sha256": "0bf835b4da614d18fee0afa4b4d38f1b255b45d5b815c90350a168feada4bf62",
+  "geometry_sources_sha256": {
+    "geometry_checker": "8d707e69fc65e56919453f54c47afc853f1d968657efeaff99118e5069dbc245",
+    "geometry_inputs": "8dfb7c380f5dbb6809ea80bba1da13de719d22f578297a3c9183b191eaa5b479",
+    "geometry_source_rules": "4fd97560d9121fa822e4287ac91fd0fe7e68a4125ddb2b02513ac663b1d4eff7",
+    "neighbor_rule": "f0deb49f4054cce7e52bf80423b88c13c730f3685da5f6c2b3933274c4efc94f",
+    "neighborhood_rule": "7dfa6fff317e163603d01101b2d9d42fe1dbed70a2b779a2eb818a1339fb71c4",
+    "topology_builder": "fc819d9e7a45fed8c9cbe8879742c4e278c47315a885b23d8a4cec80dd7e0a56"
+  },
+  "geometry_extractor_sha256": "474e176d3c2b834d322511354f0b405caa6935f29b53d2d0258802fb6e42cb08",
+  "detector_calibration_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "sources_sha256": {
+    "coupled/coupled_run.cpp": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+    "coupled/electric_run.cpp": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+    "level202_observer.cpp": "f77d559cf8b2faf9e8522edb6a91951ef2189eb5dadfa60e3e1dc19177a343e4"
+  },
+  "compiled_binaries_sha256": {
+    "coupled-material": "642e3606a478596a5844fa4c6bae1f1d9472866eb35a703c2959808e08d8f098",
+    "boundary-closure": "b65fdcbd5dd3aec456c6f22b10f28fa8211b39d2bb405e5213e3f9f68b402ea7",
+    "pointed-journal": "10ab0b0ab473530e6803c7945fd299c88a312b56deb526f5795f55ad4e76e48b",
+    "sharp-electric": "56a4b49c979d0e2331fc5048bdb08d83a15cccb3c01ba79923b92b1b8d232d78"
+  },
+  "compiler_version": "c++ (GCC) 11.5.0 20240719 (Red Hat 11.5.0-5)"
+}

@@ -1,4 +1,7 @@
-"""Two vacant neighbours tap opposite ends of the same v3 pair during ordinary service."""
+"""Two vacant neighbours tap opposite ends of the same v3 pair during ordinary service.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 
 import argparse
 from itertools import product

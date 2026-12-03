@@ -1,5 +1,7 @@
 # Does the bound pair's binding energy set its recoil?
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../../coupled/ELECTRIC_READERS.md)
+
 Bernhard's closed exchange circuit forms an adjacent two-charge mode at translation phase π. Its energy lies one exchange unit below the two independent single-charge references at the same total phase. Apply a phase gradient to the two tags and read the complete exchange energy. **The pair gains zero mean exchange energy at every tested impulse, although a localized preparation shows resolved directed motion.** The higher-energy outcomes balance the combined losses of all lower-energy outcomes. On the 18-port ring at the larger impulse, two distinct final energies contribute to that loss. [Collider binding experiment](https://github.com/muellerberndt/large-defect-collider/blob/a08d3f44a9f9a5b7c048dfb73780d8423566e2f6/science/MATERIAL_EXCHANGE.md) · [Work and position readings](release.json)
 
 ## The impulse and its work

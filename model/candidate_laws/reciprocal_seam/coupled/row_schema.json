@@ -1,5 +1,5 @@
 {
-  "schema": "oph.reciprocal-seam.coupled.row.v2",
+  "schema": "oph.reciprocal-seam.coupled.row.electric.v1",
   "row_bytes": 48,
   "endian": "little",
   "maximum_cut": 2,
@@ -147,14 +147,14 @@
       "offset": 31,
       "type": "u8",
       "count": 1,
-      "description": "Terminal plus bit for the physically returned data with the reference held by its original owner and no compensating chart."
+      "description": "Plus on the returned data and actual held reference. Unread charge-transfer sectors are traced separately. Weak X/Y blades 22 and 23 read plus with probability one half."
     },
     {
       "name": "held_choi_corrected_plus",
       "offset": 32,
       "type": "u8",
       "count": 1,
-      "description": "Plus bit of a separately prepared matched cohort with inverse-chart compensation."
+      "description": "Plus on the separate held-code copy with receiver-side inverse-chart compensation before its return exchange. Unread electric transfers receive the same treatment."
     },
     {
       "name": "clock_quadratures",
@@ -175,14 +175,14 @@
       "offset": 35,
       "type": "u8",
       "count": 1,
-      "description": "Bit 0 active and bit 1 actual partner. Their joint law is the rotated weak singlet Born distribution."
+      "description": "Bit 0 records the active sign and bit 1 the original partner sign. Unread electric flux distinguishes terminal active charges. On a distinct formation link it also distinguishes the original charge."
     },
     {
       "name": "weak_joint_corrected",
       "offset": 36,
       "type": "u8",
       "count": 1,
-      "description": "Bit 0 active and bit 1 actual partner in the separately chart-corrected matched cohort."
+      "description": "Same two signs on the separate matched copy with receiver-side inverse-chart compensation before its return exchange."
     },
     {
       "name": "receiver_comparison_copies",
@@ -236,6 +236,11 @@
   ],
   "missing_u8": 255,
   "missing_u16": 65535,
-  "table_contract": "tables.json",
-  "detector_source": "tables.bin SHA-256 recorded with tables.json"
+  "table_contract": "coupled/make_tables.py",
+  "detector_source": "coupled/tables.bin.gz holds the calibrated chart and pulse amplitudes; coupled/coupled_run.cpp and coupled/electric_audit.py apply and verify the material-only effects",
+  "release": "20261203-electric-seams-v1",
+  "terminal_reader": "matter only, with all electric links unread; the receiver applies the raw turn or inverse-chart compensation before the return exchange",
+  "payload_interpretation": {
+    "formed_weak_singlet_half": "Half of the weak pair written with a common seam. The singlet phase is measurable jointly on both endpoints and the electric link. Tracing over that link gives an equal mixture of the two opposite-Z assignments at formation."
+  }
 }

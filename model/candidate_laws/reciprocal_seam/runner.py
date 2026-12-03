@@ -7,8 +7,7 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from .coupled.native import PILOT_SEED, prepared_sphere
-from .experiments.neutral_current.native_preparation import TABLE_HASH, build_table
+from .coupled.native import PILOT_SEED, calibrated_table, prepared_sphere
 from . import RELEASE
 from .electric import primary_comparisons, sharp_readings
 from .engine import native_inputs, observer_journal, simulate
@@ -26,21 +25,26 @@ def stored_run(level, seed):
 
 
 def compare_with_stored(run, rows, journal_sha256):
-    return {"archive": run["archive"],
-            "primary_rows_match": sha256(np.asarray(rows, dtype=np.uint8).tobytes()).hexdigest()
-            == run["primary_rows_sha256"],
-            "journal_match": journal_sha256 == run["journal_sha256"]}
+    full_match = sha256(np.ascontiguousarray(rows, dtype=np.uint8)).hexdigest() == run["primary_rows_sha256"]
+    result = {"archive": run["archive"], "primary_rows_match": full_match,
+              "journal_match": journal_sha256 == run["journal_sha256"]}
+    if not full_match and run.get("native_provenance", {}).get("release") != RELEASE:
+        with np.load(RUNS / run["archive"], allow_pickle=False) as stored:
+            old = stored["primary_rows"]
+        if sha256(old).hexdigest() != run["primary_rows_sha256"]:
+            raise ValueError("Stored source has a different material digest")
+        result["primary_rows_match"] = np.array_equal(rows[:, :22], old[:, :22])
+        result["comparison_scope"] = "preparation, primary receipts and journal; terminal detector now traces out electric flux"
+        result["complete_48_byte_rows_match"] = False
+    return result
 
 
 def release_table(directory, table=None):
-    """A supplied table, or one built here when its bytes equal the release table; None otherwise.
-
-    Building the table is floating-point work, and some platforms round differently from the release build.
+    """A supplied calibration or the hash-verified packaged release table.
     """
     if table is not None:
         return Path(table)
-    built = build_table(Path(directory))
-    return built if sha256(built.read_bytes()).hexdigest() == TABLE_HASH else None
+    return calibrated_table(directory)
 
 
 def archived_check(run):
@@ -74,6 +78,8 @@ def full_replay(table=None):
                 ports, loads = native_inputs(sphere.graph, sphere.reverse, sphere.rows)
                 journals = simulate(ports, loads)
                 comparison = compare_with_stored(run, sphere.rows, journals["journal_sha256"])
+                if "electric_summary" in run:
+                    comparison["electric_rows_match"] = sphere.electric_summary["electric_sha256"] == run["electric_summary"]["electric_sha256"]
                 method = "native preparation and journals recomputed"
             else:
                 journals, comparison = archived_check(run)
@@ -119,7 +125,7 @@ def main(argv=None):
                 2, PILOT_SEED, None, False, 3, "distance"):
             parser.error("--full takes no option other than --table")
         native, checks = full_replay(args.table)
-        failed = [c["level"] for c in checks if not (c["primary_rows_match"] and c["journal_match"])]
+        failed = [c["level"] for c in checks if not (c["primary_rows_match"] and c["journal_match"] and c.get("electric_rows_match", True))]
         report = {"release": RELEASE, "registered_complete_spheres": checks, "all_match": not failed}
         if not native:
             report["note"] = TABLE_NOTE
@@ -150,17 +156,21 @@ def main(argv=None):
                               "note": TABLE_NOTE, "journal_scope": "all observers on the complete enrolled sphere",
                               "electric_primary": electric, "journals": journals, "stored_run": comparison}, indent=2))
             return 0 if comparison["primary_rows_match"] and comparison["journal_match"] else 1
-        sphere = prepared_sphere(args.level, args.seed, table=table)
+        sphere = prepared_sphere(args.level, args.seed, table=table, electric_shot=args.electric_shot or 0)
     result = {"release": RELEASE, "level": args.level, "owners": owners, "seed": args.seed,
               "round": args.round, "coupled": {"provenance": sphere.provenance, "summary": sphere.summary}}
     if args.observer is not None:
         result["observer"] = sphere.observer(args.observer, min(args.round, 2))
     if args.round >= 1:
+        result["electric_archive"] = sphere.electric_summary
         electric, ports, loads = primary_comparisons(sphere.graph, sphere.reverse, sphere.rows,
                                                     observer=args.observer)
         result["electric_primary"] = electric
         if args.electric_shot is not None:
             result["electric_reading"] = sharp_readings(electric, args.seed, args.electric_shot)
+            for receipt in result["electric_reading"]["seams"]:
+                if receipt["outward_flux_change"] != sphere.electric[args.observer, receipt["slot"]]:
+                    raise ValueError("Independent sharp-flux reader differs from the native cohort")
     if args.round == 3:
         if args.observer_only:
             result["observer"]["versioned_journal"] = observer_journal(ports, loads, args.observer)
@@ -173,6 +183,8 @@ def main(argv=None):
             result["journals"] = journals
             if run is not None:
                 result["stored_run"] = compare_with_stored(run, sphere.rows, journals["journal_sha256"])
+                if "electric_summary" in run:
+                    result["stored_run"]["electric_rows_match"] = (sphere.electric_summary["electric_sha256"] == run["electric_summary"]["electric_sha256"])
     print(json.dumps(result, indent=2))
     stored = result.get("stored_run")
-    return 1 if stored and not (stored["primary_rows_match"] and stored["journal_match"]) else 0
+    return 1 if stored and not (stored["primary_rows_match"] and stored["journal_match"] and stored.get("electric_rows_match", True)) else 0

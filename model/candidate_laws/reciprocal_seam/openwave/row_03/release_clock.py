@@ -1,5 +1,9 @@
-"""Weak-phase comparison at birth, at a quiet write and after its inverse."""
+"""Weak-phase comparison at birth, at a quiet write and after its inverse.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import defaultdict
 from functools import cache
@@ -21,7 +25,6 @@ from ..row_30.cross_level import level202_rows
 from ...thermal_probes.work.work_probe import observed
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "runs"
 ARCHIVES = {
     1: "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
     2: "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
@@ -87,7 +90,7 @@ def birth_density(loads):
 
 
 def cuts(level):
-    path = RUNS / f"level{level}-seed2026120113.npz"
+    path = archived_run_path(f"level{level}-seed2026120113.npz")
     require(sha256(path.read_bytes()).hexdigest() == ARCHIVES[level], "Changed small-sphere archive")
     with np.load(path, allow_pickle=False) as data:
         graph, rows = data["neighbors"], data["primary_rows"]
@@ -106,7 +109,7 @@ def cuts(level):
 
 
 def extract_large_contacts(folder):
-    path = RUNS / "level202-r3000/level202-central.json"
+    path = archived_run_path("level202-r3000/level202-central.json")
     digest = sha256(path.read_bytes()).hexdigest()
     require(digest == "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
             "Changed Level 202 run receipt")

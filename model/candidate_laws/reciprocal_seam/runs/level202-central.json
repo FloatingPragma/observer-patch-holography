@@ -15,8 +15,8 @@
     1597151119,
     1597151113
   ],
-  "release": "20261201-versioned-v3",
-  "base_release": "20261201-coupled-v2",
+  "release": "20261203-electric-seams-v1",
+  "base_release": "20261203-electric-seams-v1",
   "base_seed": 2026120202,
   "level": 202,
   "observer_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
@@ -24,13 +24,13 @@
   "buffered_owners": 10761544,
   "reporting_owners": 10003960,
   "inputs_sha256": {
-    "rows.u8": "83965676b8958bf9deec4bf25e10e0f74b59e8c2f5d9e1e3e5420aeda701d5c7",
+    "rows.u8": "745875ab94ce3d96bedaad304d618d6c7877f66ce3092983515ea5c7b0f43c96",
     "geometry.json": "5f313d298a9a05f35f3643f383bfd32752de3af42b6ab8f38953bee02e6bdac7",
     "neighbors.u32": "4f254b7975dac5f74d17328909de099195977008e33aabb408762b985921870c",
     "reverse.u8": "508600d0eba1e30412afbf44e813d7f894b11c6e0f7adb4e440067b320d2feb8",
     "core-mask.u8": "c08e3cdb7e9b3c366043bcfe19b991789c3e1c10e2b1151b9aac1d997b12bb05",
     "keys.u64": "807875cfdfc503b7834d8258b582cc625dd27508cc83ab737cf6022a98977df8",
-    "summary.json": "548ef1849032cd0b545aab39f9eb696e2cf6ec4e2411a6e4e2ab33cab1147b3d"
+    "summary.json": "2d50f1321d77c7de0f15258b9f4ed841e3f38f2420c9cdd73b418f05de2e184a"
   },
   "method": "Exact single-observer evaluation of v3 previous-version repair using enrolled distances. Each origin's earliest shared material reading is checked at both endpoints. For each incoming origin, the lowest native slot reaching it at the previous version is selected. The exported route applies this tie rule independently at every receiving observer.",
   "closure_certified": false,
@@ -40,7 +40,7 @@
   "journal_file_bytes": 5911533,
   "raw_origin_rows_sha256": "d8966ced3acb36db8409742cfe3be350bdacd3b3ffa821348d921c6532731e46",
   "journal_file_sha256": "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350",
-  "route_file_sha256": "0b90a4c270303cb811ff765be56dec4bd965f1796fe6f8db47c79cb8ca595c08",
+  "route_file_sha256": "be0975a2087865a53d81812d5fe5f6dc28718bf214eb1928e39e97e7ff48cf75",
   "journal_codec": "NPZ arrays in ascending native key order. Cumulative offset_delta plus key_offset_base gives each native origin. Cumulative version_delta gives its first arrival version. port_and_load divmod 4 gives ingress slot and measured load. Slot 3 is the local origin. Supplier version is arrival version minus one for each nonlocal origin.",
   "route_columns": [
     "receiving_key_offset",
@@ -71,5 +71,5 @@
       "5c98cb35aafe2e8e956a906af9ce49e64191939e6d33c596aa474cf8eb224f2d"
     ]
   },
-  "central_kernel_elapsed_seconds": 10.277
+  "central_kernel_elapsed_seconds": 1.786
 }

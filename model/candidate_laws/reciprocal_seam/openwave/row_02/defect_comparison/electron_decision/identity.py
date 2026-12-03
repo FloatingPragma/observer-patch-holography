@@ -20,7 +20,7 @@ from ....row_30.cross_level import level202_rows
 from ...common_port import strict_components
 from ...herald import quiet_return, require
 from ..catalogue import CATALOGUE_SHA, FAMILIES, fetch_checked, sha256
-from ..level202 import CERTIFICATE, MATERIAL
+from ..level202 import CERTIFICATE_SHA, original_certificate, MATERIAL
 from ..two_speed_release.native_release import CERT_SHA, FOOTPRINT
 
 
@@ -30,8 +30,8 @@ SEED = 202612020342
 
 
 def read_preparations(cache, material):
-    require(sha256(CERTIFICATE) == CERT_SHA, "Material certificate changed")
-    cert = json.loads(CERTIFICATE.read_bytes())
+    require(CERTIFICATE_SHA == CERT_SHA, "Material certificate changed")
+    cert = original_certificate()
     for name in ("keys.u64", "neighbors.u32", "rows.u8", "core-mask.u8"):
         if not (material/name).exists():
             fetch_checked(material/name, MATERIAL + name, cert["inputs_sha256"][name])

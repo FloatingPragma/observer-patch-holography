@@ -1,5 +1,7 @@
 # OpenWave row 4 · Reciprocal Seam
 
+The dated v3 derivation below concerns the earlier material-only repair. In the December 3 instrument the two weak terms also carry orthogonal flux readings. Tracing over the collar and the flux leaves a 50/50 mixture of the two opposite-Z assignments. Measuring both endpoints and their shared link recovers the phase in either birth orientation. Carrying that measurement through transport to a receiver is an open Row 4 premise. [New instrument and exact comparison](README.md#joint-phase-comparison-on-the-forming-seam)
+
 **Research verdict, 2 December 2026 — HOLD for full credit.** OpenWave asks whether “the particle state persists in free evolution.” Its official M10 mark is ⚠️ on Interval Echo at `09f062f7`, decided on 25 November. Reciprocal Seam is the main OPH executable. On v3, two observers can identify a localized weak pair through all the ordinary material services available after formation. Identifying that measured pair as a particle in the effective physics, and establishing what independently fixed the service that keeps it localized, remain open. A particle at rest qualifies for this criterion. OpenWave specifies neither a distance travelled nor a numerical lifetime. [Criterion](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L104) · [Official M10 cell](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L438) · [Decision](https://github.com/openwave-labs/openwave/pull/754)
 
 ## What the two previous reviews found
@@ -47,7 +49,7 @@ A separate Codex reviewer reconstructed the stock trajectories from the four che
 
 ## Reproduce the finite result
 
-The [checksums](SHA256SUMS) cover this row's research files. The compact sign-panel check uses only Python's standard library. The other commands also use NumPy, SymPy, a C++ compiler and the repository's Lean toolchain. Run them from the OPH research repository root.
+The [checksums](SHA256SUMS) cover this row's research files. The compact sign-panel check uses only Python's standard library. The other commands also use NumPy, SymPy, a C++ compiler and the repository's Lean toolchain. Run the dated v3 evidence checks from their archived research checkout at Git revision `161baf823dbdb809627b254cf5c2020964460dc2`. The December 3 joint birth meter and terminal audit are available in the current checkout. [Current release checks](../../coupled/ELECTRIC_READERS.md)
 
 ```sh
 row=model.candidate_laws.reciprocal_seam.openwave.row_04

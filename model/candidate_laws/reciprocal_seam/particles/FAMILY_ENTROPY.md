@@ -2,9 +2,11 @@
 
 Reciprocal Seam supplies a charge-compatible lower weak branch and named surface footprints. The published detector records carry no independent electron, muon or tau label. The particle paper identifies a rank-three cell band whose gap observers can read as a clock. Using that band as a generation index on propagating matter requires a separate measurement. The three-species matrix of relative entropies therefore has no measured entries. [Particle paper, family factor](../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex) · [V3 charged branch and mass criteria](../OBSERVED_EXCITATIONS.md)
 
+Both current smaller Level 202 cuts have three-mark faces with an authenticated corrected lower-Z reading. The position probabilities of all three Fourier characters on those faces are exactly equal. Two candidate balanced responses with different spectra therefore give the same sharp electric histogram, also on a face with nonuniform recorded electrode readings. [Current electric census and comparator](../openwave/flux_settling_20261203/small_slice_leptons/README.md)
+
 ## Three footprint classes on a common detector
 
-The Level 202 census includes three preselected charge-compatible examples. Dipole 4391485517, balanced path 4290841757 and path with internal face sum 4290827250 each have one archived lower reading and zero upper readings. Their independently repeated lower-tag charge estimates are −0.9947, −0.9991 and −0.9926 in units of the code charge. The three IDs name surface geometries. Each class can also deliver the upper weak sign. [Atlas census and individual records](https://floatingpragma.ai/experiments/reciprocal-seam-defects.html) · [Added signed charge measurements](charge-shape-panel.json)
+The Level 202 census includes three preselected charge-compatible examples. Dipole 4391485517, balanced path 4290841757 and path with internal face sum 4290827250 each have one archived lower reading and zero upper readings. Their independently repeated lower-tag charge estimates are −0.9947, −0.9991 and −0.9926 in units of the code charge. The three IDs name surface geometries. Each class can also deliver the upper weak sign. [Atlas census and individual records](https://github.com/muellerberndt/experiments/blob/cb009b55990f7623953bcabe39a85128ebb94e66/reciprocal-seam-defects.html) · [Added signed charge measurements](charge-shape-panel.json)
 
 For a comparison of whole cohorts, select by footprint shape before reading the detector. One observation here is a third observer's linked, corrected weak-Z reading. Write its empirical probabilities as \(P=(p_-,p_+)\). Directed relative entropy is \(D(P\Vert Q)=\sum_y P_y\ln(P_y/Q_y)\). The symmetric Jensen–Shannon divergence is the mean of \(D(P\Vert M)\) and \(D(Q\Vert M)\) with \(M=(P+Q)/2\). All table entries use nats. [Executable and two-board receipt](family_entropy.py) · [All count tables and directed comparisons](family-entropy.json)
 
@@ -35,8 +37,8 @@ Keep the three Level 202 component IDs above fixed before inspecting any frequen
 From the RER checkout with the sibling Atlas data directory available, run
 
 ```sh
-python3 -B -m model.candidate_laws.reciprocal_seam.particles.family_entropy --verify
-python3 -B -m model.candidate_laws.reciprocal_seam.particles.charge_shape_panel --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.particles.family_entropy --atlas-data /path/to/archived-v3-atlas --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.particles.charge_shape_panel --measurement /path/to/private-v3/property-measurements.json --verify
 ```
 
-The first executable accepts a different Atlas table directory with `--atlas-data`. The second accepts a downloaded charge meter receipt with `--measurement`. Each receipt records input hashes and the exact outcome alphabet.
+The first executable authenticates the supplied private v3 Atlas tables. The second checks the commissioned charge-meter receipt from that release. Each receipt records input hashes and the exact outcome alphabet.

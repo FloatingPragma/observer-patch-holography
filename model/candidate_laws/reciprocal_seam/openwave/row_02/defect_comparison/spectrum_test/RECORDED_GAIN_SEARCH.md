@@ -1,5 +1,7 @@
 # Can the gateway records predict three charged-lepton masses?
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../../../coupled/ELECTRIC_READERS.md)
+
 The closest source-only reconstruction gives 105.66 MeV for the muon used in calibration and **1,643.50 MeV for the held-out tau**, 7.51% below 1,776.93 MeV. On the Level 202 slice, the same calibration gives both ratios within a factor of 1.10 at both ends of 90 of 7,086 tagged transfers. Within a factor of 1.02, the count is zero. The measured pairing produced 90 matches where rearranging recipients among comparable sources gives an expected 91.75. This experiment supplies no evidence that a particular transferred excitation carries the reconstructed hierarchy.
 
 ## What the observers recorded
@@ -64,4 +66,4 @@ From the workspace root run
 python3 reverse-engineering-reality/model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/spectrum_test/recorded_gain_search.py
 ```
 
-The local run requires NumPy and the sibling collider checkout with its archived data. It checks primary comparison receipts pairwise, verifies archive tile digests, and rewrites the full measurements, witnesses and fit scores. [Executable](recorded_gain_search.py) · [Machine-readable results](recorded-gain-search.json) · [Underlying three-gain inversion](weighted-mouths.json) · [Collider clock measurements](../../../../../../../../large-defect-collider/docs/LSS/data/compact-frequency-gaps.json)
+The local run requires NumPy and the sibling collider checkout with its archived data. It checks primary comparison receipts pairwise, verifies archive tile digests, and rewrites the full measurements, witnesses and fit scores. [Executable](recorded_gain_search.py) · [Machine-readable results](recorded-gain-search.json) · [Underlying three-gain inversion](weighted-mouths.json) · [Collider clock measurements](https://github.com/muellerberndt/large-defect-collider/blob/65227738cf94125d9d795f996941efe260d80925/docs/LSS/data/compact-frequency-gaps.json)

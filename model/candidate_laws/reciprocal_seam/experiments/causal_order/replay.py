@@ -3,6 +3,9 @@
 From RER run python -B -m model.candidate_laws.reciprocal_seam.experiments.causal_order.replay
 with --output-dir DIR and optionally --table PATH. Authenticated read-from
 and enrolled endpoint succession are separate relations on the same records.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 
 import argparse
@@ -332,7 +335,7 @@ def main():
     args = parser.parse_args()
     with TemporaryDirectory(prefix="rs-order-") as temporary:
         scratch = Path(temporary)
-        graphs, audit = run(NativePreparation(scratch, args.table or build_table(scratch)))
+        graphs, audit = run(NativePreparation(scratch, args.table or build_table(scratch), release="20261201-coupled-v2"))
     args.output_dir.mkdir(parents=True, exist_ok=True)
     payload = json.dumps(graphs, sort_keys=True, separators=(",", ":")).encode()
     audit["uncompressed_graph_sha256"] = sha256(payload).hexdigest()

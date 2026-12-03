@@ -13,7 +13,6 @@ from ..candidate_identifiability.audit import checked, records
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent
-COLLIDER_DATA = HERE.parents[7] / "large-defect-collider" / "docs/LSS/data"
 COVERAGE_SHA = "12350e1bf28dd99cf006a826e5fcd067e017b1067d7d316ca0f792d3cd0287a9"
 EXCHANGE_SHA = "6ae83314e8d822e2c54c04b0a572fac3d7c8b8e54bd196bb36577e5eb9e37928"
 THRESHOLD_SHA = "74894b2960f41769dc2a0f9a24cbb8252573ada72339c883a2667a582c42b221"
@@ -156,7 +155,7 @@ def measure(cache, collider):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, required=True, help="Pinned original receiver records")
-    parser.add_argument("--collider-data", type=Path, default=COLLIDER_DATA)
+    parser.add_argument("--collider-data", type=Path, required=True, help="Original archived collider source or data directory for this comparison")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     output = json.dumps(measure(args.cache, args.collider_data), indent=2) + "\n"

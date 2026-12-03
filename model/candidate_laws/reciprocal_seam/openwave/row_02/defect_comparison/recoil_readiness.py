@@ -11,7 +11,7 @@ from ...row_30.cross_level import level202_rows, require
 from ..herald import quiet_return
 from .catalogue import fetch_checked, sha256
 from .level13 import IDENTITY
-from .level202 import CERTIFICATE
+from .level202 import original_certificate
 from .phase_weighing import selected_bookings
 
 
@@ -32,7 +32,7 @@ def run(cache13, cache202):
     graph, rows = read_shard(fetch_checked(cache13/"00000.jlh", LARGE+entry["path"], entry["sha256"]), entry)
     def small(n):
         return tuple(map(int, graph[n])), rows[n]
-    cert = json.loads(CERTIFICATE.read_bytes())
+    cert = original_certificate()
     readers = {"l13": small, "l202": level202_rows(cache202, cert)}
     histories = {board: observed(reader) for board, reader in readers.items()}
     require(quiet_return() == 47, "The post-formation quiet-return subspace changed")

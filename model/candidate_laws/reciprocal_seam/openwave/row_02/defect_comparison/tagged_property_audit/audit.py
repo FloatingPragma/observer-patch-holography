@@ -5,7 +5,6 @@ from itertools import combinations
 import json
 from math import expm1, log, floor, ceil
 from pathlib import Path
-from urllib.request import urlopen
 
 import numpy as np
 import sympy as sp
@@ -134,14 +133,11 @@ def joined_pair(package, gain):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--measurement", type=Path, help="Offline copy of published property-measurements.json")
+    parser.add_argument("--measurement", type=Path, required=True,
+                        help="Private v3 property-measurements.json from the original commissioned assay")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
-    if args.measurement:
-        raw = args.measurement.read_bytes()
-    else:
-        with urlopen(PUBLIC, timeout=45) as response:
-            raw = response.read()
+    raw = args.measurement.read_bytes()
     check(hashlib.sha256(raw).hexdigest() == SHA, "Unexpected property panel")
     gain, axes = colour_effect()
     result = {"law": "Reciprocal Seam v3", "property_panel_sha256": SHA, "idle_chart_table_sha256": CHART30,

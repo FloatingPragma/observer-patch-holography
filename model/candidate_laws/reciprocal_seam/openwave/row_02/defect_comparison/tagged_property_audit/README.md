@@ -1,6 +1,6 @@
 # Property comparisons on two Level 202 dipoles
 
-Two strict, single-seam Level 202 formations have the same signed increment −1, two source-face readings −1 and +1, gateway chart 30 and idle Z/Z setting. Their original receiving observers recorded opposite corrected weak branches. Under Reciprocal Seam the strict write in either orientation prepares a correlated weak pair. The signed formation and setting identify an ensemble with a definite joint comparison law. They leave the single-trial branch unresolved. Both original raw joint words were 2. The native corrected joint words, receiving copies and tagged meter bookings were joined on the original source, partner and receiver. [Native formation and receipt checks](../inverse_transport.py) · [Registration and measurements](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/property-measurements.json)
+Two strict, single-seam Level 202 formations have the same signed increment −1, two source-face readings −1 and +1, gateway chart 30 and idle Z/Z setting. Their original receiving observers recorded opposite corrected weak branches. Under Reciprocal Seam the strict write in either orientation prepares a correlated weak pair. The signed formation and setting identify an ensemble with a definite joint comparison law. They leave the single-trial branch unresolved. Both original raw joint words were 2. The native corrected joint words, receiving copies and tagged meter bookings were joined on the original source, partner and receiver. [Native formation and receipt checks](../inverse_transport.py) · Private v3 measurement archive `property-measurements.json`. [Pinned study record](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/tagged_property_audit/README.md)
 
 | Footprint | Forming source → receiver | Native branch and inbox byte | Matched code charge, 95% | Dark / accepted on matched branch | Triplet weight, 95% upper |
 |---|---|---|---:|---:|---:|
@@ -22,7 +22,7 @@ This is a non-identifiability result for the weak readout on this one chart. The
 From the RER checkout, verify the exact calculations and the two bookings with
 
 ```sh
-python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_02.defect_comparison.tagged_property_audit.audit --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_02.defect_comparison.tagged_property_audit.audit --measurement /path/to/private-v3/property-measurements.json --verify
 ```
 
-An offline copy of the pinned public property panel can be supplied with `--measurement FILE`.
+The measurement input is the private v3 property panel from the original commissioned preparation. Its digest is checked before replay.

@@ -1,18 +1,21 @@
 """Join signed third-observer deliveries to independently recorded single-stock inertia."""
 
+
 import argparse
 import gzip
 from hashlib import sha256
 import json
 from math import log, sqrt
 from pathlib import Path
+
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data
 import sqlite3
 
 import numpy as np
 from scipy.linalg import expm
 
 from ...openwave.row_01.regional_moments import calibrated_turns
-from ..local_guide_register import COVERAGE, DATA, FIELDS, SUMMARY, masses
+from ..local_guide_register import FIELDS, SUMMARY, masses
 from ..local_guide_register import lookup as booked_stock
 
 HERE = Path(__file__).resolve().parent
@@ -38,9 +41,9 @@ def records(c, name):
     raw = gzip.decompress((SUMMARY.parent / manifest["per_source_file"]).read_bytes())
     assert sha256(raw).hexdigest() == manifest["per_source_expanded_sha256"]
     arr = np.frombuffer(raw, dtype=np.dtype(FIELDS))
-    cover = json.loads(COVERAGE.read_bytes())
+    cover = json.loads((archive_data() / "catalogue-birth-coverage.json").read_bytes())
     buf = gzip.decompress(
-        (DATA / cover["boards"][name]["descriptorDownload"]["file"]).read_bytes()
+        (archive_data() / cover["boards"][name]["descriptorDownload"]["file"]).read_bytes()
     )
     assert sha256(buf).hexdigest() == manifest["input_descriptors_sha256"]
     desc = np.frombuffer(

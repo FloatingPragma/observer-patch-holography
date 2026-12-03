@@ -3,7 +3,12 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 
-const collider = new URL('../../../../../../large-defect-collider/docs/LSS/', import.meta.url);
+import {pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+
+const checkout = process.env.OPH_HISTORICAL_LDC_CHECKOUT;
+if (!checkout) throw new Error('Set OPH_HISTORICAL_LDC_CHECKOUT to the archived checkout for this commissioned comparison.');
+const collider = pathToFileURL(resolve(checkout, 'docs/LSS') + '/');
 const [packet, projectors, wasm] = await Promise.all([
     readFile(new URL('level13-collider.json', import.meta.url)),
     readFile(new URL('data/compact-exchange-audit.json', collider)),

@@ -25,7 +25,7 @@ A discriminating experiment would compare a probe's locally recorded field or fo
 
 ## Reproduction
 
-From the RER root, provide the Level 202 radius-3,000 geometry/material directory and the Level 13 material archive directory holding `manifest.json` and `records/00000.jlh`. The script authenticates the source files before reading them. The Level 13 material digest is tied to v3 by its exhaustive identity receipt. [Archive locations](../../../../../docs/research/LSS202_DATA.md) · [Level 13 identity](../../runs/level13-material-identity.json)
+From the RER root, provide the Level 202 radius-3,000 geometry/material directory and the Level 13 material archive directory holding `manifest.json` and `records/00000.jlh`. The script authenticates the source files before reading them. The Level 13 material digest is tied to v3 by its exhaustive identity receipt. [Original registered input digests](https://github.com/FloatingPragma/observer-patch-holography/tree/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/runs) · [Level 13 identity](../../../reciprocal_seam_history/coupled_v2/level13-material-identity.json)
 
 ```sh
 python3 -B -m model.candidate_laws.reciprocal_seam.thermal_history.plasma.charge_fluctuations LEVEL202_DIR LEVEL13_DIR --verify

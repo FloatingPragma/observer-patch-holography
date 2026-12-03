@@ -1,5 +1,6 @@
 """Prepare and compare charged compact stocks at two independently indexed Level 13 births."""
 
+
 import argparse
 from collections import defaultdict
 from hashlib import sha256
@@ -7,13 +8,14 @@ import json
 from math import atan2, cos, log, sin, sqrt
 from pathlib import Path
 
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data
+
 import networkx as nx
 import numpy as np
 
 from ..row_01.regional_moments import calibrated_turns
 
 HERE = Path(__file__).resolve().parent
-DATA = HERE.parents[5] / "large-defect-collider/docs/LSS/data"
 SOURCE = HERE.parent / "row_19/level13-collider.json"
 RESULT = HERE / "compact-lepton-tag.json"
 SHOTS = 131072
@@ -212,7 +214,7 @@ def measure_charge(rng):
 def run():
     source_raw = SOURCE.read_bytes()
     births = json.loads(source_raw)["measurements"]
-    frame_raw = (DATA / "compact-exchange-audit.json").read_bytes()
+    frame_raw = (archive_data() / "compact-exchange-audit.json").read_bytes()
     frames = json.loads(frame_raw)["frames"]
     rng = np.random.default_rng(202612020209)
     local = nx.Graph()

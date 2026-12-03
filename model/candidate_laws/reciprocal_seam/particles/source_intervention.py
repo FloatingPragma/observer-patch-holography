@@ -1,4 +1,7 @@
-"""Execute v3 through every observer's seal under three paired native source interventions."""
+"""Execute v3 through every observer's seal under three paired native source interventions.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 from hashlib import sha256
 import subprocess
 import numpy as np
@@ -24,7 +27,7 @@ def journals(runner, rows, exe, work):
 
 
 def measure(work, table, runs):
-    runner = NativePreparation(work, table)
+    runner = NativePreparation(work, table, release="20261201-coupled-v2")
     exe = work / 'scheduled'
     subprocess.run(['c++', '-std=c++17', '-O3', runs / 'scheduled.cpp', '-o', exe], check=True)
     with np.load(runs / f'level2-seed{runner.seed}.npz') as saved:

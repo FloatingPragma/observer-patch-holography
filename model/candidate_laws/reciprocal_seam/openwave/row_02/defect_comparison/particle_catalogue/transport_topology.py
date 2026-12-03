@@ -1,8 +1,12 @@
-"""Read signed face and enclosing station contours at every archived formed third delivery."""
+"""Read signed face and enclosing station contours at every archived formed third delivery.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from collections import Counter
 import csv
 import gzip
+from hashlib import sha256 as sha256_bytes
 import io
 import json
 from pathlib import Path
@@ -14,12 +18,12 @@ from ..catalogue import catalogue_inputs, seam_columns, sha256, fetch_checked
 from ..formation_work import require
 from ..inverse_catalogue import linked_receipts, material
 from ..level13 import IDENTITY
-from ..level202 import CERTIFICATE, MATERIAL
+from ..level202 import CERTIFICATE_SHA, original_certificate, MATERIAL
 
 HERE = Path(__file__).resolve().parent
 TABLE = "transport-topology.csv.gz"
 REPORT = "transport-topology.json"
-KERNEL = HERE.parents[3] / "coupled/coupled_run.cpp"
+from model.candidate_laws.reciprocal_seam_history.source import verified_blob
 KERNEL_SHA = "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1"
 FIELDS = (
     "board", "component_id", "source_offset", "partner_offset", "receiver_offset",
@@ -44,7 +48,7 @@ def reporting_mask(board, cache, graph, hashes):
         require(core.sum() == 1024144, "Level 13 reporting core differs")
         return core[:n]
     name = "core-mask.u8"
-    hashes[name] = json.loads(CERTIFICATE.read_text())["inputs_sha256"][name]
+    hashes[name] = original_certificate()["inputs_sha256"][name]
     path = fetch_checked(cache / name, MATERIAL + name, hashes[name])
     core = np.memmap(path, mode="r", dtype="u1", shape=(len(graph),))
     require(np.count_nonzero(core) == 13504501, "Level 202 reporting core differs")
@@ -175,11 +179,13 @@ def archive_coverage(board, graph, rows, core, booked, seam_count):
 
 def board_audit(board, cache, writer):
     _, seam_file, hashes = catalogue_inputs(cache, board)
-    certificate, digest = ((IDENTITY, "c727c9448691c436977623859f26af357d9dc4b10240fb2cfd160d21027393ad")
-                           if board == "l13" else
-                           (CERTIFICATE, "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac"))
-    require(sha256(certificate) == digest, "Changed native material certificate")
-    hashes[certificate.name] = digest
+    if board == "l13":
+        digest = sha256(IDENTITY)
+        require(digest == "c727c9448691c436977623859f26af357d9dc4b10240fb2cfd160d21027393ad", "Changed Level 13 input")
+        hashes[IDENTITY.name] = digest
+    else:
+        original_certificate()  # Authenticates the registered bytes before reading native input.
+        hashes["level202-central.json"] = CERTIFICATE_SHA
     event_file = linked_receipts(cache, board)
     hashes[event_file.name] = sha256(event_file)
     with gzip.open(event_file, "rt", newline="") as f:
@@ -280,7 +286,7 @@ def board_audit(board, cache, writer):
 
 
 def measure(cache13, cache202, dest):
-    require(sha256(KERNEL) == KERNEL_SHA, "Changed material kernel or terminal write set")
+    require(sha256_bytes(verified_blob("coupled_run.cpp")).hexdigest() == KERNEL_SHA, "Changed material kernel or terminal write set")
     with (dest / TABLE).open("wb") as f:
         with gzip.GzipFile(filename="", fileobj=f, mode="wb", mtime=0, compresslevel=6) as binary:
             with io.TextIOWrapper(binary, encoding="utf-8", newline="") as stream:

@@ -15,7 +15,7 @@ from ....row_30.cross_level import level202_rows
 from ...herald import quiet_return, require, single_pair_laws
 from ...staged_motion import OUTCOMES, aperture, write_matrix
 from ..catalogue import CATALOGUE_SHA, FAMILIES, fetch_checked, sha256
-from ..level202 import CERTIFICATE, MATERIAL
+from ..level202 import CERTIFICATE_SHA, original_certificate, MATERIAL
 
 HERE = Path(__file__).resolve().parent
 FOOTPRINT = 4293383343
@@ -53,8 +53,8 @@ def tap(matrix, stock, peer, facing, rng):
 
 
 def run(cache):
-    require(sha256(CERTIFICATE) == CERT_SHA, "Unexpected native material release")
-    cert = json.loads(CERTIFICATE.read_text())
+    require(CERTIFICATE_SHA == CERT_SHA, "Unexpected native material release")
+    cert = original_certificate()
     files = ("rows.u8", "keys.u64", "neighbors.u32", "core-mask.u8")
     for name in files:
         fetch_checked(cache/name, MATERIAL+name, cert["inputs_sha256"][name])

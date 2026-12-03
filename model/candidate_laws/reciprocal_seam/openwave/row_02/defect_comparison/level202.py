@@ -1,4 +1,4 @@
-"""Verify every complete Level 202 Atlas footprint against released material records."""
+"""Reproduce the pre-electric radius-3000 footprint comparison on its original archived material and receiver receipt."""
 import argparse
 import json
 from pathlib import Path
@@ -7,11 +7,17 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from .catalogue import CATALOGUE_SHA, ROOT, catalogue_inputs, fetch_checked, seam_columns, sha256, write_board
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_bytes, RUN_HASHES
 from .formation_work import crosscheck_meter, formation_work, require, signed_work_panel
 
 
 HERE = Path(__file__).resolve().parent
-CERTIFICATE = HERE.parents[2] / "runs/level202-r3000/level202-central.json"
+RECEIPT = "level202-r3000/level202-central.json"
+CERTIFICATE_SHA = RUN_HASHES[RECEIPT]
+
+
+def original_certificate():
+    return json.loads(archived_run_bytes(RECEIPT))
 MATERIAL = ROOT + "20261201-versioned-v3/observations/supplementary/level202-r3000/material/"
 OUTPUT = "l202-work-entropy.csv.gz"
 SUMMARY = "l202-work-entropy.json"
@@ -20,9 +26,7 @@ SUMMARY = "l202-work-entropy.json"
 def measure(cache, dest):
     properties, seam_file, digests = catalogue_inputs(cache, "l202")
     catalogue = json.loads((cache / "catalogue.json").read_bytes())
-    if sha256(CERTIFICATE) != "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac":
-        raise ValueError("Different Level 202 source release")
-    certificate = json.loads(CERTIFICATE.read_bytes())
+    certificate = original_certificate()
     dimensions = {"keys.u64": ("<u8", 1), "rows.u8": ("u1", 48),
                   "neighbors.u32": ("<u4", 3), "core-mask.u8": ("u1", 1)}
     arrays = {}
@@ -52,7 +56,7 @@ def measure(cache, dest):
     require(signed["all_linked_third_receipts"] == recv["rows"] and signed["active_Z_receipts"] == 24700,
             "Missing third-receiver reports")
     summary = write_board("l202", properties, seams, gains, dest/OUTPUT)
-    digests.update({"l202-receipts.csv.gz": recv["sha256"], CERTIFICATE.name: sha256(CERTIFICATE)})
+    digests.update({"l202-receipts.csv.gz": recv["sha256"], "level202-central.json": CERTIFICATE_SHA})
     census = fetch_checked(cache / "signed-seam-census.json", catalogue["published_signed_seam_census"],
                            catalogue["published_signed_seam_census_sha256"])
     coverage = json.loads(census.read_bytes())["areas"]["l202"]

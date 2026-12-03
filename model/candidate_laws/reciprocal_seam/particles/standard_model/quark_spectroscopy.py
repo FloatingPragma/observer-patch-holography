@@ -1,11 +1,14 @@
 """Read energies of colour-singlet assemblies containing two registered quark candidate charges."""
 
+
 import argparse
 from hashlib import sha256
 from itertools import combinations
 import json
 from math import log, sqrt
 from pathlib import Path
+
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data
 
 import numpy as np
 from scipy.sparse import coo_matrix
@@ -16,7 +19,6 @@ from model.experiments.joined_seam.replay import KAPPA
 from .composite_inertia import reordering
 
 HERE = Path(__file__).resolve().parent
-DATA = HERE.parents[5] / "large-defect-collider/docs/LSS/data"
 OUT = HERE / "quark-spectroscopy.json"
 SHOTS = 2**27
 SEED = 20261203081
@@ -31,8 +33,8 @@ ARMS = {
 
 
 def apparatus():
-    raw = (DATA / "compact-cells.json").read_bytes()
-    recoil = json.loads((DATA / "birth-vacancy-recoil.json").read_bytes())
+    raw = (archive_data() / "compact-cells.json").read_bytes()
+    recoil = json.loads((archive_data() / "birth-vacancy-recoil.json").read_bytes())
     assert sha256(raw).hexdigest() == recoil["release_geometry_sha256"]
     (case,) = [
         c

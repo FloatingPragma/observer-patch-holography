@@ -1,0 +1,30 @@
+{
+  "schema": "ldc.nested-electric-footprints.v1",
+  "release": "20261203-electric-seams-v1",
+  "catalogues": {
+    "level202-r2582": "a1d774e48009f0b482e68a0f41ce484739d2eea4f1112053b057f60875ae34c9",
+    "level202-r3000": "9e8a82ece3dbd36c3c78ba804bfacc3c19dec5c527f6d13ea27c84a27d78a676"
+  },
+  "native_manifests": {
+    "level202-r2582": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47"
+  },
+  "same_native_address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "compared": [
+    "canonical face geometry",
+    "face collars and electric circulation",
+    "rank and both native gateway receipts",
+    "primary charge and flux at both ends",
+    "booked flux and inverse",
+    "third receiver and facing records"
+  ],
+  "counts": {
+    "larger_footprints": 528330,
+    "common_footprints": 391354,
+    "common_face_records": 818715,
+    "common_strict_seams": 427361,
+    "common_third_receiver_records": 54765,
+    "newly_visible_receivers_on_common_footprints": 0,
+    "newly_complete_footprints": 136976
+  }
+}

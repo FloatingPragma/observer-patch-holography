@@ -1,4 +1,7 @@
-"""Account by native station for every observed formed weak half in the two reporting cores."""
+"""Account by native station for every observed formed weak half in the two reporting cores.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from collections import Counter
 from contextlib import ExitStack, contextmanager

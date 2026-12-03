@@ -3,12 +3,14 @@
 From the RER checkout, run
 python3 -B -m model.candidate_laws.reciprocal_seam.particles.charge_shape_panel --verify
 to fetch and verify the deposited public meter. Use --measurement FILE for an offline copy.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 from argparse import ArgumentParser
 from hashlib import sha256
 import json
 from pathlib import Path
-from urllib.request import urlopen
 
 import numpy as np
 from scipy.special import entr
@@ -119,14 +121,11 @@ def panel(package):
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--measurement", type=Path, help="Local copy of the public property-measurements.json")
+    parser.add_argument("--measurement", type=Path, required=True,
+                        help="Private v3 property-measurements.json from the original commissioned assay")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
-    if args.measurement:
-        source = args.measurement.read_bytes()
-    else:
-        with urlopen(PUBLIC, timeout=45) as response:
-            source = response.read()
+    source = args.measurement.read_bytes()
     if sha256(source).hexdigest() != SHA:
         raise ValueError("The public measurement receipt differs")
     result = {"public_input": PUBLIC, "input_sha256": SHA, **panel(json.loads(source)["measurements"])}

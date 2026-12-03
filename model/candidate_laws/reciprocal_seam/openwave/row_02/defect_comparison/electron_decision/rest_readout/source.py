@@ -5,10 +5,16 @@ mouth without a momentum filter. A phase coherent upper branch provides the
 local material reference. The previously registered collection circuit at the
 third receiver isolates the constant spatial response after undriven flight.
 """
+
 import argparse
 from hashlib import sha256
 from math import asin, atan2, log, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[8]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data, science_module
 import json
 import sys
 
@@ -20,10 +26,7 @@ from scipy.sparse.linalg import expm_multiply
 
 HERE = Path(__file__).resolve().parent
 RESEARCH = next(p for p in HERE.parents if (p / "Lean/Geometry").is_dir())
-COLLIDER = RESEARCH.parent / "large-defect-collider"
-sys.path[:0] = [str(RESEARCH), str(COLLIDER / "science")]
-from birth_exchange_audit import DATA, graph
-from birth_zero_exchange import combining_tree, operate
+sys.path.insert(0, str(RESEARCH))
 from model.candidate_laws.reciprocal_seam.openwave.row_01.regional_moments import calibrated_turns
 from model.experiments.joined_seam.replay import charged_write, VACANT, WEAK_UP, WEAK_DOWN, DOUBLE
 
@@ -61,7 +64,10 @@ def work_directions():
 
 
 def run():
-    raw = (DATA / "compact-cells.json").read_bytes()
+    combining_tree = science_module("birth_zero_exchange").combining_tree
+    graph = science_module("birth_exchange_audit").graph
+    operate = science_module("birth_zero_exchange").operate
+    raw = (archive_data() / "compact-cells.json").read_bytes()
     geometry = json.loads(raw)
     case = next(c for c in geometry["cases"] if c["id"] == 4293383343 and c["board"] == "l202")
     size, edges = graph(case, geometry["internal"], radius=5)

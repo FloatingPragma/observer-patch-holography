@@ -1,16 +1,22 @@
 """Run the OW-02 held-out two-source survey with a no-conversion lower-charge control."""
+
 import argparse
 from hashlib import sha256
 import json
 from math import log, sqrt
 from pathlib import Path
 
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[7]))
+from model.candidate_laws.reciprocal_seam_history.inputs import tile_bytes
+
 import numpy as np
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import laplacian
 from scipy.sparse.linalg import expm_multiply
 
-from criterion import DEFAULT_DATA, product, survey
+from criterion import product, survey
 
 HERE = Path(__file__).resolve().parent
 SHOTS = 262144
@@ -19,10 +25,10 @@ SEED = 2026120204293383343
 
 def run():
     criterion_path = HERE / "criterion.json"
-    geometry_path = DEFAULT_DATA / "compact-cells.json"
+    geometry_bytes = tile_bytes()
     criterion = json.loads(criterion_path.read_bytes())
-    assert sha256(geometry_path.read_bytes()).hexdigest() == criterion["inputs_sha256"]["compact-cells.json"]
-    geometry = json.loads(geometry_path.read_bytes())
+    assert sha256(geometry_bytes).hexdigest() == criterion["inputs_sha256"]["compact-cells.json"]
+    geometry = json.loads(geometry_bytes)
     assert criterion["sources"][0]["footprint"] == 4293383343
     case = next(c for c in geometry["cases"] if c["id"] == criterion["sources"][0]["footprint"])
     owners = {c["offset"]: i for i, c in enumerate(case["cells"])}

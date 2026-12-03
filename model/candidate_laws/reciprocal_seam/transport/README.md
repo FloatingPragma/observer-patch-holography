@@ -1,8 +1,8 @@
 # Capacity of an observer's comparison
 
-## Frozen comparison
+## Registered comparison
 
-Use the release `20261201-versioned-v3`. The complete spheres and the
+Use the electric release `20261203-electric-seams-v1` for each sphere and slice journal. The complete spheres and the
 level 8 and 10 journals use seed 2026120113. Both level 202 prefixes use
 seed 2026120202. Each owner starts
 with its own addressed material reading. The native journal records the first
@@ -16,7 +16,7 @@ Preloaded remote records, within-version relays and packing several origins
 in a packet are outside the comparison.
 
 Use every ordered receiver/origin pair on the four complete spheres in the
-[release manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/manifest.json).
+[release manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json).
 Keep self records and unreachable pairs. For each receiver and version compute
 the largest batch at one recorded ingress. Repeat allowing any predecessor
 that possessed the origin one comparison earlier, using the exact three-slot
@@ -241,7 +241,7 @@ The small-sphere [journal producer](../runs/scheduled.cpp) has SHA-256
 On the four complete spheres, the replay checks every first arrival against
 the previous-version rule. On the four selected journals it verifies the
 pinned files, decodes the recorded ingresses and versions and checks their
-censuses and seal or prefix boundary. [Publisher's producer and archive manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/manifest.json)
+censuses and seal or prefix boundary. [Publisher's producer and archive manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json)
 
 ```sh
 python -OB -m model.candidate_laws.reciprocal_seam.transport.replay --full --check

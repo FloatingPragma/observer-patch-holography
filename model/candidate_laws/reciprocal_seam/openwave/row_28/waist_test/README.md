@@ -64,7 +64,7 @@ From the repository root run `python3 -B -m model.candidate_laws.reciprocal_seam
 
 ## Replay
 
-From the RER checkout with the research overlay, NumPy and SciPy, run the following command. The complete small-sphere source archives, public central journal and four Level 202 material files are authenticated against their registered digests. [Public run register](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
+From the RER checkout with the research overlay, NumPy and SciPy, run the following command. The comparison authenticates its complete small-sphere sources, central journal and four private v3 Level 202 material files against the original registered digests. [Earlier registered input digests](https://github.com/FloatingPragma/observer-patch-holography/tree/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/runs)
 
 ~~~sh
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.waist_test.measure /path/to/level202/material --verify

@@ -1,6 +1,6 @@
 # Reading the defect work and entropy catalogues
 
-Look up a footprint by **board and component ID**. A footprint consists of connected faces of the screen joined across strict repair seams. Each row in the new tables uses the same ID as the published Atlas. Level 13 covers the interior of material shard zero. Level 202 covers the radius-3,000 reporting core of the archived slice. The Atlas excludes 177 and 555 components respectively where the boundary cut the observation short. [Original catalogue with addresses and checksums](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/catalogue.json)
+Look up a footprint by **board and component ID**. A footprint consists of connected faces of the screen joined across strict repair seams. Each row in the new tables uses the same ID as the published Atlas. Level 13 covers the interior of material shard zero. Level 202 covers the radius-3,000 reporting core of the archived slice. The Atlas excludes 177 and 555 components respectively where the boundary cut the observation short. Private v3 measurement archive `catalogue.json`. [Pinned study record](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/DATA_DICTIONARY.md)
 
 | Column | What observers compare |
 | --- | --- |

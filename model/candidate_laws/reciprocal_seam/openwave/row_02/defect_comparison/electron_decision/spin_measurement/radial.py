@@ -1,10 +1,16 @@
 """Radial weak-projector comparison on the received stock in a held twelve-port cell."""
+
 import argparse
 from hashlib import sha256
 from collections import deque
 from itertools import combinations
 import json
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[8]))
+from model.candidate_laws.reciprocal_seam_history.inputs import tile_bytes
 import sys
 
 import numpy as np
@@ -17,7 +23,6 @@ sys.path.insert(0, str(RESEARCH))
 from model.experiments.joined_seam.current_epoch import CELL_SEAMS, oriented_cell_frames
 from model.experiments.joined_seam.replay import KAPPA, WEAK_DOWN
 
-DATA = RESEARCH.parent / "large-defect-collider/docs/LSS/data"
 PAULI = np.array([[[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]]])
 
 
@@ -197,8 +202,10 @@ def measure(setting, frame, edges, faces, turns, arrival, entry):
 
 
 def run():
-    paths = [HERE.parent/"chamber.json", HERE.parent/"identity.json", DATA/"compact-cells.json"]
-    input_data = {p.name: json.loads(p.read_bytes()) for p in paths}
+    paths = [HERE.parent/"chamber.json", HERE.parent/"identity.json"]
+    raw_inputs = {p.name: p.read_bytes() for p in paths}
+    raw_inputs["compact-cells.json"] = tile_bytes()
+    input_data = {name: json.loads(raw) for name, raw in raw_inputs.items()}
     chamber = input_data["chamber.json"]
     identity = input_data["identity.json"]
     assert chamber["fixture"] == identity["component_id"] == 4293383343
@@ -217,7 +224,7 @@ def run():
     return {
         "component_id": chamber["fixture"], "weak_lower_receiver": chamber["receiver"],
         "evacuated_chamber": chamber["chamber"], "entry_port": chamber["entry"],
-        "input_sha256": {p.name: sha256(p.read_bytes()).hexdigest() for p in paths},
+        "input_sha256": {name: sha256(raw).hexdigest() for name, raw in raw_inputs.items()},
         "all_external_connections": "held during the chamber measurement",
         "perpendicular_geometric_half_turn_port_maps": turns,
         "phase_convention": "Sum the Arg in (-pi,pi] of tr(P_a P_b P_c) in the outward slow-frame orientation. Reversing orientation negates each angle; the summed phases are fluxes of the imposed projector texture.",

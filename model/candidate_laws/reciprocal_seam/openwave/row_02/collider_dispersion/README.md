@@ -1,5 +1,7 @@
 # Curvature and a common rest energy on the collider ring
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../../coupled/ELECTRIC_READERS.md)
+
 A signed translation reader, two clock exposures and a current meter observe the same prepared ring mode. Across the 396 exchange settings, one cosine band fits all three instruments with inverse curvature **0.99709 to 1.00294** in ring units (bounds rounded outwards). On the short clock's principal frequency branch, three settings on each board exclude a common relativistic rest energy and speed. Each of the six settings individually passes the collider's momentum–current ratio test. The clocks admit higher frequency aliases. The measured current bounds every candidate relativistic kinetic energy below the first clock cut, so the joint measurements exclude the common shell. [Pointer sums](counters.jsonl) · [Results and witness addresses](result.json)
 
 ## Which apparatus the observers read

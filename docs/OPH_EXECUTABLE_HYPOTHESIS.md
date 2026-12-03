@@ -7,10 +7,8 @@ The model also makes predictions through finite implications. An experiment esta
 The main candidate law of the [executable model](../model/README.md) is the
 [reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md). Each triangular cell of the spherical
 screen hosts one observer with twelve ports and three gateways. Observers prepare sharp loads 0, 1 and 2. Where an
-enrolled gateway joins a double and a vacancy, a strict repair leaves two single loads with joint weak and electric
-correlations and an oriented collar; every other comparison leaves the loads and the seam flux in place. Every seam
-carries an oriented electric flux whose change at each endpoint equals that endpoint's change in charge, so observers
-around a closed cut read the enclosed charge by summing their outward fluxes. Booked instruments read a five-level code on a
+enrolled gateway joins a double and a vacancy, a strict repair produces two single loads. The same term writes its charge transfer into the common seam.
+The collar records which side supplied the double. A quiet comparison leaves the material and flux in place. On a charge-balanced preparation an enclosing observer sums the outward readings to recover the enclosed charge. A phase instrument which includes the compensating seam recovers the three singlet correlations. Booked instruments read a five-level code on a
 single load, the weak pair and a cell clock. Each observer renews a journal from its neighbours' previous versions and
 seals it at the first comparison that adds nothing, so every accepted schedule gives the same journals.
 
@@ -19,7 +17,7 @@ The hypothesis is that the agreed records of its observers reproduce the observa
 [simulations and records](../model/candidate_laws/reciprocal_seam/RUNS.md) and the
 [executable-model paper](../paper/executable_observer_construction.pdf) state the law and what its observers read.
 The [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html) publishes the observer
-histories, particle and force measurements and the defect census.
+histories, signed electric comparisons and the separately clocked Level 202 face-field readings.
 
 The following outputs meet specific premises of the finite theorems. Every observer's journal reaches one complete
 public history under every accepted schedule, which discharges the consensus paper's normal-form theorem on the
@@ -53,10 +51,9 @@ level 202.
 
 Each observer starts with a sharp home load of 0, 1 or 2 (probabilities 1/7, 5/7, 1/7) and enrolls each gateway with
 probability 15/16 under sealed ballots. On an enrolled gateway the coarse guard asks whether the absolute contrast is
-two. If so, the strict write turns the double and the vacancy into two single loads with joint weak and electric
-correlations and records an oriented collar; total load is conserved and the sum of squared loads falls by two. Each
-repair term moves the seam's electric flux by the charge it transfers, so every repair preserves the Gauss residual
-DE − ρ. Otherwise the quiet branch restores the loads and leaves the flux unchanged. A single load carries a five-level code with three colour and two weak levels. Each port
+two. If so, the strict write produces two single loads, records the orientation of the incoming double and shifts
+the shared flux by the charge entering the reading endpoint. Total load is conserved and the sum of squared loads falls by two. Otherwise the quiet
+branch restores the loads. A single load carries a five-level code with three colour and two weak levels. Each port
 acts on it by H_p = P_p − Q_p, with rank-one projectors fixed by the two oriented spectral frames of the cell. The cell
 clock reads two spatial modes at port zero, whose gap is (5 − √5)/2.
 
@@ -71,7 +68,6 @@ gateway distance; elapsed time comes from the cell clock.
 - the coarse guard, the strict write and the quiet branch;
 - the booked terminal instrument, its detector calibration and the contact angle π/6 of the port pulse;
 - the clock exposures of booked services;
-- the electric seam current and, for field evolution, the declared face chart and its step;
 - expandable record storage for the journals;
 - for the cosmological carrier: the pinned level 202, the calibrated cell area and the matter fraction of the
   present-epoch benchmark. [Cosmological carrier](../model/README.md#cosmological-carrier-and-calibrated-postdictions)

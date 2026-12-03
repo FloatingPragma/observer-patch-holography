@@ -6942,10 +6942,17 @@
    "what": "Quarks carry fractional electric charges of -1/3 and +2/3 of the elementary charge.",
    "why": "A model has to produce fractional charge, for instance as a fractional winding, and match it against an independent electric standard.",
    "premises": [],
-   "lean": [],
+   "lean": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/StringEndpoint.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/ColourTurn.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean"
+   ],
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/electric-endpoint.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/electric_endpoint.py",
     "model/candidate_laws/interval_echo/SPEC.md",
     "model/candidate_laws/interval_echo/openwave/row_12_charge/README.md",
     "model/candidate_laws/interval_echo/openwave/row_12_charge/results.json",

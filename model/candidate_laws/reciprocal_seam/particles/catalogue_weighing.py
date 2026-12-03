@@ -15,9 +15,6 @@ from .local_guide_register import FIELDS, N, SHOTS
 
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[4]
-TARGETS = (ROOT/"experiment-atlas/data/reciprocal-seam-v3/weighing",
-           ROOT/"large-defect-collider/docs/data/reciprocal-seam-v3/weighing")
 RECORD = Struct("<Q5I")
 PACKED = np.dtype([("id","<u8"),("counts","<u4",(5,))])
 PART = 16_384
@@ -78,14 +75,13 @@ def selected_comparisons():
     return dict(extra)
 
 
-def export(verify):
+def export(verify, destination):
     def emit(name, payload):
-        for dest in TARGETS:
-            if verify:
-                assert (dest/name).read_bytes()==payload,(dest,name)
-            else:
-                dest.mkdir(parents=True,exist_ok=True)
-                (dest/name).write_bytes(payload)
+        if verify:
+            assert (destination/name).read_bytes()==payload,(destination,name)
+        else:
+            destination.mkdir(parents=True,exist_ok=True)
+            (destination/name).write_bytes(payload)
 
     census=HERE/"mass-census.csv.gz"
     summary=json_read(HERE/"mass-census.json")
@@ -168,7 +164,9 @@ def export(verify):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify",action="store_true")
+    parser.add_argument("--archive-output", required=True, type=Path,
+                        help="Directory for this historical assay's private catalogue or comparison")
     args=parser.parse_args()
-    data=export(args.verify)
+    data=export(args.verify, args.archive_output)
     print(("Verified" if args.verify else "Exported"),data["total_complete_footprints"],
-          "complete footprints in both catalogue checkouts.")
+          "complete footprints in the requested archive directory.")

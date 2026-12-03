@@ -3,6 +3,9 @@
 Run directly with sphere levels as arguments. --exchangeable-ballots adds a
 separate probability bound for ordered comparisons under uniformly ranked
 owner ballots. The primary material bound requires no ballot distribution.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 
 import argparse
@@ -11,10 +14,13 @@ from hashlib import sha256
 import json
 from math import factorial
 from pathlib import Path
+import sys
 
 
 HERE = Path(__file__).resolve().parent
-KERNEL = HERE.parents[1] / "coupled" / "coupled_run.cpp"
+if not __package__:
+    sys.path.insert(0, str(HERE.parents[4]))
+from model.candidate_laws.reciprocal_seam_history.source import verified_blob
 KERNEL_SHA = "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1"
 
 
@@ -57,7 +63,7 @@ def sphere(level, exchangeable_ballots=False):
 
 
 def check_measured_orders():
-    if sha256(KERNEL.read_bytes()).hexdigest() != KERNEL_SHA:
+    if sha256(verified_blob("coupled_run.cpp")).hexdigest() != KERNEL_SHA:
         raise ValueError("Reaudit the bounds against the changed kernel")
     pilot = json.loads((HERE / "audit.json").read_text())
     if pilot["kernel_sha256"] != KERNEL_SHA:

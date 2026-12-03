@@ -1,6 +1,6 @@
 # Observer weighings in the defect catalogue
 
-The Atlas and the Large Defect Collider detail views show the excess energy and the direct guide inertia of the prepared weak-stock constituents indexed by each complete footprint. Binding energy and intrinsic rest mass of the **whole footprint** are separate fields. A missing measurement is not a zero.
+In the archived v3 campaign the configured Atlas and collider readers showed the excess energy and the direct guide inertia of the prepared weak-stock constituents indexed by each complete footprint. Binding energy and intrinsic rest mass of the **whole footprint** are separate fields. A missing measurement is not a zero.
 
 ## Indexed readouts
 
@@ -23,11 +23,11 @@ On selected fixtures a separate colour preparation supplies a measured differenc
 
 ## Static release and audit
 
-Each site has identical content-addressed gzip shards and a manifest under its own data directory. For a selected footprint the browser fetches the manifest and at most one shard. It validates the expanded data before decoding the counts. No database rebuild, cross-origin request or upload is required to preview the pages.
+The original release used content-addressed gzip shards and a manifest in each catalogue. The historical exporter checks the retained census and writes or verifies only an explicitly chosen archive directory. Those constituent-energy and inertia measurements retain their original preparation and are available in the archived research source. The LDC excitation catalogue uses only persistent formations extracted from the electric radius-7904 acquisition. That run supplies primary and booked electric readings, with no acquisition of constituent or whole-footprint mass. [Electric release and measurements](../RUNS.md)
 
 Rebuild and verify from the RER checkout:
 
 ~~~sh
-.venv/bin/python -B -m model.candidate_laws.reciprocal_seam.particles.catalogue_weighing
-.venv/bin/python -B -m model.candidate_laws.reciprocal_seam.particles.catalogue_weighing --verify
+.venv/bin/python -B -m model.candidate_laws.reciprocal_seam.particles.catalogue_weighing --archive-output /path/to/private-weighing-archive
+.venv/bin/python -B -m model.candidate_laws.reciprocal_seam.particles.catalogue_weighing --archive-output /path/to/private-weighing-archive --verify
 ~~~

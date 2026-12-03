@@ -1,4 +1,4 @@
-"""Read the pinned Reciprocal Seam v3 records used in the capacity comparison."""
+"""Read the pinned Reciprocal Seam electric records used in the capacity comparison."""
 
 import hashlib
 import io
@@ -26,17 +26,17 @@ SELECTED_STEMS = {
 
 # Stored byte counts and SHA-256 from the release observations/catalogue.json.
 PINS = {
-    SPHERE_FILES[1]: (9295, "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0"),
-    SPHERE_FILES[2]: (98791, "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1"),
-    SPHERE_FILES[3]: (1417077, "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26"),
-    SPHERE_FILES[4]: (24439140, "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6"),
-    SELECTED_STEMS["level8"] + ".json": (3216, "ac2f92694725b6984fb5dd0d2501dd69b7c7fa34884ce043fe75f093d92628f9"),
+    SPHERE_FILES[1]: (9674, "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e"),
+    SPHERE_FILES[2]: (99546, "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"),
+    SPHERE_FILES[3]: (1419142, "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130"),
+    SPHERE_FILES[4]: (24446012, "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"),
+    SELECTED_STEMS["level8"] + ".json": (6974, "38165d05ef5c870fa8a3166df22cd177a4cb482dd8ff58b70921b7dc538d415a"),
     SELECTED_STEMS["level8"] + "-journal.npz": (791596, "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca"),
-    SELECTED_STEMS["level10"] + ".json": (6723, "3cd51f38bf94f75f4e1ec7199b187a91ba78e8b859fd606342e4b2baa05b3c6c"),
+    SELECTED_STEMS["level10"] + ".json": (7167, "6158b4691ebcab4014f87fad7b8f58ddfcbb008eff6f45934384d7539ee2cb00"),
     SELECTED_STEMS["level10"] + "-journal.npz": (12356698, "10686aed822a5a28d4b5c8a17cba049524f121d55e83e769d2687f457dcb0f1b"),
-    SELECTED_STEMS["level202-r2582"] + ".json": (3634, "1aaf8f87b781a5b9957082f2ae2c6a6d93e1ca40cb7d222816d281f7b6fb74c1"),
+    SELECTED_STEMS["level202-r2582"] + ".json": (3645, "5f5df2c472687652c04982f0aca66e545ed677e872b3cca23bec431c188ffd41"),
     SELECTED_STEMS["level202-r2582"] + "-journal.npz": (5911533, "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350"),
-    SELECTED_STEMS["level202-r3000"] + ".json": (4304, "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac"),
+    SELECTED_STEMS["level202-r3000"] + ".json": (4316, "6ea91b500afc1bf5de4e500394901edd3da183e454c4e3d82beee92bded4b037"),
     SELECTED_STEMS["level202-r3000"] + "-journal.npz": (7966604, "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318"),
 }
 

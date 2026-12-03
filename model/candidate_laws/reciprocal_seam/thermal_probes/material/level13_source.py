@@ -336,7 +336,7 @@ def verify_full_gate(table):
 
 def run(folder, spec):
     reader, used = level13_rows(
-        folder, folder / "manifest.json", RUNS / "level13-material-identity.json"
+        folder, folder / "manifest.json", RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json"
     )
     sites, arms = spec["source_sites"], spec["arm_inputs"]
     meter = spec.get("meter_sites", [])

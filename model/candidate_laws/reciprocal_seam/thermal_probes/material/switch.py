@@ -202,7 +202,7 @@ def main():
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     r202 = json.loads((RUNS/"level202-r3000/level202-central.json").read_text())
-    small, used = level13_rows(args.level13_shards,args.level13_manifest,RUNS/"level13-material-identity.json")
+    small, used = level13_rows(args.level13_shards,args.level13_manifest,RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json")
     wide = level202_rows(args.level202_material,r202)
     with TemporaryDirectory() as temp:
         table = args.table or build_table(Path(temp))

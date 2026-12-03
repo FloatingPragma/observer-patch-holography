@@ -1,5 +1,9 @@
-"""Compare independently armed custody with the native closed reservation."""
+"""Compare independently armed custody with the native closed reservation.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 from argparse import ArgumentParser
 from hashlib import sha256
 from itertools import product
@@ -11,7 +15,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 import sympy as sp
 
-from model.candidate_laws.reciprocal_seam.coupled.native import KERNEL_HASH
+from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import LEGACY_KERNEL_HASH as KERNEL_HASH
 from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import (
     NativePreparation, TABLE_HASH, build_table,
 )
@@ -21,7 +25,6 @@ from model.experiments.joined_seam.program_turn import oriented_bank_rank
 
 
 OUT = Path(__file__).with_name("custody-menu.json")
-MANIFEST = OUT.parents[1] / "runs" / "manifest.json"
 TRIALS, BLADES = 157, 24
 NATIVE_LEVEL = 1
 
@@ -192,8 +195,8 @@ def native_replay(prep, probs):
 
 def run(scratch, table):
     probs = detector_table(table)
-    native = NativePreparation(scratch, table, level=NATIVE_LEVEL)
-    manifest = json.loads(MANIFEST.read_text())
+    native = NativePreparation(scratch, table, level=NATIVE_LEVEL, release="20261201-coupled-v2")
+    manifest = json.loads(archived_run_path("manifest.json").read_text())
     registered = next(r for r in manifest["runs"] if r["level"] == NATIVE_LEVEL and r["seed"] == native.seed)
     assert native.untreated_hash == registered["primary_rows_sha256"] and native.kernel_hash == KERNEL_HASH
     signed = probs[:, 1:25:2, :, 1] - probs[:, 2:25:2, :, 1]

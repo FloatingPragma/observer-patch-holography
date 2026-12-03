@@ -2,6 +2,8 @@
 from bisect import bisect_left, bisect_right
 from functools import lru_cache
 import json
+import hashlib
+from pathlib import Path
 import logging
 import re
 import struct
@@ -13,13 +15,13 @@ from urllib.request import Request, urlopen
 from coupled_decode import decode_record
 
 
-RELEASE = "20261201-versioned-v3"
+RELEASE = "20261203-electric-seams-v1"
 CDN = "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/"+RELEASE+"/observations/"
 API = "https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3"
 SMALL = {f"level{i}":20*4**i for i in range(1,5)}
-SELECTED = {"level8": "supplementary/level8/level8-observer0.json",
+SELECTED = {"level8": "level8/level8-observer0.json",
             "level10": "level10/level10-observer0.json",
-            "level202-r2582": "supplementary/level202-r2582/level202-central.json",
+            "level202-r2582": "level202-r2582/level202-central.json",
             "level202-r3000": "level202-r3000/level202-central.json",
             "level15-patch": "level15-patch/level15.json",
             "level13": "level13/level13-observer0.json"}
@@ -73,16 +75,45 @@ def level13_index():
         raise
 
 
+FULL = {**SMALL, **{f"level{i}": 20 * 4**i for i in (8, 10, 13)}}
+FIELD_RUN = "level202-r3000"
+
+
+def larger_runs():
+    try:
+        register = metadata("supplementary.json")
+    except HTTPError as error:
+        if error.code in (403, 404):
+            return {}
+        raise
+    if register["release"] != RELEASE:
+        raise RuntimeError("Supplementary catalogue belongs to another release")
+    for key, entry in register["runs"].items():
+        if (not re.fullmatch(r"level202-r[1-9][0-9]{3,5}", key) or key in RUNS
+                or entry["manifest"] != key+"/manifest.json"
+                or not re.fullmatch("[0-9a-f]{64}", entry["manifest_sha256"])):
+            raise RuntimeError("Unregistered supplementary path")
+    return register["runs"]
+
+
 def coverage(run):
     base = API+"/"+run
-    result = {"release":RELEASE,"id":run,"index":CDN+"catalogue.json"}
+    result = {"release": RELEASE, "id": run, "index": CDN+"catalogue.json",
+              "catalogue": CDN+run+"/manifest.json", "electric_receipt": CDN+run+"/material/electric-summary.json",
+              "electric_download": CDN+run+"/material/electric.i8",
+              "material": base+"/observers/{native_address}?round=2",
+              "material_by_reporting_ordinal": base+"/rows/{reporting_ordinal}?round=2"}
+    if run == FIELD_RUN:
+        result.update(face_field_manifest=CDN+run+"/face-field/manifest.json",
+                      face_field=base+"/face-field/{tick}")
     if run in SMALL:
         result.update(owners=SMALL[run],scope="Complete native material and versioned histories through the seal for every observer.",
-                      download=CDN+f"supplementary/small-spheres/{run}-seed2026120113.npz",
+                      download=CDN+f"{run}/{run}-seed2026120113.npz",
                       material=base+"/observers/{native_address}?round=2",
                       journal=base+"/observers/{native_address}/journal/{version}?offset=0&limit=50")
         return result
-    info = metadata(SELECTED[run])
+    selected_path = SELECTED.get(run, run+"/level202-central.json")
+    info = metadata(selected_path)
     if run == "level15-patch":
         top = info["counts"][-1]
         report = top["central_prefix"]
@@ -93,14 +124,11 @@ def coverage(run):
         report = info
         count, receiver = report["reporting_owners"], report["observer_native_address"]
         closure = report["closure_certified"]
-        archive = SELECTED[run].rsplit("/",1)[0]+"/"+report["journal"]
+        archive = selected_path.rsplit("/",1)[0]+"/"+report["journal"]
     result.update(reporting_owners=count, observer=str(receiver), origin_count=report["origin_count"],
                   last_exact_version=report["last_exact_version"], seal_version=report["last_exact_version"]+1 if closure else None,
                   scope="Complete selected observer history" if closure else "Certified selected observer prefix up to the first reachable halo",
-                  receipt=CDN+SELECTED[run],download=CDN+archive)
-    if run in {"level10", "level202-r3000", "level15-patch"}:
-        result.update(material=base+"/observers/{native_address}?round=2",
-                      material_by_reporting_ordinal=base+"/rows/{reporting_ordinal}?round=2")
+                  receipt=CDN+selected_path,download=CDN+archive)
     if run == "level13":
         result["catalogue"] = CDN+"level13/manifest.json"
         result["journal"] = base+"/journal/{version}"
@@ -115,20 +143,46 @@ def coverage(run):
     return result
 
 
-def material(run, key, ordinal, cut):
-    if run in SMALL or run == "level10":
-        n = SMALL[run] if run in SMALL else 20*4**10
+def reporting_rank(run, info, index, page):
+    """Map a core storage index to its reporting ordinal on either index encoding."""
+    first = page * info["owners_per_page"]
+    if "reporting_before_page" in info:
+        mask = fetch(run+"/material/core-mask.u8", first, index-first+1)
+        return info["reporting_before_page"][page] + sum(mask[:-1])
+    path = f"api/{run}/reporting-indices.u32"
+    width = info["owners_per_page"]
+    low, high = 0, (info["reporting"]-1)//width
+    while low < high:
+        mid = (low+high+1)//2
+        value, = struct.unpack("<I", fetch(path, 4*width*mid, 4))
+        if value <= index:
+            low = mid
+        else:
+            high = mid-1
+    start = low*width
+    size = min(width, info["reporting"]-start)
+    chunk = struct.unpack("<"+"I"*size, fetch(path, 4*start, 4*size))
+    at = bisect_left(chunk, index)
+    if at >= size or chunk[at] != index:
+        raise RuntimeError("Material and reporting ordinal indexes disagree")
+    return start+at
+
+
+def material(run, key, ordinal, cut, legacy_id=None):
+    root = f"{run}/material/"
+    if run in FULL:
+        n = FULL[run]
         if key >= n:
             raise Absent("Observer outside the complete sphere")
         addr = index = key
-        root = f"api/{run}/" if run in SMALL else "supplementary/level10/material/"
-    elif run in {"level15-patch","level202-r3000"}:
-        root = f"api/{run}/" if run == "level15-patch" else "supplementary/level202-r3000/material/"
+        row = key
+    elif run == "level15-patch" or run.startswith("level202-r"):
         info = metadata(f"api/{run}/material-index.json")
         base = int(info["key_offset_base"])
         if ordinal:
             if key >= info["reporting"]:
                 raise Absent("Ordinal outside the reporting core")
+            row = key
             index, = struct.unpack("<I", fetch(f"api/{run}/reporting-indices.u32",4*key,4))
             addr = base + struct.unpack("<Q",fetch(root+"keys.u64",8*index,8))[0]
         else:
@@ -145,11 +199,89 @@ def material(run, key, ordinal, cut):
             addr, index = key, first+at
             if fetch(root+"core-mask.u8",index,1) != b"\x01":
                 raise Absent("Observer lies in the simulation halo")
+            if legacy_id:
+                row = reporting_rank(run, info, index, page)
     else:
         raise Unsupported("Per-observer material cuts are outside this API dataset's coverage")
     data = fetch(root+"rows.u8",48*index,48)
-    return {"release":RELEASE,"run":run,"observer":str(addr),"instrument":"Native material comparison at cuts 0–2",
-            "record":decode_record(data,schema={"row_bytes":48},round_cut=cut)}
+    flux = struct.unpack("<8b", fetch(root+"electric.i8", 8*index, 8))
+    electric = {"unit": "e/3", "cohort": "sharp electric comparison on a matched preparation",
+                "reference": "change from the prepared seam flux", "initial_charge": flux[5]}
+    if cut >= 1:
+        neighbors = struct.unpack("<3I", fetch(root+"neighbors.u32", 12*index, 12))
+        reverse = tuple(fetch(root+"reverse.u8", 3*index, 3))
+        electric["primary_charge"] = flux[6]
+        electric["seams"] = []
+        for slot, outward in enumerate(flux[:3]):
+            if outward == -128:
+                continue
+            peer = neighbors[slot]
+            if run not in FULL:
+                peer = base + struct.unpack("<Q", fetch(root+"keys.u64", 8*peer, 8))[0]
+            electric["seams"].append({"slot": slot, "peer": str(peer), "peer_slot": reverse[slot],
+                                      "outward_change": outward})
+    if cut == 2:
+        electric["idle_exchange_and_return"] = None if flux[7] == -128 else {
+            "slot": flux[7], "outward_after_exchange": flux[3], "outward_after_return": flux[4]}
+    if legacy_id:
+        peers = struct.unpack("<3I", fetch(root+"neighbors.u32",12*index,12))
+        reverse_slots = fetch(root+"reverse.u8",3*index,3)
+        ports = fetch(root+"ports.u8",3*index,3)
+        gateways = []
+        for slot, peer in enumerate(peers):
+            peer_addr = peer if run in FULL else base + struct.unpack("<Q",fetch(root+"keys.u64",8*peer,8))[0]
+            peer_port = fetch(root+"ports.u8",3*peer+reverse_slots[slot],1)[0]
+            gateways.append({"owner":str(peer_addr),"local_port":ports[slot],"peer_port":peer_port})
+        return {"schema":"oph.reciprocal-seam.coupled.observer-record.v2","law":"Reciprocal Seam",
+                "release":RELEASE,"run":legacy_id,"owner":str(addr),"row":row,"cut":cut,"gateways":gateways,
+                "record":decode_record(data,schema={"row_bytes":48},round_cut=cut),"electric":electric}
+    return {"release": RELEASE, "run": run, "observer": str(addr),
+            "instrument": "Native material and separately prepared electric comparisons",
+            "record": decode_record(data, schema={"row_bytes":48}, round_cut=cut), "electric": electric}
+
+
+def legacy_coverage(run, alias):
+    manifest = metadata(run+"/manifest.json")
+    geometry = metadata(run+"/material/geometry.json")
+    source = metadata("sources.json")["scientific_files_sha256"]
+    folder = "rer/model/candidate_laws/reciprocal_seam/cloud/"
+    schema_bytes = Path(__file__).with_name("row_schema.json").read_bytes()
+    schema = json.loads(schema_bytes)
+    names = ("geometry.json","summary.json","electric-summary.json","boundary.json","base_provenance.json")
+    digests = {n: manifest["files"][run+"/material/"+n]["sha256"] for n in names if run+"/material/"+n in manifest["files"]}
+    digests["row-schema.json"] = hashlib.sha256(schema_bytes).hexdigest()
+    samples = ["0"] if run in FULL else [material(run, 0, True, 0)["observer"]]
+    provenance = {"release":RELEASE, "seed":manifest["seed"], "geometry_digest":geometry["geometry_digest"],
+                  "metadata_sha256":digests, "source_path":CDN+"source/native-scientific-source.tar.gz",
+                  "archive_writer_sha256":source[folder+"electric_campaign.py"],
+                  "packer_sha256":source[folder+"electric_storage.py"], "scope":schema["scope"],
+                  "native_kernel_sha256":manifest["native_kernel_sha256"], "electric_sha256":manifest["electric_sha256"]}
+    return {"schema":"oph.reciprocal-seam.coupled.observer-archive.v2", "release":RELEASE,
+            "law":"Reciprocal Seam", "run":alias, "level":13 if alias=="level13" else 202,
+            "owners":manifest["reporting_owners"], "computed_owners":manifest["owners"], "maximum_cut":2,
+            "sample_owners":samples, "provenance":provenance,"row_schema":schema,
+            "manifest":CDN+run+"/manifest.json", "electric_receipt":CDN+run+"/material/electric-summary.json"}
+
+
+def face_tick(run, tick):
+    if run != FIELD_RUN:
+        raise Unsupported("The separate face-field instrument is registered on the radius-3000 Level 202 run")
+    root = run+"/face-field/"
+    manifest = metadata(root+"manifest.json")
+    if tick > manifest["ticks"]:
+        raise Absent("Face tick beyond the recorded field experiment")
+    lo, hi = struct.unpack("<2Q", fetch(root+"offsets.u64", 8*tick, 16))
+    if not 0 < hi-lo <= 131072 or hi > manifest["files"]["ticks.ndjson"]["bytes"]:
+        raise RuntimeError("Invalid archived face-tick byte range")
+    fields = json.loads(fetch(root+"ticks.ndjson", lo, hi-lo))
+    if fields["tick"] != tick:
+        raise RuntimeError("Indexed face tick disagrees with the recorded tick")
+    base = int(manifest["key_offset_base"])
+    return {"release": RELEASE, "run": run, "clock": "source-free face step",
+            "step": manifest["field_step"], "unit": manifest["unit"],
+            "denominator": manifest["denominator"], "manifest": CDN+root+"manifest.json",
+            "oriented_receiver_pairs": [[str(base+int(a)), str(base+int(b))]
+                                        for a,b in manifest["receivers_by_offset"]], **fields}
 
 
 def record(origin, value, slot, version, peers, base):
@@ -212,7 +344,7 @@ def journal(run, owner, version, offset, limit):
         seal = latest+1
         if version > seal:
             raise Absent("Version beyond the local seal")
-        peers = struct.unpack("<III",fetch(root+"neighbors.u32",12*owner,12))
+        peers = struct.unpack("<III",fetch(f"{run}/material/neighbors.u32",12*owner,12))
         hits = [(o,v) for o,v in enumerate(vals) if v != 65535 and v>>4 == version]
         readings = [record(o,(v>>2)&3,v&3,version,peers,0) for o,v in hits[offset:offset+limit]]
         total = len(hits)
@@ -291,14 +423,34 @@ def handler(event, context):
         if route == "GET /v3":
             if q:
                 raise ValueError("This route has no query parameters")
-            return answer(200,{"release":RELEASE,"runs":[{"id":r,"coverage":API+"/"+r} for r in RUNS],
-                               "catalogue":CDN+"catalogue.json"})
-        if run not in RUNS:
+            extras = larger_runs()
+            return answer(200,{"release":RELEASE,"runs":[{"id":r,"coverage":API+"/"+r} for r in (*RUNS,*extras)],
+                               "catalogue":CDN+"catalogue.json","supplementary_catalogue":CDN+"supplementary.json"})
+        if route.startswith("GET /v2/"):
+            alias = run
+            run = {"level202":"level202-r2582","level13":"level13"}.get(alias)
+            if run is None:
+                raise Absent("Unknown archived run")
+            if route == "GET /v2/{run}":
+                if q:
+                    raise ValueError("This route has no query parameters")
+                return answer(200,legacy_coverage(run, alias))
+            if set(q)-{"round"} or route not in ("GET /v2/{run}/rows/{id}","GET /v2/{run}/observers/{id}"):
+                raise ValueError("Use a native observer or reporting ordinal and the material round")
+            cut = number(q.get("round",["2"])[0])
+            if cut > 2:
+                raise ValueError("Available material cuts are 0, 1 and 2")
+            return answer(200, material(run, number(args["id"]), "/rows/" in route, cut, alias))
+        if run not in RUNS and (not re.fullmatch(r"level202-r[1-9][0-9]{3,5}", run or "") or run not in larger_runs()):
             raise Absent("Unknown archived run")
         if route == "GET /v3/{run}":
             if q:
                 raise ValueError("This route has no query parameters")
             return answer(200,coverage(run))
+        if route == "GET /v3/{run}/face-field/{tick}":
+            if q:
+                raise ValueError("This route takes a face tick only")
+            return answer(200, face_tick(run, number(args["tick"])))
         if route in ("GET /v3/{run}/rows/{id}", "GET /v3/{run}/observers/{id}"):
             if set(q)-{"round"}:
                 raise ValueError("Only the material round parameter is supported")

@@ -275,7 +275,7 @@ def read_disk(arrays, chart_map, weights, tables, level, histories=None):
 
 def run(large10,large202,calibrations,table_binary):
     tables=response_tables(table_binary)
-    ident = json.loads((RUNS/"level13-material-identity.json").read_text())
+    ident = json.loads((RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json").read_text())
     check_file(calibrations/"manifest.json",ident["archived_manifest_sha256"])
     manifest = json.loads((calibrations/"manifest.json").read_text())
     table_hash = manifest["provenance"]["metadata_sha256"]["tables.json"]

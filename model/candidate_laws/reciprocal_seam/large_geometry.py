@@ -1,4 +1,4 @@
-"""Write the native whole-sphere geometry for a selected v3 observer run.
+"""Write the native whole-sphere geometry for the registered Reciprocal Seam observer run.
 
 Usage from the RER root: python3 -B -m model.candidate_laws.reciprocal_seam.large_geometry
 LEVEL OUTPUT_DIRECTORY. The published pilot root and the native simulator fix

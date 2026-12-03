@@ -1,12 +1,13 @@
-"""Compare the guide's range evidence with the same cells' native clock receipts."""
+"""Reproduce the archived radial guide and native clock comparison on the original Level 1 material cohort."""
 
 import json
-from hashlib import file_digest
+from hashlib import sha256
+from io import BytesIO
 from pathlib import Path
 
 import numpy as np
 
-from ..coupled.coupled_decode import decode_record
+from ...reciprocal_seam_history.source import archived_decoder, archived_run_bytes
 
 
 V3 = Path(__file__).resolve().parents[1]
@@ -16,14 +17,13 @@ PLANCK_TIME_S = 5.391247e-44
 
 def compare():
     readout = json.loads((V3 / "spacetime/radial-acquisition.json").read_text())
-    schema = json.loads((V3 / "coupled/row_schema.json").read_text())
-    archive = V3 / "runs/level1-seed2026120113.npz"
-    with archive.open("rb") as stream:
-        if file_digest(stream, "sha256").hexdigest() != readout["native_archive_sha256"]:
-            raise ValueError("Guide and native receiver records belong to different preparations")
+    decode_record, schema = archived_decoder()
+    archive = archived_run_bytes("level1-seed2026120113.npz")
+    if sha256(archive).hexdigest() != readout["native_archive_sha256"]:
+        raise ValueError("Radial guide and native clock records differ from the archived cohort")
 
     output = []
-    with np.load(archive) as native:
+    with np.load(BytesIO(archive)) as native:
         for endpoint in readout["added_path_experiment"]["endpoint_results"]:
             receiver = endpoint["receiver"]
             experiments = sorted(endpoint["tests"], key=lambda test: test["held_chain_hops"])

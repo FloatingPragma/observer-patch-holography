@@ -1,4 +1,7 @@
-"""Join every published footprint to its strict repairs and stated entropy registers."""
+"""Join every published footprint to its strict repairs and stated entropy registers.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import csv
 import gzip
 from collections import Counter
@@ -30,6 +33,8 @@ def sha256(path):
 
 
 def fetch_checked(path, url, digest):
+    if not path.is_file() and url.startswith(ROOT + "20261201-"):
+        raise FileNotFoundError(f"Historical analysis requires the private archive member {path} (SHA-256 {digest})")
     if not path.is_file():
         path.parent.mkdir(parents=True, exist_ok=True)
         with NamedTemporaryFile(dir=path.parent, delete=False) as temp:

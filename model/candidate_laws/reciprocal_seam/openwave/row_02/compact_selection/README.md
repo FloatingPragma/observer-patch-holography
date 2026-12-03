@@ -1,5 +1,7 @@
 # Can a native birth or a later exchange reach the compact mode?
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../../coupled/ELECTRIC_READERS.md)
+
 **Row 2 is open on Reciprocal Seam.** The held-out 1,021.62 keV reading applies to a compact mode with exchange energy 3. An inward transfer and a local selection produce that mode. For the archived, untouched gateway launches, its weight is exactly zero at birth and stays zero during the homogeneous exchange used to weigh it. [Weighing and release records](../defect_comparison/electron_decision/ow02.json) · [Full audit](result.json)
 
 ## Which records were checked?
@@ -23,7 +25,7 @@ Native primary service on the formed singles restores their local material throu
 
 ## What changes the result?
 
-An isolated internal exchange from the forming mouth to an adjacent interior port can change that weight. Of 3,300 directed mouth-to-neighbour contacts across the 220 layouts, 2,160 mix the two subspaces when run alone. Across the catalogue the registered inward target has exact compact weight (1/3). Multiplying by the (1/2) probability of the partner's upper signal gives acceptance (1/6) per original birth. The compact return is stable after the instrument stops. This identifies the operation that brings the original charge into the weighed mode. The existing anchor test therefore applies to the prepared compact excitation. A successful native route would have to provide an operation that changes the measured compact weight from zero on the same excitation, or a separate native energy measurement for the excitation that the law holds. [Inward-swap and selection experiment](https://ldc.floatingpragma.ai/campaign-herald.html?board=l202&id=4293383343&operation=source&herald=true)
+An isolated internal exchange from the forming mouth to an adjacent interior port can change that weight. Of 3,300 directed mouth-to-neighbour contacts across the 220 layouts, 2,160 mix the two subspaces when run alone. Across the catalogue the registered inward target has exact compact weight (1/3). Multiplying by the (1/2) probability of the partner's upper signal gives acceptance (1/6) per original birth. The compact return is stable after the instrument stops. This identifies the operation that brings the original charge into the weighed mode. The existing anchor test therefore applies to the prepared compact excitation. A successful native route would have to provide an operation that changes the measured compact weight from zero on the same excitation, or a separate native energy measurement for the excitation that the law holds. [Inward-swap and selection experiment (archived apparatus source)](https://github.com/muellerberndt/large-defect-collider/blob/65227738cf94125d9d795f996941efe260d80925/docs/LSS/campaign-herald.html)
 
 From RER, pass the collider data directory and the Level 202 material directory with the five authenticated arrays:
 

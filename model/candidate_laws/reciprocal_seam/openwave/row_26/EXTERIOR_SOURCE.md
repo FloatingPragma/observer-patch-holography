@@ -70,7 +70,7 @@ The result-level replay uses Python 3 and NumPy. Run the following in this direc
 python3 exterior_source_probe.py --audit
 ```
 
-The native regeneration also needs a C++17 compiler and the experiment's existing model dependencies. Run from the repository root. The [published source bundle](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/source.tar.gz) contains `producer/tables.bin`. The loader checks its SHA-256 digest `7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a`. Without a table path the script rebuilds the binary locally and applies the same byte-level check.
+The native regeneration also needs a C++17 compiler and the experiment's existing model dependencies. Run from the repository root. The [deposited compressed calibration](../../coupled/tables.bin.gz) supplies the original `producer/tables.bin` after gzip decompression. The loader checks its SHA-256 digest `7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a`. Without a table path the script rebuilds the binary locally and applies the same byte-level check.
 
 ```sh
 python3 -m model.candidate_laws.reciprocal_seam.openwave.row_26.exterior_source_probe --verify --tables /path/to/producer/tables.bin

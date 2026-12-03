@@ -106,6 +106,23 @@ class DefaultRunTest(TestCase):
         self.assertFalse(compare_with_stored(run, rows, "0" * 64)["journal_match"])
         self.assertFalse(compare_with_stored(run, rows[::-1], run["journal_sha256"])["primary_rows_match"])
 
+    def test_the_electric_release_checks_terminal_bits_and_charge_draws(self):
+        from .coupled.native import PILOT_SEED
+        from .runner import compare_with_stored, stored_run
+        from .runs.replay import verify_electric_sphere
+
+        receipt = stored_run(2, PILOT_SEED)
+        with np.load(Path(__file__).resolve().parent / "runs" / receipt["archive"], allow_pickle=False) as archive:
+            arrays = dict(archive)
+        rows = arrays["primary_rows"].copy()
+        owner = np.flatnonzero((rows[:,22] == 1) & (rows[:,2] == 1))[0]
+        rows[owner,31] ^= 1
+        self.assertFalse(compare_with_stored(receipt, rows, receipt["journal_sha256"])["primary_rows_match"])
+        self.assertEqual(verify_electric_sphere(arrays), receipt["electric_summary"]["electric_sha256"])
+        arrays["electric"][owner,5] += 1
+        with self.assertRaises(ValueError):
+            verify_electric_sphere(arrays)
+
     def test_a_platform_whose_detector_table_differs_checks_the_archived_run(self):
         from contextlib import redirect_stdout
         from io import StringIO

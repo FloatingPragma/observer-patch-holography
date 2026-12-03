@@ -15,21 +15,118 @@
     3,
     65536
   ],
-  "release": "20261201-versioned-v3",
-  "base_release": "20261201-coupled-v2",
+  "complete_graph_census": {
+    "owners": 1310720,
+    "enrolled_seams": 1727513,
+    "components": 2844,
+    "implied_origin_memberships": 1708957472488,
+    "size_multiplicities": [
+      [
+        1,
+        2375
+      ],
+      [
+        2,
+        365
+      ],
+      [
+        3,
+        81
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        1307271,
+        1
+      ]
+    ]
+  },
+  "release": "20261203-electric-seams-v1",
+  "base_release": "20261203-electric-seams-v1",
   "level": 8,
   "base_seed": 2026120113,
-  "reporting_owners": 1310720,
-  "buffered_owners": 1310720,
-  "observer_native_address": "0",
   "key_offset_base": "0",
-  "scope": "Preselected observer 0's complete history and closure seal on the complete level-8 sphere.",
+  "observer_native_address": "0",
+  "reporting_owners": 1310720,
   "closure_certified": true,
   "seal_version": 1536,
-  "method": "Exact per-origin arrival and lowest-slot supplier on all mutually enrolled native gateways. The farthest source was propagated forward in two distinct sender orders. The first twelve receiver versions were separately executed under two asynchronous schedules.",
+  "remote_origin_readings": 1307270,
+  "snapshots_including_home_and_seal": 1537,
+  "productive_commits": 1535,
+  "closure_commits": 1,
+  "origins_per_update": {
+    "first_update": 3,
+    "peak_count": 1372,
+    "first_peak_version": 561,
+    "last_productive_count": 1
+  },
+  "clock_readout": {
+    "selected_owner_native_terminal": {
+      "status": "receiver_protects_formed_stock",
+      "route_slot": 1,
+      "dependency_certificate": true,
+      "reader": "matter only, with all electric links unread; the receiver applies the raw turn or inverse-chart compensation before the return exchange",
+      "receiver_comparison_copies": []
+    },
+    "v3_updates_with_paired_clock_sample": 0,
+    "sphere_native_terminal_acquisitions": 237464,
+    "positive_control_selection": "Lowest native ID with an acquired terminal appointment",
+    "positive_control_owner": 5,
+    "positive_control_terminal": {
+      "status": "acquired",
+      "route_slot": 1,
+      "dependency_certificate": true,
+      "reader": "matter only, with all electric links unread; the receiver applies the raw turn or inverse-chart compensation before the return exchange",
+      "signed_chart_index": 30,
+      "source_mouth": 3,
+      "receiver_mouth": 0,
+      "launched_address": 3,
+      "received_address": 0,
+      "trial_index": 133,
+      "clock_exposure_pi_over_six": [
+        98,
+        182
+      ],
+      "clock_port_zero_clicks": {
+        "raw_return_cosine": 0,
+        "raw_return_sine": 1,
+        "corrected_return_cosine": 0,
+        "corrected_return_sine": 1
+      },
+      "signed_collar_control": {
+        "initial_phase": "-i",
+        "copy_orientation": false,
+        "positive_reunion": false
+      },
+      "held_code_analyzer": 1,
+      "joint_plus": [
+        1,
+        1
+      ],
+      "receiver_comparison_copies": []
+    },
+    "clock_relation": "The two booked material exposures use the independent spatial hand in the electric release. Journal updates and closure seals have no paired material-clock sample."
+  },
   "native_input_provenance": {
-    "release": "20261201-coupled-v2",
-    "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "release": "20261203-electric-seams-v1",
+    "level": 8,
+    "seed": 2026120113,
+    "owners": 1310720,
+    "kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
     "boundary_header_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
     "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
     "geometry_sha256": {
@@ -37,9 +134,44 @@
       "reverse.u8": "3edfb6fc0dc14f9124e1a5b60cde4401c56d53ccc1bff00153e8fd6a1ad4f66b",
       "ports.u8": "cfec7593d09cf122aa380e0f63c64caec0468ef69ffd1015c981b7984b608b5a"
     },
-    "rows_sha256": "8cfda2a3b43ba1e30a7eaa1cd5c7583dbf7b25485ac523f18455b1b53ebdc254"
+    "rows_sha256": "66e3029520a3a951f829b6afdc4c2e1d593d7e5734b511e51afe0fe836d8331f",
+    "summary_sha256": "1f090933c1cd1a6ad1d71b53499a5079354477c200a6ba6082250ab5fcdfafdb",
+    "row_bytes": 48,
+    "rows_file_bytes": 62914560,
+    "material_execution_seconds": 0.56,
+    "electric_sha256": "941b24acb8ef2ae9554adf3f51e7900ef467cdf8c384907e672e55a4ad196453",
+    "electric_record_bytes": 8
   },
-  "enrolled_seams_on_sphere": 1727513,
+  "native_geometry": {
+    "level": 8,
+    "owners": 1310720,
+    "coverage": "complete native sphere",
+    "chunk_owners": 32768,
+    "geometry_sha256": {
+      "neighbors.u32": "7c6fdccacd61887d70e4138d8a30e23966d591088044e76e69e766b4122422e3",
+      "reverse.u8": "3edfb6fc0dc14f9124e1a5b60cde4401c56d53ccc1bff00153e8fd6a1ad4f66b",
+      "ports.u8": "cfec7593d09cf122aa380e0f63c64caec0468ef69ffd1015c981b7984b608b5a"
+    },
+    "geometry_bytes": {
+      "neighbors.u32": 15728640,
+      "reverse.u8": 3932160,
+      "ports.u8": 3932160
+    },
+    "gateway_clashes_repaired_by_native_assignment": 0,
+    "numerically_fragile_gateway_choices": 0,
+    "all_reciprocal_slots_and_rooted_gateway_ids_rechecked": true,
+    "native_geometry_sources_sha256": {
+      "bigboard.py": "4d2dda5c3b30721d0dcf3e9b5f4cd69c7298411274ff4ce616793b7924c5ea90",
+      "boards.py": "14186325d771bd8c76a0d15497277a421a4aa117ea9494a63fb15600e2c29728"
+    },
+    "elapsed_seconds": 0.63,
+    "peak_rss_bytes": 918859776
+  },
+  "native_primary_seams": {
+    "strict": 56001,
+    "quiet": 1671512,
+    "abstained": 238567
+  },
   "load_counts": [
     186402,
     933737,
@@ -63,19 +195,19 @@
       "c8288185efaaf10f8dd907344dc0c63b422a47774edd5a3bb173818fc18b65e8"
     ]
   },
+  "selected_kernel_elapsed_seconds": 0.241,
+  "selected_kernel_sha256": "f77d559cf8b2faf9e8522edb6a91951ef2189eb5dadfa60e3e1dc19177a343e4",
   "journal": "level8-observer0-journal.npz",
-  "journal_file_bytes": 791596,
   "journal_file_sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
+  "journal_file_bytes": 791596,
   "raw_origin_rows_sha256": "f7ceb6d1bb7c4588de7d67b7692d671ee522131b0b06eb90d80838376ae82013",
   "route": "level8-observer0-route.txt.gz",
-  "route_file_sha256": "34e2fe2b2a9dffd35b42cd65603dfe8de3e0e876be1d270230f0868dc6847d21",
+  "route_file_sha256": "cf2fea98db6e3fc75faec26fe31ce3759a1d8701ee8c64ad0c6032cd3eff98d4",
   "route_columns": [
     "receiving_key_offset",
     "receiving_version",
     "receiving_native_slot",
     "supplying_key_offset"
   ],
-  "journal_codec": "NPZ sorted native origin IDs as offset_delta. Cumulative version_delta is first arrival. port_and_load divmod 4 gives receiving port and measured load. Slot 3 is the local origin. The nonlocal supplier version is the arrival version minus one.",
-  "full_primary_elapsed_seconds": 4.727,
-  "selected_kernel_elapsed_seconds": 0.664
+  "scope": "Complete material preparation and full enrolled-component census. The selected observer's entire journal is evaluated by the proved first-arrival relation. Opposite local dispatches check its first versions and independent forward replays of its farthest tag check all links to that origin. Membership totals across components follow from the finite consensus theorem."
 }

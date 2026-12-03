@@ -13,7 +13,7 @@ import sympy as sp
 
 from model.experiments.joined_seam.replay import DOUBLE, VACANT, WEAK_DOWN, WEAK_UP
 from tools.strict_json import load
-from ....v3.thermal_probes.work.work_probe import INITIAL_WEIGHT, MAX_WEIGHT
+from ....thermal_probes.work.work_probe import INITIAL_WEIGHT, MAX_WEIGHT
 from ...receipts import matches
 from ...row_01.regional_moments import PAULI, calibrated_turns
 from ...row_04.free_meter import effects
