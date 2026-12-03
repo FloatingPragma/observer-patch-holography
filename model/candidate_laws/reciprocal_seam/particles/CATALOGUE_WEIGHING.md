@@ -23,7 +23,7 @@ On selected fixtures a separate colour preparation supplies a measured differenc
 
 ## Static release and audit
 
-The original release used content-addressed gzip shards and a manifest in each catalogue. The historical exporter checks the retained census and writes or verifies only an explicitly chosen archive directory. Those constituent-energy and inertia measurements retain their original preparation and are available in the archived research source. The LDC excitation catalogue uses only persistent formations extracted from the electric radius-7904 acquisition. That run supplies primary and booked electric readings, with no acquisition of constituent or whole-footprint mass. [Electric release and measurements](../RUNS.md)
+The original release used content-addressed gzip shards and a manifest in each catalogue. The historical exporter checks the retained census and writes or verifies only an explicitly chosen archive directory. Those constituent-energy and inertia measurements retain their original preparation and are available in the archived research source. The LDC excitation catalogues use persistent formations extracted from the three electric Level 202 acquisitions at radii 2,582, 3,000 and 7,904. Each run supplies primary and booked electric readings. A constituent or whole-footprint mass requires its own calibrated reading on that preparation. [Electric release and measurements](../RUNS.md)
 
 Rebuild and verify from the RER checkout:
 

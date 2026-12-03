@@ -1,7 +1,7 @@
 {
   "run": "level202-r7904",
   "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
-  "reader_sha256": "f0b003cf3f0b590719a850e5a70b3b7b42fd51ca185eead3ad515aa81588baac",
+  "reader_sha256": "bfeedeb14715573c2984c9ee516988c9a48d15855e18a0e88339c09ee08a4b66",
   "matches": [
     {
       "smaller_run": "level202-r2582",
@@ -31,7 +31,10 @@
           ],
           "formation_rank": 22,
           "primary_flux_thirds": 0,
+          "initial_charge_thirds": 0,
+          "settled_charge_thirds": 0,
           "terminal_record": "lower_z",
+          "large_booking_disposition": "third_in_core",
           "distinct_receiver_count": 1
         },
         {
@@ -43,7 +46,10 @@
           ],
           "formation_rank": 5,
           "primary_flux_thirds": 0,
+          "initial_charge_thirds": -3,
+          "settled_charge_thirds": -3,
           "terminal_record": "transverse",
+          "large_booking_disposition": "third_in_core",
           "distinct_receiver_count": 1
         },
         {
@@ -55,7 +61,10 @@
           ],
           "formation_rank": 36,
           "primary_flux_thirds": -3,
+          "initial_charge_thirds": 0,
+          "settled_charge_thirds": -3,
           "terminal_record": "no_booked_terminal",
+          "large_booking_disposition": "no_terminal_acquisition",
           "distinct_receiver_count": 0
         }
       ]
@@ -88,7 +97,10 @@
           ],
           "formation_rank": 13,
           "primary_flux_thirds": 0,
+          "initial_charge_thirds": 0,
+          "settled_charge_thirds": 0,
           "terminal_record": "no_booked_terminal",
+          "large_booking_disposition": "no_terminal_acquisition",
           "distinct_receiver_count": 0
         },
         {
@@ -100,7 +112,10 @@
           ],
           "formation_rank": 1,
           "primary_flux_thirds": 3,
+          "initial_charge_thirds": -3,
+          "settled_charge_thirds": 0,
           "terminal_record": "lower_z",
+          "large_booking_disposition": "third_in_core",
           "distinct_receiver_count": 1
         },
         {
@@ -112,7 +127,10 @@
           ],
           "formation_rank": 6,
           "primary_flux_thirds": 0,
+          "initial_charge_thirds": 0,
+          "settled_charge_thirds": 0,
           "terminal_record": "no_booked_terminal",
+          "large_booking_disposition": "no_terminal_acquisition",
           "distinct_receiver_count": 0
         }
       ]

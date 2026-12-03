@@ -104,14 +104,18 @@ aboutit au même journal. [Spécification de la loi](model/candidate_laws/recipr
   lecture. Les journaux natifs seuls ne fixent pas une géométrie physique
   unique.
   [Tests d’espace-temps et de champs](model/candidate_laws/reciprocal_seam/spacetime/README.md)
-- **Des particules qui tiennent.** Une réparation laisse deux unités simples qui
-  partagent une paire faible, et une preuve montre que chaque contact ultérieur
-  rend la paire intacte. Des détecteurs aux deux extrémités trouvent des signes
-  opposés dans 45 696 comparaisons sur 45 696 sur des sphères complètes et
-  42 240 sur 42 240 dans la région de niveau 202 ; sans le registre commun,
-  l’accord tombe à la moitié. Un observateur qui ignore où les paires se sont
-  formées retrouve les 20 paires d’une petite sphère aux coutures où elles sont
-  nées, et deux unités voisines se lient par une unité d’échange d’énergie.
+- **Des particules qui tiennent.** Une réparation laisse deux unités simples
+  avec une corrélation faible et électrique conjointe. Lues avec le flux
+  électrique de la couture qui les relie, les deux unités donnent des signes
+  opposés sur les trois axes, et une preuve montre que chaque contact ordinaire
+  ultérieur préserve cette lecture. Des détecteurs qui lisent les deux unités
+  seules trouvent des signes opposés sur un axe et un accord environ une fois
+  sur deux sur les deux autres ; dans la région de niveau 202, les partenaires
+  d’origine lisent des signes opposés dans 119 comparaisons sur 119 sur cet
+  axe. Dans une réexécution sur une petite sphère, un contrôle qui échange la
+  matière aux contacts calmes ne laisse que cinq paires sur vingt à leur lieu
+  de naissance, contre vingt sous la loi, et deux unités voisines se lient par
+  une unité d’échange d’énergie.
 - **Les charges du Modèle standard.** Des compteurs dans la région de niveau
   202 lisent les charges du Modèle standard sur le propre code à cinq niveaux de
   la loi : −0,99647 pour une moitié de paire faible de type lepton, −0,00023
@@ -131,10 +135,9 @@ aboutit au même journal. [Spécification de la loi](model/candidate_laws/recipr
   copies pèsent 1,9993 fois une seule (intervalle à 99 % : 1,952–2,046).
 - **Les forces du Modèle standard dans chaque cellule.** Les douze ports donnent
   douze courants qui se referment exactement sur su(3) ⊕ su(2) ⊕ u(1), l’algèbre
-  des forces forte, faible et électromagnétique. Les observateurs de la sphère
-  de 1,3 milliard les résolvent toutes les douze dans 34,5 millions de lectures
-  de détecteurs, et les trois niveaux de couleur portent un tiers de l’unité
-  faible de charge. [Forces](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html)
+  des forces forte, faible et électromagnétique. Un étalonnage de détecteur qui
+  garde ses cartes de ports étiquetées les distingue toutes les douze, et les
+  trois niveaux de couleur portent un tiers de l’unité faible de charge. [Forces](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html)
 - **Une horloge dans chaque cellule.** Deux modes de chaque cellule tournent à un
   rythme fixé par sa géométrie, (5 − √5)/2 = 1,381966. Les observateurs d’une
   sphère de 21 millions lisent 1,38200 dans leurs propres clics de détecteur, et

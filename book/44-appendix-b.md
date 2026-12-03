@@ -66,6 +66,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Eigenvalue.** A grid of weights usually swings a direction round to point somewhere else. Where it merely stretches or shrinks one, that direction is the grid's own, and the factor is its eigenvalue.
 
+**Electric flux.** The number with a direction that every seam of the simulated screen carries as its account of charge. The two ends of a seam read it with opposite signs, and each repair shifts it by exactly the charge that crossed, so observers on a closed ring around a region whose fluxes started balanced against its charges add up the fluxes on their seams and read the charge inside.
+
 **Energy.** The quantity that generates a region's clock evolution. When the region is thermal, its own modular flow is that evolution rescaled by the inverse temperature, so the generator is minus the logarithm of the state times the temperature, up to an additive constant. A particle's rest energy is the excess maintenance of its core, read on the same clock.
 
 **Entanglement.** Content living in the relation between two halves of a thing rather than in either half. Cut a definite whole in two, look at one side alone, and what comes back is vague by exactly the amount the cut severed.
