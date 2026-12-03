@@ -52,7 +52,7 @@ def prepare_portfolio(gateway, stocks, source, graph, references):
     """Apply the herald to each sharp three-colour preparation and sum the observed divergences."""
     a, b, _, _, _, outward = gateway
     double = (a, b)[stocks.index(DOUBLE)]
-    parent = dict(nx.bfs_predecessors(graph, double, sort_neighbors=sorted))
+    parent = {child: site for site, child in nx.bfs_edges(graph, double, sort_neighbors=sorted)}
     edges = sorted(tuple(sorted(e)) for e in graph.edges)
     total = defaultdict(int)
     copies = len(references)
