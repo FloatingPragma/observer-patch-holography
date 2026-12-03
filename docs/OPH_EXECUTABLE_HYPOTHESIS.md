@@ -97,10 +97,10 @@ the theorems consume in addition are work in progress.
 
 | Observable | What the law's records have to supply |
 | --- | --- |
-| Clocks | A clock reading at each journal update, so that versions acquire durations, and clock comparisons between moving observers. |
-| Particles | Physical spin, coupling to an independently calibrated electric field, rest energy and generation of the weak-doublet components; free travel of a released excitation. |
-| Forces | A released transverse signal detected at two ranges, a link-phase response that selects the physical gauge group, and a colour-singlet energy at several separations. |
-| Gravity | Proper areas and volumes surveyed by the observers, regional entropy and independently measured stress on the same balls, and the refinement bounds of the matched-regional theorem. |
+| Clocks | An independent physical frequency recorded beside the cell clock, which fixes seconds per pulse (the clock calibration transfers from level 10 to the level-202 region at 0.1% resolution), and clock comparisons between moving observers. |
+| Particles | Spatial spin and exchange statistics of the measured charge candidates, their free travel, and their weighing: a recoil after a measured push or a measured cost of preparing the excitation from empty space, because native records cannot fix an energy per unit of load. |
+| Forces | A released transverse signal timed at two ranges with two polarizations (a prepared electric pulse is measurable two gateways away), a link-phase response that selects the physical gauge group, and a colour-singlet energy at several separations. |
+| Gravity | Proper areas and volumes surveyed by the observers, regional entropy and independently measured stress on the same balls, a source-dependent change in surveyed areas, clock ratios or free-probe separations (the tested echo timings and exterior clocks show none), and the refinement bounds of the matched-regional theorem. |
 | Independent comparison | Complete joint observations and interventions, input ancestry, uncertainties and rejection criteria compared with independent measurements. |
 
 These requirements are conjunctive. An exact identity, a finite transition,

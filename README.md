@@ -81,17 +81,31 @@ comparisons happen, every observer ends up with the same history.
   distance and predicted a third reading. The native journals alone do not
   fix a unique physical geometry.
   [Spacetime and field tests](model/candidate_laws/reciprocal_seam/spacetime/README.md)
-- **Excitations that hold together.** An observer comparing local detector
-  readings found all 20 weak pairs at their birth sites after release on a
-  small sphere. A control that swapped the material at quiet contacts left
-  only five there. This establishes local stability over the tested contacts.
+- **Excitations that hold together.** A repair leaves two single units that
+  share a weak pair, and a proof shows that every later contact hands the pair
+  back unchanged. Detectors at both ends find opposite signs in 45,696 of
+  45,696 comparisons on complete spheres and 42,240 of 42,240 in the level-202
+  region. An observer comparing local detector readings found all 20 weak pairs
+  at their birth sites after release on a small sphere; a control that swapped
+  the material at quiet contacts left only five there.
   [Particle stability experiment](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
-- **Candidates across the Standard Model.** The Large Defect Collider lists
-  Level 202 candidates for leptons, quarks and bosons. Some are tagged defects
-  and others are test preparations based on catalogue footprints. Several
-  species can give the same readings, so these are candidate matches.
+- **Candidates across the Standard Model.** Meters in the level-202 region read
+  the Standard Model charges on the law's own five-level code: −0.99647 for a
+  lepton-like half of a weak pair, −0.00023 for its neutral partner, and
+  +0.66453, −0.33026, −0.66266 and +0.33744 for the four quark-like colour
+  fillings, whose colour Casimir 4/3 separates from the sextet's 10/3. The
+  Large Defect Collider, the public simulator of the level-202 region, lists
+  candidates for leptons, quarks and bosons; several species can give the same
+  readings, so these are candidate matches.
   [Explore the collider](https://ldc.floatingpragma.ai/) ·
   [Standard Model candidates](https://ldc.floatingpragma.ai/standard-model.html)
+- **What mass is.** Mass is the energy an excitation holds above empty space,
+  in its own rest frame. Every write of the law conserves the total load, and a
+  proof shows that no native record can see an energy added per unit of load:
+  weighing an excitation takes a push and its recoil, or the measured cost of
+  making it from empty space. For a compact excitation prepared in the
+  level-202 region, two copies weigh 1.9993 times one (99% interval
+  1.952–2.046).
 - **The Standard Model's forces in every cell.** The twelve ports give twelve
   currents that close on exactly su(3) ⊕ su(2) ⊕ u(1), the algebra of the strong,
   weak and electromagnetic forces. Observers on the 1.3-billion sphere resolve
@@ -100,7 +114,9 @@ comparisons happen, every observer ends up with the same history.
   [Forces](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html)
 - **A clock in every cell.** Two modes of each cell turn at a rate its geometry
   fixes, (5 − √5)/2 = 1.381966. Observers on a sphere of 21 million read 1.38200
-  from their own detector clicks.
+  from their own detector clicks, and a clock calibrated on that sphere predicts
+  all 32 held-out clock counts in the level-202 region, where a rate changed by
+  0.1% fails.
 
 ## The theorem stack
 
@@ -112,7 +128,8 @@ Under stated premises, the finite theorems give:
   [Consensus paper](paper/reality_as_consensus_protocol.pdf)
 - **Spacetime as a description.** Every finite set of the observers' readouts
   has a description as a relativistic continuum with three space dimensions and
-  one time. [Spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  one time. In the level-202 region the causal records of the central observer
+  embed exactly in 2+1 and 3+1 dimensions, and one space dimension is excluded. [Spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **The rules of quantum measurement.** Completed records obey the Born rule,
   repeatable measurement and the Tsirelson bound on Bell correlations.
   [Finite quantum event algebras](extra/machine_checked_finite_event_algebras.pdf)
@@ -133,13 +150,16 @@ Under stated premises, the finite theorems give:
 
 ## Research status
 
-Reciprocal Seam passes its finite agreement and gauge tests exactly. Identifying
-the persistent excitations as freely travelling particles in the reconstructed
-continuum calls for measurements of motion, spatial spin and rest energy on
-the same excitation. The photon needs a released signal caught at two distances,
-and gravity needs a survey of areas and volumes by the observers themselves.
+The reciprocal seam law passes its finite agreement and gauge tests exactly.
+Identifying the persistent excitations as freely travelling particles in the
+reconstructed continuum calls for measurements of motion, spatial spin and
+weighing on the same excitation. The photon needs a released signal timed at
+two distances, and gravity needs a survey of areas and volumes around a source
+by the observers themselves.
 Every run is public with checksums in the
 [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html),
+the level-202 region can be explored in its
+[public simulator](https://ldc.floatingpragma.ai/),
 and the law is tested against the 31 criteria of
 [OpenWave](https://github.com/openwave-labs/openwave), an open platform that runs
 candidate models side by side.
