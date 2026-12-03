@@ -1,0 +1,3311 @@
+{
+  "shots_per_meter": 1048576,
+  "simultaneous_99_percent_bins": 1554,
+  "exterior_outcomes": [
+    "zero",
+    "one",
+    "two"
+  ],
+  "center_outcomes": [
+    "zero",
+    "one_in_prepared_mode",
+    "one_orthogonal",
+    "two"
+  ],
+  "fixtures": [
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "active_path": [
+        1431127786,
+        1431127787,
+        1431127785
+      ],
+      "launch_port": 0,
+      "parked_source_cell": 1431127700,
+      "archived_appointment_classes_along_path": [
+        0,
+        0
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "exterior_counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_inside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_outside": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.0118573,
+            0.0118573
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 4,
+          "exterior_counts": {
+            "first": [
+              512990,
+              535586,
+              0
+            ],
+            "orthogonal": [
+              512590,
+              535986,
+              0
+            ],
+            "plus": [
+              512403,
+              536173,
+              0
+            ],
+            "plus_i": [
+              512906,
+              535670,
+              0
+            ],
+            "outside": [
+              512039,
+              536537,
+              0
+            ],
+            "parked_inside": [
+              513868,
+              534708,
+              0
+            ],
+            "parked_outside": [
+              512632,
+              535944,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1040817,
+              207,
+              7552
+            ],
+            "orthogonal": [
+              0,
+              1040235,
+              87,
+              8254
+            ],
+            "plus": [
+              0,
+              1040525,
+              150,
+              7901
+            ],
+            "plus_i": [
+              0,
+              1040567,
+              145,
+              7864
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4888064,
+            0.48883388
+          ],
+          "outside_vacuum": 0.48875133,
+          "all_central_sources_minus_outside_interval": [
+            -0.011571,
+            0.0130034
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 8,
+          "exterior_counts": {
+            "first": [
+              794787,
+              253789,
+              0
+            ],
+            "orthogonal": [
+              791960,
+              256616,
+              0
+            ],
+            "plus": [
+              793614,
+              254962,
+              0
+            ],
+            "plus_i": [
+              793595,
+              254981,
+              0
+            ],
+            "outside": [
+              788743,
+              259833,
+              0
+            ],
+            "parked_inside": [
+              785066,
+              263510,
+              0
+            ],
+            "parked_outside": [
+              784750,
+              263826,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1009028,
+              9138,
+              30410
+            ],
+            "orthogonal": [
+              0,
+              1018457,
+              2333,
+              27786
+            ],
+            "plus": [
+              0,
+              1013128,
+              6243,
+              29205
+            ],
+            "plus_i": [
+              0,
+              1013046,
+              6530,
+              29000
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.75605047,
+            0.75724817
+          ],
+          "outside_vacuum": 0.7519309,
+          "all_central_sources_minus_outside_interval": [
+            -0.0088249,
+            0.0176569
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 12,
+          "exterior_counts": {
+            "first": [
+              478106,
+              570470,
+              0
+            ],
+            "orthogonal": [
+              508560,
+              540016,
+              0
+            ],
+            "plus": [
+              492484,
+              556092,
+              0
+            ],
+            "plus_i": [
+              493141,
+              555435,
+              0
+            ],
+            "outside": [
+              440489,
+              608087,
+              0
+            ],
+            "parked_inside": [
+              348472,
+              700104,
+              0
+            ],
+            "parked_outside": [
+              349211,
+              699365,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              972263,
+              23491,
+              52822
+            ],
+            "orthogonal": [
+              0,
+              985005,
+              6016,
+              57555
+            ],
+            "plus": [
+              0,
+              976960,
+              16588,
+              55028
+            ],
+            "plus_i": [
+              0,
+              976617,
+              16646,
+              55313
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.45610849,
+            0.48449944
+          ],
+          "outside_vacuum": 0.41925222,
+          "all_central_sources_minus_outside_interval": [
+            0.0239934,
+            0.0767985
+          ],
+          "source_spread_lower": 0.0241317
+        },
+        {
+          "exposure": 16,
+          "exterior_counts": {
+            "first": [
+              698025,
+              350551,
+              0
+            ],
+            "orthogonal": [
+              719267,
+              329309,
+              0
+            ],
+            "plus": [
+              709151,
+              339425,
+              0
+            ],
+            "plus_i": [
+              708874,
+              339702,
+              0
+            ],
+            "outside": [
+              685757,
+              362819,
+              0
+            ],
+            "parked_inside": [
+              568147,
+              480429,
+              0
+            ],
+            "parked_outside": [
+              568029,
+              480547,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              949792,
+              52694,
+              46090
+            ],
+            "orthogonal": [
+              0,
+              997506,
+              14959,
+              36111
+            ],
+            "plus": [
+              0,
+              968409,
+              39070,
+              41097
+            ],
+            "plus_i": [
+              0,
+              968648,
+              38899,
+              41029
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.66550605,
+            0.68655739
+          ],
+          "outside_vacuum": 0.65376497,
+          "all_central_sources_minus_outside_interval": [
+            -0.0001714,
+            0.0438287
+          ],
+          "source_spread_lower": 0.0153465
+        },
+        {
+          "exposure": 20,
+          "exterior_counts": {
+            "first": [
+              868604,
+              179972,
+              0
+            ],
+            "orthogonal": [
+              848458,
+              200118,
+              0
+            ],
+            "plus": [
+              858878,
+              189698,
+              0
+            ],
+            "plus_i": [
+              858711,
+              189865,
+              0
+            ],
+            "outside": [
+              899689,
+              148887,
+              0
+            ],
+            "parked_inside": [
+              850071,
+              198505,
+              0
+            ],
+            "parked_outside": [
+              850064,
+              198512,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              889900,
+              70231,
+              88445
+            ],
+            "orthogonal": [
+              0,
+              956111,
+              21192,
+              71273
+            ],
+            "plus": [
+              0,
+              916173,
+              52967,
+              79436
+            ],
+            "plus_i": [
+              0,
+              916424,
+              52787,
+              79365
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.80930099,
+            0.82841507
+          ],
+          "outside_vacuum": 0.85765795,
+          "all_central_sources_minus_outside_interval": [
+            -0.0607222,
+            -0.0177805
+          ],
+          "source_spread_lower": 0.0143013
+        },
+        {
+          "exposure": 24,
+          "exterior_counts": {
+            "first": [
+              533080,
+              515496,
+              0
+            ],
+            "orthogonal": [
+              484844,
+              563732,
+              0
+            ],
+            "plus": [
+              509323,
+              539253,
+              0
+            ],
+            "plus_i": [
+              508014,
+              540562,
+              0
+            ],
+            "outside": [
+              632106,
+              416470,
+              0
+            ],
+            "parked_inside": [
+              289465,
+              759111,
+              0
+            ],
+            "parked_outside": [
+              290440,
+              758136,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              854593,
+              115734,
+              78249
+            ],
+            "orthogonal": [
+              0,
+              970013,
+              39530,
+              39033
+            ],
+            "plus": [
+              0,
+              895690,
+              94656,
+              58230
+            ],
+            "plus_i": [
+              0,
+              896113,
+              94147,
+              58316
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4626333,
+            0.50887353
+          ],
+          "outside_vacuum": 0.60276236,
+          "all_central_sources_minus_outside_interval": [
+            -0.1523176,
+            -0.0825609
+          ],
+          "source_spread_lower": 0.04109
+        }
+      ]
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "active_path": [
+        1430280585,
+        1430280587,
+        1430280586
+      ],
+      "launch_port": 0,
+      "parked_source_cell": 1430280579,
+      "archived_appointment_classes_along_path": [
+        0,
+        0
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "exterior_counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_inside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_outside": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.0118573,
+            0.0118573
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 4,
+          "exterior_counts": {
+            "first": [
+              512477,
+              536099,
+              0
+            ],
+            "orthogonal": [
+              511865,
+              536711,
+              0
+            ],
+            "plus": [
+              512872,
+              535704,
+              0
+            ],
+            "plus_i": [
+              512258,
+              536318,
+              0
+            ],
+            "outside": [
+              512380,
+              536196,
+              0
+            ],
+            "parked_inside": [
+              513352,
+              535224,
+              0
+            ],
+            "parked_outside": [
+              512276,
+              536300,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1040332,
+              131,
+              8113
+            ],
+            "orthogonal": [
+              0,
+              1040638,
+              195,
+              7743
+            ],
+            "plus": [
+              0,
+              1040202,
+              98,
+              8276
+            ],
+            "plus_i": [
+              0,
+              1040577,
+              152,
+              7847
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4888064,
+            0.48883388
+          ],
+          "outside_vacuum": 0.48875133,
+          "all_central_sources_minus_outside_interval": [
+            -0.0127907,
+            0.0123921
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 8,
+          "exterior_counts": {
+            "first": [
+              793131,
+              255445,
+              0
+            ],
+            "orthogonal": [
+              793489,
+              255087,
+              0
+            ],
+            "plus": [
+              792627,
+              255949,
+              0
+            ],
+            "plus_i": [
+              794231,
+              254345,
+              0
+            ],
+            "outside": [
+              788236,
+              260340,
+              0
+            ],
+            "parked_inside": [
+              785817,
+              262759,
+              0
+            ],
+            "parked_outside": [
+              784284,
+              264292,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1015277,
+              4538,
+              28761
+            ],
+            "orthogonal": [
+              0,
+              1010754,
+              8105,
+              29717
+            ],
+            "plus": [
+              0,
+              1017576,
+              2911,
+              28089
+            ],
+            "plus_i": [
+              0,
+              1013173,
+              6526,
+              28877
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.75605047,
+            0.75724817
+          ],
+          "outside_vacuum": 0.7519309,
+          "all_central_sources_minus_outside_interval": [
+            -0.0081251,
+            0.017803
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 12,
+          "exterior_counts": {
+            "first": [
+              500358,
+              548218,
+              0
+            ],
+            "orthogonal": [
+              484827,
+              563749,
+              0
+            ],
+            "plus": [
+              505913,
+              542663,
+              0
+            ],
+            "plus_i": [
+              493269,
+              555307,
+              0
+            ],
+            "outside": [
+              439287,
+              609289,
+              0
+            ],
+            "parked_inside": [
+              349038,
+              699538,
+              0
+            ],
+            "parked_outside": [
+              348181,
+              700395,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              979989,
+              11944,
+              56643
+            ],
+            "orthogonal": [
+              0,
+              973870,
+              20702,
+              54004
+            ],
+            "plus": [
+              0,
+              983671,
+              7744,
+              57161
+            ],
+            "plus_i": [
+              0,
+              976587,
+              16677,
+              55312
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.45610849,
+            0.48449944
+          ],
+          "outside_vacuum": 0.41925222,
+          "all_central_sources_minus_outside_interval": [
+            0.0242602,
+            0.077412
+          ],
+          "source_spread_lower": 0.0151977
+        },
+        {
+          "exposure": 16,
+          "exterior_counts": {
+            "first": [
+              713537,
+              335039,
+              0
+            ],
+            "orthogonal": [
+              701909,
+              346667,
+              0
+            ],
+            "plus": [
+              718273,
+              330303,
+              0
+            ],
+            "plus_i": [
+              709191,
+              339385,
+              0
+            ],
+            "outside": [
+              684967,
+              363609,
+              0
+            ],
+            "parked_inside": [
+              568878,
+              479698,
+              0
+            ],
+            "parked_outside": [
+              568354,
+              480222,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              981093,
+              28694,
+              38789
+            ],
+            "orthogonal": [
+              0,
+              958389,
+              46988,
+              43199
+            ],
+            "plus": [
+              0,
+              992697,
+              18871,
+              37008
+            ],
+            "plus_i": [
+              0,
+              968477,
+              39194,
+              40905
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.66550605,
+            0.68655739
+          ],
+          "outside_vacuum": 0.65376497,
+          "all_central_sources_minus_outside_interval": [
+            -0.0017284,
+            0.045132
+          ],
+          "source_spread_lower": 0.0106945
+        },
+        {
+          "exposure": 20,
+          "exterior_counts": {
+            "first": [
+              853300,
+              195276,
+              0
+            ],
+            "orthogonal": [
+              863200,
+              185376,
+              0
+            ],
+            "plus": [
+              850449,
+              198127,
+              0
+            ],
+            "plus_i": [
+              859274,
+              189302,
+              0
+            ],
+            "outside": [
+              898643,
+              149933,
+              0
+            ],
+            "parked_inside": [
+              849804,
+              198772,
+              0
+            ],
+            "parked_outside": [
+              849719,
+              198857,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              934476,
+              38775,
+              75325
+            ],
+            "orthogonal": [
+              0,
+              900644,
+              63402,
+              84530
+            ],
+            "plus": [
+              0,
+              950106,
+              26511,
+              71959
+            ],
+            "plus_i": [
+              0,
+              916194,
+              53024,
+              79358
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.80930099,
+            0.82841507
+          ],
+          "outside_vacuum": 0.85765795,
+          "all_central_sources_minus_outside_interval": [
+            -0.0592439,
+            -0.0177996
+          ],
+          "source_spread_lower": 0.0072488
+        },
+        {
+          "exposure": 24,
+          "exterior_counts": {
+            "first": [
+              496870,
+              551706,
+              0
+            ],
+            "orthogonal": [
+              521462,
+              527114,
+              0
+            ],
+            "plus": [
+              487891,
+              560685,
+              0
+            ],
+            "plus_i": [
+              508375,
+              540201,
+              0
+            ],
+            "outside": [
+              632668,
+              415908,
+              0
+            ],
+            "parked_inside": [
+              288176,
+              760400,
+              0
+            ],
+            "parked_outside": [
+              288806,
+              759770,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              928823,
+              71056,
+              48697
+            ],
+            "orthogonal": [
+              0,
+              870560,
+              109348,
+              68668
+            ],
+            "plus": [
+              0,
+              958375,
+              48961,
+              41240
+            ],
+            "plus_i": [
+              0,
+              895921,
+              94394,
+              58261
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4626333,
+            0.50887353
+          ],
+          "outside_vacuum": 0.60276236,
+          "all_central_sources_minus_outside_interval": [
+            -0.1530844,
+            -0.0824769
+          ],
+          "source_spread_lower": 0.0280899
+        }
+      ]
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "active_path": [
+        1463828505,
+        1463828507,
+        1463828506
+      ],
+      "launch_port": 10,
+      "parked_source_cell": 1463828499,
+      "archived_appointment_classes_along_path": [
+        0,
+        3
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "exterior_counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_inside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_outside": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.0118573,
+            0.0118573
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 4,
+          "exterior_counts": {
+            "first": [
+              512096,
+              536480,
+              0
+            ],
+            "orthogonal": [
+              511993,
+              536583,
+              0
+            ],
+            "plus": [
+              512841,
+              535735,
+              0
+            ],
+            "plus_i": [
+              512356,
+              536220,
+              0
+            ],
+            "outside": [
+              512295,
+              536281,
+              0
+            ],
+            "parked_inside": [
+              512668,
+              535908,
+              0
+            ],
+            "parked_outside": [
+              512329,
+              536247,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1040501,
+              104,
+              7971
+            ],
+            "orthogonal": [
+              0,
+              1040711,
+              167,
+              7698
+            ],
+            "plus": [
+              0,
+              1040757,
+              212,
+              7607
+            ],
+            "plus_i": [
+              0,
+              1040587,
+              152,
+              7837
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4888064,
+            0.48883388
+          ],
+          "outside_vacuum": 0.48875133,
+          "all_central_sources_minus_outside_interval": [
+            -0.0129133,
+            0.0124355
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 8,
+          "exterior_counts": {
+            "first": [
+              793571,
+              255005,
+              0
+            ],
+            "orthogonal": [
+              793923,
+              254653,
+              0
+            ],
+            "plus": [
+              793957,
+              254619,
+              0
+            ],
+            "plus_i": [
+              794296,
+              254280,
+              0
+            ],
+            "outside": [
+              788431,
+              260145,
+              0
+            ],
+            "parked_inside": [
+              784556,
+              264020,
+              0
+            ],
+            "parked_outside": [
+              785242,
+              263334,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1015309,
+              4430,
+              28837
+            ],
+            "orthogonal": [
+              0,
+              1010960,
+              7988,
+              29628
+            ],
+            "plus": [
+              0,
+              1009647,
+              8967,
+              29962
+            ],
+            "plus_i": [
+              0,
+              1013201,
+              6406,
+              28969
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.75605047,
+            0.75724817
+          ],
+          "outside_vacuum": 0.7519309,
+          "all_central_sources_minus_outside_interval": [
+            -0.0073727,
+            0.0175122
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 12,
+          "exterior_counts": {
+            "first": [
+              500299,
+              548277,
+              0
+            ],
+            "orthogonal": [
+              485832,
+              562744,
+              0
+            ],
+            "plus": [
+              479302,
+              569274,
+              0
+            ],
+            "plus_i": [
+              492234,
+              556342,
+              0
+            ],
+            "outside": [
+              439955,
+              608621,
+              0
+            ],
+            "parked_inside": [
+              348356,
+              700220,
+              0
+            ],
+            "parked_outside": [
+              347835,
+              700741,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              980341,
+              11846,
+              56389
+            ],
+            "orthogonal": [
+              0,
+              973786,
+              20587,
+              54203
+            ],
+            "plus": [
+              0,
+              972509,
+              22677,
+              53390
+            ],
+            "plus_i": [
+              0,
+              977150,
+              16567,
+              54859
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.45610849,
+            0.48449944
+          ],
+          "outside_vacuum": 0.41925222,
+          "all_central_sources_minus_outside_interval": [
+            0.0239434,
+            0.0773568
+          ],
+          "source_spread_lower": 0.0151128
+        },
+        {
+          "exposure": 16,
+          "exterior_counts": {
+            "first": [
+              713438,
+              335138,
+              0
+            ],
+            "orthogonal": [
+              703148,
+              345428,
+              0
+            ],
+            "plus": [
+              699145,
+              349431,
+              0
+            ],
+            "plus_i": [
+              708788,
+              339788,
+              0
+            ],
+            "outside": [
+              685150,
+              363426,
+              0
+            ],
+            "parked_inside": [
+              567106,
+              481470,
+              0
+            ],
+            "parked_outside": [
+              567453,
+              481123,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              981680,
+              28246,
+              38650
+            ],
+            "orthogonal": [
+              0,
+              957302,
+              47657,
+              43617
+            ],
+            "plus": [
+              0,
+              951868,
+              51628,
+              45080
+            ],
+            "plus_i": [
+              0,
+              968414,
+              38962,
+              41200
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.66550605,
+            0.68655739
+          ],
+          "outside_vacuum": 0.65376497,
+          "all_central_sources_minus_outside_interval": [
+            0.0001931,
+            0.0439486
+          ],
+          "source_spread_lower": 0.0087194
+        },
+        {
+          "exposure": 20,
+          "exterior_counts": {
+            "first": [
+              854254,
+              194322,
+              0
+            ],
+            "orthogonal": [
+              863229,
+              185347,
+              0
+            ],
+            "plus": [
+              866867,
+              181709,
+              0
+            ],
+            "plus_i": [
+              858661,
+              189915,
+              0
+            ],
+            "outside": [
+              899325,
+              149251,
+              0
+            ],
+            "parked_inside": [
+              850414,
+              198162,
+              0
+            ],
+            "parked_outside": [
+              849542,
+              199034,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              933969,
+              38988,
+              75619
+            ],
+            "orthogonal": [
+              0,
+              901463,
+              63388,
+              83725
+            ],
+            "plus": [
+              0,
+              892312,
+              69253,
+              87011
+            ],
+            "plus_i": [
+              0,
+              916187,
+              52786,
+              79603
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.80930099,
+            0.82841507
+          ],
+          "outside_vacuum": 0.85765795,
+          "all_central_sources_minus_outside_interval": [
+            -0.0594134,
+            -0.0179935
+          ],
+          "source_spread_lower": 0.0071172
+        },
+        {
+          "exposure": 24,
+          "exterior_counts": {
+            "first": [
+              496681,
+              551895,
+              0
+            ],
+            "orthogonal": [
+              521416,
+              527160,
+              0
+            ],
+            "plus": [
+              530081,
+              518495,
+              0
+            ],
+            "plus_i": [
+              509747,
+              538829,
+              0
+            ],
+            "outside": [
+              631901,
+              416675,
+              0
+            ],
+            "parked_inside": [
+              288910,
+              759666,
+              0
+            ],
+            "parked_outside": [
+              288650,
+              759926,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              928717,
+              71102,
+              48757
+            ],
+            "orthogonal": [
+              0,
+              870283,
+              110005,
+              68288
+            ],
+            "plus": [
+              0,
+              857859,
+              114857,
+              75860
+            ],
+            "plus_i": [
+              0,
+              896019,
+              94039,
+              58518
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4626333,
+            0.50887353
+          ],
+          "outside_vacuum": 0.60276236,
+          "all_central_sources_minus_outside_interval": [
+            -0.152297,
+            -0.0820256
+          ],
+          "source_spread_lower": 0.0277538
+        }
+      ]
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "active_path": [
+        1430275750,
+        1430275751,
+        1430275749
+      ],
+      "launch_port": 8,
+      "parked_source_cell": 1430275747,
+      "archived_appointment_classes_along_path": [
+        0,
+        0
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "exterior_counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_inside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_outside": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.0118573,
+            0.0118573
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 4,
+          "exterior_counts": {
+            "first": [
+              511344,
+              537232,
+              0
+            ],
+            "orthogonal": [
+              512714,
+              535862,
+              0
+            ],
+            "plus": [
+              513304,
+              535272,
+              0
+            ],
+            "plus_i": [
+              512531,
+              536045,
+              0
+            ],
+            "outside": [
+              512521,
+              536055,
+              0
+            ],
+            "parked_inside": [
+              513325,
+              535251,
+              0
+            ],
+            "parked_outside": [
+              512982,
+              535594,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1040293,
+              123,
+              8160
+            ],
+            "orthogonal": [
+              0,
+              1040743,
+              169,
+              7664
+            ],
+            "plus": [
+              0,
+              1040925,
+              198,
+              7453
+            ],
+            "plus_i": [
+              0,
+              1040430,
+              146,
+              8000
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4888064,
+            0.48883388
+          ],
+          "outside_vacuum": 0.48875133,
+          "all_central_sources_minus_outside_interval": [
+            -0.0137875,
+            0.012849
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 8,
+          "exterior_counts": {
+            "first": [
+              793349,
+              255227,
+              0
+            ],
+            "orthogonal": [
+              793888,
+              254688,
+              0
+            ],
+            "plus": [
+              793740,
+              254836,
+              0
+            ],
+            "plus_i": [
+              793300,
+              255276,
+              0
+            ],
+            "outside": [
+              789164,
+              259412,
+              0
+            ],
+            "parked_inside": [
+              785005,
+              263571,
+              0
+            ],
+            "parked_outside": [
+              784303,
+              264273,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1015290,
+              4447,
+              28839
+            ],
+            "orthogonal": [
+              0,
+              1010818,
+              8054,
+              29704
+            ],
+            "plus": [
+              0,
+              1009205,
+              9179,
+              30192
+            ],
+            "plus_i": [
+              0,
+              1013174,
+              6468,
+              28934
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.75605047,
+            0.75724817
+          ],
+          "outside_vacuum": 0.7519309,
+          "all_central_sources_minus_outside_interval": [
+            -0.0080235,
+            0.0165198
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 12,
+          "exterior_counts": {
+            "first": [
+              500177,
+              548399,
+              0
+            ],
+            "orthogonal": [
+              485520,
+              563056,
+              0
+            ],
+            "plus": [
+              480717,
+              567859,
+              0
+            ],
+            "plus_i": [
+              493598,
+              554978,
+              0
+            ],
+            "outside": [
+              439913,
+              608663,
+              0
+            ],
+            "parked_inside": [
+              347889,
+              700687,
+              0
+            ],
+            "parked_outside": [
+              349050,
+              699526,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              980559,
+              11729,
+              56288
+            ],
+            "orthogonal": [
+              0,
+              973760,
+              20484,
+              54332
+            ],
+            "plus": [
+              0,
+              972632,
+              22587,
+              53357
+            ],
+            "plus_i": [
+              0,
+              976363,
+              16587,
+              55626
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.45610849,
+            0.48449944
+          ],
+          "outside_vacuum": 0.41925222,
+          "all_central_sources_minus_outside_interval": [
+            0.0250904,
+            0.075876
+          ],
+          "source_spread_lower": 0.013647
+        },
+        {
+          "exposure": 16,
+          "exterior_counts": {
+            "first": [
+              714087,
+              334489,
+              0
+            ],
+            "orthogonal": [
+              703483,
+              345093,
+              0
+            ],
+            "plus": [
+              699133,
+              349443,
+              0
+            ],
+            "plus_i": [
+              709408,
+              339168,
+              0
+            ],
+            "outside": [
+              685183,
+              363393,
+              0
+            ],
+            "parked_inside": [
+              567996,
+              480580,
+              0
+            ],
+            "parked_outside": [
+              568153,
+              480423,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              981877,
+              28214,
+              38485
+            ],
+            "orthogonal": [
+              0,
+              958210,
+              47269,
+              43097
+            ],
+            "plus": [
+              0,
+              952011,
+              51503,
+              45062
+            ],
+            "plus_i": [
+              0,
+              968678,
+              38868,
+              41030
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.66550605,
+            0.68655739
+          ],
+          "outside_vacuum": 0.65376497,
+          "all_central_sources_minus_outside_interval": [
+            0.0001323,
+            0.0448849
+          ],
+          "source_spread_lower": 0.0093498
+        },
+        {
+          "exposure": 20,
+          "exterior_counts": {
+            "first": [
+              853639,
+              194937,
+              0
+            ],
+            "orthogonal": [
+              863499,
+              185077,
+              0
+            ],
+            "plus": [
+              867521,
+              181055,
+              0
+            ],
+            "plus_i": [
+              859399,
+              189177,
+              0
+            ],
+            "outside": [
+              899688,
+              148888,
+              0
+            ],
+            "parked_inside": [
+              850041,
+              198535,
+              0
+            ],
+            "parked_outside": [
+              849235,
+              199341,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              934348,
+              38771,
+              75457
+            ],
+            "orthogonal": [
+              0,
+              900531,
+              63366,
+              84679
+            ],
+            "plus": [
+              0,
+              892786,
+              68786,
+              87004
+            ],
+            "plus_i": [
+              0,
+              916475,
+              52543,
+              79558
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.80930099,
+            0.82841507
+          ],
+          "outside_vacuum": 0.85765795,
+          "all_central_sources_minus_outside_interval": [
+            -0.0608498,
+            -0.0175785
+          ],
+          "source_spread_lower": 0.0083274
+        },
+        {
+          "exposure": 24,
+          "exterior_counts": {
+            "first": [
+              498155,
+              550421,
+              0
+            ],
+            "orthogonal": [
+              521421,
+              527155,
+              0
+            ],
+            "plus": [
+              530472,
+              518104,
+              0
+            ],
+            "plus_i": [
+              508716,
+              539860,
+              0
+            ],
+            "outside": [
+              632245,
+              416331,
+              0
+            ],
+            "parked_inside": [
+              289551,
+              759025,
+              0
+            ],
+            "parked_outside": [
+              288938,
+              759638,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              928598,
+              71432,
+              48546
+            ],
+            "orthogonal": [
+              0,
+              870806,
+              110037,
+              67733
+            ],
+            "plus": [
+              0,
+              858632,
+              114810,
+              75134
+            ],
+            "plus_i": [
+              0,
+              895641,
+              94705,
+              58230
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4626333,
+            0.50887353
+          ],
+          "outside_vacuum": 0.60276236,
+          "all_central_sources_minus_outside_interval": [
+            -0.151296,
+            -0.0822722
+          ],
+          "source_spread_lower": 0.0265061
+        }
+      ]
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "active_path": [
+        573049,
+        573002,
+        573003
+      ],
+      "launch_port": 2,
+      "parked_source_cell": 572997,
+      "archived_appointment_classes_along_path": [
+        0,
+        0
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "exterior_counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_inside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_outside": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.0118573,
+            0.0118573
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 4,
+          "exterior_counts": {
+            "first": [
+              513034,
+              535542,
+              0
+            ],
+            "orthogonal": [
+              512326,
+              536250,
+              0
+            ],
+            "plus": [
+              512284,
+              536292,
+              0
+            ],
+            "plus_i": [
+              512045,
+              536531,
+              0
+            ],
+            "outside": [
+              512773,
+              535803,
+              0
+            ],
+            "parked_inside": [
+              513884,
+              534692,
+              0
+            ],
+            "parked_outside": [
+              513282,
+              535294,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1040415,
+              107,
+              8054
+            ],
+            "orthogonal": [
+              0,
+              1040522,
+              166,
+              7888
+            ],
+            "plus": [
+              0,
+              1040751,
+              172,
+              7653
+            ],
+            "plus_i": [
+              0,
+              1040483,
+              153,
+              7940
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4888064,
+            0.48883388
+          ],
+          "outside_vacuum": 0.48875133,
+          "all_central_sources_minus_outside_interval": [
+            -0.0127355,
+            0.0125581
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 8,
+          "exterior_counts": {
+            "first": [
+              793482,
+              255094,
+              0
+            ],
+            "orthogonal": [
+              793652,
+              254924,
+              0
+            ],
+            "plus": [
+              794394,
+              254182,
+              0
+            ],
+            "plus_i": [
+              793468,
+              255108,
+              0
+            ],
+            "outside": [
+              788518,
+              260058,
+              0
+            ],
+            "parked_inside": [
+              785122,
+              263454,
+              0
+            ],
+            "parked_outside": [
+              784150,
+              264426,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1015240,
+              4559,
+              28777
+            ],
+            "orthogonal": [
+              0,
+              1011094,
+              8047,
+              29435
+            ],
+            "plus": [
+              0,
+              1009678,
+              8968,
+              29930
+            ],
+            "plus_i": [
+              0,
+              1013173,
+              6519,
+              28884
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.75605047,
+            0.75724817
+          ],
+          "outside_vacuum": 0.7519309,
+          "all_central_sources_minus_outside_interval": [
+            -0.0078406,
+            0.0174708
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 12,
+          "exterior_counts": {
+            "first": [
+              500323,
+              548253,
+              0
+            ],
+            "orthogonal": [
+              486061,
+              562515,
+              0
+            ],
+            "plus": [
+              480581,
+              567995,
+              0
+            ],
+            "plus_i": [
+              493259,
+              555317,
+              0
+            ],
+            "outside": [
+              439470,
+              609106,
+              0
+            ],
+            "parked_inside": [
+              349260,
+              699316,
+              0
+            ],
+            "parked_outside": [
+              348730,
+              699846,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              980448,
+              11830,
+              56298
+            ],
+            "orthogonal": [
+              0,
+              973681,
+              20583,
+              54312
+            ],
+            "plus": [
+              0,
+              972023,
+              22693,
+              53860
+            ],
+            "plus_i": [
+              0,
+              976580,
+              16603,
+              55393
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.45610849,
+            0.48449944
+          ],
+          "outside_vacuum": 0.41925222,
+          "all_central_sources_minus_outside_interval": [
+            0.0255595,
+            0.0769071
+          ],
+          "source_spread_lower": 0.013916
+        },
+        {
+          "exposure": 16,
+          "exterior_counts": {
+            "first": [
+              713787,
+              334789,
+              0
+            ],
+            "orthogonal": [
+              703834,
+              344742,
+              0
+            ],
+            "plus": [
+              699206,
+              349370,
+              0
+            ],
+            "plus_i": [
+              708231,
+              340345,
+              0
+            ],
+            "outside": [
+              685376,
+              363200,
+              0
+            ],
+            "parked_inside": [
+              567943,
+              480633,
+              0
+            ],
+            "parked_outside": [
+              568847,
+              479729,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              981730,
+              28488,
+              38358
+            ],
+            "orthogonal": [
+              0,
+              957940,
+              47315,
+              43321
+            ],
+            "plus": [
+              0,
+              951921,
+              51573,
+              45082
+            ],
+            "plus_i": [
+              0,
+              968049,
+              39378,
+              41149
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.66550605,
+            0.68655739
+          ],
+          "outside_vacuum": 0.65376497,
+          "all_central_sources_minus_outside_interval": [
+            0.0001607,
+            0.044537
+          ],
+          "source_spread_lower": 0.0089941
+        },
+        {
+          "exposure": 20,
+          "exterior_counts": {
+            "first": [
+              853331,
+              195245,
+              0
+            ],
+            "orthogonal": [
+              863336,
+              185240,
+              0
+            ],
+            "plus": [
+              866764,
+              181812,
+              0
+            ],
+            "plus_i": [
+              858634,
+              189942,
+              0
+            ],
+            "outside": [
+              899128,
+              149448,
+              0
+            ],
+            "parked_inside": [
+              849703,
+              198873,
+              0
+            ],
+            "parked_outside": [
+              849444,
+              199132,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              934511,
+              38730,
+              75335
+            ],
+            "orthogonal": [
+              0,
+              900910,
+              63627,
+              84039
+            ],
+            "plus": [
+              0,
+              893814,
+              68278,
+              86484
+            ],
+            "plus_i": [
+              0,
+              916840,
+              52926,
+              78810
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.80930099,
+            0.82841507
+          ],
+          "outside_vacuum": 0.85765795,
+          "all_central_sources_minus_outside_interval": [
+            -0.0601152,
+            -0.0176942
+          ],
+          "source_spread_lower": 0.0078992
+        },
+        {
+          "exposure": 24,
+          "exterior_counts": {
+            "first": [
+              497409,
+              551167,
+              0
+            ],
+            "orthogonal": [
+              520748,
+              527828,
+              0
+            ],
+            "plus": [
+              530532,
+              518044,
+              0
+            ],
+            "plus_i": [
+              510470,
+              538106,
+              0
+            ],
+            "outside": [
+              633037,
+              415539,
+              0
+            ],
+            "parked_inside": [
+              288401,
+              760175,
+              0
+            ],
+            "parked_outside": [
+              289684,
+              758892,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              928000,
+              71706,
+              48870
+            ],
+            "orthogonal": [
+              0,
+              870717,
+              109612,
+              68247
+            ],
+            "plus": [
+              0,
+              858440,
+              114736,
+              75400
+            ],
+            "plus_i": [
+              0,
+              895410,
+              94655,
+              58511
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4626333,
+            0.50887353
+          ],
+          "outside_vacuum": 0.60276236,
+          "all_central_sources_minus_outside_interval": [
+            -0.1534016,
+            -0.0830304
+          ],
+          "source_spread_lower": 0.0278536
+        }
+      ]
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "active_path": [
+        53926,
+        53927,
+        53925
+      ],
+      "launch_port": 0,
+      "parked_source_cell": 53923,
+      "archived_appointment_classes_along_path": [
+        0,
+        0
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "exterior_counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_inside": [
+              0,
+              1048576,
+              0
+            ],
+            "parked_outside": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.0118573,
+            0.0118573
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 4,
+          "exterior_counts": {
+            "first": [
+              512397,
+              536179,
+              0
+            ],
+            "orthogonal": [
+              512462,
+              536114,
+              0
+            ],
+            "plus": [
+              512678,
+              535898,
+              0
+            ],
+            "plus_i": [
+              512564,
+              536012,
+              0
+            ],
+            "outside": [
+              512992,
+              535584,
+              0
+            ],
+            "parked_inside": [
+              512437,
+              536139,
+              0
+            ],
+            "parked_outside": [
+              513263,
+              535313,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1040992,
+              200,
+              7384
+            ],
+            "orthogonal": [
+              0,
+              1040243,
+              85,
+              8248
+            ],
+            "plus": [
+              0,
+              1040514,
+              164,
+              7898
+            ],
+            "plus_i": [
+              0,
+              1040629,
+              151,
+              7796
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4888064,
+            0.48883388
+          ],
+          "outside_vacuum": 0.48875133,
+          "all_central_sources_minus_outside_interval": [
+            -0.012665,
+            0.0115921
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 8,
+          "exterior_counts": {
+            "first": [
+              794686,
+              253890,
+              0
+            ],
+            "orthogonal": [
+              793054,
+              255522,
+              0
+            ],
+            "plus": [
+              793448,
+              255128,
+              0
+            ],
+            "plus_i": [
+              793877,
+              254699,
+              0
+            ],
+            "outside": [
+              788414,
+              260162,
+              0
+            ],
+            "parked_inside": [
+              784025,
+              264551,
+              0
+            ],
+            "parked_outside": [
+              784928,
+              263648,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              1009584,
+              9053,
+              29939
+            ],
+            "orthogonal": [
+              0,
+              1018229,
+              2303,
+              28044
+            ],
+            "plus": [
+              0,
+              1012985,
+              6504,
+              29087
+            ],
+            "plus_i": [
+              0,
+              1012915,
+              6653,
+              29008
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.75605047,
+            0.75724817
+          ],
+          "outside_vacuum": 0.7519309,
+          "all_central_sources_minus_outside_interval": [
+            -0.0075302,
+            0.0179366
+          ],
+          "source_spread_lower": 0.0
+        },
+        {
+          "exposure": 12,
+          "exterior_counts": {
+            "first": [
+              477952,
+              570624,
+              0
+            ],
+            "orthogonal": [
+              507934,
+              540642,
+              0
+            ],
+            "plus": [
+              493260,
+              555316,
+              0
+            ],
+            "plus_i": [
+              493025,
+              555551,
+              0
+            ],
+            "outside": [
+              439654,
+              608922,
+              0
+            ],
+            "parked_inside": [
+              348639,
+              699937,
+              0
+            ],
+            "parked_outside": [
+              348912,
+              699664,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              972177,
+              23450,
+              52949
+            ],
+            "orthogonal": [
+              0,
+              984596,
+              6126,
+              57854
+            ],
+            "plus": [
+              0,
+              976673,
+              16390,
+              55513
+            ],
+            "plus_i": [
+              0,
+              976332,
+              16552,
+              55692
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.45610849,
+            0.48449944
+          ],
+          "outside_vacuum": 0.41925222,
+          "all_central_sources_minus_outside_interval": [
+            0.0246631,
+            0.0769776
+          ],
+          "source_spread_lower": 0.0236816
+        },
+        {
+          "exposure": 16,
+          "exterior_counts": {
+            "first": [
+              698220,
+              350356,
+              0
+            ],
+            "orthogonal": [
+              720359,
+              328217,
+              0
+            ],
+            "plus": [
+              709157,
+              339419,
+              0
+            ],
+            "plus_i": [
+              708186,
+              340390,
+              0
+            ],
+            "outside": [
+              685801,
+              362775,
+              0
+            ],
+            "parked_inside": [
+              567947,
+              480629,
+              0
+            ],
+            "parked_outside": [
+              567962,
+              480614,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              949544,
+              52698,
+              46334
+            ],
+            "orthogonal": [
+              0,
+              997380,
+              15152,
+              36044
+            ],
+            "plus": [
+              0,
+              967931,
+              39363,
+              41282
+            ],
+            "plus_i": [
+              0,
+              968415,
+              39163,
+              40998
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.66550605,
+            0.68655739
+          ],
+          "outside_vacuum": 0.65376497,
+          "all_central_sources_minus_outside_interval": [
+            -6.67e-05,
+            0.0448674
+          ],
+          "source_spread_lower": 0.0162019
+        },
+        {
+          "exposure": 20,
+          "exterior_counts": {
+            "first": [
+              868814,
+              179762,
+              0
+            ],
+            "orthogonal": [
+              848157,
+              200419,
+              0
+            ],
+            "plus": [
+              858683,
+              189893,
+              0
+            ],
+            "plus_i": [
+              857749,
+              190827,
+              0
+            ],
+            "outside": [
+              899470,
+              149106,
+              0
+            ],
+            "parked_inside": [
+              848520,
+              200056,
+              0
+            ],
+            "parked_outside": [
+              850795,
+              197781,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              891231,
+              69608,
+              87737
+            ],
+            "orthogonal": [
+              0,
+              956580,
+              20802,
+              71194
+            ],
+            "plus": [
+              0,
+              916039,
+              52953,
+              79584
+            ],
+            "plus_i": [
+              0,
+              915712,
+              52671,
+              80193
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.80930099,
+            0.82841507
+          ],
+          "outside_vacuum": 0.85765795,
+          "all_central_sources_minus_outside_interval": [
+            -0.06082,
+            -0.0173518
+          ],
+          "source_spread_lower": 0.0147886
+        },
+        {
+          "exposure": 24,
+          "exterior_counts": {
+            "first": [
+              533385,
+              515191,
+              0
+            ],
+            "orthogonal": [
+              484546,
+              564030,
+              0
+            ],
+            "plus": [
+              508957,
+              539619,
+              0
+            ],
+            "plus_i": [
+              509574,
+              539002,
+              0
+            ],
+            "outside": [
+              632014,
+              416562,
+              0
+            ],
+            "parked_inside": [
+              289702,
+              758874,
+              0
+            ],
+            "parked_outside": [
+              289562,
+              759014,
+              0
+            ]
+          },
+          "center_counts": {
+            "first": [
+              0,
+              854155,
+              116625,
+              77796
+            ],
+            "orthogonal": [
+              0,
+              969820,
+              39893,
+              38863
+            ],
+            "plus": [
+              0,
+              894539,
+              95470,
+              58567
+            ],
+            "plus_i": [
+              0,
+              895638,
+              93994,
+              58944
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.4626333,
+            0.50887353
+          ],
+          "outside_vacuum": 0.60276236,
+          "all_central_sources_minus_outside_interval": [
+            -0.1525009,
+            -0.0821954
+          ],
+          "source_spread_lower": 0.041665
+        }
+      ]
+    }
+  ]
+}

@@ -30,7 +30,7 @@ def check_digest(path, digest):
         require(file_digest(f, "sha256").hexdigest() == digest, f"Input digest differs: {path}")
 
 
-def level13_rows(shard_dir, manifest_path, identity_path):
+def level13_material_records(shard_dir, manifest_path, identity_path):
     # This packed-shard reader consumes the published v2-to-v3 identity.
     # A caller may supply its own independently pinned historical runs directory.
     if identity_path.resolve() == (RUNS / "level13-material-identity.json").resolve():
@@ -74,7 +74,18 @@ def level13_rows(shard_dir, manifest_path, identity_path):
         block, offset = divmod(key - entry["first"], entry["frame_rows"])
         native = records(index, block)[offset]
         require(int(native["key"]) == key, "Wrong native address")
-        return tuple(map(int, native["peers"])), native["material"]
+        return native
+
+    return row, used
+
+
+def level13_rows(shard_dir, manifest_path, identity_path):
+    records, used = level13_material_records(shard_dir, manifest_path, identity_path)
+
+    @cache
+    def row(key):
+        record = records(key)
+        return tuple(map(int, record["peers"])), record["material"]
 
     return row, used
 
