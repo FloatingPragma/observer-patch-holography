@@ -1,0 +1,174 @@
+[
+  {
+    "camera": "row9",
+    "source": 1569296118,
+    "formation_partner": 1569296124,
+    "vertices": 123,
+    "edges": 148,
+    "face_cycle": [
+      1569296118,
+      1569296119,
+      1569296116,
+      1569296084,
+      1569296087,
+      1569296085
+    ],
+    "placements": {
+      "three_compensators_radius_1": {
+        "compensators": [
+          1569296085,
+          1569296119,
+          1569296124
+        ],
+        "minimum_norm": "3",
+        "minimum_norm_decimal": 3.0,
+        "with_same_cut_readings_and_added_circulation": "9",
+        "energy_difference": "6"
+      },
+      "three_compensators_radius_2": {
+        "compensators": [
+          1569296087,
+          1569296093,
+          1569296113
+        ],
+        "minimum_norm": "250488201064101335366/40760978996216335345",
+        "minimum_norm_decimal": 6.145294034457638,
+        "with_same_cut_readings_and_added_circulation": "495054075041399347436/40760978996216335345",
+        "energy_difference": "6"
+      },
+      "three_compensators_radius_5": {
+        "compensators": [
+          1569296023,
+          1569296043,
+          1569296046
+        ],
+        "minimum_norm": "452121495505226543401/40760978996216335345",
+        "minimum_norm_decimal": 11.092017577575726,
+        "with_same_cut_readings_and_added_circulation": "696687369482524555471/40760978996216335345",
+        "energy_difference": "6"
+      }
+    },
+    "disjoint_two_tag_arms": [
+      {
+        "compensator_rings": 1,
+        "other_charge": 1569296034,
+        "other_charge_partner": 1569296035,
+        "other_compensators": [
+          1569296035,
+          1569296046,
+          1569296081
+        ],
+        "first_separate": "3",
+        "other_separate": "3",
+        "predicted_independent_sum": "6",
+        "cross_term_exact": "0",
+        "cross_term_decimal": 0.0,
+        "equivalent_keV_if_first_anchored": 1022.0,
+        "separate_sum_on_same_anchor": 1022.0
+      },
+      {
+        "compensator_rings": 2,
+        "other_charge": 1569296034,
+        "other_charge_partner": 1569296035,
+        "other_compensators": [
+          1569296032,
+          1569296033,
+          1569296041
+        ],
+        "first_separate": "250488201064101335366/40760978996216335345",
+        "other_separate": "443692682652976250107/81521957992432670690",
+        "predicted_independent_sum": "944669084781178920839/81521957992432670690",
+        "cross_term_exact": "-5171335412866124588/40760978996216335345",
+        "cross_term_decimal": -0.12686975485417457,
+        "equivalent_keV_if_first_anchored": 953.020532510139,
+        "separate_sum_on_same_anchor": 963.5701407741161
+      }
+    ]
+  },
+  {
+    "camera": "face",
+    "source": 1597173462,
+    "formation_partner": 1597173463,
+    "vertices": 119,
+    "edges": 142,
+    "face_cycle": [
+      1597173462,
+      1597173463,
+      1597173460,
+      1597173416,
+      1597173419,
+      1597173417
+    ],
+    "placements": {
+      "three_compensators_radius_1": {
+        "compensators": [
+          1597173417,
+          1597173463,
+          1597173468
+        ],
+        "minimum_norm": "3",
+        "minimum_norm_decimal": 3.0,
+        "with_same_cut_readings_and_added_circulation": "9",
+        "energy_difference": "6"
+      },
+      "three_compensators_radius_2": {
+        "compensators": [
+          1597173419,
+          1597173422,
+          1597173457
+        ],
+        "minimum_norm": "265282583688359233/43820843212232634",
+        "minimum_norm_decimal": 6.053799156797268,
+        "with_same_cut_readings_and_added_circulation": "528207642961755037/43820843212232634",
+        "energy_difference": "6"
+      },
+      "three_compensators_radius_5": {
+        "compensators": [
+          1597173328,
+          1597173329,
+          1597173334
+        ],
+        "minimum_norm": "212954298653148445/14606947737410878",
+        "minimum_norm_decimal": 14.578973135348205,
+        "with_same_cut_readings_and_added_circulation": "300595985077613713/14606947737410878",
+        "energy_difference": "6"
+      }
+    },
+    "disjoint_two_tag_arms": [
+      {
+        "compensator_rings": 1,
+        "other_charge": 1597173474,
+        "other_charge_partner": 1597173486,
+        "other_compensators": [
+          1597173393,
+          1597173475,
+          1597173486
+        ],
+        "first_separate": "3",
+        "other_separate": "3",
+        "predicted_independent_sum": "6",
+        "cross_term_exact": "0",
+        "cross_term_decimal": 0.0,
+        "equivalent_keV_if_first_anchored": 1022.0,
+        "separate_sum_on_same_anchor": 1022.0
+      },
+      {
+        "compensator_rings": 2,
+        "other_charge": 1597173474,
+        "other_charge_partner": 1597173486,
+        "other_compensators": [
+          1597173404,
+          1597173481,
+          1597173487
+        ],
+        "first_separate": "265282583688359233/43820843212232634",
+        "other_separate": "57046624419213329/7303473868705439",
+        "predicted_independent_sum": "607562330203639207/43820843212232634",
+        "cross_term_exact": "-1580891596776472/21910421606116317",
+        "cross_term_decimal": -0.0721524955199933,
+        "equivalent_keV_if_first_anchored": 1164.2252394713335,
+        "separate_sum_on_same_anchor": 1170.3156174729422
+      }
+    ]
+  }
+]
