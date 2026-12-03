@@ -1,0 +1,377 @@
+{
+  "cameraSha": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "wasmSha": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "source": 1597173417,
+  "excludedNeutralPartner": 1597173422,
+  "birthRank": 20,
+  "rim": [
+    1597173417,
+    1597173419,
+    1597173416,
+    1597173460,
+    1597173463,
+    1597173462
+  ],
+  "compensatingColorPorts": [
+    1597173410,
+    1597173411,
+    1597173408
+  ],
+  "destination": 1597173460,
+  "leftHops": 3,
+  "rightHops": 3,
+  "sameFinalMatter": true,
+  "sameAllSingletonCuts": true,
+  "clockwiseElectricThirds": [
+    "3",
+    "3",
+    "3",
+    "0",
+    "0",
+    "0"
+  ],
+  "counterClockwiseElectricThirds": [
+    "0",
+    "0",
+    "0",
+    "-3",
+    "-3",
+    "-3"
+  ],
+  "electricDifferenceThirds": [
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3"
+  ],
+  "sharpFluxMatterOnlyBranchOverlap": 0,
+  "chargeZeroControlBranchOverlap": 1,
+  "restVersusReversedExcursionRecordEquality": true,
+  "excursionHops": 6,
+  "straightVersusDetourRecordEquality": true,
+  "extraHops": 2,
+  "oneInterleavedFieldStep": {
+    "restWord": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "excursionWord": [
+      "-1",
+      "-1",
+      "-1",
+      "-1",
+      "-1",
+      "-1",
+      "-3"
+    ],
+    "singleStationCutsStillEqual": true
+  },
+  "forwardFieldClockMatchedExcursions": {
+    "motions": [
+      [
+        2,
+        -2,
+        2,
+        -2,
+        2,
+        -2
+      ],
+      [
+        -1,
+        2,
+        -1,
+        1,
+        -2,
+        1
+      ]
+    ],
+    "commonForwardTicks": 6,
+    "traveledLinks": [
+      12,
+      8
+    ],
+    "commonFinalMatterOwner": 1597173417,
+    "finalElectricAndMagneticBoth": [
+      "112/729",
+      "112/729",
+      "112/729",
+      "112/729",
+      "112/729",
+      "112/729",
+      "406/243"
+    ],
+    "heldReferenceFluxThirds": [
+      "-3",
+      "-3",
+      "-2",
+      "-1"
+    ],
+    "penultimateFieldWords": [
+      [
+        "631/243",
+        "631/243",
+        "-98/243",
+        "-98/243",
+        "-98/243",
+        "-98/243",
+        "70/81"
+      ],
+      [
+        "-98/243",
+        "-98/243",
+        "-98/243",
+        "-98/243",
+        "-98/243",
+        "-827/243",
+        "70/81"
+      ]
+    ],
+    "terminalPointers": [
+      [
+        "0",
+        1,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        1
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0
+      ],
+      [
+        "pi",
+        0,
+        0.5
+      ]
+    ],
+    "plantedPathBit": [
+      [
+        "0",
+        0.5,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        0.5
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0.5
+      ],
+      [
+        "pi",
+        0.5,
+        0.5
+      ]
+    ],
+    "note": "Two opposed current calendars with at most two hops per forward field tick; no field time reversal. The duration/metric and proper-time dependence of the stock phase are not calibrated. The identical terminal field words do not erase a recorded current or controller trace."
+  },
+  "fiveTickEcho": {
+    "motions": [
+      [
+        -2,
+        2,
+        0,
+        -2,
+        2
+      ],
+      [
+        1,
+        -2,
+        0,
+        2,
+        -1
+      ]
+    ],
+    "commonForwardTicks": 5,
+    "traveledLinks": [
+      8,
+      6
+    ],
+    "commonFinalMatterOwner": 1597173417,
+    "finalElectricAndMagneticBoth": [
+      "26/243",
+      "26/243",
+      "26/243",
+      "26/243",
+      "26/243",
+      "26/243",
+      "-88/81"
+    ],
+    "terminalPointers": [
+      [
+        "0",
+        1,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        1
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0
+      ],
+      [
+        "pi",
+        0,
+        0.5
+      ]
+    ]
+  },
+  "conditionalTerminalPointers": {
+    "columns": [
+      "supplied_control_phase",
+      "X_plus_probability",
+      "Y_plus_probability"
+    ],
+    "chargedClockwiseVersusCounterClockwise": [
+      [
+        "0",
+        0.5,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        0.5
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0.5
+      ],
+      [
+        "pi",
+        0.5,
+        0.5
+      ]
+    ],
+    "neutralControl": [
+      [
+        "0",
+        1,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        1
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0
+      ],
+      [
+        "pi",
+        0,
+        0.5
+      ]
+    ],
+    "chargedRestVersusExcursion": [
+      [
+        "0",
+        1,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        1
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0
+      ],
+      [
+        "pi",
+        0,
+        0.5
+      ]
+    ],
+    "chargedRestVersusExcursionWithPlantedPathBit": [
+      [
+        "0",
+        0.5,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        0.5
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0.5
+      ],
+      [
+        "pi",
+        0.5,
+        0.5
+      ]
+    ],
+    "chargedRestVersusExcursionWithOneFieldStep": [
+      [
+        "0",
+        0.5,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        0.5
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0.5
+      ],
+      [
+        "pi",
+        0.5,
+        0.5
+      ]
+    ],
+    "chargedRestVersusExcursionWithFieldStepReversed": [
+      [
+        "0",
+        1,
+        0.5
+      ],
+      [
+        "+pi/2",
+        0.5,
+        1
+      ],
+      [
+        "-pi/2",
+        0.5,
+        0
+      ],
+      [
+        "pi",
+        0,
+        0.5
+      ]
+    ]
+  },
+  "NOTE": "Charged comparison branches have balanced Gauss flux with three held colour references; baseline paths have no interleaved field step; a separate pointer control compares one step at the turn and its inverse. Counterfactual scheduled fresh stock preparations and coherent arm control; the archived rank-20 birth and enrolled graph only certify source selection and wiring. Final field equality removes this field which-way record if all other which-way records are coherently erased in a supplied common arm instrument; it does not assert native phase accumulation or proper time."
+}
