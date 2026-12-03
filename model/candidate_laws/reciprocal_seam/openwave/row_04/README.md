@@ -2,7 +2,7 @@
 
 OpenWave tests whether a prepared particle persists in free evolution. Its partial mark for OPH belongs to Interval Echo. The Reciprocal Seam experiments here ask what the endpoints of a spontaneously formed pair and a later receiving observer can establish about that pair. [Row criterion and pin decision](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4) · [Reciprocal Seam specification](../../SPEC.md)
 
-**Full-credit review — HOLD.** Observers can distinguish the relative phase of the weak pair at its forming seam with a joint matter and electric-flux comparison. The remaining release test is to recover that phase from the receiving observer's records under the current law and associate the surviving pair with a freely travelling particle. [Scientific review and formal derivation](REVIEW.md)
+**Partial on the electric law.** On a 901-owner camera, eight of 37 ordinary pair births preserve unit phase visibility on the endpoints and link through every free field update. At every positive tick, the magnetic words differ on at least one face for each of the other 29 births. Two calibrated detector quadratures distinguish the persistent pair from its dephased control at rank 16. The same test distinguishes a booked delivery from loss of the phase signal. At all six named weak-Z representatives across three catalogues the local terminal sign has a matching receiver record, while the nearby field retains information about the alternative. Physical identification of the persisting pair and independent justification of the preparation determine the scope of any full-row claim. [Release experiment, proof and controls](RELEASED_PHASE.md) · [Scientific review](REVIEW.md)
 
 ## Joint phase comparison on the forming seam
 

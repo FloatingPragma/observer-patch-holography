@@ -18,6 +18,12 @@ In the joint terminal model, a supplied relative phase of $0,\pi/2,-\pi/2,\pi$ i
 
 For a rest-energy measurement, survey both routes between the same preparation and reunion with independent observer clocks and range records on matched replicas. Keep these calibrations separate from the interference run. If the tag realizes OPH's proper-time action, the part of the conditional fringe remaining after the measured gauge and guide phases is $-E_0(\tau_A-\tau_B)/\hbar$. Once the first duration calibrates the slope, reserve another independently surveyed duration, swap the arms and keep an equal-duration control. The counts of field ticks and gateway crossings do not determine those proper times. The current booked stock updates supply no free proper-time phase. This experiment establishes a field and charge closure for a same-tag reader. [Proper-time action](../../../../../../Lean/Geometry/ProperTimeInternalAction.lean#L366) · [Earlier vacancy interference and duration hypotheses](../VACANCY_INTERFEROMETER.md)
 
+## Opening an adjacent face marks the charged route
+
+The rank-49 birth on the radius-7,904 camera gives an independent charged preparation on a six-seam rim. Run the five- and six-tick calendars above with one, two or three adjacent faces active. Both echoes close on one face. Opening one neighbor distinguishes the calendars on all 11 electric seams of the two faces, despite identical terminal matter words. Opening both neighbors distinguishes them on all 16 seams. The three terminal magnetic differences for the five-tick test are $191/2187$, $-124/243$ and $191/2187$ in thirds of the charge unit. A neutral tag leaves equal field words on all three faces. [Native route replays and magnetic differences](multiface-echo.json)
+
+This distinction holds for any two different equal-duration calendars on these two- and three-face apertures when each tick permits zero, one or two consecutive hops in a single direction on the same rim. Start at the first differing tick with a common field and charge preparation. Normalize each route's electric current by three and let $v_n$ be the face sums of the difference. With $K=C^TC$, the magnetic differences satisfy $B_n=(2I-K/9)B_{n-1}-B_{n-2}-v_n$. Thus $9^{n-1}B_n$ is integral and equals $(-K)^{n-1}(-v_1)$ modulo nine. Later integer drives drop out of this congruence. Enumerating all 120 ordered first-move pairs on each aperture and following each finite residue orbit to its first repeat excludes the zero vector. A forward wait of any finite length therefore leaves route information in the sharp magnetic word. The magnitude can depend on the wait. An out-and-back before a single curl step is a control outside the monotone-per-tick class. [All-duration certificate](multiface_echo.py) · [Common-prefix and retracing tests](test_multiface_echo.py)
+
 ## Observer readout on the authenticated rim
 
 The source observer at offset 1597173417 reads the charge again at reunion. Its observed birth at rank 20 selects the preparation. Each path repeats the five-step calendar once, twice or three times. Before each field step the current holder and its rim neighbour run the ordinary completed comparison. The holder still reads the charged single, the neighbouring aperture reads vacancy and the seam flux is unchanged. Every quiet material coefficient and every booked exchange coefficient returned by the compiled gate is +1. The two branches finish with the same material, electric and magnetic words on the enrolled apparatus. [Observer and gate receipt](observer-phase.json)
@@ -445,12 +451,7 @@ $$
 $$
 The faster charge-tagged member at that momentum has the smaller rest energy. The recipe needs the aggregate work ledgers, an independent momentum scale and the ordering of station arrivals. It needs no assumption of particle–antiparticle energy equality or independently assigned compensator mass. After assigning 511 keV to the charged member, a different momentum gives a held-out aggregate energy. Exact synthetic fixtures distinguish equal and unequal energies with the same rest total and pass the held-out check. Neither the same-tag physical momentum nor the two-member energy shell has yet been demonstrated on this Level 202 interface. [Finite inversion](PairEnergy.lean) · [Exact detector fixtures](pair-energy.json)
 
-**Row 2 status.** The staged same-charge reunion supplies a reader for a
-calibrated rest action. It requires an independently surveyed proper-duration
-difference and a free phase acquisition. The earlier paired reunion would
-measure a splitting and would also need an independent vacant-reference
-energy. The field-powered pair route requires a native conversion and a way
-to allocate its energy. [Row 2 evidence](../README.md)
+**Row 2 status.** The staged same-charge reunion resolves the supplied phase control on the one-face apparatus. The adjacent-face release retains a distinguishing route record for the classified calendars, so recovering the same tag's phase there requires a joint field read, a matched adjoint, or a separately tested route. A rest-energy assignment still needs an independently surveyed proper-duration contrast and a free rest-phase response on the calibrated source. The earlier paired reunion reads a splitting and also needs an independent vacant-reference energy. The field-powered pair route supplies a coupled work-balance control and still requires native conversion and a way to allocate the joint energy. [Row 2 evidence](../README.md) · [Matched-adjoint phase test](../../row_04/RELEASED_PHASE.md)
 
 ## Replay
 
@@ -463,6 +464,7 @@ node "$row/energy_exchange/charge_echo.mjs" ../large-defect-collider --verify-jo
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_02.energy_exchange.joint_birth_audit
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_02.energy_exchange.staged_echo --verify
 node "$row/energy_exchange/verify_staged_echo.mjs"
+python3 -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_02.energy_exchange.multiface_echo --verify
 python3 -B "$row/energy_exchange/sealed.py" \
   ../large-defect-collider/docs/LSS/data/player-electric/row9.json \
   "$row/vacuum_reference/native.json"

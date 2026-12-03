@@ -1,6 +1,6 @@
 """Compare particle and hole readings relative to two native reservoir stocks.
 
-Use every strict formation on the four archived complete spheres in the release manifest.
+Use every strict formation on the four complete spheres in the pre-electric archive.
 Orient each seam from its incoming vacancy to its incoming double. On replicas,
 compare the signed weak readings to those two incoming local charge references,
 and collect the existing site and enrolled-bond work meters at the birth rank.
@@ -29,6 +29,7 @@ import argparse
 from collections import Counter
 from functools import cache
 from hashlib import sha256
+from io import BytesIO
 from itertools import product
 import json
 from pathlib import Path
@@ -36,7 +37,7 @@ from pathlib import Path
 import numpy as np
 import sympy as sp
 
-from model.candidate_laws.reciprocal_seam_history.source import archived_run_bytes, archived_run_path
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_bytes
 from model.experiments.joined_seam.replay import (
     DOUBLE, LOADS, VACANT, WEAK_DOWN, WEAK_UP, charged_write,
 )
@@ -217,10 +218,10 @@ def four_sites(history, peers, rank, vacant, double, counters):
 
 
 def archive_panel(spec, expected_hash):
-    path = archived_run_path(spec["archive"])
-    require(sha256(path.read_bytes()).hexdigest() == spec["archive_sha256"] == expected_hash,
+    archive = archived_run_bytes(spec["archive"])
+    require(sha256(archive).hexdigest() == spec["archive_sha256"] == expected_hash,
             "Different complete sphere archive")
-    with np.load(path, allow_pickle=False) as data:
+    with np.load(BytesIO(archive), allow_pickle=False) as data:
         rows, graph = data["primary_rows"], data["neighbors"]
     history = observed(lambda i: (list(map(int, graph[i])), rows[i]))
     mirror = reflected_history(history)
