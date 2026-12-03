@@ -201,6 +201,28 @@
       "chord_determinant": 1
     }
   ],
+  "finite_pulse_protocol": {
+    "coefficients": [
+      [
+        1,
+        -2,
+        3,
+        -2,
+        1
+      ],
+      [
+        1,
+        -3,
+        6,
+        -7,
+        6,
+        -3,
+        1
+      ]
+    ],
+    "latest_tick": 14,
+    "wait_only_contrast": "1/2"
+  },
   "bookings": [
     {
       "donor": 48005948,
@@ -210,6 +232,14 @@
       "attained_on_opening": true,
       "twice_budget_denominator_without_threes": "1",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": null,
+        "waits": 0,
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
       "component": null
     },
     {
@@ -220,6 +250,33 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "115848780986712491368058312475308962382748684138691810501455137591167387935439315042",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48005982,
+            48005990,
+            48005987,
+            48006034,
+            48006039,
+            48006027
+          ],
+          "circulations": [
+            1,
+            -3,
+            6,
+            -7,
+            6,
+            -3,
+            1
+          ]
+        },
+        "waits": 7,
+        "bookings": 443,
+        "initial_payment": "1/2",
+        "net_payment": "964507/1594323",
+        "field_contrast_budget": "794194/1594323"
+      },
       "component": 47957801,
       "integer_windings": [
         0,
@@ -236,6 +293,33 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "12017",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 0,
+          "face": [
+            48006002,
+            48006004,
+            48006003,
+            48006006,
+            48006008,
+            48006007
+          ],
+          "circulations": [
+            1,
+            -3,
+            6,
+            -7,
+            6,
+            -3,
+            1
+          ]
+        },
+        "waits": 6,
+        "bookings": 319,
+        "initial_payment": "1/2",
+        "net_payment": "265981/531441",
+        "field_contrast_budget": "530183/1062882"
+      },
       "component": 48006001,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -249,6 +333,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "38711",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 2,
+          "face": [
+            47957849,
+            47957852,
+            47957851,
+            48006042,
+            48006044,
+            48006041
+          ],
+          "circulations": [
+            1,
+            -2,
+            3,
+            -2,
+            1
+          ]
+        },
+        "waits": 6,
+        "bookings": 121,
+        "initial_payment": "1/2",
+        "net_payment": "240736/531441",
+        "field_contrast_budget": "240736/531441"
+      },
       "component": 47957849,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -262,6 +371,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "1332260981347193650732670593466053067401609867594955820766734082298424961257552122983",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006082,
+            48006084,
+            48006083,
+            48006086,
+            48006088,
+            48006087
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 5,
+        "bookings": 135,
+        "initial_payment": "1/2",
+        "net_payment": "57191/118098",
+        "field_contrast_budget": "57059/118098"
+      },
       "component": 47957801,
       "integer_windings": [
         0,
@@ -278,6 +412,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 2,
+          "face": [
+            48006126,
+            48006128,
+            48006127,
+            48006133,
+            48006136,
+            48006134
+          ],
+          "circulations": [
+            1,
+            -2,
+            3,
+            -2,
+            1
+          ]
+        },
+        "waits": 6,
+        "bookings": 121,
+        "initial_payment": "1/2",
+        "net_payment": "249319/531441",
+        "field_contrast_budget": "483125/1062882"
+      },
       "component": 47957801,
       "integer_windings": [
         0,
@@ -294,6 +453,14 @@
       "attained_on_opening": true,
       "twice_budget_denominator_without_threes": "1",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": null,
+        "waits": 0,
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
       "component": null
     },
     {
@@ -304,6 +471,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006306,
+            48006308,
+            48006307,
+            48006310,
+            48006312,
+            48006311
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 5,
+        "bookings": 135,
+        "initial_payment": "1/2",
+        "net_payment": "27638/59049",
+        "field_contrast_budget": "54865/118098"
+      },
       "component": 47957801,
       "integer_windings": [
         0,
@@ -320,6 +512,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "1189",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006314,
+            48006316,
+            48006315,
+            48006327,
+            48006328,
+            48006325
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 5,
+        "bookings": 127,
+        "initial_payment": "1/2",
+        "net_payment": "18307/39366",
+        "field_contrast_budget": "18307/39366"
+      },
       "component": 48006314,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -333,6 +550,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "35267",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 2,
+          "face": [
+            48006330,
+            48006332,
+            48006331,
+            48006343,
+            48006344,
+            48006341
+          ],
+          "circulations": [
+            1,
+            -2,
+            3,
+            -2,
+            1
+          ]
+        },
+        "waits": 6,
+        "bookings": 121,
+        "initial_payment": "1/2",
+        "net_payment": "56287/118098",
+        "field_contrast_budget": "56287/118098"
+      },
       "component": 48006329,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -346,6 +588,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "1189",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006317,
+            48006320,
+            48006318,
+            48006351,
+            48006352,
+            48006349
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 5,
+        "bookings": 135,
+        "initial_payment": "1/2",
+        "net_payment": "18307/39366",
+        "field_contrast_budget": "18307/39366"
+      },
       "component": 48006314,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -359,6 +626,14 @@
       "attained_on_opening": true,
       "twice_budget_denominator_without_threes": "1",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": null,
+        "waits": 0,
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
       "component": null
     },
     {
@@ -369,6 +644,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "35267",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006382,
+            48006384,
+            48006383,
+            48006389,
+            48006392,
+            48006390
+          ],
+          "circulations": [
+            1,
+            -2,
+            3,
+            -2,
+            1
+          ]
+        },
+        "waits": 5,
+        "bookings": 135,
+        "initial_payment": "1/2",
+        "net_payment": "54865/118098",
+        "field_contrast_budget": "54865/118098"
+      },
       "component": 48006329,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -382,6 +682,14 @@
       "attained_on_opening": true,
       "twice_budget_denominator_without_threes": "1",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": null,
+        "waits": 0,
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
       "component": null
     },
     {
@@ -392,6 +700,14 @@
       "attained_on_opening": true,
       "twice_budget_denominator_without_threes": "1",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": null,
+        "waits": 0,
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
       "component": null
     },
     {
@@ -402,6 +718,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "35",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006585,
+            48006588,
+            48006586,
+            48006763,
+            48006764,
+            48006761
+          ],
+          "circulations": [
+            1,
+            -2,
+            3,
+            -2,
+            1
+          ]
+        },
+        "waits": 5,
+        "bookings": 127,
+        "initial_payment": "1/2",
+        "net_payment": "18311/39366",
+        "field_contrast_budget": "18311/39366"
+      },
       "component": 48006585,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -415,6 +756,14 @@
       "attained_on_opening": true,
       "twice_budget_denominator_without_threes": "1",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": null,
+        "waits": 0,
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
       "component": null
     },
     {
@@ -425,6 +774,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "35",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006585,
+            48006588,
+            48006586,
+            48006763,
+            48006764,
+            48006761
+          ],
+          "circulations": [
+            1,
+            -2,
+            3,
+            -2,
+            1
+          ]
+        },
+        "waits": 5,
+        "bookings": 121,
+        "initial_payment": "1/2",
+        "net_payment": "18311/39366",
+        "field_contrast_budget": "18311/39366"
+      },
       "component": 48006585,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -438,6 +812,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "35",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006765,
+            48006768,
+            48006766,
+            48006799,
+            48006800,
+            48006797
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 5,
+        "bookings": 135,
+        "initial_payment": "1/2",
+        "net_payment": "18311/39366",
+        "field_contrast_budget": "18311/39366"
+      },
       "component": 48006765,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -451,6 +850,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "2",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006701,
+            48006704,
+            48006703,
+            48006882,
+            48006884,
+            48006881
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 5,
+        "bookings": 135,
+        "initial_payment": "1/2",
+        "net_payment": "85/486",
+        "field_contrast_budget": "217/486"
+      },
       "component": 48006701,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -464,6 +888,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "16948517",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48006926,
+            48006928,
+            48006927,
+            48006933,
+            48006936,
+            48006934
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 5,
+        "bookings": 135,
+        "initial_payment": "1/2",
+        "net_payment": "9517/19683",
+        "field_contrast_budget": "19033/39366"
+      },
       "component": 48005993,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -477,6 +926,33 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48005977,
+            48005980,
+            48005978,
+            48006683,
+            48006684,
+            48006681
+          ],
+          "circulations": [
+            1,
+            -3,
+            6,
+            -7,
+            6,
+            -3,
+            1
+          ]
+        },
+        "waits": 7,
+        "bookings": 419,
+        "initial_payment": "1/2",
+        "net_payment": "4263625/9565938",
+        "field_contrast_budget": "4693141/9565938"
+      },
       "component": 47957801,
       "integer_windings": [
         0,
@@ -493,6 +969,14 @@
       "attained_on_opening": true,
       "twice_budget_denominator_without_threes": "1",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": null,
+        "waits": 0,
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
       "component": null
     },
     {
@@ -503,6 +987,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 2,
+          "face": [
+            48011633,
+            48011636,
+            48011634,
+            48011967,
+            48011968,
+            48011965
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 6,
+        "bookings": 149,
+        "initial_payment": "1/2",
+        "net_payment": "117959/177147",
+        "field_contrast_budget": "54661/118098"
+      },
       "component": 47957801,
       "integer_windings": [
         0,
@@ -519,6 +1028,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "68",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 1,
+          "face": [
+            48011662,
+            48011664,
+            48011663,
+            48011669,
+            48011672,
+            48011670
+          ],
+          "circulations": [
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        "waits": 5,
+        "bookings": 149,
+        "initial_payment": "1/2",
+        "net_payment": "18307/39366",
+        "field_contrast_budget": "18307/39366"
+      },
       "component": 48011646,
       "integer_windings": [],
       "sector_box_size": 1,
@@ -532,6 +1066,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 2,
+          "face": [
+            48011937,
+            48011940,
+            48011939,
+            48011986,
+            48011988,
+            48011985
+          ],
+          "circulations": [
+            1,
+            -2,
+            3,
+            -2,
+            1
+          ]
+        },
+        "waits": 6,
+        "bookings": 127,
+        "initial_payment": "1/2",
+        "net_payment": "613637/1062882",
+        "field_contrast_budget": "528323/1062882"
+      },
       "component": 47957801,
       "integer_windings": [
         0,
@@ -548,6 +1107,31 @@
       "attained_on_opening": false,
       "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
       "strictly_above_full_gauss": true,
+      "finite_witness": {
+        "pulse": {
+          "first_pulse_tick": 2,
+          "face": [
+            48011633,
+            48011636,
+            48011634,
+            48011967,
+            48011968,
+            48011965
+          ],
+          "circulations": [
+            1,
+            -2,
+            3,
+            -2,
+            1
+          ]
+        },
+        "waits": 6,
+        "bookings": 149,
+        "initial_payment": "1/2",
+        "net_payment": "46024/177147",
+        "field_contrast_budget": "54661/118098"
+      },
       "component": 47957801,
       "integer_windings": [
         0,
@@ -564,6 +1148,14 @@
       "attained_on_opening": true,
       "twice_budget_denominator_without_threes": "1",
       "strictly_above_full_gauss": false,
+      "finite_witness": {
+        "pulse": null,
+        "waits": 0,
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
       "component": null
     }
   ]

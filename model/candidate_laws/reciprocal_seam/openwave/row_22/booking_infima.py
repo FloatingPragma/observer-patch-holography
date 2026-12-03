@@ -2,6 +2,8 @@
 
 import argparse
 from collections import defaultdict, deque
+from dataclasses import replace
+from fractions import Fraction
 from itertools import product
 import json
 from math import isqrt
@@ -10,7 +12,8 @@ import numpy as np
 import sympy as sp
 
 from ..receipts import matches
-from .field_control import control_certificate, oriented, rim
+from .field_control import control_certificate, incidence, oriented, rim
+from .native_work import drive
 from .relaxed_potential import exact_minimum
 from .source_chart import CAMERA_SHA256, HERE, MANIFEST_SHA256, booking_bank, load_chart, require
 
@@ -134,6 +137,74 @@ class FaceSector:
         return integer_minimum(metric[0, 0]/2, metric[1:, 0], k)
 
 
+PULSES = ((1, -2, 3, -2, 1), (1, -3, 6, -7, 6, -3, 1))
+
+
+def finite_witnesses(chart, sources):
+    """Commission a single-face pulse against each opening, then replay every selected swap."""
+    faces, c = incidence(chart)
+    gram = c.T @ c
+    edges = {edge: i for i, edge in enumerate(chart.edges)}
+    curls = []
+    for row in sources:
+        edge, sign = oriented(row["home"], row["donor"])
+        curls.append(sign*c[edges[edge]])
+
+    # For B, the polarization of twice the budget, B(S^t(x,0),(y,0))
+    # equals y^T T_t(I-CC^T/18)x. T_t is the cosine Chebyshev polynomial.
+    # Propagate its face readings on all openings and on each unit face drive.
+    # Entries at tick t have denominator 2*9^t. The finite clock and the
+    # bounds |B(face,face)|<=6, |B(opening,face)|<=sqrt(6) keep int64 exact.
+    clock = 14
+    scale = 2*9**clock
+    x = np.column_stack((*curls, gram))
+    m = 18*np.eye(len(faces), dtype=np.int64) - gram
+    moments = [2*x, m @ x]
+    for _ in range(2, clock+1):
+        moments.append(m @ moments[-1] - 81*moments[-2])
+    crosses, diagonals = [], []
+    for tick, moment in enumerate(moments):
+        aligned = moment * 9**(clock-tick)
+        crosses.append(aligned[:, :len(sources)])
+        diagonals.append(aligned[:, len(sources):].diagonal())
+
+    # Rank by last tick, then degree, then deterministic face order. Both
+    # polarities are allowed, and a passing pulse must strictly beat the sham.
+    winners = {}
+    for last in range(clock+1):
+        for coeff in PULSES:
+            lag = last + 1 - len(coeff)
+            if lag < 0:
+                continue
+            norm = sum(a*b*diagonals[abs(i-j)] for i, a in enumerate(coeff)
+                       for j, b in enumerate(coeff))
+            cross = sum(a*crosses[lag+i] for i, a in enumerate(coeff))
+            savings = 2*abs(cross) - norm[:, None]
+            for col in range(len(sources)):
+                if col in winners:
+                    continue
+                passing = np.flatnonzero(savings[:, col] > 0)
+                if len(passing):
+                    f = int(passing[0])
+                    sign = -int(np.sign(cross[f, col]))
+                    contrast = Fraction(scale-int(savings[f, col]), 2*scale)
+                    winners[col] = lag, tuple(sign*a for a in coeff), faces[f], contrast
+    results = []
+    for i, source in enumerate(sources):
+        camera = replace(chart, donor=source["donor"], home=source["home"])
+        if i in winners:
+            lag, word, face, expected = winners[i]
+            schedule = [{} for _ in range(lag)] + [{face:a} for a in word]
+            settings = {"first_pulse_tick": lag, "face": list(face), "circulations": list(word)}
+        else:
+            schedule, settings, expected = [], None, Fraction(1, 2)
+        measured = drive(camera, schedule)
+        require(Fraction(measured["field_contrast_budget"]) == expected,
+                "The full native stock replay disagrees with the spectral pulse calculation")
+        results.append({"pulse": settings, "waits": max(len(schedule)-1, 0), **measured})
+    return results
+
+
 def report():
     chart = load_chart(24)
     certify = control_certificate(chart)
@@ -151,7 +222,9 @@ def report():
         components.append(component.summary)
         owner.update(dict.fromkeys(sites, component))
     cases = []
-    for source in booking_bank(chart)["neutral_colour_bookings"]:
+    sources = booking_bank(chart)["neutral_colour_bookings"]
+    finite = finite_witnesses(chart, sources)
+    for source, witness in zip(sources, finite, strict=True):
         a, b = source["donor"], source["home"]
         require(a in chart.journal_distance and b in chart.journal_distance, "Outside the control certificate")
         sector = owner.get(a)
@@ -172,12 +245,18 @@ def report():
             divisor //= 3
         attained = minimum == sp.Rational(1, 2)
         require(attained or divisor != 1, "The lower budget needs a separate finite-attainment decision")
+        paid = sp.Rational(witness["field_contrast_budget"])
+        require((attained and paid == minimum) or (minimum < paid < sp.Rational(1, 2)),
+                "The finite native experiment missed an improvable booking")
         cases.append({"donor": a, "home": b, "in_row12_cohort": source["in_row12_cohort"],
                       "infimum": str(minimum), "attained_on_opening": attained,
                       "twice_budget_denominator_without_threes": str(divisor),
-                      "strictly_above_full_gauss": bool(minimum > gauss), **row})
+                      "strictly_above_full_gauss": bool(minimum > gauss), "finite_witness": witness, **row})
     return {"camera_sha256": CAMERA_SHA256, "manifest_sha256": MANIFEST_SHA256,
-            "control_certificate": certify, "face_backed_components": components, "bookings": cases}
+            "control_certificate": certify, "face_backed_components": components,
+            "finite_pulse_protocol": {"coefficients": [list(w) for w in PULSES],
+                                      "latest_tick": 14, "wait_only_contrast": "1/2"},
+            "bookings": cases}
 
 
 if __name__ == "__main__":

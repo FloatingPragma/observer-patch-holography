@@ -40,6 +40,7 @@ class BookedInfima(unittest.TestCase):
         for i, case in enumerate(cases):
             a, b = case["donor"], case["home"]
             e[rows[min(a, b), max(a, b)], i] = -1 if a < b else 1
+        opening = e.copy()
         magnetic = np.zeros((len(chart.faces), len(cases)))
         for _ in range(3):
             magnetic -= (c.T @ e)/3
@@ -51,3 +52,28 @@ class BookedInfima(unittest.TestCase):
         self.assertEqual(sum(case["attained_on_opening"] for case in cases), 8)
         self.assertEqual(sum(case["strictly_above_full_gauss"] for case in cases), 27)
         self.assertEqual(sum(case.get("integer_windings") == [0, 0] for case in cases), 8)
+
+        # Replay the stated pulse words and reverse their polarity on a second
+        # copy. Keep all eight controls at their original openings throughout.
+        programs = [case["finite_witness"] for case in cases]
+        driven = sum(row["pulse"] is not None for row in programs)
+        self.assertEqual(driven, 20)
+        for polarity in (1, -1):
+            e, magnetic = opening.copy(), np.zeros_like(magnetic)
+            for tick in range(max(row["waits"] for row in programs)+1):
+                if tick:
+                    magnetic -= (c.T @ e)/3
+                    e += (c @ magnetic)/3
+                for i, row in enumerate(programs):
+                    pulse = row["pulse"]
+                    if pulse and pulse["first_pulse_tick"] <= tick <= row["waits"]:
+                        face = chart.faces.index(tuple(pulse["face"]))
+                        count = pulse["circulations"][tick-pulse["first_pulse_tick"]]
+                        e[:, i] += polarity*count*c[:, face]
+            energy = ((e**2).sum(axis=0) + (magnetic**2).sum(axis=0)
+                      - (magnetic*(c.T @ e)).sum(axis=0)/3)/2
+            if polarity == 1:
+                np.testing.assert_allclose(energy, [float(sp.Rational(row["field_contrast_budget"]))
+                                                    for row in programs], rtol=0, atol=1e-12)
+            else:
+                self.assertEqual(sum(energy > .5+1e-12), driven)
