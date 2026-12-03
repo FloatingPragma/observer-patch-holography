@@ -6,7 +6,7 @@ The [row programme](ROW_PROGRAM.md) maps each of the 31 criteria to the measured
 
 ## Parallel experiments on mass and gravity
 
-| Track | Measurement on Reciprocal Seam | Criterion for success |
+| Track | Reading on Reciprocal Seam | Criterion for success |
 | --- | --- | --- |
 | Particle energy and mass · OW-02 | Identify the same excitation by its charge, establish rest relative to the observing apparatus, and measure its energy above an empty-region reference. Compare spectroscopy or recoil with the work balance. | An independently calibrated rest energy predicts a held reading on the same excitation or a second copy. A candidate frequency belongs to the excitation only if the detector distinguishes it from the clock and reservoir. [Particle mass experiment](row_02/README.md) · [Nested entropy and work tests](row_02/ENTROPY_MASS.md) · [Neutral-pair threshold](row_02/NEUTRAL_PAIR_THRESHOLD.md) |
 | Ordinary gravitational response · OW-26 and OW-27 | Change an independently weighed ordinary source. On matched regions compare joint entropy, independently surveyed proper boundary area at fixed volume, and clock or free-release records shared by neighbouring observers. | Close the finite Einstein premises in the same regional frames and propagate their errors into the predicted metric observable, or detect the row's specified physical response directly. [Shared geometry experiment](row_26/SHARED_GEOMETRY.md) · [Endpoint and boundary survey](row_26/BOUNDARY_SURVEY.md) |

@@ -2,7 +2,7 @@
 
 **OpenWave row 19 remains open.** The finite experiments distinguish a shared correlation, the work required to act on it, and the measurements that would establish a gravitational source. They also test a separate candidate for the official stable neutral massive excitation. [Gravity proof chain, error bounds and independent submission audit](GRAVITY_CHAIN.md)
 
-| Observer comparison | What the tested records establish |
+| What observers read | What the tested records establish |
 | --- | --- |
 | Observer 13 compares the orientations of two prepared seams. | Moving the agreement probability from 1/2 to either 1/4 or 3/4 lowers joint entropy by the same 0.130812 nats. The driven work changes by −1/32 and +1/32 apparatus gap respectively. [Mirrored experiment and Lean bound](entropy_response/README.md) |
 | Stations 1 and 3 apply an inverse work stroke to the two local stocks. | Four ordinary product calibrations predict the driven response on the mixed local input. All three eligible one-swap separations register zero work in the two existing energy assignments. Proposed compression meters that match the single-stock and native-singlet calibrations still give all three signs for the connected response. Proper strain and undriven stress remain open. [Reversible controls and proof](resting_stress/README.md) |

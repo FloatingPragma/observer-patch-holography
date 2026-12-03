@@ -41,7 +41,7 @@ For anti-up, anti-charm and anti-top, the one-colour plus lower weak preparation
 
 There is also a positively charged **held** preparation on the same port chart and with the same empty filling as the negative stock's charge reference. On Level 202 source 1,431,127,786, all three distinct colours prepared in their antisymmetric determinant give a colour singlet. Adding one weak stock to it produces the two components of the conjugate doublet. Independent charge and weak-pulse cohorts gave the following records. Each charge radius has simultaneous 99% coverage in the specified sampling model. Each weak-pulse total covers 786,432 exposures across the same twelve ports. [Per-filling charges and colour Casimirs](quark-channels.json) · [Per-filling weak-pulse counts](weak-partners.json)
 
-| Held interior preparation | Code $Y$ | Measured $Q/e$ | Colour $C_2$ | Observed charge changes |
+| Held interior preparation | Code $Y$ | Read $Q/e$ | Colour $C_2$ | Observed charge changes |
 |---|---:|---:|---:|---:|
 | Lower weak stock | −½ | −0.99775 ± 0.01037 | 0 | 35,205 |
 | Upper weak stock | −½ | +0.00206 ± 0.01037 | 0 | 35,130 |

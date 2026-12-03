@@ -8,7 +8,7 @@ A subsequent collider experiment follows the lower stock from this named Level 2
 
 We used one closed, 18-port, six-observer circuit. On fresh replicas of the same one-negative-weak-stock branch, a translation comparator independently identifies the mode number. A separate clock measures its energy increment above the zero-translation reference using two exposure durations. We used modes 2 and 4 to fit the kinematics and reserved mode 6 for comparison. We re-executed these three archived settings and the corresponding three known-mass references. All six observer records matched their archived SHA-256 receipts. The reference is a separately specified Dirac spinor with assigned rest energy 1.3 and speed 0.8 in instrument units. [Replay and hash checks](replay.mjs) · [Mode 6 exchange instrument](https://ldc.floatingpragma.ai/campaign-momentum.html?trial=l202-4293383343-momentum-18-exchange-6)
 
-| Instrument | Predicted mode 6 from modes 2 and 4 | Mode 6 measured with its own clock |
+| Instrument | Predicted mode 6 from modes 2 and 4 | Mode 6 read with its own clock |
 | --- | ---: | ---: |
 | One-charge homogeneous exchange | 1.547744–1.686107 | 1.492621–1.507499 |
 | Assigned 1.3 reference | 0.758714–0.924805 | 0.814437–0.829278 |
