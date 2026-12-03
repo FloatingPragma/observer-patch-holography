@@ -151,7 +151,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | **Partial**. Observer records · [Charge-sourced voltage across a booked release](openwave/row_20/terminal-voltage.json) |
+| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | **Partial**. Observer records · [Charge-sourced voltage on the outward and return legs](openwave/row_20/terminal-voltage.json) |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) | Open |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | Open |
 | [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | Open |
