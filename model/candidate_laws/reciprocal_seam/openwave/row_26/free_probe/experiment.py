@@ -3,16 +3,17 @@
 Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 
-from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from functools import lru_cache
 from hashlib import sha256
+from io import BytesIO
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import numpy as np
 
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_bytes
 from ....experiments.neutral_current.native_preparation import CANDIDATE, NativePreparation, TABLE_HASH
 from ..exterior_source_probe import OBSERVATIONS
 
@@ -51,13 +52,17 @@ def body_panel(rows, source, body, source_load, body_load, counter=None):
 
 
 def references():
-    manifest = json.loads(archived_run_path("manifest.json").read_bytes())
+    manifest = json.loads(archived_run_bytes("manifest.json"))
     entry, = [e for e in manifest["runs"] if e["level"] == 1]
-    require(entry["archive"] == BASE and sha256(archived_run_path(BASE).read_bytes()).hexdigest() == entry["archive_sha256"],
+    raw = archived_run_bytes(BASE)
+    digest = sha256(raw).hexdigest()
+    require(entry["archive"] == BASE and digest == entry["archive_sha256"],
             "The complete sphere differs from the release manifest")
     require(sha256(OBSERVATIONS.read_bytes()).hexdigest() == OUTER_SHA256, "The single-source controls differ")
-    with np.load(archived_run_path(BASE), allow_pickle=False) as archive:
-        return {key: archive[key] for key in ("seed", "level", "neighbors", "reverse", "primary_rows", "first_receipts")}
+    with np.load(BytesIO(raw), allow_pickle=False) as archive:
+        base = {key: archive[key] for key in ("seed", "level", "neighbors", "reverse", "primary_rows", "first_receipts")}
+    base["published_archive_sha256"] = digest
+    return base
 
 
 def counter_sites(base):
