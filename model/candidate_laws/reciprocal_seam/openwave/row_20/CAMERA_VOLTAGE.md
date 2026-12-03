@@ -23,16 +23,18 @@ Two stations $u,v$ calibrate the weights of their meter using only the enrolled 
 
 A second apparatus chooses routes without solving the voltage equation. Start a simple random walk at $u$ and stop on reaching $v$, erasing loops as they form. Sum the signed seam readings on the resulting path, using the same path on the two matched sharp copies. This samples the $u$–$v$ path of a uniform spanning tree. The expected oriented path is the calibrated unit current: each path sends one unit from $u$ to $v$. Removing a path edge leaves a spanning forest with two components, one holding each terminal. All edges reconnecting this forest contribute the signed gradient of its component indicator to the sum over trees. The mean is therefore a gradient with the required divergence. [Wilson’s sampling construction](https://doi.org/10.1145/237814.237880) · [Complete small-graph tree enumeration](test_terminal_voltage.py)
 
-Use the lower-Z and upper-Z representatives at each of Bernhard's three Level 202 settlements. Take the terminal booking and receiver charge sector from the archive. Prepare the two sharp birth alternatives with a common charge-balanced field, neutral spectator singles and held colour references. The marked stock travels to the third receiver while the other half stays with the forming partner. The measured contrast relocates one negative charge between those two stations. Upper minus lower at the source gives a three-thirds excess at the receiver relative to the partner. The calibrated reading equals the charge forecast at zero, one, three and eight free field updates on every specimen. Its invariance under the free field follows from $DC=0$. [Preparations and signed detector](terminal_voltage.py) · [Archived terminal records](../row_04/catalogue-phase.json)
+Bernhard's catalogue selects lower-Z and upper-Z representatives at each of three Level 202 settlements. Those signs come from the terminal material readout. A separately prepared sharp electric cohort records an outward swap and its inverse. To read a held charge, prepare the two sharp birth alternatives with a common charge-balanced field, send the marked stock to the third receiver, and park the inverse during the free wait. The forming partner holds the other half. Comparing upper with lower at birth gives a charge difference of $+3$ thirds at the receiver and $-3$ at the partner. The calibrated voltage agrees with its charge-placement forecast at zero, one, three and eight free field updates. Its invariance follows from $DC=0$. [Preparations and signed detector](terminal_voltage.py) · [Archived terminal records](../row_04/catalogue-phase.json)
 
-| Settlement radius | Catalogue sign | Formation rank | Voltage forecast, electric thirds | Sampled mean at launch |
-|---|---|---:|---:|---:|
-| 2,582 | Lower | 22 | 3.245379 | 3.316406 |
-| 2,582 | Upper | 7 | 3.084628 | 3.145020 |
-| 3,000 | Lower | 1 | 3.842480 | 3.927246 |
-| 3,000 | Upper | 24 | 3.482862 | 3.477539 |
-| 7,904 | Lower | 17 | 3.092711 | 3.079834 |
-| 7,904 | Upper | 4 | 4.748547 | 4.803223 |
+On matched copies, execute the immediate native inverse before any field tick. In each of the two sharp branches the initial material and field readings return exactly. The same two stations then read the prebooking voltage contrast on all six preparations. For the upper-Z catalogue representative at radius 2,582, the archive's electric cohort selects the lower primary herald. Its source link reads $0,4,0$ thirds before, during and after the exchange. The table gives the upper-minus-lower voltage contrast in electric thirds. [Both booking directions and detector banks](terminal-voltage.json)
+
+| Settlement radius | Catalogue sign | Formation rank | Outward forecast | Sampled outward mean | Before booking and after inverse |
+|---|---|---:|---:|---:|---:|
+| 2,582 | Lower | 22 | 3.245379 | 3.316406 | 1.622690 |
+| 2,582 | Upper | 7 | 3.084628 | 3.145020 | 1.547653 |
+| 3,000 | Lower | 1 | 3.842480 | 3.927246 | 1.974713 |
+| 3,000 | Upper | 24 | 3.482862 | 3.477539 | 1.847371 |
+| 7,904 | Lower | 17 | 3.092711 | 3.079834 | 1.546410 |
+| 7,904 | Upper | 4 | 4.748547 | 4.803223 | 2.337331 |
 
 At launch each simple path reads 0, 3 or 6 electric thirds. A reading of 6 requires both delivery-path edges to belong to the sampled tree. In the matrix-tree determinant, differentiating once in each edge weight counts the trees containing both. Dividing by the tree count gives the determinant of their $2\times2$ transfer-current matrix. The voltage mean fixes the probability of reading 3 and normalization fixes the remaining probability. On the lower-Z radius-2,582 specimen the single-edge outcome has exactly zero probability. With 4,096 sampled paths per specimen, the largest discrepancy among the 18 bin frequencies is 0.01647. Under independent path sampling, Hoeffding bounds and a union bound give simultaneous 99% coverage for all six means within 0.2 thirds and all 18 frequencies within 0.04. [Full predictions, counts, addresses and manifest digests](terminal-voltage.json)
 
@@ -47,6 +49,14 @@ The rank-49 sharp birth puts a negative unit at 1557806150. On matched preparati
 | 17 | 1.623731 | 1.489391 | 0.134340 |
 
 All nine withheld means at hops 9 through 17 exceed the inverse-hop prediction. Voltages use whole-charge units and unit seam weight. With the reference moved to hop 10, the hop-9 excess becomes 0.009066. With the same reference stations on the radius-16 aperture it becomes 0.009781. A separate layered graph with an exact $A+B/r$ profile passes the same test under both source signs. [Every shell, extremum and reference position](camera-shells.json) · [Inverse-distance control](test_camera_shells.py)
+
+The first, middle and last withheld shells also test the shape without choosing an amplitude or offset. Denote the mean potential at hop $r$ by $V_r$. Every profile $A+B/r$ satisfies
+
+$$
+V_{13}-\frac{9}{26}V_9-\frac{17}{26}V_{17}=0.
+$$
+
+Calibrate a meter by spreading those three signed coefficients uniformly over the corresponding stations. Apply its seam weights to the signed field readings on the same 52 sharp preparations. The result is $-0.03156373236$ in whole-charge potential units, in agreement with the contrast computed from the exact shell means. The absolute coefficients sum to two, so **every** $A+B/r$ misses at least one of these three means by **more than 0.01578186**. The layered inverse-hop control reads zero on the same comparison. This result uses the declared hop ruler and finite reference shell. [Field readings and exact error bound](camera-shells.json) · [Detector controls](test_camera_shells.py)
 
 The internal row-20 assessment is **Partial**. Observers recover a charge-sourced electrostatic potential on the finite charts, including in the presence of permanent circulation. Mapping the far-field readings to an independently surveyed physical radius is a separate premise. These measurements supply neither that map nor a value of the fine-structure constant. [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#simplest-test-per-criterion)
 

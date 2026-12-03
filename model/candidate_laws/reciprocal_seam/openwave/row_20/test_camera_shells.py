@@ -44,6 +44,19 @@ class ShellVoltageTest(unittest.TestCase):
         for a, b in graph.edges:
             self.assertEqual(source[a] - source[b], reference[a] - reference[b])
 
+    def test_three_shell_reader_nulls_inverse_profiles_and_resolves_signed_perturbations(self):
+        graph, distance, _ = reciprocal_shells()
+        hops = (9, 10, 11)
+        shells = {hop: [p for p, r in distance.items() if r == hop] for hop in hops}
+        coefficients, weights = study.three_shell_meter(graph, 0, shells, hops)
+        self.assertEqual(sum(coefficients), 0)
+        self.assertEqual(sum(c / r for c, r in zip(coefficients, hops, strict=True)), 0)
+        for bump in (-1, 0, 1):
+            # The arbitrary source value also cancels from the shell comparison.
+            phi = {p: 7 - Fraction(5, r) + bump * (r == 10) if r else 13 for p, r in distance.items()}
+            read = sum(weight * (phi[p] - phi[q]) for (p, q), weight in weights.items())
+            self.assertEqual(read, bump)
+
     def test_all_held_shells_and_matched_reference(self):
         outer, inner, smaller = study.result()["panels"]
         self.assertEqual(inner["reference_sites"], smaller["reference_sites"])
@@ -54,3 +67,11 @@ class ShellVoltageTest(unittest.TestCase):
         self.assertEqual([r["hop"] for r in held], list(range(9, 18)))
         self.assertTrue(all(r["observed_minus_prediction"] > 2400 for r in held))
         self.assertEqual(held[-1]["observed_minus_prediction"], 134340)
+        witness = outer["held_shape_test"]
+        self.assertEqual(witness["hops"], [9, 13, 17])
+        self.assertEqual(witness["signed_shell_weights"], ["-9/26", "1", "-17/26"])
+        bound = Fraction(witness["any_inverse_hop_max_error_at_least"])
+        self.assertEqual(Fraction(witness["exact_field_contrast"]), -2 * bound)
+        self.assertGreater(bound, Fraction(15781, 10**6))
+        for single_held_shell in (inner, smaller):
+            self.assertNotIn("held_shape_test", single_held_shell)

@@ -49,12 +49,13 @@ def source_component(camera, radius, source):
 
 
 def prepare_portfolio(gateway, stocks, source, graph, references):
-    """Apply the herald to each sharp three-colour preparation and sum the observed divergences."""
+    """Return mean enclosed charges and signed seam readings on the same sharp copies."""
     a, b, _, _, _, outward = gateway
     double = (a, b)[stocks.index(DOUBLE)]
     parent = {child: site for site, child in nx.bfs_edges(graph, double, sort_neighbors=sorted)}
     edges = sorted(tuple(sorted(e)) for e in graph.edges)
     total = defaultdict(int)
+    seam_total = dict.fromkeys(edges, 0)
     copies = len(references)
     require(copies >= 3, "Reference shell needs three distinct stations")
     for start in range(copies):
@@ -84,14 +85,30 @@ def prepare_portfolio(gateway, stocks, source, graph, references):
         require(charges == observed == {source: -3, **dict.fromkeys(refs, 1)}, "Unbalanced sharp source or references")
         for p, charge in charges.items():
             total[p] += charge
+        for p, q in edges:
+            seam_total[p, q] += field.read(p, q)
     # Charge units are e. Each distinct colour stock supplies one third of that unit.
-    return {p: Fraction(q, 3 * copies) for p, q in total.items()}
+    return ({p: Fraction(q, 3 * copies) for p, q in total.items()},
+            {e: Fraction(value, 3 * copies) for e, value in seam_total.items()})
 
 
 def inverse_fit(means, hop):
     first, second = FIT_HOPS
     weight = (Fraction(1, hop) - Fraction(1, first)) / (Fraction(1, second) - Fraction(1, first))
     return means[first] + weight * (means[second] - means[first])
+
+
+def three_shell_meter(graph, ground, shells, hops):
+    """Calibrate a field reader with zero response to every offset and inverse-hop amplitude."""
+    first, middle, last = hops
+    alpha = ((Fraction(1, middle) - Fraction(1, last))
+             / (Fraction(1, first) - Fraction(1, last)))
+    coefficients = (-alpha, Fraction(1), alpha - 1)
+    injection = {p: coefficient / len(shells[hop]) for hop, coefficient in zip(hops, coefficients, strict=True)
+                 for p in shells[hop]}
+    psi = grounded_potential(graph, ground, injection)
+    weights = {(p, q): psi[p] - psi[q] for p, q in map(sorted, graph.edges)}
+    return coefficients, weights
 
 
 def panel(camera, gateway, stocks, source, radius, reference_hop):
@@ -101,7 +118,11 @@ def panel(camera, gateway, stocks, source, radius, reference_hop):
     for p in sorted(distance):
         shells[distance[p]].append(p)
     references = shells[reference_hop]
-    charge = prepare_portfolio(gateway, stocks, source, graph, references)
+    held = range(FIT_HOPS[1] + 1, reference_hop)
+    if len(held) >= 3:
+        hops = (held[0], held[len(held) // 2], held[-1])
+        coefficients, weights = three_shell_meter(graph, source, shells, hops)
+    charge, measured_field = prepare_portfolio(gateway, stocks, source, graph, references)
     require(charge == {source: -1, **dict.fromkeys(references, Fraction(1, len(references)))},
             "Unequal reference weights in the prepared mixture")
     voltage = grounded_potential(graph, source, charge)
@@ -116,9 +137,19 @@ def panel(camera, gateway, stocks, source, radius, reference_hop):
             row["inverse_prediction"] = round(REPORT_SCALE * predicted)
             row["observed_minus_prediction"] = round(REPORT_SCALE * (means[hop] - predicted))
         readings.append(row)
-    return {"camera_radius": radius, "component_sites": len(distance), "enrolled_seams": graph.number_of_edges(),
-            "first_camera_boundary_hop": boundary, "reference_hop": reference_hop,
-            "reference_sites": references, "shells": readings}
+    record = {"camera_radius": radius, "component_sites": len(distance), "enrolled_seams": graph.number_of_edges(),
+              "first_camera_boundary_hop": boundary, "reference_hop": reference_hop,
+              "reference_sites": references, "shells": readings}
+    if len(held) >= 3:
+        field_read = sum(weight * measured_field[e] for e, weight in weights.items())
+        contrast = sum(c * means[hop] for c, hop in zip(coefficients, hops, strict=True))
+        require(field_read == contrast, "Shell voltages disagree with the direct signed seam comparison")
+        # If every shell misses A+B/r by at most epsilon, its contrast is
+        # bounded by epsilon times the sum of absolute coefficients (= 2).
+        record["held_shape_test"] = {"hops": list(hops), "signed_shell_weights": list(map(str, coefficients)),
+                                     "exact_field_contrast": str(field_read),
+                                     "any_inverse_hop_max_error_at_least": str(abs(field_read) / 2)}
+    return record
 
 
 def result():

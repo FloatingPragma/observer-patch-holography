@@ -1,12 +1,16 @@
 from fractions import Fraction
+from hashlib import sha256
 import json
 
 import networkx as nx
 import numpy as np
+from sympy import GF, Matrix
 
 from model.candidate_laws.reciprocal_seam.electric import ElectricField
+from model.candidate_laws.reciprocal_seam.openwave.row_04.phase_domain import APERTURE_SHA256
+from model.candidate_laws.reciprocal_seam.openwave.row_04.test_phase_domain import camera_hexagons
 from model.candidate_laws.reciprocal_seam.openwave.row_20.camera_electrostatics import (
-    CAMERA, boundary_matrix, panel, plane_cycles, projected_norms, route_current,
+    CAMERA, HERE, boundary_matrix, panel, plane_cycles, projected_norms, route_current,
 )
 
 
@@ -55,3 +59,64 @@ def test_vacant_receiver_can_consume_the_rank_49_double_before_the_named_birth()
     earlier = launches[a, b, 1557806149]["earlier_repair_if_receiver_already_vacant"]
     assert earlier == [1557806149, b, 45]
     assert launches[a, b, 1557806148]["earlier_repair_if_receiver_already_vacant"] is None
+
+
+def path_columns(edges, paths):
+    """Oriented path currents, with the final return edge explicit on closed paths."""
+    index = {e: i for i, e in enumerate(edges)}
+    currents = np.zeros((len(edges), len(paths)), dtype=np.int64)
+    for column, path in enumerate(paths):
+        for a, b in zip(path, path[1:]):
+            currents[index[min(a, b), max(a, b)], column] += 1 if a < b else -1
+    return currents
+
+
+def test_every_stationary_period_and_early_vacancy_on_the_archived_camera():
+    raw = CAMERA.read_bytes()
+    camera = json.loads(raw)
+    receipt = json.loads((HERE / "camera-electrostatics.json").read_bytes())
+    assert sha256(raw).hexdigest() == receipt["camera_sha256"] == APERTURE_SHA256
+    assert [p["radius"] for p in receipt["panels"]] == [8, 24]
+    prime = 10007
+    for measured in receipt["panels"]:
+        sites = {a for a, ring in camera["sites"] if ring <= measured["radius"]}
+        gates = {(a, b): (rank, first) for a, b, rank, first, *_ in camera["gateways"]
+                 if rank is not None and a in sites and b in sites}
+        edges = list(gates)
+        graph = nx.Graph()
+        graph.add_nodes_from(sites)
+        graph.add_edges_from(edges)
+        paths = {}
+        for (a, b), (rank, first) in gates.items():
+            if first >> 4 != 1:
+                continue
+            paths[a, b] = None
+            double = a if first & 3 == 2 else b
+            for donor, partner in ((a, b), (b, a)):
+                for receiver in set(graph[donor]) - {partner}:
+                    path = (receiver, a, b) if donor == a else (a, b, receiver)
+                    contact = tuple(sorted((double, receiver)))
+                    earlier = contact in gates and gates[contact][0] < rank
+                    paths[path] = [*contact, gates[contact][0]] if earlier else None
+        rows = {tuple(row["path"]): row for row in measured["launches"]}
+        assert len(rows) == len(measured["launches"]) and rows.keys() == paths.keys()
+
+        # A nonzero cycle sum modulo this prime certifies a nonzero rational
+        # sum. Invertibility of the Gram matrix modulo p makes reduction valid.
+        faces = camera_hexagons(edges)
+        active = path_columns(edges, [(*f, f[0]) for f in faces])
+        gram = Matrix((active.T @ active).tolist()).to_DM().convert_to(GF(prime))
+        inverse = np.asarray(gram.inv().to_Matrix(), dtype=np.int64)
+        launch = path_columns(edges, paths)
+        stationary = (launch - active @ (inverse @ (active.T @ launch) % prime)) % prime
+        cycles = path_columns(edges, [(*c, c[0]) for c in nx.cycle_basis(graph)])
+        has_period = np.any(cycles.T @ stationary % prime != 0, axis=0)
+        bridges = {tuple(sorted(e)) for e in nx.bridges(graph)}
+        for path, nonzero in zip(paths, has_period, strict=True):
+            assert rows[path]["stationary"] == ("nonzero_loop_sum" if nonzero else "gradient_voltage")
+            if not nonzero:
+                # On these cameras the entire remaining path consists of
+                # bridges, proving its exact zero circulation in characteristic zero.
+                assert all(tuple(sorted(e)) in bridges for e in zip(path, path[1:]))
+            if len(path) == 3:
+                assert rows[path]["earlier_repair_if_receiver_already_vacant"] == paths[path]
