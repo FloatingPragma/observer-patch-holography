@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from ...receipts import matches
-from ...row_30.cross_level import level13_material_records
+from ...row_30.cross_level import RUNS, level13_material_records
 from model.executable_model.carrier import CELL_SEAMS
 from tools.strict_json import loads
 
@@ -71,7 +71,7 @@ def acquire(collider, shards):
     edges = files["compact-exchange-audit.json"]["edges"]
     require({tuple(sorted(e)) for e in edges} == {tuple(sorted(e)) for e in CELL_SEAMS},
             "Collider and OPH internal seams differ")
-    identity = HERE.parents[2]/"v3/runs/level13-material-identity.json"
+    identity = RUNS/"level13-material-identity.json"
     native, used = level13_material_records(shards, shards/"manifest.json", identity)
     owners = [s["offset"] for s in ap["stations"]]
     frames = {row["offset"]: row for row in classes["frame_rows"]}

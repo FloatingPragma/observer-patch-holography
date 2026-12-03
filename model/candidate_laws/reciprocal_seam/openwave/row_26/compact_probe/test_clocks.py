@@ -88,3 +88,15 @@ class ClockExperiment(unittest.TestCase):
             np.testing.assert_allclose(f@f.T,np.eye(2),atol=1e-13,rtol=0)
             self.assertAlmostEqual(np.prod(f[:,4]),np.sqrt(5)/20)
             np.testing.assert_allclose(f[:,aperture["frames"][str(x)]],0,atol=1e-13)
+
+    def test_intermediate_phase_slip_and_dephased_counter_are_retained(self):
+        with np.load(clocks.COUNTS, allow_pickle=False) as archive:
+            original = archive["clock"][0,0,0,0]
+        bank = original.copy()
+        bank[25] = bank[25,[3,2,0,1,4]]
+        with self.assertRaisesRegex(ValueError, "common clock frequency"):
+            phase_rate(bank, experiment.SHOTS, .006, .25, 8)
+        bank = original.copy()
+        bank[:,4] = 0
+        with self.assertRaisesRegex(ValueError, "Dephased clock"):
+            phase_rate(bank, experiment.SHOTS, .006, .25, 8)

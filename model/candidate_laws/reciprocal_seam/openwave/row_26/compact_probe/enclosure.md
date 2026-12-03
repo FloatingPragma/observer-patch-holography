@@ -1,6 +1,6 @@
 # An exterior stock as a local phase probe
 
-On each of Bernhard’s six material graphs, a boundary observer can distinguish two positions of the same stationary compact charge by sending a second stock and coherently testing its return. On the named Level 202 graph, the positive phase pointer clicked in 7,171,619 of 16,777,216 simulated trials with the charge inside and 7,147,374 with it outside. Both paths count every outcome. The interaction that conveys the position is the registered short-range exchange. [Complete counts and probability enclosures](enclosure.json) · [Collider shell experiment](https://github.com/muellerberndt/large-defect-collider/blob/a08d3f44a9f9a5b7c048dfb73780d8423566e2f6/science/COMPACT_ENCLOSURE.md)
+On each of Bernhard’s six material graphs, a boundary observer can distinguish two source preparations by sending a second stock and coherently testing its return. The source protocol selects the central station or a ring-three station. On the named Level 202 graph, the positive phase pointer clicked in 7,171,619 of 16,777,216 simulated trials for the central preparation and 7,147,374 for the ring-three preparation. Both arms count every outcome. The contrast is carried by short-range exchange. [Complete counts and probability enclosures](enclosure.json) · [Collider shell experiment](https://github.com/muellerberndt/large-defect-collider/blob/07cbee9e6e0e5c94cdf2b09d776673e2adf0bf70/science/COMPACT_ENCLOSURE.md)
 
 ## What a quiet shell can learn
 
