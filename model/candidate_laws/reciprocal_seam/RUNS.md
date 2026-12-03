@@ -28,3 +28,18 @@ The cut at radius 3,000 reproduces every complete footprint at radius 2,582, inc
 ## Read and reproduce
 
 From the RER repository root run `python3 -B -m model run --law reciprocal_seam --observer 1 --round 1 --electric-shot 0`. The API accepts native addresses as decimal strings and reporting ordinals as zero-based indices. Each manifest supplies file sizes and SHA-256 hashes for independent download checks. [Signed observer checks](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/audits.json) · [Audit verification key](cloud/electric-audit-public-key.pem) · [Download source and calibration](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/source/native-scientific-source.tar.gz) · [Source checksums](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/sources.json) · [Native replay](runner.py) · [Archive API](cloud/reader.md) · [Face integrator](face_history.py)
+
+## Local data and Collider
+
+On this Mac, the external archive is `/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations/`. Start with the run’s `manifest.json` for its preparation, coverage and file hashes. The drive’s adjoining README documents offline reads. Use the public manifest and range reader when the drive is unplugged. Keep bulk downloads on external storage. [Simulation downloads and query examples](https://floatingpragma.ai/experiments/lss202-data.html) · [API routes and binary layouts](cloud/reader.md)
+
+This command reads three entries at the last certified arrival version of the radius-7,904 slice. Run it from the RER directory.
+
+```sh
+archive='/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations'
+python3 -B -m model.candidate_laws.reciprocal_seam.runs.read_selected \
+  "$archive/level202-r7904/level202-central.json" \
+  --journal "$archive/level202-r7904/level202-central-journal.npz" --version 7904 --limit 3
+```
+
+In the Collider, choose radius 2,582, 3,000 or 7,904 in the run selector. Open a footprint from the catalogue to inspect its formation, both ends of a seam and any recorded receiver. To run locally, use `python3 -m http.server 8080 --directory large-defect-collider/docs` from the workspace root, then open `http://localhost:8080/`. The settled-archive controls read the selected release over HTTPS. The Standard Model table shows the measured records and the comparisons still needed to identify each candidate. [Collider catalogue](https://ldc.floatingpragma.ai/catalogue.html) · [Standard Model comparisons](https://ldc.floatingpragma.ai/standard-model.html)

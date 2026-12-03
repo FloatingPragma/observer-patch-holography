@@ -1,0 +1,195 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "runs": [
+    {
+      "run": "level1",
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "reporting_owners": 80,
+      "row_zero_observer": "0",
+      "selected_journal_last_exact_version": 11
+    },
+    {
+      "run": "level10",
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "reporting_owners": 20971520,
+      "row_zero_observer": "0",
+      "selected_journal_last_exact_version": 6143
+    },
+    {
+      "run": "level13",
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "reporting_owners": 1342177280,
+      "row_zero_observer": "0",
+      "selected_journal_last_exact_version": 49151
+    },
+    {
+      "run": "level15-patch",
+      "manifest_sha256": "57cf393b54b819c891e53d6f06eaceea0b7e3d39dd1227ee5f955fde180a2c75",
+      "reporting_owners": 901,
+      "row_zero_observer": "8021180736",
+      "selected_journal_last_exact_version": 24
+    },
+    {
+      "run": "level2",
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "reporting_owners": 320,
+      "row_zero_observer": "0",
+      "selected_journal_last_exact_version": 24
+    },
+    {
+      "run": "level202-r2582",
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "reporting_owners": 10003960,
+      "row_zero_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381730304",
+      "selected_journal_last_exact_version": 2582
+    },
+    {
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "reporting_owners": 13504501,
+      "row_zero_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381730304",
+      "selected_journal_last_exact_version": 3000
+    },
+    {
+      "run": "level202-r7904",
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "reporting_owners": 93721681,
+      "row_zero_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689280",
+      "selected_journal_last_exact_version": 7904
+    },
+    {
+      "run": "level3",
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "reporting_owners": 1280,
+      "row_zero_observer": "0",
+      "selected_journal_last_exact_version": 48
+    },
+    {
+      "run": "level4",
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "reporting_owners": 5120,
+      "row_zero_observer": "0",
+      "selected_journal_last_exact_version": 95
+    },
+    {
+      "run": "level8",
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "reporting_owners": 1310720,
+      "row_zero_observer": "0",
+      "selected_journal_last_exact_version": 1535
+    }
+  ],
+  "verified_face_ticks": [
+    0,
+    2,
+    3,
+    1500,
+    3000
+  ],
+  "verified_audit_sha256": "819ccb00cf5b8a9ce39e99eafef7a1eff0ddf6f882c88b5547a84f2961abd71e",
+  "verified_public_objects": 1415,
+  "verified_public_bytes": 117693056456,
+  "whole_level13_public_access": {
+    "owners": 1342177280,
+    "selected_origins": 1338637098,
+    "last_productive_version": 49151,
+    "seal_version": 49152,
+    "verified_material_range_rows": [
+      0,
+      671088640,
+      1342177279
+    ]
+  },
+  "verified_signed_slice_registrations": {
+    "level202-r2582": {
+      "discovery.json": "913443ac989286aa4625b7b681154d07b591ff5fa4372a1a667c907be702a53e",
+      "assays/lepton-triple.json": "e3aba502b2ebf67a71c3e1f26f9f9d6d105eeceff14395fd038381c972e5112f"
+    },
+    "level202-r3000": {
+      "discovery.json": "5d1df503efb0515343086af99da3f171a316c5229700f4ec86d6e6234eb371c8",
+      "assays/lepton-triple.json": "c544d1891fadfa0609483f9c30729fa3fa076777e788ff780bd65724dc93294b"
+    },
+    "level202-r7904": {
+      "discovery.json": "1751d044ba39a9c3abea913957030860387c67f8bcbe1935c89bd6c0f5c9e0b9",
+      "assays/lepton-triple.json": "b4b9e2644b12da0492fdf3f75742a45105a7f8747efc6fee14026369b40e7d31"
+    }
+  },
+  "verified_defect_catalogue": {
+    "run": "level202-r7904",
+    "counts": {
+      "footprints": 3668264,
+      "seams": 4007686,
+      "deliveries": 514581,
+      "unmapped_owners": 4569
+    },
+    "first_endpoint_flux_thirds": {
+      "-3": 1001052,
+      "0": 2005952,
+      "3": 1000682
+    },
+    "verified_native_examples": {
+      "-3": {
+        "component_id": 79044077649927,
+        "row": 2,
+        "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689282",
+        "partner_row": 3,
+        "partner_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689283",
+        "slot": 1,
+        "opposite_slot": 1,
+        "rank": 3,
+        "first_flux_thirds": -3,
+        "second_flux_thirds": 3
+      },
+      "0": {
+        "component_id": 79044077650018,
+        "row": 32,
+        "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689312",
+        "partner_row": 224,
+        "partner_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689504",
+        "slot": 2,
+        "opposite_slot": 0,
+        "rank": 4,
+        "first_flux_thirds": 0,
+        "second_flux_thirds": 0
+      },
+      "3": {
+        "component_id": 79044077650024,
+        "row": 34,
+        "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689314",
+        "partner_row": 46,
+        "partner_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689326",
+        "slot": 2,
+        "opposite_slot": 0,
+        "rank": 11,
+        "first_flux_thirds": 3,
+        "second_flux_thirds": -3
+      },
+      "third": {
+        "component_id": 79044077650033,
+        "source_row": 37,
+        "receiver_row": 39,
+        "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689319",
+        "incoming_byte": 16
+      }
+    },
+    "verified_faces": 10,
+    "verified_quiet_encounters": 106576
+  },
+  "verified_replay_sources": {
+    "source/native-scientific-source.tar.gz": {
+      "bytes": 2685270,
+      "sha256": "da4982cfe9485d63983e6e926a7558e11b7dfb38f9fe19973c9951d4938ea832",
+      "s3_checksum_sha256": "2kmCz+lIXWOYPm6SanVY4Rt9+zj5/hmXPJlR1JOOqDI="
+    },
+    "source/replay.md": {
+      "bytes": 4486,
+      "sha256": "9168929cfe3d3cd980b79b28e1d8cd05ae17c2e53cfa4ff5c8ba21d5b1376822",
+      "s3_checksum_sha256": "kWiSnP49PNmAt5so4djNBa4XwuU8+k/1yLoh1bE3aCI="
+    },
+    "source/native-row-schema.json": {
+      "bytes": 9008,
+      "sha256": "0f65f6c5dd966ff8f03f171fd326017df49808d1802930070e4d0581d33035eb",
+      "s3_checksum_sha256": "D2X2xd2Wb/jwPxcf0yYBffSYCNGAKTAHDk0FgdMwNes="
+    }
+  }
+}

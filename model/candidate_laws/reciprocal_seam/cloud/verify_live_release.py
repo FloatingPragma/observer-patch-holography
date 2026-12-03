@@ -5,9 +5,15 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import struct
+import sys
+from time import sleep
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from cryptography.hazmat.primitives.serialization import load_pem_public_key
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"coupled"))
+from coupled_decode import decode_record
 
 RELEASE = "20261203-electric-seams-v1"
 API = "https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com"
@@ -17,8 +23,15 @@ EXPECTED = {f"level{i}" for i in (1,2,3,4,8,10,13)} | {
 
 
 def get(url):
-    with urlopen(url,timeout=45) as f:
-        return f.read()
+    for attempt in range(5):
+        try:
+            with urlopen(url,timeout=45) as response:
+                return response.read()
+        except HTTPError as error:
+            if attempt == 4 or error.code not in (429, 500, 502, 503, 504):
+                raise
+            error.close()
+            sleep(2 ** attempt)
 
 
 def document(url):
@@ -64,10 +77,11 @@ def run_check(item):
         raise ValueError(run+" wrong download")
     root = run+"/material/"
     index = struct.unpack("<I",span("api/"+run+"/reporting-indices.u32",0,4))[0] if "-" in run else 0
+    material_bytes = span(root+"rows.u8",index*48,48)
     flux = struct.unpack("<8b",span(root+"electric.i8",index*8,8))
     for cut in (0,1,2):
         row = document(f"{API}/v3/{run}/rows/0?round={cut}")
-        if (row["release"]!=RELEASE or row["record"]["cut"]!=cut
+        if (row["release"]!=RELEASE or row["record"]!=decode_record(material_bytes, schema={"row_bytes":48}, round_cut=cut)
                 or row["electric"]["initial_charge"]!=flux[5]):
             raise ValueError(run+" wrong archived preparation")
         if cut >= 1:
@@ -155,6 +169,36 @@ def include_files(products, files):
         products[name] = receipt
 
 
+def check_full_sphere():
+    run = "level13"
+    summary = document(CDN+run+"/level13-observer0.json")
+    all_owners = document(CDN+run+"/all-observers-prefix.json")
+    census = summary["complete_graph_census"]
+    if (census["owners"] != 1342177280 or all_owners["release"] != RELEASE
+            or all_owners["version_one"]["attempted"] != census["owners"]
+            or all_owners["version_one"]["new_origin_readings"] != 2*census["enrolled_seams"]):
+        raise ValueError("Sphere-wide first comparisons disagree with the enrolled graph")
+    for owner in (census["owners"]//2, census["owners"]-1):
+        material = span(run+"/material/rows.u8",48*owner,48)
+        electric = struct.unpack("<8b",span(run+"/material/electric.i8",8*owner,8))
+        row = document(f"{API}/v3/{run}/rows/{owner}?round=2")
+        if (row["release"] != RELEASE or row["observer"] != str(owner)
+                or row["record"] != decode_record(material,schema={"row_bytes":48},round_cut=2)
+                or row["electric"]["initial_charge"] != electric[5]):
+            raise ValueError(f"Public full-sphere native byte range or observer differs at {owner}")
+    last = summary["last_exact_version"]
+    for tick in (1,2,last//2,last):
+        obj = document(f"{API}/v3/{run}/journal/{tick}?limit=1")
+        if (obj["release"]!=RELEASE or obj["matched_readings"]<1
+                or obj["readings"][0]["supplier_version"]!=tick-1):
+            raise ValueError("Public central journal differs at version "+str(tick))
+    end = document(f"{API}/v3/{run}/journal/{last+1}?limit=1")
+    if end["matched_readings"]!=0 or end["seal_version"]!=last+1:
+        raise ValueError("Public central journal seal differs")
+    return {"owners":census["owners"],"selected_origins":summary["origin_count"],"last_productive_version":last,
+            "seal_version":end["seal_version"],"verified_material_range_rows":[0,census["owners"]//2,census["owners"]-1]}
+
+
 def check_signed_cuts(runs, products, anchor):
     key = load_pem_public_key(anchor)
     receipts = {}
@@ -200,14 +244,19 @@ def main():
         raise ValueError("Public audit key or catalogue differs from the independently verified release")
     load_pem_public_key(anchor).verify(get(CDN+audit["index_signature"]["file"]), audit_bytes)
     discoveries = check_public_discoveries(audit)
-    sources = document(CDN+"sources.json")
-    if sources["release"] != RELEASE:
-        raise ValueError("Scientific replay source release differs")
+    source_bytes = get(CDN+"sources.json")
+    sources = json.loads(source_bytes)
+    source_register = {"manifest":"sources.json", "sha256":sha256(source_bytes).hexdigest(),
+                       "native_layout":"source/native-row-schema.json"}
+    if (sources["release"] != RELEASE or audit["scientific_source_register"] != source_register
+            or source_register["native_layout"] not in sources["sources"]):
+        raise ValueError("Scientific replay sources differ from the signed acquisition register")
     for name, spec in sources["sources"].items():
         data = get(CDN+name)
         if len(data) != spec["bytes"] or sha256(data).hexdigest() != spec["sha256"]:
             raise ValueError("Scientific replay source checksum differs: "+name)
     products = dict(audit["files"])
+    include_files(products, sources["sources"])
     for run, card in runs.items():
         raw = get(CDN+card["manifest"])
         if sha256(raw).hexdigest() != card["manifest_sha256"]:
@@ -216,8 +265,9 @@ def main():
     signed_cuts = check_signed_cuts(runs, products, anchor)
     with ThreadPoolExecutor(max_workers=10) as pool:
         download_bytes = sum(pool.map(check_download, sorted(products.items())))
-    with ThreadPoolExecutor(max_workers=5) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         checked = list(pool.map(run_check,sorted(runs.items())))
+    full_sphere = check_full_sphere()
     for tick in (0,2,3,1500,3000):
         obj = document(f"{API}/v3/level202-r3000/face-field/{tick}")
         if (obj["release"]!=RELEASE or obj["tick"]!=tick or obj["denominator"]!="9^tick"
@@ -226,6 +276,7 @@ def main():
     print(json.dumps({"release":RELEASE,"runs":checked,"verified_face_ticks":[0,2,3,1500,3000],
                       "verified_audit_sha256":sha256(audit_bytes).hexdigest(),
                       "verified_public_objects":len(products),"verified_public_bytes":download_bytes,
+                      "whole_level13_public_access":full_sphere,
                       "verified_signed_slice_registrations":signed_cuts,
                       "verified_defect_catalogue":discoveries,
                       "verified_replay_sources":sources["sources"]},indent=2))

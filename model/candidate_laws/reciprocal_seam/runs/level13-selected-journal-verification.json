@@ -1,0 +1,45 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "verifier_sha256": "ac3804d719c9bbe7b4c20652249bffb0eeb8a560ec6ca6223b8c00c6cbd1c787",
+  "packed_reader_sha256": "549b7213c15703aa4ffb9f80bd2ef2587280788e628c27ba48dbb8e56c7bb46f",
+  "observer": "0",
+  "archive_sha256": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
+  "raw_origin_sha256": "c29ecd0c4ed211a2307241a522782a811a6320ad15049bb82160fa2f08d7dc0d",
+  "decoded_origins": 1338637098,
+  "productive_versions": 49151,
+  "load_counts": [
+    191243397,
+    956169548,
+    191224153
+  ],
+  "ingress_counts_slots_0_1_2_self": [
+    751015163,
+    3,
+    587621931,
+    1
+  ],
+  "validated_supplier_route_length": 49151,
+  "first_halo_version": null,
+  "closure_certified": true,
+  "shared_earlier_prefix": null,
+  "registered_whole_sphere": {
+    "registry_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+    "prefix_sha256": "bde10f779e09c7c72f3045c2eaf08af76c224364b215a1a3ff38676d4169d209",
+    "receipt_sha256": "209ab11963ebff215c4871887ef215e2e6b6aef5ba25fb3b32d0b6f249bcf90f",
+    "electric_sha256": "518243f0f92a553776f6cebf6d60ee5a949a792ea82eb87e76502cbff203fe29",
+    "reporting_owners": 1342177280,
+    "selected_seal_version": 49152,
+    "version_one": {
+      "attempted": 1342177280,
+      "productive_updates": 1339794685,
+      "new_seals": 2382595,
+      "new_origin_readings": 3538986054
+    },
+    "version_two": {
+      "attempted": 1339794685,
+      "productive_updates": 1338947565,
+      "new_seals": 847120,
+      "new_origin_readings": 6220958314
+    }
+  }
+}

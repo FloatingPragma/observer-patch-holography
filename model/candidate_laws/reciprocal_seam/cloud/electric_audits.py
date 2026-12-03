@@ -16,6 +16,7 @@ import numpy as np
 from .. import RELEASE
 from .electric_discovery import sign_discovery
 from .electric_publish import SOURCE_ROOT, authenticated_json, params, promote, verify
+from .electric_sources import ARCHIVE, SCHEMA, SCHEMA_MEMBER
 from .electric_storage import BUCKET, REGION, upload, write_json, head
 from .electric_triple_assay import sign_assay
 
@@ -46,6 +47,12 @@ def prepare(scratch, *, publish=False):
     primary,_ = authenticated_json(client,"catalogue.json")
     extra,_ = authenticated_json(client,"supplementary.json")
     cards = primary["runs"] | extra["runs"]
+    sources, source_spec = authenticated_json(client,'sources.json')
+    if (sources['release'] != RELEASE or set(sources['sources']) != {ARCHIVE,'source/replay.md',SCHEMA}
+            or sources['sources'][SCHEMA]['sha256'] != sources['scientific_files_sha256'][SCHEMA_MEMBER]):
+        raise ValueError('Unbound acquisition schema or scientific source inventory')
+    for source_name, source_file in sources['sources'].items():
+        verify(source_name,head(client,params(BUCKET,SOURCE_ROOT+source_name)),source_file)
     extra_id, = extra["runs"]
     manifests = {run:authenticated_json(client,card["manifest"],card["manifest_sha256"])[0] for run,card in cards.items()}
     results = {}
@@ -277,6 +284,7 @@ def prepare(scratch, *, publish=False):
         out.write_bytes(data)
         files[name]=upload(client,BUCKET,SOURCE_ROOT+name,out)
     index = {"schema":"oph.reciprocal-seam.observations.audits.v1","release":RELEASE,
+             "scientific_source_register":{"manifest":"sources.json","sha256":source_spec['sha256'],"native_layout":SCHEMA},
              "verified_manifests_sha256":{k:v["manifest_sha256"] for k,v in cards.items()},
              "sampled_native_observers":sum(m["owners"] for m in audited.values()),"runs":audited,
              "fresh_defect_catalogue":{"run":extra_id,"native_manifest_sha256":cards[extra_id]["manifest_sha256"],**derived},

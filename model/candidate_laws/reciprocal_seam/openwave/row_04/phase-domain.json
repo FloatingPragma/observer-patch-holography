@@ -1,0 +1,1092 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "panels": [
+    {
+      "radius": 8,
+      "owners": 109,
+      "paired_gateways": 144,
+      "enrolled": 131,
+      "hexagons": 20,
+      "counts": {
+        "ordinary": {
+          "static": 1,
+          "three_tick_return": 0,
+          "magnetically_distinct_at_every_positive_tick": 1
+        },
+        "booked": {
+          "static": 0,
+          "three_tick_return": 0,
+          "magnetically_distinct_at_every_positive_tick": 5
+        }
+      },
+      "births": [
+        {
+          "source": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806150,
+              1557806857,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806151,
+              1557806148,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806151,
+              1557806149,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557806299,
+              1557806296,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806299,
+              1557806297,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "radius": 24,
+      "owners": 901,
+      "paired_gateways": 1296,
+      "enrolled": 1148,
+      "hexagons": 188,
+      "counts": {
+        "ordinary": {
+          "static": 8,
+          "three_tick_return": 0,
+          "magnetically_distinct_at_every_positive_tick": 29
+        },
+        "booked": {
+          "static": 17,
+          "three_tick_return": 0,
+          "magnetically_distinct_at_every_positive_tick": 109
+        }
+      },
+      "births": [
+        {
+          "source": [
+            1557803337,
+            1557806214
+          ],
+          "rank": 2,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557803337,
+              1557803339,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557803337,
+              1557803342,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806214,
+              1557806215,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557803361,
+            1557803363
+          ],
+          "rank": 42,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557803361,
+              1557803372,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557803361,
+              1557806226,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557803363,
+              1557803360,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557803363,
+              1557803362,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557803364,
+            1557803367
+          ],
+          "rank": 23,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557803364,
+              1557803384,
+              "static"
+            ],
+            [
+              1557803367,
+              1557803365,
+              "static"
+            ],
+            [
+              1557803367,
+              1557803366,
+              "static"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804353,
+            1557804355
+          ],
+          "rank": 39,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804353,
+              1557804364,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804353,
+              1557804866,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804355,
+              1557804352,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804355,
+              1557804354,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804358,
+            1557804364
+          ],
+          "rank": 10,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804358,
+              1557804359,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804364,
+              1557804353,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804364,
+              1557804367,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804376,
+            1557804900
+          ],
+          "rank": 31,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804376,
+              1557804379,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804376,
+              1557804400,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804900,
+              1557804903,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804900,
+              1557804920,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804710,
+            1557804711
+          ],
+          "rank": 11,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557804710,
+              1557804716,
+              "static"
+            ],
+            [
+              1557804710,
+              1557804889,
+              "static"
+            ],
+            [
+              1557804711,
+              1557804708,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804711,
+              1557804709,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804713,
+            1557804715
+          ],
+          "rank": 38,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804713,
+              1557804718,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804713,
+              1557804758,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804715,
+              1557804712,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804715,
+              1557804714,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804722,
+            1557804723
+          ],
+          "rank": 30,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804722,
+              1557804677,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804722,
+              1557804734,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804723,
+              1557804720,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804723,
+              1557804721,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804724,
+            1557804727
+          ],
+          "rank": 17,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804724,
+              1557804692,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804724,
+              1557804712,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804727,
+              1557804725,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804727,
+              1557804726,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804774,
+            1557804775
+          ],
+          "rank": 19,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804774,
+              1557804585,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804774,
+              1557804780,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804775,
+              1557804772,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804775,
+              1557804773,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804777,
+            1557804782
+          ],
+          "rank": 22,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804777,
+              1557804694,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804777,
+              1557804779,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804782,
+              1557804770,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804782,
+              1557804783,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804865,
+            1557804876
+          ],
+          "rank": 5,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804865,
+              1557804674,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804865,
+              1557804867,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804876,
+              1557804870,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804876,
+              1557804879,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557804866,
+            1557804867
+          ],
+          "rank": 18,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557804866,
+              1557804353,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804866,
+              1557804878,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804867,
+              1557804864,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557804867,
+              1557804865,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806105,
+            1557806110
+          ],
+          "rank": 33,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806105,
+              1557804582,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806105,
+              1557806107,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806110,
+              1557806111,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806122,
+            1557806123
+          ],
+          "rank": 27,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806122,
+              1557806125,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806122,
+              1557806133,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806123,
+              1557806120,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806123,
+              1557806121,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806150,
+              1557806857,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806151,
+              1557806148,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806151,
+              1557806149,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806220,
+            1557806223
+          ],
+          "rank": 33,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557806220,
+              1557806209,
+              "static"
+            ],
+            [
+              1557806223,
+              1557806221,
+              "static"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806228,
+            1557806231
+          ],
+          "rank": 1,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806228,
+              1557806260,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806231,
+              1557806229,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806231,
+              1557806230,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806249,
+            1557806294
+          ],
+          "rank": 20,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806249,
+              1557806251,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806249,
+              1557806254,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806294,
+              1557806295,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806294,
+              1557806300,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806257,
+            1557806259
+          ],
+          "rank": 6,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806257,
+              1557806234,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806257,
+              1557806268,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806259,
+              1557806256,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806259,
+              1557806258,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806298,
+              1557806301,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806298,
+              1557806321,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806299,
+              1557806296,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806299,
+              1557806297,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806313,
+            1557806318
+          ],
+          "rank": 16,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557806313,
+              1557806315,
+              "static"
+            ],
+            [
+              1557806318,
+              1557806306,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806318,
+              1557806319,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806417,
+            1557806419
+          ],
+          "rank": 45,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806417,
+              1557806428,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806417,
+              1557806546,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806419,
+              1557806416,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806424,
+            1557806427
+          ],
+          "rank": 5,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806424,
+              1557806448,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806424,
+              1557806948,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806427,
+              1557806425,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806582,
+            1557806588
+          ],
+          "rank": 44,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557806582,
+              1557806549,
+              "static"
+            ],
+            [
+              1557806588,
+              1557806591,
+              "static"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806674,
+            1557807009
+          ],
+          "rank": 28,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557806674,
+              1557806675,
+              "static"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806866,
+            1557806867
+          ],
+          "rank": 5,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806866,
+              1557806497,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806866,
+              1557806878,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806867,
+              1557806864,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806867,
+              1557806865,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806872,
+            1557806875
+          ],
+          "rank": 36,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806872,
+              1557806500,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806872,
+              1557806896,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806875,
+              1557806874,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806949,
+            1557806970
+          ],
+          "rank": 5,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806949,
+              1557806951,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806949,
+              1557806957,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806970,
+              1557806971,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806970,
+              1557806973,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806952,
+            1557806964
+          ],
+          "rank": 37,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806952,
+              1557806955,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806952,
+              1557807044,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806964,
+              1557806932,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557806964,
+              1557806967,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806962,
+            1557806974
+          ],
+          "rank": 13,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557806962,
+              1557806917,
+              "static"
+            ],
+            [
+              1557806974,
+              1557806969,
+              "static"
+            ],
+            [
+              1557806974,
+              1557806975,
+              "static"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806984,
+            1557807032
+          ],
+          "rank": 35,
+          "ordinary": "static",
+          "booked": [
+            [
+              1557806984,
+              1557806660,
+              "static"
+            ],
+            [
+              1557806984,
+              1557806987,
+              "static"
+            ],
+            [
+              1557807032,
+              1557807012,
+              "static"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557806998,
+            1557807004
+          ],
+          "rank": 3,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557806998,
+              1557806999,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807004,
+              1557806993,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807004,
+              1557807007,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557807010,
+            1557807011
+          ],
+          "rank": 3,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557807010,
+              1557807057,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807011,
+              1557807008,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557807058,
+            1557807059
+          ],
+          "rank": 7,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557807058,
+              1557806929,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807058,
+              1557807070,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807059,
+              1557807056,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807059,
+              1557807057,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        },
+        {
+          "source": [
+            1557807062,
+            1557807063
+          ],
+          "rank": 7,
+          "ordinary": "magnetically_distinct_at_every_positive_tick",
+          "booked": [
+            [
+              1557807062,
+              1557807017,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807062,
+              1557807068,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807063,
+              1557807060,
+              "magnetically_distinct_at_every_positive_tick"
+            ],
+            [
+              1557807063,
+              1557807061,
+              "magnetically_distinct_at_every_positive_tick"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

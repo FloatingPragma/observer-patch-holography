@@ -84,8 +84,8 @@ def promote(client, key, spec, *, audit_only=False):
     verify(key,head(client,dest),spec)
 
 
-def publish(marker, *, audit_only=False):
-    client = boto3.client("s3",region_name=REGION,config=Config(max_pool_connections=64,retries={"max_attempts":8,"mode":"standard"}))
+def registered_members(client, marker):
+    """Resolve each run's producer-bound inventory and its authenticated registration token."""
     ledger, token = authenticated_json(client,marker)
     runs = ledger["runs"]
     if ledger["release"] != RELEASE:
@@ -110,6 +110,12 @@ def publish(marker, *, audit_only=False):
             if f"{key}/material/{name}" not in inventory:
                 raise ValueError("Required native measurement absent: "+key+"/"+name)
         manifests[card["manifest"]] = spec
+    return runs, inventory, manifests, token
+
+
+def publish(marker, *, audit_only=False):
+    client = boto3.client("s3",region_name=REGION,config=Config(max_pool_connections=64,retries={"max_attempts":8,"mode":"standard"}))
+    runs, inventory, manifests, token = registered_members(client,marker)
     with ThreadPoolExecutor(max_workers=12) as pool:
         def copy(entry):
             promote(client,*entry,audit_only=audit_only)

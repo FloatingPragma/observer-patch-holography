@@ -1,0 +1,76 @@
+{
+  "schema": "oph.reciprocal-seam.standard-model-candidate-map.v1",
+  "scope": "The three settled electric Level 202 reporting cores. A compatible code reading identifies an experimental lead. Species identification requires a discriminating observer comparison on that same excitation.",
+  "target_groups": [
+    {
+      "targets": ["electron", "muon", "tau"],
+      "live_readout": "weak_branches.lower_z",
+      "relation": "A labelled lower weak-Z terminal is compatible with the negative charged weak code component on the booked replica. All three charged-lepton flavours have the same reading.",
+      "alternatives": ["a different charged lepton generation", "a charged scalar weak preparation", "a driven internal code stock"],
+      "needed": "A transported physical spin doublet and exchange sign, then a common-vacuum rest comparison or a flavour-selective charged-current production or decay. A separate family attachment is needed for three distinct lepton branches.",
+      "conjugates": "A positive primary transfer is the oppositely oriented change on a seam. An antiparticle comparison requires a positive excitation on the same vacuum with charge-conjugate reactions."
+    },
+    {
+      "targets": ["electron neutrino", "muon neutrino", "tau neutrino"],
+      "live_readout": "weak_branches.upper_z",
+      "relation": "A labelled upper weak-Z terminal is compatible with the neutral weak code component. All three neutrino flavours and their conjugate assignments tie on the internal tag.",
+      "alternatives": ["another active neutrino flavour", "the corresponding antineutrino", "a neutral scalar weak preparation"],
+      "needed": "A physical spin and helicity comparison, three tagged charged-current production or detection channels and calibrated propagation or oscillation on the same preparations.",
+      "conjugates": "A neutral terminal charge does not distinguish neutrino from antineutrino."
+    },
+    {
+      "targets": ["up quark", "charm quark", "top quark"],
+      "live_readout": "native_stocks: prepared_five_code_single, settled_charge_thirds=1",
+      "relation": "The settled archive contains positive one-third single-stock charge measurements. These are constituents for a separate prepared two-colour test; no particular two-thirds flavour is measured on a baseline footprint.",
+      "separate_preparation": "OpenWave Row 12 places an antisymmetric two-colour pair on an enclosed endpoint, with opposite partner flux, odd exchange, measured two-thirds charge, colour-centre phase and Casimir 4/3.",
+      "alternatives": ["the three up-type flavours", "a symmetric pair with the same charge and centre phase unless odd exchange or the Casimir is also read", "independent same-sign stocks in the settlement"],
+      "needed": "Connect the same naturally formed stock to the colour and exchange readers, physical spin and flavour-selective reactions or gauge-invariant spectroscopy.",
+      "conjugates": "The conjugate up-type charge is minus two thirds. Changing the orientation of an electric comparison alone does not prepare its charge-conjugate particle."
+    },
+    {
+      "targets": ["down quark", "strange quark", "bottom quark"],
+      "live_readout": "native_stocks: prepared_five_code_single, settled_charge_thirds=1",
+      "relation": "A retained positive one-third single has the electric sign of a conjugate down-type charge in the stated particle convention. The baseline single-charge sector has no sharp minus-one-third eigenvalue. A prepared antisymmetric two-colour filling plus a weak-lower stock supplies an external minus-one-third code comparison.",
+      "alternatives": ["down, strange and bottom conjugate assignments", "a prepared colour-code component without established physical spin or flavour", "a composite with the same total charge"],
+      "needed": "A same-preparation centre, colour representation, spin and flavour-selective production/decay or colour-neutral spectroscopy."
+    },
+    {
+      "targets": ["photon"],
+      "live_readout": "primary_flux",
+      "relation": "The three archives supply reciprocal electric transfers and quiet controls. A separate deployed field experiment reconstructed 3,000 circulating-field ticks on a calibrated radius-3,000 aperture.",
+      "alternatives": ["charge carried with matter", "a supplied face circulation", "a gauge-invariant field readout without a free vector particle"],
+      "needed": "A vacuum-supported propagating electromagnetic mode with two transverse polarizations and a calibrated gapless dispersion on the same experiment."
+    },
+    {
+      "targets": ["W boson"],
+      "live_readout": "weak_branches",
+      "relation": "The native terminals resolve the two internal weak signs and raw and corrected axes. A target-specific charged vector excitation has no identified production/absorption record in these three settled catalogues.",
+      "alternatives": ["a commanded weak rotation on matter", "a charged weak material stock"],
+      "needed": "A separately transported charged spin-one current with both charge signs, pole or common-vacuum mass and matching charged-current reactions."
+    },
+    {
+      "targets": ["Z boson"],
+      "live_readout": "weak_branches.upper_z",
+      "relation": "The neutral weak terminal is a material readout. It can be used as a control for a neutral-current hypothesis. No named settled defect carries a measured neutral vector pole.",
+      "alternatives": ["neutral weak matter", "an electromagnetic or other neutral response"],
+      "needed": "A transported neutral spin-one mode, measured neutral-current mixing and its mass or characteristic interactions under a fixed normalization."
+    },
+    {
+      "targets": ["gluons"],
+      "live_readout": "native_stocks: prepared_five_code_single, settled_charge_thirds=1",
+      "relation": "The single-stock charge basis distinguishes a positive-one-third electric code sector by charge. A gluon carries no electric charge. A coloured constituent or an imposed colour-current pulse cannot identify the eight adjoint particle components in the settled catalogue.",
+      "alternatives": ["a colour-charged matter stock", "an imposed generator on a colour background", "a neutral bound-state response"],
+      "needed": "An authenticated neutral colour-current disturbance in the adjoint with physical vector polarizations and propagation in the declared regime, or gauge-invariant spectroscopy tied to colour dynamics."
+    },
+    {
+      "targets": ["Higgs boson"],
+      "live_readout": null,
+      "relation": "The settled archives contain neutral and charged material readings, signed contour and electric readings and persistent formations. They contain no independent Higgs radial or pole measurement on those footprints.",
+      "alternatives": ["a neutral internal weak stock", "a material amplitude preparation", "a composite formation with scalar comparison data"],
+      "needed": "A physical spin-zero radial mode, electroweak couplings to independently measured channels and a common-vacuum mass or pole under the same calibration."
+    }
+  ],
+  "auxiliary_reference": {
+    "graviton": "A hypothetical gravitational quantum is outside this 17-type roster. No transverse spin-two excitation is measured in these three settled-material catalogues."
+  }
+}

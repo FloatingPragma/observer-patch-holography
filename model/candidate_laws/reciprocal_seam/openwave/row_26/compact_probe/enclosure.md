@@ -1,6 +1,6 @@
 # An exterior stock as a local phase probe
 
-On each of Bernhard’s six material graphs, a boundary observer can distinguish two source preparations by sending a second stock and coherently testing its return. The source protocol selects the central station or a ring-three station. On the named Level 202 graph, the positive phase pointer clicked in 7,171,619 of 16,777,216 simulated trials for the central preparation and 7,147,374 for the ring-three preparation. Both arms count every outcome. The contrast is carried by short-range exchange. [Complete counts and probability enclosures](enclosure.json) · [Collider shell experiment](https://github.com/muellerberndt/large-defect-collider/blob/07cbee9e6e0e5c94cdf2b09d776673e2adf0bf70/science/COMPACT_ENCLOSURE.md)
+On each of the six graphs of Bernhard’s pre-electric Collider exchange apparatus, a boundary observer can distinguish two source preparations by sending a second stock and coherently testing its return. The source protocol selects the central station or a ring-three station. On the named Level 202 graph, the positive phase pointer clicked in 7,171,619 of 16,777,216 simulated trials for the central preparation and 7,147,374 for the ring-three preparation. Both arms count every outcome. The contrast is carried by short-range exchange. [Complete counts and probability enclosures](enclosure.json) · [Collider shell experiment](https://github.com/muellerberndt/large-defect-collider/blob/07cbee9e6e0e5c94cdf2b09d776673e2adf0bf70/science/COMPACT_ENCLOSURE.md)
 
 ## What a quiet shell can learn
 
