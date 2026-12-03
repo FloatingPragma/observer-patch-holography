@@ -40,6 +40,15 @@ Row 1 is **open and on HOLD for submission**. The electric seams give matching c
 
 [Row 4](row_04/README.md) reads opposite signs on all three weak axes by comparing the formed pair jointly with its electric seam. When the same comparison discards the link, only the charge axis remains perfectly anticorrelated. The connected comparison concerns the formation seam; free propagation of that excitation remains a separate premise.
 
+## Electric and magnetic comparisons
+
+| Row | What the observers establish on Reciprocal Seam | Full-row boundary |
+| --- | --- | --- |
+| [5 · Magnetic moment](row_05/README.md) | Reversing a booked circulation reverses the time-dependent magnetic contribution after returning the charge. On source-free waits, a steady contribution inferred from the full set of seam readings must be zero. | An intrinsic circulating matter current, a static dipole and its calibrated spin and Larmor response. |
+| [20 · Coulomb force](row_20/README.md) | Time averages of the one-cell electric readings converge to the unique finite Green voltage. Three averaged port-hop shells follow an exact inverse-hop profile. A held matter probe gives the same transfer at different measured fields. | Attach the measured flux to physical radial shells so the shell theorem forces a far-field $1/r$ potential. |
+| [21 · Lorentz covariance](row_21/README.md) | Reversing the incoming circulation changes the Level 202 electric readings. During 932 ordinary contacts per arm the charge stays put, and booked movement transfers the same unit under all three preparations. | Reciprocal field–matter dynamics and a common, calibrated boost comparison. |
+| [29 · Maxwell waves](row_29/README.md) | A closed source crossing launches a field pulse. With the charge parked, two receiving seams on Level 1 and Level 202 detect it at face steps 1 and 2. On a regular tangent chart there is one electric wave channel per nonzero momentum. | Two transverse field modes in the reconstructed volume and timed arrivals at the independently calibrated limiting speed. |
+
 At one strict formation a [charge-transfer pointer](row_01/boundary_transfer/README.md) winds once for the charged branch. Conservation carries that charge through primary release. The winding depends on what crossed the boundary during preparation. In the [free material flight test](row_04/material_flight/README.md), a sharp-load disturbance travelled two edges while its original five-level stock gave a certain reference return at the source.
 
 [Row 2, electron rest energy](row_02/README.md), uses a partner's reading to select a charged component. Swapping the two forming stocks against local reservoirs distinguishes one-site from shared-bond work. Recombining a quiet contact measures the relative phase of two site operations. Both measurements leave a common energy reference undetermined.
