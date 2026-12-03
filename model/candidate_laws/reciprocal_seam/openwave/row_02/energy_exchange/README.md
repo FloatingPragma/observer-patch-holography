@@ -57,7 +57,7 @@ Withhold one comparison on the separate reference clock while both charged arms 
 
 The fixed-booking pair has the identical eight-exchange itinerary in both copies. One waits at the source before departure for five more reference clock units. During that dwell the tag stays at its aperture and the field circulation stays zero. In the matched-clock pair, both reference clocks read five units and the copies make eight and six exchanges. Every reunion in the table returns the charged response to the source and produces matching terminal charge and field records in its own pair.
 
-| Comparison | Difference in measured reference clock units | Difference in booked exchanges | Predicted phase with a supplied quarter-turn per five clock units | Predicted phase with a supplied quarter-turn per two bookings |
+| Runs compared | Clock-unit difference on the separate clock | Difference in booked exchanges | Predicted phase with a supplied quarter-turn per five clock units | Predicted phase with a supplied quarter-turn per two bookings |
 | --- | ---: | ---: | ---: | ---: |
 | Fixed bookings | 5 | 0 | $i$ | 1 |
 | Matched clock | 0 | 2 | 1 | $i$ |
@@ -419,7 +419,7 @@ archive='/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-se
 
 Can a second observer establish the energy cost of placing the original tagged charge at the receiver with its normal contacts switched off? These experiments use receiver **1597149962**, source **1597149965** and herald **1597149967** on final-law `level202-r3000`. The release manifest SHA-256 is `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47`. Each is a fresh simulated preparation on the enrolled geometry. With the USB archive supplied, the replay checks the two directed records of every used seam against the material files. The absorber and clock each use 20 seams and 19 observers. The particle–hole comparison uses 19 seams and 18 observers. [Observer counts, clock words, controls and manifest](parked-reference.json) · [Archive verification](charge_delivery.py)
 
-| Comparison | What the observers established | Sensitivity check |
+| Test | What the observers established | Sensitivity check |
 | --- | --- | --- |
 | Neutral absorption | A calibrated neutral excitation accompanies transfer of the tagged stock from the parked receiver back to the source. The source-minus-receiver difference with both chambers parked lies in **[−0.0210, +0.0210] exchange units**. | A **+0.25** shift applied only to the absorber is recovered in **[0.2211, 0.2789]**. All eleven held-out comparisons across the three scans agree with their predicted probability ranges. [Absorber and fit](parked_absorber.py) |
 | Near and reference clocks | Delivery changes the first outward-field increment from **1 to 4/3**. The two observers read the same frequency ratio, **1**, with the receiver vacant and occupied. | Halving the local field step gives a ratio of **0.48883**. Two closed circulations reproduce all nine displays at both clocks while the receiver stays vacant. The separate enclosure still distinguishes the two preparations. [Field words and fresh observer journal](parked_clock_response.py) |
