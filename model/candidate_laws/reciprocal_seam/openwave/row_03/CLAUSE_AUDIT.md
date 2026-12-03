@@ -2,7 +2,7 @@
 
 **HOLD for full credit.** The Level 202 source observer times the selected compact branch with its own calibrated hand. The sharp rate is consistent with the separately measured guide gap. The row requires a native observable internal oscillation and rest energy on that same excitation. [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion) · [Submission guidelines](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#11-the-packet) · [Atlas explanation](https://floatingpragma.ai/experiments/reciprocal-seam-row-3.html#carried-clock)
 
-The candidate reviewed here is the Reciprocal Seam v3 release at `97abf81d868bea3e3a4753302094804e4798afdd`. Level 202 seals the birth and gateway booking on that source. The running-hand protocol separately extends the seven-level stock port to fourteen levels and operates it during the booked gates. Track that difference even if the requested repin is accepted. [Proposed repin](../../../../../openwave/PR_Repin_Reciprocal_Seam/PR.md) · [Source and exact lift](local_clock_fringe/CLOCK_AUDIT.md)
+The Level 202 birth and gateway bookings come from the material release at `97abf81d868bea3e3a4753302094804e4798afdd`. The proposed Reciprocal Seam repin is the electric-seam source at `161baf823dbdb809627b254cf5c2020964460dc2`. The [review packet](submission_preparation/README.md) binds the later instrument replays to both revisions. The running-hand protocol separately extends the seven-level stock port to fourteen levels and operates it during the booked gates. Track that difference even if the requested repin is accepted. [Proposed repin](../../../../../openwave/PR_Repin_Reciprocal_Seam/PR.md) · [Source and exact lift](local_clock_fringe/CLOCK_AUDIT.md)
 
 | Clause or attachment | What observers can establish | Filing verdict |
 | --- | --- | --- |
@@ -16,6 +16,8 @@ The [Level 202 follow-up](exchange_clock/LEVEL202_READOUT.md) reproduces formati
 The [observer readout](local_clock_fringe/OBSERVER_READOUT.md) estimates the rate from two terminal phase settings and the observer's own clock clicks. The apparatus compares the compact orbital to a guide reference that carries the same conserved stock. Its significant positive rate agrees with the independently observed guide energy.
 
 The [listed lepton candidate](exchange_clock/LEPTON_CANDIDATE.md) gives the same position-interference mechanism after its original lower detection. Its open-guide return is multigap, and its single-gap chamber comparison follows the isolated seam's energy difference.
+
+The [reciprocal flux controls](exchange_clock/FIELD_FEEDBACK.md) recover a signed phase slope with a supplied action-to-phase term. In the same chamber, the two equilibrium self-field energies agree and the adopted evolving field retains distinguishable early and late crossing records.
 
 ## Exact theorem attachment
 
