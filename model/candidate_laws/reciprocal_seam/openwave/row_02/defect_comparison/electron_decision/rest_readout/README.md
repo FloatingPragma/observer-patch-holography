@@ -14,7 +14,7 @@ Two observed differences determine $E_i$ and $s$ when the two equations are inde
 
 The registered 24-port circuit passes through the original formation and six native observers. We released a partner-heralded point charge directly from its forming mouth. A separate arm released the untouched strict pair. Neither launch was reshaped into a selected travelling mode. The terminal reader combines amplitudes from the guide using surveyed adjacent port splitters and phases and reads them at observer 1431127805, port 8. Separate translation registers resolve signed modes 2, 4, 6 and 8. Independent interference banks at exposures 0, 1, 8 and 64 resolve their frequency differences on the declared instrument bandwidth. Every bank retains the birth, admission and click counts. A separately supplied relativistic reference used the same geometry, readouts and inverse. [Detector circuits and inference](four_lines.py) · [Full records](four-lines.json)
 
-| Launch | First three lines' inferred rest energy | Predicted fourth difference, joint 99% interval | Measured fourth difference, joint 99% interval |
+| Launch | First three lines' inferred rest energy | Predicted fourth difference, joint 99% interval | Read fourth difference, joint 99% interval |
 | --- | ---: | ---: | ---: |
 | Original lower after partner herald | 1.643 | 1.43205–1.44447 | 1.36550–1.36649 |
 | Untouched strict forming pair | 1.650 | 1.42928–1.44818 | 1.36536–1.36676 |

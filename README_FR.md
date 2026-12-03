@@ -96,22 +96,38 @@ comparaisons, chaque observateur aboutit à la même histoire.
   13,1 millions de relevés en ses 3 000 premiers tours, exactement ce qu’il
   recueillerait sur la sphère complète.
   [Histoires des observateurs](https://floatingpragma.ai/experiments/reciprocal-seam-history.html)
-- **Des particules qui tiennent.** Un détecteur aux deux extrémités d’une paire
-  réparée, lu après chaque contact ultérieur, trouve des signes opposés dans
-  45 696 comparaisons sur 45 696 sur des sphères complètes et 42 240 sur 42 240
-  dans la tranche de niveau 202. Sans le registre commun, l’accord tombe à la
-  moitié.
-- **Des candidats pour les leptons, le boson de Higgs et le photon.** Un
-  troisième observateur qui reçoit une moitié de paire la lit dans la case
-  inférieure ou supérieure d’un doublet faible, avec des charges mesurées de
-  −1,004 et −0,005 et sans couleur : les charges de l’électron et de son
-  neutrino. Un observateur lointain distingue une paire formée de deux unités
-  libres à partir de deux rapports seulement, le genre de signal scalaire par
-  lequel commence une recherche du Higgs. Chaque cellule porte une direction
-  électromagnétique que ses observateurs mesurent, et une impulsion change ce
-  qu’enregistre l’observateur voisin. Le spin, la masse et un photon qui atteint
-  une seconde distance sont les prochaines mesures.
+- **Des champs sur un écran.** Les observateurs peuvent ajuster des champs
+  holographiques effectifs à leurs registres communs dans un continuum 3+1D,
+  avec trois dimensions d’espace et une de temps. Dans un test radial calibré,
+  deux lectures de détecteur ont donné une distance et prédit une troisième
+  lecture. Les journaux natifs seuls ne fixent pas une géométrie physique
+  unique.
+  [Tests d’espace-temps et de champs](model/candidate_laws/reciprocal_seam/spacetime/README.md)
+- **Des particules qui tiennent.** Une réparation laisse deux unités simples qui
+  partagent une paire faible, et une preuve montre que chaque contact ultérieur
+  rend la paire intacte. Des détecteurs aux deux extrémités trouvent des signes
+  opposés dans 45 696 comparaisons sur 45 696 sur des sphères complètes et
+  42 240 sur 42 240 dans la région de niveau 202 ; sans le registre commun,
+  l’accord tombe à la moitié. Un observateur qui ignore où les paires se sont
+  formées retrouve les 20 paires d’une petite sphère aux coutures où elles sont
+  nées, et deux unités voisines se lient par une unité d’échange d’énergie.
+- **Les charges du Modèle standard.** Des compteurs dans la région de niveau
+  202 lisent les charges du Modèle standard sur le propre code à cinq niveaux de
+  la loi : −0,99647 pour une moitié de paire faible de type lepton, −0,00023
+  pour son partenaire neutre, et +0,66453, −0,33026, −0,66266 et +0,33744 pour
+  les quatre remplissages de couleur de type quark, dont le casimir de couleur
+  4/3 se sépare du 10/3 du sextet. Une impulsion électrique préparée est
+  mesurable à deux passerelles de distance. Le spin, la propagation libre et la
+  pesée sur les mêmes excitations sont les prochaines mesures.
+  [Table du Modèle standard](https://ldc.floatingpragma.ai/standard-model.html) ·
   [Catalogue des particules](https://floatingpragma.ai/experiments/reciprocal-seam-particles.html)
+- **Ce qu’est la masse.** La masse est l’énergie qu’une excitation porte
+  au-dessus du vide, dans son propre référentiel au repos. Chaque écriture de la
+  loi conserve la charge totale, et une preuve montre qu’aucun registre natif ne
+  voit une énergie ajoutée par unité de charge : peser une excitation demande une
+  poussée et son recul, ou le coût mesuré de sa fabrication à partir du vide.
+  Pour une excitation compacte préparée dans la région de niveau 202, deux
+  copies pèsent 1,9993 fois une seule (intervalle à 99 % : 1,952–2,046).
 - **Les forces du Modèle standard dans chaque cellule.** Les douze ports donnent
   douze courants qui se referment exactement sur su(3) ⊕ su(2) ⊕ u(1), l’algèbre
   des forces forte, faible et électromagnétique. Les observateurs de la sphère
@@ -120,7 +136,9 @@ comparaisons, chaque observateur aboutit à la même histoire.
   faible de charge. [Forces](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html)
 - **Une horloge dans chaque cellule.** Deux modes de chaque cellule tournent à un
   rythme fixé par sa géométrie, (5 − √5)/2 = 1,381966. Les observateurs d’une
-  sphère de 21 millions lisent 1,38200 dans leurs propres clics de détecteur.
+  sphère de 21 millions lisent 1,38200 dans leurs propres clics de détecteur, et
+  une horloge calibrée sur cette sphère prédit les 32 comptes d’horloge réservés
+  de la région de niveau 202, où un rythme modifié de 0,1 % échoue.
 
 ## La pile de théorèmes
 
@@ -133,7 +151,9 @@ Sous des prémisses énoncées, les théorèmes finis donnent :
   [Article sur le consensus](paper/reality_as_consensus_protocol.pdf)
 - **L’espace-temps comme description.** Tout ensemble fini de lectures des
   observateurs se décrit comme un continuum relativiste à trois dimensions
-  d’espace et une de temps.
+  d’espace et une de temps. Dans la région de niveau 202, les registres causaux
+  de l’observateur central se plongent exactement en dimension 2+1 et 3+1, et
+  une seule dimension d’espace est exclue.
   [Espace-temps et dynamique d’Einstein](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **Les règles de la mesure quantique.** Les registres achevés obéissent à la
   règle de Born, à la mesure répétable et à la borne de Tsirelson sur les
@@ -161,11 +181,12 @@ Sous des prémisses énoncées, les théorèmes finis donnent :
 ## État de la recherche
 
 Le modèle tourne avec une seule loi fixée et réussit exactement ses tests
-d’accord et de jauge. Pour les candidats particules, la prochaine étape est de
-mesurer le spin, la masse et la propagation libre sur la même excitation ; pour
-le photon, un signal libéré capté à deux distances ; pour la gravité, un relevé
-d’aires et de volumes fait par les observateurs eux-mêmes. Chaque exécution est
-publique, avec ses sommes de contrôle, dans l’[atlas des expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html),
+d’accord et de jauge. Les prochaines mesures sont le spin, la propagation libre
+et la pesée sur les mêmes candidats particules, un signal lumineux libéré
+chronométré à deux distances, et un relevé d’aires et de volumes autour d’une
+source fait par les observateurs eux-mêmes. Chaque exécution est publique, avec
+ses sommes de contrôle, dans l’[atlas des expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html),
+la région de niveau 202 s’explore dans son [simulateur public](https://ldc.floatingpragma.ai/),
 et la loi est testée face aux 31 critères d’[OpenWave](https://github.com/openwave-labs/openwave),
 une plateforme ouverte qui fait tourner des modèles candidats côte à côte.
 

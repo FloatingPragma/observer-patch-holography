@@ -34,7 +34,7 @@ On a fresh checkout, build the indexed SQLite file first. The build uses NumPy, 
 
 ## Reading a measurement
 
-| Field | Observer comparison |
+| Field | What observers read |
 |---|---|
 | Source and receiver perimeters | Sum the signed strict-repair increments along the outside of the station’s three adjoining faces. A complete perimeter has an independent check against the sum of the individual faces. |
 | Formation rank and later quiet contacts | Compare the registered order of service at the forming seam and count subsequent ordinary quiet contacts at its ends. Ranks describe appointments. Proper times would require clock records. |

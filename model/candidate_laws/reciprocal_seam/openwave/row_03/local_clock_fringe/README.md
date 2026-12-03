@@ -59,7 +59,7 @@ of 0.42 and 0.22. The following simultaneous 99% bounds combine clock
 and fringe sampling error on the declared calibration branch. The two
 holding modes use the same timing settings and final meters.
 
-| Comparison | Fringe (cosine, sine) | Angular rate per booked exposure |
+| Contrast | Fringe (cosine, sine) | Angular rate per booked exposure |
 | --- | --- | --- |
 | Ordinary quiet return | (1.0000, −0.0000) | [−0.0080, +0.0079] |
 | Symmetric rail | (−0.0287, +0.9996) | [7.7099, 8.3374] |

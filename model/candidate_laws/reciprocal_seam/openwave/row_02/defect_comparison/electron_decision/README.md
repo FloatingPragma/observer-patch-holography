@@ -4,7 +4,7 @@ The original strict repair produced a pair at ports 1431127786/0 and 1431127797/
 
 ## What an observer can weigh
 
-| Preparation and comparison | Observer reading | Exact finite consequence |
+| Preparation and contrast | Observer reading | Exact finite consequence |
 | --- | --- | --- |
 | Untreated forming pair on the weak-upper background | Mean exchange energy 7/2 with variance 5/4 | Zero admission to all 92 cell-supported compact directions throughout free exchange on the 46-cell chart |
 | One inward full swap and a local positive compact reading at either of two independent strict births | Each accepted charge has energy 3. Joint seam survey 5.99961, 99% simultaneous interval [5.79549, 6.20373] | Each charge persists on its own cell. The complete interacting two-stock generator assigns the disjoint pair exactly 6 |
