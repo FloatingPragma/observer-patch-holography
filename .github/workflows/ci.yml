@@ -90,6 +90,7 @@ jobs:
         if: matrix.suite == 'replays'
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
+          python -B -O -W error -m "$rows.row_01.spatial_charge_source" --reacquire
           python -B -O -W error -m "$rows.row_01.crossing_charge.probe" --verify
           python -B -O -W error -m "$rows.row_01.crossing_charge.second_moment" --verify
           python -B -O -W error -m "$rows.row_01.crossing_charge.stored_counts"
@@ -179,7 +180,7 @@ jobs:
           done
           python -B -O -W error -m "$pkg.clocks" --reacquire --verify
           python -B -O -W error -m "$pkg.paired_clocks" --verify
-      - name: Measure spatial charge and distinguish two half-current daughters
+      - name: Measure spatial charge and resolve the sharp half-flux control
         run: |
           row=model.candidate_laws.reciprocal_seam.openwave.row_01
           python -B -W error -m "$row.lepton_cut"

@@ -8,12 +8,12 @@ import unittest
 from model.candidate_laws.reciprocal_seam.electric import CHARGE_THIRDS, ElectricField
 from model.candidate_laws.reciprocal_seam.openwave.row_01.spatial_charge_source import (
     APERTURE, CATALOGUE, CATALOGUE_RECEIVER, PRIMARY, balanced_preparation, capture,
-    catalogue_camera, source_camera, source_runs,
+    catalogue_camera, source_camera, source_runs, terminal_controls,
 )
 
 
 class SpatialChargeSourceTest(unittest.TestCase):
-    def test_booked_rank_16_against_the_reciprocal_camera_words(self):
+    def test_primary_rank16_birth_and_prescribed_exchange(self):
         source, partner, receiver = 1557806313, 1557806318, 1557806315
         birth = source, partner
         camera = source_camera()
@@ -43,13 +43,29 @@ class SpatialChargeSourceTest(unittest.TestCase):
                                  CHARGE_THIRDS[shot.stocks[receiver]])
             self.assertTrue(any(Fraction(v).denominator > 1 for v in limb.transported[1].flux.values()))
         self.assertEqual(observed, {(d, -d, (coin, -2)): Fraction(1, 4) for coin in (0, 1) for d in (0, -3)})
-        matched = sum(w for (formation, handoff, _), w in observed.items()
-                      if (formation, handoff) == (raw[birth][-1], raw[source, receiver][-1]))
+        # Only the strict primary reading selects a recorded herald. The quiet
+        # rank-25 primary reading precedes the separate, refused cut-2 offer.
+        matched = sum(w for (formation, _, _collar), w in observed.items() if formation == raw[birth][-1])
         self.assertEqual(matched, Fraction(1, 2))
         self.assertFalse(any(run.blank[0].flux.values()))
         missing = next(e for e, v in raw.items() if v[0] is None)
         with self.assertRaises(KeyError):
             run.blank[0].read(*missing)
+
+    def test_primary_zero_distinguishes_neither_grant_nor_refusal(self):
+        refused, granted = terminal_controls()
+        self.assertEqual((refused["sender"], refused["peer"], refused["birth_rank"], refused["primary_rank"]),
+                         (1557806313, 1557806315, 16, 25))
+        self.assertEqual((granted["sender"], granted["peer"], granted["birth_rank"], granted["primary_rank"]),
+                         (1557804777, 1557804779, 22, 23))
+        for case in (refused, granted):
+            self.assertEqual((case["primary_status"], case["primary_outward_thirds"]), ("quiet", 0))
+        self.assertEqual(refused["terminal_status"], "lost_exclusive_sibling_reservation")
+        self.assertIsNone(refused["booked_idle_comparison"])
+        self.assertEqual(granted["terminal_status"], "acquired")
+        self.assertEqual(granted["settled_thirds"], [-3, 1])
+        self.assertEqual(granted["booked_idle_comparison"],
+                         {"slot": 1, "outward_after_exchange": 4, "outward_after_inverse": 0})
 
     def test_catalogue_original_lower_booking_against_all_other_heralds(self):
         c = catalogue_camera()

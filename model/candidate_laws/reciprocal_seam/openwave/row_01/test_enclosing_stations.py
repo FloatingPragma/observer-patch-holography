@@ -25,6 +25,10 @@ class StationTests(unittest.TestCase):
         rims = (((('a', 'b'), -1), (('b', 'c'), 1)), ((('d', 'e'), 1),))
         flux = {('a', 'b'): 1, ('d', 'e'): Fraction(-3, 2)}
         self.assertEqual(reports(rims, flux), (None, Fraction(-1, 2)))
+        for malformed in (True, '1/3', float('nan'), None):
+            with self.subTest(value=malformed):
+                flux['b', 'c'] = malformed
+                self.assertEqual(reports(rims, flux), (None, Fraction(-1, 2)))
         flux['b', 'c'] = 1
         self.assertEqual(reports(rims, flux), (0, Fraction(-1, 2)))
 

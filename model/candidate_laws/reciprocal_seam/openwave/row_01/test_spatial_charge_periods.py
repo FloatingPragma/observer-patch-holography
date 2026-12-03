@@ -4,6 +4,7 @@ import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
 from model.candidate_laws.reciprocal_seam.openwave.row_01.spatial_charge_periods import ScreenDual, sampled_degree
+from model.candidate_laws.reciprocal_seam.openwave.row_01.spatial_charge_source import HELD, source_camera, traverse
 from model.candidate_laws.reciprocal_seam.openwave.row_01.spatial_degree import OUT, report
 
 
@@ -103,6 +104,21 @@ def test_missing_interior_can_carry_an_independent_period():
     assert abs(d.indices(d.fundamental_cycle(chord))[17]) == 1
 
 
+def test_native_contour_encloses_disconnected_island():
+    camera = source_camera()
+    _, distances = traverse(camera.physical_neighbors, [HELD[0]])
+    full = ScreenDual.from_camera(camera.gateways, camera.edges)
+    region = full.measurable_region(p for p, distance in distances.items() if distance <= 6)
+    contour, = full.contours(region)
+    owners = {p for p, distance in distances.items() if distance != 3}
+    cropped = ScreenDual.from_camera(camera.gateways, camera.edges, owners)
+    expected = region & owners
+    assert HELD[0] in expected
+    assert cropped.indices(contour) == dict.fromkeys(expected, 1)
+    reversed_walk = tuple((b, a) for a, b in reversed(contour))
+    assert cropped.indices(reversed_walk) == dict.fromkeys(expected, -1)
+
+
 def test_missing_or_unresolved_instrument_inputs():
     d, _, field = square_screen()
     with pytest.raises(ValueError, match="edge of the physical camera"):
@@ -130,6 +146,15 @@ def test_native_replay_and_scope():
     assert p["charged_origin_alias_at_tick_0"]["sub_half_step_degree"] == -1
     assert held["neutral_origin_alias_at_tick_1"]["sub_half_step_degree"] == 0
     native = result["observable_native_colour"]
+    for key in ("rank49", "rank5", "catalogue_rank1"):
+        panel = result[key]
+        for branch in panel["branches"]:
+            moving = branch["charged_birth_port"] == panel["route"][0]
+            stops = branch["records"]
+            parked = stops["parked"]["enclosures_e"]
+            transported = stops["transported"]["enclosures_e"]
+            assert (parked["origin"], parked["destination"]) == (("-1", "0") if moving else ("0", "0"))
+            assert (transported["origin"], transported["destination"]) == (("0", "-1") if moving else ("0", "0"))
     assert native["enclosures_e"] == {"colour": "1/3", "charged": "-1"}
     assert native["whole_camera"]["circle_section"] is False
     assert native["local_camera"]["circle_section"] is True

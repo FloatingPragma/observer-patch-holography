@@ -6,6 +6,7 @@ from dataclasses import dataclass, replace
 from fractions import Fraction
 from itertools import pairwise
 import json
+from numbers import Rational
 from pathlib import Path
 
 from ...electric import CHARGE_THIRDS, ElectricField, swap_term
@@ -86,9 +87,19 @@ def enclosure(sites, gateways, enrolled, birth):
 
 
 def reports(rims, flux):
-    """Return each detector's outward sum in e; a missing crossing erases its sum."""
-    return tuple(sum((sign * Fraction(flux[edge]) for edge, sign in rim), Fraction()) / 3
-                 if all(edge in flux for edge, _ in rim) else None for rim in rims)
+    """Sum a complete rim in e. Missing or malformed exact readings erase that rim."""
+    readings = []
+    for rim in rims:
+        total = Fraction()
+        for edge, sign in rim:
+            value = flux.get(edge)
+            if isinstance(value, bool) or not isinstance(value, Rational):
+                readings.append(None)
+                break
+            total += sign * Fraction(value)
+        else:
+            readings.append(total / 3)
+    return tuple(readings)
 
 
 def decode(readings, errors):
@@ -153,21 +164,32 @@ def panel(camera, dual, birth):
     receiving_region = dual.measurable_region([route[-1]])
     require(regions[0].isdisjoint(receiving_region), "Joint pointer regions overlap")
     receiving_rim = dual.contours(receiving_region)
+    birth_observers = {owner for edge, _ in rims[0] for owner in edge}
+    stop_observers = {owner for walk in receiving_rim for edge in walk for owner in edge}
+    require(birth_observers.isdisjoint(stop_observers), "Joint receivers share a reporting station")
+
+    def joint_reading(flux):
+        # The two receivers use only their own boundary crossings.
+        near, = reports((rims[0],), flux)
+        far = sum(dual.period(walk, flux) for walk in receiving_rim)
+        return near, far
+
     run = source_runs(camera, birth, route)
     require(not set(run.references).intersection(regions[-1] | receiving_region), "Enclosed colour reference")
     weights = Counter()
     waits = sorted(run.blank)
     for tick in waits:
-        require(set(reports(rims, run.blank[tick].flux)) == {0}, "Blank shells")
+        require(set(reports(rims, run.blank[tick].flux)) == {0}
+                and joint_reading(run.blank[tick].flux) == (0, 0), "Blank shells")
         for limb in run.limbs:
             parked = reports(rims, limb.parked[tick].flux)
             moved = reports(rims, limb.transported[tick].flux)
-            a = decode(moved, 0)
-            b = sum(dual.period(c, limb.transported[tick].flux) for c in receiving_rim)
+            pair = joint_reading(limb.transported[tick].flux)
             expected = (0, -1) if limb.charged_at_birth == birth[0] else (-1, 0)
-            require(set(parked) == {-1} and (a, b) == expected, "Unexpected enclosed charge")
+            require(set(parked) == {-1} and joint_reading(limb.parked[tick].flux) == (-1, 0)
+                    and pair == expected and set(moved) == {pair[0]}, "Unexpected enclosed charge")
             if tick == 0:
-                weights[a, b] += limb.amplitude**2
+                weights[pair] += limb.amplitude**2
     require(weights == {(0, -1): Fraction(1, 2), (-1, 0): Fraction(1, 2)}, "Incomplete joint outcomes")
     moving = next(limb for limb in run.limbs if limb.charged_at_birth == birth[0])
     parked, moved = moving.parked[0].flux, moving.transported[0].flux
@@ -175,11 +197,11 @@ def panel(camera, dual, birth):
     for tick, half in half_current(camera, route, moving.parked[0], waits):
         p, q = moving.parked[tick].flux, moving.transported[tick].flux
         require(all(2 * half[e] == p[e] + q[e] for e in p), "Inconsistent independent half-current replay")
-        require(set(reports(rims, half)) == {Fraction(-1, 2)}
-                and sum(dual.period(c, half) for c in receiving_rim) == Fraction(-1, 2),
-                "Two separately resolved half readings")
+        require(joint_reading(half) == (Fraction(-1, 2), Fraction(-1, 2))
+                and set(reports(rims, half)) == {Fraction(-1, 2)}, "Two separately resolved half readings")
     return {"rank": camera.births[birth].rank, "birth": list(birth), "booked_route": list(route),
             "compensators": list(run.references), "distant_region": sorted(receiving_region),
+            "joint_reporting_stations": {"birth": sorted(birth_observers), "stop": sorted(stop_observers)},
             "waits": waits, "enrolled_seams_per_rim": list(map(len, rims)),
             "distance_certificate_at_stop": limit,
             "joint_readings_and_weights_e": [[int(a), int(b), str(w)] for (a, b), w in sorted(weights.items())],

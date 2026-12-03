@@ -8,9 +8,12 @@ from hashlib import sha256
 from itertools import pairwise
 import json
 from pathlib import Path
+import struct
 
 from ... import RELEASE
+from ...coupled.coupled_decode import decode_record
 from ...electric import CHARGE_THIRDS, DOUBLE, ElectricField, SHARP_STOCKS, VACANT, repair_terms, swap_term
+from ...electric_archive import decode as decode_electric
 from ..row_04.phase_domain import APERTURE_SHA256, HERE as APERTURE, enrolled_hexagons, require
 
 
@@ -19,6 +22,74 @@ PRIMARY = (1557806150, 1557806151)
 HELD = (1557806866, 1557806867)
 CATALOGUE = (1431127786, 1431127797)
 CATALOGUE_RECEIVER = 1431127787
+
+# Public radius-7,904 cut-2 rows for two sibling proposals in the radius-24
+# aperture. Columns are key offset, material, electric, neighbour indices and
+# reciprocal slots in the order used by the archive. Row numbers index files.
+_FILES = (("keys.u64", 8), ("rows.u8", 48), ("electric.i8", 8),
+          ("neighbors.u32", 12), ("reverse.u8", 3))
+_TERMINAL_ROWS = {
+    52745730: ("e936da5c00000000", "000102001805040716001700010048d4a017f1dde29201011e02010201020dffff000a0202ffffff6b00bf0001ffff01",
+               "fd0000040000fd01", "07d6240304d62403afd52403", "020000"),
+    52745732: ("eb36da5c00000000", "010101ff0509050717001a002a00a0921062941e83180702ffffffffffffffffffffffffff10ffffffffffffffffff01",
+               "000000fc00010100", "02d6240303d6240301d62403", "010101"),
+    52747266: ("e93cda5c00000000", "0001020018013503100019000000b0e57a3fef51c0890701ffffffffffffffffffffffffffffffffffffffffffffff01",
+               "0000808080000080", "07dc240304dc2403afdb2403", "020000"),
+    52747268: ("eb3cda5c00000000", "000000ff04340407190000001700146b8799090d7f960202ffffffffffffffffffffffffffffff0bffffffffffffff01",
+               "0080000100000002", "02dc240303dc240301dc2403", "010101"),
+}
+
+
+def terminal_controls(*, reacquire=False):
+    """Compare the archived primary readings, terminal decision and separate idle exchange."""
+    camera = source_camera()
+    schema = json.loads((HERE.parents[1] / "coupled/row_schema.json").read_bytes())
+    if reacquire:
+        from ...cloud.verify_live_release import span
+    decoded = {}
+    for row, fields in _TERMINAL_ROWS.items():
+        raw = tuple(bytes.fromhex(value) for value in fields)
+        if reacquire:
+            for (file, width), saved in zip(_FILES, raw, strict=True):
+                require(span(f"level202-r7904/material/{file}", row * width, width) == saved,
+                        f"Different public {file} row {row}")
+        key, material, electric, neighbors, reverse = raw
+        decoded[row] = (int.from_bytes(key, "little"), decode_record(material, schema=schema),
+                        decode_electric(electric), struct.unpack("<3I", neighbors), reverse)
+    result = []
+    for sender_row, peer_row, partner in ((52747266, 52747268, 1557806318), (52745730, 52745732, 1557804782)):
+        sender, material, electric, neighbors, reverse = decoded[sender_row]
+        peer, _, other, peer_neighbors, peer_reverse = decoded[peer_row]
+        terminal = material["terminal"]
+        slot = terminal["route_slot"]
+        back = reverse[slot]
+        require(neighbors[slot] == peer_row and peer_neighbors[back] == sender_row and peer_reverse[back] == slot
+                and peer in camera.neighbors[sender], "Sibling proposal and reciprocal addresses disagree")
+        primary = material["book_receipts"][slot]
+        birth = material["book_receipts"][material["formed_partner_slot"]]
+        require(birth["status"] == "strict" and birth["book_dependency_depth"] == camera.births[edge(sender, partner)].rank,
+                "Different primary birth")
+        before = electric["primary_outward_flux_change"][slot]
+        require(before == -other["primary_outward_flux_change"][back], "Nonreciprocal primary reading")
+        exchange = electric["booked_idle_comparison"]
+        peer_exchange = other["booked_idle_comparison"]
+        if terminal["status"] == "acquired":
+            require(exchange is not None and peer_exchange is not None and exchange["slot"] == slot
+                    and peer_exchange["slot"] == back, "Grant has no matching electric booking")
+            for key in ("outward_after_exchange", "outward_after_inverse"):
+                require(exchange[key] == -peer_exchange[key], "Nonreciprocal terminal reading")
+            require(exchange["outward_after_inverse"] == before and
+                    exchange["outward_after_exchange"] - before == other["settled_charge"] - electric["settled_charge"],
+                    "Terminal exchange does not account for both stocks")
+        else:
+            require(exchange is None and (peer_exchange is None or peer_exchange["slot"] != back),
+                    "Refused proposal has a booked electric reading on the same seam")
+        result.append({"sender": sender, "peer": peer, "birth_rank": birth["book_dependency_depth"],
+                       "primary_rank": primary["book_dependency_depth"], "primary_status": primary["status"],
+                       "primary_outward_thirds": before, "terminal_status": terminal["status"],
+                       "settled_thirds": [electric["settled_charge"], other["settled_charge"]],
+                       "booked_idle_comparison": exchange})
+    return result
 
 
 def edge(a, b):
@@ -220,7 +291,7 @@ def release(camera, initial, flux, birth, term, route, waits):
 
 
 def source_runs(camera, birth, route, *, park_at=0, waits=(0, 1, 3), references=None):
-    """Compare two stops on one booked route, with identical birth, references and free waits."""
+    """Compare two stops on a prescribed swap route over the enrolled physical seams."""
     a, b = birth
     require(birth in camera.births, "Missing authenticated strict birth")
     route = tuple(route)
@@ -248,3 +319,10 @@ def source_runs(camera, birth, route, *, park_at=0, waits=(0, 1, 3), references=
     empty = ElectricField(camera.edges, faces=camera.faces)
     blank = capture(camera, empty, dict.fromkeys(camera.sites, VACANT))
     return SourceRun(refs, tuple(limbs), dict.fromkeys(waits, blank))
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description=terminal_controls.__doc__)
+    parser.add_argument("--reacquire", action="store_true", help="compare the deposited rows to their public byte ranges")
+    print(json.dumps(terminal_controls(reacquire=parser.parse_args().reacquire), indent=2))

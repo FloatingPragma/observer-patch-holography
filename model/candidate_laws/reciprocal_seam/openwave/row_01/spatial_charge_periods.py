@@ -18,6 +18,19 @@ def _reverse(step):
     return step[1], step[0]
 
 
+def _winding(point, segments):
+    """Signed intersections of the dual polygon with the horizontal ray to the right."""
+    x, y = point
+    winding = 0
+    for (x0, y0), (x1, y1) in segments:
+        side = (x1 - x0) * (y - y0) - (y1 - y0) * (x - x0)
+        if y0 <= y < y1 and side > 0:
+            winding += 1
+        elif y1 <= y < y0 and side < 0:
+            winding -= 1
+    return winding
+
+
 def _turn(step, flux):
     """Signed thirds at a measured crossing, in turns on the e calibration."""
     a, b = step
@@ -76,14 +89,13 @@ class ScreenDual:
         for a, b in physical:
             self.neighbors[a].add(b)
             self.neighbors[b].add(a)
-        # A cropped camera can have an interior hole. Its boundary owners can
-        # have nonzero winding. Each physical component fixes zero at its
-        # leftmost owner, outside every dual walk supported on that component.
+        # A component's leftmost owner lies outside walks on that component.
+        # A different component can surround it on a disconnected crop.
         unseen = set(self.neighbors)
-        self.exterior = set()
+        self.anchors = {}
         while unseen:
             root = min(unseen, key=lambda a: (xy[a], a))
-            self.exterior.add(root)
+            self.anchors[root] = xy[root]
             unseen.remove(root)
             queue = deque([root])
             while queue:
@@ -107,6 +119,10 @@ class ScreenDual:
                     raise ValueError("Invalid oriented screen incidence")
                 left[step] = len(self.faces)
             self.faces.append(face)
+
+        if len(self.anchors) > 1:
+            self.centroids = [tuple(Fraction(sum(xy[p][i] for p in face), len(face)) for i in range(2))
+                              for face in self.faces]
 
         self.boundary = set()
         self.dual = {}
@@ -202,8 +218,13 @@ class ScreenDual:
 
     def indices(self, contour):
         """Infer each owner's signed winding from the walk, with exterior index zero."""
-        counts = Counter(self._closed(contour))
-        indices = dict.fromkeys(self.exterior, 0)
+        contour = self._closed(contour)
+        counts = Counter(contour)
+        indices = dict.fromkeys(self.anchors, 0)
+        if len(self.anchors) > 1:
+            points = [self.centroids[self._ends(step)[0]] for step in contour]
+            segments = tuple(zip(points, points[1:] + points[:1], strict=True))
+            indices = {p: _winding(xy, segments) for p, xy in self.anchors.items()}
         queue = deque(indices)
         while queue:
             a = queue.popleft()
