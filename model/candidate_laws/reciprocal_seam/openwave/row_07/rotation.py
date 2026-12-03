@@ -36,7 +36,9 @@ def cyclic_word(ring, cut):
 
 def camera_symmetry(chart):
     """Find obstructions to extending a face rotation to the entire enrolled camera."""
-    graph = nx.Graph(chart.edges)
+    graph = nx.Graph()
+    graph.add_nodes_from(chart.sites)
+    graph.add_edges_from(chart.edges)
     layers = [Counter(nx.single_source_shortest_path_length(graph, p).values()) for p in RING]
     obstructions = []
     for shift in range(1, len(RING)):
@@ -106,7 +108,8 @@ def rim_chart(chart):
 
 def cell_actions():
     carrier = cell()
-    mesh = nx.Graph(carrier.seams)
+    mesh = nx.Graph()
+    mesh.add_edges_from(carrier.seams)
     chains = [tuple((p,) for p in range(carrier.n)), tuple(carrier.seams), tuple(carrier.faces())]
     incidence = [boundary(chains[i+1], chains[i]) for i in range(2)]
     frame, internal_frame = oriented_cell_frames()

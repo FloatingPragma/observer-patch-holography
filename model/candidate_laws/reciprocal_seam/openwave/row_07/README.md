@@ -3,8 +3,8 @@
 OpenWave OW-07 asks for the minus sign of a full physical rotation or an
 exchange of two cores. In OPH the sign is relative to an observer's reference
 arm. It is measurable when both arms return compatible material, apparatus
-and field records. Two independently prepared lower weak singles give **+1**
-when exchanged through the three branches of an enrolled junction. Its
+and field records. With the field clock held, two independently prepared lower
+weak singles give **+1** when exchanged through an enrolled junction. Its
 six-command reference uses the same directed gates. The electric field that
 accompanies the singles cannot supply an intrinsic minus sign on this exchange.
 [Row criterion](https://github.com/openwave-labs/openwave/blob/ed176bf4ad22b96b0f96bd7592f5fa1759377042/MODELS.md) · [Exchange records](exchange-routes.json)
@@ -141,10 +141,11 @@ internal controls anticommute, and each first pulse changes the lower
 charge from −3 to zero thirds. The OPH statistics proposition uses a
 physical spin doublet, the Gauss sector and antisymmetric occupations on
 the same construction. The junction experiment discriminates the occupation
-lifts at identical charge readings. A physical spin attachment or a
-dynamically supplied antisymmetric occupation on a transported preparation
-would select a different outcome. OW-07 therefore has no positive electron
-identification from these experiments. [Cell and weak controls](rotation.py) ·
+lifts at identical charge readings. A transported spin-½ doublet would
+give a minus sign under a calibrated physical full turn. Antisymmetric
+occupations would give a minus sign on the field-closed junction exchange.
+OW-07 therefore has no positive electron identification from these
+experiments. [Cell and weak controls](rotation.py) ·
 [OPH statistics proposition](../../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex)
 
 Run the four deposited experiments from the repository root.

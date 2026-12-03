@@ -138,7 +138,7 @@ def terminal_record(chart, arm):
 
 def replay_packet(case, chart, stocks, base, words):
     """Run each definite-input component through both matter and field schedules."""
-    from .exchange_routes import replay
+    from .exchange_routes import SCHEDULES, replay
 
     relative = case.input_displacement
     step = int(any(relative))
@@ -148,21 +148,39 @@ def replay_packet(case, chart, stocks, base, words):
         raise ValueError("The relative map has a different coordinate domain.")
     reference = {}
     exchanged = {}
-    ticks = {"stopped": 0, "interleaved": 1}[case.schedule]
+    reference_amplitudes = {}
+    exchanged_amplitudes = {}
+    packet = {-1: 1, 0: -1, 1: sp.I}
+    arms = ((reference, reference_amplitudes, words["reference"]),
+            (exchanged, exchanged_amplitudes, words[case.name]))
     for k in (-1, 0, 1, 2):
         field = initial_field(chart, base, [k * x for x in direction])
-        for arm, word in ((reference, words["reference"]), (exchanged, words[case.name])):
-            arm[k] = terminal_record(chart, replay(chart, stocks, field, word, ticks))
+        for records, amplitudes, word in arms:
+            arm = replay(chart, stocks, field, word, SCHEDULES[case.schedule])
+            records[k] = terminal_record(chart, arm)
+            if k in packet:
+                amplitudes[records[k]] = packet[k] * arm.amplitude
         field_shift = tuple(b - a for a, b in zip(reference[k][1], exchanged[k][1], strict=True))
         if field_shift != tuple(case.displacement):
             raise ValueError("The complete field difference depended on the incoming dressing.")
 
-    packet = {-1: 1, 0: -1, 1: sp.I}
     if any(exchanged[k] != reference[k + step] for k in packet) or len(set(reference.values())) != 4:
         raise ValueError("The displaced reference failed to match full terminal readouts.")
-    ports = detector_ports({reference[k]: a for k, a in packet.items()},
-                           {exchanged[k]: a for k, a in packet.items()})
+    ports = detector_ports(reference_amplitudes, exchanged_amplitudes)
     return {port: str(p) for port, p in ports.items()}
+
+
+def unsigned_product_overlap(amplitudes, shift):
+    """Contract a real product packet with its zero-extended lattice translation."""
+    norm = math.fsum(a * a for a in amplitudes)
+    if not norm:
+        raise ValueError("The field preparation must have positive norm.")
+    overlap = 1.0
+    for step in shift:
+        # A real autocorrelation has the same value at opposite offsets.
+        shifted = amplitudes[abs(step):]
+        overlap *= math.fsum(a * b for a, b in zip(amplitudes, shifted)) / norm
+    return overlap
 
 
 def common_preparation(cases, chart, stocks, base, words, length=31):
@@ -208,13 +226,16 @@ def common_preparation(cases, chart, stocks, base, words, length=31):
                       for row in zip(*basis_vectors, strict=True)]
             field = initial_field(chart, base, offset)
             amplitude = (-1) ** sum(k)
-            for name, arm in arms.items():
-                record = terminal_record(chart, replay(chart, stocks, field, words[name], ticks))
-                if record in arm:
+            for name, outputs in arms.items():
+                arm = replay(chart, stocks, field, words[name], ticks)
+                record = terminal_record(chart, arm)
+                if record in outputs:
                     raise ValueError("The forward clock identified two distinct prepared records.")
-                arm[record] = amplitude
+                outputs[record] = amplitude * arm.amplitude
         for case in group:
             small_ports[case.name, schedule] = detector_ports(arms["reference"], arms[case.name])
+    sine_packet = [(-1)**k * math.sin((k + 1) * math.pi / (length + 1)) for k in range(length)]
+    sine_probabilities = {}
     for case, coeffs in zip(cases, modes, strict=True):
         # A nonzero unit step flips the lattice character; the identity fixes it.
         moved = any(coeffs)
@@ -223,14 +244,21 @@ def common_preparation(cases, chart, stocks, base, words, length=31):
         if (ports["x_minus"] != p_minus or ports["x_plus"] != 1 - p_minus
                 or ports["y_plus"] != sp.Rational(1, 2) or ports["y_minus"] != sp.Rational(1, 2)):
             raise ValueError("The common reference failed its complete sixteen-input replay.")
+        overlap = unsigned_product_overlap(sine_packet, coeffs)
+        expected = -math.cos(math.pi / (length + 1)) if moved else 1
+        if not math.isclose(overlap, expected, rel_tol=0, abs_tol=1e-12):
+            raise ValueError("The common unsigned sine packet missed its predicted overlap.")
+        sine_minus = round((1 - overlap) / 2, 12)
+        sine_probabilities[moved] = sine_minus
         controls.append({"route": case.name, "clock": case.schedule, "lattice_shift": coeffs,
                          "two_per_axis_x_minus": str(p_minus),
+                         "sine_packet_x_minus": sine_minus,
                          "flat_packet_x_minus": str(1 - sp.Rational(1, 2 * length)) if moved else "0"})
     return {"rational_rank": len(pivots), "basis": [[cases[i].name, cases[i].schedule] for i in pivots],
             "independent_coordinate_rows": independent_rows, "minor_determinant": str(minor.det()),
             "axis_length": length, "occupied_records": length ** len(pivots),
-            "y_plus_each_route": "1/2", "sine_packet_displaced_x_minus": sine_control(length)["x_minus"],
-            "sine_packet_coincident_x_minus": 0, "route_comparisons": controls}
+            "y_plus_each_route": "1/2", "sine_packet_displaced_x_minus": sine_probabilities[True],
+            "sine_packet_coincident_x_minus": sine_probabilities[False], "route_comparisons": controls}
 
 
 def route_receipt(case, chart, stocks, base, words):

@@ -12,6 +12,8 @@ from math import exp
 from pathlib import Path
 import random
 
+import sympy as sp
+
 from model.experiments.joined_seam.replay import DOUBLE, VACANT, WEAK_DOWN, WEAK_UP
 
 from ...electric import CHARGE_THIRDS, SHARP_STOCKS, ElectricField, repair_terms, swap_term
@@ -91,8 +93,9 @@ def _transfer(chart, stocks, field, donor, receiver, *, blank=False):
     term = swap_term(stocks[donor], stocks[receiver], field.read(donor, receiver))
     field.apply_term(donor, receiver, term)
     stocks[donor], stocks[receiver] = term.left, term.right
-    require(term.collar is None and term.amplitude == 1, "The booked exchange wrote a phase or collar")
-    return term.flux - term.prior_flux
+    require(term.collar is None and abs(term.amplitude) == 1,
+            "The booked exchange must be a unitary transfer without a collar")
+    return term
 
 
 def prepare(chart, herald=(WEAK_DOWN, WEAK_DOWN)):
@@ -123,6 +126,7 @@ class Arm:
     destinations: tuple
     moving_origins: tuple
     currents: tuple
+    amplitude: sp.Expr
 
 
 def replay(chart, stocks, field, word, ticks, *, blank=False):
@@ -135,17 +139,19 @@ def replay(chart, stocks, field, word, ticks, *, blank=False):
     origins = {RING[0]: 0, RING[2]: 1} if not blank else {}
     moving = []
     currents = []
+    amplitude = sp.S.One
     for p, q in word:
-        current = _transfer(chart, stocks, field, p, q, blank=blank)
+        term = _transfer(chart, stocks, field, p, q, blank=blank)
         if not blank:
             require(p in origins and q not in origins, "A worldline collided or moved an untracked single")
             origins[q] = origins.pop(p)
             moving.append(origins[q])
-        currents.append(current)
+        currents.append(term.flux - term.prior_flux)
+        amplitude *= term.amplitude
         if ticks:
-            field.step()
+            field.step()  # The commissioned coherent lift of a free field step is unsigned.
     _gauss(chart, stocks, field)
-    return Arm(stocks, field, tuple(sorted(origins, key=origins.get)), tuple(moving), tuple(currents))
+    return Arm(stocks, field, tuple(sorted(origins, key=origins.get)), tuple(moving), tuple(currents), amplitude)
 
 
 def _difference(chart, exchange, reference):
@@ -161,6 +167,7 @@ class Case:
     input_displacement: tuple
     sharp_overlap: int
     marked_overlap: int
+    coherence: sp.Expr
 
 
 def _measure(chart, stocks, field, schedule, *, blank=False):
@@ -188,7 +195,8 @@ def _measure(chart, stocks, field, schedule, *, blank=False):
             pulled = electric + magnetic
         # A distinguishable origin marker is an extra orthogonal record.
         marked = overlap * int(reference.destinations == exchange.destinations)
-        cases.append(Case(name, schedule, delta, pulled, overlap, marked))
+        coherence = sp.expand(overlap * reference.amplitude.conjugate() * exchange.amplitude)
+        cases.append(Case(name, schedule, delta, pulled, overlap, marked, coherence))
     return tuple(cases)
 
 
@@ -213,36 +221,42 @@ def path_meter(banks, weights, blank):
     rng = random.Random(METER_SEED)
     rows = []
 
-    def observe(ports, case, control, overlap, phase=(1, 0)):
-        # With path amplitudes (|r>, u|e>)/sqrt(2), a balanced X or Y
-        # analyzer measures the real or imaginary part of u<r|e>.
-        plus = [Fraction(1 + component * overlap, 2) for component in phase]
+    def observe(ports, case, control, coherence):
+        # A balanced X or Y analyzer reads the real or imaginary part of <r|e>.
+        plus = [(1 + component) / 2 for component in coherence.as_real_imag()]
         counts = []
         for p in plus:
-            hits = sum(rng.randrange(p.denominator) < p.numerator for _ in range(SHOTS))
+            if p.is_Rational:
+                num, den = int(p.p), int(p.q)
+                hits = sum(rng.randrange(den) < num for _ in range(SHOTS))
+            else:
+                threshold = float(p)
+                hits = sum(rng.random() < threshold for _ in range(SHOTS))
             counts.append((hits, SHOTS - hits))
         rows.append({"moving_ports": ports, "route": case.name, "clock": case.schedule, "control": control,
                      "plus_probabilities_xy": list(map(str, plus)), "x_plus_minus": counts[0],
                      "y_plus_minus": counts[1]})
+        return plus[0]
 
     weighted = {}
     for ports, cases in banks.items():
         for case in cases:
-            observe(ports, case, "native", case.sharp_overlap)
+            bright = observe(ports, case, "native", case.coherence)
             key = (case.name, case.schedule)
-            weighted[key] = weighted.get(key, 0) + weights[ports] * Fraction(1 + case.sharp_overlap, 2)
+            weighted[key] = weighted.get(key, 0) + weights[ports] * bright
     lower = (WEAK_DOWN, WEAK_DOWN)
     tree, = (c for c in banks[lower] if (c.name, c.schedule) == ("tree", "stopped"))
-    observe(lower, tree, "retained_origin_marker", tree.marked_overlap)
-    observe(lower, tree, "added_path_minus", tree.sharp_overlap, (-1, 0))
-    observe(lower, tree, "added_path_i", tree.sharp_overlap, (0, 1))
-    observe(None, blank, "empty_material", blank.sharp_overlap)
+    observe(lower, tree, "retained_origin_marker", tree.coherence * tree.marked_overlap)
+    observe(lower, tree, "added_path_minus", -tree.coherence)
+    observe(lower, tree, "added_path_i", sp.I * tree.coherence)
+    observe(None, blank, "empty_material", blank.coherence)
     proportions = 2 * len(rows)  # The minus port is the complement of the same shot.
     require(2 * proportions * exp(-2 * SHOTS * float(HALF_WIDTH)**2) < 0.01,
             "The simultaneous count resolution exceeds its one-percent tail budget")
     return {"preparation": "Stratified fresh simulated copies for each measured two-source herald",
             "controller": "Balanced coherent paths, source collars held common, route record erased. "
-                          "Native bookings and free field basis permutations have unit amplitude.",
+                          "The pointer compares the booked swap amplitudes on both arms. "
+                          "Each free field step uses the unsigned basis permutation.",
             "shots_per_basis_and_panel": SHOTS, "seed": METER_SEED, "simultaneous_proportions": proportions,
             "hoeffding_absolute_half_width": str(HALF_WIDTH), "joint_tail_bound": "<1/100",
             "unconditional_native_x_plus": [{"route": name, "clock": clock, "probability": str(p)}

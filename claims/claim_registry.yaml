@@ -10575,7 +10575,7 @@
         "model/candidate_laws/reciprocal_seam/openwave/row_07/dressing_spectrum.py",
         "model/candidate_laws/reciprocal_seam/openwave/row_07/dressing-spectrum.json"
       ],
-      "falsifier": "A nonzero relative field record or a native negative fringe on the stopped junction, a different integral generator pair, or inconsistent full-field translations on the common input refutes the corresponding calculation.",
+      "falsifier": "A nonzero relative field record or native negative fringe on the stopped junction, failure of the specified junction and winding cycles to form an integral basis, or inconsistent full-field translations on the common input refutes the corresponding calculation.",
       "scope_if_false": "The junction and winding comparisons on this two-source preparation lose the affected interpretation. Physical spin and statistics of other preparations require independent evidence.",
       "status": "computed_and_replayed_on_the_level_202_two_source_camera",
       "claim_class": "emitted_artifact",

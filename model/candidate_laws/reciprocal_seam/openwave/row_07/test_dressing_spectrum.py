@@ -9,11 +9,26 @@ import numpy as np
 import sympy as sp
 
 from model.candidate_laws.reciprocal_seam.openwave.row_04.local_visibility import aperture
-from model.candidate_laws.reciprocal_seam.openwave.row_07.dressing_spectrum import common_preparation, detector_ports, finite_controls, replay_packet, sine_control, translate
+from model.candidate_laws.reciprocal_seam.openwave.row_07.dressing_spectrum import (
+    common_preparation, detector_ports, finite_controls, replay_packet, sine_control, translate,
+    unsigned_product_overlap,
+)
 from model.candidate_laws.reciprocal_seam.openwave.row_07.exchange_routes import native_cases, prepare, route_words
 
 
 class DressingSpectrumTests(unittest.TestCase):
+    def test_unsigned_product_uses_the_same_field_phase_on_every_route(self):
+        length = 31
+        axis = (-1.)**np.arange(length) * np.sin(np.arange(1, length + 1) * np.pi / (length + 1))
+        packet = np.einsum("a,b,c,d->abcd", axis, axis, axis, axis)
+        total = np.sum(packet**2)
+        for shifts in ((0, 0, 0, 0), (1, 0, 0, 0), (-1, 0, 0, 0),
+                       (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1), (1, -1, 0, 0)):
+            before = tuple(slice(max(0, -s), length - max(0, s)) for s in shifts)
+            after = tuple(slice(max(0, s), length - max(0, -s)) for s in shifts)
+            overlap = np.sum(packet[before] * packet[after]) / total
+            self.assertAlmostEqual(unsigned_product_overlap(axis, shifts), overlap, places=12)
+
     def test_fragmented_support_uses_longest_run(self):
         # A hole splits the compression into three blocks; phase or direction
         # of the path analyzer cannot change the spectral endpoint.

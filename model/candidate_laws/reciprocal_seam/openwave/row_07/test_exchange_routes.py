@@ -3,6 +3,7 @@ from dataclasses import replace
 from fractions import Fraction
 
 import pytest
+import sympy as sp
 
 from model.candidate_laws.reciprocal_seam.electric import ElectricField
 from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
@@ -118,3 +119,41 @@ def test_native_port_counts_include_all_complementary_heralds_and_match_the_cont
     assert controls["retained_origin_marker"]["plus_probabilities_xy"] == ["1/2", "1/2"]
     assert controls["empty_material"]["plus_probabilities_xy"] == ["1", "1/2"]
     assert [row["probability"] for row in bank["unconditional_native_x_plus"]] == ["3/4"] + ["5/8"] * 5
+
+
+def test_native_gate_phases_reach_both_quadratures_and_common_phase_cancels(monkeypatch):
+    chart = study.aperture()
+    upper = (4, 4)
+    lower = (5, 5)
+    stocks, field = study.prepare(chart, upper)
+    charged = study.prepare(chart, lower)
+    # A closed circulation threads exactly one rim edge. The neutral singles
+    # move across this input without changing it or recording either path.
+    p, q = study.RING[4:]
+    face, = (f for f in chart.faces if set(f) & set(study.RING) == {p, q})
+    perimeter = tuple(zip(face, face[1:] + face[:1]))
+    sense = 1 if (p, q) in perimeter else -1
+    for a, b in perimeter:
+        field._put(a, b, field.read(a, b) + sense)
+
+    original = study.swap_term
+    common = (3 + 4 * sp.I) / 5
+
+    def phased_swap(left, right, flux):
+        term = original(left, right, flux)
+        link_phase = sp.I ** ((flux > 0) - (flux < 0))
+        return replace(term, amplitude=common * link_phase)
+
+    monkeypatch.setattr(study, "swap_term", phased_swap)
+    reference = study.replay(chart, stocks, field, study.route_words()["reference"], ticks=0)
+    assert sp.im(reference.amplitude).expand() != 0
+    neutral = study._measure(chart, stocks, field, "stopped")
+    charged_cases = study._measure(chart, *charged, "stopped")
+    empty = study._measure(chart, dict.fromkeys(chart.sites, 0), ElectricField(chart.edges, faces=chart.faces),
+                           "stopped", blank=True)
+    bank = study.path_meter({upper: neutral, lower: charged_cases}, {upper: Fraction(1, 2), lower: Fraction(1, 2)},
+                            empty[0])
+    by_route = {row["route"]: row["plus_probabilities_xy"] for row in bank["panels"]
+                if row["control"] == "native" and row["moving_ports"] == upper}
+    assert by_route == {"tree": ["1", "1/2"], "ring_cw": ["1/2", "1"], "ring_ccw": ["1/2", "0"]}
+    assert [case.sharp_overlap for case in neutral] == [1, 1, 1]
