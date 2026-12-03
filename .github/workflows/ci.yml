@@ -199,6 +199,12 @@ jobs:
             python -B -O -W error -m "$rows.row_04.$experiment" --verify
           done
           python -B -O -W error -m "$rows.row_02.energy_exchange.multiface_echo" --verify
+      - name: Reproduce two-core exchange, dressing and rotation comparisons
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_07
+          for study in exchange_routes exchange_class dressing_spectrum rotation; do
+            python -B -O -W error -m "$pkg.$study" --verify
+          done
       - name: Replay independent source probes and the finite work reference
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave

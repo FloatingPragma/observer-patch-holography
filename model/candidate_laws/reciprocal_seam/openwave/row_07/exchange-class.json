@@ -1,0 +1,87 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "ring": [
+    1557804353,
+    1557804866,
+    1557804867,
+    1557804864,
+    1557804352,
+    1557804355
+  ],
+  "hub": 1557804866,
+  "spur": 1557804878,
+  "enrolled_faces": 188,
+  "faces_with_spur": 188,
+  "incident_spur_choices": 971,
+  "placements": 21,
+  "vacancy_hops": 35,
+  "fundamental_cycles": 15,
+  "commutation_squares": 13,
+  "square_smith_factors": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "first_homology_free_rank": 2,
+  "completed_integer_basis_determinant": 1,
+  "controls": {
+    "junction_exchange": {
+      "exchange_coordinate": 1,
+      "winding_coordinate": 0,
+      "rim_electric_thirds_per_edge": 0,
+      "native_gate_product": 1,
+      "exterior_square_sign": -1,
+      "one_body_pi_cut_sign": 1
+    },
+    "one_core_winding": {
+      "exchange_coordinate": 0,
+      "winding_coordinate": 1,
+      "rim_electric_thirds_per_edge": 3,
+      "native_gate_product": 1,
+      "exterior_square_sign": 1,
+      "one_body_pi_cut_sign": -1
+    },
+    "ring_exchange": {
+      "exchange_coordinate": 1,
+      "winding_coordinate": 1,
+      "rim_electric_thirds_per_edge": 3,
+      "native_gate_product": 1,
+      "exterior_square_sign": -1,
+      "one_body_pi_cut_sign": -1
+    },
+    "reverse_ring_exchange": {
+      "exchange_coordinate": -1,
+      "winding_coordinate": -1,
+      "rim_electric_thirds_per_edge": -3,
+      "native_gate_product": 1,
+      "exterior_square_sign": -1,
+      "one_body_pi_cut_sign": -1
+    },
+    "two_junction_exchanges": {
+      "exchange_coordinate": 2,
+      "winding_coordinate": 0,
+      "rim_electric_thirds_per_edge": 0,
+      "native_gate_product": 1,
+      "exterior_square_sign": 1,
+      "one_body_pi_cut_sign": 1
+    },
+    "matched_reference": {
+      "exchange_coordinate": 0,
+      "winding_coordinate": 0,
+      "rim_electric_thirds_per_edge": 0,
+      "native_gate_product": 1,
+      "exterior_square_sign": 1,
+      "one_body_pi_cut_sign": 1
+    }
+  }
+}

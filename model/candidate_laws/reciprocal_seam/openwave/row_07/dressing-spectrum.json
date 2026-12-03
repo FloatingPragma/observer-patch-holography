@@ -1,0 +1,294 @@
+{
+  "relative_map": "reference inverse after exchange on orthogonal rational field records",
+  "phase_and_packet_origin": "declared comparison preparations",
+  "routes": [
+    {
+      "route": "tree",
+      "clock": "stopped",
+      "coordinates": 1336,
+      "relative_input_displacement_sha256_csv_rationals": "1a767f9184378a7b6d67d3b4322741e58084cb485002a1fc57b9d94b0a9f5927",
+      "first_nonzero_index": null,
+      "first_nonzero_value": null,
+      "unsigned_swap_and_field_lift": "identity",
+      "exact_minus_eigenstate_with_arbitrary_lift": "iff some admissible record has relative phase -1",
+      "sharp_field_path_overlap_modulus": 1,
+      "three_record_unsigned_ports": {
+        "x_plus": "1",
+        "x_minus": "0",
+        "y_plus": "1/2",
+        "y_minus": "1/2"
+      }
+    },
+    {
+      "route": "ring_cw",
+      "clock": "stopped",
+      "coordinates": 1336,
+      "relative_input_displacement_sha256_csv_rationals": "0d41fc5e8db58db8c68602c0dc350d88b3a11bf13f63a1adc5fa3b6ed30d67d3",
+      "first_nonzero_index": 49,
+      "first_nonzero_value": "3",
+      "unsigned_swap_and_field_lift": "displaced",
+      "exact_minus_eigenstate_with_arbitrary_lift": "excluded",
+      "sharp_field_path_overlap_modulus": 0,
+      "three_record_unsigned_ports": {
+        "x_plus": "1/3",
+        "x_minus": "2/3",
+        "y_plus": "2/3",
+        "y_minus": "1/3"
+      }
+    },
+    {
+      "route": "ring_ccw",
+      "clock": "stopped",
+      "coordinates": 1336,
+      "relative_input_displacement_sha256_csv_rationals": "d97e1010bbc1c64156b1e3b17060e14f10fffedead5b0301cb8aa4567aa3cc63",
+      "first_nonzero_index": 49,
+      "first_nonzero_value": "-3",
+      "unsigned_swap_and_field_lift": "displaced",
+      "exact_minus_eigenstate_with_arbitrary_lift": "excluded",
+      "sharp_field_path_overlap_modulus": 0,
+      "three_record_unsigned_ports": {
+        "x_plus": "1/3",
+        "x_minus": "2/3",
+        "y_plus": "2/3",
+        "y_minus": "1/3"
+      }
+    },
+    {
+      "route": "tree",
+      "clock": "interleaved",
+      "coordinates": 1336,
+      "relative_input_displacement_sha256_csv_rationals": "3ed167b1147c714e137c1cae6dc242c52a331b8621a75ac2ec6eff44afc037a4",
+      "first_nonzero_index": 49,
+      "first_nonzero_value": "-25/81",
+      "unsigned_swap_and_field_lift": "displaced",
+      "exact_minus_eigenstate_with_arbitrary_lift": "excluded",
+      "sharp_field_path_overlap_modulus": 0,
+      "three_record_unsigned_ports": {
+        "x_plus": "1/3",
+        "x_minus": "2/3",
+        "y_plus": "2/3",
+        "y_minus": "1/3"
+      }
+    },
+    {
+      "route": "ring_cw",
+      "clock": "interleaved",
+      "coordinates": 1336,
+      "relative_input_displacement_sha256_csv_rationals": "0f9851491205aea16f29ecb9337ee5ae9444121d24b45d66a8d6f40f953d2051",
+      "first_nonzero_index": 49,
+      "first_nonzero_value": "-2159/2187",
+      "unsigned_swap_and_field_lift": "displaced",
+      "exact_minus_eigenstate_with_arbitrary_lift": "excluded",
+      "sharp_field_path_overlap_modulus": 0,
+      "three_record_unsigned_ports": {
+        "x_plus": "1/3",
+        "x_minus": "2/3",
+        "y_plus": "2/3",
+        "y_minus": "1/3"
+      }
+    },
+    {
+      "route": "ring_ccw",
+      "clock": "interleaved",
+      "coordinates": 1336,
+      "relative_input_displacement_sha256_csv_rationals": "bfda671c0c100785639af37f66f9519fbffa84b665d13de8fbee555558f5e56c",
+      "first_nonzero_index": 49,
+      "first_nonzero_value": "-611/729",
+      "unsigned_swap_and_field_lift": "displaced",
+      "exact_minus_eigenstate_with_arbitrary_lift": "excluded",
+      "sharp_field_path_overlap_modulus": 0,
+      "three_record_unsigned_ports": {
+        "x_plus": "1/3",
+        "x_minus": "2/3",
+        "y_plus": "2/3",
+        "y_minus": "1/3"
+      }
+    }
+  ],
+  "finite_reference": {
+    "occupied_records": 31,
+    "probabilities": {
+      "flat": {
+        "x_plus": "61/62",
+        "x_minus": "1/62",
+        "y_plus": "1/2",
+        "y_minus": "1/2"
+      },
+      "alternating": {
+        "x_plus": "1/62",
+        "x_minus": "61/62",
+        "y_plus": "1/2",
+        "y_minus": "1/2"
+      },
+      "quarter_turn": {
+        "x_plus": "1/2",
+        "x_minus": "1/2",
+        "y_plus": "61/62",
+        "y_minus": "1/62"
+      },
+      "sharp_displaced": {
+        "x_plus": "1/2",
+        "x_minus": "1/2",
+        "y_plus": "1/2",
+        "y_minus": "1/2"
+      },
+      "coincident_plus": {
+        "x_plus": "1",
+        "x_minus": "0",
+        "y_plus": "1/2",
+        "y_minus": "1/2"
+      },
+      "coincident_minus": {
+        "x_plus": "0",
+        "x_minus": "1",
+        "y_plus": "1/2",
+        "y_minus": "1/2"
+      },
+      "coincident_i": {
+        "x_plus": "1/2",
+        "x_minus": "1/2",
+        "y_plus": "1",
+        "y_minus": "0"
+      }
+    }
+  },
+  "common_unsigned_reference": {
+    "rational_rank": 4,
+    "basis": [
+      [
+        "ring_cw",
+        "stopped"
+      ],
+      [
+        "tree",
+        "interleaved"
+      ],
+      [
+        "ring_cw",
+        "interleaved"
+      ],
+      [
+        "ring_ccw",
+        "interleaved"
+      ]
+    ],
+    "independent_coordinate_rows": [
+      49,
+      50,
+      52,
+      53
+    ],
+    "minor_determinant": "-48589406/387420489",
+    "axis_length": 31,
+    "occupied_records": 923521,
+    "y_plus_each_route": "1/2",
+    "sine_packet_displaced_x_minus": 0.997592363336,
+    "sine_packet_coincident_x_minus": 0,
+    "route_comparisons": [
+      {
+        "route": "tree",
+        "clock": "stopped",
+        "lattice_shift": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "two_per_axis_x_minus": "0",
+        "flat_packet_x_minus": "0"
+      },
+      {
+        "route": "ring_cw",
+        "clock": "stopped",
+        "lattice_shift": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "two_per_axis_x_minus": "3/4",
+        "flat_packet_x_minus": "61/62"
+      },
+      {
+        "route": "ring_ccw",
+        "clock": "stopped",
+        "lattice_shift": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "two_per_axis_x_minus": "3/4",
+        "flat_packet_x_minus": "61/62"
+      },
+      {
+        "route": "tree",
+        "clock": "interleaved",
+        "lattice_shift": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "two_per_axis_x_minus": "3/4",
+        "flat_packet_x_minus": "61/62"
+      },
+      {
+        "route": "ring_cw",
+        "clock": "interleaved",
+        "lattice_shift": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "two_per_axis_x_minus": "3/4",
+        "flat_packet_x_minus": "61/62"
+      },
+      {
+        "route": "ring_ccw",
+        "clock": "interleaved",
+        "lattice_shift": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "two_per_axis_x_minus": "3/4",
+        "flat_packet_x_minus": "61/62"
+      }
+    ]
+  },
+  "optimal_negative_port": [
+    {
+      "occupied_records": 1,
+      "absolute_overlap_bound": 0.0,
+      "x_minus": 0.5,
+      "y_plus": 0.5
+    },
+    {
+      "occupied_records": 2,
+      "absolute_overlap_bound": 0.5,
+      "x_minus": 0.75,
+      "y_plus": 0.5
+    },
+    {
+      "occupied_records": 7,
+      "absolute_overlap_bound": 0.923879532511,
+      "x_minus": 0.961939766256,
+      "y_plus": 0.5
+    },
+    {
+      "occupied_records": 31,
+      "absolute_overlap_bound": 0.995184726672,
+      "x_minus": 0.997592363336,
+      "y_plus": 0.5
+    },
+    {
+      "occupied_records": 127,
+      "absolute_overlap_bound": 0.999698818696,
+      "x_minus": 0.999849409348,
+      "y_plus": 0.5
+    }
+  ]
+}
