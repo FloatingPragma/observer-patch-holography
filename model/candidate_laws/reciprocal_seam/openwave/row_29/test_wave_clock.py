@@ -131,3 +131,25 @@ class WaveClockTest(unittest.TestCase):
                     self.assertGreater(corner["held_disagreements"]["direct"][0], 0)
             direct.append(good)
         self.assertEqual(direct, [[], [[-2, 1], [1, -2], [1, 1]]])
+        enrolled, rebooked = (p["paired_mark_and_wave_front"] for p in finite.values())
+        self.assertEqual((enrolled["remote_first_changes"], enrolled["unreached_faces"], enrolled["last_first_update"]),
+                         (102, 85, 16))
+        self.assertEqual((rebooked["remote_first_changes"], rebooked["unreached_faces"], rebooked["last_first_update"]),
+                         (395, 0, 14))
+        native = enrolled["local_paired_read"]
+        self.assertEqual(native["receiver_seam"], (1557806898, 1557806910))
+        self.assertEqual(native["by_subcontact"][-2:], [["0", study.WEAK_UP, "3/2"], ["1/9", study.VACANT, "2"]])
+        self.assertEqual(native["distributed_mark_fraction_at_first"], "1/81")
+
+    def test_paired_contact_front_and_subcontact_clocks(self):
+        counts, sigma, _ = study.neutral_range()
+        record = study.paired_front(counts, sigma)
+        self.assertEqual(sum(r["first_faces"] for r in record["first_change_shells"]), 126)
+        for row in record["local_trials"]:
+            ray = row["ray"]
+            tick = len(row["by_subcontact"]) // 2
+            value = Fraction(row["by_subcontact"][-1][0])
+            self.assertEqual(Fraction(row["penultimate_receiver_time"]), tick - Fraction(1, 2))
+            self.assertEqual(value, 9 * Fraction(row["distributed_mark_fraction_at_first"]))
+            self.assertEqual(row["squared_covariance_range_front_speed"], "3" if ray == [1, -1] else "9/4")
+            self.assertEqual(value >= study.FLOOR, row["translations"] == 1)

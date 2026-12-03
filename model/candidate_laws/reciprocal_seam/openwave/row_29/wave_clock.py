@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter, defaultdict, deque
+from copy import deepcopy
 from fractions import Fraction
 from hashlib import sha256
 import json
@@ -55,12 +56,12 @@ def magnetic_step(field, faces, readings):
             "Signed readings disagree with the native magnetic update")
 
 
-def commission_hand(owner, window, rate, origin, rng):
+def commission_hand(owner, window, rate, origin, rng, subcontacts_per_interval=1):
     """Prepare a local count record at every appointment before opening the signal trials."""
     def stamp(mark):
         return rng.binomial(SHOTS, chip_response(origin + rate * mark)).tolist()
 
-    cal = [stamp(mark) for mark in (0, 1, 3)]
+    cal = [stamp(mark * subcontacts_per_interval) for mark in (0, 1, 3)]
     gain = elapsed(cal[0], cal[1])
     require(gain > 0 and elapsed(cal[0], cal[2]) == 3 * gain, "Reserved clock comparison differs")
     return {"owner": owner, "calibration_clicks": cal, "pulses_per_reference_interval": gain,
@@ -276,6 +277,9 @@ def finite_range_transfer():
     sites = [p for p, _ in camera["sites"]]
     coords = {p: tuple(map(int, row[:2])) for p, row in zip(sites, screen_coordinates("l202", sites), strict=True)}
     panels = {}
+    archived = charts["archived_enrollment"]
+    launch, = [uv for uv, face in archived.faces.items() if edge(1557806150, 1557806151) in
+               {edge(a, b) for a, b in sides(face)}]
     for name, chart in charts.items():
         graph = defaultdict(list)
         for a, b in chart.edges:
@@ -316,7 +320,9 @@ def finite_range_transfer():
         weights = {uv: sha256(f"held loop {uv[0]} {uv[1]}".encode()).digest()[0] % 3 - 1 for uv in chart.faces}
         pulse = prepare_wave(chart, parked, stocks, routes, weights)
         observed = [dict(zip(chart.faces, (a-b for a, b in zip(on, off, strict=True)), strict=True))
-                    for on, off in zip(magnetic_records(pulse, chart, 6), magnetic_records(parked, chart, 6), strict=True)]
+                    for on, off in zip(magnetic_records(pulse, chart, 6),
+                                       magnetic_records(deepcopy(parked), chart, 6), strict=True)]
+        front = None
         panel = []
         for corner, placements in sorted(lifts.items()):
             at = {p: uv for uv, p in placements.items()}
@@ -335,6 +341,13 @@ def finite_range_transfer():
                         and set(gram[uv]) == set(rows[uv]), "Neutral kernel fails a signed finite matrix entry")
             require(all(rows[v][u] == n for u, row in rows.items() for v, n in row.items()),
                     "Reversing two marker contacts changes their multiplicity")
+            # Every corner gives the same accepted remote transitions. Lock the lexicographically
+            # first corner for the all-face pulse and a local paired-cadence trial.
+            if front is None:
+                front = bounded_front(chart, launch, parked, stocks, routes, rows)
+                if name == "archived_enrollment":
+                    front["local_paired_read"] = native_paired_reader(
+                        chart, launch, parked, stocks, routes, graph, placements, rows, incidence)
 
             def projected(values):
                 return {u: sum(n*values[v] for v, n in row.items()) for u, row in rows.items()}
@@ -357,8 +370,84 @@ def finite_range_transfer():
                           "owners_with_missing_return": sum(d > 0 for d in deficits.values()),
                           "missing_return_words": sum(deficits.values()), "held_disagreements": held_errors})
         panels[name] = {"faces": len(chart.faces), "words_per_corner": 9*len(chart.faces),
-                        "held_values_per_corner": 6*len(chart.faces), "corners": panel}
+                        "held_values_per_corner": 6*len(chart.faces), "corners": panel,
+                        "paired_mark_and_wave_front": front}
     return panels
+
+
+def bounded_front(chart, launch, parked, stocks, routes, rows):
+    """Keep mark paths only when every pair ends at a registered face representative."""
+    visited = {launch: (0, 1)}
+    shell = {launch}
+    depth = 0
+    while shell:
+        following = Counter()
+        for u in shell:
+            for v, n in rows[u].items():
+                if v not in visited:
+                    following[v] += visited[u][1]*n
+        depth += 1
+        visited.update({v: (depth, count) for v, count in following.items()})
+        shell = set(following)
+    last = max(d for d, _ in visited.values())
+    positive = prepare_wave(chart, parked, stocks, routes, {launch: 1})
+    blank = deepcopy(parked)
+    observed = {}
+    for t, (on, off) in enumerate(zip(magnetic_records(positive, chart, last),
+                                      magnetic_records(blank, chart, last), strict=True), 1):
+        for uv, a, b in zip(chart.faces, on, off, strict=True):
+            if a != b:
+                observed.setdefault(uv, (t, a-b))
+    require(observed.pop(launch) == (1, -6), "Unexpected magnetic reading at the source itself")
+    expected = {uv: (d, Fraction(n, 9**(d-1))) for uv, (d, n) in visited.items() if d}
+    require(observed == expected, "The distributed mark misses a native remote wave front")
+    return {"source_face": launch, "remote_first_changes": len(observed), "last_first_update": last,
+            "unreached_faces": len(chart.faces)-len(visited),
+            "first_changes_per_field_update": [sum(t == tick for t, _ in observed.values()) for tick in range(1, last+1)]}
+
+
+def native_paired_reader(chart, launch, parked, stocks, routes, graph, placements, rows, incidence):
+    """Date a shortest enrolled marker route at its terminal private seam, including its half intervals."""
+    # Choose the first two-round destination with its own local outward magnetic meter.
+    path_options = []
+    for mid in rows[launch]:
+        for target in rows[mid]:
+            if target in rows[launch]:
+                continue
+            for a, b in sides(chart.faces[target]):
+                if a == placements[target] and len(incidence[edge(a, b)]) == 1:
+                    path_options.append((target, mid, (a, b)))
+    target, mid, seam = min(path_options)
+    path = [placements[launch]]
+    for uv in (mid, target):
+        dest = placements[uv]
+        middle, = set(graph[path[-1]]) & set(graph[dest])
+        path.extend((middle, dest))
+    require(all(stocks[p] == WEAK_UP for p in path), "Neutral tag would replace charged stock")
+    marked = {**stocks, path[0]: VACANT}
+    rng = np.random.default_rng(2026120389)
+    stations = [commission_hand(p, 4, j+1, .2+j/7, rng, subcontacts_per_interval=2)
+                for j, p in enumerate((path[0], path[-1]))]
+    illuminated = prepare_wave(chart, parked, stocks, routes, {launch: 1})
+    blank = deepcopy(parked)
+    trace = []
+    for t, (a, b) in enumerate(zip(path, path[1:]), 1):
+        before = illuminated.read(*seam) - blank.read(*seam)
+        for field in (illuminated, blank):
+            term = swap_term(marked[a], marked[b], field.read(a, b))
+            require(term.amplitude == 1 and term.prior_flux == term.flux, "Paired release tag sources a field")
+            field.apply_term(a, b, term)
+            if t % 2 == 0:
+                field.step(STEP)
+        marked[a], marked[b] = term.left, term.right
+        value = (illuminated.read(*seam) - blank.read(*seam) - before) / STEP
+        trace.append([str(value), marked[seam[0]], read_hand(stations[1], t)["reference_intervals"]])
+    n = sum(row.get(target, 0) * rows[launch].get(u, 0) for u, row in rows.items())
+    require(trace == [["0", WEAK_UP, "1/2"], ["0", WEAK_UP, "1"], ["0", WEAK_UP, "3/2"],
+                      [str(Fraction(n, 9)), VACANT, "2"]], "Paired local arrivals disagree")
+    return {"registered_faces": [launch, mid, target], "marker_path": path, "receiver_seam": seam,
+            "by_subcontact": trace, "distributed_mark_fraction_at_first": str(Fraction(n, 81)),
+            "source_and_receiver_clocks": [read_hand(hand, 4) for hand in stations]}
 
 
 def leading_front(ray, cells):
@@ -366,6 +455,95 @@ def leading_front(ray, cells):
     require(cells > 0 and ray in RAYS, "Invalid leading-front route")
     hops, paths = (cells, 1) if ray == (1, -1) else (2*cells, comb(2*cells, cells))
     return hops, Fraction(paths, 9**(hops-1))
+
+
+def paired_front(kernel, covariance):
+    """Compare first changes after two booked stock exchanges per field update.
+
+    At a newly reached face only the incoming shortest paths contribute. Each
+    has the same sign and weight 9**(1-d) in the field and 9**(-d) in the
+    two-contact ensemble. The source itself has initial electric circulation.
+    """
+    size = 21  # No wrap can connect a receiver through six field updates.
+    owner, faces, edges = tangent(size)
+    field = circulation_field(edges, faces.values(), faces[0, 0])
+    words = dict.fromkeys(faces, Fraction(0))
+    counts = {(0, 0): 1}
+    visited = {(0, 0)}
+    shells = []
+    for d in range(1, 7):
+        following = Counter()
+        for (u, v), ways in counts.items():
+            for (p, q), weight in kernel.items():
+                following[(u+p) % size, (v+q) % size] += ways*weight
+        counts = following
+        magnetic_step(field, faces, words)
+        reached_by_wave = {uv for uv, value in words.items() if value} - visited
+        fresh = set(counts) - visited
+        require(reached_by_wave == fresh and len(fresh) == 6*d, "Paired reader fronts disagree")
+        for uv in fresh:
+            require(words[uv] == 9*Fraction(counts[uv], 9**d), "Sharp wave contrast differs from mark path count")
+        shells.append({"field_updates": d, "first_faces": len(fresh), "ensemble_booking_words": 9**d,
+                       "range_of_shortest_path_counts": [min(counts[k] for k in fresh), max(counts[k] for k in fresh)]})
+        visited.update(fresh)
+
+    metric = covariance.inv()
+    rng = np.random.default_rng(2026120388)
+    trials = []
+    for ray in RAYS:
+        # Test each primitive displacement and the first distance for which its
+        # magnetic front falls below the floor used by the local sharp reader.
+        cutoff = next(n for n in range(1, 10) if leading_front(ray, n)[1] < FLOOR)
+        for number in (1, cutoff):
+            path = [owner(1, 0, 0)]  # Corner 2 is the A owner with a positive first-coordinate offset.
+            for n in range(number):
+                def translated(x, y, sub):
+                    return owner(x + 1 + n*ray[0], y + n*ray[1], sub)
+                path.extend(material_path(translated, ray)[1:])
+            target = tuple(number * v % size for v in ray)
+            face = faces[target]
+            local_seam = (face[2], face[3])
+            # The face across this outgoing rim is one dual step farther along both chosen rays.
+            away = faces[(target[0]+1) % size, target[1]]
+            require(path[-1] == local_seam[0] and local_seam[::-1] in sides(away),
+                    "The field meter and stock reader do not share the selected station")
+            first, expected = leading_front(ray, number)
+            require(len(path)-1 == 2*first, "The material route does not attain the paired front")
+            hands = [commission_hand(site, len(path)-1, j+1, .2+j/7, rng, subcontacts_per_interval=2)
+                     for j, site in enumerate((path[0], path[-1]))]
+            wave = circulation_field(edges, faces.values(), faces[0, 0])
+            stocks = dict.fromkeys(path, VACANT)
+            stocks[path[0]] = WEAK_UP
+            trace = []
+            for subcontact, (a, b) in enumerate(zip(path, path[1:]), 1):
+                prior = wave.read(*local_seam)
+                write = swap_term(stocks[a], stocks[b], wave.read(a, b))
+                require(write.amplitude == 1 and write.prior_flux == write.flux, "Paired tag produced current")
+                wave.apply_term(a, b, write)
+                stocks[a], stocks[b] = write.left, write.right
+                if subcontact % 2 == 0:
+                    wave.step(STEP)
+                value = (wave.read(*local_seam) - prior) / STEP
+                if subcontact % 2 == 0:
+                    require(value == wave._magnetic[face] - wave._magnetic[away], "Local rim fails the paired read")
+                trace.append([str(value), stocks[path[-1]]])
+            require(trace == [["0", VACANT]]*(2*first-1) + [[str(expected), WEAK_UP]],
+                    "Observed field change and certainty-one stock arrival differ")
+            # The penultimate subcontact is a distinct event, stamped half an interval before arrival.
+            terminal = [read_hand(hand, len(path)-1) for hand in hands]
+            prior_time = read_hand(hands[-1], len(path)-2)["reference_intervals"]
+            require(all(h["reference_intervals"] == str(first) for h in terminal)
+                    and Fraction(prior_time) == first-Fraction(1, 2), "Paired hand timing disagrees")
+            vector = number * sp.Matrix(ray)
+            speed_squared = vector.dot(metric*vector) / first**2
+            trials.append({"ray": list(ray), "translations": number, "material_path": path,
+                           "receiver_seam": local_seam, "by_subcontact": trace, "arrival_clocks": terminal,
+                           "penultimate_receiver_time": prior_time, "distributed_mark_fraction_at_first": str(expected/9),
+                           "squared_covariance_range_front_speed": str(speed_squared)})
+    return {"field_updates_per_reference_interval": 1, "full_exchanges_per_reference_interval": 2,
+            "field_update_after_subcontact": 2, "subcontact_window": 12, "first_change_shells": shells,
+            "positive_magnetic_floor": str(FLOOR), "equivalent_distributed_mark_floor_at_first": str(FLOOR/9),
+            "local_trials": trials}
 
 
 def receiver_trials(size=SIZE):
@@ -583,6 +761,7 @@ def result():
                      "Tangent group velocities concern long-wavelength free modes on the periodic comparison. "
                      "The released camera supplies newly prepared finite trials on its authenticated wiring.",
             "neutral_range": {"owner_bookings": enrollments, **transfer, "finite_camera": finite_range_transfer()},
+            "paired_first_changes": paired_front(kernel, covariance),
             "tangent": tangent_record,
             "level_202": camera_star(kernel), "rank_49_race": release_race()}
 

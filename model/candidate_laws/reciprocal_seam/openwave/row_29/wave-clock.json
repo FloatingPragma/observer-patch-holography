@@ -477,7 +477,164 @@
               ]
             }
           }
-        ]
+        ],
+        "paired_mark_and_wave_front": {
+          "source_face": [
+            1,
+            3
+          ],
+          "remote_first_changes": 102,
+          "last_first_update": 16,
+          "unreached_faces": 85,
+          "first_changes_per_field_update": [
+            2,
+            3,
+            6,
+            8,
+            10,
+            11,
+            11,
+            10,
+            8,
+            10,
+            9,
+            8,
+            2,
+            2,
+            1,
+            1
+          ],
+          "local_paired_read": {
+            "registered_faces": [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                -1,
+                4
+              ]
+            ],
+            "marker_path": [
+              1557806859,
+              1557806858,
+              1557806861,
+              1557806853,
+              1557806898
+            ],
+            "receiver_seam": [
+              1557806898,
+              1557806910
+            ],
+            "by_subcontact": [
+              [
+                "0",
+                4,
+                "1/2"
+              ],
+              [
+                "0",
+                4,
+                "1"
+              ],
+              [
+                "0",
+                4,
+                "3/2"
+              ],
+              [
+                "1/9",
+                0,
+                "2"
+              ]
+            ],
+            "distributed_mark_fraction_at_first": "1/81",
+            "source_and_receiver_clocks": [
+              {
+                "owner": 1557806859,
+                "calibration_clicks": [
+                  [
+                    324342,
+                    196553,
+                    315774,
+                    230757
+                  ],
+                  [
+                    171527,
+                    326115,
+                    96197,
+                    45357
+                  ],
+                  [
+                    141358,
+                    27049,
+                    277777,
+                    64149
+                  ]
+                ],
+                "event_clicks": [
+                  [
+                    324043,
+                    196446,
+                    314684,
+                    230508
+                  ],
+                  [
+                    24347,
+                    190898,
+                    159244,
+                    324092
+                  ]
+                ],
+                "pulses_per_reference_interval": 2,
+                "reference_intervals": "2"
+              },
+              {
+                "owner": 1557806898,
+                "calibration_clicks": [
+                  [
+                    321462,
+                    210549,
+                    295448,
+                    265732
+                  ],
+                  [
+                    23490,
+                    174938,
+                    119298,
+                    315482
+                  ],
+                  [
+                    41189,
+                    246771,
+                    147791,
+                    25700
+                  ]
+                ],
+                "event_clicks": [
+                  [
+                    320725,
+                    211864,
+                    295215,
+                    266340
+                  ],
+                  [
+                    322073,
+                    137705,
+                    24062,
+                    159755
+                  ]
+                ],
+                "pulses_per_reference_interval": 4,
+                "reference_intervals": "2"
+              }
+            ]
+          }
+        }
       },
       "all_gateway_rebooking": {
         "faces": 396,
@@ -652,9 +809,636 @@
               ]
             }
           }
-        ]
+        ],
+        "paired_mark_and_wave_front": {
+          "source_face": [
+            1,
+            3
+          ],
+          "remote_first_changes": 395,
+          "last_first_update": 14,
+          "unreached_faces": 0,
+          "first_changes_per_field_update": [
+            6,
+            12,
+            18,
+            24,
+            30,
+            36,
+            42,
+            48,
+            44,
+            38,
+            40,
+            23,
+            23,
+            11
+          ]
+        }
       }
     }
+  },
+  "paired_first_changes": {
+    "field_updates_per_reference_interval": 1,
+    "full_exchanges_per_reference_interval": 2,
+    "field_update_after_subcontact": 2,
+    "subcontact_window": 12,
+    "first_change_shells": [
+      {
+        "field_updates": 1,
+        "first_faces": 6,
+        "ensemble_booking_words": 9,
+        "range_of_shortest_path_counts": [
+          1,
+          1
+        ]
+      },
+      {
+        "field_updates": 2,
+        "first_faces": 12,
+        "ensemble_booking_words": 81,
+        "range_of_shortest_path_counts": [
+          1,
+          2
+        ]
+      },
+      {
+        "field_updates": 3,
+        "first_faces": 18,
+        "ensemble_booking_words": 729,
+        "range_of_shortest_path_counts": [
+          1,
+          3
+        ]
+      },
+      {
+        "field_updates": 4,
+        "first_faces": 24,
+        "ensemble_booking_words": 6561,
+        "range_of_shortest_path_counts": [
+          1,
+          6
+        ]
+      },
+      {
+        "field_updates": 5,
+        "first_faces": 30,
+        "ensemble_booking_words": 59049,
+        "range_of_shortest_path_counts": [
+          1,
+          10
+        ]
+      },
+      {
+        "field_updates": 6,
+        "first_faces": 36,
+        "ensemble_booking_words": 531441,
+        "range_of_shortest_path_counts": [
+          1,
+          20
+        ]
+      }
+    ],
+    "positive_magnetic_floor": "1/1000",
+    "equivalent_distributed_mark_floor_at_first": "1/9000",
+    "local_trials": [
+      {
+        "ray": [
+          1,
+          -1
+        ],
+        "translations": 1,
+        "material_path": [
+          42,
+          83,
+          124
+        ],
+        "receiver_seam": [
+          124,
+          123
+        ],
+        "by_subcontact": [
+          [
+            "0",
+            0
+          ],
+          [
+            "1",
+            4
+          ]
+        ],
+        "arrival_clocks": [
+          {
+            "owner": 42,
+            "calibration_clicks": [
+              [
+                323991,
+                196157,
+                316452,
+                231302
+              ],
+              [
+                171496,
+                325746,
+                96362,
+                45474
+              ],
+              [
+                140543,
+                27112,
+                277939,
+                63787
+              ]
+            ],
+            "event_clicks": [
+              [
+                324712,
+                196264,
+                314747,
+                231173
+              ],
+              [
+                171640,
+                326420,
+                96110,
+                45151
+              ]
+            ],
+            "pulses_per_reference_interval": 2,
+            "reference_intervals": "1"
+          },
+          {
+            "owner": 124,
+            "calibration_clicks": [
+              [
+                322209,
+                212194,
+                294686,
+                265718
+              ],
+              [
+                23359,
+                174388,
+                120123,
+                315895
+              ],
+              [
+                41930,
+                246404,
+                147511,
+                25919
+              ]
+            ],
+            "event_clicks": [
+              [
+                321260,
+                211837,
+                295557,
+                265883
+              ],
+              [
+                23515,
+                174243,
+                120392,
+                315489
+              ]
+            ],
+            "pulses_per_reference_interval": 4,
+            "reference_intervals": "1"
+          }
+        ],
+        "penultimate_receiver_time": "1/2",
+        "distributed_mark_fraction_at_first": "1/9",
+        "squared_covariance_range_front_speed": "3"
+      },
+      {
+        "ray": [
+          1,
+          -1
+        ],
+        "translations": 5,
+        "material_path": [
+          42,
+          83,
+          124,
+          123,
+          164,
+          163,
+          204,
+          203,
+          244,
+          243,
+          284
+        ],
+        "receiver_seam": [
+          284,
+          283
+        ],
+        "by_subcontact": [
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "1/6561",
+            4
+          ]
+        ],
+        "arrival_clocks": [
+          {
+            "owner": 42,
+            "calibration_clicks": [
+              [
+                324112,
+                196368,
+                316175,
+                230636
+              ],
+              [
+                171935,
+                325549,
+                96000,
+                45330
+              ],
+              [
+                141334,
+                27192,
+                277790,
+                64077
+              ]
+            ],
+            "event_clicks": [
+              [
+                325633,
+                197016,
+                314958,
+                230530
+              ],
+              [
+                243534,
+                309254,
+                309136,
+                243580
+              ]
+            ],
+            "pulses_per_reference_interval": 2,
+            "reference_intervals": "5"
+          },
+          {
+            "owner": 284,
+            "calibration_clicks": [
+              [
+                321307,
+                211341,
+                295191,
+                266286
+              ],
+              [
+                23165,
+                175406,
+                119527,
+                315348
+              ],
+              [
+                41179,
+                246816,
+                147952,
+                25994
+              ]
+            ],
+            "event_clicks": [
+              [
+                321426,
+                212088,
+                295654,
+                266278
+              ],
+              [
+                91373,
+                301129,
+                274972,
+                286871
+              ]
+            ],
+            "pulses_per_reference_interval": 4,
+            "reference_intervals": "5"
+          }
+        ],
+        "penultimate_receiver_time": "9/2",
+        "distributed_mark_fraction_at_first": "1/59049",
+        "squared_covariance_range_front_speed": "3"
+      },
+      {
+        "ray": [
+          1,
+          1
+        ],
+        "translations": 1,
+        "material_path": [
+          42,
+          43,
+          84,
+          85,
+          86
+        ],
+        "receiver_seam": [
+          86,
+          85
+        ],
+        "by_subcontact": [
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "2/9",
+            4
+          ]
+        ],
+        "arrival_clocks": [
+          {
+            "owner": 42,
+            "calibration_clicks": [
+              [
+                324756,
+                196247,
+                315402,
+                231313
+              ],
+              [
+                171729,
+                325623,
+                96074,
+                45071
+              ],
+              [
+                140564,
+                27387,
+                278588,
+                63744
+              ]
+            ],
+            "event_clicks": [
+              [
+                324634,
+                196476,
+                315853,
+                230757
+              ],
+              [
+                24227,
+                190874,
+                159619,
+                325359
+              ]
+            ],
+            "pulses_per_reference_interval": 2,
+            "reference_intervals": "2"
+          },
+          {
+            "owner": 86,
+            "calibration_clicks": [
+              [
+                321318,
+                212331,
+                295266,
+                266102
+              ],
+              [
+                22984,
+                175046,
+                119869,
+                314808
+              ],
+              [
+                41500,
+                246814,
+                147580,
+                25895
+              ]
+            ],
+            "event_clicks": [
+              [
+                321248,
+                211959,
+                295483,
+                266980
+              ],
+              [
+                320970,
+                138372,
+                24152,
+                160010
+              ]
+            ],
+            "pulses_per_reference_interval": 4,
+            "reference_intervals": "2"
+          }
+        ],
+        "penultimate_receiver_time": "3/2",
+        "distributed_mark_fraction_at_first": "2/81",
+        "squared_covariance_range_front_speed": "9/4"
+      },
+      {
+        "ray": [
+          1,
+          1
+        ],
+        "translations": 3,
+        "material_path": [
+          42,
+          43,
+          84,
+          85,
+          86,
+          87,
+          128,
+          129,
+          130,
+          131,
+          172,
+          173,
+          174
+        ],
+        "receiver_seam": [
+          174,
+          173
+        ],
+        "by_subcontact": [
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "0",
+            0
+          ],
+          [
+            "20/59049",
+            4
+          ]
+        ],
+        "arrival_clocks": [
+          {
+            "owner": 42,
+            "calibration_clicks": [
+              [
+                324894,
+                196822,
+                315516,
+                230693
+              ],
+              [
+                171433,
+                325816,
+                95914,
+                45456
+              ],
+              [
+                140650,
+                27494,
+                277891,
+                64509
+              ]
+            ],
+            "event_clicks": [
+              [
+                324760,
+                196023,
+                316094,
+                230085
+              ],
+              [
+                49455,
+                259570,
+                109094,
+                38664
+              ]
+            ],
+            "pulses_per_reference_interval": 2,
+            "reference_intervals": "6"
+          },
+          {
+            "owner": 174,
+            "calibration_clicks": [
+              [
+                321726,
+                211073,
+                295426,
+                266486
+              ],
+              [
+                23466,
+                174749,
+                119541,
+                316277
+              ],
+              [
+                41609,
+                246491,
+                147298,
+                25783
+              ]
+            ],
+            "event_clicks": [
+              [
+                322599,
+                211833,
+                294425,
+                266743
+              ],
+              [
+                224744,
+                31652,
+                94525,
+                302482
+              ]
+            ],
+            "pulses_per_reference_interval": 4,
+            "reference_intervals": "6"
+          }
+        ],
+        "penultimate_receiver_time": "11/2",
+        "distributed_mark_fraction_at_first": "20/531441",
+        "squared_covariance_range_front_speed": "9/4"
+      }
+    ]
   },
   "tangent": {
     "period": 9,
