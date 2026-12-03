@@ -1,6 +1,6 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
-A field pulse continues to reach observers after the source charge comes back to its original station and all bookings stop. On the tested Level 1 and Level 202 charts, two receiving seams distinguish the pulse from a parked control on successive field steps. On the regular tangent chart the same rule gives one propagating electric channel per nonzero momentum. Row 29 remains open on the two transverse modes and the independently calibrated limiting speed in the reconstructed field. [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion) · [Electric seam rule](../../SPEC.md#electric-seams)
+A released pulse reaches 103 faces on the Level 202 camera after the charge returns and all bookings stop. Three fixed seam observers identify which of 103 circuits sent it and in which direction, even with one wrong report at the tested sensitivity. Any two fixed seams miss a freely evolving field. This earns **Partial** internal credit for recoverable source-free electromagnetic propagation. Identifying two transverse modes at one physical momentum and measuring the independently calibrated limiting speed are separate conditions. [Camera receivers and held distance test](WAVE_RECEIVERS.md) · [Electric seam rule](../../SPEC.md#electric-seams) · [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#simplest-test-per-criterion)
 
 ## What the receiving observers compare
 
