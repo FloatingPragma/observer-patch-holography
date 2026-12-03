@@ -24,19 +24,20 @@ federation hosts one observer. A strict repair turns a double and a vacancy on a
 loads and shifts the oriented seam flux by the charge transferred at that contact. Each observer renews a journal
 from its neighbours' previous versions until a comparison adds nothing. The paper proves that every accepted schedule gives each observer the same complete journal
 and that the port currents span su(3) ⊕ su(2) ⊕ u(1), and reports what observers measure on complete spheres of up to
-1,342,177,280 observers and on a slice of the pinned level-202 sphere. The [basis](../docs/BASIS.md) distinguishes
+1,342,177,280 observers and in a simulated region of the pinned level-202 sphere. The [basis](../docs/BASIS.md) distinguishes
 closure, operational agreement, and the adopted state and response principles.
 
 The carrier is hardware of the computation and no physical space: every test compares distributions of admissible
 observer records with what observers in our world record. The [specification](../model/candidate_laws/reciprocal_seam/SPEC.md)
-sits beside the code, and the [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-publishes the versioned observer histories and settled material and electric records.
+sits beside the code, and the [experiment pages](https://floatingpragma.ai/experiments/reciprocal-seam.html)
+publish the observer histories and the settled material and electric records.
 
-The particle paper follows the weak pair and compensating electric seam that a strict repair forms. A joint comparison of both endpoints
-and the flux reads opposite signs on all three axes at birth. Two enclosing cuts on the Level 202 chart agree on a whole
-unit of charge during booked swaps of the prepared lower weak component. After ordinary quiet services, material-only endpoint meters see opposite Z signs and
-opposite X or Y signs with probability one half. Phase recovery by a receiving observer under the current rule,
-physical spin, rest energy and the generation of the branch need further measurements on the same excitation.
+The particle paper follows the weak pair and compensating electric seam that a strict repair forms. A joint comparison
+of both endpoints and the flux reads opposite signs on all three axes at birth, and every completed ordinary service
+preserves it. After ordinary quiet services, material-only endpoint meters see opposite Z signs and opposite X or Y
+signs with probability one half. Two enclosing cuts on the level-202 chart agree on a whole unit of charge during booked
+swaps of the prepared lower weak component. Phase recovery by a receiving observer, physical spin, rest energy and the
+generation of the branch need further measurements on the same excitation.
 [Particle paper](deriving_the_particle_zoo_from_observer_consistency.pdf)
 
 The [geometry paper](recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
@@ -46,7 +47,7 @@ model requires proper areas, regional entropy and independently measured stress 
 | Paper | Role |
 | --- | --- |
 | [Observers Who Read Their Universe into Existence](../flagship/from_observer_consensus_to_standard_physics.pdf) ([source](../flagship/from_observer_consensus_to_standard_physics.tex)) | Flagship synthesis: the OPH proposal, finite theorem stack, source specification, physical reconstruction and status of each implication; [PhilPapers entry](https://philpapers.org/rec/MUEFOC) |
-| [An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure](executable_observer_construction.pdf) ([source](executable_observer_construction.tex)) | The reciprocal seam law: specification, journal consensus, exact current algebra, runs on complete spheres and the level-202 slice, and what observers measure |
+| [An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure](executable_observer_construction.pdf) ([source](executable_observer_construction.tex)) | The reciprocal seam law: specification, journal consensus, exact current algebra, runs on complete spheres and a region of the level-202 sphere, and what observers measure |
 | [Reality as a Consensus Protocol](reality_as_consensus_protocol.pdf) ([source](reality_as_consensus_protocol.tex)) | Layer 1: local agreement repair, quotient normal forms, provenance order, and cycle holonomy as the residue repair cannot remove |
 | [Observers Are All You Need](observers_are_all_you_need.pdf) ([source](observers_are_all_you_need.tex)) | Layer 3: observers, records, quantum and thermodynamic identities, and the closure equations |
 | [Recovering Observer Spacetime and Einstein Dynamics](recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ([source](recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)) | Layers 4 and 6: clocks, causal order and geometry from the same process, and the conditional Einstein implication with its realization premises |

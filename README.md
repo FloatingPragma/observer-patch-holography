@@ -81,13 +81,16 @@ comparisons happen, every observer ends up with the same history.
   distance and predicted a third reading. The native journals alone do not
   fix a unique physical geometry.
   [Spacetime and field tests](model/candidate_laws/reciprocal_seam/spacetime/README.md)
-- **Excitations that hold together.** A repair leaves two single units that
-  share a weak pair, and a proof shows that every later contact hands the pair
-  back unchanged. Detectors at both ends find opposite signs in 45,696 of
-  45,696 comparisons on complete spheres and 42,240 of 42,240 in the level-202
-  region. An observer comparing local detector readings found all 20 weak pairs
-  at their birth sites after release on a small sphere; a control that swapped
-  the material at quiet contacts left only five there.
+- **Excitations that hold together.** A repair leaves two single units with a
+  joint weak and electric correlation. Read together with the electric flux of
+  the seam between them, the two units give opposite signs on all three axes,
+  and a proof shows that every later ordinary contact preserves this.
+  Detectors that read the two units alone find opposite signs on one axis and
+  agree about half the time on the other two; in the level-202 region original
+  partners read opposite in 119 of 119 comparisons on that axis. In a replay
+  on a small sphere, a control that swapped the material at quiet contacts
+  left only five of twenty pairs at their birth sites, against all twenty
+  under the law.
   [Particle stability experiment](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
 - **Candidates across the Standard Model.** Meters in the level-202 region read
   the Standard Model charges on the law's own five-level code: −0.99647 for a
@@ -108,9 +111,9 @@ comparisons happen, every observer ends up with the same history.
   1.952–2.046).
 - **The Standard Model's forces in every cell.** The twelve ports give twelve
   currents that close on exactly su(3) ⊕ su(2) ⊕ u(1), the algebra of the strong,
-  weak and electromagnetic forces. Observers on the 1.3-billion sphere resolve
-  all twelve in 34.5 million detector readings, and the three colour levels
-  carry one third of the weak unit of charge.
+  weak and electromagnetic forces. A detector calibration that keeps its port
+  charts labelled distinguishes all twelve, and the three colour levels carry
+  one third of the weak unit of charge.
   [Forces](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html)
 - **A clock in every cell.** Two modes of each cell turn at a rate its geometry
   fixes, (5 − √5)/2 = 1.381966. Observers on a sphere of 21 million read 1.38200

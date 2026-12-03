@@ -62,17 +62,21 @@ Daniel Ari Friedman\textsuperscript{3,4}\qquad Brieuc de La Fournière}
 We construct finite observers on a sphere of triangular cells. Each cell
 holds one observer with twelve ports, three of which are gateways to its
 neighbours. The reciprocal seam law turns a double load facing an empty
-neighbour into two single loads with joint weak and electric correlations, and
-every observer keeps a journal of the readings its neighbours have agreed on. We
-prove that every admissible order of service gives every observer the same
-public history, that raising one load by a unit changes exactly one settled
-load, and that completed repairs move charge only in whole units. Observers
-read the enclosed charge from two different closed boundaries in a Level 202
-comparison. We check the sharp load and journal statements on complete spheres of up to 1,342,177,280 observers
-and in a simulated region of 13.5 million observers on the level-202 sphere,
-the screen of our Universe in the pinned design. A clock calibrated on the
-level-10 sphere predicts every clock count in that region. Ordinary quiet services preserve the opposite weak $Z$ readings. A connected
-comparison of the two stocks and their electric seam also reads their relative phase. The cell current has the Lie type of the Standard Model, and
+neighbour into two single loads with joint weak and electric correlations.
+Every seam carries an oriented electric flux that its two ends read with
+opposite signs, and every observer keeps a journal of the readings its
+neighbours have agreed on. We prove that every admissible order of service
+gives every observer the same public history, that raising one load by a unit
+changes exactly one settled load, that completed repairs move charge only in
+whole units, and that every repair keeps Gauss's law on the seams. We check
+the sharp load and journal statements on complete spheres of up to
+1,342,177,280 observers and in a simulated region of 13.5 million observers
+on the level-202 sphere, the screen of our Universe in the pinned design.
+There two closed boundaries read the enclosed charge and follow it when it
+leaves. A clock calibrated on the level-10 sphere predicts every clock count
+in that region. Ordinary quiet services preserve the opposite weak $Z$
+readings of a formed pair, and a connected comparison of the two stocks and
+their seam reads opposite weak signs on all three aligned axes. The cell current has the Lie type of the Standard Model, and
 the code carries charges in thirds. A finite theorem fixes what a weighing
 must include: a recoil or a preparation cost read against a known vacuum.
 The size of the screen fixes the cosmological constant and the vacuum
@@ -131,9 +135,15 @@ single or a double.
 \item[Repair.] Across a mutually enrolled gateway, a double facing a vacancy
 becomes two singles. This is the strict write. Every other pair of loads is
 left as it was; this is the quiet branch.
-\item[Weak pair and collar.] The two singles written by a strict write share
-opposite weak $Z$ readings. Their relative phase is accessible to a joint
-reader of both stocks and the electric seam. The collar records which side held the double.
+\item[Weak pair and collar.] The two singles written by a strict write carry
+opposite weak $Z$ readings and a joint weak and electric correlation, the
+weak pair. A joint reader of both stocks and the flux of their seam reads the
+signs of a singlet on all three axes, and with them the relative phase of the
+pair. A signed seam mark, the collar, records which side held the double.
+\item[Electric seam.] Every seam carries an oriented electric flux, read
+with opposite signs at its two endpoints. Each repair term shifts it by the
+charge it moves, and on a balanced preparation the outward readings summed
+over a closed cut give the charge inside.
 \item[Booking.] A reserved comparison after the repair: an original stock is
 sent across a gateway and a receiver reads it against a held partner or
 reference.
@@ -144,8 +154,8 @@ at the first comparison that adds nothing.
 \item[Clock hand.] A material phase made of two spatial modes of one cell,
 read in matched cohorts of copies.
 \item[Native and added instruments.] A native reading uses only the law's own
-records. An added instrument, such as a meter, a wave guide or a field
-register, acts on fresh copies of an archived preparation. Every result below
+records. An added instrument, such as a meter, a wave guide or an exchange
+circuit, acts on fresh copies of an archived preparation. Every result below
 names its instrument.
 \end{description}
 
@@ -176,8 +186,11 @@ archived. The \emph{certified region} extends the ball to $3{,}000$ hops,
 $13{,}504{,}501$ reporting observers, and certifies the central observer's
 journal to version $3{,}000$. Every level-202 count below names its data set.
 Experiments with added instruments run on fresh copies of archived
-preparations in the electric seam simulator and settled-record reader
-\cite{ldcsim}.
+preparations in the public simulator of the level-202 region, which runs the
+electric seams and reads the settled records \cite{ldcsim}. The seam flux
+does not act on loads, booking decisions, clocks or journals, so the archives
+hold those records exactly; detector panels that read the material records
+without the flux are called archived.
 
 \paragraph{What holds.}
 Every admissible order of service gives every observer the same public
@@ -188,10 +201,14 @@ Raising one load by a unit changes exactly one settled load
 all $32$ clock counts of the certified region, and a $0.1\%$ rate shift in
 either direction fails. The causal order of the central observer embeds in
 flat $2+1$ and $3+1$ dimensions and excludes $1+1$. Completed repairs move
-charge only in whole units, while the five-level code carries thirds.
-Ordinary quiet contacts preserve the weak pair and its seam. The birth receipt
-identifies the partners and their two material $Z$ readings remain opposite. A source switch changes material transfers only
-within two hops, and a boundary theorem bounds what any exterior panel can
+charge only in whole units, while the five-level code carries thirds. Every
+repair keeps Gauss's law on the seams, and closed cuts in the level-202 region
+read the enclosed unit and follow it out. Ordinary quiet contacts preserve a
+formed pair and its seam: the birth receipt identifies the partners, their
+material $Z$ readings stay opposite, and a joint reading with the seam flux
+gives the three singlet signs. A source switch changes material transfers
+only within two hops, and a boundary theorem bounds what any exterior panel
+of material records can
 learn of it. Every native write conserves total load, so native records
 cannot fix an energy per unit of load; a weighing needs a recoil or a
 vacuum-referenced preparation cost. The fixed screen gives
@@ -305,10 +322,11 @@ by which observers on the screen test them.
 \label{sec:law}
 
 The law acts on one sealed preparation in four parts: a material repair
-across the gateways, booked comparisons on the resulting stocks, the cell
-clock, and the renewal of every observer's journal from its neighbours'
-agreed records. Figure~\ref{fig:law} shows one cell, one strict write and one
-reading that crosses two gateways. The specification below is the executable
+across the gateways together with its electric seam current, booked
+comparisons on the resulting stocks, the cell clock, and the renewal of every
+observer's journal from its neighbours' agreed records. Figure~\ref{fig:law}
+shows one cell, one strict write with its seam flux and one reading that
+crosses two gateways. The specification below is the executable
 one \cite{rsmodel}; Section~\ref{sec:supplied} lists the parts that are
 declared design choices.
 
@@ -318,9 +336,10 @@ declared design choices.
 \caption{The reciprocal seam law. (a) One observer: an icosahedral cell with
 twelve ports, three of which are gateways to the neighbouring cells. (b) On
 the level-1 sphere, cells 1 and 3 hold a double and a vacancy across an
-enrolled gateway; the strict write leaves a single load on each side, joined
-by an electric seam carrying the compensating charge. The collar records
-which side held the double. (c) The journal entry ``cell 1 read 2'' reaches cell 3 at version 1
+enrolled gateway; the strict write leaves a single load on each side with
+joint weak and electric correlations, the flux outward from cell 1 changes by
+$+e$ or $0$ with probability $1/2$ each, and an oriented collar records which
+side held the double. (c) The journal entry ``cell 1 read 2'' reaches cell 3 at version 1
 and cell 0 at version 2; cell 0, vacant throughout, seals at version 12
 holding all 80 origins \cite{pagesoverview}.}
 \label{fig:law}
@@ -352,24 +371,14 @@ Section~\ref{sec:journal} is a separate record.
 On a blank work seam of a mutually enrolled gateway, the coarse guard asks
 whether the absolute contrast $|n_a-n_b|$ of the two home loads is two. If it
 is, the strict write sends the double and the vacancy to two weak load-one
-stocks and an oriented collar; the collar records
-as a signed seam increment which endpoint held the double. If it is not, the
-quiet branch restores the staged stocks. A gateway with an endpoint that did
-not enroll records an abstention and makes no material measurement. Both
-endpoints record the two loads and the decision, so every primary comparison
-leaves a reciprocal receipt at its two ends.
-
-The same write carries electric current. If a term changes the calibrated
-charge at endpoint $a$ by $\Delta Q_a$, the flux outward from $a$ along the
-seam changes by $\Delta Q_a$, and the flux outward from $b$ changes by
-$-\Delta Q_a$. The calibrated code has charges $(0,1,1,1,0,-3,-3)$ in units
-of $e/3$. The strict write attaches this flux shift to each term before
-readout, with its original amplitude. Quiet restoration gives zero net
-current. A joint comparison of the weak pair and its seam recovers the
-singlet signs at birth. A terminal detector that reads only the two stocks
-traces out their distinct flux labels. The sharp flux read uses a dedicated
-preparation. A separately booked circulation on a face changes the electric
-field while preserving the outward sum at each observer \cite{rsmodel}.
+stocks and an oriented collar, and each of its terms shifts the electric flux
+of the seam by the charge it moves (Section~\ref{sec:electric}); the collar
+records as a signed seam increment which endpoint held the double. If it is
+not, the quiet branch restores the staged stocks and leaves the flux
+unchanged. A gateway with an endpoint that did not enroll records an
+abstention and makes no material measurement. Both endpoints record the two
+loads and the decision, so every primary comparison leaves a reciprocal
+receipt at its two ends.
 
 On loads $0$, $1$ and $2$ the strict write is the accepted strict-descent
 repair of the carrier paper, which moves one unit across a seam whose
@@ -418,6 +427,38 @@ with $k\mapsto-k$ \cite{ophparticles}. With the weak generator
 $T_3=0\oplus\tfrac12\sigma_z$, the electric generator $T_3+Y$ is
 $\operatorname{diag}(\tfrac13,\tfrac13,\tfrac13,0,-1)$. Every charge read
 from the law's records in this paper is quoted in this dual convention.
+
+\subsection{Electric seams}
+\label{sec:electric}
+
+Every seam carries an oriented electric flux $E(a,b)=-E(b,a)$, whose two
+endpoints read opposite signs. The calibrated electric readings of the
+vacancy, the three colour levels, the two weak levels and the double are
+$(0,1,1,1,0,-3,-3)$ in units of $e/3$, the values of $T_3+Y$ with the weak
+determinant $-1$ on the double. For the calibrated charge $Q$, each term of a
+strict write sets $E'(a,b)=E(a,b)+Q'(a)-Q(a)$ in the same term as the matter
+write and with its amplitude: the outward flux at an endpoint changes by the
+charge entering it. For a double at $a$ and a vacancy at $b$ the two weak
+terms change $E(a,b)$ by $+e$ and $0$, each with probability $1/2$ under a
+sharp flux reading. A completed quiet service carries zero current, a booked
+full swap changes the flux of its gateway by the charge it exchanges, and its
+inverse restores the reading. These updates keep Gauss's law on the seams
+(Proposition~\ref{prop:gauss}).
+
+The two terms of a strict write differ both in the endpoint weak signs and in
+the seam flux, so the two singles carry joint weak and electric correlations.
+A joint comparison of the pair and the flux of its forming seam reads the
+signs of a singlet on all three aligned axes, while a terminal detector that
+reads only the two stocks traces out their distinct flux labels
+(Proposition~\ref{prop:singlet}). A sharp flux reading uses a dedicated
+preparation \cite{rsmodel}.
+
+A declared face chart with oriented face boundary $C$ and step $h$ supports
+free evolution of the flux, $B'=B-hC^{\mathsf T}E$ followed by
+$E'=E+hCB'$. Since $DC=0$ for the outward divergence $D$, the step leaves
+$DE$ unchanged, and it runs backwards with $-h$ in reverse order. The chart
+and the step belong to the declared preparation, and a step counts no proper
+time.
 
 \subsection{The booked terminal instrument}
 \label{sec:instrument}
@@ -488,12 +529,12 @@ enters no journal (Proposition~\ref{prop:invariance}).
 \subsection{Native and added instruments}
 \label{sec:instruments}
 
-The native instruments are the reciprocal receipts, the booked terminal
-comparisons, the cell clock and the journal. Several questions need an
-instrument the law does not carry: a local weak meter that reads every
-station at release, a wave guide on recorded sites, a calibrated charge
-meter, a chamber that weighs a confined stock, or a field register on a
-seam. Such an instrument acts on fresh copies of an archived preparation:
+The native instruments are the reciprocal receipts, the endpoint readings of
+the seam flux, the booked terminal comparisons, the cell clock and the
+journal. Several questions need an instrument the law does not carry: a local
+weak meter that reads every station at release, a wave guide on recorded
+sites, a calibrated charge meter or a chamber that weighs a confined stock.
+Such an instrument acts on fresh copies of an archived preparation:
 the material records, the enrollment and the order of services are those of
 the archive, and the added operation, its calibration and its controls are
 declared before the readings are taken. A result with an added instrument is
@@ -511,7 +552,7 @@ enrollment probability $15/16$; the ballots, their priority order and the
 declared service supports; the coarse guard, the strict write and the quiet
 branch; the five-level code with its held reference, the port generators
 \eqref{eq:generator}, the common setting and the contact angle $\pi/6$; the
-booking rules, the trial menu of $157$ words, the detector table and its
+electric seam current and the declared face circulation; the booking rules, the trial menu of $157$ words, the detector table and its
 Born sampling; the clock preparations, their exposures and the parking rule;
 the slot-order rule of the journal and its expandable storage; and the seeds.
 
@@ -744,8 +785,8 @@ vacancy, and serving every enrolled gateway a second time changes no load.
 
 \begin{proof}
 (a) The strict write sends $(2,0)$ to $(1,1)$, and the quiet branch restores
-the staged loads. A booked swap transports a whole stock, and a port pulse
-turns the code at fixed load. An exact check of all $49$ input columns of
+the staged loads. A booked swap transports a whole stock, a port pulse
+turns the code at fixed load, and the flux updates change no load. An exact check of all $49$ input columns of
 the two-stock write, with all $102$ supported outcomes, finds every nonzero
 term load-preserving (Lean module \texttt{NativeMassIdentifiability} of the
 law folder \cite{rsmodel}). (b) The coarse guard fires only on the contrast
@@ -1482,7 +1523,7 @@ chart does not restore its null directions; preserving the chart label
 and combining distinct readings can distinguish all twelve ports. These
 are calibration ranks \cite{rsElectricReaders}. For the level-202
 radius-$3{,}000$ reporting core, the surveyed detector acquired
-$2{,}438{,}364$ bookings among $13{,}504{,}501$ owners. Of $346{,}505$
+$2{,}438{,}364$ bookings among $13{,}504{,}501$ observers. Of $346{,}505$
 held-code signed trials, $263{,}748$ used chart 30, the chart selected
 by enrollment before examining the signs. Each of its settings had at
 least $395$ trials. Conditional on those settings and independent Born
@@ -1497,8 +1538,10 @@ generate all sixty after the local frames are identified, and five of twelve
 enrolled five-gateway circuits on level 13 decoded a nonidentity map with its
 signed lift. In the material census $799{,}641$ of the $4{,}996{,}170$ fully
 observed faces carry a nonzero circulation of settled contrasts, and no
-booking uses that integer as a link phase; the physical quotient of
-$S(U(3)\times U(2))$ is fixed by a same-source response to a seam-link phase.
+booking uses that integer as a link phase. The electric seam flux is an
+abelian link field, and the native colour holonomy is trivial; the physical
+quotient of $S(U(3)\times U(2))$ is fixed by a same-source response to a
+seam-link phase.
 
 \subsection{Whole units at released sites}
 
@@ -1577,29 +1620,66 @@ $-1\leftrightarrow0$, $-\tfrac23\leftrightarrow\tfrac13$,
 $-\tfrac13\leftrightarrow\tfrac23$ and $0\leftrightarrow1$
 \cite{pagesparticles,rsfamilyslice}.
 
-\subsection{What a boundary can read}
+\subsection{Gauss's law and closed cuts}
+\label{sec:gauss}
 
-The deposited load and journal records predate the electric seam readout.
-At the rank-10 formation of observers $1{,}597{,}173{,}462$ and
-$1{,}597{,}173{,}463$ in the certified region, two matched copies give direct
-charge $0$ and $-1$ at the same station, while every archived terminal and
-journal record has identical probabilities in the two copies: the birth coin
-and the collar have the same distribution, and every record outside the pair
-contracts against the same exterior state. A passive enclosure on the archived
-interface gives the same reading for both placements: on six charts
-all $108$ shell ports of two rings and six crossing-current meters read zero
-for a confined charge inside and outside, while an interior counter reads
-$32{,}768$ against $0$ \cite{rsmodel,ldcsim}.
+Can observers on a closed boundary read the charge inside it? The electric
+seams of Section~\ref{sec:electric} answer with a finite theorem.
 
-The electric seam update preserves $DE-\rho$, where $D$ is outward
-divergence and $\rho$ is the calibrated charge. On a balanced preparation of
-the rank-10 formation, closed cuts of six and seven seams both read $-1$
-while the tagged charge is inside and zero after its booked exit. A disjoint
-cut reads $-1$ at the exit stop. Closed circulations change individual
-seam readings while leaving the sums fixed. Equal bookings at the two stops
-give a paired charge moment of zero, against $1/4$ for two calibrated sharp
-halves with the same marginal means. The calculation concerns those
-prepared cuts and booked transfers \cite{rsmodel}.
+\begin{proposition}[Gauss's law on the seams]
+\label{prop:gauss}
+Every term of a strict write, every completed quiet service, every booked
+full exchange and every source-free face step preserves $DE-\rho$, where $D$
+is the outward divergence of the seam flux and $\rho$ the calibrated charge.
+On a preparation with $DE=\rho$, the outward readings summed over the seams
+that leave any set of observers equal the charge of the set.
+\end{proposition}
+
+\begin{proof}
+A term that moves the charge $\Delta Q$ from $b$ into $a$ raises $(DE)_a$ and
+$\rho_a$ by $\Delta Q$ and lowers $(DE)_b$ and $\rho_b$ by it
+(Section~\ref{sec:electric}). A booked exchange moves its charge by the same
+rule, a completed quiet service carries zero current, and a face step adds
+$hCB'$ to $E$ with $DC=0$. Summed over a set of observers, every interior
+seam cancels from $DE$, which leaves the outward readings across its
+boundary. The Lean module \texttt{SeamField} of the law folder proves the
+budget identity for a common local current and a closed face boundary
+\cite{rsmodel}.
+\end{proof}
+
+Observers read the proposition in the level-202 region. Fresh copies of the
+rank-10 formation of observers $1{,}597{,}173{,}462$ and $1{,}597{,}173{,}463$
+in the certified region run the strict write and six booked full swaps with
+the electric seams, balanced by quiet neighbours and compensating reference
+charges; the summing observer checks the two oppositely oriented records of
+every seam against each other. Closed cuts of six and seven seams around the
+inside stop both read $-1$ while the tagged charge is inside and $0$ after
+its booked exit, and a disjoint cut of six seams around the outside stop
+reads $0$ and then $-1$. Before the birth, on the complementary neutral
+branch and with the seam coupling disconnected all three cuts read $0$. A
+closed circulation changes individual seam readings and leaves every sum
+fixed. With equal bookings at the two stops the
+paired readings have means $-\tfrac12$ and cross moment $0$, against $1/4$
+for two calibrated sharp halves with the same means, so the cuts separate a
+whole unit at one stop or the other from a split charge \cite{rsmodel}.
+
+One cell shows the face step at work. The law's electric operations
+reproduce, on all thirty seams at eleven sampled steps of $h=1/3$, the exact
+inputs of local receivers that read the flux with a calibrated phase reader.
+Summed over the cut around the port holding the charge, the readings are
+$-0.99973$ before an addressed transfer and $+0.00004$ after it
+(simultaneous 99\% bound $0.03829$). A held seam that shares no port with the
+birth, the receiving port or the compensator separates the two charge
+placements at the third step by $-0.01232\pm0.00514$ against the exact
+$-1/81$, and by $-0.00067\pm0.00511$ with the face step disabled
+\cite{rsmodel}.
+
+On the archived load and journal interface, without the seam flux, two
+matched copies of the same formation with direct charge $0$ and $-1$ at the
+same station gave identical probabilities for every terminal and journal
+record, and a passive enclosure of shell ports and crossing-current meters
+read zero for a confined charge inside and outside \cite{rsmodel,ldcsim}.
+The seam flux is the record that carries the charge to the boundary.
 
 \subsection{Face marks and the defect census}
 
@@ -1663,10 +1743,14 @@ all footprints & $39{,}823$ & $528{,}330$ & \\
 \end{tabular}
 \end{table}
 
-The chain establishes the Standard Model Lie type of the specified cell generators, whole-unit charge transport under the native
-repair at a released site, and charges in thirds on the code. The electric
-seam readings recover the enclosed charge on the tested Level 202 cuts. The
-obstruction above applies to the archived terminal and journal interface.
+The chain establishes the Standard Model Lie type of the specified cell
+generators, whole-unit charge transport under the native repair at a
+released site, charges in thirds on the code, and Gauss's law on the seams:
+closed cuts of a balanced level-202 preparation read the enclosed unit,
+follow it across the cut and separate it from a split charge. The cuts read
+one prepared source moved by booked swaps; showing that the law's own
+dynamics release only whole units needs a unit that the law selects in a
+free dynamical domain.
 
 
 \section{Formed pairs}
@@ -1755,13 +1839,13 @@ measures the rank-one table of Proposition~\ref{prop:singlet}. A classical
 shared fair sign gives exactly the two opposite $Z$ labels. Local Born
 draws conditional on that sign reproduce the stock-only statistics for
 arbitrary local analyzer rotations. These readings give no two-wing
-entanglement witness. In the same certified Level 202 core, original partners of compensated idle
-bookings recorded opposite signs in $56/98$ aligned $X$ comparisons,
-$59/124$ aligned $Y$ comparisons and $119/119$ aligned $Z$ comparisons
-\cite{rsSample202}. A separated phase experiment would have to specify
-how both readers obtain or transport the compensating flux, and a Bell test
-also requires settings chosen independently of the preparation and local
-commitments before comparison.
+entanglement witness. In the certified region, original partners of
+compensated idle bookings recorded opposite signs in $56$ of $98$ aligned
+$X$ comparisons, $59$ of $124$ aligned $Y$ comparisons and $119$ of $119$
+aligned $Z$ comparisons \cite{rsSample202}. A separated phase experiment
+would have to specify how both readers obtain or transport the compensating
+flux, and a Bell test also requires settings chosen independently of the
+preparation and local commitments before comparison.
 
 \subsection{Persistence and location}
 
@@ -1771,19 +1855,31 @@ The completed quiet map undoes its staging on the contacted stocks and
 leaves the electric seam unchanged. With spectator records retained,
 composition of these identities preserves both the opposite $Z$ labels
 and the connected birth-phase reading, until a booked operation or a field
-step acts on the records in question. A material $X$ or $Y$ reading
-continues to give opposite signs with probability one half.
+step acts on the records in question (Lean module \texttt{WeakRelease} of
+the law folder, \path{quiet_with_reference} and \path{quiet_history}
+\cite{rsmodel}). A material $X$ or $Y$ reading gives opposite signs with
+probability one half.
 
 The reciprocal primary receipts identify the birth gateway when both are
 available. A single stock has a fair $Z$ marginal. A third observer holding
 only individual weak signs on an unlabelled network therefore needs an
 identified preparation and a measured false-match rate before claiming to
-locate every birth. An addressed return comparison is a different test:
+locate every birth. The ordinary journal and wiring alone identify $8$ of the
+$20$ formations of the level-2 sphere, and occupancy readers cannot tell a
+pair from two quiet singles: four ordinary readings from outside the pair
+match a quiet launch for $24{,}321$ of $75{,}088$ level-10 pairs
+\cite{pagesstability}. An addressed return comparison is a different test:
 two retained references recognize their original five-level stocks with
 probability one under quiet restoration; a full exchange of two
 independently referenced stocks gives $1/25$
 (Lean module \texttt{AddressReturn}, theorem
-\path{zero_rejection_forces_scalar} \cite{rsmodel}).
+\path{zero_rejection_forces_scalar} \cite{rsmodel}). The quiet branch is
+what keeps a pair at its birth seam. In an archived replay of the level-2
+sphere with a rule that exchanges the whole stocks at every contact between
+two singles, every preparation, booking and primary decision kept, $5$ of
+the $20$ formed pairs stay at their birth seams against $20$ of $20$ under
+the law, and $0$ of $9$ against $9$ of $9$ after further contacts at both
+ends.
 
 \subsection{Bound pairs}
 
@@ -1822,11 +1918,14 @@ spin-$\tfrac12$ sign predicts dark, and a reflection control gave $625$ of
 $625$ dark; this excludes a bare spin attachment on the surveyed turns
 \cite{pagesparticles}.
 
-The quiet branch preserves the formation and the connected reading at its
-birth seam. The separately supplied exchange circuit supports a
-bound adjacent pair one exchange unit below two free charges. A freely
-travelling particle needs a measured association of a travelling reading
-with the pair that persists.
+The chain establishes the joint weak and electric correlation of a formed
+pair at its seam, its preservation with the opposite $Z$ labels through
+every completed ordinary service, the quiet branch as the operation that
+keeps a pair at its birth seam, and, on the separately supplied exchange
+circuit, a bound adjacent pair one exchange unit below two free charges. A
+freely travelling particle needs the receiving observer to recover the joint
+phase from its own records and a measured association of a travelling
+reading with the pair that persists.
 
 
 \section{Source response}
@@ -1843,9 +1942,31 @@ every other factor unchanged \cite{ophconsensus}, and the booked pulses act
 on the registers of one route. Both endpoints of a sharp booked exchange
 read the compensating electric change. An observer outside this route has
 the same immediate reduced material statistics under a completed local
-operation, before further field evolution or a relay. Comparing a prepared
-pulse at two ranges also requires naming the propagated object, the
-receiving apparatus and the interval read on the receiver's clock.
+operation, before further field evolution or a relay. The archived runs
+measure this locality. On the complete spheres of levels 1 to 4 the native
+pulse search varied all $156$ non-idle words against idle at every booked
+station: of $4{,}219{,}644$ source settings, $121{,}090$ changed the booked
+receiving record, and none changed any material record two or more enrolled
+gateways away in $506{,}475{,}778$ remote comparisons. At one seam the pulse
+is clearly readable, raising the click rate at observer 7 by $12.01$
+percentage points ($\pm0.64$, 99\%) in $65{,}536$ paired trials, while
+observer 64, seven seams away, has identical journal and detector records
+with the pulse on or parked, and its best decision over $7{,}488$ active
+settings is right exactly half the time. In one booking of the certified
+region, switching the code charge from $0$ to $-1$ changed the immediate
+receiver's reading and no incoming detector record of any other of the
+$13{,}504{,}501$ observers; at $39$ pair births on complete spheres, both
+endpoints changed and none of $26{,}352$ comparisons two or more gateways
+away. At observer 11 of the 320-observer sphere, forming a pair changed none
+of $191{,}520$ exterior probe comparisons, while reversing the probe's own
+port turn changed $3{,}616$ of $47{,}880$. In the material census, reversing
+the launch phase of a collar changed the local reunion frequency by $1.000$
+and the corrected receiver's by $-0.00037$ ($-0.00251$ to $+0.00176$, 95\%)
+\cite{pagesforces,rsmodel}. A prepared electric pulse on a source with four
+stock species is readable two gateways away, so the reach of a pulse belongs
+to the stocks it acts on \cite{pagesparticles}. Comparing a prepared pulse
+at two ranges also requires naming the propagated object, the receiving
+apparatus and the interval read on the receiver's clock.
 
 \paragraph{Changed loads reach a few gateways.}
 A changed initial load is a different preparation, and it reaches further
@@ -1866,8 +1987,8 @@ enrolled hops of the source, and the reciprocal receipts verify inventory
 continuity at all $25{,}600$ observer records. Across receiver-defined
 regions, the net outward transfer changed at the source cut in $45$ of $80$
 interventions, on $10$ one-hop and $2$ two-hop cuts, and on none of the $658$
-cuts of three or more hops. Third parties see nothing of the switch beyond
-the report: $32{,}900$ of $492{,}960$ compared reports passed through the
+cuts of three or more hops. In the archived material and clock records,
+third parties see nothing of the switch beyond the report: $32{,}900$ of $492{,}960$ compared reports passed through the
 switched source, all at the same version on the same route, and all $1{,}093$
 matched exterior clock comparisons were identical, while switching the clock
 exposure itself changed all $14$ control exposures and six readings and a
@@ -1894,10 +2015,12 @@ every meter's two errors add to at least $2|g|$. Machine-checked as
 \path{Lean/Geometry/ReciprocalSeamBoundaryFlux.lean}.
 \end{proof}
 
-On the 80-observer sphere $430$ of the $738$ tested boundaries give identical
-joint readout laws under the two preparations, so every decision there is a
-coin toss and every flux meter misses by the full source strength; the
-readings differ on the other $308$. One receiver's own settled readings
+On the archived material panels of the 80-observer sphere, $430$ of the $738$
+tested boundaries give identical joint readout laws under the two
+preparations, so every decision there is a coin toss and every meter built on
+those records misses by the full source strength; the readings differ on the
+other $308$. On a balanced preparation the seam flux adds the reading these
+panels lack, the enclosed charge (Proposition~\ref{prop:gauss}). One receiver's own settled readings
 identify a hidden source uniquely in $13$ of $6{,}320$ comparisons, as the unit
 response of Theorem~\ref{thm:unit} lets a single unit settle at one home.
 A separately prepared probe does respond: across $6{,}320$ placements, raising
@@ -2242,7 +2365,8 @@ level-10 calibration shifted by $\pm0.1\%$ & $13$ and $9$ of the $32$ counts of 
 three hand programs on one history & separated by $0.10261$ against $0.00583$ & a rate per journal update fixed by the archive \\
 three radial geometries with equal volume & every radial reading and clock identical; areas $93.75\%$, $100\%$, $106.25\%$ & an area read from radial ranging \\
 changed four-site interaction & thirds $(0,-1,-1,-1)$ against the native $(-3,0,0,0)$ & a charge reader blind to thirds \\
-seam register with its update disabled & fences read no charge while the stock moves & a fence signal carried by the stock \\
+seam coupling disconnected & closed cuts read $0$ while the charge moves & a cut signal carried by the stock \\
+face step disabled on one cell & held seam difference $-0.00067\pm0.00511$ against $-0.01232\pm0.00514$ & a seam field reading without face evolution \\
 reversed relative phase at a strict birth & connected opposite probabilities $(0,0,1)$ & a joint reader insensitive to phase \\
 electric link discarded in the same strict preparation & opposite probabilities $(1/2,1/2,1)$ & access to the birth phase by endpoint Pauli readers \\
 private stock references after a quiet contact or full exchange & home return probability $1$ or $1/25$ & identical custody records for restoration and exchange \\
@@ -2296,7 +2420,8 @@ finite causal sets & authenticated journal dependencies & a causal order per obs
 finite gauge theorem \cite{ophgauge} & twelve closed generators with a positive trace form and the sixty rotations & the cell current has the Standard Model Lie type and the group $S(U(3)\times U(2))$ \\
 class rule of the defect classes \cite{ophparticles} & the dual module $V^{*}$ and measured charges $-1$, $0$, $\pm\tfrac13$, $\pm\tfrac23$ & the class rule applies with $k\mapsto-k$ \\
 whole-unit transport (Theorem~\ref{thm:wholeunit}) & residues of $3Q$ on all $49$ columns & native repair moves charge in whole units \\
-quiet history of the weak pair & quiet restoration of the stocks and their seam & the opposite $Z$ labels and connected birth phase persist \\
+Gauss's law (Proposition~\ref{prop:gauss}); seam stability \cite{ophmicro} & flux updates; the face step at $h=1/3$ & closed cuts read enclosed charge; $h^{2}(3+\sqrt5)<4$ \\
+quiet history of the weak pair & quiet restoration of the stocks and their seam at zero current & the opposite $Z$ labels and connected birth phase persist \\
 mass shell and identifiability (Theorem~\ref{thm:mass}) & load-conserving native operations & weighing needs a recoil or a vacuum-referenced preparation cost \\
 Einstein tower \cite{ophspacetime} & causal order, cell clock, inventory conservation, entropy at fixed arrivals & proper area, regional modular response and stress have to be measured on one source \\
 dark-sector overlap source \cite{ophdarkmatter} & oriented collars, isolated dipoles, resting correlations doing no work & extra attraction needs the undriven stress at the ordinary calibration \\
@@ -2325,7 +2450,7 @@ Universe.
 \caption{Predictions of the law on records, and the outcome that counts
 against each.}
 \label{tab:predictions}
-\renewcommand{\arraystretch}{1.1}
+\renewcommand{\arraystretch}{1.05}
 \begin{tabular}{@{}L{4.4cm}L{6.4cm}L{4.0cm}@{}}
 \toprule
 Experiment & Prediction & Counts against it \\
@@ -2339,6 +2464,7 @@ Cell clock in matched cohorts & frequency $(5-\sqrt5)/2=1.381966$ per unit of bo
 Causal interval to version 4 of the central observer & no order-preserving placement in $1+1$ dimensions & such a placement \\
 Signed port pulses at chart zero, held code with the electric link discarded & two transverse weak blades have zero contrast, calibrated matrix rank ten & a resolved transverse contrast on this instrument \\
 Completed primary services on a region & charge changes by whole units & a sharp third-unit excess \\
+Closed cut around a balanced preparation & outward flux sum equal to the enclosed charge & any other sum \\
 Connected birth reading including the electric link & aligned opposite probabilities $(1,1,1)$, or $(0,0,1)$ on phase reversal & an inconsistent calibrated probability \\
 Material endpoint readings after ordinary quiet services & aligned opposite probabilities $(1/2,1/2,1)$ & a calibrated probability excluding the forecast \\
 An isolated strict mark & face sums $+1$ and $-1$ and enclosing sum $0$ & a nonzero enclosing sum \\
@@ -2356,7 +2482,8 @@ Addressed transport with $k$ entries per gateway & first arrivals reproduced exa
 The material repair is local: a primary chain has at most two links, a unit
 of load settles within a few seams of its source, and the records of a disk
 of radius $256$ do not depend on the sphere level at fixed wiring and seed. A
-material record has $48$ bytes. The journals need record storage that grows
+material record has $48$ bytes, an electric record $8$ bytes, and each seam holds one flux value. The
+journals need record storage that grows
 with the enrolled component, and reproducing the recorded first arrivals with
 addressed transport needs $13$, $28$, $56$ and $106$ entries per directed
 gateway and comparison on levels 1 to 4 (Theorem~\ref{thm:capacity}). The
@@ -2375,9 +2502,10 @@ three dimensions in its state.
 
 The reciprocal seam law is a finite specification with every part stated: a
 sphere of icosahedral cells with one observer each, sharp home loads, a
-material repair that turns a double and a vacancy into two weak stocks with
-compensating electric flux and a separate oriented collar, booked comparisons with a complete outcome set, a
-cell clock and an observer journal. Its central properties are theorems. One
+material repair that turns a double and a vacancy into two singles with joint
+weak and electric correlations and an oriented collar, an oriented electric
+flux on every seam, booked comparisons with a complete outcome set, a cell
+clock and an observer journal. Its central properties are theorems. One
 sealed batch gives one set of receipts under every order; every native
 operation conserves the total load; the repair settles in two
 writer-to-reader links, and one added unit settles at exactly one home; every
@@ -2385,8 +2513,8 @@ journal holds the readings within its version number of gateways, and every
 maximal schedule gives every observer one public history; detector outcomes
 stay with their stations; the cell current has the Lie type
 $\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)$; completed repairs
-move charge in whole units; and no native record fixes an energy per unit of
-load.
+move charge in whole units and keep Gauss's law on the seams; and no native
+record fixes an energy per unit of load.
 
 Observers read those structures on complete spheres of up to
 $1{,}342{,}177{,}280$ observers and in a simulated region of $13.5$ million
@@ -2396,11 +2524,13 @@ level-202 region holds $13{,}113{,}716$ origins at its certified version
 $3{,}000$. A clock calibrated on level 10 predicts every clock count of the
 level-202 region, and beacons there run at the central rate within $0.1\%$.
 The central causal order embeds in flat $2+1$ and $3+1$ dimensions and
-excludes $1+1$. The twelve declared current generators close, the native repair
-moves a whole unit at a released site while the code carries thirds, formed
-pairs retain their $Z$ correlation through ordinary quiet service, the birth
-phase has a connected electric comparison, and a switched source changes transfers only within two
-hops. Weighing reads as ratios: two separately prepared charges weigh
+excludes $1+1$. The twelve declared current generators close, the native
+repair moves a whole unit at a released site while the code carries thirds,
+and closed cuts of a balanced preparation read the enclosed unit and follow
+it out. Formed pairs keep their opposite $Z$ readings through ordinary quiet
+service, a connected comparison with their seam reads the three singlet
+signs at birth, and a switched source changes material transfers only within
+two hops. Weighing reads as ratios: two separately prepared charges weigh
 $1.9993$ times one.
 
 Observers on the screen of our Universe, with its area identified with their
@@ -2434,8 +2564,9 @@ The command
 \begin{center}
 \texttt{python3 -B -m model run -{}-law reciprocal\_seam -{}-level 2 -{}-observer 0 -{}-round 3}
 \end{center}
-reads one observer's history, and the archived reader checks the digest of
-the certified level-202 journal and reads its last version:
+reads one observer's history, and with \texttt{-{}-round 1 -{}-electric-shot 0}
+the flux outcomes on its enrolled seams. The archived reader checks the
+digest of the certified level-202 journal and reads its last version:
 \begin{small}
 \begin{verbatim}
 law=model/candidate_laws/reciprocal_seam
@@ -2445,11 +2576,11 @@ python3 -B -m model.candidate_laws.reciprocal_seam.runs.read_selected \
 \end{small}
 The journals of levels 8, 10 and 13, both level-202 data sets and the
 level-15 patch, with their checksums and reader programs, are in the public
-data register \cite{lss202data}. The public collider has a local simulator
-of the executed material operations and a reader of reciprocal electric
-records from the settling runs \cite{ldcsim}. In the complete level-1
+data register \cite{lss202data}. The public simulator of the level-202
+region runs the material operations of the law and reads the reciprocal
+electric records of the settled runs \cite{ldcsim}. In the complete level-1
 through level-4 runs at seed $2026120113$ and sharp shot zero, this
-reader checked all $6{,}800$ owners and $20{,}400$ gateway ends against
+reader checked all $6{,}800$ observers and $20{,}400$ gateway ends against
 their reciprocal copies. It found $322$ nonzero primary changes,
 $17{,}630$ reported zeros and $2{,}448$ abstentions, together with
 $2{,}394$ booked endpoint readings. These counts are endpoint records;
@@ -2491,8 +2622,9 @@ no other competing interests.
 \noindent\textbf{Data availability.}
 The model documents, executable sources and computed results supporting this
 study are available in the public OPH repository \cite{ophrepo}, the run
-archives in the public data register \cite{lss202data}, and the electric
-seam simulator and paired archive reader at the collider \cite{ldcsim}.
+archives in the public data register \cite{lss202data}, and the
+experiments with added instruments and the reader of the electric records in
+the public simulator of the level-202 region \cite{ldcsim}.
 
 \noindent\textbf{Corresponding author.}
 Correspondence should be addressed to Bernhard Mueller,
@@ -2504,13 +2636,14 @@ Correspondence should be addressed to Bernhard Mueller,
 \setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
 
 \bibitem{rsSample202}
-Pragma Research (2026). Level 202, radius 3,000. Signed held-code
-detector and original-partner idle counts. The run directory contains
-the count bins and a summary bound to the production material-row digest.
+Pragma Research (2026). Certified region of the level-202 sphere, radius
+3,000. Signed held-code detector and original-partner idle counts: the count
+bins and a summary bound to the digest of the production material records.
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/runs/level202-r3000}
 
 \bibitem{rsElectricReaders}
-Pragma Research (2026). Electric comparisons in the sphere and slice.
+Pragma Research (2026). Electric comparisons on complete spheres and in the
+level-202 region.
 Charge-shift trace, signed chart calibrations, reciprocal shot records,
 connected birth readout and the sampled-count method.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/coupled/ELECTRIC_READERS.md}
@@ -2544,14 +2677,16 @@ archives, downloads, programming interface and checksums.
 \url{https://floatingpragma.ai/experiments/lss202-data.html}
 
 \bibitem{ldcsim}
-FloatingPragma (2026). Large Defect Collider. Reciprocal Seam material simulator and settled
-electric-record reader.
+FloatingPragma (2026). Public simulator of the level-202 region: material
+operations of the reciprocal seam law, the reader of its settled electric
+records, and replays and data of the experiments with added instruments on
+archived preparations.
 \url{https://ldc.floatingpragma.ai/}
 
 \bibitem{rsfamilyslice}
 FloatingPragma (2026). Electric and colour readings of prepared fillings on
-registered port charts. Bounded row 12 preparation and its audit.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/12}
+registered port charts, with the generating code. Data in the law folder.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json}
 
 \bibitem{pagesoverview}
 FloatingPragma (2026). \emph{Observer Patch Holography simulation: the
@@ -2582,6 +2717,11 @@ gravitational premises. Public experiment pages.
 FloatingPragma (2026). \emph{Experimental setups}: run coverage, preparations
 and controls. Public experiment pages.
 \url{https://floatingpragma.ai/experiments/reciprocal-seam-experiments.html}
+
+\bibitem{pagesstability}
+FloatingPragma (2026). Outside readers of formed pairs and quiet singles.
+Public experiment data.
+\url{https://floatingpragma.ai/experiments/data/reciprocal-seam-v3-outside-readers.json}
 
 \bibitem{pagesdefects}
 FloatingPragma (2026). \emph{Defect census}: footprints by receiver group and
