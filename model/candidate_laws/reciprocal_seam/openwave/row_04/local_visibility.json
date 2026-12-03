@@ -1,0 +1,751 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "owners": 901,
+  "enrolled": 1148,
+  "enrolled_hexagons": 188,
+  "seed": 41047,
+  "shots_per_setting": 8192,
+  "simultaneous_proportions": 72,
+  "hoeffding_half_width": "1/40",
+  "paired_meter_settings": [
+    "opposite_x",
+    "opposite_x_after_quarter_plate"
+  ],
+  "panels": [
+    {
+      "birth": [
+        1557806313,
+        1557806318
+      ],
+      "rank": 16,
+      "archived_outward": 0,
+      "route": [
+        1557806313,
+        1557806318
+      ],
+      "receiver_contact": null,
+      "fixed_colour_references": [
+        1557806306,
+        1557806319,
+        1557806225
+      ],
+      "birth_collar_left_and_amplitude": [
+        [
+          [
+            0,
+            -2
+          ],
+          4,
+          "1/2"
+        ],
+        [
+          [
+            0,
+            -2
+          ],
+          5,
+          "-1/2"
+        ],
+        [
+          [
+            1,
+            -2
+          ],
+          4,
+          "1/2"
+        ],
+        [
+          [
+            1,
+            -2
+          ],
+          5,
+          "-1/2"
+        ]
+      ],
+      "faces_with_initial_differential_curl": 0,
+      "readings": [
+        {
+          "free_updates": 0,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4079
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4103
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4079,
+              4074
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              78
+            ]
+          }
+        },
+        {
+          "free_updates": 1,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4189
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "4/5",
+              "1/10"
+            ],
+            "opposite_counts": [
+              6575,
+              832
+            ],
+            "visibility_interval_thousandths": [
+              930,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4052,
+              4113
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              82
+            ]
+          }
+        },
+        {
+          "free_updates": 3,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4152
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "4/125",
+              "81/250"
+            ],
+            "opposite_counts": [
+              275,
+              2688
+            ],
+            "visibility_interval_thousandths": [
+              930,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4072,
+              4037
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              86
+            ]
+          }
+        },
+        {
+          "free_updates": 7,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4154
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "77284/78125",
+              "62001/156250"
+            ],
+            "opposite_counts": [
+              8107,
+              3218
+            ],
+            "visibility_interval_thousandths": [
+              943,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4115,
+              4087
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              76
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "birth": [
+        1557806313,
+        1557806318
+      ],
+      "rank": 16,
+      "archived_outward": 0,
+      "route": [
+        1557806315,
+        1557806313,
+        1557806318
+      ],
+      "receiver_contact": [
+        25,
+        1,
+        4,
+        0
+      ],
+      "fixed_colour_references": [
+        1557806306,
+        1557806319,
+        1557806225
+      ],
+      "birth_collar_left_and_amplitude": [
+        [
+          [
+            0,
+            -2
+          ],
+          4,
+          "1/2"
+        ],
+        [
+          [
+            0,
+            -2
+          ],
+          5,
+          "-1/2"
+        ],
+        [
+          [
+            1,
+            -2
+          ],
+          4,
+          "1/2"
+        ],
+        [
+          [
+            1,
+            -2
+          ],
+          5,
+          "-1/2"
+        ]
+      ],
+      "faces_with_initial_differential_curl": 0,
+      "readings": [
+        {
+          "free_updates": 0,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4108
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4005
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4086,
+              4064
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              79
+            ]
+          }
+        },
+        {
+          "free_updates": 1,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4019
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "4/5",
+              "1/10"
+            ],
+            "opposite_counts": [
+              6553,
+              794
+            ],
+            "visibility_interval_thousandths": [
+              934,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4034,
+              4098
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              83
+            ]
+          }
+        },
+        {
+          "free_updates": 3,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4143
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "4/125",
+              "81/250"
+            ],
+            "opposite_counts": [
+              287,
+              2616
+            ],
+            "visibility_interval_thousandths": [
+              933,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4030,
+              4102
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              84
+            ]
+          }
+        },
+        {
+          "free_updates": 7,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4048
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "77284/78125",
+              "62001/156250"
+            ],
+            "opposite_counts": [
+              8094,
+              3316
+            ],
+            "visibility_interval_thousandths": [
+              936,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4064,
+              4003
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              93
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "birth": [
+        1557806150,
+        1557806151
+      ],
+      "rank": 49,
+      "archived_outward": -3,
+      "route": [
+        1557806150,
+        1557806151
+      ],
+      "receiver_contact": null,
+      "fixed_colour_references": [
+        1557806148,
+        1557806149,
+        1557806192
+      ],
+      "birth_collar_left_and_amplitude": [
+        [
+          [
+            0,
+            -2
+          ],
+          4,
+          "1/2"
+        ],
+        [
+          [
+            0,
+            -2
+          ],
+          5,
+          "-1/2"
+        ],
+        [
+          [
+            1,
+            -2
+          ],
+          4,
+          "1/2"
+        ],
+        [
+          [
+            1,
+            -2
+          ],
+          5,
+          "-1/2"
+        ]
+      ],
+      "faces_with_initial_differential_curl": 1,
+      "readings": [
+        {
+          "free_updates": 0,
+          "different_remote_electric": 0,
+          "different_magnetic": 0,
+          "coherent": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4090
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "1",
+              "1/2"
+            ],
+            "opposite_counts": [
+              8192,
+              4097
+            ],
+            "visibility_interval_thousandths": [
+              950,
+              1000
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4079,
+              4081
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              77
+            ]
+          }
+        },
+        {
+          "free_updates": 1,
+          "different_remote_electric": 5,
+          "different_magnetic": 1,
+          "coherent": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4120,
+              4111
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              78
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4113,
+              4061
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              80
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4135,
+              4112
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              81
+            ]
+          }
+        },
+        {
+          "free_updates": 3,
+          "different_remote_electric": 30,
+          "different_magnetic": 6,
+          "coherent": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4119,
+              4135
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              82
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4064,
+              4051
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              85
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4049,
+              4162
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              91
+            ]
+          }
+        },
+        {
+          "free_updates": 7,
+          "different_remote_electric": 175,
+          "different_magnetic": 41,
+          "coherent": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4144,
+              4088
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              81
+            ]
+          },
+          "field_twist": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              3992,
+              4135
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              97
+            ]
+          },
+          "unread_copy": {
+            "opposite_probabilities": [
+              "1/2",
+              "1/2"
+            ],
+            "opposite_counts": [
+              4062,
+              4043
+            ],
+            "visibility_interval_thousandths": [
+              0,
+              86
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
