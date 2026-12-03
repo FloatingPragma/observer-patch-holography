@@ -1,0 +1,290 @@
+{
+  "run": "level202-r3000",
+  "release": "20261203-electric-seams-v1",
+  "cameraSha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "inputMaterialSha256": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+  "inputElectricSha256": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+  "wasmSha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "source": "LDC native archive records and fresh, exact two-rail controls",
+  "completeBirths": 419,
+  "laterEndpointReads": 789,
+  "distinctLaterContacts": 778,
+  "examples": [
+    {
+      "ends": [
+        1597173462,
+        1597173463
+      ],
+      "loads": [
+        0,
+        2
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "ports": [
+        8,
+        10
+      ],
+      "archiveRows": [
+        11106471,
+        11106472
+      ],
+      "rank": 10,
+      "signedThirds": -3,
+      "later": [
+        {
+          "endpoint": 1,
+          "peer": 1597173460,
+          "rank": 11
+        },
+        {
+          "endpoint": 1,
+          "peer": 1597173461,
+          "rank": 12
+        },
+        {
+          "endpoint": 0,
+          "peer": 1597173417,
+          "rank": 29
+        },
+        {
+          "endpoint": 0,
+          "peer": 1597173468,
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "ends": [
+        1597173417,
+        1597173422
+      ],
+      "loads": [
+        0,
+        2
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        10,
+        8
+      ],
+      "archiveRows": [
+        11106426,
+        11106431
+      ],
+      "rank": 20,
+      "signedThirds": -3,
+      "later": [
+        {
+          "endpoint": 0,
+          "peer": 1597173462,
+          "rank": 29
+        }
+      ]
+    }
+  ],
+  "fresh": [
+    {
+      "operation": "withhold",
+      "fromLeft": {
+        "leftDouble": 4,
+        "rightDouble": 0,
+        "outside": 0,
+        "amountTwo": 4
+      },
+      "fromRight": {
+        "leftDouble": 0,
+        "rightDouble": 4,
+        "outside": 0,
+        "amountTwo": 4
+      }
+    },
+    {
+      "operation": "exchange",
+      "fromLeft": {
+        "leftDouble": 0,
+        "rightDouble": 4,
+        "outside": 0,
+        "amountTwo": 4
+      },
+      "fromRight": {
+        "leftDouble": 4,
+        "rightDouble": 0,
+        "outside": 0,
+        "amountTwo": 4
+      }
+    },
+    {
+      "operation": "repair",
+      "fromLeft": {
+        "leftDouble": 0,
+        "rightDouble": 0,
+        "outside": 4,
+        "amountTwo": 4
+      },
+      "fromRight": {
+        "leftDouble": 0,
+        "rightDouble": 0,
+        "outside": 4,
+        "amountTwo": 4
+      }
+    }
+  ],
+  "collars": [
+    [
+      2
+    ],
+    [
+      -2
+    ]
+  ],
+  "collarTransfer": [
+    {
+      "sourceOffsets": [
+        1597173462,
+        1597173463
+      ],
+      "sourceRank": 10,
+      "receiverOffsets": [
+        1597173410,
+        1597173457
+      ],
+      "heraldProbability": "1/4 in either preparation",
+      "reads": [
+        {
+          "lag": 0,
+          "collarReadback": [
+            2,
+            -2
+          ],
+          "completeMaterialAndFieldWordsEqual": true,
+          "receiverElectric": [
+            "0",
+            "0"
+          ],
+          "faceMagnetic": [
+            "0",
+            "0"
+          ],
+          "pulseMinusBaselineMagnetic": "0",
+          "pulseMinusBaselineElectric": "1",
+          "curlOffPulseMinusBaselineMagnetic": "0"
+        },
+        {
+          "lag": 1,
+          "collarReadback": [
+            2,
+            -2
+          ],
+          "completeMaterialAndFieldWordsEqual": true,
+          "receiverElectric": [
+            "0",
+            "0"
+          ],
+          "faceMagnetic": [
+            "0",
+            "0"
+          ],
+          "pulseMinusBaselineMagnetic": "-2",
+          "pulseMinusBaselineElectric": "1/3",
+          "curlOffPulseMinusBaselineMagnetic": "0"
+        },
+        {
+          "lag": 4,
+          "collarReadback": [
+            2,
+            -2
+          ],
+          "completeMaterialAndFieldWordsEqual": true,
+          "receiverElectric": [
+            "0",
+            "0"
+          ],
+          "faceMagnetic": [
+            "0",
+            "0"
+          ],
+          "pulseMinusBaselineMagnetic": "16/27",
+          "pulseMinusBaselineElectric": "-71/81",
+          "curlOffPulseMinusBaselineMagnetic": "0"
+        }
+      ]
+    },
+    {
+      "sourceOffsets": [
+        1597173417,
+        1597173422
+      ],
+      "sourceRank": 20,
+      "receiverOffsets": [
+        1597173410,
+        1597173457
+      ],
+      "heraldProbability": "1/4 in either preparation",
+      "reads": [
+        {
+          "lag": 0,
+          "collarReadback": [
+            2,
+            -2
+          ],
+          "completeMaterialAndFieldWordsEqual": true,
+          "receiverElectric": [
+            "0",
+            "0"
+          ],
+          "faceMagnetic": [
+            "0",
+            "0"
+          ],
+          "pulseMinusBaselineMagnetic": "0",
+          "pulseMinusBaselineElectric": "1",
+          "curlOffPulseMinusBaselineMagnetic": "0"
+        },
+        {
+          "lag": 1,
+          "collarReadback": [
+            2,
+            -2
+          ],
+          "completeMaterialAndFieldWordsEqual": true,
+          "receiverElectric": [
+            "-2/3",
+            "-2/3"
+          ],
+          "faceMagnetic": [
+            "-2",
+            "-2"
+          ],
+          "pulseMinusBaselineMagnetic": "-2",
+          "pulseMinusBaselineElectric": "1/3",
+          "curlOffPulseMinusBaselineMagnetic": "0"
+        },
+        {
+          "lag": 4,
+          "collarReadback": [
+            2,
+            -2
+          ],
+          "completeMaterialAndFieldWordsEqual": true,
+          "receiverElectric": [
+            "-152/81",
+            "-152/81"
+          ],
+          "faceMagnetic": [
+            "16/27",
+            "16/27"
+          ],
+          "pulseMinusBaselineMagnetic": "16/27",
+          "pulseMinusBaselineElectric": "-71/81",
+          "curlOffPulseMinusBaselineMagnetic": "0"
+        }
+      ]
+    }
+  ]
+}

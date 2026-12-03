@@ -1,0 +1,86 @@
+{
+  "run": "level202-r3000",
+  "release": "20261203-electric-seams-v1",
+  "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+  "material_sha256": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+  "electric_sha256": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+  "read": {
+    "owners": 10210,
+    "gateways": 15129,
+    "births": 426,
+    "neutralAtDonor": 210,
+    "neutralAtPartner": 216,
+    "laterQuiet": 392,
+    "laterQuietPaired": 387,
+    "noBooking": 344,
+    "samePartner": 63,
+    "outside": 1,
+    "third": {
+      "vacancy": 0,
+      "upper": 5,
+      "lower": 4,
+      "colour": 5,
+      "double": 4
+    },
+    "matched": {
+      "laterVacancies": 45,
+      "offsets": [
+        1569405423,
+        1569405422,
+        1569405423,
+        1569405421,
+        1569405418
+      ],
+      "birthRank": 8,
+      "receiverRank": 30,
+      "archivedProbeEnrolled": false,
+      "arms": {
+        "repair": {
+          "receiverCode": 0,
+          "onwardFlux": 0,
+          "probeStrict": 1
+        },
+        "exchange": {
+          "receiverCode": 4,
+          "onwardFlux": 0,
+          "probeStrict": 0
+        }
+      },
+      "withheldProbeStrict": false
+    },
+    "workHalfUnits": {
+      "formation": {
+        "site": 2,
+        "bond": 2
+      },
+      "transfer": {
+        "site": 0,
+        "bond": 0
+      },
+      "empty": {
+        "site": 0,
+        "bond": 0
+      }
+    },
+    "probeStrictProbability": {
+      "neutral": 0,
+      "vacancy": 1,
+      "charged": 0
+    },
+    "named": {
+      "birthRank": 11,
+      "receiverRank": 9,
+      "neutral": 1569394682,
+      "receiverBefore": 4,
+      "received": 5,
+      "sourceFlux": [
+        3,
+        0
+      ],
+      "receiverFlux": [
+        -3,
+        0
+      ]
+    }
+  }
+}

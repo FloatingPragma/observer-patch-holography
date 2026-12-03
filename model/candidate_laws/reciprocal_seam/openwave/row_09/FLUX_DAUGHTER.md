@@ -39,7 +39,7 @@ The earlier finite weak-decay construction provides a three-body parent/recoil t
 
 ## Reproduce
 
-The [named collider replay](https://ldc.floatingpragma.ai/?experiment=row-9#experiment-player) shows the saved whole-sphere readings, runs all birth branches on the Level 202 wiring in WebAssembly and compares the two parent-energy assignments.
+This prepared-vacancy run was retired from the Collider after an audit of the original Level 202 receiver and service order. Its signed calculations are archived at the original revision. The current player follows the two recorded daughters on the actual shard. [Archived prepared run](https://github.com/muellerberndt/large-defect-collider/blob/88410fa/docs/LSS/row-09-experiment.js) · [Corrected shard experiment](SHARD_RECEIVER.md) · [Play the corrected Row 9 experiment](https://ldc.floatingpragma.ai/?experiment=row-9)
 
 Build the LDC native CLI with `cargo build --release` in its checkout. From RER run the commands below. The default reads the deposited full Level 2 arrays. On a checkout with the electric-settlement producer that accepts `electric_shot`, add `--regenerate` to reacquire them. Use `--level202 /path/to/historical/material` to reauthenticate the earlier witness, including reciprocal routes and core membership.
 
